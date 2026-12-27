@@ -53,11 +53,13 @@ const VUES3D = new URL(".", document.currentScript.src).href, VUE3D = {large: .2
 const imageDuJeu = nom => Object.hasOwn(JEU, nom) ? `${BASE}${JEU[nom]}.webp` : null;
 // Nos figurines : une planche par couleur, une pose par ligne, une direction par colonne (0 vers la droite, puis tous les 45°, sens inverse des aiguilles).
 const POSES = ["repos", "course", "tir", "slide", "sort", "mort"], FIGURINE = {taille: 66, pieds: .68, tete: 41, badge: 10.5};
-function figurine(camp, pose, dx, dy, x, y) {
-  const t = FIGURINE.taille, d = (Math.round(Math.atan2(-dy, dx) / (Math.PI / 4)) + 8) % 8;
-  return trait("g", {}, trait("ellipse", {cx: x, cy: y, rx: pose === "mort" ? 21 : 12, ry: pose === "mort" ? 12 : 7.5, fill: "#05080a", opacity: .5}),
-    trait("svg", {x: x - t / 2, y: y - t * FIGURINE.pieds, width: t, height: t, viewBox: `${d} ${Math.max(0, POSES.indexOf(pose))} 1 1`},
-      trait("image", {href: `${VUES3D}figurines-${camp}.webp`, width: 8, height: POSES.length, preserveAspectRatio: "none"})));
+// window.FIGURINES_HEROS : un héros peut avoir sa propre planche, {Héros: {image, taille, pieds, tete}}. Aucune n'est dans le dépôt : voir telephone/LISEZMOI.md.
+function figurine(camp, pose, dx, dy, x, y, heros) {
+  const propre = window.FIGURINES_HEROS?.[heros], {taille: t, pieds} = propre ?? FIGURINE, d = (Math.round(Math.atan2(-dy, dx) / (Math.PI / 4)) + 8) % 8;
+  // Une planche de héros n'a pas la couleur de son camp : c'est le cercle au sol qui la donne.
+  return trait("g", {}, trait("ellipse", {cx: x, cy: y, rx: pose === "mort" ? 21 : 12, ry: pose === "mort" ? 12 : 7.5, fill: "#05080a", "fill-opacity": .5, ...(propre && {stroke: COULEURS[camp], "stroke-width": 2})}),
+    trait("svg", {x: x - t / 2, y: y - t * pieds, width: t, height: t, viewBox: `${d} ${Math.max(0, POSES.indexOf(pose))} 1 1`},
+      trait("image", {href: VUES3D + (propre?.image ?? `figurines-${camp}.webp`), width: 8, height: POSES.length, preserveAspectRatio: "none"})));
 }
 const COULEURS = {toi: "#e8b64c", allie: "#5aa9e6", ennemi: "#ef6f5c", neutre: "#c3cac7", bien: "#6cc79a", mal: "#ef6f5c", violet: "#a77bd8"};
 const LANES = {jaune: "#f1cc30", bleue: "#29b1cc", verte: "#59b247"};
@@ -227,7 +229,7 @@ function scene(s, ctx) {
   }
   if (figurines) {  // une figurine debout dépasse du point qu'elle marque : on montre un peu plus de rue au-dessus
     const bord = Math.min(...[-1, 1].map(k => Y(.5 + k * VUE3D.haut / 2)));  // jamais au-delà de l'image de la lane
-    haut = Math.ceil(Math.min(90, Math.max(0, -bord), Math.max(0, ...pions.filter(p => /^(toi|allie|ennemi)$/.test(p.genre)).map(p => (p.vie != null ? 78 : 66) - p.y))));
+    haut = Math.ceil(Math.min(90, Math.max(0, -bord), Math.max(0, ...pions.filter(p => /^(toi|allie|ennemi)$/.test(p.genre)).map(p => (p.vie != null ? 78 : 66) + (window.FIGURINES_HEROS ? 9 : 0) - p.y))));
     svg.setAttribute("viewBox", `0 ${-haut} ${L} ${H + haut}`);
   }
   if (figurines) pions.sort((p, q) => p.y - q.y);  // celui de devant cache celui de derrière
@@ -254,13 +256,13 @@ function scene(s, ctx) {
     }
     const camp = genre === "toi" ? "toi" : genre === "allie" ? "allie" : "ennemi";
     const debout = figurines && {x: px, ...geste(camp, px, py, x0, y0), ...(mort ? {pose: "mort"} : pose ? {pose} : {})};
-    if (debout) { mettre(figurine(camp, debout.pose, debout.dx, debout.dy, px, py)); r = FIGURINE.badge;
-      const pied = py, dessus = debout.pose === "mort" ? 27 : debout.pose === "slide" ? 33 : FIGURINE.tete + 9, sommet = r + (vie != null ? 14 : 2) - haut, gene = (x, y) => y < sommet || x < r || x > L - r || [...poses, ...badges].some(p => Math.hypot(p.x - x, p.y - y) < p.r + r - 2);
+    const heros = camp === "toi" ? nom ?? ctx.heros : nom ?? (camp === "allie" ? ALLIES[a++ % 5] : ENNEMIS[n++ % 6]);
+    if (debout) { mettre(figurine(camp, debout.pose, debout.dx, debout.dy, px, py, heros)); r = FIGURINE.badge;
+      const pied = py, dessus = debout.pose === "mort" ? 27 : debout.pose === "slide" ? 33 : (window.FIGURINES_HEROS?.[heros] ?? FIGURINE).tete + 9, sommet = r + (vie != null ? 14 : 2) - haut, gene = (x, y) => y < sommet || x < r || x > L - r || [...poses, ...badges].some(p => Math.hypot(p.x - x, p.y - y) < p.r + r - 2);
       // Le portrait au-dessus de la tête, sinon à côté.
       const cote = Math.max(sommet, pied - dessus + 15);
       [px, py] = [[px, pied - dessus], [px + 21, cote], [px - 21, cote]].find(q => !gene(...q)) ?? [px + 21, cote];
       badges.push({x: px, y: py, r}); if (camp === "toi") mots.push(texteSvg("TOI", debout.x, Math.min(H - 4, pied + 17), {class: "t toi"})); }
-    const heros = camp === "toi" ? nom ?? ctx.heros : nom ?? (camp === "allie" ? ALLIES[a++ % 5] : ENNEMIS[n++ % 6]);
     // Les ennemis sont carrés, les alliés ronds : la couleur n'est jamais le seul repère.
     const forme = plus => camp === "ennemi" ? trait("rect", {x: px - r, y: py - r, width: 2 * r, height: 2 * r, rx: 4, ...plus}) : trait("circle", {cx: px, cy: py, r, ...plus});
     const decoupe = `${id}-p${dessin.childNodes.length}`;

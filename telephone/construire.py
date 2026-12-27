@@ -115,6 +115,13 @@ def main(donnees, sortie):
     (sortie / "index.html").write_text(page(), "utf-8")
     for f in [*(RACINE / "interface").glob("*.*"), ICI / "avant.js", ICI / "nouveautes.js", ICI / "nouveautes.css", donnees / "popup.webp"]:
         if f.exists() and f.suffix not in (".ico", ".svg"): shutil.copy(f, sortie / f.name)
+    planches = sorted(donnees.glob("heros-*.webp"))  # figurines de tes héros, images du jeu : page privée seulement
+    for f in planches: shutil.copy(f, sortie / f.name)
+    if planches:
+        heros = {f.stem[6:].capitalize(): {"image": f.name, "taille": 80, "pieds": .718, "tete": 50} for f in planches}
+        (sortie / "heros.js").write_text(f"window.FIGURINES_HEROS = {json.dumps(heros)};\n", "utf-8")
+        t = (sortie / "index.html").read_text("utf-8")
+        (sortie / "index.html").write_text(t.replace('<script src="schemas.js">', '<script src="heros.js"></script>\n<script src="schemas.js">'), "utf-8")
     copier_carnet(sortie)
     (sortie / "images.json").write_text("{}", "utf-8")
     s = servir(sortie); liste = sortie.parent / "adresses.json"

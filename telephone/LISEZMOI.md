@@ -5,6 +5,9 @@ La vraie page d'Unlock, avec un accueil, une barre en bas de l'écran et une par
 - `construire.py --public` : la page publique, <https://pe4kk.github.io/unlock/>. Elle réécrit `index.html` et `public.json`, sans aucune partie réelle ni image du jeu. À relancer après chaque changement des conseils, puis à envoyer sur `main`.
 - `exemple.json` : la partie inventée qu'elle rejoue.
 - `construire.py <données> <sortie>` prépare tous les fichiers. `<données>` contient `etat.json`, `direct.json` et `popup.webp`. Ce sont des parties réelles : jamais dans le dépôt.
+- `<données>/heros-violet.webp` et `heros-paradox.webp` (facultatifs) : une planche de poses par héros, rangée comme `interface/figurines-*.webp`
+  (6 poses, 8 directions, cadre 1,5 au lieu de 1,24). Elles remplacent la figurine neutre dans les schémas de la page privée, et `heros.js` les déclare.
+  Ce sont des images du jeu : jamais dans le dépôt ni sur la page publique. Si `<données>` a disparu, elles se reprennent dans la page privée, comme `etat.json`.
 - Les conseils sont relus dans `notes/regles` à chaque construction.
 - Le carnet : la page publique lit directement `notes/carnet.json` et `notes/videos/` dans le dépôt. La page privée en reçoit
   une copie, `carnet.json` et `carnet/<id>.json`, à renvoyer quand des vidéos ont été regardées.
