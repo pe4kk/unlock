@@ -385,12 +385,26 @@ function details(p) {
   return [el("div", "tuiles paires", el("div", "pile", a, c), b), el("div", "tuiles paires", d, e)];
 }
 // Toutes tes parties : on choisit un héros, un résultat, puis la partie à ouvrir. Chacune a sa page, #/partie-<numéro>.
-const TRI = {heros: "", resultat: "", combien: 10}, PARTIES = {};  // PARTIES : celles déjà chargées
+const TRI = {heros: "", resultat: "", ordre: "utile", combien: 10}, PARTIES = {};  // PARTIES : celles déjà chargées
 const idPartie = nom => /^partie-(\d+)$/.exec(nom)?.[1];
-const triees = () => (etat.toutes ?? []).filter(p => (!TRI.heros || p.heros === TRI.heros) && (!TRI.resultat || p.victoire === (TRI.resultat === "v")));
+const parUtilite = () => TRI.ordre === "utile" && (etat.toutes ?? []).some(p => p.pertinence);
+const triees = () => {
+  const l = (etat.toutes ?? []).filter(p => (!TRI.heros || p.heros === TRI.heros) && (!TRI.resultat || p.victoire === (TRI.resultat === "v")));
+  return parUtilite() ? l.sort((a, b) => (b.pertinence?.note ?? 0) - (a.pertinence?.note ?? 0) || b.date - a.date) : l;
+};
+// L'œil du logo s'ouvre d'autant plus que la partie a des choses à t'apprendre (pertinence.py).
+const OEIL = ["M4 18Q29 32 54 18M14 24l-4 6M29 26v7M44 24l4 6", "M4 20Q29 9 54 20Q29 31 4 20", "M4 20Q29 0 54 20Q29 40 4 20", "M4 21Q29 -10 54 21Q29 52 4 21M11 6l3 4M29 1v4M47 6l-3 4"];
+function oeil(q) {
+  const s = el("span", `oeil n${q.niveau}`);
+  s.innerHTML = `<svg viewBox="0 0 58 40" aria-hidden="true"><path d="${OEIL[q.niveau]}"/>${q.niveau ? `<circle cx="29" cy="${q.niveau > 2 ? 21 : 20}" r="${[0, 4, 6.5, 9][q.niveau]}"/>` : ""}</svg>`;
+  s.append(el("small", "", q.mot));
+  return s;
+}
+const phrase = l => { const s = l.join(", "); return s && s[0].toUpperCase() + s.slice(1) + "."; };
 function rangee(p) {
   const b = bouton("rangee", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, portrait(p.heros, 44), el("span", "", el("b", "", p.heros), el("small", "", jour(p))),
-    el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", p.mot || "Voir les explications"));
+    el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", phrase(p.pertinence?.raisons.slice(0, 2) ?? []) || p.mot || "Voir les explications"));
+  if (p.pertinence && p.comptee) b.append(oeil(p.pertinence));
   b.dataset.partie = p.id;
   return b;
 }
@@ -402,9 +416,10 @@ function toutes() {
   const choix = (quoi, v, ...mots) => { const b = bouton("", () => refaire(quoi, v), ...mots); b.dataset.tri = quoi + v; b.setAttribute("aria-pressed", TRI[quoi] === v); return b; };
   const l = triees(), gagnees = l.filter(p => p.victoire).length, plus = l.length - TRI.combien;
   const parHeros = el("div", "tri-heros", choix("heros", "", "Tous"), ...heros.map(([h, n]) => { const b = choix("heros", h, portrait(h, 30), String(n)); b.title = h; b.setAttribute("aria-label", `${h}, ${pluriel(n, "partie")}`); return b; }));
-  return [el("h2", "", "Toutes tes parties"), parHeros,
+  const ordre = total.some(p => p.pertinence) && el("div", "ranger tri-resultat", choix("ordre", "utile", "À revoir d'abord"), choix("ordre", "date", "Les plus récentes"));
+  return [el("h2", "", "Toutes tes parties"), ordre, parHeros,
     el("div", "ranger tri-resultat", choix("resultat", "", "Toutes"), choix("resultat", "v", "Victoires"), choix("resultat", "d", "Défaites")),
-    el("p", "note", l.length ? `${TRI.heros ? `${TRI.heros} : ` : ""}${pluriel(l.length, "partie")}${TRI.resultat ? "" : `, ${pluriel(gagnees, "victoire")}`}. Choisis-en une pour la voir en détail.` : "Aucune partie comme ça pour l'instant."),
+    el("p", "note", l.length ? `${TRI.heros ? `${TRI.heros} : ` : ""}${pluriel(l.length, "partie")}${TRI.resultat ? "" : `, ${pluriel(gagnees, "victoire")}`}. ${parUtilite() ? "En haut, celles qui peuvent t'apprendre le plus : jouées à peu de chose, avec des erreurs qui ont compté." : "Choisis-en une pour la voir en détail."}` : "Aucune partie comme ça pour l'instant."),
     ...l.slice(0, TRI.combien).map(rangee),
     plus > 0 ? bouton("second", () => { const d = TRI.combien; TRI.combien += 20; $("avant").replaceChildren(...toutes()); $("avant").querySelectorAll(".rangee")[d]?.focus({preventScroll: true}); }, `Voir ${Math.min(20, plus)} parties de plus`) : null].filter(Boolean);
 }
@@ -420,8 +435,11 @@ function pageDePartie(p) {
   let l = triees(), i = l.findIndex(q => q.id === p.id);
   if (i < 0) { l = etat.toutes ?? []; i = l.findIndex(q => q.id === p.id); }  // ouverte par un lien : hors du tri choisi
   const vers = (q, mot) => { const b = bouton("second", () => { aller(`partie-${q.id}`); enHaut(0); }, mot); b.disabled = !q; return b; };
-  const pas = () => el("nav", "pas-a-pas", vers(l[i + 1], "← Avant"), bouton("second", versListe, "Toutes"), vers(i > 0 ? l[i - 1] : null, "Après →"));
-  return [pas(), el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", p.heros), el("p", "note", jour(p))), bilan(p)), ...partie(p), pas()];
+  const avant = i > 0 ? l[i - 1] : null, q = l[i]?.comptee && l[i].pertinence;
+  const pas = () => el("nav", "pas-a-pas", ...(parUtilite() ? [vers(avant, "← Précédente"), bouton("second", versListe, "Toutes"), vers(l[i + 1], "Suivante →")]
+    : [vers(l[i + 1], "← Avant"), bouton("second", versListe, "Toutes"), vers(avant, "Après →")]));
+  const pourquoi = q ? el("div", "pourquoi", oeil(q), el("p", "", q.raisons.length ? phrase(q.raisons) : "Partie sans suspense ni erreur marquante.")) : "";
+  return [pas(), el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", p.heros), el("p", "note", jour(p))), bilan(p)), pourquoi, ...partie(p), pas()].filter(Boolean);
 }
 function versListe() {
   const id = idPartie(ouvert);

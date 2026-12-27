@@ -12,6 +12,7 @@
       "jour": "2026-12-27",
       "resume": "Une nuit de travail avec deux critiques, l'un habitué, l'autre qui découvrait Unlock.",
       "points": [
+        ["Quelles parties revoir d'abord", "un œil plus ou moins ouvert dit combien chaque partie peut t'apprendre, et pourquoi : partie serrée, avance perdue, morts évitables, erreur au tournant. Tu peux aussi garder l'ordre des dates"],
         ["Toutes tes parties", "la liste complète dans l'onglet Parties : choisis un héros, victoires ou défaites, puis une partie pour l'ouvrir en détail, morts, carte et courbes comprises"],
         ["Un nouveau visuel, et des paramètres", "lettres de machine à écrire sur fond rouge sombre et or. Le bouton de réglages en haut permet de changer la police et les couleurs, et de revenir au visuel d'origine"],
         ["Des figurines en 3D sur les lanes", "dans les schémas vus de près, chaque héros est maintenant un pion en 3D avec son portrait au-dessus. Il court, tire ou regarde son adversaire selon le conseil"],

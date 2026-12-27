@@ -28,6 +28,7 @@ import carnet
 import coach
 import direct
 import moteur
+import pertinence
 import recit
 from coach import Erreur
 
@@ -410,7 +411,7 @@ class Compagnon:
         self.etat = {
             "message": self.message, "ia": self.ia, "videos": self.videos,
             "maj": datetime.now().strftime("%H:%M"),
-            "parties": [self.relire(b, regles) for b in bilans[::-1][:10]], "toutes": [self.resumer(b) for b in bilans[::-1]], "onglets": regles,
+            "parties": [self.relire(b, regles) for b in bilans[::-1][:10]], "toutes": [self.resumer(b, bilans[-1]["date"]) for b in bilans[::-1]], "onglets": regles,
             "images": {k: self.images.get(k, {}) for k in ("heros", "fonds", "cartes", "competences")},
             "terrain": self.images.get("terrain"), "attendus": self.config["heros"], "nombre": len(comptees),
             "profil": analyse.profil(comptees), "objectif": objectif, "dernier": dernier,
@@ -439,10 +440,11 @@ class Compagnon:
 
     # -- partie en cours
 
-    def resumer(self, bilan):
+    def resumer(self, bilan, derniere=None):
         """Une ligne de la liste des parties. Le détail se demande partie par partie, à /partie/<numéro>.json."""
         court = (recit.raconter(bilan, None) or {}).get("court", "") if bilan["comptee"] else "Non comptée"
-        return {**{k: bilan[k] for k in ("id", "date", "heros", "victoire", "kda", "duree", "comptee")}, "mot": court}
+        return {**{k: bilan[k] for k in ("id", "date", "heros", "victoire", "kda", "duree", "comptee")}, "mot": court,
+                "pertinence": pertinence.noter(bilan, derniere, self.config["heros"])}
 
     def detail(self, numero):
         bilan = self.bilans.get(numero)

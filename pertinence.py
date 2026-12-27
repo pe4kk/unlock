@@ -1,0 +1,61 @@
+"""Quelles parties méritent d'être revues ? Une note de 0 à 100, et les raisons en clair. Ni réseau ni fichier.
+
+Une partie apprend beaucoup quand elle s'est jouée à peu de chose, quand tes choix ont pesé, et quand une erreur se répète.
+Une partie pliée d'avance, dans un sens ou dans l'autre, apprend peu. La note classe des parties entre elles : elle ne dit pas si tu as bien joué.
+"""
+import recit
+from coach import horodatage
+
+NIVEAUX = ((60, "À revoir d'abord"), (42, "Utile"), (24, "Si tu as le temps"), (0, "Peu à apprendre"))
+
+
+def niveau(note):
+    """3 : à revoir d'abord ; 0 : peu à apprendre."""
+    return next(3 - i for i, (seuil, _) in enumerate(NIVEAUX) if note >= seuil)
+
+
+def noter(b, derniere=None, suivis=()):
+    """{note, niveau, mot, raisons}. derniere : la date de ta partie la plus récente. suivis : les héros que tu travailles."""
+    c = b.get("chronique")
+    if not b["comptee"] or not c or not b.get("avances"):
+        return {"note": 0, "niveau": 0, "mot": "Non comptée", "raisons": []}
+    points, avances = [], [v for _, v in b["avances"]]
+    def ajouter(n, raison=None):
+        points.append((n, raison))
+
+    # 1. La partie était-elle encore à prendre ? L'écart compte moins quand tout le monde est riche.
+    ouverts = [abs(v) <= max(3000, 6 * t) for t, v in b["avances"]]
+    ajouter(25 * sum(ouverts) / len(ouverts), "partie longtemps serrée" if sum(ouverts) >= .7 * len(ouverts) else None)
+    t, mieux = max(b["avances"], key=lambda q: q[1])
+    if not b["victoire"] and mieux >= 6000:
+        ajouter(min(22, 8 + mieux / 1500), f"vous meniez de {recit.rond(mieux)} souls " + (f"à {horodatage(t)}" if t < b["avances"][-1][0] else "à la fin"))
+
+    # 2. As-tu pesé dans le moment décisif ?
+    if cle := recit.moment_cle(b):
+        debut, _, fin, _ = cle
+        sens = 1 if b["victoire"] else -1
+        dedans = [f for f in c["combats"] if debut <= f["debut"] <= fin and sens * (f["tues"] - f["perdus"]) >= 1]
+        mortes = [m for m, _ in c["miennes"] if debut <= m <= fin]
+        absent = [f for f in dedans if any(p[1] == "toi" and not p[4] and p[5] > recit.LOIN for p in f["places"])]
+        if not b["victoire"] and mortes:
+            ajouter(14, f"tu meurs au tournant, à {horodatage(mortes[0])}")
+        elif not b["victoire"] and absent:
+            ajouter(12, "tu étais loin du combat décisif")
+
+    # 3. Les erreurs : une qui se répète apprend plus qu'une erreur isolée.
+    genres = [(m.get("verdict") or {}).get("genre") for m in b["morts"]]
+    if n := genres.count("evitable"):
+        ajouter(min(24, 5 + 6 * n), f"{n} mort{'s' if n > 1 else ''} évitable{'s' if n > 1 else ''}")
+    vite = sum("enchainee" in m["erreurs"] for m in b["morts"])
+    if vite >= 2:
+        ajouter(6, f"{vite} morts à peine revenu")
+
+    # 4. Ce qui te sert maintenant.
+    if b["heros"] in suivis:
+        ajouter(12, "un héros que tu travailles")
+    if derniere:
+        jours = (derniere - b["date"]) / 86400
+        ajouter(max(0, 10 - jours), "toute récente" if jours < 2 else None)
+    note = round(min(100, sum(n for n, _ in points)))
+    raisons = [r for _, r in sorted(points, key=lambda p: -p[0]) if r]
+    return {"note": note, "niveau": niveau(note), "mot": NIVEAUX[3 - niveau(note)][1], "raisons": raisons[:3]}

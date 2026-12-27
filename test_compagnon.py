@@ -396,6 +396,7 @@ class Boucle(unittest.TestCase):
         ligne = self.comp.etat["toutes"][0]
         self.assertEqual([p["id"] for p in self.comp.etat["toutes"]][:10], [p["id"] for p in self.comp.etat["parties"]])
         self.assertNotIn("morts", ligne)
+        self.assertIn(ligne["pertinence"]["niveau"], range(4))
         serveur = c.servir(self.comp, 0)
         self.addCleanup(serveur.server_close)
         self.addCleanup(serveur.shutdown)
