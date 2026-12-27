@@ -33,7 +33,7 @@ def page():
 def publique():
     """index.html à la racine et telephone/public.json : la page que GitHub affiche à tout le monde."""
     onglets, cfg, vues, c = conseils()
-    etat = {"message": "", "ia": "", "videos": "", "maj": "", "parties": [], "onglets": onglets, "images": {k: c.images.get(k, {}) for k in ("heros", "fonds", "cartes", "competences")}, "terrain": c.images.get("terrain"),
+    etat = {"message": "", "ia": "", "videos": "", "maj": "", "parties": [], "toutes": [], "onglets": onglets, "images": {k: c.images.get(k, {}) for k in ("heros", "fonds", "cartes", "competences")}, "terrain": c.images.get("terrain"),
             "attendus": cfg["heros"][:1], "nombre": 0, "file": en_attente(cfg, vues), "profil": {}, "objectif": None, "dernier": None, "suivi": None,
             "direct": {"message": "", "partie": None, "morts": []}}
     (ICI / "public.json").write_text(json.dumps(etat, ensure_ascii=False), "utf-8")
@@ -113,6 +113,7 @@ def main(donnees, sortie):
     journal["file"] = en_attente(cfg, vues)
     for nom, d in (("etat.json", etat), ("journal.json", journal), ("direct.json", json.loads((donnees / "direct.json").read_text("utf-8")))):
         (sortie / nom).write_text(json.dumps(d, ensure_ascii=False), "utf-8")
+    if (donnees / "parties.json").exists(): shutil.copy(donnees / "parties.json", sortie / "parties.json")
     (sortie / "index.html").write_text(page(), "utf-8")
     for f in [*(RACINE / "interface").glob("*.*"), ICI / "avant.js", ICI / "nouveautes.js", ICI / "nouveautes.css", donnees / "popup.webp"]:
         if f.exists() and f.suffix not in (".ico", ".svg"): shutil.copy(f, sortie / f.name)

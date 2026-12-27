@@ -312,6 +312,7 @@ class Compagnon:
         self.noms, self.message, self.ia, self.videos = {}, "Démarrage", "", ""
         self.echecs, self.sels_envoyes, self.erreur_historique = {}, set(), False
         self.etat, self.prochaines_regles = {}, 0
+        self.bilans, self.vus, self.regles = {}, {}, []
         self.images, self.prochaines_images = {"heros": {}, "portraits": {}, "objets": {}}, 0
         self.direct = direct.Direct(config.get("direct", {}), lambda: registre(r"Software\Valve\Steam", "SteamPath"),
                                     lambda: self.compte, self.prevenir)
@@ -403,10 +404,13 @@ class Compagnon:
                 objectif, dernier = nouveau
                 self.memoire.ecrire(cle, nouveau)
         regles = onglets(self.dossier_regles, self.config["heros"], self.images["objets"])
+        # Lus ici, dans le fil de la mémoire : la page demande une partie depuis un autre fil.
+        self.vus = {b["id"]: self.memoire.lire(f"direct-{b['id']}") or [] for b in bilans}
+        self.bilans, self.regles = {b["id"]: b for b in bilans}, regles
         self.etat = {
             "message": self.message, "ia": self.ia, "videos": self.videos,
             "maj": datetime.now().strftime("%H:%M"),
-            "parties": [self.relire(b, regles) for b in bilans[::-1][:10]], "onglets": regles,
+            "parties": [self.relire(b, regles) for b in bilans[::-1][:10]], "toutes": [self.resumer(b) for b in bilans[::-1]], "onglets": regles,
             "images": {k: self.images.get(k, {}) for k in ("heros", "fonds", "cartes", "competences")},
             "terrain": self.images.get("terrain"), "attendus": self.config["heros"], "nombre": len(comptees),
             "profil": analyse.profil(comptees), "objectif": objectif, "dernier": dernier,
@@ -435,9 +439,20 @@ class Compagnon:
 
     # -- partie en cours
 
+    def resumer(self, bilan):
+        """Une ligne de la liste des parties. Le détail se demande partie par partie, à /partie/<numéro>.json."""
+        court = (recit.raconter(bilan, None) or {}).get("court", "") if bilan["comptee"] else "Non comptée"
+        return {**{k: bilan[k] for k in ("id", "date", "heros", "victoire", "kda", "duree", "comptee")}, "mot": court}
+
+    def detail(self, numero):
+        bilan = self.bilans.get(numero)
+        return self.relire(bilan, self.regles) if bilan else None
+
     def relire(self, bilan, regles):
         """Explique chaque mort d'une partie finie. Ce qui a été vu en direct est plus précis : on s'en sert."""
-        direct_vu, deja, morts = self.memoire.lire(f"direct-{bilan['id']}") or [], [], []
+        direct_vu, deja, morts = self.vus.get(bilan["id"]), [], []
+        if direct_vu is None:
+            direct_vu = self.memoire.lire(f"direct-{bilan['id']}") or []
         for m in bilan["morts"]:
             vus = next((d for d in direct_vu if abs(d["seconde"] - m["seconde"]) <= 4), {})
             faits = {**m["faits"], **{k: v for k, v in vus.items() if v is not None and not (m["faits"].get("verdict") and k in ("verdict", "allies", "ennemis", "chez_eux"))}, "heros": bilan["heros"],
@@ -633,6 +648,11 @@ def servir(compagnon, port=PORT):
                 corps, genre = carnet.lire(notes, m[1]), "application/json"
                 if corps is None:
                     return self.send_error(404)
+            elif m := re.fullmatch(r"/partie/(\d{1,12})\.json", self.path):
+                partie = compagnon.detail(int(m[1]))
+                if partie is None:
+                    return self.send_error(404)
+                corps, genre = json.dumps(partie).encode(), "application/json"
             elif self.path in pages:
                 corps, genre = pages[self.path]
             else:

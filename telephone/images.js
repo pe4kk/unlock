@@ -18,6 +18,13 @@ const {chromium} = require("playwright");
         for (const i of document.images) i.loading = "eager";  // le carnet arrive un peu après
       }, nom);
     }
+    for (const id of await p.evaluate(() => (etat.toutes ?? []).map(q => q.id))) await p.evaluate(async id => {
+      aller(`partie-${id}`);
+      for (let k = 0; k < 40 && !document.querySelector("#partie .pas-a-pas"); k++) await new Promise(ok => setTimeout(ok, 25));
+      for (const i of document.images) i.loading = "eager";
+      for (const m of document.querySelectorAll("#partie .ouvre")) { m.click(); for (const i of document.images) i.loading = "eager"; }
+      await new Promise(ok => setTimeout(ok, 60));
+    }, id);
     for (let n = 1; n <= await p.evaluate(() => rejouee.morts.length); n++) await p.evaluate(async n => { demo = n; await actualiser(); aller("parties"); for (const i of document.images) i.loading = "eager"; await new Promise(ok => setTimeout(ok, 250)); }, n);
   }));
   require("fs").writeFileSync(sortie, JSON.stringify([...vues].sort())); console.log(vues.size, "images"); await b.close();

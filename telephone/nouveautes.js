@@ -13,10 +13,7 @@
     return etat.parties.map(p => ({p, r: p.comptee && revient(p.morts)})).filter(x => x.r?.conseil).sort((a, b) => b.r.n - a.r.n)[0];
   }
   function ouvrirPartie(id) {
-    aller("parties");
-    const d = [...document.querySelectorAll("details.rangee")].find(e => e.dataset.id === String(id));
-    if (d) { d.open = true; d.remplir(); }
-    (d ?? $("derniere")).scrollIntoView({block: "start", behavior: "instant"});
+    retour = null; aller(`partie-${id}`); enHaut(0);
   }
   async function rejouer(n) {
     demo = n || Number(PUBLIQUE); retour = null;
@@ -85,7 +82,7 @@
     if (ici?.heros) dernierHeros = ouvert;
     const vers = [["nouveautes", "Accueil"], ...(PUBLIQUE ? [] : [["parties", "Parties"]]), ["lane", "Lane"], ["macro", "Macro"], ["combat", "Combats"]].filter(([n]) => noms.some(o => o.nom === n));
     if (heros.length) vers.push(["heros", "Héros"]);
-    const actif = ici?.heros ? "heros" : PUBLIQUE && ouvert === "parties" || /^carnet/.test(ouvert) ? "nouveautes" : ouvert;
+    const actif = ici?.heros ? "heros" : PUBLIQUE && ouvert === "parties" || /^carnet/.test(ouvert) ? "nouveautes" : idPartie(ouvert) ? "parties" : ouvert;
     bas.replaceChildren(...vers.map(([nom, titre]) => {
       const b = bouton("", () => { retour = null; aller(nom === "heros" ? dernierHeros ?? heros[0].nom : nom); enHaut(0); }, dessin(nom), titre);
       b.dataset.nom = nom; if (nom === actif) b.setAttribute("aria-current", "page");

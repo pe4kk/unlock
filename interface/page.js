@@ -24,7 +24,8 @@ const portrait = (heros, taille = 28) => image(etat.images?.heros?.[heros], tail
 const nombre = n => Math.round(n).toLocaleString("fr-FR");
 const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? "s" : ""}`;
 const horloge = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
-const jour = p => new Date(p.date * 1000).toLocaleString("fr-FR", {weekday: "long", hour: "2-digit", minute: "2-digit"});
+// Le jour de la semaine suffit pour les six derniers jours ; au-delà, il faut la date.
+const jour = p => new Date(p.date * 1000).toLocaleString("fr-FR", Date.now() / 1000 - p.date < 6 * 86400 ? {weekday: "long", hour: "2-digit", minute: "2-digit"} : {weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"});
 
 // Les mots du jeu, expliqués au survol, au toucher et au clavier.
 const LEXIQUE = {
@@ -383,15 +384,65 @@ function details(p) {
   if (!d || !e) (d ?? e)?.classList.add("large");
   return [el("div", "tuiles paires", el("div", "pile", a, c), b), el("div", "tuiles paires", d, e)];
 }
+// Toutes tes parties : on choisit un héros, un résultat, puis la partie à ouvrir. Chacune a sa page, #/partie-<numéro>.
+const TRI = {heros: "", resultat: "", combien: 10}, PARTIES = {};  // PARTIES : celles déjà chargées
+const idPartie = nom => /^partie-(\d+)$/.exec(nom)?.[1];
+const triees = () => (etat.toutes ?? []).filter(p => (!TRI.heros || p.heros === TRI.heros) && (!TRI.resultat || p.victoire === (TRI.resultat === "v")));
 function rangee(p) {
-  const r = revient(p.morts);
-  const mot = !p.comptee ? "Non comptée" : p.recit ? p.recit.court : r ? `${r.n} morts ${r.mot}` : p.revue[0] ? `${MESURES[p.revue[0]]} : ${valeur(p.revue[0], p.mesures[p.revue[0]][0])}` : "Rien à signaler";
-  const d = el("details", "rangee", el("summary", "", portrait(p.heros, 44), el("span", "", el("b", "", p.heros), el("small", "", jour(p))),
-    el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", mot)));
-  d.dataset.id = p.id;
-  d.remplir = () => { if (d.open && d.children.length === 1) d.append(el("div", "dedans", ...partie(p))); };
-  d.addEventListener("toggle", d.remplir);
-  return d;
+  const b = bouton("rangee", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, portrait(p.heros, 44), el("span", "", el("b", "", p.heros), el("small", "", jour(p))),
+    el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", p.mot || "Voir les explications"));
+  b.dataset.partie = p.id;
+  return b;
+}
+function toutes() {
+  const total = etat.toutes ?? [];
+  if (total.length < 2) return [];
+  const noms = total.map(p => p.heros), heros = [...new Set(noms)].map(h => [h, noms.filter(x => x === h).length]).sort((a, b) => b[1] - a[1]);
+  const refaire = (quoi, v) => { TRI[quoi] = v; TRI.combien = 10; $("avant").replaceChildren(...toutes()); $("avant").querySelector(`[data-tri="${quoi}${v}"]`)?.focus({preventScroll: true}); };
+  const choix = (quoi, v, ...mots) => { const b = bouton("", () => refaire(quoi, v), ...mots); b.dataset.tri = quoi + v; b.setAttribute("aria-pressed", TRI[quoi] === v); return b; };
+  const l = triees(), gagnees = l.filter(p => p.victoire).length, plus = l.length - TRI.combien;
+  const parHeros = el("div", "tri-heros", choix("heros", "", "Tous"), ...heros.map(([h, n]) => { const b = choix("heros", h, portrait(h, 30), String(n)); b.title = h; b.setAttribute("aria-label", `${h}, ${pluriel(n, "partie")}`); return b; }));
+  return [el("h2", "", "Toutes tes parties"), parHeros,
+    el("div", "ranger tri-resultat", choix("resultat", "", "Toutes"), choix("resultat", "v", "Victoires"), choix("resultat", "d", "Défaites")),
+    el("p", "note", l.length ? `${TRI.heros ? `${TRI.heros} : ` : ""}${pluriel(l.length, "partie")}${TRI.resultat ? "" : `, ${pluriel(gagnees, "victoire")}`}. Choisis-en une pour la voir en détail.` : "Aucune partie comme ça pour l'instant."),
+    ...l.slice(0, TRI.combien).map(rangee),
+    plus > 0 ? bouton("second", () => { const d = TRI.combien; TRI.combien += 20; $("avant").replaceChildren(...toutes()); $("avant").querySelectorAll(".rangee")[d]?.focus({preventScroll: true}); }, `Voir ${Math.min(20, plus)} parties de plus`) : null].filter(Boolean);
+}
+async function chargerPartie(id) {
+  const deja = etat.parties?.find(p => String(p.id) === id);
+  if (deja) return PARTIES[id] = deja;
+  if (PARTIES[id]) return PARTIES[id];
+  const r = await fetch(`/partie/${id}.json`);
+  if (!r.ok) throw Object.assign(new Error("partie"), {absente: r.status === 404});
+  return PARTIES[id] = await r.json();
+}
+function pageDePartie(p) {
+  let l = triees(), i = l.findIndex(q => q.id === p.id);
+  if (i < 0) { l = etat.toutes ?? []; i = l.findIndex(q => q.id === p.id); }  // ouverte par un lien : hors du tri choisi
+  const vers = (q, mot) => { const b = bouton("second", () => { aller(`partie-${q.id}`); enHaut(0); }, mot); b.disabled = !q; return b; };
+  const pas = () => el("nav", "pas-a-pas", vers(l[i + 1], "← Avant"), bouton("second", versListe, "Toutes"), vers(i > 0 ? l[i - 1] : null, "Après →"));
+  return [pas(), el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", p.heros), el("p", "note", jour(p))), bilan(p)), ...partie(p), pas()];
+}
+function versListe() {
+  const id = idPartie(ouvert);
+  retour = null; aller("parties"); surLaListe(id);
+}
+function surLaListe(id) {
+  const rang = triees().findIndex(p => String(p.id) === id);
+  if (rang >= TRI.combien) TRI.combien = rang + 1;
+  $("avant").replaceChildren(...toutes());
+  const b = $("avant").querySelector(`[data-partie="${id}"]`);
+  (b ?? $("avant")).scrollIntoView({block: "center", behavior: "instant"}); b?.focus({preventScroll: true});
+}
+// Une partie déjà affichée reste en place : la mort choisie est toujours là quand on revient d'un conseil.
+function montrerPartie(id) {
+  const place = $("partie");
+  if (place.dataset.id === id) return;
+  place.dataset.id = id;
+  if (PARTIES[id]) return place.replaceChildren(...pageDePartie(PARTIES[id]));
+  place.replaceChildren(el("p", "vide", "Chargement de la partie…"));
+  chargerPartie(id).then(p => { if (place.dataset.id === id) place.replaceChildren(...pageDePartie(p)); },
+    e => { if (place.dataset.id === id) { place.replaceChildren(el("p", "vide", e.absente ? "Cette partie n'est plus dans ta liste." : "La partie n'a pas pu être chargée."), bouton("second", versListe, "Toutes mes parties")); delete place.dataset.id; } });
 }
 
 // ---------------------------------------------------------------- profil
@@ -797,9 +848,9 @@ function rubriques() {
 const enHaut = y => scrollTo({top: y, behavior: "instant"});  // une remontée animée s'arrête en route quand le contenu change
 function ouvrir(nom) {
   // Une vidéo du carnet n'a pas son propre onglet : c'est celui du carnet qui reste allumé.
-  const noms = rubriques(), o = noms.find(o => o.nom === nom) ?? (idCarnet(nom) ? {nom, titre: "Carnet"} : noms[0]);
+  const noms = rubriques(), o = noms.find(o => o.nom === nom) ?? (idCarnet(nom) ? {nom, titre: "Carnet"} : idPartie(nom) && etat.toutes?.length ? {nom, titre: "Mes parties"} : noms[0]);
   ouvert = o.nom;
-  const allume = idCarnet(ouvert) ? "carnet" : ouvert;
+  const allume = idCarnet(ouvert) ? "carnet" : idPartie(ouvert) ? "parties" : ouvert, desParties = allume === "parties";
   $("onglets").replaceChildren(...(noms.length > 1 ? noms.map(({nom, titre, heros}, i) => {
     const b = bouton("", () => { retour = null; aller(nom); enHaut(0); $(`onglet-${nom}`).focus({preventScroll: true}); }, heros ? portrait(titre, 26) : null, titre);
     b.id = `onglet-${nom}`; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", nom === allume);
@@ -811,11 +862,13 @@ function ouvrir(nom) {
     return b;
   }) : []));
   $("onglets").querySelector("[aria-selected=true]")?.scrollIntoView({block: "nearest", inline: "center"});
-  $("parties").hidden = ouvert !== "parties"; $("conseils").hidden = ouvert === "parties";
+  $("parties").hidden = !desParties; $("conseils").hidden = desParties;
+  $("parties").classList.toggle("seule", Boolean(idPartie(ouvert)));
+  if (idPartie(ouvert)) montrerPartie(idPartie(ouvert));
   $("conseils").setAttribute("aria-labelledby", `onglet-${allume}`);
-  $("conseils").replaceChildren(...(ouvert === "parties" ? [] : o.attendu || o.heros && o.regles.length < 5 ? enPreparation(o.titre, o.regles) : conseils(etat, o)));
+  $("conseils").replaceChildren(...(desParties ? [] : o.attendu || o.heros && o.regles.length < 5 ? enPreparation(o.titre, o.regles) : conseils(etat, o)));
   $("retour").hidden = !retour;
-  if (retour) $("retour").firstElementChild.textContent = retour.ouvert === "parties" ? "← Retour à la partie" : "← Retour";
+  if (retour) $("retour").firstElementChild.textContent = /^partie/.test(retour.ouvert) ? "← Retour à la partie" : "← Retour";
 }
 // Chaque onglet a son adresse : Précédent et Recharger marchent comme sur un site. Avec « / », elle ne désigne
 // aucun élément de la page : sinon le navigateur ferait défiler tout seul.
@@ -828,14 +881,14 @@ function revenir() {
   [...document.querySelectorAll("[data-vers]")].filter(b => b.dataset.vers === r.titre)[r.rang]?.focus({preventScroll: true});
 }
 $("retour").onclick = () => history.back();
-addEventListener("popstate", () => { if (retour?.ouvert === adresse()) revenir(); else { retour = null; ouvrir(adresse()); } });
+addEventListener("popstate", () => { if (retour?.ouvert === adresse()) revenir(); else { const id = idPartie(ouvert); retour = null; ouvrir(adresse()); if (id && ouvert === "parties") surLaListe(id); else if (idPartie(ouvert)) enHaut(0); } });
 ouvert = adresse();
 if (location.hash && !location.hash.startsWith("#/")) history.replaceState(null, "", `#/${encodeURIComponent(ouvert)}`);  // un vieux favori
 // Recharger la page rend la même partie dépliée, au même endroit.
 let laisse = null;
 // Ce qui est déplié, et la mort choisie dans chaque partie.
 const lecture = () => ({ids: [...document.querySelectorAll("details[open]")].map(e => e.dataset.id),
-  morts: [...document.querySelectorAll("#parties .choisie .ouvre")].map(b => { const d = b.closest("details"); return [d?.dataset.id ?? null, [...(d ?? $("derniere")).querySelectorAll(".ouvre")].indexOf(b)]; })});
+  mort: [...document.querySelectorAll("#partie .morts>li")].findIndex(e => e.classList.contains("choisie"))});
 try { laisse = JSON.parse(sessionStorage.getItem("lecture")); } catch { /* rien à reprendre */ }
 history.scrollRestoration = "manual";
 addEventListener("pagehide", () => {
@@ -852,26 +905,29 @@ async function actualiser() {
   $("message").className = d.direct?.partie ? "direct" : "";
   $("ia").textContent = [d.ia, d.videos].filter(Boolean).join(". ");
   if (!d.parties) return;
-  const contenu = JSON.stringify([d.objectif, d.dernier, d.suivi, d.profil, d.pas, d.parties, d.onglets, d.images, d.direct, d.parties.length ? 0 : d.message]);
+  const contenu = JSON.stringify([d.objectif, d.dernier, d.suivi, d.profil, d.pas, d.parties, d.toutes, d.onglets, d.images, d.direct, d.parties.length ? 0 : d.message]);
   if (contenu === vu) return;
   if (/^carnet/.test(ouvert)) await chargerCarnet(ouvert).catch(() => { /* la page propose de réessayer */ });  // rechargée ici : elle doit retrouver sa place
+  for (const id in PARTIES) delete PARTIES[id];  // leurs conseils ont pu changer
+  if (idPartie(ouvert)) { const avant = etat; etat = d; await chargerPartie(idPartie(ouvert)).catch(() => { /* la page le dira */ }); etat = avant; }
   vu = contenu; etat = d;
   const actif = document.activeElement?.id, reprise = laisse?.ouvert === ouvert ? laisse : null, y = reprise?.y ?? scrollY;
   laisse = null;
   const lu = reprise ?? lecture(), ouvertes = new Set(lu.ids);  // ne pas refermer ce qui est en train d'être lu
-  const suivie = d.direct?.partie, [p, ...reste] = d.parties;
+  const suivie = d.direct?.partie, p = d.parties[0];
   $("direct").replaceChildren(...direct(d.direct, d));
   $("accueil").replaceChildren(...accueil(d));
   const fond = image(d.images.fonds?.[monHeros()], null, "fond");
   $("objectif").hidden = Boolean(suivie) || !d.parties.length;
   $("objectif").replaceChildren(...[fond, image(d.images.cartes?.[monHeros()], null, "affiche"), el("div", "", ...objectif(d))].filter(Boolean));
-  for (const id of ["derniere", "profil", "avant"]) $(id).hidden = Boolean(suivie);  // en jeu, seulement la partie en cours
-  $("derniere").replaceChildren(...(p ? [el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", `Dernière partie : ${p.heros}`), el("p", "note", jour(p))), bilan(p)), ...partie(p)] : []));
+  for (const id of ["derniere", "profil"]) $(id).hidden = Boolean(suivie);  // en jeu, seulement la partie en cours
+  $("derniere").replaceChildren(...(p ? [el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", `Dernière partie : ${p.heros}`), el("p", "note", jour(p))), bilan(p)), el("section", "tuile large", p.recit ? el("h3", "", p.recit.titre) : null, bouton("principal", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, "Voir cette partie en détail"))] : []));
   $("profil").replaceChildren(...profil(d));
-  $("avant").replaceChildren(...(reste.length ? [el("h2", "", "Parties précédentes"), ...reste.map(rangee)] : []));
+  $("avant").replaceChildren(...toutes());
+  delete $("partie").dataset.id;  // à redessiner : ses conseils ont pu changer
   ouvrir(ouvert);
   for (const e of document.querySelectorAll("details")) if (ouvertes.has(e.dataset.id)) { e.open = true; e.remplir?.(); }
-  for (const [id, i] of lu.morts ?? []) { const d = id == null ? $("derniere") : [...document.querySelectorAll("details.rangee")].find(e => e.dataset.id === id); d?.querySelectorAll(".ouvre")[i]?.click(); }
+  if (lu.mort >= 0) document.querySelectorAll("#partie .ouvre")[lu.mort]?.click();
   if (actif?.startsWith("onglet-")) $(actif)?.focus({preventScroll: true});
   enHaut(y);
   if (reprise) { const pose = scrollY; setTimeout(() => { if (Math.abs(scrollY - pose) < 90) enHaut(y); }, 700); }  // les images ont fini de prendre leur place

@@ -390,6 +390,21 @@ class Boucle(unittest.TestCase):
         self.assertTrue(p["recit"]["titre"])
         self.assertNotIn("chronique", p)  # les faits bruts restent dans la base
 
+    def test_toutes_les_parties_se_choisissent(self):
+        """La liste donne une ligne par partie ; le détail se demande à part, même depuis un autre fil."""
+        self.comp.tour(None, 0, True)
+        ligne = self.comp.etat["toutes"][0]
+        self.assertEqual([p["id"] for p in self.comp.etat["toutes"]][:10], [p["id"] for p in self.comp.etat["parties"]])
+        self.assertNotIn("morts", ligne)
+        serveur = c.servir(self.comp, 0)
+        self.addCleanup(serveur.server_close)
+        self.addCleanup(serveur.shutdown)
+        racine = f"http://127.0.0.1:{serveur.server_port}/partie/"
+        detail = json.load(urllib.request.urlopen(f"{racine}{ligne['id']}.json"))
+        self.assertEqual(detail, json.loads(json.dumps(self.comp.etat["parties"][0])))
+        with self.assertRaises(urllib.error.HTTPError):
+            urllib.request.urlopen(racine + "999.json")
+
     def test_sans_cle_la_page_le_dit(self):
         self.comp.cles = {}
         self.comp.lancer_ia()
