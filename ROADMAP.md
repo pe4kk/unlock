@@ -29,7 +29,8 @@
 
 - **Entraîner le jugement d'Unlock.** Chaque critère passe un examen avant de servir de reproche : les meilleurs joueurs font-ils
   vraiment moins souvent cette « erreur » ? On le choisit sur une moitié des parties, on le vérifie sur l'autre, et on le retire s'il échoue.
-  Fait pour les morts : « en infériorité » a échoué (autant chez les meilleurs) et a été remplacé. Reste à faire : jungle, caisses,
+  Commencé pour les morts : « en infériorité » a échoué (plus fréquent chez les meilleurs) et a été remplacé. La nouvelle règle passe
+  de peu sur 297 parties neuves (+10 % de morts évitables chez les moins bien classés). Reste à faire : l'améliorer, puis jungle, caisses,
   structures, combats manqués.
   Puis comparer ses verdicts à l'avis du joueur sur ses propres morts, et à celui des coachs dans les vidéos d'analyse.
   Enfin, apprendre des meilleurs ce qu'ils font dans la même situation, au lieu d'écrire les règles à la main.

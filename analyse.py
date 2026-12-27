@@ -129,8 +129,9 @@ def prises_de(info):
 def juger(m, moi, joueurs, trajets, lieux, prises):
     """Une mort n'est pas une erreur en soi. Que voyait-on dix secondes avant, et qu'a-t-elle rapporté ?
 
-    Règle choisie sur 287 parties et 16 751 morts : les meilleurs meurent presque aussi souvent que les autres en échange de
-    quelque chose, ou dans un combat perdu à plusieurs. Ils meurent nettement moins de façon évitable."""
+    Règle choisie sur 287 parties, puis testée sur 297 autres. À durée égale, les joueurs moins bien classés ont 10 % de morts
+    évitables de plus que les meilleurs (de 1 à 19 %). L'écart est faible : c'est un indice, pas une preuve. L'ancien critère
+    d'infériorité, lui, allait dans le mauvais sens (6 % de moins)."""
     t, ici = m["game_time_s"], m.get("death_pos")
     retour = t + (m.get("death_duration_s") or 0)
     kills = perdus = 0
