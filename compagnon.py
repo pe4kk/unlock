@@ -105,6 +105,9 @@ def a_analyser(historique):
 
 # ---------------------------------------------------------------- règles du cloud
 
+NIVEAUX = ("general", "intermediaire", "avance")
+
+
 def regles_valides(brut):
     """Les règles, réduites aux champs attendus. Lève ValueError si quoi que ce soit cloche."""
     def texte(objet, champ, maximum):
@@ -149,6 +152,7 @@ def regles_valides(brut):
 
     return [{**{k: texte(r, k, 3000) for k in ("titre", "quoi_faire", "erreur")},
              **{k: texte(r, k, 3000) for k in ("details", "groupe") if r.get(k)}, "pour": erreurs(r),
+             **({"niveau": r["niveau"]} if r.get("niveau") in NIVEAUX else {}),
              **({"schema": schema(r)} if r.get("schema") else {}),
              **({"quand": r["quand"]} if compris(r.get("quand")) else {}),
              "sources": [source(s) for s in liste(r.get("sources"), 20)]} for r in liste(json.loads(brut), 60)]

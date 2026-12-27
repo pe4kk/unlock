@@ -2,6 +2,8 @@
 
 ## 1. Une structure vaut plus qu'un kill
 
+*Général*
+
 Après un combat gagné, prends un objectif. Et ne lâche pas deux Walkers pour deux kills.
 
 **Détails :** Vers 10 minutes, garde surtout le Guardian du mid : il donne plus de contrôle sur la carte qu'un simple kill.
@@ -15,6 +17,8 @@ Après un combat gagné, prends un objectif. Et ne lâche pas deux Walkers pour 
 
 ## 2. Pas d'information, pas de push
 
+*Général*
+
 Avant d'avancer sur une lane, regarde combien d'ennemis tu vois sur la carte. S'il en manque beaucoup, n'avance pas.
 
 **Erreur fréquente :** Pousser alors que tes waves sont mauvaises et que personne n'est visible.
@@ -25,6 +29,8 @@ Avant d'avancer sur une lane, regarde combien d'ennemis tu vois sur la carte. S'
 ▶ [How To Siege Walkers (AVG), 14:35](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=875s)  
 
 ## 3. Attaque le côté où ils ne sont pas
+
+*Intermédiaire*
 
 Quand les ennemis se regroupent d'un côté, prends quelque chose de l'autre : lane, jungle ou structure.
 
@@ -38,6 +44,8 @@ Quand les ennemis se regroupent d'un côté, prends quelque chose de l'autre : l
 
 ## 4. Achète au Secret Shop si tu as encore ta vie
 
+*Général*
+
 Pas besoin de soin ? Achète au Secret Shop le plus proche et reste dans l'action.
 
 **Erreur fréquente :** Rentrer à la base avec toute ta vie juste pour un objet.
@@ -49,6 +57,8 @@ Pas besoin de soin ? Achète au Secret Shop le plus proche et reste dans l'actio
 ▶ [You Can't Just Farm (Midknight), 11:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=710s)  
 
 ## 5. Mid Boss : après un kill, waves poussées
+
+*Général*
 
 Lance-le quand vous êtes plus nombreux et que les lanes avancent.
 
@@ -62,6 +72,8 @@ Lance-le quand vous êtes plus nombreux et que les lanes avancent.
 
 ## 6. Ils ont le Rejuvenator : joue prudent
 
+*Général*
+
 Reste près de ta base et laisse passer leur bonus.
 
 **Détails :** Défends pour leur faire perdre du temps, puis lâche la structure avant que tout le monde meure.
@@ -72,6 +84,8 @@ Reste près de ta base et laisse passer leur bonus.
 ▶ [You Can't Just Farm (Midknight), 26:10](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1570s)  
 
 ## 7. En défense de base, ne mourez pas un par un
+
+*Général*
 
 Attends ton équipe et joue depuis les hauteurs. À moitié vie, va te soigner au spawn.
 
@@ -85,6 +99,8 @@ Attends ton équipe et joue depuis les hauteurs. À moitié vie, va te soigner a
 
 ## 8. L'Urn : tous ensemble, puis on recule
 
+*Général*
+
 Attends l'équipe avant de la contester, avec un héros qui fait de gros dégâts. Frappe les orbes en mêlée, puis repars.
 
 **Erreur fréquente :** Y aller à deux, ou continuer à se battre après l'avoir déposée.
@@ -94,6 +110,8 @@ Attends l'équipe avant de la contester, avec un héros qui fait de gros dégât
 ▶ [How to Position (Midknight), 31:55](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1915s)  
 
 ## 9. Farme en chemin
+
+*Général*
 
 Vide les camps de jungle et casse les caisses pendant tes déplacements.
 
@@ -108,6 +126,8 @@ Vide les camps de jungle et casse les caisses pendant tes déplacements.
 ▶ [You Can't Just Farm (Midknight), 21:24](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1284s)  
 
 ## 10. Lane gagnée : va jouer chez eux
+
+*Intermédiaire*
 
 Leur Guardian est tombé avant 8 minutes ? Entre dans leur jungle et va aider une autre lane.
 
@@ -124,6 +144,8 @@ Leur Guardian est tombé avant 8 minutes ? Entre dans leur jungle et va aider un
 
 ## 11. Seul en file : garde les bonus permanents
 
+*Intermédiaire*
+
 Un bonus permanent est libre ? Prends-le pour toi.
 
 **Détails :** Ces bonus viennent des machines Sinner's Sacrifice et des Walkers. En équipe avec des amis, c'est différent : le soutien les laisse à celui qui fait les dégâts.
@@ -134,6 +156,8 @@ Un bonus permanent est libre ? Prends-le pour toi.
 ▶ [The Only Lane Guide (Shotty), 15:08](https://www.youtube.com/watch?v=SNmByf4pHHs&t=908s)  
 
 ## 12. Assiège le Walker petit à petit
+
+*Avancé*
 
 Pousse la wave jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur réponse. Puis recule, et recommence à la wave suivante.
 
@@ -153,6 +177,8 @@ Pousse la wave jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur 
 
 ## 13. Un ennemi seul sur un côté : allez-y à plusieurs
 
+*Intermédiaire*
+
 Il pousse une lane loin de son équipe ? Appelle un allié et arrivez ensemble, par surprise.
 
 **Détails :** Attends près du centre plutôt que sur une side lane : tu peux surveiller les deux côtés et arriver vite.
@@ -165,6 +191,8 @@ Il pousse une lane loin de son équipe ? Appelle un allié et arrivez ensemble, 
 ▶ [How to Position (Midknight), 15:25](https://www.youtube.com/watch?v=c32x_V3a6qk&t=925s)  
 
 ## 14. Wave poussée jusqu'au Walker : décide tout de suite
+
+*Avancé*
 
 Tu as deux bons choix : partir aider ton équipe ailleurs, ou rester battre le défenseur s'il est seul. Choisis avant qu'ils réagissent.
 
@@ -180,6 +208,8 @@ Tu as deux bons choix : partir aider ton équipe ailleurs, ou rester battre le d
 
 ## 15. Rift : soyez tous là quand il s'ouvre
 
+*Intermédiaire*
+
 Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gagner ta lane ? Vas-y directement.
 
 **Détails :** Dans la partie analysée, un Rift s'ouvre à 30:15 et l'équipe n'est pas en place. Tu es trop loin pour venir ? C'est souvent le bon moment pour un Walker : presque tout le monde regarde ailleurs.
@@ -192,6 +222,8 @@ Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gag
 ▶ [How To Siege Walkers (AVG), 4:45](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=285s)  
 
 ## 16. Tu es en avance ? Quitte tes camps du fond
+
+*Avancé*
 
 Sers-toi de ton avance pendant que tu l'as : va chercher un Walker, un duel ou le Rift.
 
@@ -207,6 +239,8 @@ Sers-toi de ton avance pendant que tu l'as : va chercher un Walker, un duel ou l
 
 ## 17. Après un combat, enchaîne plusieurs healing bats
 
+*Intermédiaire*
+
 Au lieu de rentrer à la base, passe par des bats proches les unes des autres. Ta vie remonte en route.
 
 **Détails :** Du côté jaune, il y en a toute une série entre la lane et la jungle. Chacune rend 14 % de ta vie. Cette vidéo parle encore de 10 % : c'était avant le patch du 26 novembre 2026.
@@ -218,6 +252,8 @@ Au lieu de rentrer à la base, passe par des bats proches les unes des autres. T
 ▶ [You Can't Just Farm (Midknight), 4:26](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=266s)  
 
 ## 18. Avant d'aller aider, choisis la bonne cible
+
+*Avancé*
 
 Va vers un ennemi trop avancé ou fragile. S'il est au fond, collé à son Guardian, choisis une autre lane.
 
@@ -232,6 +268,8 @@ Va vers un ennemi trop avancé ou fragile. S'il est au fond, collé à son Guard
 
 ## 19. Il a disparu de ta lane ? Préviens les autres
 
+*Général*
+
 Il ne revient pas pour sa wave ? Dis-le tout de suite, au micro ou sur la carte. Il est peut-être parti attaquer une autre lane.
 
 **Détails :** Ça arrive surtout sur une lane calme, où il ne se passe rien.
@@ -241,6 +279,8 @@ Il ne revient pas pour sa wave ? Dis-le tout de suite, au micro ou sur la carte.
 ▶ [How to Win Your Lane (Metro Deadlock), 12:06](https://www.youtube.com/watch?v=cvj2B44dt10&t=726s)  
 
 ## 20. Mid game : qui garde les side lanes ?
+
+*Intermédiaire*
 
 Envoie sur les côtés ceux qui nettoient vite et survivent seuls. Violet, Seven, Deadman Danny, Vindicta ou Shiv le font bien.
 

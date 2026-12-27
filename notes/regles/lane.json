@@ -6,6 +6,7 @@
   "pour": ["sbires9", "morts9", "souls9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 215, "quoi": "tirer, sbires, orbes"}],
   "groupe": "Premières minutes",
+  "niveau": "general",
   "schema": {"type": "suite", "etapes": [["avenue", "Tire de loin", "Sur le héros en face"], ["tire sur un sbire", "Tue les sbires", "Avant tout le reste"], ["orbe", "Tire sur les orbes", "Les tiennes pour les prendre, les siennes pour les bloquer"]]},
   "quand": [{"minute": [0, 2.5]}]
  },
@@ -16,6 +17,7 @@
   "pour": ["morts9", "souls9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 30, "quoi": "compter les vies du duo"}],
   "groupe": "Trades",
+  "niveau": "general",
   "schema": {"type": "duel", "scenes": [{"ton": "mal", "nous": [["toi", 90], ["Dynamo", 20]], "eux": [["Haze", 75], ["Seven", 80]], "legende": "Tu attaques parce que ta vie est haute, alors que ton duo est presque mort."}, {"ton": "bien", "nous": [["toi", 75], ["Dynamo", 80]], "eux": [["Haze", 35], ["Seven", 50]], "legende": "Vous attaquez quand vous avez plus de vie qu’eux, à deux."}]},
   "quand": [{"minute": [0, 10], "allies": [1, null], "ennemis": [2, null]}]
  },
@@ -27,6 +29,7 @@
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 275, "quoi": "le gazebo et les hauteurs"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 300, "quoi": "les tenir dès le début"}],
   "details": "De là, tu vois tout, tu tires sans trop prendre de dégâts et tu tues les sbires tranquillement.",
   "groupe": "Premières minutes",
+  "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Au milieu de la rue, tout le monde te touche.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 54, 58], ["ennemi", 61, 34, "Haze"], ["ennemi", 76, 42, "Seven"]], "fleches": [["tir ennemi", 60, 40, 56, 51], ["tir ennemi", 72, 45, 60, 54]]}, {"ton": "bien", "legende": "Dans le gazebo, à côté de ton Guardian : tu te caches vite et tu vois la lane.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 66, 71], ["ennemi", 63, 33, "Haze"], ["sbires_e", 56, 46]], "fleches": [["tir toi", 65, 63, 63.5, 40]], "textes": [[82, 63, "Gazebo", "bien"]]}]},
   "quand": [{"minute": [2.5, 10], "lieu": ["lane"], "vie": [40, 100]}]
  },
@@ -38,6 +41,7 @@
   "pour": ["souls9"],
   "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 386, "quoi": "les signes d'une lane gagnée"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 625, "quoi": "reconnaître une lane à égalité"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 837, "quoi": "en retard, les souls d'abord"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 210, "quoi": "ce que veut dire gagner"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 815, "quoi": "ce qui montre que tu perds"}],
   "groupe": "Lire ta lane",
+  "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"legende": "Là où les deux waves se battent, tu lis qui gagne la lane.", "lane": "verte", "zoom": 1, "autour": [54, 50], "zones": [["bien", 63, 22, 11], ["neutre", 57, 50, 11], ["mal", 48, 78, 11]], "pions": [["sbires", 60.5, 24], ["sbires_e", 66, 20], ["sbires", 54.5, 52], ["sbires_e", 60, 48], ["sbires", 45.5, 80], ["sbires_e", 51, 76]], "textes": [[86, 23, "Tu gagnes", "bien"], [80, 51, "Égalité"], [71, 79, "Tu perds", "mal"]]}]}
  },
  {
@@ -48,6 +52,7 @@
   "pour": ["souls9", "morts9"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 280, "quoi": "chercher son avantage du moment"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 435, "quoi": "au moins un avantage"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 330, "quoi": "pas seulement les souls"}],
   "groupe": "Lire ta lane",
+  "niveau": "intermediaire",
   "schema": {"type": "choix", "lignes": [["signe coeur", "Il a moins de vie que toi", "signe balle", "Tire-lui dessus"], ["signe eclair", "Ton ult est prêt, pas le sien", "mort Haze", "Cherche le kill"], ["signe vitesse", "Il vient de revenir en zipline", "signe goutte", "Blesse-le, il ne peut plus rentrer vite"], ["signe sortie", "Tu n'as rien de plus que lui", "sbire et orbe", "Reste loin et tue les sbires"]]}
  },
  {
@@ -58,6 +63,7 @@
   "pour": ["souls9"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1600, "quoi": "le pousser à l'erreur"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1639, "quoi": "un très bon joueur sait répondre"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1935, "quoi": "voir ce qu'il sait faire"}],
   "groupe": "Lire ta lane",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"legende": "Il recule : avance avec ta wave et continue.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 52, 62], ["sbires", 57, 54], ["ennemi", 62, 40, "Haze"]], "fleches": [["toi", 53, 55.5, 54.2, 50.5], ["ennemi", 63, 33.5, 65, 28]]}, {"legende": "Il répond bien : recule dans le gazebo et joue prudent.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 57, 62], ["ennemi", 61, 40, "Haze"]], "fleches": [["toi", 60, 65, 64, 69], ["tir ennemi", 60.2, 47, 58.5, 55]], "textes": [[79, 72, "Gazebo", "bien"]]}]}
  },
  {
@@ -68,6 +74,7 @@
   "pour": [],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1761, "quoi": "les deux causes d'une lane perdue"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1073, "quoi": "bon plan, mauvaise exécution"}],
   "groupe": "Lire ta lane",
+  "niveau": "intermediaire",
   "schema": {"type": "choix", "lignes": [["guardian", "Tu visais le Guardian, il fallait chercher le kill", "mort Haze", "La prochaine fois, vise le kill"], ["signe balle", "Bon plan, mais tirs ratés", "tire sur un sbire", "Entraîne ta visée"], ["signe goutte", "Bon plan, mais parrys ratés", "Rebuttal", "Entraîne ton parry"]]}
  },
  {
@@ -78,6 +85,7 @@
   "pour": ["morts9", "souls9"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1235, "quoi": "comment gagner cette lane"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1370, "quoi": "où tu gagnes, où tu perds"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1390, "quoi": "Bebop, facile à toucher de loin"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 255, "quoi": "profiter de sa portée"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1063, "quoi": "Violet joue de plus près"}],
   "groupe": "Matchups",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Paradox va au contact de Bebop : c'est là qu'il est fort.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [50, 55], "pions": [["toi", 51, 55, "Paradox"], ["ennemi", 48, 42, "Bebop"]], "zones": [["ennemi", 48, 42, 15]]}, {"ton": "bien", "legende": "De loin, Paradox le touche facilement et garde sa vie.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [50, 55], "pions": [["toi", 53, 74, "Paradox"], ["ennemi", 48, 38, "Bebop"]], "zones": [["ennemi", 48, 38, 15]], "fleches": [["tir toi", 52.4, 66, 49, 47]]}]}
  },
  {
@@ -88,6 +96,7 @@
   "pour": ["souls9"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1285, "quoi": "Bebop change de lane"}],
   "groupe": "Matchups",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"legende": "Bebop part au mid : en face de toi, il ne reste que Yamato.", "vue": [0.68, 0.36, 0.62], "pions": [["toi", 0.865, 0.51], ["allie", 0.815, 0.5, "Warden"], ["ennemi", 0.565, 0.235, "Bebop"], ["ennemi", 0.845, 0.345, "Yamato"]], "fleches": [["ennemi", 0.535, 0.28, 0.524, 0.335, 0.507, 0.38]]}]}
  },
  {
@@ -98,6 +107,7 @@
   "pour": ["morts9"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1563, "quoi": "Drifter récupère plus vite"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1985, "quoi": "trade avec Billy sans danger"}],
   "groupe": "Matchups",
+  "niveau": "avance",
   "schema": {"type": "duel", "scenes": [{"legende": "Juste après le trade : égalité.", "nous": [["Paradox", 60]], "eux": [["Drifter", 60]]}, {"legende": "Une minute plus tard, sans objet : Drifter a repris 29 %, Paradox 9 %.", "nous": [["Paradox", 69]], "eux": [["Drifter", 89]]}]}
  },
  {
@@ -108,6 +118,7 @@
   "pour": [],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 63, "quoi": "Mo & Krill, faible en lane"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 465, "quoi": "un dash contre les rats"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 495, "quoi": "l'ult de Rat King"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 345, "quoi": "Vindicta et son ult"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2235, "quoi": "le combo de Shiv"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 375, "quoi": "le camp d'Abrams ou de Shiv"}],
   "groupe": "Matchups",
+  "niveau": "intermediaire",
   "schema": {"type": "choix", "lignes": [["Mo & Krill", "Mo & Krill, en early game", "signe balle", "Tire-lui dessus de loin"], ["Vindicta", "Vindicta a son ult", "signe sortie", "Garde tes distances"], ["Rat King", "Ses rats te collent", "signe vitesse", "Fais un dash pour t'en défaire"], ["Abrams", "Abrams ou Shiv prend un petit camp", "signe sortie", "Ne va pas le disputer de près"]]},
   "quand": [{"tueur": ["Vindicta", "Rat King", "Abrams", "Shiv"], "minute": [0, 12]}]
  },
@@ -118,6 +129,7 @@
   "details": "Elles servent aux deux équipes : celle que tu prends, l'ennemi ne l'a pas. Avec elles, un objet de soin en début de lane devient moins utile. Sur les lanes jaune et verte, deux sont proches de ton Guardian ; sur la bleue, une seule est vraiment près. Chiffres du patch du 26 novembre 2026.",
   "pour": ["morts9", "sbires9"],
   "groupe": "Trades",
+  "niveau": "general",
   "sources": [{"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 20, "quoi": "les chiffres du patch"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Blessé, tu restes face à eux.", "vue": [0.8, 0.555, 0.42], "calques": ["lanes", "structures", "soins"], "pions": [["toi", 0.845, 0.55, null, 1, 35], ["ennemi", 0.895, 0.475, "Haze"], ["ennemi", 0.835, 0.47, "Seven"]], "fleches": [["tir ennemi", 0.885, 0.497, 0.86, 0.53]]}, {"ton": "bien", "legende": "Ta wave est nettoyée : tu prends les deux, puis tu reviens.", "vue": [0.8, 0.59, 0.42], "calques": ["lanes", "structures", "soins"], "zones": [["bien", 0.8694, 0.6376, 0.022], ["bien", 0.7646, 0.5166, 0.022]], "numeros": [[0.905, 0.6376, 1], [0.7646, 0.475, 2]], "pions": [["toi", 0.845, 0.55, null, 1, 35]], "fleches": [["toi", 0.853, 0.578, 0.864, 0.608], ["toi", 0.845, 0.632, 0.79, 0.6, 0.77, 0.547]]}]},
   "quand": [{"minute": [2.5, 12], "vie": [0, 60], "lieu": ["lane"]}]
@@ -129,6 +141,7 @@
   "details": "Jaune (York), Hidden King : le conduit d'air te propulse vers la plus proche. Jaune, Archmother : grimpe sur le pilier près de la lane, puis monte la corde jusqu'au lustre. Verte (Greenwich) : saute de la zipline vers le mur, puis saut mural. Bleue (Broadway) : passe à côté du shop, puis saut mural.",
   "pour": ["morts9", "souls9"],
   "groupe": "Trades",
+  "niveau": "intermediaire",
   "sources": [{"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 128, "quoi": "jaune, Hidden King"}, {"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 57, "quoi": "jaune, Archmother"}, {"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 72, "quoi": "jaune, Archmother, la deuxième"}, {"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 166, "quoi": "verte, Hidden King"}, {"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 142, "quoi": "verte, Archmother"}, {"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 224, "quoi": "bleue, Hidden King"}, {"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 265, "quoi": "bleue, Archmother"}],
   "schema": {"type": "suite", "etapes": [[{"vue": [0.17, 0.6, 0.3], "calques": ["lanes", "structures", "soins"], "zones": [["bien", 0.1012, 0.6458, 0.022], ["bien", 0.2128, 0.5781, 0.022]]}, "Lane jaune", "Une de chaque côté"], [{"vue": [0.545, 0.625, 0.34], "calques": ["lanes", "structures", "soins"], "zones": [["bien", 0.5833, 0.5536, 0.022], ["bien", 0.5878, 0.7024, 0.022]]}, "Lane bleue", "La deuxième est loin"], [{"vue": [0.81, 0.59, 0.3], "calques": ["lanes", "structures", "soins"], "zones": [["bien", 0.8694, 0.6376, 0.022], ["bien", 0.7646, 0.5166, 0.022]]}, "Lane verte", "Une de chaque côté"]]}
  },
@@ -140,6 +153,7 @@
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 445, "quoi": "les caisses apparaissent"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 520, "quoi": "un part, l'autre tient"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 545, "quoi": "le trajet à suivre"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 642, "quoi": "les caisses à 3 minutes"}],
   "details": "Pars de l'arrière de ta base et reviens vers l'avant. Shotty conseille ça surtout aux débutants et aux rangs bas.",
   "groupe": "Farmer",
+  "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous restez à deux sur la lane : les caisses attendent.", "vue": [0.79, 0.655, 0.42], "calques": ["lanes", "structures", "caisses"], "pions": [["toi", 0.815, 0.54], ["allie", 0.875, 0.575, "Dynamo"], ["sbires", 0.862, 0.53]]}, {"ton": "bien", "legende": "Toi : les caisses, de l’arrière vers l’avant. Ton allié tient la lane.", "vue": [0.79, 0.68, 0.42], "calques": ["lanes", "structures", "caisses"], "fleches": [["toi", 0.7, 0.775, 0.74, 0.7, 0.725, 0.64, 0.775, 0.6]], "pions": [["toi", 0.7, 0.775], ["allie", 0.83, 0.555, "Dynamo"], ["sbires", 0.86, 0.53]]}]}
  },
  {
@@ -149,6 +163,7 @@
   "pour": ["souls9", "morts9"],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 63, "quoi": "la wave d'abord"}],
   "groupe": "Farmer",
+  "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu fonces sur l’orbe, sous leurs tirs.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["image", 65, 46, "orbe", 0.8], ["sbires_e", 55, 45], ["ennemi", 66, 31, "Haze"], ["toi", 50, 69]], "fleches": [["toi", 53, 63, 63, 50], ["tir ennemi", 67, 37, 60, 51]]}, {"ton": "bien", "legende": "1. La wave. 2. L’orbe : elle attend 18 secondes.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["image", 70, 47, "orbe", 0.8], ["sbires_e", 55, 45], ["ennemi", 66, 31, "Haze"], ["toi", 50, 69]], "fleches": [["tir toi", 51, 62, 54, 52], ["toi", 55, 66, 67, 52]], "numeros": [[45, 57, "1"], [65, 60, "2"]]}]}
  },
  {
@@ -158,6 +173,7 @@
   "pour": ["sbires9", "souls9"],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 182, "quoi": "tirer sur l'orbe"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 175, "quoi": "ce que coûte la mêlée"}],
   "groupe": "Farmer",
+  "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu vas la frapper en mêlée : environ 100 PV perdus.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["image", 63, 46, "orbe", 0.8], ["toi", 56, 52], ["sbires_e", 50, 40], ["ennemi", 66, 31, "Seven"]], "fleches": [["tir ennemi", 64, 37, 59, 46]], "textes": [[40, 54, "−100 PV", "mal"]]}, {"ton": "bien", "legende": "De loin : l’orbe est à toi, sans risque.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["image", 63, 46, "orbe", 0.8], ["toi", 50, 69], ["sbires_e", 52, 41], ["ennemi", 66, 31, "Seven"]], "fleches": [["tir toi", 53, 63, 61, 50]]}]}
  },
  {
@@ -168,6 +184,7 @@
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 617, "quoi": "pousser avant de partir"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 705, "quoi": "pousser, puis tourner"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 588, "quoi": "tourner avant 5 minutes"}],
   "details": "Midknight conseille de tourner surtout avant 5 minutes. À 10 minutes, quitter ta lane sans prendre un Guardian en échange n'est pas rentable.",
   "groupe": "Farmer",
+  "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu pars sans pousser ta wave : ton Guardian est frappé.", "vue": [0.68, 0.53, 0.48], "pions": [["sbires_e", 0.835, 0.555], ["toi", 0.74, 0.56]], "fleches": [["toi", 0.71, 0.555, 0.56, 0.53]]}, {"ton": "bien", "legende": "1. Envoie la wave chez eux. 2. Pars aider.", "vue": [0.68, 0.53, 0.48], "pions": [["sbires", 0.872, 0.45], ["toi", 0.79, 0.5]], "fleches": [["allie", 0.845, 0.55, 0.865, 0.475], ["toi", 0.76, 0.505, 0.56, 0.525]], "numeros": [[0.89, 0.51, "1"], [0.66, 0.485, "2"]]}]}
  },
  {
@@ -178,6 +195,7 @@
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 634, "quoi": "un trajet par les caisses"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 255, "quoi": "caisses et soins"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 266, "quoi": "la route des soins"}],
   "details": "Apprendre par cœur où sont les soins évite beaucoup de retours à la base.",
   "groupe": "Farmer",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu traverses tout droit : rien gagné, et tu ne sais pas où ils sont.", "vue": [0.31, 0.6, 0.46], "calques": ["lanes", "structures", "caisses", "soins"], "pions": [["toi", 0.17, 0.6]], "fleches": [["toi", 0.2, 0.6, 0.45, 0.6]]}, {"ton": "bien", "legende": "Par les caisses (orange) et les soins : souls et vision.", "vue": [0.31, 0.6, 0.46], "calques": ["lanes", "structures", "caisses", "soins"], "pions": [["toi", 0.17, 0.64]], "fleches": [["toi", 0.195, 0.65, 0.24, 0.67, 0.31, 0.7, 0.34, 0.655, 0.45, 0.62]]}]}
  },
  {
@@ -188,6 +206,7 @@
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 105, "quoi": "il a tout utilisé"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 80, "quoi": "garder la pression"}],
   "details": "À l'inverse, respecte un ennemi qui vient d'avoir son ult, comme Vindicta.",
   "groupe": "Trades",
+  "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu l’attaques alors qu’il a toutes ses compétences.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 51, 66], ["ennemi", 63, 37, "Vindicta"]], "fleches": [["toi", 53, 60, 58, 49]], "zones": [["ennemi", 63, 37, 9]], "textes": [[80, 38, "Tout est prêt", "mal"]]}, {"ton": "bien", "legende": "Il vient d’utiliser ses compétences sur les sbires : tu l’attaques.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 51, 70], ["sbires", 52, 52], ["ennemi", 63, 34, "Vindicta"]], "fleches": [["tir toi", 55, 65, 62, 41]], "textes": [[80, 35, "Tout est utilisé", "bien"]]}]}
  },
  {
@@ -197,6 +216,7 @@
   "pour": ["morts9"],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 45, "quoi": "200 PV perdus"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 235, "quoi": "ne pas trop avancer"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 94, "quoi": "le frapper dans ta wave"}],
   "groupe": "Trades",
+  "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes à découvert : 200 PV perdus en une lane.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [60, 65], "pions": [["toi", 51, 72], ["sbires_e", 46, 50], ["sbires_e", 55, 47]], "fleches": [["tir ennemi", 47, 56, 49.5, 65], ["tir ennemi", 54.5, 53, 52.5, 65]]}, {"ton": "bien", "legende": "Derrière un mur, leurs tirs ne passent pas.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [60, 65], "pions": [["toi", 75, 83], ["sbires_e", 46, 50], ["sbires_e", 55, 47]], "fleches": [["tir ennemi", 57, 52, 71, 65]], "textes": [[83, 62, "Le mur"]]}], "vrai": {"photo": "vague", "legende": "Une wave ennemie qui avance : ne reste pas devant."}},
   "details": "À l'inverse, s'il s'avance au milieu de tes sbires, frappe-le : ils tirent avec toi."
  },
@@ -207,6 +227,7 @@
   "pour": ["morts9", "enchainee"],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 225, "quoi": "rentrer à temps"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2085, "quoi": "revenir avec toute ta vie"}],
   "groupe": "Trades",
+  "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes blessé sous ton Guardian : ils viennent te tuer.", "vue": [0.79, 0.61, 0.38], "pions": [["toi", 0.835, 0.63, null, 1, 15], ["ennemi", 0.88, 0.55, "Haze"], ["ennemi", 0.8, 0.53, "Seven"]], "fleches": [["ennemi", 0.87, 0.578, 0.852, 0.606]]}, {"ton": "bien", "legende": "Tu rentres le long de ta lane et tu reviens entier.", "vue": [0.64, 0.76, 0.56], "pions": [["toi", 0.795, 0.67, null, 1, 15], ["ennemi", 0.85, 0.55, "Haze"]], "fleches": [["toi", 0.775, 0.705, 0.721, 0.745, 0.6, 0.785, 0.52, 0.815, 0.475, 0.86]]}]},
   "quand": [{"minute": [0, 12], "vie": [0, 40]}]
  },
@@ -218,6 +239,7 @@
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2070, "quoi": "nettoyer plus vite"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 75, "quoi": "Cultist Sacrifice aussi"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 349, "quoi": "nettoyer pour avoir du temps"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 854, "quoi": "tenir une lane perdue"}],
   "details": "Cultist Sacrifice aide aussi à rattraper un retard, plus tard dans la partie.",
   "groupe": "Achats",
+  "niveau": "intermediaire",
   "schema": {"type": "choix", "lignes": [["sbire", "Leurs waves arrivent sous ton Guardian", "Monster Rounds", "Monster Rounds, 800 souls"], ["orbe", "Plus tard, pour rattraper le retard", "Cultist Sacrifice", "Cultist Sacrifice"]]}
  },
  {
@@ -228,6 +250,7 @@
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 100, "quoi": "l'exemple de Vindicta"}],
   "details": "Exemple de la vidéo : Vindicta farme jusqu'à son ult, puis domine sa lane.",
   "groupe": "Trades",
+  "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [[{"lane": "verte", "petit": true, "zoom": 1.5, "autour": [55, 58], "pions": [["toi", 49, 75, null, 1.2], ["sbires_e", 57, 50, null]], "fleches": [["tir toi", 51, 67, 55.5, 55]]}, "Avant", "Farme et reste prudent"], ["Assassinate", "Ton moment fort", "Exemple : l’ult de Vindicta"], [{"lane": "verte", "petit": true, "zoom": 1.5, "autour": [55, 58], "pions": [["toi", 52, 64, null, 1.2], ["ennemi", 61, 45, "Haze", 1.2]], "fleches": [["toi", 55, 57.5, 58, 51.5]]}, "Après", "Cherche les trades"]]}
  },
  {
@@ -238,6 +261,7 @@
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 415, "quoi": "acheter de la défense"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 327, "quoi": "les objets pour tenir la lane"}],
   "details": "Pour le premier achat : Monster Rounds, High-Velocity Rounds ou Mystic Burst.",
   "groupe": "Achats",
+  "niveau": "intermediaire",
   "schema": {"type": "choix", "lignes": [["signe coeur", "Tu manques de vie", "Extra Health", "Extra Health"], ["signe goutte", "Tu perds un peu de vie, souvent", "Extra Regen", "Extra Regen"], ["signe croix", "Tu dois te soigner sans rentrer", "Healing Rite", "Healing Rite"]]},
   "quand": [{"minute": [4, 12], "revenu": true}]
  },
@@ -248,6 +272,7 @@
   "pour": ["souls9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 450, "quoi": "se soigner aux caisses"}],
   "groupe": "Farmer",
+  "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["Healing Rite", "Lance ton soin", ""], [{"lane": "verte", "petit": true, "zoom": 1.5, "autour": [46, 60], "pions": [["toi", 46, 68, null, 1.2]], "fleches": [["toi", 41, 65, 34, 62, 29, 61.5]], "calques": ["structures", "caisses"]}, "Fais le tour des caisses", "Loin des ennemis"], [{"lane": "verte", "petit": true, "zoom": 1.5, "autour": [46, 60], "pions": [["toi", 51, 68, null, 1.2], ["sbires", 54, 56]], "fleches": [["toi", 31, 63, 37, 65, 44, 67]]}, "Reviens en lane", "Soigné, avec des souls"]]}
  },
  {
@@ -258,6 +283,7 @@
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 323, "quoi": "les petits camps"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 445, "quoi": "les caisses"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 580, "quoi": "le bonus du pont"}],
   "details": "Ces horaires peuvent changer avec un patch. La vidéo date d'octobre 2026.",
   "groupe": "Premières minutes",
+  "niveau": "general",
   "schema": {"type": "frise", "fin": 6, "bandes": [[0, 2, "Sbires et orbes"], [2, 5, "Camps et caisses"], [5, 6, "Pont"]], "moments": [[2, "petit camp", "Petits camps"], [3, "caisse", "Caisses"], [5, "bonus", "Bonus du pont"]]}
  },
  {
@@ -267,6 +293,7 @@
   "pour": ["morts9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 370, "quoi": "le camp comme appât"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 375, "quoi": "sans trop insister"}],
   "groupe": "Trades",
+  "niveau": "avance",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "De près contre lui : la moitié de ta vie pour 100 souls.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [36, 75], "pions": [["image", 19, 88, "monstre", 0.9], ["toi", 38, 87], ["ennemi", 28, 87, "Abrams"]], "textes": [[52, 88, "−50 % de vie", "mal"]]}, {"ton": "bien", "legende": "Il est occupé avec le camp : tu lui tires dessus de loin.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [36, 75], "pions": [["image", 14, 88, "monstre", 0.9], ["toi", 52, 80], ["ennemi", 24, 88, "Abrams"]], "fleches": [["tir toi", 47, 82, 30, 87]]}]},
   "quand": [{"minute": [2, 10], "lieu": ["jungle"]}]
  },
@@ -278,6 +305,7 @@
   "pour": ["morts9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 720, "quoi": "tourner sur le toit"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 733, "quoi": "monter dès l'escalier"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 708, "quoi": "le sbire soigneur"}],
   "groupe": "Défendre ton Guardian",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes au sol, sous ton Guardian : ils t’encerclent.", "photo": "sous le guardian"}, {"ton": "bien", "legende": "Grimpe et tourne sur le toit : s’ils te suivent, le Guardian leur tire dessus.", "photo": "toit"}]},
   "quand": [{"minute": [2, 10], "lieu": ["lane"], "chez_eux": false, "ennemis": [2, null]}]
  },
@@ -289,6 +317,7 @@
   "pour": ["morts9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 900, "quoi": "sauver sa vie"}],
   "groupe": "Défendre ton Guardian",
+  "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes : ils prennent le Guardian et le kill.", "vue": [0.79, 0.64, 0.4], "pions": [["toi", 0.835, 0.615], ["ennemi", 0.87, 0.555, "Haze"], ["ennemi", 0.8, 0.545, "Seven"], ["sbires_e", 0.835, 0.535]]}, {"ton": "bien", "legende": "Tu recules vers ton Walker : ils n’ont que le Guardian.", "vue": [0.79, 0.67, 0.4], "pions": [["toi", 0.8, 0.68], ["ennemi", 0.87, 0.565, "Haze"], ["ennemi", 0.79, 0.565, "Seven"]], "fleches": [["toi", 0.795, 0.705, 0.775, 0.735]]}]}
  },
  {
@@ -299,6 +328,7 @@
   "pour": ["souls9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 750, "quoi": "4:50, la wave"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 600, "quoi": "passer au shop"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 646, "quoi": "ce que vaut le bonus"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 676, "quoi": "si l'ennemi l'a pris"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 635, "quoi": "les faire tomber de la zipline"}],
   "groupe": "Premières minutes",
+  "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["boutique", "Dépense tes souls", "Au shop du mid"], ["sbire", "4:50, tue la wave", "Toute la wave"], ["bonus", "5:00, prends le bonus", "Sois là avant eux"], ["zipline", "Quelqu’un arrive ?", "Tire dessus sur la zipline, ça le fait tomber"]]}
  },
  {
@@ -309,6 +339,7 @@
   "pour": ["morts9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 606, "quoi": "les souls fragiles"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 616, "quoi": "pas de combat risqué"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 600, "quoi": "passer au shop"}],
   "groupe": "Farmer",
+  "niveau": "general",
   "schema": {"type": "suite", "etapes": [["caisse", "Tu as des souls en poche", "Caisses, camps"], ["boutique", "Passe acheter", "Avant tout combat"], ["retour en lane", "Reviens te battre", "Plus fort, rien à perdre"]]},
   "quand": [{"minute": [2.5, 10], "souls": [400, null]}]
  },
@@ -320,6 +351,7 @@
   "pour": ["souls9", "sbires9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1239, "quoi": "le cycle de 30 secondes"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1227, "quoi": "rester tout près"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1340, "quoi": "ton allié seul"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 90, "quoi": "quoi faire de ce temps libre"}],
   "groupe": "Farmer",
+  "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [[{"lane": "verte", "petit": true, "zoom": 1.5, "autour": [55, 58], "pions": [["toi", 50, 72, null, 1.2], ["sbires_e", 56, 52]], "fleches": [["tir toi", 52, 65, 55, 57]]}, "Tue la wave", ""], [{"lane": "verte", "petit": true, "zoom": 1.5, "autour": [46, 60], "pions": [["toi", 44, 70, null, 1.2]], "fleches": [["toi", 39, 66, 33, 62.5, 29, 61.5]], "calques": ["structures", "caisses"]}, "15 à 20 secondes", "Les caisses toutes proches"], [{"lane": "verte", "petit": true, "zoom": 1.5, "autour": [55, 58], "pions": [["toi", 50, 72, null, 1.2], ["sbires", 53, 60], ["sbires_e", 59, 46]]}, "Sois revenu", "La wave suivante arrive"]]}
  },
  {
@@ -330,6 +362,7 @@
   "pour": ["souls9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1295, "quoi": "les caisses des égouts"}],
   "groupe": "Farmer",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"legende": "1. L’escalier est juste derrière ton Guardian, au mid.", "vue": [0.49, 0.62, 0.34], "zones": [["bien", 0.487, 0.625, 0.03]], "pions": [["toi", 0.55, 0.6]], "fleches": [["toi", 0.535, 0.605, 0.512, 0.618]], "textes": [[0.487, 0.685, "Escalier", "bien"]]}, {"legende": "2. En bas, casse toutes les caisses, puis remonte.", "photo": "égouts"}]}
  },
  {
@@ -340,6 +373,7 @@
   "pour": ["morts9", "sbires9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1030, "quoi": "Paradox sur le pont"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1063, "quoi": "Violet dessous"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1175, "quoi": "ne pas descendre fragile"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1005, "quoi": "la lane la plus dure"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1200, "quoi": "tirer de plus loin"}],
   "groupe": "Premières minutes",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "Paradox tire d’en haut. Violet attend en bas celui qui descend.", "photo": "pont", "textes": [[37, 18.5, "Paradox : sur le pont", "toi"], [67, 59, "Violet : dessous", "allie"]]}]}
  },
  {
@@ -350,6 +384,7 @@
   "pour": ["morts9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1360, "quoi": "la pièce à éviter"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1378, "quoi": "80 dégâts par coup"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1408, "quoi": "les deux machines"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1416, "quoi": "un allié surveille"}],
   "groupe": "Farmer",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu y vas seul et trop tôt : tu ressors presque mort.", "photo": "machine"}, {"ton": "bien", "legende": "Dès 8 minutes, les deux machines ensemble : ton allié surveille.", "photo": "deux machines", "zones": [["bien", 14, 37, 11], ["bien", 84, 34, 12]]}]},
   "quand": [{"minute": [2, 10], "lieu": ["jungle"], "vie": [0, 50]}]
  },
@@ -360,6 +395,7 @@
   "details": "Ta wave arrive alors chez lui : il doit choisir entre prendre ses souls et te répondre. Frappe-le à ce moment, depuis un escalier ou un rebord.",
   "pour": ["sbires9", "morts9"],
   "groupe": "Trades",
+  "niveau": "general",
   "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 50, "quoi": "jamais avec leurs sbires en vie"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 30, "quoi": "tuer la wave au plus vite"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 75, "quoi": "le frapper sous sa tour"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Sa wave est en vie : tu prends les tirs de tout le monde.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 51, 66], ["sbires_e", 50, 43], ["sbires_e", 62, 47], ["ennemi", 66, 31, "Haze"]], "fleches": [["tir ennemi", 50.3, 49, 50.8, 58], ["tir ennemi", 59.5, 52, 54.5, 60]]}, {"ton": "bien", "legende": "1. Sa wave. 2. Lui, quand il n’a plus de sbires.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 49, 72], ["sbires_e", 52, 48], ["ennemi", 66, 31, "Haze"]], "fleches": [["tir toi", 49.8, 64, 51.5, 54], ["tir toi", 53, 67, 64, 39]], "numeros": [[44, 58, "1"], [65, 54, "2"]]}]}
  },
@@ -370,6 +406,7 @@
   "details": "Si vous tirez en même temps, le jeu donne l'orbe à celui dont c'est le sbire : prends d'abord les tiennes, vole les siennes ensuite.",
   "pour": ["souls9", "sbires9"],
   "groupe": "Farmer",
+  "niveau": "intermediaire",
   "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 180, "quoi": "se mettre devant et frapper"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 120, "quoi": "la moitié des souls est dans l'orbe"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 135, "quoi": "les tiennes d'abord"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu es loin : il voit ton orbe et la détruit.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["image", 57, 51, "orbe", 0.8], ["toi", 49, 70], ["ennemi", 65, 31, "Haze"]], "fleches": [["tir ennemi", 63.5, 38, 58.5, 46]]}, {"ton": "bien", "legende": "Ton corps bloque ses tirs, et tu la prends.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["image", 54, 61, "orbe", 0.8], ["toi", 58, 49], ["ennemi", 65, 31, "Haze"]], "fleches": [["tir ennemi", 63.5, 38, 60.5, 42]]}]}
  },
@@ -380,6 +417,7 @@
   "details": "Personne n'est blessé ? Tue ce sbire en dernier, et garde-le pour le trade suivant.",
   "pour": ["morts9"],
   "groupe": "Trades",
+  "niveau": "general",
   "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 295, "quoi": "un seul prend tout le soin"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 270, "quoi": "le garder pour plus tard"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous êtes tous les deux à côté : le soin est partagé.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 49, 58, null, 1, 30], ["allie", 62, 58, "Dynamo", 1, 100], ["image", 55.5, 45, "soin", 1]], "zones": [["bien", 55.5, 49, 16]]}, {"ton": "bien", "legende": "Il s’écarte : tout le soin est pour toi.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 51, 56, null, 1, 30], ["allie", 43, 76, "Dynamo", 1, 100], ["image", 57, 44, "soin", 1]], "fleches": [["allie", 55, 64, 49, 71]], "zones": [["bien", 55.5, 48, 12]]}]}
  },
@@ -390,6 +428,7 @@
   "details": "Paradox nettoie bien avec Pulse Grenade, surtout au mid, où les sbires restent groupés. Annonce ton rôle dès la première wave.",
   "pour": ["sbires9", "souls9"],
   "groupe": "Premières minutes",
+  "niveau": "general",
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1335, "quoi": "Paradox à la wave, Warden aux tirs"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1541, "quoi": "le plus fort en combat attaque"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1500, "quoi": "au mid, les sbires sont groupés"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "Paradox bombe la wave, son allié tire sur le héros.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 45, 72, "Paradox"], ["allie", 62, 64, "Warden"], ["sbires_e", 49, 47], ["ennemi", 65, 32, "Haze"]], "fleches": [["tir toi", 45.8, 64, 47.5, 55], ["allie", 62.5, 56, 64.4, 40]], "zones": [["violet", 49, 47, 8]], "textes": [[33, 48, "Ta bombe", "violet"]]}]}
  },
@@ -400,6 +439,7 @@
   "details": "Revenir avec toute ta vie vaut plus que quelques souls : c'est l'avantage le plus important de la lane, selon AVG. Ton héros vide un camp d'un coup, comme Mo & Krill ? Tu peux aussi aller voler le leur.",
   "pour": ["souls9", "morts9"],
   "groupe": "Premières minutes",
+  "niveau": "intermediaire",
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2005, "quoi": "y être avant lui"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2050, "quoi": "puis rentrer se soigner"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2085, "quoi": "la vie avant les souls"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 648, "quoi": "ne pas céder ce camp"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 335, "quoi": "voler le leur si tu es rapide"}],
   "schema": {"type": "suite", "etapes": [[{"lane": "verte", "petit": true, "zoom": 1.5, "autour": [55, 58], "pions": [["toi", 50, 72, null, 1.2], ["sbires_e", 56, 52]], "fleches": [["tir toi", 52, 65, 55, 57]]}, "Nettoie la wave", "Juste avant 2:00"], ["petit camp", "Vide ton camp", "Dès 2:00"], ["signe croix", "Blessé ? Rentre", "Ton allié garde la wave"]]}
  },
@@ -410,6 +450,7 @@
   "details": "Répète : la wave, l'avance, le Guardian. Ne meurs pas pour le finir : s'il doit tomber dans la minute, il tombera.",
   "pour": ["structures", "souls9"],
   "groupe": "Attaquer leur Guardian",
+  "niveau": "intermediaire",
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2175, "quoi": "les dégâts au Guardian restent"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1875, "quoi": "wave, avance, Guardian"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 460, "quoi": "ne pas partir aux caisses"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2370, "quoi": "ne pas mourir pour le finir"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1681, "quoi": "au mid, vise le Guardian"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1721, "quoi": "mieux que de petits dégâts"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 499, "quoi": "la wave, avancer, tirer"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 524, "quoi": "ne pas le laisser se soigner"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 587, "quoi": "pousser avant de tirer"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1090, "quoi": "un avantage se joue tout de suite"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2230, "quoi": "la pression avant les caisses"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ils sont blessés et tu pars aux caisses : ils se soignent.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [58, 33], "pions": [["toi", 52, 48], ["ennemi", 78, 22, "Haze", 1, 20]], "fleches": [["toi", 45, 47, 36, 45, 29, 43.5]], "calques": ["structures", "caisses"], "textes": [[37, 55, "Les caisses"]]}, {"ton": "bien", "legende": "Ta wave prend ses tirs, tu tires sur le Guardian.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [58, 33], "pions": [["toi", 57, 47], ["sbires", 61, 28], ["ennemi", 80, 20, "Haze", 1, 20]], "fleches": [["tir toi", 61, 41, 66, 17]]}]}
  },
@@ -420,6 +461,7 @@
   "details": "Avant de partir, vérifie que ton allié peut tenir seul sans mourir. Dans l'exemple, il finit avec 600 souls d'avance sur ses deux adversaires. Repère simple : si ton Guardian doit tomber dans les 2 minutes même avec toi, pars.",
   "pour": ["souls9", "participation"],
   "groupe": "Défendre ton Guardian",
+  "niveau": "intermediaire",
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 480, "quoi": "surnombre ailleurs, souls ici"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 665, "quoi": "partir au lieu d'attendre"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 515, "quoi": "ton allié peut-il tenir ?"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 965, "quoi": "600 souls d'avance"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 545, "quoi": "deux minutes pour décider"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 885, "quoi": "prendre son camp, puis partir"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 909, "quoi": "partir aider le mid"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 938, "quoi": "le Guardian ne tombe pas aussitôt"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous attendez à deux : ils prennent tout.", "vue": [0.68, 0.53, 0.62], "pions": [["toi", 0.8, 0.61], ["allie", 0.87, 0.62, "Dynamo"], ["ennemi", 0.84, 0.5, "Haze"], ["ennemi", 0.91, 0.49, "Seven"]], "fleches": [["ennemi", 0.838, 0.53, 0.828, 0.555], ["ennemi", 0.9, 0.525, 0.885, 0.56]]}, {"ton": "bien", "legende": "Tu passes au mid : 3 contre 2 là-bas, et ton allié farme seul ici.", "vue": [0.68, 0.53, 0.62], "pions": [["depart", 0.79, 0.6], ["allie", 0.85, 0.63, "Dynamo"], ["ennemi", 0.86, 0.49, "Haze"], ["ennemi", 0.92, 0.5, "Seven"], ["toi", 0.57, 0.55], ["allie", 0.45, 0.55, "Ivy"], ["allie", 0.46, 0.62, "Abrams"], ["ennemi", 0.48, 0.46, "Bebop"], ["ennemi", 0.54, 0.45, "Wraith"]], "fleches": [["toi", 0.755, 0.595, 0.62, 0.56]]}]}
  },
@@ -431,6 +473,7 @@
   "pour": ["souls9", "participation"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1030, "quoi": "attaquer avant qu'il ait le sien"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1150, "quoi": "suivre l'ult d'en face"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 788, "quoi": "jouer autour de l'ult"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 828, "quoi": "quand il se débloque"}],
   "groupe": "Trades",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous avez tous les deux votre ult : tu as trop attendu.", "lane": "jaune", "petit": true, "zoom": 1.35, "autour": [44, 53], "pions": [["toi", 39, 66], ["ennemi", 49, 38, "Haze"]], "zones": [["violet", 39, 66, 7], ["violet", 49, 38, 7]], "textes": [[60, 66, "Ult prêt", "violet"], [30, 38, "Ult prêt", "violet"]]}, {"ton": "bien", "legende": "Le tien est prêt, le sien non : tu avances et tu attaques.", "lane": "jaune", "petit": true, "zoom": 1.35, "autour": [44, 53], "pions": [["toi", 41, 60], ["ennemi", 49, 38, "Haze"]], "zones": [["violet", 41, 60, 7]], "fleches": [["toi", 43, 53, 45.5, 47]], "textes": [[62, 60, "Ult prêt", "violet"], [30, 38, "Pas d'ult"]]}]}
  },
  {
@@ -441,6 +484,7 @@
   "pour": ["souls9"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 300, "quoi": "il a déjà utilisé sa zipline"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 767, "quoi": "il revient avec peu de vie"}],
   "groupe": "Trades",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Il revient à moitié vie et tu restes loin : il se soigne.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [60, 34], "pions": [["toi", 52, 52], ["ennemi", 65, 27, "Haze", 1, 50], ["sbires_e", 60, 39]], "fleches": [["ennemi", 74, 10, 68.5, 18]]}, {"ton": "bien", "legende": "Tu avances avec ta wave et tu le touches dès son arrivée.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [60, 34], "pions": [["toi", 57, 47], ["ennemi", 65, 25, "Haze", 1, 50], ["sbires", 67, 40]], "fleches": [["ennemi", 74, 8, 68.5, 16], ["tir toi", 58.5, 40.5, 63, 31]]}]}
  },
  {
@@ -451,6 +495,7 @@
   "pour": ["morts9"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1470, "quoi": "attendre derrière le camion"}],
   "groupe": "Trades",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "En pleine route, il te touche de loin.", "lane": "bleue", "petit": true, "zoom": 1.7, "autour": [48, 56], "pions": [["toi", 53, 66], ["ennemi", 49, 42, "Haze"]], "fleches": [["tir ennemi", 49.8, 47.5, 52, 59.5]]}, {"ton": "bien", "legende": "Derrière le camion, tu attends. Il est tout près : tu sors et tu frappes.", "lane": "bleue", "petit": true, "zoom": 1.7, "autour": [48, 56], "pions": [["toi", 45.7, 64.5], ["ennemi", 54, 55, "Haze"]], "fleches": [["toi", 48.5, 64.5, 53, 63.5]], "textes": [[36, 57, "Camion", "bien"]]}]}
  },
  {
@@ -461,6 +506,7 @@
   "pour": ["morts9"],
   "sources": [{"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 243, "quoi": "voler la bat d'en face"}],
   "groupe": "Trades",
+  "niveau": "avance",
   "schema": {"type": "scenes", "scenes": [{"legende": "Après ta bat, il reste la leur, juste de l'autre côté du pont.", "vue": [0.5, 0.5, 0.3], "zones": [["allie", 0.5833, 0.5536, 0.022], ["ennemi", 0.4226, 0.4405, 0.022]], "pions": [["toi", 0.5, 0.54], ["image", 0.5833, 0.5536, "soin", 0.9], ["image", 0.4226, 0.4405, "soin", 0.9]], "fleches": [["toi", 0.478, 0.525, 0.447, 0.47]], "textes": [[0.595, 0.605, "Ta bat", "allie"], [0.4226, 0.405, "Leur bat", "ennemi"]]}]}
  },
  {
@@ -471,6 +517,7 @@
   "pour": ["morts9"],
   "sources": [{"titre": "All About Healing Snacks In 3 Minutes", "video": "z_qu1o2SxIc", "seconde": 116, "quoi": "un dash depuis la zipline"}],
   "groupe": "Trades",
+  "niveau": "avance",
   "schema": {"type": "suite", "etapes": [["zipline", "Prends la zipline", "Vers la lane verte"], ["signe vitesse", "Dash sur le côté", "Près des arbres"], ["signe croix", "Attrape la bat", "Sans t'arrêter"]]}
  },
  {
@@ -481,6 +528,7 @@
   "pour": ["souls9"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 345, "quoi": "défendre et farmer"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 863, "quoi": "un nettoie, l'autre farme"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 542, "quoi": "les caisses quand tu ne mènes plus"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 465, "quoi": "gêner leurs caisses"}],
   "groupe": "Farmer",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous restez à deux sous le Guardian : personne ne farme.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [45, 75], "calques": ["structures", "caisses"], "pions": [["toi", 55, 92], ["allie", 35, 92, "Dynamo"], ["sbires_e", 48, 74], ["ennemi", 53, 62, "Haze"]]}, {"ton": "bien", "legende": "Ton allié garde la wave, tu vides les caisses à côté.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [45, 75], "calques": ["structures", "caisses"], "pions": [["toi", 33, 88], ["allie", 54, 90, "Dynamo"], ["sbires_e", 48, 74], ["ennemi", 53, 62, "Haze"]], "fleches": [["tir allie", 52.6, 84, 50, 79.5], ["toi", 28.5, 86, 22, 82]]}]}
  },
  {
@@ -491,6 +539,7 @@
   "pour": ["souls9"],
   "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 664, "quoi": "chacun son chemin"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 652, "quoi": "rester simple et prudent"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1340, "quoi": "ne pas partir trop longtemps"}],
   "groupe": "Farmer",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"legende": "1. La wave, ensemble. 2. Chacun ses caisses, puis on revient.", "lane": "verte", "petit": true, "zoom": 1.1, "autour": [50, 66], "calques": ["structures", "caisses"], "pions": [["toi", 44, 68], ["allie", 57, 71, "Dynamo"], ["sbires_e", 56, 50]], "fleches": [["tir toi", 46, 62, 53, 54], ["toi", 38, 69, 28, 74], ["allie", 59, 78, 64.5, 84.5]], "numeros": [[45, 54, "1"], [30, 66, "2"], [67, 78, "2"]]}]}
  },
  {
@@ -501,6 +550,7 @@
   "pour": ["sbires9", "souls9"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1500, "quoi": "au mid, une grenade suffit"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 924, "quoi": "les bloquer contre un mur"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2110, "quoi": "viser le centre du groupe"}],
   "groupe": "Farmer",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ils sont écartés : tu n'en touches qu'un.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [50, 55], "pions": [["toi", 53, 76], ["sbire_e", 41, 47], ["sbire_e", 49, 41], ["sbire_e", 60, 50], ["sbire_e", 52, 57]], "zones": [["violet", 60, 50, 6]], "fleches": [["tir toi", 54.5, 68.5, 58, 58.5]]}, {"ton": "bien", "legende": "Ils sont serrés : tu les touches tous d'un coup.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [50, 55], "pions": [["toi", 53, 76], ["sbire_e", 47, 47], ["sbire_e", 51, 46], ["sbire_e", 49.5, 51], ["sbire_e", 53, 50.5]], "zones": [["violet", 50, 48.7, 8.5]], "fleches": [["tir toi", 52.6, 68.5, 51.3, 60]]}]}
  },
  {
@@ -511,6 +561,7 @@
   "pour": ["souls9"],
   "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 210, "quoi": "se cacher, puis revenir"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 135, "quoi": "les tiennes d'abord"}],
   "groupe": "Farmer",
+  "niveau": "avance",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Il te voit : il prend son orbe tout de suite.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 51, 68], ["ennemi", 64, 32, "Haze"], ["image", 57, 50, "orbe", 0.8]], "fleches": [["tir ennemi", 62.8, 38, 58.4, 45.5]]}, {"ton": "bien", "legende": "Caché dans le gazebo, tu attends, puis tu tires sur son orbe.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 66, 71], ["ennemi", 65, 34, "Haze"], ["image", 57, 50, "orbe", 0.8]], "fleches": [["tir toi", 63.5, 64, 58.8, 54.5]], "textes": [[82, 71, "Gazebo", "bien"]]}]}
  },
  {
@@ -521,6 +572,7 @@
   "pour": ["souls9", "souls20"],
   "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 318, "quoi": "acheter à 800 souls"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 305, "quoi": "pourquoi le plus tôt possible"}],
   "groupe": "Achats",
+  "niveau": "general",
   "schema": {"type": "suite", "etapes": [["sbire et orbe", "800 souls", "Avec les sbires et les orbes"], [{"lane": "verte", "petit": true, "zoom": 1.5, "autour": [55, 58], "pions": [["toi", 50, 72, null, 1.2], ["sbires", 57, 52]], "fleches": [["allie", 58.5, 46, 61, 38]]}, "Pousse la wave", "Elle part chez eux"], [{"lane": "verte", "petit": true, "zoom": 1.5, "autour": [40, 78], "calques": ["structures", "boutiques"], "pions": [["toi", 47, 74, null, 1.2]], "fleches": [["toi", 42.5, 78, 36, 84.5]]}, "Achète", "Le shop est tout près"]]},
   "quand": [{"minute": [0, 2.5], "souls": [800, null]}]
  },
@@ -532,6 +584,7 @@
   "pour": ["souls9", "structures"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1739, "quoi": "l'objet qui sert ton plan"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1855, "quoi": "Monster Rounds pour le Guardian"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1415, "quoi": "Rebuttal contre Bebop"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 361, "quoi": "pour les compétences"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 371, "quoi": "pour les headshots"}],
   "groupe": "Achats",
+  "niveau": "intermediaire",
   "schema": {"type": "choix", "lignes": [["guardian", "Faire tomber leur Guardian", "Monster Rounds", "Monster Rounds"], ["signe balle", "Faire des headshots", "Headshot Booster", "Headshot Booster"], ["signe eclair", "Attaquer avec tes compétences", "Mystic Burst", "Mystic Burst"], ["Bebop", "Bebop en face", "Rebuttal", "Rebuttal, si tu sais parer"]]}
  },
  {
@@ -542,6 +595,7 @@
   "pour": ["morts9", "sbires9"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2280, "quoi": "il panique et sort à découvert"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 708, "quoi": "à couvert derrière le Guardian"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 844, "quoi": "quatre sbires, c'est trop"}],
   "groupe": "Défendre ton Guardian",
+  "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu cours vers la wave : tu es à découvert.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [48, 75.5], "pions": [["toi", 49, 80], ["sbires_e", 48, 69], ["sbires_e", 55, 72], ["ennemi", 53, 57, "Haze"]], "fleches": [["tir ennemi", 52, 63.5, 50, 73.5]]}, {"ton": "bien", "legende": "Derrière le Guardian, tu tues les sbires sans te montrer.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [48, 75.5], "pions": [["toi", 39, 97], ["sbires_e", 47, 76], ["sbires_e", 54, 72], ["ennemi", 54, 57, "Haze"]], "fleches": [["tir toi", 40, 90, 45, 81.5]]}]}
  },
  {
@@ -552,6 +606,7 @@
   "pour": ["structures", "souls9"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 241, "quoi": "attaquer même sans Guardian"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 210, "quoi": "l'écart de souls d'abord"}],
   "groupe": "Défendre ton Guardian",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ton Guardian est tombé et tu ne tentes plus rien.", "vue": [0.85, 0.55, 0.32], "tombees": [[0.8274, 0.5923]], "pions": [["toi", 0.81, 0.625], ["ennemi", 0.855, 0.5, "Haze"], ["sbires_e", 0.838, 0.555]]}, {"ton": "bien", "legende": "Tu as plus de vie : avance avec ta wave vers leur Guardian.", "vue": [0.85, 0.48, 0.32], "tombees": [[0.8274, 0.5923]], "pions": [["toi", 0.848, 0.515, null, 1, 90], ["sbires", 0.868, 0.45], ["ennemi", 0.91, 0.415, "Haze", 1, 30]], "fleches": [["toi", 0.853, 0.482, 0.858, 0.468]]}]}
  },
  {
@@ -562,6 +617,7 @@
   "pour": ["structures", "souls9"],
   "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 694, "quoi": "punir son absence"}],
   "groupe": "Attaquer leur Guardian",
+  "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Il casse ses caisses et toi, tu attends.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [58, 33], "calques": ["structures", "caisses"], "pions": [["toi", 51, 51], ["ennemi", 82, 17, "Haze"]], "fleches": [["ennemi", 85.5, 21, 88, 26]]}, {"ton": "bien", "legende": "Ta wave est chez lui : tu tires sur son Guardian.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [58, 33], "calques": ["structures", "caisses"], "pions": [["toi", 57, 47], ["sbires", 61, 28], ["ennemi", 82, 17, "Haze"]], "fleches": [["tir toi", 60, 41, 65, 16.5], ["ennemi", 85.5, 21, 88, 26]]}]}
  },
  {
@@ -572,6 +628,7 @@
   "pour": ["morts9", "structures"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2240, "quoi": "les héros faits pour dive"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2210, "quoi": "choisir : le kill ou le Guardian"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 572, "quoi": "un partout te fait perdre ton avance"}],
   "groupe": "Attaquer leur Guardian",
+  "niveau": "avance",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Il lui reste la moitié de sa vie : tu meurs avant lui.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [62, 25], "pions": [["toi", 63, 20, null, 1, 10], ["ennemi", 74, 7, "Haze", 1, 50]], "fleches": [["tir ennemi", 71, 10.5, 66.5, 16]]}, {"ton": "bien", "legende": "Il est presque mort et ta sortie est libre : un aller-retour rapide.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [62, 25], "pions": [["toi", 60, 40], ["ennemi", 74, 10, "Haze", 1, 5]], "fleches": [["toi", 57.5, 34, 60, 20, 66, 17.5], ["toi", 69.5, 18.5, 70, 28, 64.5, 37]], "numeros": [[54, 25, "1"], [75, 27, "2"]]}]}
  },
  {
@@ -582,6 +639,7 @@
   "pour": ["isolee", "inferiorite", "morts9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 694, "quoi": "appeler son allié"}],
   "groupe": "Attaquer leur Guardian",
+  "niveau": "avance",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Seul, tu avances jusqu'à leur Guardian : ils te tombent dessus.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [60, 30], "pions": [["toi", 59, 35], ["sbires", 62, 23.5], ["ennemi", 74, 17, "Haze"], ["ennemi", 53, 17, "Seven"]], "fleches": [["ennemi", 72.5, 23, 65, 32], ["ennemi", 54, 23, 56.5, 28]]}, {"ton": "bien", "legende": "Vous y allez à deux, une fois ton allié revenu.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [60, 30], "pions": [["toi", 55, 47], ["allie", 65, 45, "Dynamo"], ["sbires", 63, 26], ["ennemi", 74, 14, "Haze"], ["ennemi", 53, 14, "Seven"]], "fleches": [["toi", 56.5, 40.5, 59, 33], ["allie", 65, 38.5, 64.5, 32.5]]}]},
   "quand": [{"minute": [2, 10], "lieu": ["lane"], "chez_eux": true, "allies": [0, 0], "ennemis": [2, null]}]
  }

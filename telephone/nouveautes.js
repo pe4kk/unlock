@@ -55,7 +55,7 @@
     const boutons = PUBLIQUE ? [bouton("principal", () => { aller("lane"); enHaut(0); }, "Conseils de lane"), bouton("second", () => rejouer(1), "Voir un exemple de partie")]
       : [bouton("principal", () => aller("parties"), "Voir mes parties"), bouton("second", () => rejouer(1), "Revoir une partie, mort par mort")];
     const tete = el("header", "bandeau heros accroche", image(d.images.fonds?.[heros], null, "fond"), image(d.images.cartes?.[heros], null, "affiche"),
-      el("div", "", el("h1", "", j.titre), el("p", "", `${n} conseils illustrés, tirés de ${vues.size} vidéos.${PUBLIQUE ? "" : ` ${d.nombre} de tes parties analysées.`}`), el("div", "choix", ...boutons)));
+      el("div", "", el("h1", "", j.titre), el("p", "", `${n} conseils illustrés, tirés de ${vues.size} vidéos.${PUBLIQUE ? "" : ` ${d.nombre} de tes parties analysées.`}`), el("div", "choix", ...boutons), PUBLIQUE ? el("p", "ou", "Cette page est publique : elle ne montre les parties de personne. Les tiennes sont dans Unlock, sur ton PC, ou sur ta page privée.") : null));
     const erreurs = x && carte(portrait(x.p.heros, 84), `${x.r.n} morts sur ${x.p.morts.length} ${x.r.mot}`, `Ta partie de ${jour(x.p)}, expliquée mort par mort`, () => { ouvrirPartie(x.p.id); });
     const cartes = liste => liste.map(([titre, texte]) => versRegle(titre, texte)).filter(Boolean), nouveaux = cartes(j.nouveaux ?? []);
     return [tete,

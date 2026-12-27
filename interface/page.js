@@ -99,6 +99,7 @@ function versConseil(onglet, titre, texte = titre) {
   const b = bouton("lien", () => {
     const freres = [...document.querySelectorAll("[data-vers]")].filter(x => x.dataset.vers === titre);
     if (onglet !== ouvert) retour = {ouvert, y: scrollY, titre, rang: freres.indexOf(b)};
+    if (niveau && trouver({onglet, titre})?.niveau !== niveau) { niveau = ""; if (onglet === ouvert) ouvrir(onglet); }  // le filtre le cacherait
     aller(onglet);
     const c = [...document.querySelectorAll("#conseils [data-titre]")].find(c => c.dataset.titre === titre);
     if (c) {
@@ -430,13 +431,28 @@ function classer(d) {
     : reponses(r) > 1 ? `Répond à ${reponses(r)} de tes morts récentes` : null;
   return {poids, pourquoi};
 }
+// Général : la base, pour tout le monde. Intermédiaire : les minutages et la lecture du jeu. Avancé : ce qui demande d'anticiper ou de prendre un risque calculé.
+const NIVEAUX = {general: "Général", intermediaire: "Intermédiaire", avance: "Avancé"};
+let niveau = "";
+function parNiveau(regles) {
+  const choix = [["", "Tous"], ...Object.entries(NIVEAUX)].map(([cle, titre]) => {
+    const n = cle ? regles.filter(r => r.niveau === cle).length : regles.length;
+    const b = bouton("", () => { niveau = cle; ouvrir(ouvert); $(`niveau-${cle}`).focus({preventScroll: true}); }, titre, el("small", "", String(n)));
+    b.id = `niveau-${cle}`; b.disabled = !n; b.setAttribute("aria-pressed", niveau === cle); b.setAttribute("aria-label", `${titre}, ${pluriel(n, "conseil")}`);
+    return b;
+  });
+  const rang = el("div", "ranger niveaux", ...choix);
+  rang.setAttribute("role", "group"); rang.setAttribute("aria-label", "Niveau des conseils");
+  return rang;
+}
+const etiquettes = (note, r) => [note ? el("small", "etiquette", note) : null, r.niveau ? el("small", `niveau ${r.niveau}`, NIVEAUX[r.niveau]) : null];
 const etroit = () => matchMedia("(max-width:900px)").matches;
 // Sans partie analysée, rien n'est « à toi » : ce sont les conseils les plus importants pour tout le monde.
 const titrePriorites = () => etat.nombre ? "Tes 3 priorités" : "Les 3 essentiels";
 // Un conseil replié. Son contenu n'est dessiné qu'à l'ouverture.
 function pliable(r, heros, note, rang) {
   const ctx = contexte(heros, r.icones);
-  const c = el("details", "conseil", el("summary", "", apercu(r.schema, ctx), el("span", "", el("b", "", rang ? el("i", "no", String(rang)) : null, r.titre), note ? el("small", "etiquette", note) : null)));
+  const c = el("details", "conseil", el("summary", "", apercu(r.schema, ctx), el("span", "", el("b", "", rang ? el("i", "no", String(rang)) : null, r.titre), ...etiquettes(note, r))));
   c.dataset.titre = r.titre; c.dataset.id = r.titre;
   c.remplir = () => { if (c.open && c.children.length === 1) c.append(corps(r, ctx)); };
   c.addEventListener("toggle", c.remplir);
@@ -584,22 +600,24 @@ function conseils(d, o) {
   if (idCarnet(o.nom)) return notesDe(idCarnet(o.nom));
   const heros = o.heros ? o.titre : monHeros(), ctx = r => contexte(heros, r.icones);
   const {poids, pourquoi} = classer(d);
-  const priorites = [...o.regles].sort((a, b) => poids(b) - poids(a)).slice(0, 3);
+  if (niveau && !o.regles.some(r => r.niveau === niveau)) niveau = "";
+  const regles = o.regles.filter(r => !niveau || r.niveau === niveau);
+  const priorites = niveau ? [] : [...regles].sort((a, b) => poids(b) - poids(a)).slice(0, 3), survol = o.nom === "lane" && !niveau;
   const groupe = r => r.groupe ?? "Autres conseils";
-  const groupes = [...new Set(o.regles.filter(r => !priorites.includes(r)).map(groupe))];
+  const groupes = [...new Set(regles.filter(r => !priorites.includes(r)).map(groupe))];
   const cles = (PAR_THEME[o.nom] ?? []).filter(k => d.profil[k]);
   const ancre = (nom, i) => bouton("puce", () => $(`groupe-${i}`).scrollIntoView({block: "start"}), nom);
-  return [bandeau(o), el("nav", "puces", bouton("puce", () => $("priorites").scrollIntoView({block: "start"}), titrePriorites()), ...(o.nom === "lane" ? [bouton("puce", () => $("survols").scrollIntoView({block: "start"}), "Les vraies lanes")] : []), ...groupes.map(ancre)),
-    Object.assign(el("h2", "", titrePriorites()), {id: "priorites"}),
+  return [bandeau(o), parNiveau(o.regles), el("nav", "puces", ...(niveau ? [] : [bouton("puce", () => $("priorites").scrollIntoView({block: "start"}), titrePriorites())]), ...(survol ? [bouton("puce", () => $("survols").scrollIntoView({block: "start"}), "Les vraies lanes")] : []), ...groupes.map(ancre)),
+    niveau ? null : Object.assign(el("h2", "", titrePriorites()), {id: "priorites"}),
     ...priorites.map((r, i) => {
       if (etroit()) { const c = pliable(r, heros, pourquoi(r), i + 1); if (!i) { c.open = true; c.remplir(); } return c; }  // au téléphone, le reste de la page doit rester proche
       const c = el("article", "priorite", el("header", "", el("span", "rang", String(i + 1)), el("div", "", pourquoi(r) ? el("p", "etiquette", pourquoi(r)) : null, el("h3", "", r.titre))), corps(r, ctx(r)));
       c.dataset.titre = r.titre; c.tabIndex = -1;
       return c;
     }),
-    ...(o.nom === "lane" ? [Object.assign(el("h2", "", "Les vraies lanes, survolées"), {id: "survols"}), survols(ctx({}))] : []),
+    ...(survol ? [Object.assign(el("h2", "", "Les vraies lanes, survolées"), {id: "survols"}), survols(ctx({}))] : []),
     ...groupes.flatMap((g, i) => {
-      const liste = o.regles.filter(r => groupe(r) === g && !priorites.includes(r));
+      const liste = regles.filter(r => groupe(r) === g && !priorites.includes(r));
       const titre = el("h2", "", g); titre.id = `groupe-${i}`;
       return [titre, el("div", "grille", ...liste.map(r => pliable(r, heros, pourquoi(r))))];
     }),

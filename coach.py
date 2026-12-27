@@ -450,6 +450,7 @@ Méthode, obligatoire, dans cet ordre :
 Quoi noter :
 - Garde aussi les petits détails : une touche, un timing, un angle, un endroit
   de la carte, un chiffre, un ordre d'achat, un son à écouter, une habitude, une exception.
+- Cherche aussi les idées avancées, même dites en passant : freeze, tempo, ce que l'ennemi va faire, risques calculés.
 - Note ce qui est expliqué, et aussi ce que le joueur fait bien ou mal à l'écran sans le dire.
 - heros : le héros que le conseil aide, ou "general" s'il vaut pour tous ou vient d'un autre héros.
 

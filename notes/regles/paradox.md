@@ -2,6 +2,8 @@
 
 ## 1. Ne tiens pas une side lane tout seul
 
+*Général*
+
 En mid game, reste près du centre ou d'un allié. Laisse les side lanes aux héros qui les tiennent bien et demande-le au micro si besoin.
 
 **Détails :** Tu peux rôder près d'une lane sans te montrer dessus, prêt à punir l'ennemi qui avance trop.
@@ -15,6 +17,8 @@ En mid game, reste près du centre ou d'un allié. Laisse les side lanes aux hé
 ▶ [You Can't Just Farm (Midknight), 11:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=715s)  
 
 ## 2. Va chercher des kills dès que ton Swap est prêt
+
+*Intermédiaire*
 
 Dès que Paradoxical Swap est disponible, bouge : jungle ennemie, lane fragile, ennemi isolé. Appelle un allié avec toi.
 
@@ -30,6 +34,8 @@ Dès que Paradoxical Swap est disponible, bouge : jungle ennemie, lane fragile, 
 
 ## 3. Fais fondre les structures avec deux bombes
 
+*Intermédiaire*
+
 Quand un Walker ou un Shrine est mal défendu, lance deux Pulse Grenades dessus, puis continue de loin avec Kinetic Carbine.
 
 **Détails :** Echo Shard permet de lancer la bombe deux fois. En late game, mourir pour détruire un Shrine est un bon trade, selon Ando.
@@ -42,6 +48,8 @@ Quand un Walker ou un Shrine est mal défendu, lance deux Pulse Grenades dessus,
 ▶ [10 Tips Paradox (Ando), 6:21](https://www.youtube.com/watch?v=OBudvZQlCpc&t=381s)  
 
 ## 4. Swappe de loin, vers ton équipe
+
+*Intermédiaire*
 
 Utilise le Swap à longue portée, pour sortir un ennemi de sa position sûre et le livrer à tes alliés.
 
@@ -57,6 +65,8 @@ Utilise le Swap à longue portée, pour sortir un ennemi de sa position sûre et
 
 ## 5. Le combo principal : bombe, Swap, mur, Carbine
 
+*Général*
+
 Lance Pulse Grenade à tes pieds, fais Paradoxical Swap pour amener l'ennemi dedans, pose Time Wall tout de suite, puis finis avec Kinetic Carbine.
 
 **Détails :** Pose le mur pendant que l'animation du Swap commence : ça ne ralentit rien. Place-le là où l'ennemi doit passer pour revenir.
@@ -70,6 +80,8 @@ Lance Pulse Grenade à tes pieds, fais Paradoxical Swap pour amener l'ennemi ded
 ▶ [You Can't Just Farm (Midknight), 23:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1435s)  
 
 ## 6. Garde ta bombe pour la wave
+
+*Général*
 
 En lane, garde Pulse Grenade prête pour nettoyer la wave d'un coup et garder l'avantage.
 
@@ -85,6 +97,8 @@ En lane, garde Pulse Grenade prête pour nettoyer la wave d'un coup et garder l'
 
 ## 7. Bombe et Carbine ensemble
 
+*Intermédiaire*
+
 Pour punir une cible isolée en lane, touche avec Kinetic Carbine, puis enchaîne aussitôt avec Pulse Grenade.
 
 **Détails :** Petit plus : recharge ton arme pendant que tu actives la Carbine, tu ne perds pas de temps.
@@ -97,6 +111,8 @@ Pour punir une cible isolée en lane, touche avec Kinetic Carbine, puis enchaîn
 ▶ [You Can't Just Farm (Midknight), 1:28](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=88s)  
 
 ## 8. Sers-toi de la Carbine pour courir
+
+*Intermédiaire*
 
 Pour fuir ou te replacer, active Kinetic Carbine et cours avec : elle donne 30 % de vitesse. Ne tire qu'au dernier moment.
 
@@ -111,6 +127,8 @@ Pour fuir ou te replacer, active Kinetic Carbine et cours avec : elle donne 30 %
 
 ## 9. Reste invisible sur la carte
 
+*Avancé*
+
 Quand tu ne te bats pas, passe hors de la vue des ennemis. Tant qu'ils ne savent pas où tu es, ils doivent jouer prudemment partout.
 
 **Erreur fréquente :** Nettoyer longtemps une wave à la vue de tous : l'ennemi sait que les autres lanes sont tranquilles.
@@ -119,6 +137,8 @@ Quand tu ne te bats pas, passe hors de la vue des ennemis. Tant qu'ils ne savent
 ▶ [You Can't Just Farm (Midknight), 23:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1385s)  
 
 ## 10. Recule quand tes compétences sont en cooldown
+
+*Général*
 
 Une fois ton Swap et le reste utilisés, passe derrière ton équipe et tire de loin.
 
@@ -131,6 +151,8 @@ Une fois ton Swap et le reste utilisés, passe derrière ton équipe et tire de 
 
 ## 11. Swappe l'ennemi qui passe un angle
 
+*Avancé*
+
 Lance le Swap juste avant qu'il disparaisse derrière le mur : il est obligé d'aller tout droit, donc facile à toucher.
 
 **Erreur fréquente :** Le lancer quand il peut encore changer de direction.
@@ -139,6 +161,8 @@ Lance le Swap juste avant qu'il disparaisse derrière le mur : il est obligé d'
 ▶ [How to Position (Midknight), 29:00](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1740s)  
 
 ## 12. Attends que l'ennemi mobile ait utilisé ses dashs
+
+*Avancé*
 
 Contre un héros comme Lash, laisse-le dépenser sa mobilité, puis lance ton combo.
 
@@ -150,6 +174,8 @@ Contre un héros comme Lash, laisse-le dépenser sa mobilité, puis lance ton co
 ▶ [10 Tips Paradox (Ando), 5:21](https://www.youtube.com/watch?v=OBudvZQlCpc&t=321s)  
 
 ## 13. Les paliers de ton build
+
+*Général*
 
 Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en late game.
 
@@ -164,6 +190,8 @@ Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en late g
 
 ## 14. Prends de quoi te déplacer et survivre
 
+*Général*
+
 Garde toujours une place pour un objet qui te sort d'affaire.
 
 **Détails :** Metal Skin est encore meilleur avec Superior Duration. Regarde le détail des dégâts reçus avant de choisir ton armure.
@@ -177,6 +205,8 @@ Garde toujours une place pour un objet qui te sort d'affaire.
 ▶ [How to Position (Midknight), 32:30](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1950s)  
 
 ## 15. Au Mid Boss : mur sur le Rejuvenator, bombe dans la fosse
+
+*Avancé*
 
 Pose Time Wall directement sur le Rejuvenator pour bloquer ceux qui veulent le prendre, et lance Pulse Grenade dans la fosse.
 

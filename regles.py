@@ -12,11 +12,13 @@ MESURES = {
     "participation": "participation aux kills", "souls20": "souls à 20 min", "souls9": "souls à 9 min",
     "sbires9": "sbires tués à 9 min", "morts9": "morts avant 9 min"}
 
+NIVEAUX = {"general": "Général", "intermediaire": "Intermédiaire", "avance": "Avancé"}
+
 
 def page(titre, regles):
     lignes = [f"# {titre}", ""]
     for n, r in enumerate(regles, 1):
-        lignes += [f"## {n}. {r['titre']}", "", r["quoi_faire"], ""]
+        lignes += [f"## {n}. {r['titre']}", "", *([f"*{NIVEAUX[r['niveau']]}*", ""] if r.get("niveau") else []), r["quoi_faire"], ""]
         if r.get("details"):
             lignes += [f"**Détails :** {r['details']}", ""]
         lignes += [f"**Erreur fréquente :** {r['erreur']}", ""]

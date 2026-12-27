@@ -2,6 +2,8 @@
 
 ## 1. Ne cherche jamais un combat équitable
 
+*Général*
+
 Engage quand vous êtes plus nombreux, ou par surprise.
 
 **Erreur fréquente :** Accepter un duel parce que tu penses pouvoir le gagner.
@@ -12,6 +14,8 @@ Engage quand vous êtes plus nombreux, ou par surprise.
 ▶ [How to Position (Midknight), 11:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=670s)  
 
 ## 2. Bats-toi depuis les hauteurs
+
+*Intermédiaire*
 
 Cherche un toit, un balcon ou un escalier avant de tirer.
 
@@ -24,6 +28,8 @@ Cherche un toit, un balcon ou un escalier avant de tirer.
 
 ## 3. Sache t'arrêter
 
+*Général*
+
 Tu lui as pris la moitié de sa vie et ça tourne mal ? Recule, tu as déjà gagné le trade.
 
 **Erreur fréquente :** Forcer le kill jusqu'à mourir.
@@ -33,6 +39,8 @@ Tu lui as pris la moitié de sa vie et ça tourne mal ? Recule, tu as déjà gag
 ▶ [You Can't Just Farm (Midknight), 24:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1455s)  
 
 ## 4. Garde ton parry pour un vrai coup de mêlée
+
+*Général*
 
 Attends que l'ennemi soit assez près pour frapper.
 
@@ -46,6 +54,8 @@ Attends que l'ennemi soit assez près pour frapper.
 
 ## 5. N'utilise pas toute ta stamina d'un coup
 
+*Général*
+
 Garde un dash pour fuir. Fais des dashs simples au sol plutôt que des doubles sauts.
 
 **Erreur fréquente :** Enchaîner tous tes dashs, puis ne plus pouvoir bouger quand le danger arrive.
@@ -57,6 +67,8 @@ Garde un dash pour fuir. Fais des dashs simples au sol plutôt que des doubles s
 ▶ [How to Position (Midknight), 0:58](https://www.youtube.com/watch?v=c32x_V3a6qk&t=58s)  
 
 ## 6. Achète l'objet qui répond à ton problème
+
+*Général*
 
 Regarde ce qui te tue le plus, puis achète l'objet qui y répond.
 
@@ -74,6 +86,8 @@ Regarde ce qui te tue le plus, puis achète l'objet qui y répond.
 
 ## 7. Tu entends l'ult d'Ivy : rentre dans un bâtiment
 
+*Intermédiaire*
+
 Mets-toi à couvert dès le son.
 
 **Erreur fréquente :** Rester dehors, là où elle peut lâcher quelqu'un sur toi.
@@ -81,6 +95,8 @@ Mets-toi à couvert dès le son.
 ▶ [How to Position (Midknight), 24:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1455s)  
 
 ## 8. Finis au tir, pas en mêlée
+
+*Intermédiaire*
 
 Il lui reste très peu de vie ? Tire deux balles de plus.
 
@@ -96,6 +112,8 @@ Il lui reste très peu de vie ? Tire deux balles de plus.
 
 ## 9. Un deuxième ennemi arrive ? Pars tout de suite
 
+*Général*
+
 Tu tenais ton duel, mais quelqu'un d'autre te tire dessus. Recule immédiatement, sans chercher à finir.
 
 **Détails :** À un contre un, tu pouvais tenir. À un contre deux, même une vie pleine descend très vite.
@@ -108,6 +126,8 @@ Tu tenais ton duel, mais quelqu'un d'autre te tire dessus. Recule immédiatement
 ▶ [How to Position (Midknight), 28:05](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1685s)  
 
 ## 10. Pour fuir, prends de la hauteur
+
+*Intermédiaire*
 
 Monte : une corde, un rebord, un toit. Beaucoup d'ennemis te suivent mal en hauteur.
 

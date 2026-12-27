@@ -3,6 +3,8 @@
 Chaque conseil de `notes/regles/*.json` a, en plus du texte, ces champs. Aucun ne demande de code.
 
 - `groupe` : l'intertitre sous lequel il est rangé dans l'onglet. Réutilise ceux qui existent.
+- `niveau` : `general` (la base, vraie presque tout le temps), `intermediaire` (minutages, lecture de la lane, choix selon la
+  situation) ou `avance` (anticiper l'adversaire, freeze, dive, voler ses ressources, enchaîner deux idées). Reste sévère sur `avance`.
 - `quand` (facultatif) : les morts auxquelles il répond. La liste des faits est dans `FAITS`, en haut de `moteur.py`.
 - `schema` : le dessin. Il doit montrer ce que dit le texte, et rien de plus.
 
