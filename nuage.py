@@ -181,6 +181,8 @@ def regarder(base, notes, config, jusqua, relire=None):
     else:
         print(f"\nVidéos terminées : {vues} (encore {restantes} à voir)")
     print(f"Nouvelles notes : {sum(nouvelles.values())}")
+    for modele, reponses in gemini.bilan.items():
+        print(f"  {modele} : " + ", ".join(f"{n} {r}" for r, n in reponses.items()))
     for v, n in sorted(nouvelles.items()):
         print(f"  {notes / 'videos' / v}.json : {n}")
     print(f"Arrêt : {raison}")

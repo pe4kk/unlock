@@ -97,6 +97,11 @@ class Gemini:
         self.cle, self.modeles, self.attente, self.delai = cle, list(modeles), attente, delai
         self.modeles_legers = []
         self.utilise = None  # dernier modèle qui a répondu
+        self.bilan = {}  # {modèle: {réponse: nombre}}, pour savoir où part le quota du jour
+
+    def noter(self, modele, reponse):
+        b = self.bilan.setdefault(modele, {})
+        b[reponse] = b.get(reponse, 0) + 1
 
     def disponibles(self):
         noms, page = [], ""
@@ -133,14 +138,18 @@ class Gemini:
                                 self.cle, corps, delai=self.delai)
                     self.utilise = modele
                     try:
-                        return self._lire(json.loads(brut), schema)
+                        r = self._lire(json.loads(brut), schema)
+                        self.noter(modele, "ok")
+                        return r
                     except TropLong as e:
+                        self.noter(modele, "trop long")
                         coupee = e
                         break  # réponse trop longue, souvent une boucle : un autre modèle s'en sort
                 except urllib.error.HTTPError as e:
                     corps_erreur = e.read()
                     texte = message_erreur(corps_erreur)
                     dernier = f"{modele} : {e.code} {texte}"
+                    self.noter(modele, str(e.code))
                     if e.code in (400, 401, 403) and "API key" in texte:
                         raise CleRefusee(f"Clé Gemini refusée : {texte}")
                     if e.code == 429 or e.code >= 500:
@@ -158,6 +167,7 @@ class Gemini:
                     raise (HorsVideo if "data is empty" in texte else VideoIllisible)(dernier)
                 except (OSError, HTTPException) as e:
                     dernier = f"{modele} : connexion impossible ({e})"
+                    self.noter(modele, "sans réponse")
                     if isinstance(e, TimeoutError) or isinstance(getattr(e, "reason", None), TimeoutError):
                         self.modeles.remove(modele)  # bloqué : le suivant répondra plus vite
                         break
