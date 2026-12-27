@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr" data-publique>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unlock</title>
+<meta name="description" content="Un coach gratuit pour Deadlock : conseils illustrés de lane, de macro et de combat, et une explication à chaque mort.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e8b64c'/%3E%3Cpath d='M16 7a5 5 0 0 1 2.6 9.3L20.5 25h-9l1.9-8.7A5 5 0 0 1 16 7z' fill='%2310171a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="interface/page.css">
+<link rel="stylesheet" href="telephone/nouveautes.css">
+<div id="barre">
+  <div>
+    <a id="logo" href="#nouveautes"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><path d="M16 7a5 5 0 0 1 2.6 9.3L20.5 25h-9l1.9-8.7A5 5 0 0 1 16 7z"/></svg>Unlock</a>
+    <nav id="onglets" role="tablist" aria-label="Rubriques"></nav>
+    <span id="message" role="status">Chargement…</span>
+  </div>
+</div>
+<main>
+  <div id="parties" role="tabpanel" aria-labelledby="onglet-parties">
+    <h1 class="cache" id="titre-parties">Mes parties</h1>
+    <section id="direct" aria-live="polite"></section>
+    <section id="accueil"></section>
+    <section id="objectif" class="bandeau heros"></section>
+    <section id="derniere"></section>
+    <section id="profil"></section>
+    <section id="avant"></section>
+  </div>
+  <div id="conseils" role="tabpanel" hidden></div>
+  <footer><span id="ia" role="status"></span><span>Images : Deadlock, Valve. Données : deadlock-api.com</span></footer>
+</main>
+<button id="retour" type="button" hidden><span>← Retour à la partie</span></button>
+<script src="telephone/avant.js"></script>
+<script src="interface/schemas.js"></script>
+<script src="interface/page.js"></script>
+<script src="telephone/nouveautes.js"></script>
+</html>
