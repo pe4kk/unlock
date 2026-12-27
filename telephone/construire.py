@@ -13,8 +13,8 @@ ICI = Path(__file__).resolve().parent
 RACINE = ICI.parent
 sys.path.insert(0, str(RACINE))
 RECHERCHE = ("Unlock, un coach pour le jeu Deadlock, en français. On y voit ses parties analysées, des conseils de lane, de macro et de combat "
-             "illustrés sur la carte du jeu, une partie rejouée mort par mort et le journal des nouveautés. Page sombre aux accents dorés, "
-             "pensée pour le téléphone.")
+             "illustrés sur la carte du jeu, une partie rejouée mort par mort et le journal des nouveautés. Page rouge sombre et or, "
+             "façon machine à écrire, pensée pour le téléphone.")
 
 
 def page():
@@ -23,6 +23,7 @@ def page():
     t = t.replace("width=device-width,initial-scale=1", "width=device-width,initial-scale=1,viewport-fit=cover")
     t = t.replace("<!doctype html>", "<!DOCTYPE html>").replace('href="/"', 'href="#nouveautes"').replace("Connexion…", "Chargement…")
     t = t.replace('<link rel="stylesheet" href="/interface/page.css">', '<link rel="stylesheet" href="page.css">\n<link rel="stylesheet" href="nouveautes.css">')
+    t = t.replace('"/interface/apparence.', '"apparence.')
     t = t.replace('<script src="/interface/schemas.js"></script>\n<script src="/interface/page.js"></script>',
                   "\n".join(f'<script src="{f}"></script>' for f in ("avant.js", "schemas.js", "page.js", "nouveautes.js")))
     assert "/interface/" not in t, "page.html a changé : adapter construire.py"
@@ -39,10 +40,10 @@ def publique():
     (ICI / "vide.json").write_text("{}\n", "utf-8")
     t = page().replace('<html lang="fr">', '<html lang="fr" data-publique>')
     t = re.sub(r'<meta name="claude:search"[^>]*>', '<meta name="description" content="Un coach gratuit pour Deadlock : conseils illustrés de lane, de macro et de combat, et une explication à chaque mort.">', t)
-    for f in ("page.css", "schemas.js", "page.js"): t = t.replace(f'"{f}"', f'"interface/{f}"')
+    for f in ("page.css", "apparence.css", "apparence.js", "schemas.js", "page.js"): t = t.replace(f'"{f}"', f'"interface/{f}"')
     for f in ("nouveautes.css", "avant.js", "nouveautes.js"): t = t.replace(f'"{f}"', f'"telephone/{f}"')
     t = t.replace('<link rel="stylesheet"', '<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">\n<link rel="manifest" href="manifest.webmanifest">\n'
-                  '<meta name="theme-color" content="#10171a">\n<meta name="apple-mobile-web-app-title" content="Unlock">\n<link rel="stylesheet"', 1)
+                  '<meta name="theme-color" content="#260f15">\n<meta name="apple-mobile-web-app-title" content="Unlock">\n<link rel="stylesheet"', 1)
     (RACINE / "index.html").write_text(t, "utf-8")
     (RACINE / ".nojekyll").touch()
 

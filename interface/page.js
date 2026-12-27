@@ -250,7 +250,7 @@ function courbe(p) {
     place = Math.max(x, place + 19);
     s.append(trait("polyline", {points: `${x},${y} ${x},${bas - 16} ${place},${bas - 9}`, fill: "none", stroke: COULEURS.mal, "stroke-width": 1, opacity: .55}),
       trait("circle", {cx: x, cy: y, r: 4.5, fill: COULEURS.mal, stroke: "#10171a", "stroke-width": 1.5}),
-      trait("circle", {cx: place, cy: bas, r: 8.5, fill: "#10171a", stroke: COULEURS.mal, "stroke-width": 2}), texteSvg(i + 1, place, bas + 4, {class: "axe fort"}));
+      trait("circle", {cx: place, cy: bas, r: 8.5, fill: "var(--creux)", stroke: COULEURS.mal, "stroke-width": 2}), texteSvg(i + 1, place, bas + 4, {class: "axe fort"}));
   });
   const [moi, eux] = p.courbe.at(-1).slice(1), ecart = Math.abs(Y(moi) - Y(eux)) < 34 ? 17 - Math.abs(Y(moi) - Y(eux)) / 2 : 0, haut = moi >= eux ? -1 : 1;
   for (const [mot, v, c, k] of [["Toi", moi, COULEURS.toi, haut], ["Coéquipiers", eux, COULEURS.allie, -haut]]) {
@@ -281,7 +281,7 @@ function avance(p) {
     trait("line", {x1: g, x2: W - 12, y1: Y(0), y2: Y(0), class: "repere"}), texteSvg("0", g - 8, Y(0) + 4, {"text-anchor": "end", class: "axe"}));
   for (const v of [min, max]) if (Math.abs(v) >= 1000 && Math.abs(Y(v) - Y(0)) > 14) s.append(texteSvg(k(v), g - 8, Y(v) + 4, {"text-anchor": "end", class: "axe"}));
   for (let t = 600; t <= fin; t += 600) s.append(texteSvg(`${t / 60} min`, X(t), HT - 6, {class: "axe"}));
-  s.append(trait("polyline", {points: pts.map(q => `${X(q[0])},${Y(q[1])}`).join(" "), fill: "none", stroke: "#f0eadc", "stroke-width": 2, "stroke-linejoin": "round"}));
+  s.append(trait("polyline", {points: pts.map(q => `${X(q[0])},${Y(q[1])}`).join(" "), fill: "none", stroke: "var(--texte)", "stroke-width": 2, "stroke-linejoin": "round"}));
   for (const [t, v] of [[a, q.avant], [z, q.apres]]) s.append(trait("circle", {cx: X(t), cy: Y(v), r: 5, fill: v >= 0 ? COULEURS.bien : COULEURS.mal, stroke: "#192225", "stroke-width": 2}));
   return el("section", "tuile", el("h3", "", "L'avance de ton équipe"), el("p", "note", "Souls de ton équipe moins souls de la leur. En couleur, le tournant."), el("div", "graphique", s));
 }

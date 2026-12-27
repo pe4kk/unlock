@@ -651,6 +651,20 @@ class Images3D(unittest.TestCase):
             self.assertEqual(l * len(poses), h * 8)
 
 
+class Apparence(unittest.TestCase):
+    """La police et les couleurs au choix : un fichier ou un style manquant rendrait un choix sans effet."""
+
+    def test_chaque_choix_a_son_style_et_chaque_police_son_fichier(self):
+        dossier = coach.ICI / "interface"; js, css = ((dossier / f"apparence.{x}").read_text("utf-8") for x in ("js", "css"))
+        for quoi, voulus in (("police", ["detective", "theatre", "origine"]), ("couleurs", ["theatre", "detective", "origine"])):
+            ligne = next(l for l in js.splitlines() if l.strip().startswith(f"{quoi}: {{titre"))
+            self.assertEqual(re.findall(r'\["(\w+)", "', ligne), voulus)
+            for v in voulus[:2]:  # « origine » est le style de page.css
+                self.assertIn(f"[data-{quoi}={v}]{{--", css)
+        for f in re.findall(r"url\(([^)]+)\)", css + (dossier / "page.css").read_text("utf-8")):
+            self.assertEqual((dossier / f).read_bytes()[:4], b"wOF2", f)
+
+
 class Modeles(unittest.TestCase):
     def test_le_fichier_autonome_reste_lisible_par_windows(self):
         brut = (coach.ICI / "modeles-3d.bat").read_bytes()

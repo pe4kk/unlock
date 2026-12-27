@@ -86,7 +86,7 @@ Tant que ces règles n'existent pas, c'est le PC qui regarde les vidéos.
 - Le coach ne modifie pas le jeu et ne lit pas sa mémoire. Pendant la partie, il lit seulement le
   journal du jeu et la diffusion spectateur.
 - Unlock est un projet de fan, sans lien avec Valve. Son logo s'inspire de celui de Deadlock.
-- Les images viennent de deadlock-api.com et appartiennent à Valve. La police Barlow est libre (licence OFL).
+- Les images viennent de deadlock-api.com et appartiennent à Valve. Les polices sont libres : Barlow, Limelight, Outfit et IBM Plex Sans (licence OFL), Special Elite (licence Apache 2.0).
 - Les parties viennent de <https://deadlock-api.com>, un service communautaire indépendant de
   Valve : il reçoit l'identifiant de ton compte Steam et de tes parties, qui y sont publiques.
 - Gemini reçoit les statistiques de tes dernières parties. En version gratuite, Google peut
