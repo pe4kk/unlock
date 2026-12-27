@@ -95,7 +95,7 @@
    ],
    "conseil": {
     "onglet": "paradox",
-    "titre": "Ne tiens pas une lane de côté tout seul"
+    "titre": "Ne tiens pas une side lane tout seul"
    },
    "tot": false
   },
@@ -141,7 +141,7 @@
      "mesure": "isolee"
     },
     {
-     "titre": "Ton ultime était prêt",
+     "titre": "Ton ult était prêt",
      "texte": "Tu ne l'as pas utilisé dans ce combat.",
      "mesure": "participation"
     }

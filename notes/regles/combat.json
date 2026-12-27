@@ -20,26 +20,26 @@
  },
  {
   "titre": "Sache t'arrêter",
-  "quoi_faire": "Tu lui as pris la moitié de sa vie et ça tourne mal ? Recule, tu as déjà gagné l'échange.",
+  "quoi_faire": "Tu lui as pris la moitié de sa vie et ça tourne mal ? Recule, tu as déjà gagné le trade.",
   "erreur": "Forcer le kill jusqu'à mourir.",
   "pour": ["morts", "isolee"],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1455, "quoi": "s'arrêter à temps"}],
   "groupe": "Pendant le combat",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu forces le kill : tu meurs juste avant lui.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 56, 56, null, 1, 5], ["ennemi", 62, 40, "Haze", 1, 20]], "fleches": [["tir ennemi", 61, 46, 57.5, 51]]}, {"ton": "bien", "legende": "Il a perdu la moitié de sa vie : tu recules, tu as gagné l’échange.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["depart", 57, 54], ["toi", 49, 72, null, 1, 45], ["ennemi", 63, 35, "Haze", 1, 50]], "fleches": [["toi", 55.5, 59, 51, 66]], "textes": [[37, 60, "Tu recules", "toi"]]}]},
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu forces le kill : tu meurs juste avant lui.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 56, 56, null, 1, 5], ["ennemi", 62, 40, "Haze", 1, 20]], "fleches": [["tir ennemi", 61, 46, 57.5, 51]]}, {"ton": "bien", "legende": "Il a perdu la moitié de sa vie : tu recules, tu as gagné le trade.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["depart", 57, 54], ["toi", 49, 72, null, 1, 45], ["ennemi", 63, 35, "Haze", 1, 50]], "fleches": [["toi", 55.5, 59, 51, 66]], "textes": [[37, 60, "Tu recules", "toi"]]}]},
   "quand": [{"ennemis": [1, 1], "vie": [0, 60], "duree": [30, null]}]
  },
  {
-  "titre": "Garde ta parade pour un vrai coup de mêlée",
+  "titre": "Garde ton parry pour un vrai coup de mêlée",
   "quoi_faire": "Attends que l'ennemi soit assez près pour frapper.",
   "erreur": "Parer trop tôt, ou juste après avoir éloigné l'ennemi.",
   "pour": [],
-  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1570, "quoi": "parade trop tôt"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1907, "quoi": "ennemi trop loin"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 128, "quoi": "surpris dans une petite pièce"}],
+  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1570, "quoi": "parry trop tôt"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1907, "quoi": "ennemi trop loin"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 128, "quoi": "surpris dans une petite pièce"}],
   "groupe": "Pendant le combat",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu pares alors qu’il est loin : ta parade part dans le vide.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 52, 66], ["ennemi", 63, 37, "Abrams"]], "zones": [["neutre", 52, 66, 8]]}, {"ton": "bien", "legende": "Il est au contact et frappe : pare maintenant.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 54, 60], ["ennemi", 60, 45, "Abrams"]], "zones": [["bien", 54, 60, 8]]}]},
-  "details": "Surpris dans une pièce étroite, comme une boutique, la parade est ta meilleure défense."
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu pares alors qu’il est loin : ton parry part dans le vide.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 52, 66], ["ennemi", 63, 37, "Abrams"]], "zones": [["neutre", 52, 66, 8]]}, {"ton": "bien", "legende": "Il est au contact et frappe : pare maintenant.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 54, 60], ["ennemi", 60, 45, "Abrams"]], "zones": [["bien", 54, 60, 8]]}]},
+  "details": "Surpris dans une pièce étroite, comme un shop, le parry est ta meilleure défense."
  },
  {
-  "titre": "N'utilise pas toute ton endurance d'un coup",
+  "titre": "N'utilise pas toute ta stamina d'un coup",
   "quoi_faire": "Garde un dash pour fuir. Fais des dashs simples au sol plutôt que des doubles sauts.",
   "erreur": "Enchaîner tous tes dashs, puis ne plus pouvoir bouger quand le danger arrive.",
   "pour": ["morts"],
@@ -58,7 +58,7 @@
   "schema": {"type": "choix", "lignes": [["signe balle", "Dégâts d’arme", "Metal Skin", "Metal Skin"], ["signe eclair", "Beaucoup de contrôles", "Counterspell", "Counterspell"], ["signe flamme", "Saignement ou brûlure", "Dispel Magic", "Dispel Magic"], ["signe vitesse", "Héros très mobile", "Slowing Hex", "Slowing Hex"]]}
  },
  {
-  "titre": "Tu entends l'ultime d'Ivy : rentre dans un bâtiment",
+  "titre": "Tu entends l'ult d'Ivy : rentre dans un bâtiment",
   "quoi_faire": "Mets-toi à couvert dès le son.",
   "erreur": "Rester dehors, là où elle peut lâcher quelqu'un sur toi.",
   "pour": [],
@@ -68,14 +68,14 @@
   "quand": [{"tueur": ["Ivy"], "minute": [8, null]}]
  },
  {
-  "titre": "Finis au tir, pas au corps à corps",
+  "titre": "Finis au tir, pas en mêlée",
   "quoi_faire": "Il lui reste très peu de vie ? Tire deux balles de plus.",
   "erreur": "Le coup de poing pour finir vite : il pare et c'est toi qui es étourdi.",
   "details": "Même chose contre quelqu'un qui grimpe un rebord : beaucoup s'attendent au coup et parent. À l'inverse, quand c'est toi qui grimpes devant un ennemi, essaie de parer en arrivant en haut.",
   "pour": ["morts"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1132, "quoi": "tirer pour finir"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1100, "quoi": "le réflexe à perdre"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1120, "quoi": "parer après un rebord"}],
   "groupe": "Pendant le combat",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu veux finir au poing : il pare, tu es étourdi.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 55, 58], ["ennemi", 60, 44, "Haze", 1, 10]], "zones": [["ennemi", 60, 44, 8]], "textes": [[75, 45, "Parade", "mal"]]}, {"ton": "bien", "legende": "Reste à distance et tire encore.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 51, 68], ["ennemi", 63, 37, "Haze", 1, 10]], "fleches": [["tir toi", 53, 61, 61, 43]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu veux finir au poing : il pare, tu es étourdi.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 55, 58], ["ennemi", 60, 44, "Haze", 1, 10]], "zones": [["ennemi", 60, 44, 8]], "textes": [[75, 45, "Parry", "mal"]]}, {"ton": "bien", "legende": "Reste à distance et tire encore.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 51, 68], ["ennemi", 63, 37, "Haze", 1, 10]], "fleches": [["tir toi", 53, 61, 61, 43]]}]}
  },
  {
   "titre": "Un deuxième ennemi arrive ? Pars tout de suite",
@@ -92,9 +92,9 @@
   "titre": "Pour fuir, prends de la hauteur",
   "quoi_faire": "Monte : une corde, un rebord, un toit. Beaucoup d'ennemis te suivent mal en hauteur.",
   "erreur": "Courir tout droit dans la rue : tu restes facile à toucher.",
-  "details": "La vidéo le montre contre Infernus. Une tyrolienne passe à côté ? Prends-la : tu iras plus vite que ceux qui te poursuivent.",
+  "details": "La vidéo le montre contre Infernus. Une zipline passe à côté ? Prends-la : tu iras plus vite que ceux qui te poursuivent.",
   "pour": ["morts"],
-  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1830, "quoi": "monter pour semer Infernus"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 720, "quoi": "tourner sur le toit"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1960, "quoi": "fuir par la tyrolienne"}],
+  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1830, "quoi": "monter pour semer Infernus"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 720, "quoi": "tourner sur le toit"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1960, "quoi": "fuir par la zipline"}],
   "groupe": "Pendant le combat",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu cours dans la rue : il te suit et te touche.", "decor": "facade", "pions": [["toi", 72, 56], ["ennemi", 30, 56, "Infernus"]], "fleches": [["toi", 79, 56, 92, 56], ["tir ennemi", 37, 56, 64, 56]], "murs": [[0, 63, 100, 7, ""]]}, {"ton": "bien", "legende": "Tu montes sur le toit : il ne te touche plus.", "decor": "facade", "pions": [["toi", 78, 22], ["ennemi", 28, 56, "Infernus"]], "fleches": [["toi", 53, 56, 53, 22, 69, 22]], "murs": [[0, 63, 100, 7, ""], [60, 30, 40, 33, ""]]}]}
  }

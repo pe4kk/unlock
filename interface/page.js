@@ -31,7 +31,7 @@ const LEXIQUE = {
   Walker: "La deuxième structure d'une lane, une grosse machine qui marche sur place", Guardian: "La première structure d'une lane",
   Shrine: "Les deux structures qui protègent le Patron, dans la base", Patron: "La structure finale : la détruire gagne la partie",
   Rejuvenator: "Le bonus d'équipe laissé par le Mid Boss", Urn: "L'urne : un objet à livrer pour gagner des souls en équipe",
-  "Secret Shop": "Les deux boutiques cachées dans la jungle", "Mid Boss": "Le grand monstre au centre de la carte",
+  "Secret Shop": "Les deux shops cachés dans la jungle", "Mid Boss": "Le grand monstre au centre de la carte",
 };
 function riche(texte) {
   const morceaux = texte.split(new RegExp(`\\b((?:${Object.keys(LEXIQUE).join("|")})s?)\\b`)), vus = new Set();
@@ -392,7 +392,7 @@ function lecteur(s, titre = "Voir le vrai moment", fond = null) {
   return a;
 }
 // Les trois lanes de la carte actuelle, filmées en caméra libre. Seule l'image de York existe : les autres montrent leur plan.
-const SURVOLS = [["Broadway, au milieu", "bleue", 167], ["Greenwich, la verte", "verte", 215], ["York, la jaune", "jaune", 294]];
+const SURVOLS = [["Broadway, la mid lane", "bleue", 167], ["Greenwich, la verte", "verte", 215], ["York, la jaune", "jaune", 294]];
 const survols = ctx => el("div", "survols", ...SURVOLS.map(([nom, lane, seconde]) =>
   lecteur({titre: "New Update Guide (zwordz)", video: "XAO2YvPjKoo", seconde}, nom, apercu({type: "scenes", scenes: [{lane, calques: ["structures"], pions: []}]}, ctx))));
 // Ouvre YouTube à la bonne seconde.
@@ -455,9 +455,9 @@ function trouves(mots) {
   })).filter(x => x.n).sort((a, b) => b.n - a.n);
 }
 function recherche() {
-  const champ = Object.assign(el("input", ""), {id: "champ", type: "search", value: cherche, placeholder: "Un mot : bats, vague, Walker…", autocomplete: "off", enterKeyHint: "search"});
+  const champ = Object.assign(el("input", ""), {id: "champ", type: "search", value: cherche, placeholder: "Un mot : bats, wave, Walker…", autocomplete: "off", enterKeyHint: "search"});
   champ.setAttribute("aria-label", "Chercher un conseil");
-  const combien = el("p", "note"), liste = el("div", "grille"), idees = el("nav", "puces", ...["healing bats", "vague", "caisses", "Guardian", "Walker", "pont"].filter(x => trouves(x).length)
+  const combien = el("p", "note"), liste = el("div", "grille"), idees = el("nav", "puces", ...["healing bats", "wave", "caisses", "Guardian", "Walker", "pont"].filter(x => trouves(x).length)
     .map(x => bouton("puce", () => { champ.value = x; chercher(); }, x)));
   combien.setAttribute("role", "status");
   function chercher() {
@@ -605,7 +605,7 @@ function conseils(d, o) {
     }),
     cles.length ? el("h2", "", "Dans tes parties") : null, cles.length ? el("div", "tuiles", ...cles.map(k => el("section", "tuile", comparaison(k, [d.profil[k].moi, d.profil[k].equipe])))) : null].filter(Boolean);
 }
-const SOUS_TITRES = {lane: "Les 10 premières minutes : souls, échanges et placement.", macro: "Où aller, quand attaquer, quand reculer.", combat: "Choisir ses combats et en sortir vivant."};
+const SOUS_TITRES = {lane: "Les 10 premières minutes : souls, trades et placement.", macro: "Où aller, quand attaquer, quand reculer.", combat: "Choisir ses combats et en sortir vivant."};
 function bandeau(o) {
   const b = el("header", o.heros ? "bandeau heros" : "bandeau"), jouees = etat.parties.filter(p => p.heros === o.titre), gagnees = jouees.filter(p => p.victoire).length;
   const fond = image(o.heros ? etat.images.fonds?.[o.titre] : `${BASE}shop/images/main_menu/${({lane: "menu_learn", macro: "three_lane_map_db_image", combat: "bg_city"})[o.nom] ?? "bg_city"}.webp`, null, "fond");

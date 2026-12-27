@@ -32,7 +32,7 @@ FAITS = {  # tout ce qu'une règle peut demander. Un fait inconnu dans une parti
     "revenu": (OUI_NON, "tu étais déjà mort dans cette partie"),
     "souls": (NOMBRE, "souls non dépensées"),
     "part_souls": (NOMBRE, "souls non dépensées, en % de ta richesse"),
-    "ultime": (OUI_NON, "ton ultime était prêt depuis au moins 15 secondes"),
+    "ultime": (OUI_NON, "ton ult était prêt depuis au moins 15 secondes"),
     "farm": (NOMBRE, "tes souls par minute pendant cette vie"),
     "farm_equipe": (NOMBRE, "celles de tes coéquipiers"),
     "part_farm": (NOMBRE, "ton farm en % de celui de tes coéquipiers"),
@@ -112,7 +112,7 @@ def points(faits):
     if duree > 15 and 0 < f.get("vie", 100) < 40:
         dire("morts", f"Déjà à {round(f['vie'])} % de vie", "C'était 15 s avant ta mort. Recule plus tôt.")
     if f.get("ultime"):
-        dire("participation", "Ton ultime était prêt", "Tu ne l'as pas utilisé dans ce combat.")
+        dire("participation", "Ton ult était prêt", "Tu ne l'as pas utilisé dans ce combat.")
     if duree >= 180:
         if f.get("part_farm", 100) < 70:
             dire("souls20" if seconde > analyse.BILAN_DE_LANE else "souls9",

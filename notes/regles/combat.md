@@ -24,7 +24,7 @@ Cherche un toit, un balcon ou un escalier avant de tirer.
 
 ## 3. Sache t'arrêter
 
-Tu lui as pris la moitié de sa vie et ça tourne mal ? Recule, tu as déjà gagné l'échange.
+Tu lui as pris la moitié de sa vie et ça tourne mal ? Recule, tu as déjà gagné le trade.
 
 **Erreur fréquente :** Forcer le kill jusqu'à mourir.
 
@@ -32,11 +32,11 @@ Tu lui as pris la moitié de sa vie et ça tourne mal ? Recule, tu as déjà gag
 
 ▶ [You Can't Just Farm (Midknight), 24:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1455s)  
 
-## 4. Garde ta parade pour un vrai coup de mêlée
+## 4. Garde ton parry pour un vrai coup de mêlée
 
 Attends que l'ennemi soit assez près pour frapper.
 
-**Détails :** Surpris dans une pièce étroite, comme une boutique, la parade est ta meilleure défense.
+**Détails :** Surpris dans une pièce étroite, comme un shop, le parry est ta meilleure défense.
 
 **Erreur fréquente :** Parer trop tôt, ou juste après avoir éloigné l'ennemi.
 
@@ -44,7 +44,7 @@ Attends que l'ennemi soit assez près pour frapper.
 ▶ [You Can't Just Farm (Midknight), 31:47](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1907s)  
 ▶ [How to Position (Midknight), 2:08](https://www.youtube.com/watch?v=c32x_V3a6qk&t=128s)  
 
-## 5. N'utilise pas toute ton endurance d'un coup
+## 5. N'utilise pas toute ta stamina d'un coup
 
 Garde un dash pour fuir. Fais des dashs simples au sol plutôt que des doubles sauts.
 
@@ -72,7 +72,7 @@ Regarde ce qui te tue le plus, puis achète l'objet qui y répond.
 ▶ [You Can't Just Farm (Midknight), 33:35](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=2015s)  
 ▶ [How to Position (Midknight), 33:35](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2015s)  
 
-## 7. Tu entends l'ultime d'Ivy : rentre dans un bâtiment
+## 7. Tu entends l'ult d'Ivy : rentre dans un bâtiment
 
 Mets-toi à couvert dès le son.
 
@@ -80,7 +80,7 @@ Mets-toi à couvert dès le son.
 
 ▶ [How to Position (Midknight), 24:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1455s)  
 
-## 8. Finis au tir, pas au corps à corps
+## 8. Finis au tir, pas en mêlée
 
 Il lui reste très peu de vie ? Tire deux balles de plus.
 
@@ -111,7 +111,7 @@ Tu tenais ton duel, mais quelqu'un d'autre te tire dessus. Recule immédiatement
 
 Monte : une corde, un rebord, un toit. Beaucoup d'ennemis te suivent mal en hauteur.
 
-**Détails :** La vidéo le montre contre Infernus. Une tyrolienne passe à côté ? Prends-la : tu iras plus vite que ceux qui te poursuivent.
+**Détails :** La vidéo le montre contre Infernus. Une zipline passe à côté ? Prends-la : tu iras plus vite que ceux qui te poursuivent.
 
 **Erreur fréquente :** Courir tout droit dans la rue : tu restes facile à toucher.
 

@@ -9,6 +9,10 @@ Chaque conseil de `notes/regles/*.json` a, en plus du texte, ces champs. Aucun n
 Dans `sources`, ajoute `quoi` à chaque passage : ce qu'on y voit, en deux à cinq mots, sans majuscule ni point
 (`{"titre": …, "video": …, "seconde": 520, "quoi": "un part, l'autre tient"}`). La page l'affiche à côté du minutage.
 
+Écris comme un joueur parle : ne traduis pas les mots que tout le monde dit en anglais. On écrit side lane (pas « lane de
+côté »), mid lane ou « au mid », wave, push, freeze, trade, dive, ult, cooldown, stamina, parry, headshot, zipline, shop,
+healing bat, early, mid et late game. On garde en français ce qui se dit en français : sbires, caisses, souls, camps, toit, soin.
+
 `python3 regles.py` refuse un conseil mal écrit. Un test refuse un conseil sans schéma ni groupe.
 
 ## quand

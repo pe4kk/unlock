@@ -4,7 +4,7 @@
 
 Après un combat gagné, prends un objectif. Et ne lâche pas deux Walkers pour deux kills.
 
-**Détails :** Vers 10 minutes, garde surtout le Guardian du milieu : il donne plus de contrôle sur la carte qu'un simple kill.
+**Détails :** Vers 10 minutes, garde surtout le Guardian du mid : il donne plus de contrôle sur la carte qu'un simple kill.
 
 **Erreur fréquente :** Courir après un dernier ennemi pendant que les structures tombent.
 
@@ -17,7 +17,7 @@ Après un combat gagné, prends un objectif. Et ne lâche pas deux Walkers pour 
 
 Avant d'avancer sur une lane, regarde combien d'ennemis tu vois sur la carte. S'il en manque beaucoup, n'avance pas.
 
-**Erreur fréquente :** Pousser alors que tes vagues sont mauvaises et que personne n'est visible.
+**Erreur fréquente :** Pousser alors que tes waves sont mauvaises et que personne n'est visible.
 
 **Corrige :** morts seul en zone ennemie, morts en infériorité
 
@@ -48,7 +48,7 @@ Pas besoin de soin ? Achète au Secret Shop le plus proche et reste dans l'actio
 ▶ [You Can't Just Farm (Midknight), 8:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=525s)  
 ▶ [You Can't Just Farm (Midknight), 11:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=710s)  
 
-## 5. Mid Boss : après un kill, vagues poussées
+## 5. Mid Boss : après un kill, waves poussées
 
 Lance-le quand vous êtes plus nombreux et que les lanes avancent.
 
@@ -111,7 +111,7 @@ Vide les camps de jungle et casse les caisses pendant tes déplacements.
 
 Leur Guardian est tombé avant 8 minutes ? Entre dans leur jungle et va aider une autre lane.
 
-**Détails :** Tu es plus fort que ton adversaire, donc sûrement aussi que ceux des autres lanes. Garde toujours de l'endurance pour t'enfuir : mourir chez eux annule tout. Leur Guardian résiste, trop bien défendu ? Pousse ta vague et va quand même aider ailleurs.
+**Détails :** Tu es plus fort que ton adversaire, donc sûrement aussi que ceux des autres lanes. Garde toujours de la stamina pour t'enfuir : mourir chez eux annule tout. Leur Guardian résiste, trop bien défendu ? Pousse ta wave et va quand même aider ailleurs.
 
 **Erreur fréquente :** Rester sur la lane gagnée, sans rien en faire.
 
@@ -135,11 +135,11 @@ Un bonus permanent est libre ? Prends-le pour toi.
 
 ## 12. Assiège le Walker petit à petit
 
-Pousse la vague jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur réponse. Puis recule, et recommence à la vague suivante.
+Pousse la wave jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur réponse. Puis recule, et recommence à la wave suivante.
 
-**Détails :** Un petit avantage suffit : ton ultime prêt, ou un défenseur blessé. Ils se cachent presque toujours derrière ses jambes ou sur le rebord à sa gauche : vise là. Au milieu, attends-toi à voir toute l'équipe arriver. Une fois tombé, leurs camps de ce côté deviennent faciles à prendre.
+**Détails :** Un petit avantage suffit : ton ult prêt, ou un défenseur blessé. Ils se cachent presque toujours derrière ses jambes ou sur le rebord à sa gauche : vise là. Au mid, attends-toi à voir toute l'équipe arriver. Une fois tombé, leurs camps de ce côté deviennent faciles à prendre.
 
-**Erreur fréquente :** Vouloir le finir d'un coup, sans ta vague : ils t'attendent dessous, plus résistants.
+**Erreur fréquente :** Vouloir le finir d'un coup, sans ta wave : ils t'attendent dessous, plus résistants.
 
 **Corrige :** dégâts aux structures
 
@@ -155,7 +155,7 @@ Pousse la vague jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur
 
 Il pousse une lane loin de son équipe ? Appelle un allié et arrivez ensemble, par surprise.
 
-**Détails :** Attends près du centre plutôt que sur une lane de côté : tu peux surveiller les deux côtés et arriver vite.
+**Détails :** Attends près du centre plutôt que sur une side lane : tu peux surveiller les deux côtés et arriver vite.
 
 **Erreur fréquente :** Le laisser farmer tranquille, ou aller le défier seul.
 
@@ -164,7 +164,7 @@ Il pousse une lane loin de son équipe ? Appelle un allié et arrivez ensemble, 
 ▶ [How to Position (Midknight), 16:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=970s)  
 ▶ [How to Position (Midknight), 15:25](https://www.youtube.com/watch?v=c32x_V3a6qk&t=925s)  
 
-## 14. Vague poussée jusqu'au Walker : décide tout de suite
+## 14. Wave poussée jusqu'au Walker : décide tout de suite
 
 Tu as deux bons choix : partir aider ton équipe ailleurs, ou rester battre le défenseur s'il est seul. Choisis avant qu'ils réagissent.
 
@@ -221,7 +221,7 @@ Au lieu de rentrer à la base, passe par des bats proches les unes des autres. T
 
 Va vers un ennemi trop avancé ou fragile. S'il est au fond, collé à son Guardian, choisis une autre lane.
 
-**Détails :** Dans l'exemple d'AVG, Paradox tue un ennemi au milieu, puis un autre sur la lane d'après : deux lanes vont mieux d'un coup.
+**Détails :** Dans l'exemple d'AVG, Paradox tue un ennemi au mid, puis un autre sur la lane d'après : deux lanes vont mieux d'un coup.
 
 **Erreur fréquente :** Attaquer quelqu'un bien protégé chez lui : tu perds ton temps, et ta lane en souffre.
 
@@ -232,7 +232,7 @@ Va vers un ennemi trop avancé ou fragile. S'il est au fond, collé à son Guard
 
 ## 19. Il a disparu de ta lane ? Préviens les autres
 
-Il ne revient pas pour sa vague ? Dis-le tout de suite, au micro ou sur la carte. Il est peut-être parti attaquer une autre lane.
+Il ne revient pas pour sa wave ? Dis-le tout de suite, au micro ou sur la carte. Il est peut-être parti attaquer une autre lane.
 
 **Détails :** Ça arrive surtout sur une lane calme, où il ne se passe rien.
 
@@ -240,7 +240,7 @@ Il ne revient pas pour sa vague ? Dis-le tout de suite, au micro ou sur la carte
 
 ▶ [How to Win Your Lane (Metro Deadlock), 12:06](https://www.youtube.com/watch?v=cvj2B44dt10&t=726s)  
 
-## 20. Milieu de partie : qui garde les lanes de côté ?
+## 20. Mid game : qui garde les side lanes ?
 
 Envoie sur les côtés ceux qui nettoient vite et survivent seuls. Violet, Seven, Deadman Danny, Vindicta ou Shiv le font bien.
 

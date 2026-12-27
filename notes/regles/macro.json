@@ -8,12 +8,12 @@
   "groupe": "Attaquer",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu cours après le dernier ennemi.", "vue": [0.72, 0.33, 0.4], "pions": [["toi", 0.72, 0.345], ["ennemi", 0.62, 0.3, "Haze"]], "fleches": [["toi", 0.695, 0.335, 0.645, 0.31], ["ennemi", 0.6, 0.29, 0.56, 0.265]]}, {"ton": "bien", "legende": "Il s’enfuit ? Prends le Walker à côté.", "vue": [0.72, 0.33, 0.4], "pions": [["toi", 0.77, 0.37], ["allie", 0.81, 0.39, "Dynamo"], ["ennemi", 0.62, 0.3, "Haze"]], "fleches": [["tir toi", 0.777, 0.345, 0.793, 0.3], ["ennemi", 0.6, 0.29, 0.56, 0.265]]}]},
   "quand": [{"structures": [0, 0], "minute": [12, null], "duree": [240, null]}],
-  "details": "Vers 10 minutes, garde surtout le Guardian du milieu : il donne plus de contrôle sur la carte qu'un simple kill."
+  "details": "Vers 10 minutes, garde surtout le Guardian du mid : il donne plus de contrôle sur la carte qu'un simple kill."
  },
  {
   "titre": "Pas d'information, pas de push",
   "quoi_faire": "Avant d'avancer sur une lane, regarde combien d'ennemis tu vois sur la carte. S'il en manque beaucoup, n'avance pas.",
-  "erreur": "Pousser alors que tes vagues sont mauvaises et que personne n'est visible.",
+  "erreur": "Pousser alors que tes waves sont mauvaises et que personne n'est visible.",
   "pour": ["isolee", "inferiorite"],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1275, "quoi": "pousser sans savoir"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 875, "quoi": "ne pas avancer à l'aveugle"}],
   "groupe": "Attaquer",
@@ -41,14 +41,14 @@
   "quand": [{"souls": [1600, null], "part_souls": [15, null]}]
  },
  {
-  "titre": "Mid Boss : après un kill, vagues poussées",
+  "titre": "Mid Boss : après un kill, waves poussées",
   "quoi_faire": "Lance-le quand vous êtes plus nombreux et que les lanes avancent.",
   "erreur": "Le commencer seul ou sans avantage.",
   "pour": [],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1003, "quoi": "quand le lancer"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1535, "quoi": "jamais seul"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1013, "quoi": "lâcher le boss s'ils arrivent"}],
   "details": "Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple.",
   "groupe": "Objectifs",
-  "schema": {"type": "suite", "etapes": [["mort Haze", "Un ennemi mort", "Vous êtes plus nombreux"], [{"vue": [0.5, 0.38, 0.86], "calques": ["lanes", "structures"], "tombees": [[0.1726, 0.4077], [0.5, 0.4167], [0.878, 0.4137]], "pions": [["sbires", 0.17, 0.42], ["sbires", 0.5, 0.43], ["sbires", 0.88, 0.42]], "fleches": [["allie", 0.18, 0.375, 0.215, 0.335], ["allie", 0.515, 0.385, 0.54, 0.365], ["allie", 0.86, 0.38, 0.825, 0.335]]}, "Vagues poussées", "Les lanes avancent seules"], ["rejuvenator", "Équipe réunie", "Lancez le Mid Boss ensemble"], ["signe sortie", "Ils arrivent ?", "Lâchez le boss, battez-vous"]]}
+  "schema": {"type": "suite", "etapes": [["mort Haze", "Un ennemi mort", "Vous êtes plus nombreux"], [{"vue": [0.5, 0.38, 0.86], "calques": ["lanes", "structures"], "tombees": [[0.1726, 0.4077], [0.5, 0.4167], [0.878, 0.4137]], "pions": [["sbires", 0.17, 0.42], ["sbires", 0.5, 0.43], ["sbires", 0.88, 0.42]], "fleches": [["allie", 0.18, 0.375, 0.215, 0.335], ["allie", 0.515, 0.385, 0.54, 0.365], ["allie", 0.86, 0.38, 0.825, 0.335]]}, "Waves poussées", "Les lanes avancent seules"], ["rejuvenator", "Équipe réunie", "Lancez le Mid Boss ensemble"], ["signe sortie", "Ils arrivent ?", "Lâchez le boss, battez-vous"]]}
  },
  {
   "titre": "Ils ont le Rejuvenator : joue prudent",
@@ -94,9 +94,9 @@
   "titre": "Lane gagnée : va jouer chez eux",
   "quoi_faire": "Leur Guardian est tombé avant 8 minutes ? Entre dans leur jungle et va aider une autre lane.",
   "erreur": "Rester sur la lane gagnée, sans rien en faire.",
-  "details": "Tu es plus fort que ton adversaire, donc sûrement aussi que ceux des autres lanes. Garde toujours de l'endurance pour t'enfuir : mourir chez eux annule tout. Leur Guardian résiste, trop bien défendu ? Pousse ta vague et va quand même aider ailleurs.",
+  "details": "Tu es plus fort que ton adversaire, donc sûrement aussi que ceux des autres lanes. Garde toujours de la stamina pour t'enfuir : mourir chez eux annule tout. Leur Guardian résiste, trop bien défendu ? Pousse ta wave et va quand même aider ailleurs.",
   "pour": ["structures", "participation"],
-  "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 951, "quoi": "entrer dans leur jungle"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 985, "quoi": "garder de l'endurance"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 480, "quoi": "leur jungle s'ouvre"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 618, "quoi": "aider si le Guardian résiste"}],
+  "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 951, "quoi": "entrer dans leur jungle"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 985, "quoi": "garder de la stamina"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 480, "quoi": "leur jungle s'ouvre"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 618, "quoi": "aider si le Guardian résiste"}],
   "groupe": "Attaquer",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes seul sur ta lane : ton avance ne sert à rien.", "vue": [0.68, 0.45, 0.6], "pions": [["toi", 0.86, 0.5]], "calques": ["lanes", "structures", "camps"], "tombees": [[0.88, 0.41]]}, {"ton": "bien", "legende": "1. Leurs camps. 2. Tu arrives dans le dos de l’autre lane.", "vue": [0.68, 0.45, 0.6], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.86, 0.44], ["ennemi", 0.5, 0.47, "Haze"], ["allie", 0.56, 0.57, "Dynamo"]], "fleches": [["toi", 0.84, 0.41, 0.74, 0.36], ["toi", 0.71, 0.36, 0.545, 0.45]], "numeros": [[0.8, 0.345, "1"], [0.61, 0.36, "2"]], "tombees": [[0.88, 0.41]]}]}
  },
@@ -112,26 +112,26 @@
  },
  {
   "titre": "Assiège le Walker petit à petit",
-  "quoi_faire": "Pousse la vague jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur réponse. Puis recule, et recommence à la vague suivante.",
-  "erreur": "Vouloir le finir d'un coup, sans ta vague : ils t'attendent dessous, plus résistants.",
-  "details": "Un petit avantage suffit : ton ultime prêt, ou un défenseur blessé. Ils se cachent presque toujours derrière ses jambes ou sur le rebord à sa gauche : vise là. Au milieu, attends-toi à voir toute l'équipe arriver. Une fois tombé, leurs camps de ce côté deviennent faciles à prendre.",
+  "quoi_faire": "Pousse la wave jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur réponse. Puis recule, et recommence à la wave suivante.",
+  "erreur": "Vouloir le finir d'un coup, sans ta wave : ils t'attendent dessous, plus résistants.",
+  "details": "Un petit avantage suffit : ton ult prêt, ou un défenseur blessé. Ils se cachent presque toujours derrière ses jambes ou sur le rebord à sa gauche : vise là. Au mid, attends-toi à voir toute l'équipe arriver. Une fois tombé, leurs camps de ce côté deviennent faciles à prendre.",
   "pour": ["structures"],
   "groupe": "Attaquer",
-  "sources": [{"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 100, "quoi": "le siège lent expliqué"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 550, "quoi": "5 à 10 secondes d'avance"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 530, "quoi": "où ils se cachent"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 330, "quoi": "quel avantage il te faut"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 350, "quoi": "ce que rapporte un Walker"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 495, "quoi": "le défenseur doit rester dessous"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 405, "quoi": "au milieu, toute l'équipe arrive"}],
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Sans vague, tu plonges dessous : tout le monde te tire dessus.", "vue": [0.79, 0.31, 0.3], "tombees": [[0.878, 0.4137]], "pions": [["toi", 0.815, 0.315], ["ennemi", 0.76, 0.26, "Haze"], ["ennemi", 0.85, 0.262, "Seven"]], "fleches": [["tir ennemi", 0.773, 0.274, 0.797, 0.3], ["tir ennemi", 0.843, 0.277, 0.83, 0.296]]}, {"ton": "bien", "legende": "Ta vague est dessous : tu frappes de loin, puis tu recules.", "vue": [0.79, 0.31, 0.3], "tombees": [[0.878, 0.4137]], "pions": [["sbires", 0.803, 0.32], ["toi", 0.85, 0.365], ["ennemi", 0.755, 0.262, "Haze"]], "fleches": [["tir toi", 0.846, 0.343, 0.814, 0.284], ["toi", 0.866, 0.377, 0.885, 0.395]]}]}
+  "sources": [{"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 100, "quoi": "le siège lent expliqué"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 550, "quoi": "5 à 10 secondes d'avance"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 530, "quoi": "où ils se cachent"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 330, "quoi": "quel avantage il te faut"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 350, "quoi": "ce que rapporte un Walker"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 495, "quoi": "le défenseur doit rester dessous"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 405, "quoi": "au mid, toute l'équipe arrive"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Sans wave, tu dives dessous : tout le monde te tire dessus.", "vue": [0.79, 0.31, 0.3], "tombees": [[0.878, 0.4137]], "pions": [["toi", 0.815, 0.315], ["ennemi", 0.76, 0.26, "Haze"], ["ennemi", 0.85, 0.262, "Seven"]], "fleches": [["tir ennemi", 0.773, 0.274, 0.797, 0.3], ["tir ennemi", 0.843, 0.277, 0.83, 0.296]]}, {"ton": "bien", "legende": "Ta wave est dessous : tu frappes de loin, puis tu recules.", "vue": [0.79, 0.31, 0.3], "tombees": [[0.878, 0.4137]], "pions": [["sbires", 0.803, 0.32], ["toi", 0.85, 0.365], ["ennemi", 0.755, 0.262, "Haze"]], "fleches": [["tir toi", 0.846, 0.343, 0.814, 0.284], ["toi", 0.866, 0.377, 0.885, 0.395]]}]}
  },
  {
   "titre": "Un ennemi seul sur un côté : allez-y à plusieurs",
   "quoi_faire": "Il pousse une lane loin de son équipe ? Appelle un allié et arrivez ensemble, par surprise.",
   "erreur": "Le laisser farmer tranquille, ou aller le défier seul.",
-  "details": "Attends près du centre plutôt que sur une lane de côté : tu peux surveiller les deux côtés et arriver vite.",
+  "details": "Attends près du centre plutôt que sur une side lane : tu peux surveiller les deux côtés et arriver vite.",
   "pour": ["participation"],
-  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 970, "quoi": "Bebop seul sur un côté"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 925, "quoi": "surveiller les côtés depuis le milieu"}],
+  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 970, "quoi": "Bebop seul sur un côté"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 925, "quoi": "surveiller les côtés depuis le mid"}],
   "groupe": "Attaquer",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Bebop pousse seul et personne ne vient.", "vue": [0.34, 0.5, 0.62], "pions": [["ennemi", 0.142, 0.51, "Bebop"], ["sbires_e", 0.13, 0.553], ["toi", 0.52, 0.52], ["allie", 0.42, 0.56, "Dynamo"]]}, {"ton": "bien", "legende": "Vous partez du centre et vous arrivez à deux sur lui.", "vue": [0.34, 0.5, 0.62], "pions": [["ennemi", 0.142, 0.51, "Bebop"], ["sbires_e", 0.13, 0.553], ["toi", 0.36, 0.5], ["allie", 0.36, 0.6, "Dynamo"]], "fleches": [["toi", 0.325, 0.5, 0.19, 0.507], ["allie", 0.325, 0.595, 0.185, 0.53]]}]}
  },
  {
-  "titre": "Vague poussée jusqu'au Walker : décide tout de suite",
+  "titre": "Wave poussée jusqu'au Walker : décide tout de suite",
   "quoi_faire": "Tu as deux bons choix : partir aider ton équipe ailleurs, ou rester battre le défenseur s'il est seul. Choisis avant qu'ils réagissent.",
   "erreur": "Rester là sans but : tu perds les quelques secondes que tu viens de gagner.",
   "details": "Ne compte pas trop sur des inconnus pour te suivre. Et contre de très bons joueurs, ton départ se devine : ils te suivent, et vous vous retrouvez à six contre six.",
@@ -174,7 +174,7 @@
   "titre": "Avant d'aller aider, choisis la bonne cible",
   "quoi_faire": "Va vers un ennemi trop avancé ou fragile. S'il est au fond, collé à son Guardian, choisis une autre lane.",
   "erreur": "Attaquer quelqu'un bien protégé chez lui : tu perds ton temps, et ta lane en souffre.",
-  "details": "Dans l'exemple d'AVG, Paradox tue un ennemi au milieu, puis un autre sur la lane d'après : deux lanes vont mieux d'un coup.",
+  "details": "Dans l'exemple d'AVG, Paradox tue un ennemi au mid, puis un autre sur la lane d'après : deux lanes vont mieux d'un coup.",
   "pour": ["participation", "souls9"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 983, "quoi": "deux kills, deux lanes"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 622, "quoi": "trop loin sous son Guardian"}],
   "groupe": "Aller aider",
@@ -182,7 +182,7 @@
  },
  {
   "titre": "Il a disparu de ta lane ? Préviens les autres",
-  "quoi_faire": "Il ne revient pas pour sa vague ? Dis-le tout de suite, au micro ou sur la carte. Il est peut-être parti attaquer une autre lane.",
+  "quoi_faire": "Il ne revient pas pour sa wave ? Dis-le tout de suite, au micro ou sur la carte. Il est peut-être parti attaquer une autre lane.",
   "erreur": "Le voir partir et ne rien dire.",
   "details": "Ça arrive surtout sur une lane calme, où il ne se passe rien.",
   "pour": [],
@@ -191,13 +191,13 @@
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Haze quitte ta lane et tu ne dis rien : ton allié est surpris.", "vue": [0.68, 0.5, 0.56], "pions": [["toi", 0.845, 0.52], ["allie", 0.505, 0.53, "Dynamo"], ["ennemi", 0.64, 0.47, "Haze"]], "fleches": [["ennemi", 0.85, 0.43, 0.675, 0.465], ["ennemi", 0.61, 0.48, 0.545, 0.51]]}, {"ton": "bien", "legende": "Tu préviens : ton allié recule à temps.", "vue": [0.68, 0.5, 0.56], "pions": [["toi", 0.845, 0.52], ["allie", 0.505, 0.54, "Dynamo"], ["ennemi", 0.64, 0.47, "Haze"]], "fleches": [["ennemi", 0.85, 0.43, 0.675, 0.465], ["allie", 0.48, 0.56, 0.468, 0.6, 0.455, 0.645]], "textes": [[0.79, 0.645, "« Haze a disparu »", "toi"]]}]}
  },
  {
-  "titre": "Milieu de partie : qui garde les lanes de côté ?",
+  "titre": "Mid game : qui garde les side lanes ?",
   "quoi_faire": "Envoie sur les côtés ceux qui nettoient vite et survivent seuls. Violet, Seven, Deadman Danny, Vindicta ou Shiv le font bien.",
   "erreur": "Y laisser un héros qui n'est pas fait pour ça, comme Paradox.",
   "details": "Tu joues Paradox ? Demande au micro à l'un d'eux de prendre ta place, et reste près du centre pour attraper un ennemi isolé.",
   "pour": ["structures"],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 735, "quoi": "Seven, Violet ou Danny"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1030, "quoi": "Vindicta ou Shiv"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 715, "quoi": "demander au micro"}],
   "groupe": "Aller aider",
-  "schema": {"type": "scenes", "scenes": [{"legende": "Violet garde la lane de côté, Paradox reste près du centre.", "vue": [0.5, 0.5, 0.95], "pions": [["toi", 0.857, 0.49, "Violet"], ["allie", 0.57, 0.51, "Paradox"]], "zones": [["allie", 0.57, 0.51, 0.1]]}]}
+  "schema": {"type": "scenes", "scenes": [{"legende": "Violet garde la side lane, Paradox reste près du centre.", "vue": [0.5, 0.5, 0.95], "pions": [["toi", 0.857, 0.49, "Violet"], ["allie", 0.57, 0.51, "Paradox"]], "zones": [["allie", 0.57, 0.51, 0.1]]}]}
  }
 ]

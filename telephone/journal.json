@@ -26,7 +26,7 @@
         ["Une page Violet", "deux conseils tirés d'un guide, un enchaînement à essayer et tes chiffres"],
         ["Average", "sa chaîne YouTube est suivie : elle reprend des extraits de ses streams Twitch"],
         ["L'appli téléphone revue", "une barre en bas, un accueil centré sur les conseils et une recherche"],
-        ["La lane et la macro d'abord", "les vidéos sur les vagues, les healing bats et les matchups passent avant celles sur un héros"],
+        ["La lane et la macro d'abord", "les vidéos sur les waves, les healing bats et les matchups passent avant celles sur un héros"],
         ["Les healing bats", "quand les prendre, combien elles rendent et où sont les deux plus proches"],
         ["Un vrai logo", "un œil dont la pupille est une serrure"],
         ["Son propre dépôt GitHub", "avec une page que tout le monde peut ouvrir"],
@@ -63,9 +63,9 @@
     ["Tes progrès", "ton point faible, semaine après semaine"]
   ],
   "nouveaux": [
-    ["La vague d'abord, le combat ensuite", "Quand attaquer le héros d'en face"],
+    ["La wave d'abord, le combat ensuite", "Quand attaquer le héros d'en face"],
     ["Tu gagnes ta lane ? Tire sur le Guardian", "Quoi faire de ton avance"],
     ["Ta lane est perdue ? Va aider une autre", "Et pourquoi ton allié y gagne"],
-    ["Assiège le Walker petit à petit", "Macro, avec la vague"]
+    ["Assiège le Walker petit à petit", "Macro, avec la wave"]
   ]
 }

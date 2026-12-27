@@ -120,7 +120,7 @@ class Morts(unittest.TestCase):
         self.p.metres[2] = (0, 100)
         self.p.avancer(700, 760)
         self.p.mourir(760)
-        self.assertEqual(self.titres(), ["Déjà à 30 % de vie", "Ton ultime était prêt"])
+        self.assertEqual(self.titres(), ["Déjà à 30 % de vie", "Ton ult était prêt"])
 
     def test_renaissance_et_fin_de_partie_ne_comptent_pas(self):
         self.p.avancer(700, 760)
