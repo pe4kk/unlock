@@ -640,6 +640,16 @@ class Images3D(unittest.TestCase):
                 l, h = (v & 0x3FFF for v in struct.unpack("<HH", brut[26:30]))
                 self.assertAlmostEqual(h / l, haut / large, places=2, msg=nom)
 
+    def test_les_figurines_ont_leurs_poses(self):
+        dossier = coach.ICI / "interface"; js = (dossier / "schemas.js").read_text("utf-8")
+        poses = re.findall(r'"(\w+)"', re.search(r"const POSES = \[(.+?)\]", js)[1])
+        self.assertEqual(poses, re.findall(r"^ '(\w+)':dict", (coach.ICI / "lanes3d" / "figurines.py").read_text("utf-8"), re.M))
+        for camp in ("toi", "allie", "ennemi"):
+            brut = (dossier / f"figurines-{camp}.webp").read_bytes()
+            self.assertEqual(brut[12:16], b"VP8X"); self.assertLess(len(brut), 200_000)
+            l, h = (int.from_bytes(brut[i:i + 3], "little") + 1 for i in (24, 27))
+            self.assertEqual(l * len(poses), h * 8)
+
 
 if __name__ == "__main__":
     unittest.main()

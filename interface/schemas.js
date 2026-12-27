@@ -51,6 +51,14 @@ const CARTE = BASE + "maps/minimap_midtown_mid.png";
 // Nos trois lanes refaites en 3D et vues de haut : chacune couvre un quart de la carte en largeur, à la même échelle que le plan du jeu.
 const VUES3D = new URL(".", document.currentScript.src).href, VUE3D = {large: .25, haut: .25 * 2368 / 2688};
 const imageDuJeu = nom => Object.hasOwn(JEU, nom) ? `${BASE}${JEU[nom]}.webp` : null;
+// Nos figurines : une planche par couleur, une pose par ligne, une direction par colonne (0 vers la droite, puis tous les 45°, sens inverse des aiguilles).
+const POSES = ["repos", "course", "tir", "slide", "sort", "mort"], FIGURINE = {taille: 66, pieds: .68, tete: 41, badge: 10.5};
+function figurine(camp, pose, dx, dy, x, y) {
+  const t = FIGURINE.taille, d = (Math.round(Math.atan2(-dy, dx) / (Math.PI / 4)) + 8) % 8;
+  return trait("g", {}, trait("ellipse", {cx: x, cy: y, rx: pose === "mort" ? 21 : 12, ry: pose === "mort" ? 12 : 7.5, fill: "#05080a", opacity: .5}),
+    trait("svg", {x: x - t / 2, y: y - t * FIGURINE.pieds, width: t, height: t, viewBox: `${d} ${Math.max(0, POSES.indexOf(pose))} 1 1`},
+      trait("image", {href: `${VUES3D}figurines-${camp}.webp`, width: 8, height: POSES.length, preserveAspectRatio: "none"})));
+}
 const COULEURS = {toi: "#e8b64c", allie: "#5aa9e6", ennemi: "#ef6f5c", neutre: "#c3cac7", bien: "#6cc79a", mal: "#ef6f5c", violet: "#a77bd8"};
 const LANES = {jaune: "#f1cc30", bleue: "#29b1cc", verte: "#59b247"};
 const ALLIES = ["Abrams", "Dynamo", "Ivy", "Kelvin", "McGinnis"], ENNEMIS = ["Haze", "Seven", "Bebop", "Wraith", "Infernus", "Lash"];
@@ -132,7 +140,7 @@ function scene(s, ctx) {
       trait("path", {d: "M0 0 10 5 0 10Z", fill: c})));
   defs.append(trait("pattern", {id: `${id}-brique`, width: 22, height: 14, patternUnits: "userSpaceOnUse"}, trait("rect", {width: 22, height: 14, fill: "#5e4338"}),
     trait("path", {d: "M0 0H22M0 7H22M6 0V7M17 7V14", stroke: "#432e26", "stroke-width": 1.4, fill: "none"})));
-  svg.append(defs, trait("rect", {width: L, height: H, fill: s.plan ? "#66757a" : "#343f43"}), dessin);
+  svg.append(defs, trait("rect", {y: s.plan ? -90 : 0, width: L, height: s.plan ? H + 90 : H, fill: s.plan ? "#66757a" : "#343f43"}), dessin);
   const mettre = (...x) => dessin.append(...x.filter(Boolean)), poses = [], mots = [];  // les structures dessinées, et les mots à écrire en dernier
   // Un mot qui tomberait sur une structure monte ou descend juste assez.
   const libre = (x, y, large) => [0, -14, 14, -26, 26, -38].map(d => y + d).find(v => v > 12 && v < H - 3 && !poses.some(p => Math.abs(p.x - x) < p.r + large && v > p.y - p.r - 2 && v - 11 < p.y + p.r)) ?? y;
@@ -143,7 +151,7 @@ function scene(s, ctx) {
       const l = VUE3D.large * e, h = VUE3D.haut * e;
       if (Math.abs(X(cx) - L / 2) > (l + L) / 2) continue;
       mettre(vignetteSvg(`${VUES3D}lane-${nom}.webp`, X(cx), Y(cy), l, h, {transform: sens < 0 ? `rotate(180 ${X(cx)} ${Y(cy)})` : null}),
-        trait("rect", {width: L, height: H, fill: "#0b1114", opacity: .14}));
+        trait("rect", {y: -90, width: L, height: H + 90, fill: "#0b1114", opacity: .14}));
     }
     const t = ctx.terrain ?? {}, calques = s.calques ?? ["lanes", "structures"];
     const dedans = ([x, y]) => X(x) > -20 && X(x) < L + 20 && Y(y) > -20 && Y(y) < H + 20;
@@ -195,7 +203,19 @@ function scene(s, ctx) {
         "stroke-dasharray": tir ? "2 7" : null, "marker-end": `url(#${id}-${COULEURS[qui] ? qui : "neutre"})`}));
   }
   let a = 0, n = 0;
-  const pions = (s.pions ?? []).map(([genre, x, y, nom, taille, vie, mort]) => ({genre, nom, vie, mort, x: X(x), y: Y(y), r: (nombre(taille) || 1) * (s.plan ? 18 : vue ? 16 : 21)}));
+  let haut = 0; const badges = [];
+  const figurines = s.plan && s.petit;  // de près, sur nos lanes en 3D
+  // Ce que fait une figurine se lit dans le dessin : sa flèche dit si elle court ou si elle tire ; sinon elle regarde l'adversaire le plus proche.
+  const geste = (camp, x, y, x0, y0) => {
+    const siennes = (s.fleches ?? []).filter(([g, ...p]) => (g.startsWith("tir") ? g.slice(4) || "toi" : g) === camp && Math.hypot(X(p[0]) - x0, Y(p[1]) - y0) < 48);
+    const f = siennes.find(([g]) => g.startsWith("tir")) ?? siennes[0];
+    if (f) return {pose: f[0].startsWith("tir") ? "tir" : camp === "toi" && /slide/i.test(s.legende ?? "") ? "slide" : "course", dx: X(f[3]) - X(f[1]), dy: Y(f[4]) - Y(f[2])};
+    const venu = camp === "toi" && pions.find(p => p.genre === "depart");
+    if (venu) return {pose: "course", dx: x - venu.x, dy: y - venu.y};
+    const face = pions.filter(p => /^(toi|allie|ennemi)$/.test(p.genre) && (p.genre === "ennemi") !== (camp === "ennemi")).sort((p, q) => Math.hypot(p.x - x, p.y - y) - Math.hypot(q.x - x, q.y - y))[0];
+    return {pose: "repos", dx: face ? face.x - x : 0, dy: face ? face.y - y : camp === "ennemi" ? 1 : -1};
+  };
+  const pions = (s.pions ?? []).map(([genre, x, y, nom, taille, vie, mort, pose]) => ({genre, nom, vie, mort, pose, x: X(x), y: Y(y), x0: X(x), y0: Y(y), r: (nombre(taille) || 1) * (s.plan ? 18 : vue ? 16 : 21)}));
   if (vue) {
     const heros = pions.filter(p => p.genre !== "image" && !p.genre.startsWith("sbires"));
     ecarter(heros, 33);
@@ -205,7 +225,13 @@ function scene(s, ctx) {
     }
     if (!s.ton) ecarter(heros, 33);
   }
-  for (const {genre, nom, vie, mort, x: px, y: py, r} of pions) {
+  if (figurines) {  // une figurine debout dépasse du point qu'elle marque : on montre un peu plus de rue au-dessus
+    const bord = Math.min(...[-1, 1].map(k => Y(.5 + k * VUE3D.haut / 2)));  // jamais au-delà de l'image de la lane
+    haut = Math.ceil(Math.min(90, Math.max(0, -bord), Math.max(0, ...pions.filter(p => /^(toi|allie|ennemi)$/.test(p.genre)).map(p => (p.vie != null ? 78 : 66) - p.y))));
+    svg.setAttribute("viewBox", `0 ${-haut} ${L} ${H + haut}`);
+  }
+  if (figurines) pions.sort((p, q) => p.y - q.y);  // celui de devant cache celui de derrière
+  for (let {genre, nom, vie, mort, pose, x0, y0, x: px, y: py, r} of pions) {
     if (genre === "?") { mettre(trait("rect", {x: px - 13, y: py - 13, width: 26, height: 26, rx: 5, fill: "#2a1f1d", stroke: COULEURS.ennemi, "stroke-width": 2, "stroke-dasharray": "4 3"}), texteSvg("?", px, py + 7, {class: "t gros"})); continue; }
     if (genre === "image" && Object.hasOwn(PHOTOS, nom)) {
       const decoupe = `${id}-p${dessin.childNodes.length}`, g = trait("svg", {x: px - r, y: py - r, width: 2 * r, height: 2 * r, viewBox: "0 0 100 100"}, photo(nom, 100, 100, true));
@@ -227,6 +253,13 @@ function scene(s, ctx) {
       mettre(vignetteSvg(ctx.portraits?.[ctx.heros], px, py, 2 * r, 2 * r, {"clip-path": `url(#${decoupe})`, opacity: .4}), trait("circle", {cx: px, cy: py, r, fill: "none", stroke: COULEURS.toi, "stroke-width": 2, "stroke-dasharray": "4 4", opacity: .7})); continue;
     }
     const camp = genre === "toi" ? "toi" : genre === "allie" ? "allie" : "ennemi";
+    const debout = figurines && {x: px, ...geste(camp, px, py, x0, y0), ...(mort ? {pose: "mort"} : pose ? {pose} : {})};
+    if (debout) { mettre(figurine(camp, debout.pose, debout.dx, debout.dy, px, py)); r = FIGURINE.badge;
+      const pied = py, dessus = debout.pose === "mort" ? 27 : debout.pose === "slide" ? 33 : FIGURINE.tete + 9, sommet = r + (vie != null ? 14 : 2) - haut, gene = (x, y) => y < sommet || x < r || x > L - r || [...poses, ...badges].some(p => Math.hypot(p.x - x, p.y - y) < p.r + r - 2);
+      // Le portrait au-dessus de la tête, sinon à côté.
+      const cote = Math.max(sommet, pied - dessus + 15);
+      [px, py] = [[px, pied - dessus], [px + 21, cote], [px - 21, cote]].find(q => !gene(...q)) ?? [px + 21, cote];
+      badges.push({x: px, y: py, r}); if (camp === "toi") mots.push(texteSvg("TOI", debout.x, Math.min(H - 4, pied + 17), {class: "t toi"})); }
     const heros = camp === "toi" ? nom ?? ctx.heros : nom ?? (camp === "allie" ? ALLIES[a++ % 5] : ENNEMIS[n++ % 6]);
     // Les ennemis sont carrés, les alliés ronds : la couleur n'est jamais le seul repère.
     const forme = plus => camp === "ennemi" ? trait("rect", {x: px - r, y: py - r, width: 2 * r, height: 2 * r, rx: 4, ...plus}) : trait("circle", {cx: px, cy: py, r, ...plus});
@@ -235,7 +268,7 @@ function scene(s, ctx) {
     mettre(forme({fill: "#4a6067"}), vignetteSvg(ctx.portraits?.[heros], px, py, 2 * r, 2 * r, {"clip-path": `url(#${decoupe})`}),
       forme({fill: "none", stroke: COULEURS[camp], "stroke-width": camp === "toi" ? 3.5 : 2.5}),
       mort ? trait("path", {d: `M${px - r * .75} ${py - r * .75}l${1.5 * r} ${1.5 * r}m0 ${-1.5 * r}l${-1.5 * r} ${1.5 * r}`, stroke: "#fff", "stroke-width": 3, "stroke-linecap": "round", "stroke-opacity": .9}) : null);
-    if (camp === "toi") {  // dessous, sinon dessus, sinon à côté : jamais sur un autre dessin
+    if (camp === "toi" && !debout) {  // dessous, sinon dessus, sinon à côté : jamais sur un autre dessin
       const gene = [...poses, ...(vue ? pions.filter(p => p.x !== px || p.y !== py) : [])], bas = Math.min(H - 4, py + r + 13);
       const [mx, my] = [[px, bas], [px, py - r - 6], [px + r + 15, py + 4], [px - r - 15, py + 4]].find(([x, y]) => y > 12 && !gene.some(p => Math.abs(p.x - x) < p.r + 11 && y > p.y - p.r - 1 && y - 10 < p.y + p.r)) ?? [px, bas];
       mots.push(texteSvg("TOI", mx, my, {class: "t toi"}));
@@ -243,8 +276,10 @@ function scene(s, ctx) {
     if (vie != null) mettre(trait("rect", {x: px - 20, y: py - r - 13, width: 40, height: 8, rx: 2, fill: "#10171a", stroke: "#f0eadc", "stroke-width": 1}),
       trait("rect", {x: px - 19, y: py - r - 12, width: 38 * nombre(vie) / 100, height: 6, rx: 1, fill: camp === "ennemi" || vie < 35 ? COULEURS.ennemi : COULEURS.bien}));
   }
-  for (const [x, y, nom] of s.numeros ?? []) mettre(
-    trait("circle", {cx: X(x), cy: Y(y), r: 10, fill: COULEURS.toi}), texteSvg(nom, X(x), Y(y) + 5, {class: "t nuit"}));
+  for (const [x, y, nom] of s.numeros ?? []) {
+    const b = badges.find(p => Math.hypot(p.x - X(x), p.y - Y(y)) < p.r + 12), nx = b ? b.x + (X(x) > b.x ? 1 : -1) * (b.r + 13) : X(x);
+    mettre(trait("circle", {cx: nx, cy: Y(y), r: 10, fill: COULEURS.toi}), texteSvg(nom, nx, Y(y) + 5, {class: "t nuit"}));
+  }
   for (const [x, y, nom, ton] of s.textes ?? []) mettre(texteSvg(nom, X(x), libre(X(x), Y(y), nom.length * 3.3), {fill: COULEURS[ton] ?? null}));
   mettre(...mots);
   return svg;

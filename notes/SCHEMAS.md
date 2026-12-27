@@ -69,6 +69,8 @@ compris le rayon d'une zone et les `barres`. `zoom` et `autour: [x, y]` serrent 
 | Ton Guardian, le leur | 45, 94 · 66, 9 | 50, 90 · 50, 10 | 32, 91 · 55, 6 |
 | Pour se cacher | l'édifice ouvert 66, 71 | derrière le bâtiment 74, 82 | dans le bâtiment 54, 75 |
 
+Avec `petit: true`, chaque héros est une figurine neutre en 3D, son portrait au-dessus. Le dessin choisit sa pose : elle court si une flèche de son camp part d'elle, tire si c'est un `tir`, glisse si la légende dit « slide », et sinon regarde l'adversaire le plus proche. Pour l'imposer, 8e valeur du pion : `repos`, `course`, `tir`, `slide`, `sort` ou `mort`.
+
 Le fond est la vraie lane refaite en 3D (`interface/lane-*.webp`, voir `lanes3d/LISEZMOI.md`), à la même échelle que la carte : un pion en % tombe au bon endroit.
 
 Réglage habituel : `{"lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53]}`, soit x de 19 à 93 et y de 26 à 80.
@@ -85,7 +87,7 @@ d'une `suite`, d'un `choix` ou d'une `frise`. `"mort Haze"` éteint le portrait 
 
 Sur la carte, `tombees` : `[[x, y]]` barre une structure déjà détruite. Sans photo, `decor` : `rue` (par défaut), `facade` (vue de côté), `dessus` ou `fosse` (celle du Mid Boss, vue de haut).
 
-- `pions` : `["toi" | "allie" | "ennemi" | "sbires" | "sbires_e" | "sbire_e" | "?" | "image", x, y, nom, taille, vie]` (`vie` en % ajoute une barre). `"depart"` montre où tu étais avant de bouger
+- `pions` : `["toi" | "allie" | "ennemi" | "sbires" | "sbires_e" | "sbire_e" | "?" | "image", x, y, nom, taille, vie, mort, pose]` (`vie` en % ajoute une barre). `"depart"` montre où tu étais avant de bouger
 - `fleches` : `["toi" | "allie" | "ennemi", x1, y1, x2, y2, …]`. Trait plein : on se déplace. `"tir toi"`, en pointillé :
   on tire ou on lance une compétence
 - `zones` : `[ton, x, y, rayon, nom]`, `murs` : `[x, y, largeur, hauteur, nom]`, `barres` : `[x1, y1, x2, y2, nom]`

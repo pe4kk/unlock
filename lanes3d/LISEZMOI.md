@@ -16,3 +16,7 @@ Vraie carte « City Never Sleeps » (29 septembre 2026), refaite dans Blender à
 `PANTINS` pose des personnages : `x,y,z,angle,rouge,vert,bleu`, séparés par `;`. Les distances sont celles du jeu, depuis le centre de la lane.
 La vue de haut couvre 5376 × 4736 unités : `VUE3D` dans `interface/schemas.js` en dépend.
 `1_positions.py`, `2_relief.py` et `3_plan.py` gardent la trace des mesures : à refaire seulement si Valve change la carte.
+
+**Les figurines** (`figurines.py`, puis `interface/figurines-*.webp`) : un pion neutre, sans visage, entièrement dessiné par ce code. 6 poses, 8 directions, 3 couleurs :
+
+    python figurines.py brut/ && python figurines.py brut/ --planches ../interface

@@ -12,6 +12,7 @@
       "jour": "2026-12-27",
       "resume": "Une nuit de travail avec deux critiques, l'un habitué, l'autre qui découvrait Unlock.",
       "points": [
+        ["Des figurines en 3D sur les lanes", "dans les schémas vus de près, chaque héros est maintenant un pion en 3D avec son portrait au-dessus. Il court, tire ou regarde son adversaire selon le conseil"],
         ["Tes déplacements", "vitesse, slides et sauts mesurés dans chaque partie, à côté des très bons joueurs du même héros. Deux nouveaux conseils dans l'onglet Macro : traverser la carte en slide, et sortir de sa lane après 7 minutes"],
         ["Transformer une avance", "680 parties récentes mesurées : à avance égale, l'équipe qui prend une structure juste après un combat gagné gagne plus souvent la partie. Les conseils de macro le montrent, chiffres à l'appui"],
         ["Mourir n'est plus toujours une erreur", "une mort est comptée comme évitable si le danger se voyait déjà 10 s avant et qu'elle n'a rien rapporté. Testée sur 297 parties neuves, cette règle fait mieux que l'ancienne, mais elle reste un indice"],
