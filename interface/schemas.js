@@ -194,7 +194,7 @@ function scene(s, ctx) {
         "stroke-dasharray": tir ? "2 7" : null, "marker-end": `url(#${id}-${COULEURS[qui] ? qui : "neutre"})`}));
   }
   let a = 0, n = 0;
-  const pions = (s.pions ?? []).map(([genre, x, y, nom, taille, vie]) => ({genre, nom, vie, x: X(x), y: Y(y), r: (nombre(taille) || 1) * (s.plan ? 18 : vue ? 16 : 21)}));
+  const pions = (s.pions ?? []).map(([genre, x, y, nom, taille, vie, mort]) => ({genre, nom, vie, mort, x: X(x), y: Y(y), r: (nombre(taille) || 1) * (s.plan ? 18 : vue ? 16 : 21)}));
   if (vue) {
     const heros = pions.filter(p => p.genre !== "image" && !p.genre.startsWith("sbires"));
     ecarter(heros, 33);
@@ -204,7 +204,7 @@ function scene(s, ctx) {
     }
     if (!s.ton) ecarter(heros, 33);
   }
-  for (const {genre, nom, vie, x: px, y: py, r} of pions) {
+  for (const {genre, nom, vie, mort, x: px, y: py, r} of pions) {
     if (genre === "?") { mettre(trait("rect", {x: px - 13, y: py - 13, width: 26, height: 26, rx: 5, fill: "#2a1f1d", stroke: COULEURS.ennemi, "stroke-width": 2, "stroke-dasharray": "4 3"}), texteSvg("?", px, py + 7, {class: "t gros"})); continue; }
     if (genre === "image" && Object.hasOwn(PHOTOS, nom)) {
       const decoupe = `${id}-p${dessin.childNodes.length}`, g = trait("svg", {x: px - r, y: py - r, width: 2 * r, height: 2 * r, viewBox: "0 0 100 100"}, photo(nom, 100, 100, true));
@@ -233,7 +233,7 @@ function scene(s, ctx) {
     defs.append(trait("clipPath", {id: decoupe}, forme({})));
     mettre(forme({fill: "#4a6067"}), vignetteSvg(ctx.portraits?.[heros], px, py, 2 * r, 2 * r, {"clip-path": `url(#${decoupe})`}),
       forme({fill: "none", stroke: COULEURS[camp], "stroke-width": camp === "toi" ? 3.5 : 2.5}),
-      null);
+      mort ? trait("path", {d: `M${px - r * .75} ${py - r * .75}l${1.5 * r} ${1.5 * r}m0 ${-1.5 * r}l${-1.5 * r} ${1.5 * r}`, stroke: "#fff", "stroke-width": 3, "stroke-linecap": "round", "stroke-opacity": .9}) : null);
     if (camp === "toi") {  // dessous, sinon dessus, sinon à côté : jamais sur un autre dessin
       const gene = [...poses, ...(vue ? pions.filter(p => p.x !== px || p.y !== py) : [])], bas = Math.min(H - 4, py + r + 13);
       const [mx, my] = [[px, bas], [px, py - r - 6], [px + r + 15, py + 4], [px - r - 15, py + 4]].find(([x, y]) => y > 12 && !gene.some(p => Math.abs(p.x - x) < p.r + 11 && y > p.y - p.r - 1 && y - 10 < p.y + p.r)) ?? [px, bas];

@@ -5,7 +5,7 @@ import statistics
 
 from coach import Erreur, horodatage
 
-VERSION = 7               # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 8               # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -217,32 +217,16 @@ def avances(info, moi):
             for t in (s["time_stamp_s"] for s in moi.get("stats") or [])]
 
 
-def tournant(info, moi, morts):
-    """Le moment où l'avance de souls a le plus chuté, et ce qui s'y est passé."""
-    releves = avances(info, moi)
-    if len(releves) < 2:
+def raconter_faits(info, moi, trajets, noms):
+    """Les combats et les structures, pour le bilan écrit par recit.py. Rien sans relevé de positions."""
+    if not trajets.trajets:
         return None
-    instants, ecarts = zip(*releves)
-    k = min(range(1, len(instants)), key=lambda k: ecarts[k] - ecarts[k - 1])
-    if ecarts[k] >= ecarts[k - 1]:
-        return None
-    debut, fin = instants[k - 1], instants[k]
-
-    def dedans(t):
-        return debut < (t or 0) <= fin
-    return {
-        "debut": horodatage(debut), "fin": horodatage(fin), "avant": ecarts[k - 1], "apres": ecarts[k],
-        "avance_max": max(ecarts),
-        "mes_morts": [horodatage(m["seconde"]) for m in morts if dedans(m["seconde"])],
-        "mes_morts_seul": sum(m["allies"] == 0 for m in morts if dedans(m["seconde"])),
-        "morts_equipe": sum(dedans(m["game_time_s"]) for j in info["players"] if j["team"] == moi["team"]
-                            for m in j.get("death_details") or []),
-        "perdus": [nom_objectif(o["team_objective_id"]) for o in
-                   sorted(info.get("objectives") or [], key=lambda o: o.get("destroyed_time_s") or 0)
-                   if o["team"] == moi["team"] and dedans(o.get("destroyed_time_s"))],
-        "mid_boss_adverse": any(dedans(b.get("destroyed_time_s")) and b.get("team_claimed") != moi["team"]
-                                for b in info.get("mid_boss") or []),
-    }
+    import recit  # recit se sert de ce module : l'importer en haut tournerait en rond
+    c = recit.chronique(info, moi, trajets)
+    for f in c["combats"]:
+        f["places"] = [[noms.get(h, "?"), *reste] for h, *reste in f["places"]]
+    c["morts"] = [[t, noms.get(h, "?"), *reste] for t, h, *reste in c["morts"]]
+    return c
 
 
 def analyser(partie, compte, noms):
@@ -290,8 +274,9 @@ def analyser(partie, compte, noms):
                     round(statistics.mean(releve(j, s["time_stamp_s"]) for j in equipe if j is not moi))]
                    for s in moi.get("stats") or []] if coequipiers else [],
         "avances": avances(info, moi),
+        "chronique": raconter_faits(info, moi, trajets, noms),
         "degats_subis": degats_subis(info, moi["player_slot"], noms),
-        "mesures": mesures, "tournant": None if victoire else tournant(info, moi, miennes),
+        "mesures": mesures,
         "morts": [{**m, "temps": horodatage(m["seconde"]),
                    "autour": [[noms.get(h, "?"), *reste] for h, *reste in m["autour"]],
                    "tueur": noms.get(m["tueur"], "?") if m["tueur"] is not None else "sbires ou structure"}

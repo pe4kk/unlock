@@ -18,6 +18,7 @@ import carnet
 import coach
 import compagnon as c
 import installation
+import recit
 
 NOMS = {1: "Haze", 10: "Paradox"}
 BASE_AMIE, BASE_ENNEMIE = 0, 400  # mètres, sur un axe
@@ -179,22 +180,65 @@ class Analyse(unittest.TestCase):
                                   "isolee": [1, 0.2], "enchainee": [4, 1], "morts": [9, 1]}),
                          ["structures", "enchainee", "souls20"])
 
-    def test_tournant_de_la_defaite(self):
-        moi = joueur(1, 0, 300, [mort(1000)])
-        moi["stats"] = [{"time_stamp_s": t, "net_worth": n} for t, n in ((180, 1000), (600, 90000), (1200, 100))]
-        t = analyser(partie([moi], winning_team=1,
-                            objectives=[{"team": 0, "team_objective_id": 6, "destroyed_time_s": 1100},
-                                        {"team": 0, "team_objective_id": 5, "destroyed_time_s": 0},
-                                        {"team": 1, "team_objective_id": 7, "destroyed_time_s": 1100}]))["tournant"]
-        self.assertEqual((t["debut"], t["fin"], t["mes_morts"], t["perdus"]), ("10:00", "20:00", ["16:40"], ["Walker"]))
-        self.assertIsNone(analyser(partie([moi]))["tournant"])  # victoire
-
 
 def bilan(date, isolee=0, enchainee=0, structures=(100, 100), **k):
     return {"id": date, "date": date, "comptee": True, "heros": "Paradox", "victoire": True, "kda": [1, 1, 1],
-            "duree": "30:00", "tournant": None, "morts": [], "mesures": {
+            "duree": "30:00", "morts": [], "mesures": {
                 "isolee": [isolee, 1], "inferiorite": [0, 1], "enchainee": [enchainee, 1],
                 "structures": list(structures)}, **k}
+
+
+class Recit(unittest.TestCase):
+    """Le bilan d'une partie. Les joueurs 1 à 3 sont dans ton équipe, 7 à 9 en face."""
+    TERRAIN = {"lanes": {}, "structures": []}
+
+    def raconter(self, joueurs, avances=(), **k):
+        b = analyser(partie(joueurs, **k))
+        return recit.raconter({**b, "avances": [list(x) for x in avances] or b["avances"]}, self.TERRAIN)
+
+    def lignes(self, r, nom):
+        return [l["texte"] for l in r["lignes"] if l["nom"] == nom]
+
+    def combat(self, t, metres=300, **k):
+        return [joueur(1, 0, k.get("moi", metres), k.get("mes", ())), joueur(2, 0, metres, [mort(t, metres=metres)]), joueur(3, 0, metres, [mort(t + 5, metres=metres)]),
+                joueur(4, 0, metres, [mort(t + 8, metres=metres)]), joueur(7, 1, metres), joueur(8, 1, metres)]
+
+    def test_avance_perdue(self):
+        r = self.raconter(self.combat(900), [(600, 20000), (1200, -4000)], winning_team=1,
+                          objectives=[{"team": 0, "team_objective_id": 7, "destroyed_time_s": 940}, {"team": 0, "team_objective_id": 0, "destroyed_time_s": 1300}])
+        self.assertEqual(r["titre"], "Vous meniez de 20\u202f000 souls à 10:00, et vous perdez quand même.")
+        texte, = self.lignes(r, "Le tournant")
+        self.assertIn("vos 20\u202f000 souls d'avance deviennent 4\u202f000 de retard", texte)
+        self.assertIn("Combat perdu 3 morts à 0, puis ils prennent 1 Walker.", texte)
+        carte = next(l["carte"] for l in r["lignes"] if "carte" in l)
+        self.assertEqual(sum(p[4] for p in carte["pions"]), 3)  # trois croix
+        self.assertEqual(carte["tombees"], [])  # le Walker n'est pas encore tombé
+
+    def test_ta_place_dans_le_combat(self):
+        fin = [(600, 0), (1200, -9000)]
+        for mes, moi, attendu in (([mort(870, duree=60)], 300, "Tu étais déjà mort."), ([mort(900)], 300, "Tu y meurs."), ((), 100, "Tu étais loin"), ((), 300, None)):
+            texte, = self.lignes(self.raconter(self.combat(900, mes=mes, moi=moi), fin, winning_team=1), "Le tournant")
+            self.assertEqual(attendu in texte if attendu else "Tu " not in texte, True, texte)
+
+    def test_victoire_sans_mort_a_toujours_quelque_chose_a_travailler(self):
+        r = self.raconter([joueur(1, 0, 300, assigned_lane=1), joueur(2, 0, 300), joueur(7, 1, 310, assigned_lane=1)], [(600, 5000), (1200, 9000)])
+        self.assertIn("aucune mort", self.lignes(r, "Bien joué")[0])
+        travail = self.lignes(r, "À travailler")
+        self.assertEqual(len(travail), 2)
+        self.assertTrue(all("meilleurs du monde" in t for t in travail), travail)
+
+    def test_partie_finie_trop_tard(self):
+        r = self.raconter([joueur(1, 0, 300), joueur(7, 1, 310)], [(600, 15000), (1200, -4000)], winning_team=1,
+                          objectives=[{"team": 1, "team_objective_id": 7, "destroyed_time_s": 700}])
+        self.assertIn("aucune structure prise après 11:40, soit 10 min", self.lignes(r, "À travailler")[0])
+
+    def test_dix_lignes_au_plus(self):
+        r = self.raconter(self.combat(900, mes=[mort(700), mort(790), mort(900)]), [(600, 20000), (1200, -4000)], winning_team=1)
+        self.assertLessEqual(len(r["lignes"]), 5)
+        self.assertLess(len(r["titre"]) + sum(len(l["nom"]) + len(l["texte"]) for l in r["lignes"]), 650)
+
+    def test_sans_positions(self):
+        self.assertIsNone(self.raconter([joueur(1, 0, 300)], trajets=False))
 
 
 class Objectif(unittest.TestCase):
@@ -295,20 +339,11 @@ class Boucle(unittest.TestCase):
         self.assertEqual(c.parties_du_cache(self.dossier, time.time() - 60), {})
         self.assertEqual(c.parties_du_cache(None, 0), {})
 
-    def test_commentaire_rattrape_apres_un_echec(self):
-        """Audit : une partie non commentée le restait pour toujours."""
-        regle = {"titre": "Groupe-toi", "quoi_faire": "q", "erreur": "e", "sources": []}
-        (self.dossier / "general.json").write_text(json.dumps([regle]), encoding="utf-8")
+    def test_bilan_de_la_partie(self):
         self.comp.tour(None, 0, True)
-        with mock.patch.object(coach.Gemini, "json", side_effect=coach.Indisponible("quota")):
-            with self.assertRaises(coach.Indisponible):
-                self.comp.commenter_parties(self.memoire)
-        with mock.patch.object(coach.Gemini, "json", return_value={"resume": "r", "regle": 1}) as g:
-            self.comp.commenter_parties(self.memoire)
-            self.comp.commenter_parties(self.memoire)
-        self.assertEqual(g.call_count, 3)
-        self.comp.publier()
-        self.assertEqual([(p["resume"], p["regle"]) for p in self.comp.etat["parties"]], [("r", regle)] * 3)
+        p = self.comp.etat["parties"][0]
+        self.assertTrue(p["recit"]["titre"])
+        self.assertNotIn("chronique", p)  # les faits bruts restent dans la base
 
     def test_sans_cle_la_page_le_dit(self):
         self.comp.cles = {}
@@ -378,7 +413,6 @@ class ReglesEnLigne(unittest.TestCase):
         self.assertEqual(self.demandes, ["lane.json", "macro.json", "combat.json", "paradox.json", "general.json"])
         attendu = {"paradox.json": [REGLE], "general.json": [REGLE]}
         self.assertEqual(self.en_place(), attendu)
-        self.assertEqual(c.regles_pour(self.dossier, "Paradox"), [REGLE])
         for r in (urllib.error.HTTPError("u", 404, "r", {}, None), urllib.error.URLError("x"),
                   http.client.IncompleteRead(b""), b"[" * 100_000, b"\xff", b"<html>", []):
             self.reponses = {"paradox.json": r}
@@ -407,20 +441,19 @@ class ReglesEnLigne(unittest.TestCase):
         with self.assertRaises(ValueError):
             c.regles_valides(json.dumps([REGLE]).encode() + b" " * c.TAILLE_REGLES)
 
-    def test_le_pc_commente_mais_ne_regarde_plus_de_videos(self):
+    def test_le_pc_ne_regarde_plus_de_videos(self):
         self.comp.cles = {"gemini": "k"}
         for en_ligne, videos in ((False, 1), (True, 0)):
             if en_ligne:
                 self.reponses = {"general.json": [REGLE]}
             self.actualiser()
-            with mock.patch.object(self.comp, "commenter_parties", return_value=True) as commenter, \
-                    mock.patch.object(self.comp, "nourrir", return_value=0) as nourrir, \
+            with mock.patch.object(self.comp, "nourrir", return_value=0) as nourrir, \
                     mock.patch.object(c, "Memoire", return_value=self.memoire), \
                     mock.patch.object(c.time, "sleep", side_effect=SystemExit):
                 self.memoire.ecrire("videos", 0)
                 with self.assertRaises(SystemExit):
                     self.comp.tourner_ia()
-            self.assertEqual((commenter.call_count, nourrir.call_count), (1, videos))
+            self.assertEqual(nourrir.call_count, videos)
 
 
 class Carnet(unittest.TestCase):

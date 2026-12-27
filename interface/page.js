@@ -198,7 +198,7 @@ function constat(m) {
   return el("span", "constat", "Pas d'erreur évidente");
 }
 function morts(p) {
-  if (!p.morts.length) return el("p", "vide", "Aucune mort dans cette partie. Rien à redire !");
+  if (!p.morts.length) return el("p", "vide", p.recit ? "Aucune mort dans cette partie. Ce qu'il reste à travailler est dans le bilan, au-dessus." : "Aucune mort dans cette partie.");
   const place = el("div", "place"), liste = el("ol", "morts");
   const montrer = choisie => {
     place.replaceChildren(...[carteDesMorts(p, choisie, montrer)].filter(Boolean));
@@ -259,19 +259,19 @@ function courbe(p) {
 }
 // L'avance de souls de ton équipe : au-dessus de zéro vous menez, en dessous vous êtes menés.
 function avance(p) {
-  if ((p.avances?.length ?? 0) < 4 || !p.tournant) return null;
+  if ((p.avances?.length ?? 0) < 4 || !p.recit?.periode) return null;
   const W = innerWidth < 700 ? 330 : 440, HT = innerWidth < 700 ? 190 : 285, g = 44, h = 12, b = 24, pts = [[0, 0], ...p.avances], fin = pts.at(-1)[0];
   const haut = Math.max(1000, ...pts.map(q => q[1])) * 1.12, bas = Math.min(-1000, ...pts.map(q => q[1])) * 1.12;
   const X = t => g + (W - g - 12) * t / fin, Y = v => h + (HT - h - b) * (haut - v) / (haut - bas), k = v => `${v > 0 ? "+" : "−"}${nombre(Math.abs(v) / 1000)}k`;
-  const [a, z] = [p.tournant.debut, p.tournant.fin].map(enSecondes), [min, max] = [Math.min(...pts.map(q => q[1])), Math.max(...pts.map(q => q[1]))];
+  const q = p.recit.periode, ton = p.victoire ? COULEURS.bien : COULEURS.mal, [a, z] = [q.debut, q.fin], [min, max] = [Math.min(...pts.map(q => q[1])), Math.max(...pts.map(q => q[1]))];
   const s = trait("svg", {viewBox: `0 0 ${W} ${HT}`, class: "courbe", role: "img", "aria-label": `Avance de souls de ton équipe : au mieux ${nombre(max)}, à la fin ${nombre(pts.at(-1)[1])}`},
-    trait("rect", {x: X(a), y: h, width: X(z) - X(a), height: HT - h - b, fill: COULEURS.mal, opacity: .2}),
+    trait("rect", {x: X(a), y: h, width: X(z) - X(a), height: HT - h - b, fill: ton, opacity: .2}),
     trait("line", {x1: g, x2: W - 12, y1: Y(0), y2: Y(0), class: "repere"}), texteSvg("0", g - 8, Y(0) + 4, {"text-anchor": "end", class: "axe"}));
   for (const v of [min, max]) if (Math.abs(v) >= 1000 && Math.abs(Y(v) - Y(0)) > 14) s.append(texteSvg(k(v), g - 8, Y(v) + 4, {"text-anchor": "end", class: "axe"}));
   for (let t = 600; t <= fin; t += 600) s.append(texteSvg(`${t / 60} min`, X(t), HT - 6, {class: "axe"}));
   s.append(trait("polyline", {points: pts.map(q => `${X(q[0])},${Y(q[1])}`).join(" "), fill: "none", stroke: "#f0eadc", "stroke-width": 2, "stroke-linejoin": "round"}));
-  for (const [t, v] of [[a, p.tournant.avant], [z, p.tournant.apres]]) s.append(trait("circle", {cx: X(t), cy: Y(v), r: 5, fill: v >= 0 ? COULEURS.bien : COULEURS.mal, stroke: "#192225", "stroke-width": 2}));
-  return el("div", "graphique", s);
+  for (const [t, v] of [[a, q.avant], [z, q.apres]]) s.append(trait("circle", {cx: X(t), cy: Y(v), r: 5, fill: v >= 0 ? COULEURS.bien : COULEURS.mal, stroke: "#192225", "stroke-width": 2}));
+  return el("section", "tuile", el("h3", "", "L'avance de ton équipe"), el("p", "note", "Souls de ton équipe moins souls de la leur. En couleur, le tournant."), el("div", "graphique", s));
 }
 const SOURCES = {sbires: ["Sbires", "sbire"], jungle: ["Jungle", "monstre"], caisses: ["Caisses", "caisse"], objectifs: ["Bonus d'équipe", "urne"], kills: ["Kills", "crane"], structures: ["Structures", "walker"]};
 JEU.crane = "shop/images/minimap/boss_marker_neutral";
@@ -304,23 +304,31 @@ function degats(p) {
 
 // ---------------------------------------------------------------- une partie
 
-function recit(p) {
-  const t = p.tournant;
-  if (!t) return null;
-  const s = n => `${n >= 0 ? "+" : "−"}${nombre(Math.abs(n))}`, perdue = t.avant < -10000;
-  const faits = [`${pluriel(t.morts_equipe, "mort")} dans ton équipe${t.mes_morts.length ? `, dont toi à ${t.mes_morts.join(" et ")}` : ", mais pas toi"}`];
-  const tombes = t.perdus.filter((x, i) => x !== "Patron" || t.perdus.indexOf(x) === i);  // le Patron tombe en deux fois
-  if (tombes.length) faits.push(`${pluriel(tombes.length, "structure")} perdue${tombes.length > 1 ? "s" : ""} (${[...new Set(tombes)].map(x => { const n = tombes.filter(y => y === x).length; return x === "Patron" ? "le Patron" : `${n} ${x}${n > 1 ? "s" : ""}`; }).join(", ")})`);
-  if (t.mid_boss_adverse) faits.push("le Mid Boss pris par les ennemis");
-  return el("section", "tuile tournant", el("h3", "", perdue ? "Votre plus grosse chute" : "Le tournant de la défaite"),
-    el("div", "ecart", el("span", "", el("small", "", t.debut), el("b", t.avant >= 0 ? "bien" : "mal", s(t.avant))), el("i", "", "→"), el("span", "", el("small", "", t.fin), el("b", t.apres >= 0 ? "bien" : "mal", s(t.apres)))),
-    avance(p), el("p", "note", `Souls de ton équipe moins souls de la leur. En rouge, ${perdue ? "le moment où l'écart s'est le plus creusé : vous étiez déjà derrière" : "le tournant"}.`), el("ul", "", ...faits.map(f => el("li", "", ...riche(f)))));
+// La partie en dix lignes : ce qui l'a décidée, ce que tu as bien fait, ce qu'il reste à travailler. Le texte vient de recit.py.
+function global(p) {
+  const r = p.recit;
+  if (!r) return null;
+  const carte = c => {
+    const pions = c.pions.map(([h, qui, x, y, mort]) => [qui, x, y, h, .8, null, mort]).sort((a, b) => (a[0] === "toi") - (b[0] === "toi"));
+    const s = scene({vue: c.vue, hauteur: 360, pions, tombees: c.tombees.map(([lane, genre, nous]) => structure(lane, genre, nous ? 1 - camp(p) : camp(p))).filter(Boolean), legende: `La mini-map à ${c.temps}`}, {...contexte(p.heros), equipe: camp(p)});
+    return el("figure", "carte", s, el("figcaption", "", el("span", "", c.lieu === undefined ? `Les morts de ${c.temps}. En bleu les vôtres, en rouge les leurs.` : `${c.temps}${c.lieu ? `, ${c.lieu}` : ""}. Une croix : mort dans ce combat.`)));
+  };
+  return el("section", "tuile large global", el("h3", "", r.titre), ...r.lignes.map(l => {
+    const lien = l.mesure && p.comptee ? lienPour(l.mesure, p.heros, "Voir le conseil") : null;
+    const texte = el("p", "", el("b", l.nom === "À travailler" ? "or" : l.nom === "Bien joué" ? "bien" : "", `${l.nom} : `), ...riche(l.texte), ...(lien ? [" ", lien] : []));
+    return l.carte ? [texte, carte(l.carte)] : [texte];
+  }).flat());
+}
+// La place d'une structure sur la carte, pour la barrer quand elle est tombée.
+function structure(lane, genre, equipe) {
+  const milieu = {jaune: .2, bleue: .5, verte: .8}[lane];
+  return (etat.terrain?.structures ?? []).filter(s => s[2] === genre.toLowerCase() && s[3] === equipe).sort((a, b) => Math.abs(a[0] - milieu) - Math.abs(b[0] - milieu))[0];
 }
 // Le conseil qui répond le mieux à une mesure : celui du héros joué, sinon celui dont c'est le premier sujet.
-function lienPour(k, heros) {
+function lienPour(k, heros, texte) {
   const choix = etat.onglets.filter(o => !o.heros || o.titre === heros).flatMap(o => o.regles.filter(r => r.pour?.includes(k)).map(r =>
     ({o, r, note: (o.heros ? 2 : 0) + (r.pour[0] === k ? 3 : 0) + (PAR_THEME[o.nom]?.includes(k) ? 1 : 0)}))).sort((a, b) => b.note - a.note)[0];
-  return choix ? versConseil(choix.o.nom, choix.r.titre) : null;
+  return choix ? versConseil(choix.o.nom, choix.r.titre, texte) : null;
 }
 // Ce qui a manqué dans la partie, avec le conseil qui y répond.
 function revue(p) {
@@ -338,20 +346,20 @@ function bilan(p) {
 }
 function partie(p) {
   return [p.comptee ? null : el("p", "note", "Partie spéciale ou non comptée : elle n'entre pas dans ton profil ni dans ton objectif."),
-    p.resume ? el("p", "resume", p.resume) : null,
+    global(p),
     el("section", "tuile large", el("h3", "", "Tes morts"), morts(p)),
     ...details(p), courbe(p)].filter(Boolean);
 }
 // Avec un tournant à raconter, sa courbe occupe toute une colonne ; sinon les tuiles vont par deux.
 function details(p) {
-  const [a, b, c, d] = [revue(p), recit(p), origine(p), degats(p)];
+  const [a, b, c, d] = [revue(p), avance(p), origine(p), degats(p)];
   if (!a || !b || !c) return [el("div", "tuiles paires", a, b, c, d)];
   d?.classList.add("large");
   return [el("div", "tuiles paires", el("div", "pile", a, c), b), d];
 }
 function rangee(p) {
   const r = revient(p.morts);
-  const mot = !p.comptee ? "Non comptée" : r ? `${r.n} morts ${r.mot}` : p.revue[0] ? `${MESURES[p.revue[0]]} : ${valeur(p.revue[0], p.mesures[p.revue[0]][0])}` : "Rien à signaler";
+  const mot = !p.comptee ? "Non comptée" : p.recit ? p.recit.court : r ? `${r.n} morts ${r.mot}` : p.revue[0] ? `${MESURES[p.revue[0]]} : ${valeur(p.revue[0], p.mesures[p.revue[0]][0])}` : "Rien à signaler";
   const d = el("details", "rangee", el("summary", "", portrait(p.heros, 44), el("span", "", el("b", "", p.heros), el("small", "", jour(p))),
     el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", mot)));
   d.dataset.id = p.id;

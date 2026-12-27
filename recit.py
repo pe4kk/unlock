@@ -1,0 +1,270 @@
+"""Raconte une partie en dix lignes. Ni réseau ni fichier.
+
+1. chronique() garde les faits utiles d'une partie : combats, structures, positions. analyse.py l'appelle une fois.
+2. raconter() en tire le bilan affiché : ce qui a décidé la partie, ton rôle, et quoi travailler.
+
+Un combat, une structure ou une avance concernent toute l'équipe : le texte dit « vous ». « Tu » reste pour ce que le joueur a fait.
+Il reste toujours quelque chose à travailler, même sans une seule mort.
+"""
+import math
+
+import analyse
+import moteur
+from coach import horodatage
+
+COMBAT = 3           # morts, au moins
+PAUSE, ETENDUE = 20, 80   # deux morts du même combat : moins de 20 s et de 80 m d'écart
+LOIN = 80            # mètres : au-delà, tu n'étais pas dans ce combat
+SUITE = 90           # secondes : ce qui tombe juste après un combat
+APRES_LANE = 12 * 60
+LANE = {1: "jaune", 5: "jaune", 3: "bleue", 7: "bleue", 4: "verte", 8: "verte"}  # numéros de Valve, vérifiés sur dix parties
+POIDS = {"Guardian": 1, "Base Guardian": 1, "Walker": 2, "Shrine": 3, "Patron": 4, "Mid Boss": 3}
+MEILLEURS = {"caisses9": 780, "jungle9": 1000, "structures9": 2000}  # average, Lomein et MikaelS : voir PROS dans page.js
+
+
+# ---------------------------------------------------------------- les faits
+
+def chronique(info, moi, trajets):
+    """Tout ce qui s'est passé, vu de ton équipe. Les héros sont donnés par leur numéro."""
+    joueurs, chutes = info["players"], []
+    for j in joueurs:
+        for m in j.get("death_details") or []:
+            if m.get("death_pos"):
+                chutes.append((m["game_time_s"], j, (m["death_pos"]["x"], m["death_pos"]["y"])))
+    chutes.sort(key=lambda c: c[0])
+    groupes = []
+    for c in chutes:
+        for g in reversed(groupes):
+            if c[0] - g[-1][0] <= PAUSE and any(math.dist(c[2], q[2]) <= ETENDUE * analyse.UNITES_PAR_METRE for q in g):
+                g.append(c)
+                break
+        else:
+            groupes.append([c])
+    combats = []
+    for g in groupes:
+        if len(g) < COMBAT:
+            continue
+        debut = g[0][0]
+        centre = tuple(sum(q[2][k] for q in g) / len(g) for k in (0, 1))
+        places = []
+        for j in joueurs:
+            chute = next((q[2] for q in g if q[1] is j), None)
+            p = trajets.position(j["player_slot"], debut - 3) if analyse.en_vie(j, debut - 1) else chute  # revenu pendant le combat : là où il meurt
+            if p:
+                metres = math.dist(p, centre) / analyse.UNITES_PAR_METRE
+                places.append([j["hero_id"], "toi" if j is moi else "allie" if j["team"] == moi["team"] else "ennemi",
+                               *analyse.sur_carte(*p), chute is not None, round(metres)])
+        combats.append({"debut": debut, "fin": g[-1][0], "perdus": sum(q[1]["team"] == moi["team"] for q in g),
+                        "tues": sum(q[1]["team"] != moi["team"] for q in g), "centre": analyse.sur_carte(*centre), "places": places})
+    prises = [[o["destroyed_time_s"], o["team"] != moi["team"], analyse.nom_objectif(o["team_objective_id"]), LANE.get(o["team_objective_id"])]
+              for o in info.get("objectives") or [] if o.get("destroyed_time_s") and o["team_objective_id"]]  # 0 : la fin de la partie
+    prises += [[b["destroyed_time_s"], b.get("team_claimed") == moi["team"], "Mid Boss", None] for b in info.get("mid_boss") or [] if b.get("destroyed_time_s")]
+    return {"duree": info.get("duration_s") or 0, "combats": combats, "prises": sorted(prises, key=lambda p: p[0]),
+            "morts": [[t, j["hero_id"], "toi" if j is moi else "allie" if j["team"] == moi["team"] else "ennemi", *analyse.sur_carte(*p)] for t, j, p in chutes],
+            "miennes": sorted([m["game_time_s"], m.get("death_duration_s") or 0] for m in moi.get("death_details") or [])}
+
+
+# ---------------------------------------------------------------- les mots
+
+def rond(n):
+    """Un ordre de grandeur suffit : 27 996 se lit 28 000."""
+    n = abs(n)
+    return moteur.milliers(round(n, -3) if n >= 10000 else round(n, -2))
+
+
+def liste(mots):
+    return mots[0] if len(mots) == 1 else f"{', '.join(mots[:-1])} et {mots[-1]}"
+
+
+def butin(prises):
+    noms = [p[2] for p in prises]
+    def dire(nom):
+        n = noms.count(nom)
+        if nom == "Patron":
+            return "la première phase du Patron"
+        return "le Mid Boss" if nom == "Mid Boss" else f"{n} {nom}{'s' if n > 1 else ''}"
+    return liste([dire(n) for n in dict.fromkeys(sorted(noms, key=lambda n: -POIDS[n]))])
+
+
+def valeur(prises):
+    return sum(POIDS[p[2]] for p in prises)
+
+
+# ---------------------------------------------------------------- le bilan
+
+def moment_cle(b):
+    """La période où l'écart a le plus bougé dans le sens du résultat, tant que la partie était encore ouverte."""
+    sens, points = 1 if b["victoire"] else -1, [[0, 0], *b["avances"]]
+    def poids(k):
+        avant, apres = points[k - 1][1] * sens, points[k][1] * sens
+        return (apres - avant) * (1 if avant < 10000 else .5 if avant < 20000 else .25)
+    k = max(range(1, len(points)), key=poids, default=0)
+    return (*points[k - 1], *points[k]) if k and poids(k) >= 3000 else None
+
+
+def raconter(b, terrain):
+    """Le bilan d'une partie : un titre et quelques phrases, dont deux au plus avec une carte. None sans relevé de positions."""
+    c = b.get("chronique")
+    if not c or not b.get("avances"):
+        return None
+    ou = lambda p: moteur.situer(p, b.get("sud"), terrain)[1] if b.get("sud") is not None else None
+    dans = lambda debut, fin, nous=None: [p for p in c["prises"] if debut <= p[0] <= fin and nous in (None, p[1])]
+    mort_a = lambda t: any(m < t < m + d for m, d in c["miennes"])  # mourir en premier dans un combat, c'est y être
+    mes, victoire, duree, lignes = b["mesures"], b["victoire"], c["duree"], []
+    titre, court = resultat(b)
+
+    def loin(f):
+        moi = next((p for p in f["places"] if p[1] == "toi"), None)
+        return moi if moi and moi[5] > LOIN and not moi[4] else None
+
+    def carte(f, large=False):
+        vus = [p[2:4] for p in f["places"] if p[4] or p[1] == "toi"] or [f["centre"]]
+        milieu = [(min(v) + max(v)) / 2 for v in zip(*vus)]
+        large = large or max(max(v) - min(v) for v in zip(*vus)) > .34  # trop dispersés pour un gros plan
+        return {"vue": [.5, .5, 1] if large else [*(min(1 - .19, max(.19, v)) for v in milieu), .38], "pions": [p[:5] for p in f["places"]],
+                "tombees": [[p[3], p[2], p[1]] for p in dans(0, f["debut"]) if p[3]], "temps": horodatage(f["debut"]), "lieu": ou(f["centre"])}
+
+    # 1. la lane
+    if "souls9" in mes:
+        moi, eux = mes["souls9"]
+        mot = "gagnée" if moi >= 1.1 * eux else "perdue" if moi <= .9 * eux else "à égalité"
+        lignes.append({"nom": "Ta lane", "texte": f"{mot}, {rond(moi)} souls à 9 min contre {rond(eux)}."})
+
+    # 2. ce qui a décidé la partie
+    cle = moment_cle(b)
+    dits = []  # combats déjà racontés
+    if cle:
+        debut, avant, fin, apres = cle
+        phrase = f"de {horodatage(debut)} à {horodatage(fin)}, {evolution(avant, apres)}."
+        sens = 1 if victoire else -1
+        lies = [f for f in c["combats"] if debut <= f["debut"] <= fin and sens * (f["tues"] - f["perdus"]) >= 1]
+        f = max(lies, key=lambda f: 2 * sens * (f["tues"] - f["perdus"]) + valeur(dans(f["debut"], f["fin"] + SUITE, victoire)), default=None)
+        if f:
+            dits.append(f)
+            suite, moi = dans(f["debut"], f["fin"] + SUITE, victoire), any(p[1] == "toi" and p[4] for p in f["places"])
+            plus, moins = sorted((f["tues"], f["perdus"]), reverse=True)
+            phrase += f" Combat {'gagné' if victoire else 'perdu'} {plus} mort{'s' if plus > 1 else ''} à {moins}"
+            phrase += f", puis {'vous prenez' if victoire else 'ils prennent'} {butin(suite)}." if suite else "."
+            if mort_a(f["debut"]):
+                phrase += " Tu étais déjà mort."
+            elif moi:
+                absence = next((d for t, d in c["miennes"] if f["debut"] <= t <= f["fin"]), 0)
+                phrase += f" Tu y meurs : {absence} s d'absence." if absence >= 40 else " Tu y meurs."
+            elif aussi := next((q for q in c["miennes"] if f["debut"] <= q[0] <= f["fin"] + 10), None):  # mort plus loin, au même moment
+                phrase += f" Tu meurs aussi, à {horodatage(aussi[0])} : {aussi[1]} s d'absence."
+            elif loin(f):
+                lieu = ou(loin(f)[2:4])
+                phrase += f" Tu étais loin{f', {lieu}' if lieu else ''}."
+            lignes.append({"nom": "Le tournant", "texte": phrase, "carte": carte(f, large=mort_a(f["debut"]) or bool(loin(f)))})
+        else:
+            tombes = [m for m in c["morts"] if debut < m[0] <= fin]
+            nous, suite = sum(m[2] != "ennemi" for m in tombes), dans(debut + 1, fin, victoire)
+            phrase += f" Pas de gros combat, mais {nous} mort{'s' if nous > 1 else ''} chez vous et {len(tombes) - nous} chez eux."
+            if suite:
+                phrase += f" {'Vous prenez' if victoire else 'Ils prennent'} {butin(suite)}."
+            lignes.append({"nom": "Le tournant", "texte": phrase, **({"carte": {
+                "vue": [.5, .5, 1], "pions": [[h, qui, x, y, True] for _, h, qui, x, y in tombes],
+                "tombees": [[p[3], p[2], p[1]] for p in dans(0, fin) if p[3]], "temps": f"{horodatage(debut)} à {horodatage(fin)}"}} if tombes else {})})
+
+    # 3. ce que tu as bien fait
+    if forces := points_forts(b):
+        lignes.append({"nom": "Bien joué", "texte": f"{liste(forces)}."})
+
+    # 4. ce qu'il reste à travailler : les deux plus nets, jamais deux fois le même sujet
+    pistes = a_travailler(b, c, dits, loin, ou, dans)
+    choisies = []
+    for note, mesure, texte, f in sorted(pistes, key=lambda p: -p[0]):
+        if len(choisies) < 2 and mesure not in {x["mesure"] for x in choisies}:
+            choisies.append({"nom": "À travailler", "texte": texte, "mesure": mesure, **({"carte": carte(f, large=True)} if f else {})})
+    periode = {"debut": cle[0], "avant": cle[1], "fin": cle[2], "apres": cle[3]} if cle else None
+    return {"titre": titre, "court": court, "periode": periode, "lignes": lignes + choisies}
+
+
+def resultat(b):
+    """Le résultat, avec ce que le score ne dit pas."""
+    a = b["avances"]
+    if b["victoire"]:
+        t, pire = min(a, key=lambda q: q[1])
+        if pire <= -8000:
+            return f"Vous étiez à {rond(pire)} souls de retard à {horodatage(t)}, et vous gagnez.", "Victoire renversée"
+        tete = next((a[k][0] for k in range(len(a)) if all(v > 2000 for _, v in a[k:])), None)
+        return (f"Devant à partir de {horodatage(tete)}, et jusqu'au bout.", f"Devant dès {horodatage(tete)}") if tete and tete < a[-1][0] else ("Une partie serrée jusqu'à la fin.", "Serrée jusqu'à la fin")
+    t, mieux = max(a, key=lambda q: q[1])
+    if mieux >= 10000:
+        return f"Vous meniez de {rond(mieux)} souls à {horodatage(t)}, et vous perdez quand même.", f"Vous meniez de {rond(mieux)} souls"
+    if sum(v < 0 for _, v in a) >= .75 * len(a):
+        return "Votre équipe était derrière presque toute la partie.", "Derrière presque tout le long"
+    k = max(k for k, q in enumerate(a) if q[1] >= 0) if any(v >= 0 for _, v in a) else 0
+    return f"Une partie serrée jusqu'à {horodatage(a[k][0])}, puis l'écart se creuse.", f"Serrée jusqu'à {horodatage(a[k][0])}"
+
+
+def ecart(b, t):
+    """L'avance de ton équipe au dernier relevé avant cet instant."""
+    return next((v for s, v in reversed(b["avances"]) if s <= t), 0)
+
+
+def evolution(avant, apres):
+    if avant > 1000 and apres < -1000:
+        return f"vos {rond(avant)} souls d'avance deviennent {rond(apres)} de retard"
+    if avant < -1000 and apres > 1000:
+        return f"vos {rond(avant)} souls de retard deviennent {rond(apres)} d'avance"
+    if abs(avant) <= 1000:
+        return f"l'égalité devient {rond(apres)} souls {'d’avance' if apres > 0 else 'de retard'}".replace("’", "'")
+    if avant * apres > 0:
+        return f"{'votre avance' if apres > 0 else 'votre retard'} passe de {rond(avant)} à {rond(apres)} souls"
+    return f"{'votre avance' if avant > 0 else 'votre retard'} de {rond(avant)} souls disparaît"
+
+
+def points_forts(b):
+    mes, forts = b["mesures"], []
+    def net(k, seuil, texte):
+        if k in mes and mes[k][1] and mes[k][0] >= seuil * mes[k][1]:
+            forts.append((mes[k][0] / mes[k][1], texte(*mes[k])))
+    net("degats", 1.2, lambda m, e: f"{rond(m)} dégâts aux héros, contre {rond(e)} en moyenne dans l'équipe")
+    net("structures", 1.2, lambda m, e: f"{rond(m)} dégâts aux structures, contre {rond(e)}{'' if forts else " en moyenne dans l'équipe"}")
+    net("souls20", 1.1, lambda m, e: f"{rond(m)} souls à 20 min, contre {rond(e)}{'' if forts else ' pour tes coéquipiers'}")
+    if not b["kda"][1]:
+        forts.insert(0, (9, "aucune mort"))
+    elif "morts" in mes and mes["morts"][0] <= .6 * mes["morts"][1]:
+        forts.append((1, f"{b['kda'][1]} mort{'s' if b['kda'][1] > 1 else ''} seulement, contre {round(mes['morts'][1])} en moyenne dans l'équipe"))
+    return [t for _, t in forts[:1 if b["kda"][1] else 2]]
+
+
+def a_travailler(b, c, dits, loin, ou, dans):
+    """Les pistes possibles : [note, mesure, phrase, combat à montrer]. La dernière existe toujours en lane."""
+    mes, duree, pistes = b["mesures"], c["duree"], []
+    t, mieux = max(b["avances"], key=lambda q: q[1])
+    derniere = max((p[0] for p in c["prises"] if p[1] and p[2] != "Mid Boss"), default=0)
+    if not b["victoire"] and mieux >= 10000 and duree - derniere >= 300 and derniere:
+        pistes.append((12, "structures", f"vous n'avez pas su finir : aucune structure prise après {horodatage(derniere)}, soit {round((duree - derniere) / 60)} min.", None))
+    rates = [f for f in c["combats"] if f["debut"] >= APRES_LANE and f["perdus"] > f["tues"] and loin(f) and f not in dits
+             and duree - f["debut"] > SUITE and moteur.situer(loin(f)[2:4], b.get("sud"), None)[0] != "base"]  # rentrer acheter n'est pas une erreur
+    if rates:
+        f = max(rates, key=lambda f: f["perdus"] - f["tues"])
+        lieu = ou(loin(f)[2:4])
+        pistes.append((5 + 1.5 * len(rates) + f["perdus"] - f["tues"], "participation", (f"{len(rates)} combats perdus sans toi. " if len(rates) > 1 else "un combat perdu sans toi. ")
+                       + f"À {horodatage(f['debut'])}, {f['perdus']} alliés meurent pendant que tu es à {10 * round(loin(f)[5] / 10)} m{f', {lieu}' if lieu else ''}.", f))
+    for t, d in c["miennes"]:
+        perdu = [p for p in dans(t, t + d, False) if not any(f["debut"] <= p[0] <= f["fin"] + SUITE for f in dits)]
+        if t >= APRES_LANE and valeur(perdu) >= 2:
+            pistes.append(((4 if abs(ecart(b, t)) < 25000 else 0) + valeur(perdu), "morts", f"ta mort à {horodatage(t)} dure {d} s. Pendant ce temps, vous perdez {butin(perdu)}.", None))
+    n = len(b["morts"])
+    for k, texte in (("isolee", "tu étais seul en zone ennemie"), ("inferiorite", "ils étaient au moins 2 de plus que vous"), ("enchainee", "tu venais de revenir, depuis moins de 90 s")):
+        fois = sum(k in m["erreurs"] for m in b["morts"])
+        if fois >= 2:
+            pistes.append((3 + 1.5 * fois + 3 * fois / n, k, f"{'à chacune' if fois == n else f'à {fois}'} de tes {n} morts, {texte}.", None))
+    vides = [f for f in c["combats"] if f["debut"] >= APRES_LANE and f["tues"] - f["perdus"] >= 2 and not loin(f) and any(p[1] == "toi" and not p[4] for p in f["places"])
+             and not dans(f["debut"], f["fin"] + SUITE, True) and duree - f["fin"] > SUITE]
+    if vides:
+        pistes.append((4 + 2 * len(vides), "structures", f"{len(vides)} combat{'s gagnés' if len(vides) > 1 else ' gagné'} sans prendre de structure derrière ({liste([horodatage(f['debut']) for f in vides])}).", None))
+    for k, quoi in (("caisses9", "souls de caisses"), ("jungle9", "souls de jungle"), ("structures9", "dégâts aux structures"), ("sbires9", "sbires tués")):
+        if k in mes and mes[k][0] < .7 * mes[k][1] and mes[k][1] - mes[k][0] >= analyse.ECART_MINIMAL.get(k, 4):
+            pistes.append((4 + 4 * (1 - mes[k][0] / mes[k][1]), k, f"à 9 min, {moteur.milliers(mes[k][0])} {quoi}, contre {moteur.milliers(mes[k][1])} en face.", None))
+    if "structures" in mes and mes["structures"][0] < .7 * mes["structures"][1]:
+        pistes.append((4 + 5 * (1 - mes["structures"][0] / mes["structures"][1]), "structures", f"{rond(mes['structures'][0])} dégâts aux structures, contre {rond(mes['structures'][1])} en moyenne dans l'équipe.", None))
+    if "participation" in mes and mes["participation"][0] < .7 * mes["participation"][1]:
+        pistes.append((4 + 5 * (1 - mes["participation"][0] / mes["participation"][1]), "participation", f"tu participes à {round(mes['participation'][0])} % des kills, contre {round(mes['participation'][1])} % pour tes coéquipiers.", None))
+    for k, quoi in (("jungle9", "souls de jungle"), ("caisses9", "souls de caisses"), ("structures9", "dégâts aux structures")):
+        if k in mes and mes[k][0] < .8 * MEILLEURS[k]:
+            pistes.append((3 * (1 - mes[k][0] / MEILLEURS[k]), k, f"à 9 min, {moteur.milliers(mes[k][0])} {quoi}. Les meilleurs du monde : {moteur.milliers(MEILLEURS[k])}.", None))
+    return pistes

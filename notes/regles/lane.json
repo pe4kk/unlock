@@ -38,7 +38,7 @@
   "quoi_faire": "Après quelques waves, regarde où les sbires se battent. Chez eux, tu gagnes : mets la pression. Au milieu, c'est égal : reste propre. Chez toi, tu perds : pense d'abord à tes souls.",
   "erreur": "Ne regarder que les Guardians. Le tien peut tomber en premier alors que tu as plus de souls qu'eux.",
   "details": "Deux autres signes : qui a le plus de vie, et qui a le plus de souls. Pour AVG, gagner sa lane, c'est avoir plus de souls qu'eux à deux et faire tomber leur Guardian assez tôt.",
-  "pour": ["structures9", "souls9"],
+  "pour": ["souls9"],
   "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 386, "quoi": "les signes d'une lane gagnée"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 625, "quoi": "reconnaître une lane à égalité"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 837, "quoi": "en retard, les souls d'abord"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 210, "quoi": "ce que veut dire gagner"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 815, "quoi": "ce qui montre que tu perds"}],
   "groupe": "Lire ta lane",
   "niveau": "general",

@@ -2,7 +2,8 @@
 
 ## Fait
 
-- Analyse automatique de chaque partie, profil, objectif sur 5 parties, tournant des défaites.
+- Analyse automatique de chaque partie, profil, objectif sur 5 parties.
+- Un bilan de dix lignes par partie : le tournant sur la mini-map, le point fort, deux choses à travailler (`recit.py`).
 - Pop-up à chaque mort, environ 35 secondes après.
 - 61 conseils tirés de vidéos, chacun avec un schéma sur la vraie carte ou avec de vraies images du jeu.
 - Pour chaque mort : l'endroit, qui était autour, la cause principale, le conseil qui y répond.

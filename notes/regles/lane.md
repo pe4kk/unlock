@@ -49,7 +49,7 @@ Après quelques waves, regarde où les sbires se battent. Chez eux, tu gagnes : 
 
 **Erreur fréquente :** Ne regarder que les Guardians. Le tien peut tomber en premier alors que tu as plus de souls qu'eux.
 
-**Corrige :** dégâts aux structures à 9 min, souls à 9 min
+**Corrige :** souls à 9 min
 
 ▶ [How to Win Your Lane (Metro Deadlock), 6:26](https://www.youtube.com/watch?v=cvj2B44dt10&t=386s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 10:25](https://www.youtube.com/watch?v=cvj2B44dt10&t=625s)  

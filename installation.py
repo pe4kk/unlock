@@ -79,7 +79,7 @@ def demander_cle(config):
         webbrowser.open("https://aistudio.google.com/apikey")
         cle = input("Colle ta clé ici (clic droit), puis Entrée. Entrée seule pour continuer sans : ").strip().strip('"')
         if not cle:
-            print("Sans clé, tes statistiques marchent, mais pas les vidéos ni les commentaires.")
+            print("Sans clé, tes statistiques marchent, mais pas les vidéos.")
             return
         cles = {"gemini": cle}
 
