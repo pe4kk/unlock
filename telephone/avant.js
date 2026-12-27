@@ -43,4 +43,18 @@ for (const k of ["pushState", "replaceState"]) {
   const vrai = history[k].bind(history);
   history[k] = (...a) => { try { vrai(...a); } catch { /* tant pis pour l'adresse */ } };
 }
+// La page publique, laissée ouverte ou gardée sur l'écran d'accueil, prend la nouvelle version quand on y revient.
+if (PUBLIQUE) {
+  const ici = document.documentElement.dataset.version;
+  const verifier = async () => {
+    if (document.visibilityState !== "visible") return;
+    try {
+      const v = await (await vraiFetch("telephone/version.json", {cache: "no-store"})).json();
+      if (!/^\w{10}$/.test(v) || v === ici || sessionStorage.getItem("version") === v) return;
+      sessionStorage.setItem("version", v);  // un seul essai par version
+      location.replace(`${location.pathname}?v=${v}${location.hash}`);
+    } catch { /* hors ligne : la page déjà là suffit */ }
+  };
+  document.addEventListener("visibilitychange", verifier); verifier();
+}
 if (!location.hash) history.replaceState(null, "", "#/nouveautes");

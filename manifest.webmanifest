@@ -6,8 +6,8 @@
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#10171a",
- "theme_color": "#10171a",
+ "background_color": "#1d0c11",
+ "theme_color": "#260f15",
  "icons": [
   {
    "src": "telephone/icone-192.png",

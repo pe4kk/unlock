@@ -44,6 +44,12 @@ def publique():
     for f in ("nouveautes.css", "avant.js", "nouveautes.js"): t = t.replace(f'"{f}"', f'"telephone/{f}"')
     t = t.replace('<link rel="stylesheet"', '<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">\n<link rel="manifest" href="manifest.webmanifest">\n'
                   '<meta name="theme-color" content="#260f15">\n<meta name="apple-mobile-web-app-title" content="Unlock">\n<link rel="stylesheet"', 1)
+    # Une page gardée ouverte sur le téléphone resterait à l'ancienne version : avant.js compare ce numéro et recharge.
+    fichiers = sorted(set(re.findall(r'(?:src|href)="((?:interface|telephone)/[^"]+)"', t)))
+    version = hashlib.sha1(b"".join([t.encode()] + [(RACINE / f).read_bytes() for f in [*fichiers, "telephone/public.json", "telephone/journal.json"]])).hexdigest()[:10]
+    for f in fichiers: t = t.replace(f'"{f}"', f'"{f}?v={version}"')
+    t = t.replace("data-publique>", f'data-publique data-version="{version}">')
+    (ICI / "version.json").write_text(json.dumps(version) + "\n", "utf-8")
     (RACINE / "index.html").write_text(t, "utf-8")
     (RACINE / ".nojekyll").touch()
 
