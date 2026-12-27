@@ -63,7 +63,7 @@ footer{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;ma
 .morts .ouvre{display:grid;grid-template-columns:28px 40px minmax(0,1.2fr) minmax(0,1fr);gap:12px;align-items:center;width:100%;padding:9px 14px 9px 8px;border-radius:10px}
 .morts .ouvre:hover{background:#222d31}.morts .choisie{background:var(--creux)}
 .numero{width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--or);color:var(--fond);font-weight:600;font-size:15px}
-.constat{color:var(--doux);font-size:16px}.constat.mal{color:var(--mal);font-weight:600}
+.constat{color:var(--doux);font-size:16px}.constat.mal{color:var(--mal);font-weight:600}.constat.bien{color:var(--bien);font-weight:600}.tri{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 12px}
 .plus{display:none;padding:2px 16px 14px 100px}.choisie .plus{display:block}
 
 .comparaison+.comparaison,.comparaison+p{margin-top:16px}

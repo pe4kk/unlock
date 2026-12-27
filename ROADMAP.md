@@ -27,6 +27,12 @@
 
 ## 3. Ensuite
 
+- **Entraîner le jugement d'Unlock.** Chaque critère passe un examen avant de servir de reproche : les meilleurs joueurs font-ils
+  vraiment moins souvent cette « erreur » ? On le choisit sur une moitié des parties, on le vérifie sur l'autre, et on le retire s'il échoue.
+  Fait pour les morts : « en infériorité » a échoué (autant chez les meilleurs) et a été remplacé. Reste à faire : jungle, caisses,
+  structures, combats manqués.
+  Puis comparer ses verdicts à l'avis du joueur sur ses propres morts, et à celui des coachs dans les vidéos d'analyse.
+  Enfin, apprendre des meilleurs ce qu'ils font dans la même situation, au lieu d'écrire les règles à la main.
 - **Une seule consigne en direct** : la page de la partie en cours donne jusqu'à trois ordres à la fois (reculer, acheter,
   frapper une structure). À vérifier en vraie partie, puis garder le plus utile et replier le reste.
 - **Des concepts expliqués en 3D** : les trois lanes existent en 3D (`lanes3d/`) et se filment aussi à hauteur de rue. Premier essai :

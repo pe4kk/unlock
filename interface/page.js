@@ -193,9 +193,21 @@ function revient(liste) {
   return {n: de(k).length, mot: COMPTEUR[k], conseil: donnes.sort((a, b) => fois(b) - fois(a))[0]};
 }
 function constat(m) {
+  const v = m.verdict;
+  if (v?.genre === "echangee") return el("span", "constat bien", v.kills && v.kills >= v.perdus ? `Échangée contre ${pluriel(v.kills, "kill")}` : `Pendant ce temps : ${compter(v.gagne)}`);
+  if (v?.genre === "ensemble") return el("span", "constat", "Combat perdu à plusieurs");
   if (m.points.length) return el("span", "constat mal", m.points[0].titre);
   if (m.tot) return el("span", "constat", "Début de lane : non compté");
-  return el("span", "constat", "Pas d'erreur évidente");
+  return el("span", "constat", "Rien ne prouve une erreur");
+}
+const compter = noms => [...new Set(noms)].map(n => `${noms.filter(x => x === n).length} ${n}`).join(", ");
+// Mourir n'est pas toujours une erreur : on sépare ce qui pouvait s'éviter du reste.
+function tri(p) {
+  const n = g => p.morts.filter(m => m.verdict?.genre === g).length, total = p.morts.filter(m => m.verdict).length;
+  if (total < 2) return null;
+  const [e, c, i, v] = ["echangee", "ensemble", "indecise", "evitable"].map(n);
+  return el("p", "tri", ...[[v, "évitable", "mal"], [e, "échangée", "bien"], [c, `perdue${c > 1 ? "s" : ""} à plusieurs`, ""], [i, "sans erreur prouvée", ""]].filter(x => x[0])
+    .map(([k, mot, ton]) => el("span", `constat ${ton}`, `${k} ${mot}${k > 1 && ton ? "s" : ""}`)));
 }
 function morts(p) {
   if (!p.morts.length) return el("p", "vide", p.recit ? "Aucune mort dans cette partie. Ce qu'il reste à travailler est dans le bilan, au-dessus." : "Aucune mort dans cette partie.");
@@ -213,7 +225,7 @@ function morts(p) {
   });
   montrer(null);
   const r = p.comptee && revient(p.morts);
-  return el("div", "", r ? el("p", "revient", el("b", "", `${r.n} morts sur ${p.morts.length} ${r.mot}. `), ...(r.conseil ? ["Le conseil : ", versConseil(r.conseil.onglet, r.conseil.titre)] : [])) : null, el("div", "deux", place, liste));
+  return el("div", "", tri(p), r ? el("p", "revient", el("b", "", `${r.n} morts sur ${p.morts.length} ${r.mot}. `), ...(r.conseil ? ["Le conseil : ", versConseil(r.conseil.onglet, r.conseil.titre)] : [])) : null, el("div", "deux", place, liste));
 }
 
 // ---------------------------------------------------------------- graphiques

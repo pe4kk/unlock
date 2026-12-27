@@ -18,7 +18,7 @@ LOIN = 80            # mètres : au-delà, tu n'étais pas dans ce combat
 SUITE = 90           # secondes : ce qui tombe juste après un combat
 APRES_LANE = 12 * 60
 LANE = {1: "jaune", 5: "jaune", 3: "bleue", 7: "bleue", 4: "verte", 8: "verte"}  # numéros de Valve, vérifiés sur dix parties
-POIDS = {"Guardian": 1, "Base Guardian": 1, "Walker": 2, "Shrine": 3, "Patron": 4, "Mid Boss": 3}
+POIDS = analyse.POIDS
 # À 9 min. Violet et Paradox : 23 et 55 joueurs du haut des classements du héros, 229 et 546 parties d'après City Never Sleeps (moyenne de chacun, puis médiane).
 # Les autres héros : average, Lomein et MikaelS, voir PROS dans page.js.
 MEILLEURS = {"Violet": ("Les meilleures Violet", {"caisses9": 500, "jungle9": 440, "structures9": 900}),
@@ -248,12 +248,13 @@ def a_travailler(b, c, dits, loin, ou, dans):
         lieu = ou(loin(f)[2:4])
         pistes.append((5 + 1.5 * len(rates) + f["perdus"] - f["tues"], "participation", (f"{len(rates)} combats perdus sans toi. " if len(rates) > 1 else "un combat perdu sans toi. ")
                        + f"À {horodatage(f['debut'])}, {f['perdus']} alliés meurent pendant que tu es à {10 * round(loin(f)[5] / 10)} m{f', {lieu}' if lieu else ''}.", f))
+    verdicts = {m["seconde"]: (m.get("verdict") or {}).get("genre") for m in b["morts"]}
     for t, d in c["miennes"]:
         perdu = [p for p in dans(t, t + d, False) if not any(f["debut"] <= p[0] <= f["fin"] + SUITE for f in dits)]
-        if t >= APRES_LANE and valeur(perdu) >= 2:
+        if t >= APRES_LANE and valeur(perdu) >= 2 and verdicts.get(t) in (None, "evitable", "indecise"):  # un combat perdu à plusieurs n'est pas ta faute
             pistes.append(((4 if abs(ecart(b, t)) < 25000 else 0) + valeur(perdu), "morts", f"ta mort à {horodatage(t)} dure {d} s. Pendant ce temps, vous perdez {butin(perdu)}.", None))
     n = len(b["morts"])
-    for k, texte in (("isolee", "tu étais seul en zone ennemie"), ("inferiorite", "ils étaient au moins 2 de plus que vous"), ("enchainee", "tu venais de revenir, depuis moins de 90 s")):
+    for k, texte in (("isolee", "tu étais seul en zone ennemie, et ça n'a rien rapporté"), ("inferiorite", "ils étaient déjà 2 de plus que vous 10 s avant"), ("enchainee", "tu venais de revenir, depuis moins de 90 s")):
         fois = sum(k in m["erreurs"] for m in b["morts"])
         if fois >= 2:
             pistes.append((3 + 1.5 * fois + 3 * fois / n, k, f"{'à chacune' if fois == n else f'à {fois}'} de tes {n} morts, {texte}.", None))

@@ -22,8 +22,9 @@ FAITS = {  # tout ce qu'une règle peut demander. Un fait inconnu dans une parti
     "minute": (NOMBRE, "minute de la mort"),
     "heros": (TEXTE, "ton héros"),
     "tueur": (TEXTE, "le héros qui t'a tué"),
-    "allies": (NOMBRE, "alliés à moins de 35 m"),
-    "ennemis": (NOMBRE, "ennemis à moins de 35 m, tueur compris"),
+    "allies": (NOMBRE, "alliés à moins de 35 m, dix secondes avant la mort"),
+    "ennemis": (NOMBRE, "ennemis à moins de 35 m"),
+    "verdict": (TEXTE, "evitable, echangee, ensemble ou indecise"),
     "ecart": (NOMBRE, "ennemis de plus que ton groupe, toi compris"),
     "chez_eux": (OUI_NON, "du côté ennemi de la carte"),
     "lieu": (TEXTE, "lane, jungle, centre, base ou base ennemie"),
@@ -99,13 +100,16 @@ def points(faits):
         trouves.append({"titre": titre, "texte": texte, "mesure": mesure})
     allies, ennemis, seconde, duree = f.get("allies"), f.get("ennemis", 0), f.get("seconde", 0), f.get("duree", 0)
     if seconde >= analyse.FIN_DE_LANE and allies is not None:
-        if allies == 0 and f.get("chez_eux") and ennemis:
+        verdict = f.get("verdict")
+        if verdict not in (None, "evitable"):
+            pass  # échangée, perdue à plusieurs, ou rien ne le prouve : pas une erreur de placement
+        elif allies == 0 and f.get("chez_eux") and (ennemis or verdict):
             dire("isolee", f"Seul contre {ennemis} chez eux" if ennemis > 1 else "Seul en zone ennemie",
-                 "Avant d'avancer, vérifie qu'un allié peut venir t'aider.")
-        elif ennemis >= allies + (3 if allies else 2):
+                 "C'était déjà vrai 10 s avant. Avant d'avancer, vérifie qu'un allié peut venir t'aider.")
+        elif ennemis >= allies + (3 if allies and not verdict else 2):
             dire("inferiorite", f"Vous étiez {allies + 1} contre {ennemis}" if allies else f"Seul contre {ennemis}",
-                 "Quand le compte n'est pas bon, recule tout de suite.")
-    if f.get("revenu") and duree < 90:
+                 "C'était déjà vrai 10 s avant. Quand le compte n'est pas bon, recule tout de suite.")
+    if f.get("revenu") and duree < 90 and f.get("verdict") not in ("echangee", "ensemble"):
         dire("enchainee", f"Mort {5 * round(duree / 5)} s après ton retour", "Rejoins d'abord un allié avant de te battre.")
     if f.get("souls", 0) >= 1600 and f.get("part_souls", 0) >= 15:
         dire("souls20", f"{milliers(f['souls'])} souls non dépensées", "Achète avant de repartir te battre.")

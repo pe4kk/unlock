@@ -176,27 +176,33 @@ class Suivi:
         duree = (tick - depart["tick"]) / TICKS
         ici = self._ou(moi, tick)
         auteur = next((j for j in self.joueurs.values() if tueur is not None and j["pion"] & MASQUE == tueur), None)
-        allies = ennemis = None
-        avance, autour = False, []
+        avant10 = tick - analyse.RECUL * TICKS  # le danger se juge quand on pouvait encore choisir
+        la, allies, ennemis = self._ou(moi, avant10), None, None
+        avance, autour, morts = False, [], {True: 0, False: 0}
         if ici:
-            allies = ennemis = 0
+            allies, ennemis = (0, 0) if la and la[2] else (None, None)
             for j in self.joueurs.values():
+                q, chute = self._ou(j, avant10), next((t for (t, v) in self.kills if v == j["pion"] & MASQUE and abs(t - tick) <= analyse.ECHANGE * TICKS), None)
+                ou = chute is not None and j is not moi and self._ou(j, chute)
+                morts[j["equipe"] == moi["equipe"]] += bool(ou) and math.dist(ici[:2], ou[:2]) <= 80 * analyse.UNITES_PAR_METRE
+                if allies is not None and j is not moi and q and q[2] and math.dist(la[:2], q[:2]) <= analyse.RAYON * analyse.UNITES_PAR_METRE:
+                    allies, ennemis = allies + (j["equipe"] == moi["equipe"]), ennemis + (j["equipe"] != moi["equipe"])
                 p = self._ou(j, tick)
                 if j is moi or not p or not p[2]:
                     continue
                 proche = math.dist(ici[:2], p[:2]) <= analyse.RAYON * analyse.UNITES_PAR_METRE
-                if j["equipe"] == moi["equipe"]:
-                    allies += proche
-                else:
-                    ennemis += proche or j is auteur
                 if proche or j is auteur:  # les noms seulement : jamais la position d'un ennemi en pleine partie
                     autour.append([j["heros"], j["equipe"] == moi["equipe"]])
             # Même bande neutre qu'après la partie, voir MILIEU dans analyse.py.
-            avance = ici[1] * (1 if moi["equipe"] == EQUIPES[0] else -1) > 0.12 * analyse.CARTE
+            avance = (la or ici)[1] * (1 if moi["equipe"] == EQUIPES[0] else -1) > 0.12 * analyse.CARTE
+        verdict = None
+        if allies is not None:
+            mal = allies == 0 and avance or ennemis > allies + 1
+            verdict = "echangee" if morts[False] and morts[False] >= morts[True] else "evitable" if mal else "ensemble" if morts[True] else "indecise"
         gains = {k: fin[k] - depart[k] for k in ("valeur", "structures", "kills", "assists")}
         avant = [p for p in self.lieux[fin["pion"] & MASQUE] if p[0] <= tick - 15 * TICKS]
         faits = {
-            "seconde": int(seconde), "allies": allies, "ennemis": ennemis, "chez_eux": avance if ici else None,
+            "seconde": int(seconde), "allies": allies, "ennemis": ennemis, "chez_eux": avance if ici else None, "verdict": verdict,
             "duree": round(duree), "revenu": revenu is not None, "souls": fin["souls"], "valeur": fin["valeur"],
             "vie": 100 * avant[-1][3] if avant and duree > 15 else None,
             "ultime": bool(fin["ultime"] and (fin["ultime_fin"] or 0) < heure - 15),

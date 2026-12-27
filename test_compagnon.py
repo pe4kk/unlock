@@ -94,8 +94,27 @@ class Analyse(unittest.TestCase):
 
     def test_inferiorite_et_tueur_lointain(self):
         proches = [joueur(2, 0, 280), joueur(8, 1, 305), joueur(9, 1, 305)]
-        self.assertEqual(self.erreurs([mort(900)], *proches, joueur(7, 1, 360)), [["inferiorite"]])
-        self.assertEqual(self.erreurs([mort(900)], *proches, joueur(6, 1, 360)), [[]])
+        self.assertEqual(self.erreurs([mort(900)], *proches, joueur(7, 1, 330)), [["inferiorite"]])
+        self.assertEqual(self.erreurs([mort(900)], *proches, joueur(7, 1, 360)), [[]])  # personne ne le voyait 10 s avant
+
+    def genre(self, *autres, moi=300, **k):
+        b = analyser(partie([joueur(1, 0, moi, [mort(900)]), *autres], **k))
+        return b["morts"][0]["verdict"]["genre"], b["morts"][0]["erreurs"]
+
+    def test_une_mort_n_est_pas_toujours_une_erreur(self):
+        ennemi, a_deux = joueur(7, 1, 310), joueur(2, 0, 290)
+        self.assertEqual(self.genre(ennemi), ("evitable", ["isolee"]))
+        tue = joueur(8, 1, 310, [mort(890, metres=310)])
+        self.assertEqual(self.genre(ennemi, tue), ("echangee", []))  # un kill contre ta mort
+        self.assertEqual(self.genre(ennemi, objectives=[{"team": 1, "team_objective_id": 7, "destroyed_time_s": 910}]), ("echangee", []))
+        allie = joueur(2, 0, 290, [mort(905, metres=290)])
+        self.assertEqual(self.genre(ennemi, allie), ("ensemble", []))
+        self.assertEqual(self.genre(ennemi, a_deux), ("indecise", []))
+
+    def test_le_danger_arrive_trop_tard_pour_etre_vu(self):
+        arrive = [joueur(p, 1, lambda t: 310 if t >= 895 else 390) for p in (7, 8, 9)]
+        self.assertEqual(self.genre(joueur(2, 0, 290), *arrive), ("indecise", []))
+        self.assertEqual(self.genre(joueur(2, 0, 290), *[joueur(p, 1, 310) for p in (7, 8, 9)]), ("evitable", ["inferiorite"]))
 
     def test_morts_enchainees(self):
         self.assertEqual(self.erreurs([mort(600), mort(700), mort(900)], joueur(2, 0, 280)), [[], ["enchainee"], []])
@@ -124,7 +143,7 @@ class Analyse(unittest.TestCase):
 
     def test_faits_d_une_mort(self):
         m = analyser(partie([joueur(1, 0, 300, [mort(900)]), joueur(2, 0, 280), joueur(7, 1, 310)]))["morts"][0]
-        self.assertEqual(m["faits"], {"seconde": 900, "allies": 1, "ennemis": 1, "chez_eux": True, "duree": 900,
+        self.assertEqual(m["faits"], {"seconde": 900, "allies": 1, "ennemis": 1, "chez_eux": True, "verdict": "indecise", "duree": 900,
                                       "revenu": False, "vie": 100})
         self.assertEqual(sorted((h, allie) for h, allie, *_ in m["autour"]), [("Haze", False), ("Haze", True)])
 

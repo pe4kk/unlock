@@ -5,11 +5,13 @@ import statistics
 
 from coach import Erreur, horodatage
 
-VERSION = 8               # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 9               # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
 MILIEU = 0.16          # au milieu de la carte, on n\'est chez personne : ni avancé, ni à l\'abri
+ECHANGE, RECUL = 20, 10  # secondes : un kill vaut échange à 20 s près ; le danger se juge 10 s avant la mort
+POIDS = {"Guardian": 1, "Base Guardian": 1, "Walker": 2, "Shrine": 3, "Patron": 4, "Mid Boss": 3}
 FIN_DE_LANE = 8 * 60
 BILAN_DE_LANE = 9 * 60    # Valve fait un relevé à cette minute
 MORTS = ("isolee", "inferiorite", "enchainee")
@@ -117,7 +119,56 @@ def bases(joueurs, trajets):
     return lieux
 
 
-def morts_de(moi, joueurs, trajets, lieux):
+def prises_de(info):
+    """[instant, l'équipe qui prend, le nom] : structures et Mid Boss, sans la fin de la partie."""
+    return ([[o["destroyed_time_s"], 1 - o["team"], nom_objectif(o["team_objective_id"])] for o in info.get("objectives") or []
+             if o.get("destroyed_time_s") and o["team_objective_id"]]
+            + [[b["destroyed_time_s"], b.get("team_claimed"), "Mid Boss"] for b in info.get("mid_boss") or [] if b.get("destroyed_time_s")])
+
+
+def juger(m, moi, joueurs, trajets, lieux, prises):
+    """Une mort n'est pas une erreur en soi. Que voyait-on dix secondes avant, et qu'a-t-elle rapporté ?
+
+    Règle choisie sur 287 parties et 16 751 morts : les meilleurs meurent presque aussi souvent que les autres en échange de
+    quelque chose, ou dans un combat perdu à plusieurs. Ils meurent nettement moins de façon évitable."""
+    t, ici = m["game_time_s"], m.get("death_pos")
+    retour = t + (m.get("death_duration_s") or 0)
+    kills = perdus = 0
+    for j in joueurs:
+        for d in j.get("death_details") or [] if j is not moi else []:
+            p = d.get("death_pos")
+            if ici and p and abs(d["game_time_s"] - t) <= ECHANGE and math.dist((ici["x"], ici["y"]), (p["x"], p["y"])) <= 80 * UNITES_PAR_METRE:
+                kills += j["team"] != moi["team"]
+                perdus += j["team"] == moi["team"]
+    gagne = [n for s, e, n in prises if e == moi["team"] and t - ECHANGE <= s <= retour + 15]
+    cede = [n for s, e, n in prises if e != moi["team"] and t <= s <= retour + 15]
+    avant = entourage(moi, t - RECUL, joueurs, trajets, lieux) if en_vie(moi, t - RECUL) else None
+    seul = bool(avant and avant["allies"] == 0 and avant["chez_eux"])
+    moins = bool(avant and avant["ennemis"] > avant["allies"] + 1)
+    if kills and kills >= perdus or gagne and sum(map(POIDS.get, gagne)) >= sum(map(POIDS.get, cede)):
+        genre = "echangee"
+    elif seul or moins:
+        genre = "evitable"
+    else:
+        genre = "ensemble" if perdus else "indecise"
+    return {"genre": genre, "seul": seul, "moins": moins, "kills": kills, "perdus": perdus, "gagne": gagne, "avant": avant}
+
+
+def entourage(moi, t, joueurs, trajets, lieux):
+    """Alliés et ennemis en vie autour d'un joueur, et de quel côté de la carte il est."""
+    ici = trajets.position(moi["player_slot"], t)
+    adverses = [l for e, l in lieux.items() if e != moi["team"]]
+    if not ici or not adverses or moi["team"] not in lieux:
+        return None
+    n = {True: 0, False: 0}
+    for j in joueurs:
+        p = trajets.position(j["player_slot"], t) if j is not moi and en_vie(j, t) else None
+        n[j["team"] == moi["team"]] += bool(p) and math.dist(ici, p) <= RAYON * UNITES_PAR_METRE
+    a, b = lieux[moi["team"]], adverses[0]
+    return {"allies": n[True], "ennemis": n[False], "chez_eux": math.dist(ici, a) - math.dist(ici, b) > MILIEU * math.dist(a, b)}
+
+
+def morts_de(moi, joueurs, trajets, lieux, prises=()):
     par_place = {j["player_slot"]: j for j in joueurs}
     morts, retour = [], None
     for m in sorted(moi.get("death_details") or [], key=lambda m: m["game_time_s"]):
@@ -144,19 +195,19 @@ def morts_de(moi, joueurs, trajets, lieux):
                 a, b = lieux[moi["team"]], adverses[0]
                 avance = math.dist(ici, a) - math.dist(ici, b) > MILIEU * math.dist(a, b)
         erreurs = []
-        if t >= FIN_DE_LANE and allies is not None:
-            if allies == 0 and avance:  # seul de son côté de la carte, mourir n'est pas plus fréquent
-                erreurs.append("isolee")
-            if ennemis > allies + 1:
-                erreurs.append("inferiorite")
-        if retour is not None and t - retour < 90:
+        verdict = juger(m, moi, joueurs, trajets, lieux, prises) if t >= FIN_DE_LANE and allies is not None else None
+        if verdict and verdict["genre"] == "evitable":
+            erreurs += ["isolee"] * verdict["seul"] + ["inferiorite"] * verdict["moins"]
+        if retour is not None and t - retour < 90 and (not verdict or verdict["genre"] in ("evitable", "indecise")):
             erreurs.append("enchainee")
         duree = t - (retour or 0)
         retour_avant, retour = retour is not None, t + (m.get("death_duration_s") or 0)
         morts.append({"seconde": t, "allies": allies, "ennemis": ennemis, "avance": avance,
                       "carte": sur_carte(*ici) if ici else None, "autour": autour,
-                      "tueur": tueur["hero_id"] if tueur else None, "erreurs": erreurs,
+                      "tueur": tueur["hero_id"] if tueur else None, "erreurs": erreurs, "verdict": verdict,
+                      # Avec un verdict, les faits décrivent la situation dix secondes avant : là où on pouvait encore choisir.
                       "faits": {"seconde": t, "allies": allies, "ennemis": ennemis, "chez_eux": avance,
+                                **((verdict or {}).get("avant") or {}), "verdict": (verdict or {}).get("genre"),
                                 "duree": duree, "revenu": retour_avant,
                                 "vie": trajets.vie(moi["player_slot"], t - 15) if duree > 15 else None}})
     return morts
@@ -240,7 +291,8 @@ def analyser(partie, compte, noms):
     equipe = [j for j in joueurs if j["team"] == moi["team"]]
     lane = [j for j in joueurs if j["team"] != moi["team"] and moi.get("assigned_lane")
             and j.get("assigned_lane") == moi["assigned_lane"]] if duree >= BILAN_DE_LANE else []
-    morts = {j["player_slot"]: morts_de(j, joueurs, trajets, lieux) for j in equipe}
+    prises = prises_de(info)
+    morts = {j["player_slot"]: morts_de(j, joueurs, trajets, lieux, prises) for j in equipe}
     kills = max(1, sum(j.get("kills") or 0 for j in equipe))
 
     def mesurer(j):

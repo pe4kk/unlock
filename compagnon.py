@@ -438,7 +438,7 @@ class Compagnon:
         direct_vu, deja, morts = self.memoire.lire(f"direct-{bilan['id']}") or [], [], []
         for m in bilan["morts"]:
             vus = next((d for d in direct_vu if abs(d["seconde"] - m["seconde"]) <= 4), {})
-            faits = {**m["faits"], **{k: v for k, v in vus.items() if v is not None}, "heros": bilan["heros"],
+            faits = {**m["faits"], **{k: v for k, v in vus.items() if v is not None and not (m["faits"].get("verdict") and k in ("verdict", "allies", "ennemis", "chez_eux"))}, "heros": bilan["heros"],
                      "tueur": m["tueur"]}
             morts.append({k: v for k, v in m.items() if k != "faits"}
                          | self.expliquer(faits, m["carte"], bilan.get("sud"), regles, deja))
