@@ -70,7 +70,8 @@ Réglage habituel : `{"lane": "verte", "petit": true, "zoom": 1.35, "autour": [5
 Sans `vue`, la scène mesure 100 sur 70. Préfère une vraie image du jeu : `photo` vaut un nom de `PHOTOS`, dans
 `interface/schemas.js` (`pont`, `fosse`, `toit`, `égouts`, `vague`, `couloir`, `angle`, `taxi`, `avenue`, `rue`, `mur`, `poussee`…, deux conseils au plus par photo). Jamais de pion ni
 de flèche sur une photo : la 2D sur la 3D ne se lit pas (un test le refuse). Un cercle ou un mot suffit. Pour en ajouter une, choisis une des trois vues que YouTube sert pour
-chaque vidéo (`maxres1` à `maxres3`), avec sa chaîne, et cadre-la sans webcam ni minimap. L'image reste chez YouTube, elle
+chaque vidéo (`maxres1` à `maxres3`), avec sa chaîne, et cadre-la sans webcam ni minimap. Elle doit montrer la carte
+d'après « City Never Sleeps » (29 septembre 2026) : sur la minimap de l'image entière, un disque sombre rempli de carrés. L'image reste chez YouTube, elle
 n'est jamais copiée dans le dépôt, et sa source s'affiche toute seule sous le schéma. Ces noms marchent aussi comme images
 d'une `suite`, d'un `choix` ou d'une `frise`. `"mort Haze"` éteint le portrait d'un héros.
 

@@ -14,7 +14,7 @@ const JEU = {
 };
 // Vraies images du jeu : YouTube sert trois vues de chaque vidéo. [vidéo, vue, cadre x, y, largeur en %, chaîne, petit cadre].
 const PHOTOS = {
-  "à couvert": ["WNV0ubSdHXs", 3, 27, 12, 52, "DeadlockEliteVODs"], "à découvert": ["WNV0ubSdHXs", 2, 33, 20, 42, "DeadlockEliteVODs"], "vue d'en haut": ["VjswdS70VUQ", 1, 23, 14, 53, "The Amber Hand"],
+  "vue d'en haut": ["VjswdS70VUQ", 1, 23, 14, 53, "The Amber Hand"],
   hauteur: ["jKqXJfRawzc", 3, 26, 22, 40, "AndrewChicken"], ruelle: ["qi8css3PxxQ", 3, 28, 27, 40, "AVG"],
   pont: ["DEAb-LfSXq0", 1, 36, 25, 40, "Sensu"], fosse: ["rF_970WfWAc", 1, 14, 14, 64, "NitroNat2"],
   "petite pièce": ["EM2ekxpxz60", 1, 33, 17, 45, "J Vo"], "deux machines": ["TYk1kx_rK0w", 2, 6, 10, 55, "V3sr"],
@@ -31,8 +31,7 @@ const PHOTOS = {
 };
 // Les compteurs du jeu restés sur une photo : [x, y, largeur, hauteur] à couvrir, puis le décalage du morceau de la même photo qui les remplace, et son ombre.
 const RETOUCHES = {
-  vague: [[1, 51, 19, 18, -1, -16], [-3, -4, 106, 9, 0, 5.5]], mur: [[-6, 47.5, 20.6, 30, 52, 0, .42]], hauteur: [[-3, 58, 15, 16, 78, -9]], "vue d'en haut": [[-3, 51, 14, 21, 43, -38]],
-  "à couvert": [[-3, 58, 14, 14, 81, 0], [89, 54, 14, 17, -9, 0]], "à découvert": [[84, 2, 12, 14, -25, 0], [30.5, 60, 8, 8, 11, 0]], ruelle: [[-3, 55, 11, 12, 10, 0]],
+  vague: [[1, 51, 19, 18, -1, -16], [-3, -4, 106, 9, 0, 5.5]], mur: [[-6, 47.5, 20.6, 30, 52, 0, .42]], hauteur: [[-3, 58, 15, 16, 78, -9]], "vue d'en haut": [[-3, 51, 14, 21, 43, -38]], ruelle: [[-3, 55, 11, 12, 10, 0]],
   "petite pièce": [[28, 19.5, 10.5, 7, 0, 7], [14, 30.5, 6.5, 5, 0, -6]], "tire sur un sbire": [[44, 42, 8, 6.5, 9, 0]],
   "deux machines": [[-2, 48.5, 10, 5, 22, 0], [-3, 57, 12, 15, 21, 0], [8, 57, 10, 15, 10, 0], [27, 51, 10, 21, -10, 0], [36, 51, 8, 21, -17, 0]], machine: [[2, 49, 18, 20, 40, 0]], terrasse: [[-3, 14, 11, 6, 0, 8]],
 };
