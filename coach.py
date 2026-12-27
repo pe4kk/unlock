@@ -586,7 +586,7 @@ def verifier_a_l_image(base, gemini, video, fiches, maximum):
 def est_partie(v):
     """Une partie entière ou un stream, plutôt qu'un guide ou un coaching."""
     titre, chaine = (v["titre"] or "").lower(), (v["chaine"] or "").lower()
-    if re.search(r"\b(povs?|vods?|night shift|pro gameplay)\b", chaine):
+    if re.search(r"\b(povs?|vods?|night shift|pro gameplay|mikaels)\b", chaine):
         return True
     return bool(re.search(r"\b(pov|vod|full (match|game)|finals|scrim|livestream|stream)\b", titre)
                 and not re.search(r"guide|coach|review|comment|analy|expla|how to|tips|mistake", titre))

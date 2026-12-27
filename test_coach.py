@@ -195,6 +195,7 @@ class Tests(unittest.TestCase):
         self.assertTrue(partie("Why Lomein's Paradox is FEARED", "Cursed Apple POVs"))
         self.assertTrue(partie("Cloud9 vs YFP (Finals Match)", "Deadlock Night Shift"))
         self.assertTrue(partie("Average Mirage | DEADLOCK ETERNUS POV"))
+        self.assertTrue(partie("Am I washed on Paradox?", "MikaelS"))
         self.assertFalse(partie("How A Rank #1 Pro Theory Crafts Violet", "AVG"))
         self.assertFalse(partie("Pro Deadlock Vod Review", "Paz"))
         self.assertFalse(partie("VOD Reviewing my Viewers Episode 1 ! Beginner Macro Guide", "Tangerine"))
