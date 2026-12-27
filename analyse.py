@@ -5,7 +5,7 @@ import statistics
 
 from coach import Erreur, horodatage
 
-VERSION = 6               # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 7               # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -16,9 +16,15 @@ MORTS = ("isolee", "inferiorite", "enchainee")
 MESURES = {  # nom : vrai si plus haut veut dire mieux
     "isolee": False, "inferiorite": False, "enchainee": False, "morts": False,
     "structures": True, "degats": True, "participation": True, "souls20": True,
-    "souls9": True, "sbires9": True, "morts9": False,
+    "souls9": True, "sbires9": True, "morts9": False, "caisses9": True, "jungle9": True, "structures9": True,
 }
-FACE_A_FACE = ("souls9", "sbires9", "morts9")  # comparées aux adversaires de la lane, pas aux coéquipiers
+CAISSES = 12  # numéro de source des caisses et statues chez Valve ; gold_treasure est un bonus d'équipe, plus tard dans la partie
+FACE_A_FACE = {  # à 9 min, comparées aux adversaires de la lane, pas aux coéquipiers
+    "souls9": ("net_worth",), "sbires9": ("creep_kills",), "morts9": ("deaths",), "caisses9": ("caisses",),
+    "jungle9": ("gold_neutral_creep", "gold_neutral_creep_orbs"), "structures9": ("boss_damage",)}
+# Se comptent en « autant ou plus que la référence, dans tant de parties sur 5 ».
+AU_MOINS = ("structures", "structures9", "caisses9")
+ECART_MINIMAL = {"caisses9": 200, "jungle9": 200, "structures9": 500}  # en dessous, c'est du hasard, pas une erreur
 
 
 def sur_carte(x, y):
@@ -89,10 +95,16 @@ def en_vie(joueur, instant):
                    for m in joueur.get("death_details") or [])
 
 
+def lire(s, champ):
+    if champ == "caisses":
+        return sum((g.get("gold") or 0) + (g.get("gold_orbs") or 0) for g in s.get("gold_sources") or [] if g.get("source") == CAISSES)
+    return s.get(champ) or 0
+
+
 def releve(joueur, instant, champ="net_worth"):
     """Dernière valeur connue avant cet instant (Valve fait un relevé toutes les 3 à 5 minutes)."""
     r = [s for s in joueur.get("stats") or [] if s["time_stamp_s"] <= instant]
-    return (r[-1].get(champ) or 0) if r else 0
+    return lire(r[-1], champ) if r else 0
 
 
 def bases(joueurs, trajets):
@@ -180,13 +192,13 @@ def degats_subis(info, place, noms):
 
 
 ORIGINES = {"sbires": ("gold_lane_creep", "gold_lane_creep_orbs", "gold_denied"),
-            "jungle": ("gold_neutral_creep", "gold_neutral_creep_orbs"), "caisses": ("gold_treasure",),
+            "jungle": ("gold_neutral_creep", "gold_neutral_creep_orbs"), "caisses": ("caisses",), "objectifs": ("gold_treasure",),
             "kills": ("gold_player", "gold_player_orbs"), "structures": ("gold_boss", "gold_boss_orb")}
 
 
 def origine_des_souls(joueur):
     fin = (joueur.get("stats") or [{}])[-1]
-    return {k: sum(fin.get(c) or 0 for c in champs) for k, champs in ORIGINES.items()}
+    return {k: sum(lire(fin, c) for c in champs) for k, champs in ORIGINES.items()}
 
 
 def nom_objectif(numero):
@@ -256,10 +268,10 @@ def analyser(partie, compte, noms):
     a_moi, autres = mesurer(moi), [mesurer(j) for j in equipe if j is not moi]
     mesures = {k: [v, statistics.mean(x[k] for x in autres)] for k, v in a_moi.items()
                if v is not None and autres}
-    for k, champ in zip(FACE_A_FACE, ("net_worth", "creep_kills", "deaths")):
+    for k, champs in FACE_A_FACE.items():
         if lane:
-            mesures[k] = [releve(moi, BILAN_DE_LANE, champ),
-                          statistics.mean(releve(j, BILAN_DE_LANE, champ) for j in lane)]
+            total = lambda j: sum(releve(j, BILAN_DE_LANE, c) for c in champs)
+            mesures[k] = [total(moi), statistics.mean(total(j) for j in lane)]
     miennes = morts[moi["player_slot"]]
     victoire = moi["team"] == info.get("winning_team")
     coequipiers = [origine_des_souls(j) for j in equipe if j is not moi]
@@ -292,7 +304,7 @@ def revue(mesures):
     manques = []
     for k, (moi, reference) in mesures.items():
         if MESURES[k]:
-            if moi < 0.75 * reference:
+            if moi < 0.75 * reference and reference - moi >= ECART_MINIMAL.get(k, 0):
                 manques.append((1 - moi / reference, k))
         elif k != "morts" and moi >= 2 and moi >= 1.5 * reference:  # une seule mort ne prouve rien
             manques.append((1 - reference / moi, k))
@@ -329,11 +341,11 @@ def nouvel_objectif(bilans, dernier=None):
         if habitude >= 3:  # en dessous, il n'y a pas grand-chose à gagner
             choix.append((forces.get(k, {}).get("z", 0), -habitude, k,
                           {"cible": math.floor(habitude * 0.7), "habitude": round(habitude)}))
-    reussites = 5 * statistics.mean(b["mesures"]["structures"][0] >= b["mesures"]["structures"][1]
-                                    for b in recents)
-    if reussites < 4 and forces.get("structures", {}).get("z", 0) <= -1:
-        choix.append((forces["structures"]["z"], 0, "structures",
-                      {"cible": min(5, math.floor(reussites) + 1), "habitude": round(reussites)}))
+    for k in AU_MOINS:
+        paires = [b["mesures"][k] for b in recents if k in b["mesures"]]  # une partie très courte n'a pas de bilan de lane
+        reussites = 5 * statistics.mean(m >= r for m, r in paires) if paires else 5
+        if reussites < 4 and forces.get(k, {}).get("z", 0) <= -1:
+            choix.append((forces[k]["z"], 0, k, {"cible": round(reussites) + 1, "habitude": round(reussites)}))
     # Un objectif réussi laisse sa place ; un objectif raté peut revenir.
     if dernier and dernier["reussi"] and len(choix) > 1:
         choix = [c for c in choix if c[2] != dernier["axe"]]
@@ -345,14 +357,14 @@ def nouvel_objectif(bilans, dernier=None):
 
 def suivre(bilans, objectif):
     cases = []
-    for b in [b for b in bilans if b["date"] > objectif["depuis"]][:5]:
+    for b in [b for b in bilans if b["date"] > objectif["depuis"] and objectif["axe"] in b["mesures"]][:5]:
         moi, equipe = b["mesures"][objectif["axe"]]
-        if objectif["axe"] == "structures":
+        if objectif["axe"] in AU_MOINS:
             cases.append({"valeur": int(moi >= equipe), "ok": moi >= equipe})
         else:
             cases.append({"valeur": moi, "ok": moi <= objectif["cible"] / 5})
     total = sum(c["valeur"] for c in cases)
-    reussi = total >= objectif["cible"] if objectif["axe"] == "structures" else total <= objectif["cible"]
+    reussi = total >= objectif["cible"] if objectif["axe"] in AU_MOINS else total <= objectif["cible"]
     return {"cases": cases, "total": total, "fini": len(cases) == 5, "reussi": reussi}
 
 

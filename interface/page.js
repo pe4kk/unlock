@@ -49,6 +49,12 @@ const AXES = {
   structures: {but: o => `Frappe les structures plus que tes coéquipiers dans ${o.cible} parties sur 5`,
     conseil: "Après un kill ou un combat gagné, tape un Walker ou un Guardian avant de repartir farmer.",
     avant: o => `D'habitude : ${o.habitude} sur 5.`, total: t => `${t} sur 5`},
+  structures9: {but: o => `En lane, frappe leur Guardian plus qu'ils ne frappent le tien, dans ${o.cible} parties sur 5`,
+    conseil: "Ta wave est poussée ? Tire sur le Guardian avant de partir aux caisses.",
+    avant: o => `D'habitude : ${o.habitude} sur 5.`, total: t => `${t} sur 5`},
+  caisses9: {but: o => `En lane, casse plus de caisses que tes adversaires dans ${o.cible} parties sur 5`,
+    conseil: "Après 3 min, dès que ta wave est poussée, pars aux caisses et reviens pour la suivante.",
+    avant: o => `D'habitude : ${o.habitude} sur 5.`, total: t => `${t} sur 5`},
   isolee: {but: o => `Meurs seul en zone ennemie ${fois(o.cible)} au maximum en 5 parties`,
     conseil: "Avant de passer la moitié de la carte, demande-toi qui peut venir t'aider. Personne ? Attends."},
   inferiorite: {but: o => `Meurs en infériorité ${fois(o.cible)} au maximum en 5 parties`,
@@ -65,8 +71,10 @@ const MESURES = {
   isolee: "Morts seul en zone ennemie", inferiorite: "Morts en infériorité", enchainee: "Morts à peine revenu",
   participation: "Participation aux kills", souls20: "Souls à 20 min",
   souls9: "Souls à 9 min, sur ta lane", sbires9: "Sbires tués à 9 min, sur ta lane", morts9: "Morts avant 9 min",
+  caisses9: "Souls des caisses à 9 min", jungle9: "Souls de jungle à 9 min", structures9: "Dégâts aux structures à 9 min",
 };
-const EN_LANE = ["souls9", "sbires9", "morts9"];  // comparées aux adversaires de la lane
+const AU_MOINS = ["structures", "structures9", "caisses9"];  // réussi ou raté, partie par partie
+const EN_LANE = ["souls9", "sbires9", "morts9", "caisses9", "jungle9", "structures9"];  // comparées aux adversaires de la lane
 const face = k => EN_LANE.includes(k) ? "tes adversaires" : "tes coéquipiers";
 const PAR_THEME = {
   lane: EN_LANE, macro: ["structures", "souls20", "isolee", "enchainee"], combat: ["degats", "participation", "inferiorite"],
@@ -130,7 +138,7 @@ function objectif(d, reduit = false) {
   const a = AXES[o.axe], jouees = d.suivi.cases.filter(Boolean).length, suivi = el("ol", "suivi");
   for (let i = 0; i < 5; i++) {
     const c = d.suivi.cases[i];
-    const e = el("li", c ? (c.ok ? "ok" : "rate") : "", c ? (o.axe === "structures" ? (c.ok ? "✓" : "✗") : String(c.valeur)) : String(i + 1));
+    const e = el("li", c ? (c.ok ? "ok" : "rate") : "", c ? (AU_MOINS.includes(o.axe) ? (c.ok ? "✓" : "✗") : String(c.valeur)) : String(i + 1));
     e.setAttribute("aria-label", c ? `Partie ${i + 1} : ${c.ok ? "réussi" : "raté"}` : `Partie ${i + 1} à jouer`);
     suivi.append(e);
   }
@@ -265,7 +273,7 @@ function avance(p) {
   for (const [t, v] of [[a, p.tournant.avant], [z, p.tournant.apres]]) s.append(trait("circle", {cx: X(t), cy: Y(v), r: 5, fill: v >= 0 ? COULEURS.bien : COULEURS.mal, stroke: "#192225", "stroke-width": 2}));
   return el("div", "graphique", s);
 }
-const SOURCES = {sbires: ["Sbires", "sbire"], jungle: ["Jungle", "monstre"], caisses: ["Caisses", "caisse"], kills: ["Kills", "crane"], structures: ["Structures", "walker"]};
+const SOURCES = {sbires: ["Sbires", "sbire"], jungle: ["Jungle", "monstre"], caisses: ["Caisses", "caisse"], objectifs: ["Bonus d'équipe", "urne"], kills: ["Kills", "crane"], structures: ["Structures", "walker"]};
 JEU.crane = "shop/images/minimap/boss_marker_neutral";
 function origine(p) {
   const s = Object.entries(p.souls ?? {}).filter(([, v]) => v[0] || v[1]);
@@ -391,6 +399,22 @@ function lecteur(s, titre = "Voir le vrai moment", fond = null) {
     a.replaceWith(f); f.focus();
   });
   return a;
+}
+// Trois des meilleurs joueurs du monde, mesurés sur leurs parties publiques depuis City Never Sleeps (deadlock-api.com, 27 décembre 2026).
+const PROS = {noms: ["average", "Lomein", "MikaelS", "En face"], lignes: [
+  ["structures9", "Dégâts aux structures", [2124, 1830, 2163, 1015]], ["jungle9", "Souls de jungle", [1067, 1035, 915, 668]],
+  ["caisses9", "Souls des caisses", [809, 708, 821, 692]], ["denies", "Denies", [2.6, 2.3, 2.6, 1.2]], ["sbires9", "Sbires tués", [23.7, 20.8, 24.1, 23.1]]]};
+function pros() {
+  const p = etat.profil ?? {}, toi = PROS.lignes.some(([k]) => p[k]);
+  const table = el("table", "pros", el("thead", "", el("tr", "", el("th", "", ""), ...[...(toi ? ["Toi"] : []), ...PROS.noms].map(n => el("th", "", n)))),
+    el("tbody", "", ...PROS.lignes.filter(([k]) => !toi || p[k]).map(([k, nom, v]) => {
+      const titre = el("th", "", nom); titre.scope = "row";
+      return el("tr", "", titre, ...[...(toi ? [p[k]?.moi] : []), ...v].map((x, i, l) => el("td", toi && !i ? "toi" : i === l.length - 1 ? "face" : "", x == null ? "–" : k === "sbires9" ? String(Math.round(x)) : valeur(k, Math.round(x * 10) / 10))));
+    })));
+  table.style.setProperty("--colonnes", PROS.noms.length + toi);
+  return el("section", "tuile large", el("p", "", "Ils ne tuent pas plus de sbires que leurs adversaires. Ils tapent le Guardian deux fois plus, et remplissent leurs temps morts avec la jungle et les caisses."),
+    el("div", "table", table), el("p", "faire", "Ta wave est poussée ? Tire sur le Guardian, puis pars aux caisses. Reviens pour la wave suivante."),
+    el("p", "note", "Moyennes à 9 min sur 491 parties classées ou normales : 167 d'average, 154 de Lomein, 170 de MikaelS sur Paradox. « En face » : leurs adversaires de lane. Ce que font les meilleurs n'explique pas tout, mais ce sont surtout des choix, pas de la visée."));
 }
 // Les trois lanes de la carte actuelle, filmées en caméra libre. Seule l'image de York existe : les autres montrent leur plan.
 const SURVOLS = [["Broadway, la mid lane", "bleue", 167], ["Greenwich, la verte", "verte", 215], ["York, la jaune", "jaune", 294]];
@@ -607,7 +631,7 @@ function conseils(d, o) {
   const groupes = [...new Set(regles.filter(r => !priorites.includes(r)).map(groupe))];
   const cles = (PAR_THEME[o.nom] ?? []).filter(k => d.profil[k]);
   const ancre = (nom, i) => bouton("puce", () => $(`groupe-${i}`).scrollIntoView({block: "start"}), nom);
-  return [bandeau(o), parNiveau(o.regles), el("nav", "puces", ...(niveau ? [] : [bouton("puce", () => $("priorites").scrollIntoView({block: "start"}), titrePriorites())]), ...(survol ? [bouton("puce", () => $("survols").scrollIntoView({block: "start"}), "Les vraies lanes")] : []), ...groupes.map(ancre)),
+  return [bandeau(o), parNiveau(o.regles), el("nav", "puces", ...(niveau ? [] : [bouton("puce", () => $("priorites").scrollIntoView({block: "start"}), titrePriorites())]), ...(survol ? [bouton("puce", () => $("pros").scrollIntoView({block: "start"}), "Les meilleurs"), bouton("puce", () => $("survols").scrollIntoView({block: "start"}), "Les vraies lanes")] : []), ...groupes.map(ancre)),
     niveau ? null : Object.assign(el("h2", "", titrePriorites()), {id: "priorites"}),
     ...priorites.map((r, i) => {
       if (etroit()) { const c = pliable(r, heros, pourquoi(r), i + 1); if (!i) { c.open = true; c.remplir(); } return c; }  // au téléphone, le reste de la page doit rester proche
@@ -615,6 +639,7 @@ function conseils(d, o) {
       c.dataset.titre = r.titre; c.tabIndex = -1;
       return c;
     }),
+    ...(survol ? [Object.assign(el("h2", "", "Ce que font les meilleurs en lane"), {id: "pros"}), pros()] : []),
     ...(survol ? [Object.assign(el("h2", "", "Les vraies lanes, survolées"), {id: "survols"}), survols(ctx({}))] : []),
     ...groupes.flatMap((g, i) => {
       const liste = regles.filter(r => groupe(r) === g && !priorites.includes(r));

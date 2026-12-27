@@ -203,7 +203,8 @@ class Tests(unittest.TestCase):
 
     def test_reperes_mesures(self):
         """Les repères d'un joueur ne vont que dans la consigne de ses vidéos."""
-        for chaine, attendu in (("MikaelS", True), ("Cursed Apple POVs", False), ("Paz", False)):
+        for titre, chaine, attendu in (("Bombmaxxing", "MikaelS", True), ("Why Lomein's Paradox is FEARED", "Cursed Apple POVs", True),
+                                       ("Haze", "Cursed Apple POVs", False), ("Macro guide", "Paz", False)):
             vus = []
 
             class Faux:
@@ -212,7 +213,7 @@ class Tests(unittest.TestCase):
                 def json(self, parties, schema):
                     vus.append(parties[1]["text"])
                     return {"est_deadlock": True, "resume": "r", "deroule": [], "fiches": []}
-            v = {"id": "n9Cjz5WdHE4", "titre": "Bombmaxxing", "chaine": chaine}
+            v = {"id": "n9Cjz5WdHE4", "titre": titre, "chaine": chaine}
             coach.regarder_morceau(coach.ouvrir_base(":memory:"), Faux(), v, 0, 300, self.config)
             self.assertEqual("Repères mesurés" in vus[0], attendu)
             self.assertEqual("À copier" in vus[0], chaine != "Paz")

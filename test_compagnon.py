@@ -150,6 +150,30 @@ class Analyse(unittest.TestCase):
                 joueur(7, 1, 310, assigned_lane=1), joueur(9, 1, 310, assigned_lane=4)]
         self.assertEqual(analyser(partie(lane))["mesures"]["souls9"], [180, 7 * 180])
 
+    def test_caisses_et_guardian_en_lane(self):
+        """Valve range les caisses à part : gold_treasure est un bonus d'équipe, pas des caisses."""
+        moi, lui = joueur(1, 0, 300, assigned_lane=1), joueur(7, 1, 310, assigned_lane=1)
+        tot = {"time_stamp_s": 540, "boss_damage": 2000, "gold_neutral_creep": 300, "gold_neutral_creep_orbs": 50,
+               "gold_sources": [{"source": 12, "gold": 400, "gold_orbs": None}, {"source": 5, "gold": 90}]}
+        moi["stats"] = [tot, {**tot, "time_stamp_s": 1300, "gold_treasure": 1000, "boss_damage": 5000}]
+        b = analyser(partie([moi, lui, joueur(2, 0, 280)]))
+        self.assertEqual([b["mesures"][k][0] for k in ("caisses9", "jungle9", "structures9")], [400, 350, 2000])
+        self.assertEqual((b["souls"]["caisses"][0], b["souls"]["objectifs"][0]), (400, 1000))
+
+    def test_objectif_en_lane(self):
+        """Une partie trop courte, sans bilan de lane, ne compte pas dans l'objectif."""
+        parties = [bilan(i) for i in range(20)]
+        for i, p in enumerate(parties):
+            p["mesures"]["caisses9"] = [100 + i, 400]
+        o = a.nouvel_objectif(parties)
+        self.assertEqual((o["axe"], o["cible"], o["habitude"]), ("caisses9", 1, 0))
+        suite = [bilan(30), {**bilan(31), "mesures": {**bilan(31)["mesures"], "caisses9": [500, 400]}}]
+        s = a.suivre(parties + suite, o)
+        self.assertEqual((len(s["cases"]), s["total"], s["reussi"]), (1, 1, True))
+
+    def test_petits_ecarts_ignores(self):
+        self.assertEqual(a.revue({"caisses9": [0, 120], "structures9": [100, 2000]}), ["structures9"])
+
     def test_revue_seulement_ce_qui_a_manque(self):
         self.assertEqual(a.revue({"structures": [1000, 4000], "degats": [900, 1000], "souls20": [700, 1000],
                                   "isolee": [1, 0.2], "enchainee": [4, 1], "morts": [9, 1]}),

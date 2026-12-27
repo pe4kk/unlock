@@ -49,7 +49,7 @@ Après quelques waves, regarde où les sbires se battent. Chez eux, tu gagnes : 
 
 **Erreur fréquente :** Ne regarder que les Guardians. Le tien peut tomber en premier alors que tu as plus de souls qu'eux.
 
-**Corrige :** souls à 9 min
+**Corrige :** dégâts aux structures à 9 min, souls à 9 min
 
 ▶ [How to Win Your Lane (Metro Deadlock), 6:26](https://www.youtube.com/watch?v=cvj2B44dt10&t=386s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 10:25](https://www.youtube.com/watch?v=cvj2B44dt10&t=625s)  
@@ -210,7 +210,7 @@ L'un de vous quitte la lane environ 1 min 30 pour vider les caisses. L'autre tie
 
 **Erreur fréquente :** Rester à deux sur la lane et laisser toutes les caisses.
 
-**Corrige :** souls à 9 min, souls à 20 min
+**Corrige :** souls des caisses à 9 min, souls à 9 min, souls à 20 min
 
 ▶ [The Only Lane Guide (Shotty), 7:25](https://www.youtube.com/watch?v=SNmByf4pHHs&t=445s)  
 ▶ [The Only Lane Guide (Shotty), 8:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=520s)  
@@ -252,7 +252,7 @@ Avant d'aller aider une autre lane, envoie d'abord ta wave chez l'ennemi.
 
 **Erreur fréquente :** Partir en laissant la wave chez toi : tu perds des souls et ton Guardian.
 
-**Corrige :** dégâts aux structures, souls à 9 min
+**Corrige :** souls des caisses à 9 min, dégâts aux structures, souls à 9 min
 
 ▶ [How to Position (Midknight), 10:17](https://www.youtube.com/watch?v=c32x_V3a6qk&t=617s)  
 ▶ [You Can't Just Farm (Midknight), 11:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=705s)  
@@ -268,7 +268,7 @@ Choisis un trajet avec des caisses et des soins : tu gagnes des souls et tu vois
 
 **Erreur fréquente :** Courir tout droit et engager sans savoir où ils sont.
 
-**Corrige :** souls à 9 min, souls à 20 min
+**Corrige :** souls des caisses à 9 min, souls à 9 min, souls à 20 min
 
 ▶ [How to Position (Midknight), 10:34](https://www.youtube.com/watch?v=c32x_V3a6qk&t=634s)  
 ▶ [You Can't Just Farm (Midknight), 4:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=255s)  
@@ -372,7 +372,7 @@ Si tu as Healing Rite ou de la régénération, fais le tour des caisses pendant
 
 **Erreur fréquente :** Rentrer à la base alors que tu pouvais te soigner en farmant.
 
-**Corrige :** souls à 9 min
+**Corrige :** souls des caisses à 9 min, souls à 9 min
 
 ▶ [The Only Lane Guide (Shotty), 7:30](https://www.youtube.com/watch?v=SNmByf4pHHs&t=450s)  
 
@@ -608,7 +608,7 @@ Pars un peu avant, pour le vider dès qu'il apparaît. Ensuite, rentre te soigne
 
 **Erreur fréquente :** Laisser l'ennemi le prendre, ou rester blessé en lane pour quelques souls de plus.
 
-**Corrige :** souls à 9 min, morts avant 9 min
+**Corrige :** souls de jungle à 9 min, souls à 9 min, morts avant 9 min
 
 ▶ [Rank #1 Player Teaches Lane (AVG), 33:25](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2005s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 34:10](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2050s)  
@@ -626,7 +626,7 @@ Pousse la wave, avance avec elle et tire sur le Guardian. Un héros se soigne, u
 
 **Erreur fréquente :** Partir aux caisses pendant qu'ils sont blessés : ils se soignent, et ton avance disparaît.
 
-**Corrige :** dégâts aux structures, souls à 9 min
+**Corrige :** dégâts aux structures à 9 min, dégâts aux structures, souls à 9 min
 
 ▶ [Rank #1 Player Teaches Lane (AVG), 36:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2175s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 31:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1875s)  
@@ -745,7 +745,7 @@ Ils poussent chez toi : celui de vous deux qui nettoie le plus vite garde la wav
 
 **Erreur fréquente :** Rester à deux sous ton Guardian, sans rien farmer.
 
-**Corrige :** souls à 9 min
+**Corrige :** souls des caisses à 9 min, souls à 9 min
 
 ▶ [Rank #1 Player Teaches Lane (AVG), 5:45](https://www.youtube.com/watch?v=gqufCrjMaOY&t=345s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 14:23](https://www.youtube.com/watch?v=cvj2B44dt10&t=863s)  
@@ -762,7 +762,7 @@ Après 3 minutes, videz la wave ensemble. Puis partez chacun d'un côté casser 
 
 **Erreur fréquente :** Chercher un gros combat alors que personne n'a l'avantage, et prendre des dégâts pour rien.
 
-**Corrige :** souls à 9 min
+**Corrige :** souls des caisses à 9 min, souls à 9 min
 
 ▶ [How to Win Your Lane (Metro Deadlock), 11:04](https://www.youtube.com/watch?v=cvj2B44dt10&t=664s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 10:52](https://www.youtube.com/watch?v=cvj2B44dt10&t=652s)  
@@ -873,7 +873,7 @@ S'il s'en va après chaque wave, pousse la tienne plus vite. Puis tire sur son G
 
 **Erreur fréquente :** Le laisser farmer ses caisses sans que ça lui coûte rien.
 
-**Corrige :** dégâts aux structures, souls à 9 min
+**Corrige :** dégâts aux structures à 9 min, dégâts aux structures, souls à 9 min
 
 ▶ [How to Win Your Lane (Metro Deadlock), 11:34](https://www.youtube.com/watch?v=cvj2B44dt10&t=694s)  
 

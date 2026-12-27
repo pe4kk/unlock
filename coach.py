@@ -503,13 +503,18 @@ Sois très rigoureux : c'est souvent un des meilleurs joueurs du monde, et tout 
 
 
 # Ce que les chiffres publics disent déjà d'un joueur. Gemini cherche comment il le fait, sans rien inventer pour coller.
-REPERES = {"MikaelS": """
+REPERES = """
 
-Repères mesurés sur ses 170 parties de Paradox depuis le 29 septembre 2026, face à ses adversaires de lane :
-deux fois plus de dégâts aux structures à 9 minutes, et déjà quatre fois plus à 3 minutes ; deux fois plus de denies ;
-40 % de souls de jungle en plus à 9 minutes. Sa précision est la même que celle des autres très bons Paradox.
+Repères mesurés sur 491 parties de MikaelS, average et Lomein depuis le 29 septembre 2026, face à leurs adversaires de
+lane : deux fois plus de dégâts aux structures à 9 minutes, et déjà trois fois plus à 3 minutes ; deux fois plus de
+denies ; 50 % de souls de jungle en plus à 9 minutes ; mais pas plus de sbires tués.
 Note surtout COMMENT il y arrive : à quel moment exact de la wave il tire sur le Guardian, où il se place, quand il quitte
-la lane pour la jungle et quand il revient. Si l'extrait montre autre chose, écris ce que tu vois, pas ces repères."""}
+la lane pour la jungle et quand il revient. Si l'extrait montre autre chose, écris ce que tu vois, pas ces repères."""
+
+
+def reperes(v):
+    """Pour les vidéos de ces trois joueurs, sur leur chaîne ou celle d'un autre."""
+    return REPERES if re.search(r"\b(mikaels|lomein|average|avg)\b", f"{v['titre']} {v['chaine']}".lower()) else ""
 
 
 def secondes(minute):
@@ -604,7 +609,7 @@ def verifier_a_l_image(base, gemini, video, fiches, maximum):
 def est_partie(v):
     """Une partie entière ou un stream, plutôt qu'un guide ou un coaching."""
     titre, chaine = (v["titre"] or "").lower(), (v["chaine"] or "").lower()
-    if re.search(r"\b(povs?|vods?|night shift|pro gameplay|mikaels)\b", chaine):
+    if re.search(r"\b(povs?|vods?|night shift|pro gameplay|mikaels|lomein)\b", chaine):
         return True
     return bool(re.search(r"\b(pov|vod|full (match|game)|finals|scrim|livestream|stream)\b", titre)
                 and not re.search(r"guide|coach|review|comment|analy|expla|how to|tips|mistake", titre))
@@ -616,7 +621,7 @@ def regarder_morceau(base, gemini, v, debut, fin, config):
     try:
         r = gemini.json([partie_video(v["id"], startOffset=f"{debut}s", endOffset=f"{fin}s"),
                          {"text": f"Extrait : de {horodatage(debut)} à {horodatage(fin)} dans la vidéo. "
-                                  f"Donne les minutes dans la vidéo entière.\n\n{consigne_video(heros)}{CONSIGNE_PARTIE + REPERES.get(v['chaine'], '') if partie else ''}"}],
+                                  f"Donne les minutes dans la vidéo entière.\n\n{consigne_video(heros)}{CONSIGNE_PARTIE + reperes(v) if partie else ''}"}],
                         schema_fiches(heros))
     except TropLong:
         ajouter_consommation(base, fin - debut)  # Google l'a comptée quand même
