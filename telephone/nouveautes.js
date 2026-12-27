@@ -78,11 +78,11 @@
   loupe.id = "loupe"; loupe.setAttribute("aria-label", "Chercher un conseil"); $("message").after(loupe);
   let dernierHeros = null;
   function barreDuBas() {
-    const noms = rubriques(), heros = noms.filter(o => o.heros), ici = noms.find(o => o.nom === ouvert);
+    const noms = rubriques(), heros = noms.filter(o => o.heros), ici = noms.find(o => o.nom === (siFarm(ouvert) ?? ouvert));
     if (ici?.heros) dernierHeros = ouvert;
     const vers = [["nouveautes", "Accueil"], ...(PUBLIQUE ? [] : [["parties", "Parties"]]), ["lane", "Lane"], ["macro", "Macro"], ["combat", "Combats"]].filter(([n]) => noms.some(o => o.nom === n));
     if (heros.length) vers.push(["heros", "Héros"]);
-    const actif = ici?.heros ? "heros" : PUBLIQUE && ouvert === "parties" || /^carnet/.test(ouvert) ? "nouveautes" : idPartie(ouvert) ? "parties" : ouvert;
+    const actif = ici?.heros ? "heros" : PUBLIQUE && ouvert === "parties" || /^carnet/.test(ouvert) ? "nouveautes" : idPartie(ouvert) ? "parties" : siFarm(ouvert) ?? ouvert;
     bas.replaceChildren(...vers.map(([nom, titre]) => {
       const b = bouton("", () => { retour = null; aller(nom === "heros" ? dernierHeros ?? heros[0].nom : nom); enHaut(0); }, dessin(nom), titre);
       b.dataset.nom = nom; if (nom === actif) b.setAttribute("aria-current", "page");
@@ -90,8 +90,8 @@
     }));
     loupe.toggleAttribute("aria-current", ouvert === "recherche");
     if (ici?.heros && heros.length > 1) $("conseils").prepend(el("nav", "bascule", ...heros.map(o => {
-      const b = bouton("", () => { retour = null; aller(o.nom); enHaut(0); }, portrait(o.titre, 30), o.titre);
-      if (o.nom === ouvert) b.setAttribute("aria-current", "page");
+      const b = bouton("", () => { retour = null; aller(siFarm(ouvert) ? `${o.nom}-farm` : o.nom); enHaut(0); }, portrait(o.titre, 30), o.titre);
+      if (o === ici) b.setAttribute("aria-current", "page");
       return b;
     })));
   }

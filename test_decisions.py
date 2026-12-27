@@ -1,0 +1,123 @@
+import unittest
+
+import decisions
+import recit
+import relecture
+
+A, B = (0, -9000), (0, 9000)  # les deux bases
+
+
+def fil(lieux=None, morts=None, activites=None, duree=1500, prises=(), vies=None, souls=None):
+    """Une partie inventée : tout le monde est à sa base, sauf ce qu'on précise. Places 0 à 5 : ton équipe ; 6 à 11 : la leur."""
+    n = duree + 1
+    gens = [{"equipe": int(k > 5), "releves": [540, 900, 1500], "morts": (morts or {}).get(k, [])} for k in range(12)]
+    return decisions.Fil(gens, 0, duree, {0: A, 1: B}, [[(lieux or {}).get(k, B if k > 5 else A)] * n for k in range(12)],
+                         [[(vies or {}).get(k, 100)] * n for k in range(12)], [(activites or {}).get(k, [0] * n) for k in range(12)], [[0] * n for _ in range(12)],
+                         prises, lambda k, t, champ: (souls or {}).get(k, 10) * t if champ == "net_worth" else 0)
+
+
+class Chances(unittest.TestCase):
+    def test_partie_egale(self):
+        self.assertAlmostEqual(decisions.chance(fil(), 1000), .5)
+
+    def test_avance_et_vivants(self):
+        self.assertGreater(decisions.chance(fil(souls={k: 13 for k in range(6)}), 1000), .6)
+        absent = fil(morts={6: [(990, 30, B, None)], 7: [(990, 30, B, None)]})
+        self.assertGreater(decisions.chance(absent, 1000), .5)
+
+    def test_cote(self):
+        a_deux = {0: (0, 0), 1: (100, 0), 6: (200, 0)}
+        c = decisions.cote(fil(a_deux), 1000, [(0, 0), (200, 0)], (0, 0))
+        self.assertEqual((c["nous"], c["eux"]), (2, 1))
+        self.assertGreater(c["p"], .6)
+        blesses = decisions.cote(fil(a_deux, vies={0: 20, 1: 20}), 1000, [(0, 0), (200, 0)], (0, 0))
+        self.assertLess(blesses["p"], c["p"])
+        self.assertLess(blesses["raisons"]["vies"], 0)
+
+
+class Moments(unittest.TestCase):
+    ici, eux = (0, 0), {k: (200, 0) for k in range(6, 10)}
+
+    def test_seul_contre_quatre(self):
+        m = decisions.moments(fil({0: self.ici, **self.eux}, morts={0: [(1000, 30, self.ici, 6)]}))
+        self.assertEqual([(x["genre"], x["t"], x["nous"], x["eux"]) for x in m], [("mauvais_combat", 990, 1, 4)])
+        self.assertIn("nombre", m[0]["raisons"])
+        self.assertIn("1 contre 4", recit.raconter_choix(m[0])["texte"])
+
+    def test_combat_a_60_metres(self):
+        """Deux alliés meurent à 60 m : avec toi, c'était jouable."""
+        la = (60 * decisions.METRE, 0)
+        lieux = {0: la, 1: self.ici, 2: self.ici, 6: (50, 0), 7: (50, 0)}
+        m = decisions.moments(fil(lieux, morts={1: [(1000, 30, self.ici, 6)], 2: [(1005, 30, self.ici, 7)]}))
+        self.assertIn("combat_sans_toi", [x["genre"] for x in m])
+        x = next(x for x in m if x["genre"] == "combat_sans_toi")
+        self.assertEqual(x["metres"], 60)
+        self.assertGreater(x["avec"], x["cote"])
+
+    def test_combat_gagne_converti_ou_non(self):
+        lieux = {0: self.ici, 1: self.ici, 6: (50, 0), 7: (50, 0)}
+        morts = {6: [(1000, 30, self.ici, 0)], 7: [(1004, 30, self.ici, 1)]}
+        genres = lambda **k: {x["genre"] for x in decisions.moments(fil(lieux, morts, **k))}
+        self.assertIn("avance_perdue", genres())
+        self.assertIn("avance_prise", genres(prises=[(1050, 0, "Walker", 7)]))
+
+    def test_mort_au_retour(self):
+        m = decisions.moments(fil(morts={0: [(1000, 30, A, 6), (1060, 30, A, 6)]}))
+        self.assertEqual([x["secondes"] for x in m if x["genre"] == "retour_trop_vite"], [30])
+
+    def test_chaque_genre_se_raconte(self):
+        commun = dict(cote=30, nous=2, eux=3, vies=(50, 90), tues=1, perdus=2, raisons=["vies"], metres=60, avec=50, prises=["Walker"], suite="base",
+                      meilleurs=[500, 5, 30, 10, 20, 1, 34], secondes=20, manque=2, duree=40, plus=2)
+        for g in ("mauvais_combat", "combat_gache", "combat_arrache", "combat_sans_toi", "combat_rejoint", "combat_evite", "avance_prise", "avance_perdue",
+                  "retour_trop_vite", "seul_a_moins", "carte_ouverte"):
+            r = recit.raconter_choix({"genre": g, **commun})
+            self.assertTrue(r["titre"] and r["texte"], g)
+
+    def test_habitude(self):
+        self.assertEqual(recit.habitude([99, 5, 30, 10, 20, 1, 34]), "")
+        self.assertTrue(recit.habitude([500, 5, 30, 10, 20, 1, 34]).startswith("Les meilleurs, dans ce cas : 30 % se battent"))
+
+
+class Farm(unittest.TestCase):
+    def test_suites(self):
+        self.assertEqual(decisions.suites([1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 1], 2), [(0, 5)])
+
+    def test_jungle_apres_une_wave(self):
+        actes = [0] * 1501
+        actes[100:110] = [decisions.SBIRES] * 10
+        actes[115:130] = [decisions.JUNGLE] * 15
+        l = decisions.farmer(fil({0: (3000, 0)}, activites={0: actes}))[0]
+        self.assertEqual((l["apres"]["jungle"], l["trous"]), (1, [6, 1]))
+        self.assertAlmostEqual(l["camps"], .12, places=2)
+        self.assertEqual(l["souls"], round(10 * 540 / (520 / 60)))
+
+
+class Page(unittest.TestCase):
+    tranche = {"souls": 900, "sbires": 400, "jungle": 100, "caisses": 50, "camps": .3, "waves": .5, "camps_eux": .1,
+               "apres": {"jungle": 1, "lane": 0, "structure": 0, "combat": 2, "base": 0, "rien": 1}, "trous": [40, 2]}
+
+    def test_moyenne(self):
+        """Trois parties au moins, et chaque champ à la place annoncée par meilleurs.json."""
+        self.assertEqual(recit.farm_moyen([{"farm": [self.tranche]}] * 2), [None] * 4)
+        m = recit.farm_moyen([{"farm": [self.tranche]}] * 3)
+        l = dict(zip(decisions.MEILLEURS["farm"]["champs"], m[0]))
+        self.assertEqual((l["souls"], l["camps"], l["trou"], l["apres_jungle"], l["apres_combat"], m[1]), (900, .3, 20, 25, 50, None))
+
+    def test_sans_parties(self):
+        """La page publique : les repères, et rien de personne."""
+        self.assertEqual(relecture.farm()["toi"], {"tous": [None] * 4, "nombre": 0, "heros": {}})
+
+    def test_partie_racontee(self):
+        creux = recit.raconter_farm({"heros": "Violet", "farm": [self.tranche | {"souls": 300}]})
+        self.assertIn("Le creux : avant 9 min, 300 souls", " ".join(creux["mots"]))
+        self.assertTrue(all(len(l) == len(decisions.MEILLEURS["farm"]["champs"]) for l in decisions.MEILLEURS["farm"]["tous"]))
+
+    def test_habitude_dite_une_fois(self):
+        m = {"genre": "retour_trop_vite", "t": 600, "secondes": 20, "meilleurs": [500, 5, 30, 10, 20, 1, 34]}
+        a, b = relecture.raconter_les_choix([m, m])
+        self.assertIn("Les meilleurs", a["conseil"])
+        self.assertNotIn("Les meilleurs", b["conseil"])
+
+
+if __name__ == "__main__":
+    unittest.main()

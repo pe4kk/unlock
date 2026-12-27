@@ -1,0 +1,321 @@
+"""Tes choix dans une partie, comparés à ceux des meilleurs dans la même situation. Ni réseau, ni fichier autre que notes/meilleurs.json.
+
+Tout se juge avec ce qui était visible AVANT : un combat se juge dix secondes avant la première mort, jamais à son résultat.
+1. Fil : la partie seconde par seconde, vue de ton équipe.
+2. chance() et cote() : la chance de gagner la partie, et celle de gagner un combat. Calculées sur des milliers de parties, vérifiées sur
+   d'autres : elles donnent le bon gagnant environ trois fois sur quatre. Ce sont des indices, pas des preuves.
+3. moments() : les choix qui ont compté. farmer() : ton farm par tranche de la partie.
+"""
+import json
+import math
+import statistics
+from pathlib import Path
+
+import analyse
+
+METRE = analyse.UNITES_PAR_METRE
+PRES, PORTEE = 40, 90          # mètres : dans le combat ; assez près pour y aller en dix secondes
+AVANT, APRES, SUITE = 10, 45, 180  # secondes : la cote, ce que tu fais ensuite, l'effet sur la partie
+NET = .6                       # en dessous, le moment ne pesait plus sur la partie
+DEBUT = 9 * 60                 # avant, c'est la lane : recit.py la compare à celle d'en face
+PHASES = ((0, 540), (540, 900), (900, 1500), (1500, 2100))  # les bornes tombent sur des relevés de Valve
+COMBAT, SBIRES, JUNGLE, ZIPLINE = 1, 2, 3, 6  # numéros de Valve
+LANE_DE = {1: 0, 5: 0, 3: 1, 7: 1, 4: 2, 8: 2}
+CHOIX = ("structure", "combat", "lane", "jungle", "base", "trajet")
+SOURCES = {"sbires": 2, "jungle": 3, "caisses": 12}
+MEILLEURS = json.loads(chemin.read_text(encoding="utf-8")) if (chemin := Path(__file__).with_name("notes") / "meilleurs.json").exists() else None
+
+
+def distance(a, b):
+    return math.dist(a, b) / METRE
+
+
+def suites(actif, trou, debut=0):
+    """[(début, fin)] des suites de secondes actives, en recollant les trous d'au plus `trou` secondes. Moins de 3 s ne compte pas."""
+    l = []
+    for t in (t for t, a in enumerate(actif) if a and t >= debut):
+        if l and t - l[-1][1] <= trou:
+            l[-1][1] = t
+            l[-1][2] += 1
+        else:
+            l.append([t, t, 1])
+    return [(a, b) for a, b, n in l if n >= 3]
+
+
+class Fil:
+    """La partie seconde par seconde. lieux, vies, activites et gestes : une liste par joueur."""
+    def __init__(self, joueurs, moi, duree, bases, lieux, vies, activites, gestes, prises, relever):
+        self.joueurs, self.moi, self.duree, self.relever = joueurs, moi, duree, relever
+        self.lieux, self.vies, self.activites, self.gestes = lieux, vies, activites, gestes
+        self.camp = joueurs[moi]["equipe"]
+        self.nous = [k for k, j in enumerate(joueurs) if j["equipe"] == self.camp]
+        self.eux = [k for k, j in enumerate(joueurs) if j["equipe"] != self.camp]
+        self.bases = {True: bases[self.camp], False: bases[1 - self.camp]}
+        self.terrain = math.dist(*self.bases.values())
+        self.chutes = sorted((t, k, ici, tueur) for k, j in enumerate(joueurs) for t, _, ici, tueur in j["morts"] if ici)
+        self.prises = sorted(prises, key=lambda p: p[0])  # [instant, équipe qui prend, nom, numéro]
+        self.releves = joueurs[moi]["releves"]
+        self.absent = [[(t, t + d) for t, d, *_ in j["morts"]] for j in joueurs]
+        self.debout = []
+        for x, y, nom, camp in MEILLEURS["structures"]:
+            if camp != self.camp:  # les structures à prendre, et l'instant où elles tombent
+                lane = min(range(3), key=lambda i: abs((.2, .5, .8)[i] - x))
+                chute = min((t for t, e, n, i in self.prises if e == self.camp and n.lower() == nom and (nom == "patron" or LANE_DE.get(i) == lane)), default=math.inf)
+                self.debout.append((((x * 2 - 1) * analyse.CARTE, (1 - y * 2) * analyse.CARTE), chute))
+
+    def vivant(self, k, t):
+        return self.lieux[k][t] is not None and not any(a <= t < b for a, b in self.absent[k])
+
+    def pres(self, k, ici, t, rayon):
+        return self.vivant(k, t) and distance(self.lieux[k][t], ici) < rayon
+
+    def avancee(self, ici):
+        """-1 à ta base, 0 au milieu, +1 à la leur."""
+        return (math.dist(ici, self.bases[True]) - math.dist(ici, self.bases[False])) / self.terrain
+
+    def a_la_base(self, k, t):
+        ici = self.lieux[k][t]
+        return ici is not None and distance(ici, self.bases[k in self.nous]) < 45
+
+    def releve(self, t):
+        return max((s for s in self.releves if s <= t), default=0)
+
+    def souls(self, qui, t):
+        return sum(self.relever(k, t, "net_worth") for k in qui)
+
+    def avance(self, t):
+        return self.souls(self.nous, t) - self.souls(self.eux, t)
+
+    def elan(self, t):
+        """Kills d'écart depuis le dernier relevé de Valve : les souls affichées datent de ce relevé."""
+        depuis = self.releve(t)
+        return sum(1 if k in self.eux else -1 for m, k, *_ in self.chutes if depuis < m <= t)
+
+    def objectifs(self, t):
+        return sum(analyse.POIDS[n] * (1 if e == self.camp else -1) for s, e, n, _ in self.prises if s <= t)
+
+    def vivants(self, qui, t):
+        return sum(self.vivant(k, t) for k in qui)
+
+    def activite(self, k, t):
+        """Ce que fait un joueur à cette seconde, d'après le relevé de Valve."""
+        if not self.vivant(k, t):
+            return "mort"
+        a = self.activites[k][t]
+        if a == SBIRES:
+            ici = self.lieux[k][t]
+            return "structure" if k in self.nous and any(t < chute and distance(ici, s) < 32 for s, chute in self.debout) else "lane"
+        return "combat" if a == COMBAT else "jungle" if a == JUNGLE else "base" if self.a_la_base(k, t) else "trajet"
+
+
+def depuis(info, moi, trajets, bases):
+    """Le fil d'une partie de deadlock-api.com. None s'il manque des positions."""
+    joueurs, duree = info["players"], int(info.get("duration_s") or 0)
+    if not MEILLEURS or len(bases) != 2 or len(joueurs) != 12 or any(j["player_slot"] not in trajets.trajets for j in joueurs):
+        return None
+    place = {j["player_slot"]: k for k, j in enumerate(joueurs)}
+    lieux, colonnes = [], {"health": [], "combat_type": [], "move_type": []}
+    for j in joueurs:
+        s, t = j["player_slot"], trajets.trajets[j["player_slot"]]
+        rangs = [trajets._indice(s, x) for x in range(duree + 1)]
+        lieux.append([trajets._brut(t, i) for i in rangs])
+        for c, l in colonnes.items():
+            v = t.get(c) or []
+            l.append([v[i] if 0 <= i < len(v) else 0 for i in rangs])
+    gens = [{"equipe": j["team"], "releves": [s["time_stamp_s"] for s in j.get("stats") or []],
+             "morts": [(int(m["game_time_s"]), m.get("death_duration_s") or 0, (m["death_pos"]["x"], m["death_pos"]["y"]) if m.get("death_pos") else None,
+                        place.get(m.get("killer_player_slot"))) for m in j.get("death_details") or []]} for j in joueurs]
+    prises = [(o["destroyed_time_s"], 1 - o["team"], analyse.nom_objectif(o["team_objective_id"]), o["team_objective_id"])
+              for o in info.get("objectives") or [] if o.get("destroyed_time_s") and o["team_objective_id"]]
+    prises += [(b["destroyed_time_s"], b.get("team_claimed"), "Mid Boss", None) for b in info.get("mid_boss") or [] if b.get("destroyed_time_s")]
+
+    def relever(k, t, champ):
+        if champ in SOURCES:
+            r = [s for s in joueurs[k].get("stats") or [] if s["time_stamp_s"] <= t]
+            return sum((g.get("gold") or 0) + (g.get("gold_orbs") or 0) for g in r[-1].get("gold_sources") or [] if g.get("source") == SOURCES[champ]) if r else 0
+        return analyse.releve(joueurs[k], t, champ)
+    return Fil(gens, joueurs.index(moi), duree, bases, lieux, colonnes["health"], colonnes["combat_type"], colonnes["move_type"], prises, relever)
+
+
+# ---------------------------------------------------------------- les chances
+
+def sigmoide(x):
+    return 1 / (1 + math.exp(-max(-30, min(30, x))))
+
+
+def chance(f, t, qui="niveau"):
+    """La chance de gagner la partie à cet instant, entre 0 et 1."""
+    m = t / 60
+    e, o, a, tard = f.avance(t) / (3000 + 900 * m), f.objectifs(t) / 5, (f.vivants(f.nous, t) - f.vivants(f.eux, t)) / 3, min(m, 40) / 20
+    return sigmoide(sum(p * x for p, x in zip(MEILLEURS["chance"][qui], (e, e * tard, f.elan(t) / 5, o, o * tard, a, a * tard))))
+
+
+def cote(f, t, autour, lieu, avec_toi=False):
+    """La chance de gagner un combat, et ce qui la fait : {raison: poids}. avec_toi : si tu y allais."""
+    d = [min((distance(f.lieux[k][t], ici) for ici in autour), default=999) if f.vivant(k, t) else None for k in range(len(f.joueurs))]
+    if avec_toi and d[f.moi] is not None:
+        d[f.moi] = 0
+    def camp(qui):
+        la = [k for k in qui if d[k] is not None and d[k] < PRES]
+        return (len(la), sum(d[k] is not None and PRES <= d[k] < PORTEE for k in qui), sum(d[k] is not None and d[k] >= PORTEE for k in qui),
+                statistics.mean(f.vies[k][t] for k in la) if la else 0, statistics.mean(f.relever(k, t, "net_worth") for k in la) if la else 0)
+    a, b, m = camp(f.nous), camp(f.eux), t / 60
+    x = (a[0] - b[0], (a[0] - b[0]) * min(m - 9, 25) / 20, a[1] - b[1], a[2] - b[2], (a[3] - b[3]) / 50, math.log(max(1, a[4]) / max(1, b[4])) * 4,
+         f.avance(t) / (3000 + 900 * m), -f.avancee(lieu), f.elan(t) / 3)
+    p = [c * v for c, v in zip(MEILLEURS["duel"], x)]
+    raisons = {"nombre": p[0] + p[1], "renforts": p[2], "vies": p[4], "souls": p[5] + p[6], "terrain": p[7]}
+    return {"p": sigmoide(sum(p)), "raisons": raisons, "nous": a[0], "eux": b[0], "vies": (round(a[3]), round(b[3]))}
+
+
+def combats(f):
+    """Les morts groupées en combats : à moins de 20 s et de 80 m l'une de l'autre."""
+    l = []
+    for c in f.chutes:
+        g = next((g for g in reversed(l) if c[0] - g[-1][0] <= 20 and any(distance(c[2], q[2]) < 80 for q in g)), None)
+        g.append(c) if g else l.append([c])
+    return l
+
+
+def ensuite(f, t, secondes=APRES):
+    """Le choix d'après, avec les mêmes seuils que ceux qui ont servi à mesurer les meilleurs."""
+    n = dict.fromkeys((*CHOIX, "mort"), 0)
+    for s in range(t + 1, min(f.duree, t + secondes) + 1):
+        n[f.activite(f.moi, s)] += 1
+    if n["structure"] >= 4:
+        return "structure"
+    if n["base"] >= 12:
+        return "base"
+    if n["combat"] >= 12:
+        return "combat"
+    if n["jungle"] >= 8 and n["jungle"] >= n["lane"]:
+        return "jungle"
+    return "lane" if n["lane"] >= 8 else "trajet"
+
+
+def semblables(situation, t, p):
+    """[nombre de cas, part de chaque choix en %…] chez les meilleurs, dans la situation la plus proche assez souvent vue."""
+    phase, etat = (t >= 900) + (t >= 1500), (p >= .35) + (p >= .65)
+    return next((MEILLEURS["situations"][c] for c in (f"{situation}.{phase}.{etat}", f"{situation}.{phase}", situation) if c in MEILLEURS["situations"]), None)
+
+
+# ---------------------------------------------------------------- les moments
+
+def moments(f, combien=5):
+    """Les choix qui ont compté, du plus important au moins important : [{genre, bien, t, …}]. Le texte s'écrit dans recit.py."""
+    if f is None:
+        return []
+    moi, trouves = f.moi, []
+    memo = {}
+    def v(t):
+        t = max(0, min(f.duree, t))
+        return memo.setdefault(t, chance(f, t))
+    def garder(genre, bien, t, poids, **faits):
+        apres = v(min(t + SUITE, f.duree))
+        ouverte = 4 * v(t) * (1 - v(t))  # une partie déjà jouée n'apprend rien
+        bouge = (apres - v(t)) * (1 if bien else -1)
+        trouves.append({"genre": genre, "bien": bien, "t": t, "avant": round(100 * v(t)), "apres": round(100 * apres),
+                        "note": round(poids * ouverte * (1 + 4 * max(0, bouge)), 2), **faits})
+
+    miennes = [(t, t + d) for t, d, *_ in f.joueurs[moi]["morts"]]
+    mort_vers = lambda a, b: next((t for t, _ in miennes if a <= t <= b), None)
+    tous = combats(f)
+    for g in tous:
+        t0, k0, ici, tueur = g[0]
+        t, fin = t0 - AVANT, g[-1][0]
+        if t0 < DEBUT or t0 > f.duree - 30 or tueur is None or not (f.vivant(k0, t) and f.vivant(tueur, t)):
+            continue
+        perdus, tues = sum(q[1] in f.nous for q in g), sum(q[1] in f.eux for q in g)
+        autour = (f.lieux[k0][t], f.lieux[tueur][t])
+        c = cote(f, t, autour, ici)
+        faits = {"cote": round(100 * c["p"]), "nous": c["nous"], "eux": c["eux"], "vies": c["vies"], "tues": tues, "perdus": perdus,
+                 "raisons": [k for k, x in sorted(c["raisons"].items(), key=lambda r: r[1]) if x < -.25][:2]}
+        a = min(distance(f.lieux[moi][t], i) for i in autour) if f.vivant(moi, t) else None
+        dedans = a is not None and a < PRES
+        gros = min(3, len(g))
+        if dedans and perdus > tues and c["p"] <= .4:
+            garder("mauvais_combat", False, t, gros * (1.3 if mort_vers(t0, fin + 5) is not None else .8) * (1 - c["p"]), **faits)
+        elif dedans and perdus > tues and c["p"] >= .7 and len(g) >= 2:
+            garder("combat_gache", False, t, gros * .8 * c["p"], **faits)
+        elif dedans and tues > perdus and len(g) >= 2 and c["p"] <= .45:
+            garder("combat_arrache", True, t, gros * (1 - c["p"]), **faits)
+        elif a is not None and PRES <= a < PORTEE and len(g) >= 2:
+            la = f.vivant(moi, min(f.duree, t0 + 8)) and distance(f.lieux[moi][min(f.duree, t0 + 8)], ici) < 45
+            avec = cote(f, t, autour, ici, True)["p"]
+            faits |= {"metres": 10 * round(a / 10), "avec": round(100 * avec)}
+            if not la and k0 in f.nous and perdus > tues and .4 <= avec and avec - c["p"] >= .05:
+                garder("combat_sans_toi", False, t, gros * .8 * avec, **faits)
+            elif la and tues > perdus:
+                garder("combat_rejoint", True, t, gros * .7, **faits)
+            elif not la and perdus > tues and avec <= .3:
+                garder("combat_evite", True, t, gros * .6, **faits)
+        # un combat gagné ouvre la carte : qu'en as-tu fait ?
+        if tues - perdus >= 2 and f.vivant(moi, fin) and fin < f.duree - SUITE and (dedans or distance(f.lieux[moi][fin], ici) < PRES):
+            prises = [p[2] for p in f.prises if fin - 5 <= p[0] <= fin + 90 and p[1] == f.camp]
+            suite = ensuite(f, fin)
+            meilleurs = semblables("gagne2", fin, v(fin))
+            if prises:
+                garder("avance_prise", True, fin, .8 + .3 * sum(map(analyse.POIDS.get, prises)), prises=prises, tues=tues, perdus=perdus, suite=suite)
+            elif suite in ("base", "trajet", "combat"):
+                garder("avance_perdue", False, fin, 1.6 if suite != "combat" else 1.2, tues=tues, perdus=perdus, suite=suite, meilleurs=meilleurs)
+    for t, retour in miennes:
+        if t < DEBUT or t > f.duree - 60:
+            continue
+        depuis = max((r for _, r in miennes if r <= t), default=None)
+        if depuis is not None and t - depuis <= 75 and depuis > DEBUT:
+            garder("retour_trop_vite", False, int(depuis), 1.8, secondes=round(t - depuis), meilleurs=semblables("retour", depuis, v(int(depuis))))
+        s = t - AVANT
+        if f.vivant(moi, s):
+            ici, manque = f.lieux[moi][s], f.vivants(f.eux, s) - f.vivants(f.nous, s)
+            if manque >= 2 and f.avancee(ici) > .1 and not any(k != moi and f.pres(k, ici, s, PRES) for k in f.nous):
+                garder("seul_a_moins", False, s, 1.9, manque=manque, duree=round(retour - t))
+    # ils sont deux de moins et rien ne se passe autour de toi : le moment de prendre quelque chose
+    libre = None
+    for t in range(DEBUT, f.duree - 60, 5):
+        ouvert = f.vivant(moi, t) and f.vivants(f.nous, t) - f.vivants(f.eux, t) >= 2 and not any(f.pres(k, f.lieux[moi][t], t, 80) for k in f.eux)
+        if ouvert and libre is None:
+            suite, prises = ensuite(f, t), [p for p in f.prises if t <= p[0] <= t + 90 and p[1] == f.camp]
+            if suite in ("base", "trajet") and not prises and not any(m["genre"] == "avance_perdue" and abs(m["t"] - t) < 60 for m in trouves):
+                garder("carte_ouverte", False, t, 1.3, suite=suite, plus=f.vivants(f.nous, t) - f.vivants(f.eux, t), meilleurs=semblables("plus", t, v(t)))
+        libre = (libre or t) if ouvert else None
+
+    # les plus nets d'abord, jamais deux fois le même instant ; au moins une réussite s'il y en a, deux moments au plus par genre
+    choisis = []
+    def prendre(liste, limite):
+        for m in liste:
+            if len(choisis) < limite and all(abs(m["t"] - x["t"]) >= 45 for x in choisis) and sum(x["genre"] == m["genre"] for x in choisis) < 2:
+                choisis.append(m)
+    trouves = sorted((m for m in trouves if m["note"] >= NET), key=lambda m: -m["note"])
+    prendre([m for m in trouves if not m["bien"]], combien - 1)
+    prendre([m for m in trouves if m["bien"]], combien)
+    return sorted(choisis, key=lambda m: m["t"])
+
+
+# ---------------------------------------------------------------- le farm
+
+def farmer(f, qui=None):
+    """Ton farm par tranche de la partie, par minute de jeu : souls par source, camps, waves, et ce que tu fais après une wave."""
+    if f is None:
+        return []
+    k = f.moi if qui is None else qui
+    actes = [f.activite(k, t) for t in range(f.duree + 1)]
+    waves, camps = suites([a == "lane" for a in actes], 6), suites([a == "jungle" for a in actes], 5)
+    tout, lignes, releves = sorted(waves + camps), [], f.joueurs[k]["releves"]
+    for debut, fin in PHASES:
+        if fin > f.duree or fin not in releves or debut and debut not in releves:
+            break
+        minutes = (fin - max(20, debut)) / 60
+        gagne = lambda champ: (f.relever(k, fin, champ) - (f.relever(k, debut, champ) if debut else 0)) / minutes
+        apres = dict.fromkeys(("jungle", "lane", "structure", "combat", "base", "rien"), 0)
+        for _, t in (w for w in waves if debut <= w[0] < fin):
+            voila = actes[t + 1:t + 25]
+            if len(voila) == 24 and "mort" not in voila:
+                premiers = {a: next((i for i, x in enumerate(voila) if x == a and (a != "lane" or i >= 6)), None) for a in apres if voila.count(a) >= 2}
+                premiers = {a: i for a, i in premiers.items() if i is not None}
+                apres[min(premiers, key=premiers.get) if premiers else "rien"] += 1
+        trous = [b[0] - a[1] for a, b in zip(tout, tout[1:]) if debut <= a[1] < fin
+                 and (entre := actes[a[1]:b[0]]).count("mort") == entre.count("base") == 0 and entre.count("combat") < 4]
+        lignes.append({"souls": round(gagne("net_worth")), **{s: round(gagne(s)) for s in SOURCES},
+                       "camps": round(sum(debut <= a < fin for a, _ in camps) / minutes, 2), "waves": round(sum(debut <= a < fin for a, _ in waves) / minutes, 2),
+                       "camps_eux": round(sum(debut <= a < fin and f.avancee(f.lieux[k][a]) > .05 for a, _ in camps) / minutes, 2),
+                       "apres": apres, "trous": [sum(trous), len(trous)]})
+    return lignes

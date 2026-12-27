@@ -371,10 +371,24 @@ function bilan(p) {
     ...[["Kills, morts, assists", p.kda.join(" / ")], ["Durée", p.duree],
       ...["structures", "degats"].filter(k => p.mesures[k]).map(k => [MESURES[k], nombre(p.mesures[k][0]), `coéquipiers : ${nombre(p.mesures[k][1])}`])].map(([n, v, ref]) => el("span", "", el("b", "", v), el("small", "", n), ref ? el("small", "", ref) : null)));
 }
+// Tes choix, jugés dix secondes avant ce qui s'est passé (decisions.py).
+function choix(p) {
+  if (!p.choix?.length || !p.comptee) return null;
+  return el("section", "tuile large choix-de-partie", el("h3", "", "Tes choix"), el("p", "note", "Jugés sur ce qui était visible juste avant, pas sur le résultat. Les chances viennent de milliers de parties : elles indiquent, elles ne prouvent pas."),
+    el("ol", "", ...p.choix.map(c => el("li", c.bien ? "bien" : "mal", el("span", "heure", horloge(c.t)), el("div", "", el("b", "", c.titre), el("p", "", ...riche(c.texte)), c.conseil ? el("p", "faire", ...riche(c.conseil)) : null,
+      Math.abs(c.apres - c.avant) >= 5 ? el("small", "", `Chances de gagner la partie : ${c.avant} %, puis ${c.apres} % trois minutes après.`) : null)))));
+}
+const FARM = [["souls", "Souls par minute", nombre], ["jungle", "dont jungle", nombre], ["caisses", "dont caisses", nombre], ["camps", "Camps par minute", v => v.toLocaleString("fr-FR", {maximumFractionDigits: 2})], ["trou", "Entre deux farms", v => `${Math.round(v)} s`]];
+function farm(p) {
+  if (!p.comptee || !p.farm_lu?.lignes?.length) return null;
+  const {lignes, qui, mots} = p.farm_lu, net = (k, a, b) => b && Math.abs(a - b) / b >= .15 ? (a > b) === (k !== "trou") ? "bien" : "mal" : "";
+  return el("section", "tuile large", el("h3", "", "Ton farm"), ...mots.map(m => el("p", "", ...riche(m))), el("div", "table", el("table", "farm", el("thead", "", el("tr", "", el("th"), ...lignes.map(l => el("th", "", l.quand)))),
+    el("tbody", "", ...FARM.map(([k, nom, ecrire]) => el("tr", "", el("td", "", nom), ...lignes.map(l => el("td", net(k, ...(l[k] ?? [0, 0])), l[k] ? ecrire(l[k][0]) : "–", l[k] ? el("small", "", ecrire(l[k][1])) : null))))))), el("p", "note", `En petit : ${qui}.`));
+}
 function partie(p) {
   return [p.comptee ? null : el("p", "note", "Partie spéciale ou non comptée : elle n'entre pas dans ton profil ni dans ton objectif."),
-    global(p),
-    el("section", "tuile large", el("h3", "", "Tes morts"), morts(p)),
+    global(p), choix(p),
+    el("section", "tuile large", el("h3", "", "Tes morts"), morts(p)), farm(p),
     ...details(p), courbe(p)].filter(Boolean);
 }
 // Avec un tournant à raconter, sa courbe occupe toute une colonne ; sinon les tuiles vont par deux.
@@ -760,9 +774,9 @@ function conseils(d, o) {
 const SOUS_TITRES = {lane: "Les 10 premières minutes : souls, trades et placement.", macro: "Où aller, quand attaquer, quand reculer.", combat: "Choisir ses combats et en sortir vivant."};
 function bandeau(o) {
   const b = el("header", o.heros ? "bandeau heros" : "bandeau"), jouees = etat.parties.filter(p => p.heros === o.titre), gagnees = jouees.filter(p => p.victoire).length;
-  const fond = image(o.heros ? etat.images.fonds?.[o.titre] : `${BASE}shop/images/main_menu/${({lane: "menu_learn", macro: "three_lane_map_db_image", combat: "bg_city"})[o.nom] ?? "bg_city"}.webp`, null, "fond");
+  const fond = image(o.heros ? etat.images.fonds?.[o.titre] : `${BASE}shop/images/main_menu/${({lane: "menu_learn", macro: "three_lane_map_db_image", combat: "bg_city"})[siFarm(o.nom) ?? o.nom] ?? "bg_city"}.webp`, null, "fond");
   b.append(...[fond, o.heros ? image(etat.images.cartes?.[o.titre], null, "affiche") : null, el("div", "", el("h1", "", o.titre), el("p", "", o.heros
-    ? jouees.length ? `${pluriel(jouees.length, "partie")} parmi tes 10 dernières, ${pluriel(gagnees, "victoire")}.` : etat.nombre ? "Aucune partie récente avec ce héros." : "Ses conseils, ses objets et ses compétences." : SOUS_TITRES[o.nom] ?? ""))].filter(Boolean));
+    ? jouees.length ? `${pluriel(jouees.length, "partie")} parmi tes 10 dernières, ${pluriel(gagnees, "victoire")}.` : etat.nombre ? "Aucune partie récente avec ce héros." : "Ses conseils, ses objets et ses compétences." : o.sous ?? SOUS_TITRES[o.nom] ?? ""))].filter(Boolean));
   return b;
 }
 // Résumé des descriptions du jeu, pour les héros dont les conseils arrivent.
@@ -797,6 +811,69 @@ function enPreparation(nom, siens = []) {
   const vers = titres.map(([court, long]) => [court, page.find(e => e.tagName === "H2" && e.textContent === long)]).filter(([, h]) => h);
   page.splice(1, 0, el("nav", "puces", ...vers.map(([court, h]) => bouton("puce", () => h.scrollIntoView({block: "start"}), court))));
   return page;
+}
+
+// ---------------------------------------------------------------- le farm, dans Macro et dans chaque héros
+
+const siFarm = nom => /^(.+)-farm$/.exec(nom)?.[1];
+const MOMENTS_FARM = ["Avant 9 min", "9 à 15 min", "15 à 25 min", "25 à 35 min"], DEUX = v => v.toLocaleString("fr-FR", {maximumFractionDigits: 2});
+const LIGNES_FARM = [["souls", "Souls par minute", nombre], ["sbires", "Souls des sbires, par minute", nombre], ["jungle", "Souls de la jungle, par minute", nombre], ["caisses", "Souls des caisses, par minute", nombre],
+  ["camps", "Camps par minute", DEUX], ["camps_eux", "dont camps chez eux", DEUX], ["trou", "Temps entre deux farms", v => `${Math.round(v)} s`], ["apres_jungle", "En jungle après une wave", v => `${Math.round(v)} %`]];
+let tranche = 1;  // 9 à 15 min : là où l'écart est le plus grand
+function versFarm(o) {
+  const b = (nom, titre, ici) => { const x = bouton("", () => { retour = null; aller(nom); enHaut(0); }, titre); if (ici) x.setAttribute("aria-current", "page"); return x; };
+  const base = o.farm ? siFarm(o.nom) : o.nom, n = el("nav", "deux-pages", b(base, "Conseils", !o.farm), b(`${base}-farm`, "Farm", o.farm));
+  n.setAttribute("aria-label", o.titre);
+  return n;
+}
+// Ce que les chiffres disent, en phrases. lire(source, tranche, champ) : une moyenne, ou undefined.
+function constats(F, heros, eux, moi) {
+  const lire = (s, i, c) => s?.[i]?.[F.champs.indexOf(c)], mots = [], ref = moi ?? (heros ? null : F.niveau), qui = moi ? "toi" : "un joueur Sentinel";
+  if (ref) {
+    const i = [0, 1, 2].filter(i => lire(ref, i, "souls") && lire(eux, i, "souls")).sort((a, b) => lire(ref, a, "souls") / lire(eux, a, "souls") - lire(ref, b, "souls") / lire(eux, b, "souls"))[0];
+    const manque = i == null ? 0 : lire(eux, i, "souls") - lire(ref, i, "souls");
+    if (manque >= 50) {
+      const sources = [["de la jungle", "jungle"], ["des caisses", "caisses"], ["des sbires", "sbires"]].map(([nom, c]) => [nom, lire(eux, i, c) - lire(ref, i, c)]).sort((a, b) => b[1] - a[1]).filter(([, n]) => n >= .15 * manque);
+      mots.push(["Le plus gros écart", `${MOMENTS_FARM[i].replace("Avant", "avant")}. Les ${heros ? `très bons ${heros}` : "pros"} font ${nombre(lire(eux, i, "souls"))} souls par minute, ${qui} ${nombre(lire(ref, i, "souls"))}.${sources.length ? ` L'écart vient d'abord ${sources.map(([nom, n]) => `${nom} (${nombre(n)} de plus)`).join(" et ")}.` : ""}`]);
+    } else if (i != null) mots.push(["Bonne nouvelle", `tu farmes presque autant que les ${heros ? `très bons ${heros}` : "pros"} jusqu'à 25 min.`]);
+    const [a, b] = [lire(eux, 1, "apres_jungle"), lire(ref, 1, "apres_jungle")];
+    if (a - b >= 5) mots.push(["Après la wave", `entre 9 et 15 min, ils vont en jungle après ${a} % de leurs waves, ${qui} après ${b} %. Wave nettoyée : regarde le camp le plus proche avant d'aller te battre.`]);
+    const [c, d] = [lire(eux, 1, "trou"), lire(ref, 1, "trou")];
+    if (d - c >= 2.5) mots.push(["Entre deux farms", `ils mettent ${Math.round(c)} s, ${qui} ${Math.round(d)} s. Choisis le prochain camp ou la prochaine wave avant d'avoir fini.`]);
+  }
+  if (heros) {
+    const ecarts = [["jungle", "de souls de jungle"], ["caisses", "de souls de caisses"], ["sbires", "de souls de sbires"]].map(([c, nom]) => [nom, lire(eux, 1, c) / lire(F.tous, 1, c) - 1]).filter(([, n]) => Math.abs(n) >= .12).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])).slice(0, 2);
+    if (lire(eux, 1, "souls")) mots.push([`Ce qui change avec ${heros}`, ecarts.length ? `entre 9 et 15 min, ${ecarts.map(([nom, n]) => `${Math.abs(Math.round(100 * n))} % ${n > 0 ? "de plus" : "de moins"} ${nom}`).join(" et ")} que la moyenne des héros.` : "presque rien : les très bons farment avec ce héros comme avec les autres."]);
+  }
+  return mots;
+}
+function pageFarm(o) {
+  const F = etat.farm, heros = o.heros ? o.titre : null, tete = bandeau(o.heros ? o : {...o, titre: "Farm", sous: "Où prendre tes souls, et quand."});
+  if (!F) return [tete, versFarm(o), el("p", "vide", "Les repères de farm ne sont pas encore là.")];
+  const pros = !heros || F.heros[heros], eux = heros ? F.heros[heros] ?? F.heros_eternus[heros] : F.tous, toi = heros ? F.toi?.heros[heros] : F.toi?.nombre ? {farm: F.toi.tous, nombre: F.toi.nombre} : null, moi = toi?.farm?.[0] ? toi.farm : null;
+  if (!eux) return [tete, versFarm(o), el("p", "vide", `Pas encore assez de parties de très bons joueurs avec ${heros}.`)];
+  const mesures = el("section", "tuile large"), choisir = i => {
+    tranche = i;
+    const series = [["Toi", moi, "toi"], [heros ?? "Pros", eux, "eux"], ...(heros ? [["Tous les pros", F.tous, "fin"]] : [["Sentinel", F.niveau, "fin"]])].filter(([, s]) => s?.[i]);
+    const rang = el("div", "ranger tranches", ...MOMENTS_FARM.map((q, j) => { const b = bouton("", () => { choisir(j); mesures.querySelectorAll(".tranches button")[j].focus({preventScroll: true}); }, q); b.setAttribute("aria-pressed", i === j); b.disabled = !eux[j]; return b; }));
+    rang.setAttribute("role", "group"); rang.setAttribute("aria-label", "Moment de la partie");
+    mesures.replaceChildren(el("h3", "", "Les chiffres, moment par moment"), rang, ...LIGNES_FARM.map(([c, nom, dire]) => {
+      const valeurs = series.map(([mot, s, classe]) => [mot, s[i][F.champs.indexOf(c)], classe]), max = Math.max(...valeurs.map(v => v[1])) || 1;
+      return el("div", "comparaison", el("h4", "", nom), ...valeurs.map(([mot, v, classe]) => { const t = el("i", classe); t.style.width = `${Math.max(1, 100 * v / max)}%`; return el("div", "barre", el("span", "", mot), el("span", "piste", t), el("b", "", dire(v))); }));
+    }));
+  };
+  choisir(eux[tranche] ? tranche : 0);
+  const e = (nom, i, c) => F.etats[nom]?.[i]?.[F.champs.indexOf(c)], mots = constats(F, heros, eux, moi);
+  const situations = el("section", "tuile large", el("h3", "", "Devant, à égalité ou derrière"), el("p", "", "Ce que font les pros entre 9 et 15 min, selon leur avance personnelle en souls."),
+    el("div", "table", el("table", "", el("thead", "", el("tr", "", ...["", "Derrière", "Égalité", "Devant"].map(t => el("th", "", t)))), el("tbody", "", ...LIGNES_FARM.filter(([c]) => !["souls", "trou"].includes(c)).map(([c, nom, dire]) => el("tr", "", el("td", "", nom), ...["derriere", "egal", "devant"].map(n => el("td", "", dire(e(n, 1, c)))))))) ),
+    el("ul", "", el("li", "", el("b", "", "Derrière : "), "davantage de sbires, et presque aucun camp chez eux. Reste sur les waves et la jungle de ton côté."), el("li", "", el("b", "", "Devant : "), `${Math.round(e("devant", 1, "camps_eux") / e("derriere", 1, "camps_eux"))} fois plus de camps chez eux. Ton avance sert à prendre leur jungle.`)));
+  const siens = etat.onglets.filter(x => !x.heros || x.titre === heros).flatMap(x => x.regles.filter(r => /^Farmer/.test(r.groupe) || x.heros && r.pour?.some(k => ["sbires9", "jungle9", "caisses9", "souls20"].includes(k))).map(r => ({x, r})));
+  const {poids, pourquoi} = classer(etat), liste = siens.sort((a, b) => (b.x.heros ? 9 : 0) - (a.x.heros ? 9 : 0) || poids(b.r) - poids(a.r)).slice(0, heros ? 6 : 20);
+  return [tete, versFarm(o),
+    mots.length ? el("section", "tuile large", el("h3", "", "À retenir"), ...mots.map(([nom, texte]) => el("p", "", el("b", "", `${nom} : `), texte))) : null,
+    mesures, heros ? null : situations,
+    liste.length ? el("h2", "", "Les conseils pour farmer") : null, liste.length ? el("div", "grille", ...liste.map(({r}) => pliable(r, heros ?? monHeros(), pourquoi(r)))) : null,
+    el("p", "note", `${pros ? "Pros : joueurs de Cloud9, Leviathan et Buff Enjoyers, et têtes de classement" + (heros ? ", complétés par YFP et NTMR" : "") + ", dans leurs parties classées seulement" : "Eternus : le plus haut rang du jeu"}. Ces chiffres décrivent ce qu'ils font : ils ne prouvent pas que c'est ce qui fait gagner.${moi ? ` Toi : moyenne de ${toi.nombre} parties.` : ""}`)].filter(Boolean);
 }
 
 // ---------------------------------------------------------------- en direct
@@ -869,9 +946,9 @@ function rubriques() {
 const enHaut = y => scrollTo({top: y, behavior: "instant"});  // une remontée animée s'arrête en route quand le contenu change
 function ouvrir(nom) {
   // Une vidéo du carnet n'a pas son propre onglet : c'est celui du carnet qui reste allumé.
-  const noms = rubriques(), o = noms.find(o => o.nom === nom) ?? (idCarnet(nom) ? {nom, titre: "Carnet"} : idPartie(nom) && etat.toutes?.length ? {nom, titre: "Mes parties"} : noms[0]);
+  const noms = rubriques(), o = noms.find(o => o.nom === nom) ?? (siFarm(nom) && noms.find(o => o.nom === siFarm(nom)) ? {...noms.find(o => o.nom === siFarm(nom)), nom, farm: true} : idCarnet(nom) ? {nom, titre: "Carnet"} : idPartie(nom) && etat.toutes?.length ? {nom, titre: "Mes parties"} : noms[0]);
   ouvert = o.nom;
-  const allume = idCarnet(ouvert) ? "carnet" : idPartie(ouvert) ? "parties" : ouvert, desParties = allume === "parties";
+  const allume = siFarm(ouvert) ? siFarm(ouvert) : idCarnet(ouvert) ? "carnet" : idPartie(ouvert) ? "parties" : ouvert, desParties = allume === "parties";
   $("onglets").replaceChildren(...(noms.length > 1 ? noms.map(({nom, titre, heros}, i) => {
     const b = bouton("", () => { retour = null; aller(nom); enHaut(0); $(`onglet-${nom}`).focus({preventScroll: true}); }, heros ? portrait(titre, 26) : null, titre);
     b.id = `onglet-${nom}`; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", nom === allume);
@@ -887,7 +964,9 @@ function ouvrir(nom) {
   $("parties").classList.toggle("seule", Boolean(idPartie(ouvert)));
   if (idPartie(ouvert)) montrerPartie(idPartie(ouvert));
   $("conseils").setAttribute("aria-labelledby", `onglet-${allume}`);
-  $("conseils").replaceChildren(...(desParties ? [] : o.attendu || o.heros && o.regles.length < 5 ? enPreparation(o.titre, o.regles) : conseils(etat, o)));
+  const contenu = desParties ? [] : o.farm ? pageFarm(o) : o.attendu || o.heros && o.regles.length < 5 ? enPreparation(o.titre, o.regles) : conseils(etat, o);
+  if (!o.farm && (o.nom === "macro" || o.heros)) contenu.splice(1, 0, versFarm(o));
+  $("conseils").replaceChildren(...contenu);
   $("retour").hidden = !retour;
   if (retour) $("retour").firstElementChild.textContent = /^partie/.test(retour.ouvert) ? "← Retour à la partie" : "← Retour";
 }
@@ -926,7 +1005,7 @@ async function actualiser() {
   $("message").className = d.direct?.partie ? "direct" : "";
   $("ia").textContent = [d.ia, d.videos].filter(Boolean).join(". ");
   if (!d.parties) return;
-  const contenu = JSON.stringify([d.objectif, d.dernier, d.suivi, d.profil, d.pas, d.parties, d.toutes, d.onglets, d.images, d.direct, d.parties.length ? 0 : d.message]);
+  const contenu = JSON.stringify([d.objectif, d.dernier, d.suivi, d.profil, d.farm, d.pas, d.parties, d.toutes, d.onglets, d.images, d.direct, d.parties.length ? 0 : d.message]);
   if (contenu === vu) return;
   if (/^carnet/.test(ouvert)) await chargerCarnet(ouvert).catch(() => { /* la page propose de réessayer */ });  // rechargée ici : elle doit retrouver sa place
   for (const id in PARTIES) delete PARTIES[id];  // leurs conseils ont pu changer

@@ -25,6 +25,8 @@ from datetime import datetime, timedelta, timezone
 from http.client import HTTPException
 from pathlib import Path
 
+from communs import Erreur, horodatage
+
 ICI = Path(__file__).resolve().parent
 # Hors du dossier du programme : une mise à jour ne touche ni la clé, ni les règles, ni l'historique.
 DONNEES = Path(os.environ.get("COACH_DONNEES") or
@@ -35,10 +37,6 @@ FLUX = "https://www.youtube.com/feeds/videos.xml"
 TYPES = ["principe", "mecanique", "build"]
 ESSAIS_MAX = 3
 COUPE_MIN = 150  # secondes : un morceau plus long que ça est recoupé quand la réponse de Gemini ne tient pas
-
-
-class Erreur(Exception):
-    """Problème à montrer tel quel à l'utilisateur."""
 
 
 class Indisponible(Erreur):
@@ -794,11 +792,6 @@ def relire(base, gemini, video, config, jusqua=None, apres=None):
 
 
 # ---------------------------------------------------------------- règles
-
-def horodatage(s):
-    h, reste = divmod(int(s), 3600)
-    return f"{h}:{reste // 60:02d}:{reste % 60:02d}" if h else f"{reste // 60}:{reste % 60:02d}"
-
 
 def fiches_utiles(base, heros, limites):
     lignes = base.execute(

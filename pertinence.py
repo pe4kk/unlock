@@ -1,10 +1,10 @@
-"""Quelles parties méritent d'être revues ? Une note de 0 à 100, montrée sur 10,, et les raisons en clair. Ni réseau ni fichier.
+"""Quelles parties méritent d'être revues ? Une note de 0 à 100, montrée sur 10, et les raisons en clair. Ni réseau ni fichier.
 
 Une partie apprend beaucoup quand elle s'est jouée à peu de chose, quand tes choix ont pesé, et quand une erreur se répète.
 Une partie pliée d'avance, dans un sens ou dans l'autre, apprend peu. La note classe des parties entre elles : elle ne dit pas si tu as bien joué.
 """
 import recit
-from coach import horodatage
+from communs import horodatage
 
 NIVEAUX = ((6, "À revoir d'abord"), (4, "Utile"), (2, "Si tu as le temps"), (0, "Peu à apprendre"))  # sur 10, comme sur la page
 
@@ -45,12 +45,17 @@ def noter(b, derniere=None, suivis=()):
     # 3. Les erreurs : une qui se répète apprend plus qu'une erreur isolée.
     genres = [(m.get("verdict") or {}).get("genre") for m in b["morts"]]
     if n := genres.count("evitable"):
-        ajouter(min(24, 5 + 6 * n), f"{n} mort{'s' if n > 1 else ''} évitable{'s' if n > 1 else ''}")
+        ajouter(min(16, 3 + 4 * n), f"{n} mort{'s' if n > 1 else ''} évitable{'s' if n > 1 else ''}")
     vite = sum("enchainee" in m["erreurs"] for m in b["morts"])
     if vite >= 2:
         ajouter(6, f"{vite} morts à peine revenu")
 
-    # 4. Ce qui te sert maintenant.
+    # 4. Tes choix, comparés à ceux des meilleurs (decisions.py) : ceux qui pesaient encore sur la partie.
+    rates = [m for m in b.get("moments") or [] if not m["bien"]]
+    if rates:
+        ajouter(min(14, 1.5 * sum(min(4, m["note"]) for m in rates)), f"{len(rates)} choix à revoir" if len(rates) >= 3 else None)
+
+    # 5. Ce qui te sert maintenant.
     if b["heros"] in suivis:
         ajouter(12, "un héros que tu travailles")
     if derniere:
@@ -98,6 +103,20 @@ def mots_cles(b):
             mots.append((1.2 * gagnes / len(dedans) + .3, "team fight", BIEN, f"{gagnes} combats gagnés sur {len(dedans)} avec toi"))
         elif len(dedans) >= 4 and gagnes <= .3 * len(dedans):
             mots.append((1.6 - gagnes / len(dedans), "team fight", MAL, f"{gagnes} combat{'s' if gagnes > 1 else ''} gagné{'s' if gagnes > 1 else ''} sur {len(dedans)} avec toi"))
+
+    genres = [m["genre"] for m in b.get("moments") or []]
+    if (n := genres.count("mauvais_combat")) >= 2:
+        mots.append((.9 + .3 * n, "combats forcés", MAL, f"{n} combats engagés avec peu de chances de les gagner"))
+    if (n := genres.count("avance_perdue") + genres.count("carte_ouverte")) >= 2:
+        mots.append((.8 + .3 * n, "occasions", MAL, f"{n} fois, la carte était ouverte et rien n'a été pris"))
+    elif genres.count("avance_prise") >= 2:
+        mots.append((1.2, "occasions", BIEN, "des combats gagnés, puis transformés en structures"))
+    apres = [t["apres"] for t in (b.get("farm") or [])[:3]]
+    waves, jungle = sum(sum(a.values()) for a in apres), sum(a["jungle"] for a in apres)
+    if waves >= 8 and jungle <= .08 * waves:
+        mots.append((1.2, "jungle", MAL, f"après {waves} waves, {jungle or 'aucun'} passage{'s' if jungle > 1 else ''} en jungle"))
+    elif waves >= 8 and jungle >= .3 * waves:
+        mots.append((1.2, "jungle", BIEN, f"après {waves} waves, {jungle} passages en jungle"))
 
     evitables = sum((m.get("verdict") or {}).get("genre") == "evitable" for m in b["morts"])
     n = b["kda"][1]

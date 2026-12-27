@@ -12,6 +12,8 @@
       "jour": "2026-12-27",
       "resume": "Une nuit de travail avec deux critiques, l'un habitué, l'autre qui découvrait Unlock.",
       "points": [
+        ["Tes choix, jugés", "dans chaque partie, jusqu'à cinq moments : combat mal engagé, combat gagné sans rien prendre, mort juste après ton retour… Unlock regarde ce qui était visible dix secondes avant, et compare avec ce que font les meilleurs dans le même cas"],
+        ["Un onglet Farm", "dans Macro et dans chaque héros : d'où viennent les souls des très bons joueurs, moment par moment, et ce qui change quand ils sont devant ou derrière. Les chiffres viennent de leurs parties classées, pas de leurs matchs en équipe"],
         ["Quelles parties revoir d'abord", "chaque partie reçoit une note sur 10 : combien elle peut t'apprendre. Une barre la montre, avec trois mots au plus sur ce qui allait et n'allait pas : lane, farm, team fight, structures, placement… Tu peux aussi garder l'ordre des dates"],
         ["Toutes tes parties", "la liste complète dans l'onglet Parties : choisis un héros, victoires ou défaites, puis une partie pour l'ouvrir en détail, morts, carte et courbes comprises"],
         ["Un nouveau visuel, et des paramètres", "lettres de machine à écrire sur fond rouge sombre et or. Le bouton de réglages en haut permet de changer la police et les couleurs, et de revenir au visuel d'origine"],

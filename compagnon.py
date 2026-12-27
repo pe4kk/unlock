@@ -28,13 +28,12 @@ import carnet
 import coach
 import direct
 import moteur
-import pertinence
-import recit
-from coach import Erreur
+import relecture
+from communs import Erreur
+from relecture import a_analyser
 
 API = "https://api.deadlock-api.com/v1"
 PORT = 8765
-HISTORIQUE = 100          # parties analysées au premier lancement
 ARRET = coach.DONNEES / "arret"
 PAUSE = 5
 # Règles rédigées dans le cloud à partir des vidéos.
@@ -95,14 +94,6 @@ def parties_du_cache(dossier, depuis):
             sel = "metadata_salt" if m[4] == b"meta" else "replay_salt"
             trouvees.setdefault(int(m[2]), {"match_id": int(m[2]), "cluster_id": int(m[1])})[sel] = int(m[3])
     return trouvees
-
-
-def a_analyser(historique):
-    """Parties normales, terminées et comptées, de la plus ancienne à la plus récente."""
-    bonnes = [m for m in historique or [] if m.get("match_id") and m.get("game_mode", 1) == 1
-              and m.get("match_mode", 1) in (1, 4) and m.get("player_match_outcome", 1) in (1, 2)
-              and not m.get("abandoned_time_s")]
-    return [m["match_id"] for m in sorted(bonnes, key=lambda m: m.get("start_time") or 0)][-HISTORIQUE:]
 
 
 # ---------------------------------------------------------------- règles du cloud
@@ -411,12 +402,10 @@ class Compagnon:
         self.etat = {
             "message": self.message, "ia": self.ia, "videos": self.videos,
             "maj": datetime.now().strftime("%H:%M"),
-            "parties": [self.relire(b, regles) for b in bilans[::-1][:10]], "toutes": [self.resumer(b, bilans[-1]["date"]) for b in bilans[::-1]], "onglets": regles,
+            "onglets": regles,
             "images": {k: self.images.get(k, {}) for k in ("heros", "fonds", "cartes", "competences")},
-            "terrain": self.images.get("terrain"), "attendus": self.config["heros"], "nombre": len(comptees),
-            "profil": analyse.profil(comptees), "objectif": objectif, "dernier": dernier,
-            "suivi": analyse.suivre(comptees, objectif) if objectif else None,
-            "pas": analyse.moyennes_des_pas(comptees), "reperes": REPERES}
+            "terrain": self.images.get("terrain"), "attendus": self.config["heros"], "reperes": REPERES,
+            **relecture.parties(bilans, regles, self.images, self.config["heros"], objectif, dernier, self.vus)}
 
     # -- règles du cloud
 
@@ -440,44 +429,16 @@ class Compagnon:
 
     # -- partie en cours
 
-    def resumer(self, bilan, derniere=None):
-        """Une ligne de la liste des parties. Le détail se demande partie par partie, à /partie/<numéro>.json."""
-        court = (recit.raconter(bilan, None) or {}).get("court", "") if bilan["comptee"] else "Non comptée"
-        return {**{k: bilan[k] for k in ("id", "date", "heros", "victoire", "kda", "duree", "comptee")}, "mot": court,
-                "mots_cles": pertinence.mots_cles(bilan), "pertinence": pertinence.noter(bilan, derniere, self.config["heros"])}
-
     def detail(self, numero):
         bilan = self.bilans.get(numero)
         return self.relire(bilan, self.regles) if bilan else None
 
     def relire(self, bilan, regles):
-        """Explique chaque mort d'une partie finie. Ce qui a été vu en direct est plus précis : on s'en sert."""
-        direct_vu, deja, morts = self.vus.get(bilan["id"]), [], []
-        if direct_vu is None:
-            direct_vu = self.memoire.lire(f"direct-{bilan['id']}") or []
-        for m in bilan["morts"]:
-            vus = next((d for d in direct_vu if abs(d["seconde"] - m["seconde"]) <= 4), {})
-            faits = {**m["faits"], **{k: v for k, v in vus.items() if v is not None and not (m["faits"].get("verdict") and k in ("verdict", "allies", "ennemis", "chez_eux"))}, "heros": bilan["heros"],
-                     "tueur": m["tueur"]}
-            morts.append({k: v for k, v in m.items() if k != "faits"}
-                         | self.expliquer(faits, m["carte"], bilan.get("sud"), regles, deja))
-        subis = bilan.get("degats_subis")
-        if subis:
-            classes = self.images.get("classes", {})
-            subis = {**subis, "sources": [[h, *classes.get(n, [None, None]), d] for h, n, d in subis["sources"]]}
-        return {**{k: v for k, v in bilan.items() if k != "chronique"}, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
-                "recit": recit.raconter(bilan, self.images.get("terrain"))}
+        direct_vu = self.vus.get(bilan["id"])
+        return relecture.relire(bilan, regles, self.images, (self.memoire.lire(f"direct-{bilan['id']}") or []) if direct_vu is None else direct_vu)
 
     def expliquer(self, faits, carte, sud, regles, deja):
-        """Les erreurs d'une mort, l'endroit, et le conseil vidéo qui y répond. deja : conseils déjà donnés."""
-        genre, lieu = moteur.situer(carte, sud, self.images.get("terrain")) if sud is not None else (None, None)
-        faits = {**faits, "lieu": genre}
-        erreurs = moteur.points(faits)
-        conseil = moteur.choisir(regles, faits, erreurs, deja)
-        if conseil:
-            deja.append(conseil["titre"])
-        return {"lieu": lieu, "points": erreurs, "conseil": conseil,
-                "tot": faits.get("seconde", 0) < analyse.FIN_DE_LANE}
+        return relecture.expliquer(faits, carte, sud, regles, deja, self.images.get("terrain"))
 
     def memoire_directe(self):
         """Le direct a son propre fil d'exécution, donc sa propre connexion."""

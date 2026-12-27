@@ -10,7 +10,7 @@ import math
 
 import analyse
 import moteur
-from coach import horodatage
+from communs import horodatage
 
 COMBAT = 3           # morts, au moins
 PAUSE, ETENDUE = 20, 80   # deux morts du même combat : moins de 20 s et de 80 m d'écart
@@ -275,3 +275,122 @@ def a_travailler(b, c, dits, loin, ou, dans):
         if k in mes and mes[k][0] < .8 * repere[k]:
             pistes.append((3 * (1 - mes[k][0] / repere[k]), k, f"à 9 min, {moteur.milliers(mes[k][0])} {quoi}. {qui} : {moteur.milliers(repere[k])}.", None))
     return pistes
+
+
+# ---------------------------------------------------------------- les choix, écrits à partir de decisions.py
+
+FAIT = {"structure": "tapent une structure", "combat": "se battent", "lane": "prennent une wave", "jungle": "vont en jungle", "base": "rentrent à la base"}
+MANQUE = {"nombre": "Vous étiez moins nombreux : attends un allié, ou lâche ce combat.", "renforts": "Leurs renforts étaient plus près que les vôtres : frappe vite et repars, ou n'y va pas.",
+          "vies": "Vos vies étaient plus basses : va te soigner avant.", "souls": "Ils étaient plus riches : évite le combat de face, prends des souls ailleurs.",
+          "terrain": "C'était chez eux : recule pour les faire venir."}
+
+
+def raconter_choix(m):
+    """{titre, texte, conseil} d'un moment trouvé par decisions.moments."""
+    f, g = m, m["genre"]
+    morts = lambda n: f"{n} mort{'s' if n > 1 else ''}"
+    if "cote" in f:
+        solde = f"{morts(f['perdus'])} chez vous, {f['tues']} chez eux"
+        chances = f"{f['cote']} % de chances"
+        face = f"{f['nous']} contre {f['eux']}"
+    if g == "mauvais_combat":
+        manque = f["raisons"][0] if f["raisons"] else None
+        vies = f", {f['vies'][0]} % de vie contre {f['vies'][1]} %" if manque == "vies" else ""
+        return {"titre": "Combat mal engagé", "texte": f"Dix secondes avant, à {face}{vies}, vous aviez {chances} de le gagner. {solde}.",
+                "conseil": MANQUE.get(manque, "Rien ne vous donnait l'avantage : recule et attends mieux.")}
+    if g == "combat_gache":
+        return {"titre": "Combat gagnable, perdu", "texte": f"À {face}, vous aviez {chances} de le gagner. {solde}.",
+                "conseil": "Le choix d'y aller était bon. Revois ce combat : ta cible, tes sorts et ta place."}
+    if g == "combat_arrache":
+        return {"titre": "Combat difficile, gagné", "texte": f"À {face}, vous n'aviez que {chances}. {morts(f['tues'])} chez eux, {f['perdus']} chez vous.", "conseil": ""}
+    if g == "combat_sans_toi":
+        return {"titre": "Combat proche, sans toi", "texte": f"Un allié tombe à {f['metres']} m de toi, et tu n'y vas pas. {solde}.",
+                "conseil": f"Avec toi, vos chances passaient de {f['cote']} à {f['avec']} %. Pars dès que le combat commence."}
+    if g == "combat_rejoint":
+        return {"titre": "Bien rejoint", "texte": f"Tu étais à {f['metres']} m, tu arrives à temps. {morts(f['tues'])} chez eux, {f['perdus']} chez vous.", "conseil": ""}
+    if g == "combat_evite":
+        return {"titre": "Bien évité", "texte": f"Même avec toi, ce combat à {f['metres']} m n'avait que {f['avec']} % de chances. Tu n'y vas pas, et tu restes en vie.", "conseil": ""}
+    if g == "avance_prise":
+        return {"titre": "Combat gagné, et converti", "texte": f"{f['tues']} morts à {f['perdus']}, puis vous prenez {butin([(0, 0, n) for n in f['prises']])}.", "conseil": ""}
+    if g == "avance_perdue":
+        apres = {"base": "tu rentres à la base", "trajet": "tu marches sans rien prendre", "combat": "tu restes au combat"}[f["suite"]]
+        return {"titre": "Combat gagné, rien de pris", "texte": f"{f['tues']} morts à {f['perdus']} pour vous, puis {apres}. Aucune structure dans les 90 s.",
+                "conseil": f"Après un combat gagné : la structure la plus proche si une wave arrive, sinon la wave ou un camp. {habitude(f['meilleurs'])}".strip()}
+    if g == "retour_trop_vite":
+        return {"titre": "Mort juste après ton retour", "texte": f"Tu reviens en jeu, et tu meurs {f['secondes']} s plus tard.",
+                "conseil": f"Reviens par une wave ou un camp près de chez toi, avec un allié. {habitude(f['meilleurs'])}".strip()}
+    if g == "seul_a_moins":
+        return {"titre": "Seul chez eux, en infériorité", "texte": f"{f['manque']} alliés de moins en vie, personne près de toi, et tu es du côté ennemi. Tu meurs : {f['duree']} s d'absence.",
+                "conseil": "Quand deux alliés manquent, reviens de ton côté : sur place, on meurt bien plus souvent dans la minute."}
+    if g == "carte_ouverte":
+        quoi = {"base": "tu rentres à la base", "trajet": "tu ne prends rien"}[f["suite"]]
+        return {"titre": "Carte ouverte, rien de pris", "texte": f"Ils sont {f['plus']} de moins, et {quoi} pendant 45 s.",
+                "conseil": f"C'est le moment d'une structure, d'une wave poussée loin ou de leurs camps. {habitude(f['meilleurs'])}".strip()}
+    raise ValueError(g)
+
+
+def habitude(ligne):
+    """« Les meilleurs, dans ce cas : … » : leurs trois choix les plus fréquents, sur au moins 100 situations."""
+    if not ligne or ligne[0] < 100:
+        return ""
+    choix = sorted(((n, FAIT[c]) for c, n in zip(("structure", "combat", "lane", "jungle", "base"), ligne[1:6])), reverse=True)[:3]
+    return f"Les meilleurs, dans ce cas : {liste([f'{n} % {quoi}' for n, quoi in choix])}."
+
+
+# ---------------------------------------------------------------- le farm
+
+QUAND = ("avant 9 min", "9 à 15 min", "15 à 25 min", "25 à 35 min")
+
+
+def raconter_farm(b):
+    """Le farm de la partie face aux meilleurs, par tranche : {qui, lignes, mots}. None sans relevé."""
+    import decisions
+    if not b.get("farm") or not decisions.MEILLEURS:
+        return None
+    ref = decisions.MEILLEURS["farm"]
+    siens, pros = ref["heros"].get(b["heros"]), True
+    if not siens:  # peu joué par les pros : les parties du plus haut rang
+        siens, pros = ref["heros_eternus"].get(b["heros"]), False
+    lignes = []
+    for quand, l, r in zip(QUAND, b["farm"], siens or ref["tous"]):
+        r = dict(zip(ref["champs"], r)) if r else {}
+        lignes.append({"quand": quand} | {k: [l[k], r[k]] for k in ("souls", "jungle", "caisses", "camps") if k in r}
+                      | ({"trou": [round(l["trous"][0] / l["trous"][1]), r["trou"]]} if l["trous"][1] >= 3 and "trou" in r else {}))
+    mots, vides = [], [l["apres"] for l in b["farm"][:3]]
+    waves, jungle, combat = sum(sum(a.values()) for a in vides), sum(a["jungle"] for a in vides), sum(a["combat"] for a in vides)
+    if waves >= 6:
+        haut = ref["apres_wave"]
+        part = round(100 * jungle / waves)
+        if part < .7 * haut["jungle"]:
+            mots.append(f"Avant 25 min, tu nettoies {waves} waves sans mourir juste après. Tu vas en jungle derrière {jungle} d'entre elles, soit {part} %, contre {haut['jungle']} % pour les meilleurs"
+                        + (f". Tu te bats derrière {combat}." if combat >= .4 * waves else "."))
+    creux = [(l["souls"][0] / l["souls"][1], l) for l in lignes if l.get("souls") and l["souls"][1]]
+    if creux and (pire := min(creux, key=lambda c: c[0]))[0] <= .85:
+        l = pire[1]
+        source = max(("jungle", "caisses"), key=lambda k: l[k][1] - l[k][0])
+        manque = l[source][1] - l[source][0]
+        mots.append(f"Le creux : {l['quand']}, {l['souls'][0]} souls par minute contre {l['souls'][1]}."
+                    + (f" La plus grosse part manque en {'jungle' if source == 'jungle' else 'caisses'} : {manque} par minute." if manque >= .25 * (l["souls"][1] - l["souls"][0]) else ""))
+    if creux and not mots and all(q >= 1 for q, _ in creux):
+        mots.append("Tu farmes au moins autant que les meilleurs à chaque étape de la partie.")
+    return {"qui": f"{'les pros' if pros else 'les joueurs Eternus'} avec {b['heros']}, dans leurs parties classées" if siens else "les pros, tous héros confondus", "lignes": lignes, "mots": mots}
+
+
+def farm_moyen(bilans):
+    """La moyenne de tes parties, tranche par tranche, dans l'ordre de meilleurs.json (farm.champs). None quand moins de 3 parties vont jusque-là."""
+    import decisions
+    if not decisions.MEILLEURS:
+        return []
+    faites = [b["farm"] for b in bilans if b.get("farm")]
+    tranches = []
+    for i in range(len(QUAND)):
+        l = [f[i] for f in faites if len(f) > i]
+        if len(l) < 3:
+            tranches.append(None)
+            continue
+        waves, trous = sum(sum(x["apres"].values()) for x in l) or 1, sum(x["trous"][1] for x in l) or 1
+        calcules = {"trou": round(sum(x["trous"][0] for x in l) / trous, 1), "apres_jungle": round(100 * sum(x["apres"]["jungle"] for x in l) / waves),
+                    "apres_combat": round(100 * sum(x["apres"]["combat"] for x in l) / waves)}
+        tranches.append([calcules[c] if c in calcules else round(sum(x[c] for x in l) / len(l), 2 if c in ("camps", "waves", "camps_eux") else None)
+                         for c in decisions.MEILLEURS["farm"]["champs"]])
+    return tranches
