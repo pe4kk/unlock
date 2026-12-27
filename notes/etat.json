@@ -3,6 +3,10 @@
   {
    "jour": "2026-12-26",
    "secondes": 7884
+  },
+  {
+   "jour": "2026-12-27",
+   "secondes": 316
   }
  ],
  "videos": [
@@ -294,6 +298,20 @@
    "resumes": []
   },
   {
+   "id": "C6NU5dv6wrM",
+   "titre": "How Did Cloud9 Win The Fastest Match In Pro Deadlock? | DLNS #69 Finals Highlights",
+   "chaine": "Deadlock Night Shift",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "Cn-BejQ6nak",
    "titre": "🔴 REVIEWING EMPTY DREAMS' IVY 🔴 | Pro Deadlock Vod Review | Educational Standards After | Paz",
    "chaine": "Paz",
@@ -406,6 +424,20 @@
    "resumes": []
   },
   {
+   "id": "IibNGGJN1eU",
+   "titre": "Why Lomein's Paradox is FEARED in Eternus Lobbys... | DEADLOCK ETERNUS RANKED",
+   "chaine": "Cursed Apple POVs",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "KOWYYXMAlhw",
    "titre": "Understanding This Puts you Ahead of 99% of Players",
    "chaine": "Shotty",
@@ -485,6 +517,20 @@
    "essais": 0,
    "erreur": null,
    "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "RIJYwW_LSwE",
+   "titre": "The BEST & WORST Lane Partners for Every Deadlock Hero",
+   "chaine": "RyanCentral",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
    "vu_jusqua": 0,
    "resumes": []
   },
@@ -574,6 +620,20 @@
      "resume": "Cet extrait se concentre sur l'optimisation de la phase de lane et de la macro-économie en milieu de partie. L'instructeur explique comment les changements de carte ont allongé les distances d'engagement, nécessitant une meilleure précision à 25-30 mètres. Il détaille les routes de farm optimales pour les caisses (boxes) en mid lane, soulignant l'importance de caler ses rotations sur le cycle de réapparition des troopers toutes les 30 secondes. Des conseils tactiques sont donnés sur le contrôle des bâtiments latéraux près du Mid Boss pour mettre la pression sur le shop adverse. Enfin, il met en garde contre les 'pièges' comme les camps de Sinners proches des lanes qui infligent trop de dégâts tôt dans la partie, recommandant plutôt le farm en jungle avec l'aide d'un partenaire."
     }
    ]
+  },
+  {
+   "id": "SauH67T8mYU",
+   "titre": "How A Rank #1 Pro Theory Crafts Violet",
+   "chaine": "AVG",
+   "publiee": "2026-10-18",
+   "duree": null,
+   "vues": 13607,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
   },
   {
    "id": "T2jPpCePUJI",
@@ -694,6 +754,34 @@
    "publiee": "2026-12-10",
    "duree": null,
    "vues": 4265,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "YwWdz1h97xc",
+   "titre": "How to Navigate Deadlock's Mid-Game - 2026",
+   "chaine": "Deathy",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "__ezMa9cQD0",
+   "titre": "The COMPLETE DEADLOCK Lane Guide - Everything you NEED to Know to DOMINATE The Laning Phase",
+   "chaine": "Paz",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
    "statut": "a_voir",
    "essais": 0,
    "erreur": null,
@@ -835,6 +923,20 @@
    "resumes": []
   },
   {
+   "id": "cvj2B44dt10",
+   "titre": "How to Win Your Lane in Deadlock (Even From Behind)",
+   "chaine": "Metro Deadlock",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "cz3vBILDWMI",
    "titre": "Everything You Need To Know About Laning In Deadlock",
    "chaine": "Midknight",
@@ -933,6 +1035,20 @@
    "resumes": []
   },
   {
+   "id": "gRLlR4H4g1A",
+   "titre": "Deadlock Macro Guide: Why You Win Fights but Still LOSE",
+   "chaine": "Sport Guy",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "gqufCrjMaOY",
    "titre": "Rank #1 Player Teaches How To Win Lane!",
    "chaine": "AVG",
@@ -953,6 +1069,20 @@
    "publiee": "2026-12-08",
    "duree": null,
    "vues": 25599,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "i4pphysucu0",
+   "titre": "Lane Winners vs Lane Losers in Deadlock",
+   "chaine": "DuckFilms",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
    "statut": "a_voir",
    "essais": 0,
    "erreur": null,
@@ -1013,6 +1143,20 @@
    "essais": 0,
    "erreur": null,
    "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "lz40rN-cGrY",
+   "titre": "Violet Guide in 3 Minutes | Deadlock",
+   "chaine": "3 Minute Deadlock",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
    "vu_jusqua": 0,
    "resumes": []
   },
@@ -1129,6 +1273,27 @@
    "resumes": []
   },
   {
+   "id": "qdhDH57b-vw",
+   "titre": "Your Lane Has 2 Healing Bats You're Not Using (Deadlock)",
+   "chaine": "Mightycookie",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 300,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-3.6-flash",
+     "resume": "Le guide présente l'utilisation optimale des Healing Bats (Healing Snacks) sur Deadlock suite aux récents patchs. Les Healing Bats apparaissent toutes les 120 secondes sur 36 emplacements de la carte, soignent 14% des PV max en 4 secondes et ont une portée de ramassage de 3,5 mètres. Grâce à ces soins gratuits et fréquents, il n'est plus indispensable d'acheter des objets de soin en début de lane. L'auteur détaille les trajets les plus simples et rapides pour récupérer les deux Healing Bats les plus proches de chaque lane (Yellow, Green, Blue) selon l'équipe (Archmother ou Hidden King). Il montre les sauts de mur, l'utilisation des conteneurs, tyroliennes et bouches d'aération nécessaires pour revenir immédiatement en lane."
+    }
+   ]
+  },
+  {
    "id": "qi8css3PxxQ",
    "titre": "How To Move Like A Pro In Deadlock!",
    "chaine": "AVG",
@@ -1160,6 +1325,20 @@
    "id": "sVy6xb9e16c",
    "titre": "Wave Management From Zero",
    "chaine": "TheRealRaven",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "sY0iicBlgcs",
+   "titre": "The REAL Way to Get Ahead In Deadlock (Updated Macro Guide)",
+   "chaine": "Metro Deadlock",
    "publiee": "",
    "duree": null,
    "vues": null,
@@ -1241,6 +1420,20 @@
    "resumes": []
   },
   {
+   "id": "y3iQ9s8FkKY",
+   "titre": "How Pros Run Boxes in the New Map (Updated With Healing Bats)",
+   "chaine": "LordNM",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "y6zq0PF2z_s",
    "titre": "NEW Deadlock Character Tier List | December Breakdown",
    "chaine": "DuckFilms",
@@ -1279,6 +1472,34 @@
    "essais": 0,
    "erreur": null,
    "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "z_qu1o2SxIc",
+   "titre": "All About Healing Snacks In 3 Minutes",
+   "chaine": "Rejuv",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "z_wDPrswcic",
+   "titre": "Give me 29 Minutes, You”ll Counter Every Deadlock Hero ( Dec 2026 )",
+   "chaine": "Deadlock Complex",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
    "vu_jusqua": 0,
    "resumes": []
   },

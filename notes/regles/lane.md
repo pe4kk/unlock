@@ -33,7 +33,37 @@ Occupe vite un point haut ou couvert : le gazebo sur les lanes de côté, le pon
 ▶ [The Only Lane Guide (Shotty), 4:35](https://www.youtube.com/watch?v=SNmByf4pHHs&t=275s)  
 ▶ [The Only Lane Guide (Shotty), 5:00](https://www.youtube.com/watch?v=SNmByf4pHHs&t=300s)  
 
-## 4. À 3 minutes, pars casser les caisses à tour de rôle
+## 4. Blessé ? Prends les deux healing bats de ta lane
+
+Dès 2:30, passe par les deux chauves-souris de soin les plus proches entre deux vagues. Chacune rend 14 % de ta vie maximale en 4 secondes, puis revient 2 minutes plus tard.
+
+**Détails :** Elles servent aux deux équipes : celle que tu prends, l'ennemi ne l'a pas. Avec elles, un objet de soin en début de lane devient moins utile. Sur les lanes jaune et verte, deux sont proches de ton Guardian ; sur la bleue, une seule est vraiment près. Chiffres du patch du 26 novembre 2026.
+
+**Erreur fréquente :** Rester blessé en lane, ou rentrer à la base, alors qu'un soin gratuit vole à côté.
+
+**Corrige :** morts avant 9 min, sbires tués à 9 min
+
+▶ [Your Lane Has 2 Healing Bats (Mightycookie), 0:20](https://www.youtube.com/watch?v=qdhDH57b-vw&t=20s)  
+
+## 5. Apprends le saut des healing bats de ta lane
+
+Retiens deux trajets par lane, ceux de ton côté de la carte. Un saut contre un mur suffit presque toujours.
+
+**Détails :** Jaune (York), Hidden King : le conduit d'air te propulse vers la plus proche. Jaune, Archmother : grimpe sur le pilier près de la lane, puis monte la corde jusqu'au lustre. Verte (Greenwich) : saute de la tyrolienne vers le mur, puis saut mural. Bleue (Broadway) : passe à côté de la boutique, puis saut mural.
+
+**Erreur fréquente :** Chercher une chauve-souris au hasard, et perdre une vague entière.
+
+**Corrige :** morts avant 9 min, souls à 9 min
+
+▶ [Your Lane Has 2 Healing Bats (Mightycookie), 2:08](https://www.youtube.com/watch?v=qdhDH57b-vw&t=128s)  
+▶ [Your Lane Has 2 Healing Bats (Mightycookie), 0:57](https://www.youtube.com/watch?v=qdhDH57b-vw&t=57s)  
+▶ [Your Lane Has 2 Healing Bats (Mightycookie), 1:12](https://www.youtube.com/watch?v=qdhDH57b-vw&t=72s)  
+▶ [Your Lane Has 2 Healing Bats (Mightycookie), 2:46](https://www.youtube.com/watch?v=qdhDH57b-vw&t=166s)  
+▶ [Your Lane Has 2 Healing Bats (Mightycookie), 2:22](https://www.youtube.com/watch?v=qdhDH57b-vw&t=142s)  
+▶ [Your Lane Has 2 Healing Bats (Mightycookie), 3:44](https://www.youtube.com/watch?v=qdhDH57b-vw&t=224s)  
+▶ [Your Lane Has 2 Healing Bats (Mightycookie), 4:25](https://www.youtube.com/watch?v=qdhDH57b-vw&t=265s)  
+
+## 6. À 3 minutes, pars casser les caisses à tour de rôle
 
 L'un de vous quitte la lane environ 1 min 30 pour vider les caisses. L'autre tient la vague en jouant prudemment.
 
@@ -47,7 +77,7 @@ L'un de vous quitte la lane environ 1 min 30 pour vider les caisses. L'autre tie
 ▶ [The Only Lane Guide (Shotty), 8:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=520s)  
 ▶ [The Only Lane Guide (Shotty), 9:05](https://www.youtube.com/watch?v=SNmByf4pHHs&t=545s)  
 
-## 5. Nettoie la vague avant d'aller chercher les orbes
+## 7. Nettoie la vague avant d'aller chercher les orbes
 
 Les orbes de souls restent 18 secondes. Tue d'abord les sbires, prends l'espace, puis récupère-les.
 
@@ -57,7 +87,7 @@ Les orbes de souls restent 18 secondes. Tue d'abord les sbires, prends l'espace,
 
 ▶ [How to Position (Midknight), 1:03](https://www.youtube.com/watch?v=c32x_V3a6qk&t=63s)  
 
-## 6. Tire sur les orbes au lieu d'aller au corps à corps
+## 8. Tire sur les orbes au lieu d'aller au corps à corps
 
 Confirme les orbes à distance, et n'utilise le coup de mêlée que si personne ne peut te punir.
 
@@ -68,7 +98,7 @@ Confirme les orbes à distance, et n'utilise le coup de mêlée que si personne 
 ▶ [You Can't Just Farm (Midknight), 3:02](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=182s)  
 ▶ [You Can't Just Farm (Midknight), 2:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=175s)  
 
-## 7. Pousse ta vague avant de partir
+## 9. Pousse ta vague avant de partir
 
 Avant d'aller aider une autre lane, envoie d'abord ta vague chez l'ennemi.
 
@@ -81,7 +111,7 @@ Avant d'aller aider une autre lane, envoie d'abord ta vague chez l'ennemi.
 ▶ [How to Position (Midknight), 10:17](https://www.youtube.com/watch?v=c32x_V3a6qk&t=617s)  
 ▶ [You Can't Just Farm (Midknight), 11:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=705s)  
 
-## 8. Passe par les caisses quand tu te déplaces
+## 10. Passe par les caisses quand tu te déplaces
 
 Choisis un trajet avec des caisses et des soins : tu gagnes des souls et tu vois où sont les ennemis avant d'attaquer.
 
@@ -95,7 +125,7 @@ Choisis un trajet avec des caisses et des soins : tu gagnes des souls et tu vois
 ▶ [You Can't Just Farm (Midknight), 4:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=255s)  
 ▶ [You Can't Just Farm (Midknight), 4:26](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=266s)  
 
-## 9. Frappe quand il a utilisé ses compétences
+## 11. Frappe quand il a utilisé ses compétences
 
 Dès que l'ennemi gaspille ses compétences sur les sbires, échange des dégâts, surtout si ta vague est là.
 
@@ -108,7 +138,7 @@ Dès que l'ennemi gaspille ses compétences sur les sbires, échange des dégât
 ▶ [You Can't Just Farm (Midknight), 1:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=105s)  
 ▶ [You Can't Just Farm (Midknight), 1:20](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=80s)  
 
-## 10. Attention aux sbires ennemis
+## 12. Attention aux sbires ennemis
 
 Ne reste pas à découvert devant leur vague.
 
@@ -119,7 +149,7 @@ Ne reste pas à découvert devant leur vague.
 ▶ [You Can't Just Farm (Midknight), 0:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=45s)  
 ▶ [The Only Lane Guide (Shotty), 3:55](https://www.youtube.com/watch?v=SNmByf4pHHs&t=235s)  
 
-## 11. Trop bas en PV : rentre
+## 13. Trop bas en PV : rentre
 
 Mieux vaut un aller-retour à la base que mourir sous ton Guardian.
 
@@ -129,7 +159,7 @@ Mieux vaut un aller-retour à la base que mourir sous ton Guardian.
 
 ▶ [You Can't Just Farm (Midknight), 3:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=225s)  
 
-## 12. Tu perds la course aux vagues : Monster Rounds
+## 14. Tu perds la course aux vagues : Monster Rounds
 
 Si leurs vagues avancent plus vite que les tiennes, achète-le tôt.
 
@@ -142,7 +172,7 @@ Si leurs vagues avancent plus vite que les tiennes, achète-le tôt.
 ▶ [How to Position (Midknight), 34:30](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2070s)  
 ▶ [10 Tips Paradox (Ando), 1:15](https://www.youtube.com/watch?v=OBudvZQlCpc&t=75s)  
 
-## 13. Attends ton moment fort
+## 15. Attends ton moment fort
 
 Repère quand ton héros devient dangereux (une compétence, un objet) et garde les vrais échanges pour ce moment.
 
@@ -154,7 +184,7 @@ Repère quand ton héros devient dangereux (une compétence, un objet) et garde 
 
 ▶ [The Only Lane Guide (Shotty), 1:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=100s)  
 
-## 14. Tu perds tes échanges : deuxième objet défensif
+## 16. Tu perds tes échanges : deuxième objet défensif
 
 Ton deuxième achat doit te garder en vie, pas ajouter des dégâts.
 
@@ -166,7 +196,7 @@ Ton deuxième achat doit te garder en vie, pas ajouter des dégâts.
 
 ▶ [The Only Lane Guide (Shotty), 6:55](https://www.youtube.com/watch?v=SNmByf4pHHs&t=415s)  
 
-## 15. Soigne-toi en cassant des caisses
+## 17. Soigne-toi en cassant des caisses
 
 Si tu as Healing Rite ou de la régénération, fais le tour des caisses pendant que ta vie remonte.
 
@@ -176,7 +206,7 @@ Si tu as Healing Rite ou de la régénération, fais le tour des caisses pendant
 
 ▶ [The Only Lane Guide (Shotty), 7:30](https://www.youtube.com/watch?v=SNmByf4pHHs&t=450s)  
 
-## 16. Retiens les horaires du début
+## 18. Retiens les horaires du début
 
 Connais-les par cœur pour y être avant l'ennemi.
 
@@ -190,7 +220,7 @@ Connais-les par cœur pour y être avant l'ennemi.
 ▶ [The Only Lane Guide (Shotty), 7:25](https://www.youtube.com/watch?v=SNmByf4pHHs&t=445s)  
 ▶ [The Only Lane Guide (Shotty), 9:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=580s)  
 
-## 17. Sers-toi du petit camp comme d'un piège
+## 19. Sers-toi du petit camp comme d'un piège
 
 Si ton héros le vide lentement, laisse l'ennemi s'en approcher et tire-lui dessus pendant qu'il est occupé.
 
@@ -201,7 +231,7 @@ Si ton héros le vide lentement, laisse l'ennemi s'en approcher et tire-lui dess
 ▶ [The Only Lane Guide (Shotty), 6:10](https://www.youtube.com/watch?v=SNmByf4pHHs&t=370s)  
 ▶ [The Only Lane Guide (Shotty), 6:15](https://www.youtube.com/watch?v=SNmByf4pHHs&t=375s)  
 
-## 18. On te plonge sous ton Guardian : monte sur le toit
+## 20. On te plonge sous ton Guardian : monte sur le toit
 
 Dès qu'ils montent l'escalier vers toi, grimpe sur le toit d'à côté et tourne autour. S'ils te suivent, le Guardian leur tire dessus.
 
@@ -215,7 +245,7 @@ Dès qu'ils montent l'escalier vers toi, grimpe sur le toit d'à côté et tourn
 ▶ [The Only Lane Guide (Shotty), 12:13](https://www.youtube.com/watch?v=SNmByf4pHHs&t=733s)  
 ▶ [The Only Lane Guide (Shotty), 11:48](https://www.youtube.com/watch?v=SNmByf4pHHs&t=708s)  
 
-## 19. Ton Guardian est perdu ? Garde ta vie
+## 21. Ton Guardian est perdu ? Garde ta vie
 
 Si le défendre peut te tuer, recule et laisse-le tomber.
 
@@ -227,7 +257,7 @@ Si le défendre peut te tuer, recule et laisse-le tomber.
 
 ▶ [The Only Lane Guide (Shotty), 15:00](https://www.youtube.com/watch?v=SNmByf4pHHs&t=900s)  
 
-## 20. À 4:50, nettoie la vague, puis prends le bonus du pont
+## 22. À 4:50, nettoie la vague, puis prends le bonus du pont
 
 Dépense tes souls, tue toute la vague à 4:50, puis sois au pont à 5:00 pile.
 
@@ -242,7 +272,7 @@ Dépense tes souls, tue toute la vague à 4:50, puis sois au pont à 5:00 pile.
 ▶ [The Only Lane Guide (Shotty), 10:46](https://www.youtube.com/watch?v=SNmByf4pHHs&t=646s)  
 ▶ [The Only Lane Guide (Shotty), 11:16](https://www.youtube.com/watch?v=SNmByf4pHHs&t=676s)  
 
-## 21. Dépense tes souls avant de te battre
+## 23. Dépense tes souls avant de te battre
 
 Tu reviens des caisses ou des camps ? Passe acheter avant de reprendre le combat.
 
@@ -256,7 +286,7 @@ Tu reviens des caisses ou des camps ? Passe acheter avant de reprendre le combat
 ▶ [The Only Lane Guide (Shotty), 10:16](https://www.youtube.com/watch?v=SNmByf4pHHs&t=616s)  
 ▶ [The Only Lane Guide (Shotty), 10:00](https://www.youtube.com/watch?v=SNmByf4pHHs&t=600s)  
 
-## 22. Cale tes sorties sur les vagues : toutes les 30 secondes
+## 24. Cale tes sorties sur les vagues : toutes les 30 secondes
 
 Vague tuée ? Tu as 15 à 20 secondes pour des caisses, puis tu reviens pour la suivante.
 
@@ -270,7 +300,7 @@ Vague tuée ? Tu as 15 à 20 secondes pour des caisses, puis tu reviens pour la 
 ▶ [The Only Lane Guide (Shotty), 20:27](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1227s)  
 ▶ [The Only Lane Guide (Shotty), 22:20](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1340s)  
 
-## 23. À 5 minutes, passe par les égouts
+## 25. À 5 minutes, passe par les égouts
 
 Descends l'escalier juste derrière ton Guardian : les caisses des égouts viennent d'apparaître.
 
@@ -282,7 +312,7 @@ Descends l'escalier juste derrière ton Guardian : les caisses des égouts vienn
 
 ▶ [The Only Lane Guide (Shotty), 21:35](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1295s)  
 
-## 24. Au milieu : un sur le pont, un dessous
+## 26. Au milieu : un sur le pont, un dessous
 
 Avec Paradox, prends le pont. Avec Violet, joue dessous : celui qui a le plus de vie ou tire de près descend.
 
@@ -298,7 +328,7 @@ Avec Paradox, prends le pont. Avec Violet, joue dessous : celui qui a le plus de
 ▶ [The Only Lane Guide (Shotty), 16:45](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1005s)  
 ▶ [The Only Lane Guide (Shotty), 20:00](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1200s)  
 
-## 25. La petite pièce à côté de la lane est un piège
+## 27. La petite pièce à côté de la lane est un piège
 
 N'y va pas tôt dans la partie. À partir de 8 minutes, prends plutôt les deux machines ensemble au fond de la jungle.
 

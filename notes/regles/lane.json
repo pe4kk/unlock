@@ -31,6 +31,27 @@
   "quand": [{"minute": [2.5, 10], "lieu": ["lane"], "vie": [40, 100]}]
  },
  {
+  "titre": "Blessé ? Prends les deux healing bats de ta lane",
+  "quoi_faire": "Dès 2:30, passe par les deux chauves-souris de soin les plus proches entre deux vagues. Chacune rend 14 % de ta vie maximale en 4 secondes, puis revient 2 minutes plus tard.",
+  "erreur": "Rester blessé en lane, ou rentrer à la base, alors qu'un soin gratuit vole à côté.",
+  "details": "Elles servent aux deux équipes : celle que tu prends, l'ennemi ne l'a pas. Avec elles, un objet de soin en début de lane devient moins utile. Sur les lanes jaune et verte, deux sont proches de ton Guardian ; sur la bleue, une seule est vraiment près. Chiffres du patch du 26 novembre 2026.",
+  "pour": ["morts9", "sbires9"],
+  "groupe": "Échanger des coups",
+  "sources": [{"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 20, "quoi": "les chiffres du patch"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Blessé, tu restes face à eux.", "vue": [0.8, 0.555, 0.42], "calques": ["lanes", "structures", "soins"], "pions": [["toi", 0.845, 0.55, null, 1, 35], ["ennemi", 0.895, 0.475, "Haze"], ["ennemi", 0.835, 0.47, "Seven"]], "fleches": [["tir ennemi", 0.885, 0.497, 0.86, 0.53]]}, {"ton": "bien", "legende": "Ta vague est nettoyée : tu prends les deux, puis tu reviens.", "vue": [0.8, 0.59, 0.42], "calques": ["lanes", "structures", "soins"], "zones": [["bien", 0.8694, 0.6376, 0.022], ["bien", 0.7646, 0.5166, 0.022]], "numeros": [[0.905, 0.6376, 1], [0.7646, 0.475, 2]], "pions": [["toi", 0.845, 0.55, null, 1, 35]], "fleches": [["toi", 0.853, 0.578, 0.864, 0.608], ["toi", 0.845, 0.632, 0.79, 0.6, 0.77, 0.547]]}]},
+  "quand": [{"minute": [2.5, 12], "vie": [0, 60], "lieu": ["lane"]}]
+ },
+ {
+  "titre": "Apprends le saut des healing bats de ta lane",
+  "quoi_faire": "Retiens deux trajets par lane, ceux de ton côté de la carte. Un saut contre un mur suffit presque toujours.",
+  "erreur": "Chercher une chauve-souris au hasard, et perdre une vague entière.",
+  "details": "Jaune (York), Hidden King : le conduit d'air te propulse vers la plus proche. Jaune, Archmother : grimpe sur le pilier près de la lane, puis monte la corde jusqu'au lustre. Verte (Greenwich) : saute de la tyrolienne vers le mur, puis saut mural. Bleue (Broadway) : passe à côté de la boutique, puis saut mural.",
+  "pour": ["morts9", "souls9"],
+  "groupe": "Échanger des coups",
+  "sources": [{"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 128, "quoi": "jaune, Hidden King"}, {"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 57, "quoi": "jaune, Archmother"}, {"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 72, "quoi": "jaune, Archmother, la deuxième"}, {"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 166, "quoi": "verte, Hidden King"}, {"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 142, "quoi": "verte, Archmother"}, {"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 224, "quoi": "bleue, Hidden King"}, {"titre": "Your Lane Has 2 Healing Bats (Mightycookie)", "video": "qdhDH57b-vw", "seconde": 265, "quoi": "bleue, Archmother"}],
+  "schema": {"type": "suite", "etapes": [[{"vue": [0.17, 0.6, 0.3], "calques": ["lanes", "structures", "soins"], "zones": [["bien", 0.1012, 0.6458, 0.022], ["bien", 0.2128, 0.5781, 0.022]]}, "Lane jaune", "Une de chaque côté"], [{"vue": [0.545, 0.625, 0.34], "calques": ["lanes", "structures", "soins"], "zones": [["bien", 0.5833, 0.5536, 0.022], ["bien", 0.5878, 0.7024, 0.022]]}, "Lane bleue", "La deuxième est loin"], [{"vue": [0.81, 0.59, 0.3], "calques": ["lanes", "structures", "soins"], "zones": [["bien", 0.8694, 0.6376, 0.022], ["bien", 0.7646, 0.5166, 0.022]]}, "Lane verte", "Une de chaque côté"]]}
+ },
+ {
   "titre": "À 3 minutes, pars casser les caisses à tour de rôle",
   "quoi_faire": "L'un de vous quitte la lane environ 1 min 30 pour vider les caisses. L'autre tient la vague en jouant prudemment.",
   "erreur": "Rester à deux sur la lane et laisser toutes les caisses.",
