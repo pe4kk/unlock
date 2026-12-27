@@ -6,7 +6,7 @@ Un coach gratuit pour Deadlock, qui tourne à côté du jeu. Il analyse tes part
 faible, te fixe un objectif et apprend des vidéos YouTube. La suite prévue est dans [ROADMAP.md](ROADMAP.md).
 
 **À voir en ligne, même sur téléphone : <https://pe4kk.github.io/unlock/>**
-Donne-y ton pseudo Steam : tes parties sont analysées dans ton navigateur, et rien n'est envoyé ailleurs.
+Donne-y ton pseudo Steam : tes parties sont analysées dans ton navigateur, et y restent. Ton pseudo ne sert qu'à demander tes parties à deadlock-api.com.
 
 ## Installation (Windows)
 

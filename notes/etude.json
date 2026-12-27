@@ -1,0 +1,27 @@
+{
+ "jour": "2026-12-27",
+ "base": "près de 6 600 parties de très haut niveau, dont 3 000 parties classées de joueurs pros",
+ "notes": [
+  {"titre": "Un allié tombe en premier, tu es à 40 ou 90 m : y aller aide", "statut": "retrouvee",
+   "texte": "À situation égale, l'équipe gagne ce combat 7 à 17 fois de plus sur 100 quand un joueur la rejoint. Mais il meurt 14 à 20 fois de plus sur 100. Sur la partie entière, le gain est petit : 1 point environ.",
+   "conseil": "Rejoins si le combat est encore jouable. S'il est déjà perdu, tu ne fais qu'ajouter une mort."},
+  {"titre": "Un ennemi tombe en premier : ton équipe n'a pas besoin de toi", "statut": "retrouvee",
+   "texte": "Rejoindre ne change presque rien au résultat de ce combat. Le gain sur la partie est de 1 à 2 points au mieux.",
+   "conseil": "Prends plutôt ce que ce combat libère : wave, camp ou structure."},
+  {"titre": "Deux de moins : ne reste pas chez eux", "statut": "retrouvee",
+   "texte": "Quand ton équipe a deux joueurs vivants de moins, 28 à 30 % des joueurs restés chez eux meurent dans la minute, contre 19 % de ton côté de la carte.",
+   "conseil": "Compte les vivants avant d'avancer. À deux de moins, repasse de ton côté."},
+  {"titre": "Deux ennemis de moins, au calme : une structure ou une wave", "statut": "retrouvee",
+   "texte": "Frapper une structure à ce moment-là va avec 2 points de chances de gagner en plus, une wave avec un demi-point à un point. Aller en jungle va avec un peu moins que la moyenne, et rentrer à la base avec 3 points de moins.",
+   "conseil": "Carte ouverte : structure d'abord, sinon wave. La jungle attendra."},
+  {"titre": "Les pros devancent les autres avant 9 min par la jungle et les caisses", "statut": "retrouvee",
+   "texte": "Ils tirent autant de souls des sbires qu'un joueur Sentinel : 412 contre 402 par minute. L'écart vient de la jungle (96 contre 33) et des caisses (93 contre 35).",
+   "conseil": "Entre deux waves, va chercher un camp ou des caisses."},
+  {"titre": "Un pro en retard prend presque trois fois moins de camps chez eux", "statut": "a_confirmer",
+   "texte": "Entre 9 et 15 min : 0,05 camp ennemi par minute quand il est derrière, 0,16 quand il est devant. On ne sait pas encore si c'est un choix, ou si la carte ne le permet plus.",
+   "conseil": "Derrière, reste sur tes waves et ta jungle."},
+  {"titre": "Après un combat gagné, une structure tout de suite ne se voit pas dans les chances", "statut": "a_confirmer",
+   "texte": "Dans les 45 s qui suivent, ceux qui frappent une structure ne gagnent pas nettement plus que les autres : 0 à 0,5 point, dans la marge d'erreur. Cela ne contredit pas le conseil « Une structure vaut plus qu'un kill », qui compare les équipes sur 90 s. Il faudra trancher.",
+   "conseil": "Frappe la structure si une wave est là. Sinon, ne force pas."}
+ ]
+}

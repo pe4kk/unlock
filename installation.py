@@ -132,7 +132,7 @@ def installer():
                     shutil.copy2(f, PROGRAMME / f.name)
         shutil.copytree(coach.ICI / "interface", PROGRAMME / "interface", dirs_exist_ok=True)
         (PROGRAMME / "notes").mkdir(exist_ok=True)
-        for nom in ("meilleurs.json", "reperes.json"):  # les repères des très bons joueurs
+        for nom in ("meilleurs.json", "reperes.json", "etude.json"):  # les repères des très bons joueurs
             shutil.copy2(coach.ICI / "notes" / nom, PROGRAMME / "notes" / nom)
     config, _ = coach.lire_config()
     demander_cle(config)

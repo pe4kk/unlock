@@ -191,3 +191,4 @@ span.case{display:inline-grid;place-items:center;overflow:hidden;flex:none;width
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 .derniere-mort .presents{flex-wrap:wrap}
 @media(max-width:600px){.derniere-mort .presents .portrait{width:50px;height:50px}.derniere-mort .presents,.derniere-mort .presents>span{gap:8px}}
+#etude~h3{margin-top:28px}.fiche.etude{display:block;padding:16px 20px 12px;border-left:4px solid var(--or)}.fiche.etude.a_confirmer{border-left:4px dashed var(--doux)}.fiche.etude h4{margin:0 0 6px;font-size:18px}.fiche.etude p{max-width:80ch}

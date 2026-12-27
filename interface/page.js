@@ -701,6 +701,7 @@ function carnet() {
   return [el("h1", "", "Le carnet"), el("p", "resume", `${pluriel(total(lues), "note")} prises dans ${pluriel(lues.length, "vidéo")}. Choisis une vidéo pour tout lire, avec le moment exact.`),
     el("div", "carnet", ...lues.map(e => versNotes(e.id, "video", vignette(e.id), el("span", "", el("b", "", e.titre), el("small", "", chaineEt(e)),
       el("small", "combien", el("b", "", pluriel(e.notes, "note")), ` ${e.themes.map(t => NOMS_DES_THEMES[t]?.toLowerCase()).filter(Boolean).join(", ")}`))))),
+    ...etude(),
     vides.length ? el("p", "note", `L'IA n'a rien noté dans : ${vides.map(e => e.titre).join(" ; ")}.`) : null,
     el("p", "note", `${file ? `${file} autres vidéos attendent, la lane et la macro d'abord. ` : ""}C'est une IA qui prend ces notes, et elle peut se tromper : ouvre la vidéo en cas de doute.`)].filter(Boolean);
 }
@@ -717,6 +718,14 @@ function fiche(video, f, rang) {
   const mots = [rangement === "ordre" ? NOMS_DES_THEMES[theme(f)] : null, f.heros && f.heros !== "general" ? f.heros : null, QUAND[f.phase], QUAND[f.etat]].filter(Boolean).join(", ");
   return el("article", "fiche", instant(video, f.seconde, f.conseil), el("div", "", el("p", "sur", f.importance === 3 ? el("b", "", mots ? "Important. " : "Important") : null, mots), el("p", "faire", ...riche(f.conseil)),
     f.situation ? el("p", "note", f.situation) : null, plus.length ? pliPlein(`note-${video}-${rang}`, "Détails", () => plus.map(([nom, t]) => el("p", "", el("b", "", `${nom} : `), ...riche(t)))) : null));
+}
+// Ce que des milliers de parties montrent. « À confirmer » : vu une fois, ou dans un seul groupe de joueurs.
+function etude() {
+  const E = etat.etude;
+  if (!E) return [];
+  const groupe = (statut, titre, mot) => { const l = E.notes.filter(n => n.statut === statut); return l.length ? [el("h3", "", titre), el("p", "note", mot), el("section", "fiches", ...l.map(n => el("article", `fiche etude ${statut}`, el("h4", "", n.titre), el("p", "", n.texte), el("p", "", el("b", "", "Donc : "), n.conseil))))] : []; };
+  return [Object.assign(el("h2", "", "Ce que disent les parties des meilleurs"), {id: "etude"}), el("p", "", `Notes tirées de ${E.base}.`),
+    ...groupe("retrouvee", "Retrouvé deux fois", "Le même constat chez les Eternus, puis chez les pros."), ...groupe("a_confirmer", "À confirmer", "Vu une seule fois, ou pas assez net : à prendre avec prudence.")];
 }
 function notesDe(id) {
   if (!notesPretes(id)) return attendre(`carnet-${id}`);

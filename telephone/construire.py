@@ -35,7 +35,7 @@ def publique():
     import compagnon, relecture
     onglets, cfg, vues, c = conseils()
     etat = {"message": "", "ia": "", "videos": "", "maj": "", "parties": [], "toutes": [], "onglets": onglets, "images": {k: c.images.get(k, {}) for k in ("heros", "fonds", "cartes", "competences")}, "terrain": c.images.get("terrain"),
-            "attendus": cfg["heros"][:1], "nombre": 0, "farm": relecture.farm(), "reperes": compagnon.REPERES, "file": en_attente(cfg, vues), "profil": {}, "objectif": None, "dernier": None, "suivi": None,
+            "attendus": cfg["heros"][:1], "nombre": 0, "farm": relecture.farm(), "reperes": compagnon.REPERES, "etude": compagnon.ETUDE, "file": en_attente(cfg, vues), "profil": {}, "objectif": None, "dernier": None, "suivi": None,
             "direct": {"message": "", "partie": None, "morts": []}}
     (ICI / "public.json").write_text(json.dumps(etat, ensure_ascii=False), "utf-8")
     (ICI / "atelier.json").write_text(json.dumps({k: c.images[k] for k in ("noms", "classes")}, ensure_ascii=False), "utf-8")
@@ -117,7 +117,8 @@ def main(donnees, sortie):
     etat = json.loads((donnees / "etat.json").read_text("utf-8"))
     dernier = datetime.fromtimestamp(max(p["date"] for p in etat["parties"]))
     mois = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
-    etat.update(onglets=onglets, message=f"Parties jusqu'au {dernier.day} {mois[dernier.month - 1]}", ia="", videos="", maj="", direct={"message": "", "partie": None, "morts": []})
+    import compagnon
+    etat.update(etude=compagnon.ETUDE, onglets=onglets, message=f"Parties jusqu'au {dernier.day} {mois[dernier.month - 1]}", ia="", videos="", maj="", direct={"message": "", "partie": None, "morts": []})
     etat["attendus"] = [h for h in etat["attendus"] if h not in {o["titre"] for o in onglets}]
     journal = json.loads((ICI / "journal.json").read_text("utf-8"))
     journal["file"] = en_attente(cfg, vues)

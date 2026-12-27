@@ -40,6 +40,7 @@ PAUSE = 5
 REGLES_EN_LIGNE = "https://raw.githubusercontent.com/pe4kk/unlock/main/notes/regles/"
 TAILLE_REGLES = 200_000   # octets
 CARTE = "https://assets-bucket.deadlock-api.com/assets-api-res/images/maps/minimap_midtown_mid.png"
+ETUDE = json.loads((coach.ICI / "notes" / "etude.json").read_text("utf-8"))  # ce que les parties des meilleurs montrent, à confirmer ou non
 REPERES = json.loads((coach.ICI / "notes" / "reperes.json").read_text("utf-8"))["heros"]  # déplacements des très bons joueurs
 THEMES = {"lane": "Bien laner", "macro": "Macro", "combat": "Combats"}
 
@@ -404,7 +405,7 @@ class Compagnon:
             "maj": datetime.now().strftime("%H:%M"),
             "onglets": regles,
             "images": {k: self.images.get(k, {}) for k in ("heros", "fonds", "cartes", "competences")},
-            "terrain": self.images.get("terrain"), "attendus": self.config["heros"], "reperes": REPERES,
+            "terrain": self.images.get("terrain"), "attendus": self.config["heros"], "reperes": REPERES, "etude": ETUDE,
             **relecture.parties(bilans, regles, self.images, self.config["heros"], objectif, dernier, self.vus)}
 
     # -- règles du cloud
