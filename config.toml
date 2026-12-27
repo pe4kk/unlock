@@ -8,6 +8,9 @@ recherches = [
   "Deadlock {heros} guide",
   "Deadlock {heros} coaching",
   "Deadlock {heros} gameplay commentary",
+  "Deadlock laning guide",
+  "Deadlock lane matchups",
+  "Deadlock macro guide",
   "Deadlock tips common mistakes",
 ]
 
@@ -25,39 +28,51 @@ chaines = [
 
 # Vidéos choisies : elles passent en premier, dans cet ordre. Colle simplement les liens.
 videos = [
-  "https://www.youtube.com/watch?v=c32x_V3a6qk",  # Paradox : How to Position, coaching (Midknight)
-  "https://www.youtube.com/watch?v=19gKDmxn0Gc",  # Paradox : You Can't Just Farm, coaching (Midknight)
+  # La lane et la macro d'abord, les héros à la fin.
+  "https://www.youtube.com/watch?v=qdhDH57b-vw",  # Lane : les deux chauves-souris de soin les plus proches de chaque lane
   "https://www.youtube.com/watch?v=SNmByf4pHHs",  # Lane : The Only Lane Guide (Shotty)
-  "https://www.youtube.com/watch?v=SauH67T8mYU",  # Violet : comment un pro la construit (average)
-  "https://www.youtube.com/watch?v=-lL1fJ9zhVw",  # Macro : bien assiéger les Walkers (average)
-  "https://www.youtube.com/watch?v=kW6zL2_22X4",  # Violet : guide complet (Paz)
-  "https://www.youtube.com/watch?v=lz40rN-cGrY",  # Violet : guide en 3 minutes (3 Minute Deadlock)
+  "https://www.youtube.com/watch?v=cvj2B44dt10",  # Lane : gagner sa lane, même en retard
   "https://www.youtube.com/watch?v=gqufCrjMaOY",  # Lane : comment gagner sa lane (average)
-  "https://www.youtube.com/watch?v=2nnVJR_gCqM",  # Macro : guide complet (Paz)
-  "https://www.youtube.com/watch?v=mOyPbucB8NI",  # Violet : guide (Eskay)
-  "https://www.youtube.com/watch?v=aH9CZWtbsQ4",  # Macro : contrer une équipe qui se bat sans arrêt (average)
-  "https://www.youtube.com/watch?v=wQCYfKbIkW4",  # Macro : monter en classé (average)
-  "https://www.youtube.com/watch?v=OBudvZQlCpc",  # Paradox : 10 Tips (Ando)
-  "https://www.youtube.com/watch?v=IibNGGJN1eU",  # Paradox : une partie de Lomein, joueur de Cloud9
-  "https://www.youtube.com/watch?v=FLzp9VJbCdM",  # Lane : le guide ultime, en français
-  "https://www.youtube.com/watch?v=YUPVyxAro2Q",  # Macro : perdre des parties gagnées (DuckFilms)
-  "https://www.youtube.com/watch?v=64gI8rQOyKc",  # Violet : partie commentée (Paz)
-  "https://www.youtube.com/watch?v=cz3vBILDWMI",  # Lane : tout savoir (Midknight)
-  "https://www.youtube.com/watch?v=gwEul-FAWUk",  # Macro : en 30 minutes, patch de décembre (DuckFilms)
-  "https://www.youtube.com/watch?v=8NgjimzR8HY",  # Paradox : partie commentée (Tangerine)
+  "https://www.youtube.com/watch?v=z_qu1o2SxIc",  # Lane : les chauves-souris de soin en 3 minutes
   "https://www.youtube.com/watch?v=sVy6xb9e16c",  # Lane : gestion des vagues (TheRealRaven)
-  "https://www.youtube.com/watch?v=mcJWvKxgTy0",  # Macro : convertir une avance (Midknight)
-  "https://www.youtube.com/watch?v=jKqXJfRawzc",  # Violet : 20 tips (AndrewChicken)
-  "https://www.youtube.com/watch?v=dvs92LW8T_I",  # Lane : guide 2026
+  "https://www.youtube.com/watch?v=-lL1fJ9zhVw",  # Macro : bien assiéger les Walkers (average)
+  "https://www.youtube.com/watch?v=i4pphysucu0",  # Matchups : qui gagne et qui perd sa lane
+  "https://www.youtube.com/watch?v=y3iQ9s8FkKY",  # Lane : le tour des caisses et des chauves-souris, comme les pros
+  "https://www.youtube.com/watch?v=2nnVJR_gCqM",  # Macro : guide complet (Paz)
+  "https://www.youtube.com/watch?v=cz3vBILDWMI",  # Lane : tout savoir (Midknight)
+  "https://www.youtube.com/watch?v=z_wDPrswcic",  # Matchups : contrer chaque héros, décembre 2026
+  "https://www.youtube.com/watch?v=aH9CZWtbsQ4",  # Macro : contrer une équipe qui se bat sans arrêt (average)
   "https://www.youtube.com/watch?v=cf85nPXOSSQ",  # Macro : quand tourner (Ghoul)
-  "https://www.youtube.com/watch?v=C6NU5dv6wrM",  # Macro : la victoire la plus rapide de Cloud9 en tournoi (Night Shift)
-  "https://www.youtube.com/watch?v=qi8css3PxxQ",  # Combats : bouger comme un pro (average)
   "https://www.youtube.com/watch?v=TD8fyjmrcDw",  # Lane : les 10 premières minutes (Shotty)
+  "https://www.youtube.com/watch?v=gRLlR4H4g1A",  # Macro : gagner les combats et perdre quand même
+  "https://www.youtube.com/watch?v=dvs92LW8T_I",  # Lane : guide 2026
+  "https://www.youtube.com/watch?v=gwEul-FAWUk",  # Macro : en 30 minutes, patch de décembre (DuckFilms)
+  "https://www.youtube.com/watch?v=FLzp9VJbCdM",  # Lane : le guide ultime, en français
+  "https://www.youtube.com/watch?v=sY0iicBlgcs",  # Macro : prendre de l'avance, vagues et jungle
+  "https://www.youtube.com/watch?v=RIJYwW_LSwE",  # Matchups : bons et mauvais duos de lane
+  "https://www.youtube.com/watch?v=__ezMa9cQD0",  # Lane : guide complet
+  "https://www.youtube.com/watch?v=YwWdz1h97xc",  # Macro : milieu de partie en 2026
+  "https://www.youtube.com/watch?v=DEAb-LfSXq0",  # Macro : milieu de partie (Sensu)
+  "https://www.youtube.com/watch?v=mcJWvKxgTy0",  # Macro : convertir une avance (Midknight)
+  "https://www.youtube.com/watch?v=YUPVyxAro2Q",  # Macro : perdre des parties gagnées (DuckFilms)
+  "https://www.youtube.com/watch?v=mxn9MlOiYBg",  # Macro : Walkers ou Rifts, coaching (Midknight)
   "https://www.youtube.com/watch?v=AOprsvGL9Ag",  # Macro : fin de partie (DuckFilms)
   "https://www.youtube.com/watch?v=NNbrCxDiS4o",  # Macro : farmer mieux (Shotty)
+  "https://www.youtube.com/watch?v=wQCYfKbIkW4",  # Macro : monter en classé (average)
+  "https://www.youtube.com/watch?v=C6NU5dv6wrM",  # Macro : la victoire la plus rapide de Cloud9 en tournoi (Night Shift)
+  "https://www.youtube.com/watch?v=qi8css3PxxQ",  # Combats : bouger comme un pro (average)
+  "https://www.youtube.com/watch?v=c32x_V3a6qk",  # Paradox : How to Position, coaching (Midknight)
+  "https://www.youtube.com/watch?v=19gKDmxn0Gc",  # Paradox : You Can't Just Farm, coaching (Midknight)
+  "https://www.youtube.com/watch?v=OBudvZQlCpc",  # Paradox : 10 Tips (Ando)
+  "https://www.youtube.com/watch?v=kW6zL2_22X4",  # Violet : guide complet (Paz)
+  "https://www.youtube.com/watch?v=SauH67T8mYU",  # Violet : comment un pro la construit (average)
+  "https://www.youtube.com/watch?v=lz40rN-cGrY",  # Violet : guide en 3 minutes (3 Minute Deadlock)
+  "https://www.youtube.com/watch?v=64gI8rQOyKc",  # Violet : partie commentée (Paz)
+  "https://www.youtube.com/watch?v=mOyPbucB8NI",  # Violet : guide (Eskay)
+  "https://www.youtube.com/watch?v=8NgjimzR8HY",  # Paradox : partie commentée (Tangerine)
+  "https://www.youtube.com/watch?v=IibNGGJN1eU",  # Paradox : une partie de Lomein, joueur de Cloud9
+  "https://www.youtube.com/watch?v=jKqXJfRawzc",  # Violet : 20 tips (AndrewChicken)
   "https://www.youtube.com/watch?v=WXtUARTbHW8",  # Violet : déplacements (pinnkpawz)
-  "https://www.youtube.com/watch?v=DEAb-LfSXq0",  # Macro : milieu de partie (Sensu)
-  "https://www.youtube.com/watch?v=mxn9MlOiYBg",  # Macro : Walkers ou Rifts, coaching (Midknight)
 ]
 
 [limites]

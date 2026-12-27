@@ -365,9 +365,10 @@ def priorite(v, heros, choisies=()):
     if v["id"] in choisies:
         return 1000 - choisies.index(v["id"]) - 100 * v["essais"]
     titre = (v["titre"] or "").lower()
-    score = 5 * any(h.lower() in titre for h in heros)
+    score = 2 * any(h.lower() in titre for h in heros)  # la lane et la macro passent avant les héros
     score += 4 * any(m in titre for m in ("coach", "review", "mistake", "erreur"))
-    score += 4 * any(m in titre for m in ("macro", "lane", "laning", "farm", "rotat", "mid game", "midgame"))
+    score += 7 * any(m in titre for m in ("macro", "lane", "laning", "wave", "farm", "rotat", "mid game", "mid-game", "midgame",
+                                          "matchup", "counter", "healing bat", "walker", "rift"))
     score += 2 * any(m in titre for m in ("guide", "tips", "how to", "explained", "learn"))
     score -= 4 * any(m in titre for m in ("montage", "funny", "highlights", "patch notes"))
     score += min(len(str(v["vues"] or 0)), 6) / 3
@@ -400,8 +401,15 @@ def schema_fiches(heros):
 def consigne_video(heros):
     return f"""Tu regardes un extrait d'une vidéo sur Deadlock, le jeu de Valve. Écoute ET regarde l'image.
 Prends des notes complètes, comme si celui qui les lira ne verra jamais la vidéo. Elles serviront
-à un coach qui fait progresser un joueur de {", ".join(heros)}, surtout en phase de lane et en macro
-(quand pousser, tourner, farmer, prendre un objectif, se regrouper, transformer une avance en victoire).
+à un coach qui fait progresser un joueur en phase de lane et en macro, quel que soit son héros.
+
+Ce qui compte le plus, à noter en premier et en détail :
+- lane : gestion des vagues (tenir, pousser, faire s'écraser), orbes, échanges, placement, minutages, différences
+  entre les lanes ; healing bats (Healing Snacks) : où, quand, comment les atteindre, dans quel ordre ; caisses ;
+- matchups : qui gagne la lane contre qui et pourquoi, comment jouer un mauvais matchup, quel objet y répond,
+  quels duos vont ensemble. Donne toujours les deux héros ou les deux types de héros ;
+- macro : quand pousser, tourner, farmer, prendre un objectif, se regrouper, transformer une avance en victoire.
+Les combos et les objets propres à un seul héros viennent après, sauf pour {", ".join(heros)}.
 
 Quoi noter :
 - Avance dans l'ordre, du début à la fin de l'extrait, sans sauter de passage.
