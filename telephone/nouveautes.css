@@ -11,7 +11,7 @@
 .vers-carnet>svg{width:64px;height:64px;justify-self:center;fill:none;stroke:var(--or);stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round}
 .notes>div{margin-bottom:16px}.notes>div>div{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.notes .piste{position:relative}.notes .piste em{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--texte)}
 .demo{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;background:var(--survol);border-radius:12px;padding:14px 18px;margin-bottom:18px}.demo p{margin:0;flex:1 1 260px}.demo div{display:flex;gap:10px}
-.publique #accueil{display:none}
+.exemple #accueil,.sans-partie .bienvenue{display:none}#compte{margin-bottom:20px}
 .projet{background:var(--carte);border-radius:12px;padding:0 18px;margin-top:10px}.projet>summary{padding:15px 0;font-weight:600}.projet[open]{padding-bottom:16px}.projet ul,.retour-pc{padding-left:20px;margin:6px 0}.projet li{margin:7px 0}.projet .journee+.journee{margin-top:20px}
 #bas,#loupe,.bascule{display:none}
 @media(max-width:900px){
@@ -29,3 +29,6 @@
 }
 
 .accroche .ou{font-size:15px;color:var(--doux);margin-top:14px;max-width:46ch}
+.compte{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;margin-bottom:16px}.compte p{margin:0}.compte small{display:block;color:var(--doux);font-size:15px}.compte>div{display:flex;gap:8px}.compte button:disabled{opacity:.5}
+.pseudo{display:flex;gap:10px;margin-top:18px;max-width:560px}.pseudo input{flex:1;min-width:0}.joueurs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px;margin-top:12px}.joueur{display:flex;gap:12px;align-items:center;min-height:64px;padding:8px;text-align:left;background:var(--creux);font-weight:600}.joueur img{border-radius:4px}.joueur span{overflow-wrap:anywhere}
+.pseudo input{font:19px var(--corps);color:var(--texte);background:var(--creux);border:1px solid var(--bord);border-radius:10px;padding:13px 16px}.pseudo input::placeholder{color:var(--doux)}

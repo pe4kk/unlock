@@ -12,7 +12,8 @@ const locale = u => IMAGES_LOCALES[u] ? `i/${IMAGES_LOCALES[u]}` : u;
   Object.defineProperty(HTMLImageElement.prototype, "src", {...src, set(v) { src.set.call(this, locale(v)); }});
 }
 // Le direct rejoué : combien de morts sont déjà arrivées. 0 : pas de démonstration.
-let demo = PUBLIQUE ? 1 : 0, rejouee = null, lue = null;
+const aSoi = () => !PUBLIQUE || Boolean(chezToi.compte);  // les parties montrées sont celles du lecteur, pas l'exemple
+let demo = aSoi() ? 0 : 1, rejouee = null, lue = null;
 let anciennes = null;  // les parties plus anciennes
 let pret; const prete = new Promise(ok => { pret = ok; });
 const vraiFetch = window.fetch.bind(window), vraiIntervalle = window.setInterval.bind(window);
@@ -23,6 +24,7 @@ window.fetch = async (u, ...reste) => {
   // Le détail des parties, sauf les dix dernières qui sont dans etat.json : un seul fichier, lu quand on en ouvre une.
   const partie = /^\/partie\/(\d+)\.json$/.exec(u)?.[1];
   if (partie) {
+    if (PUBLIQUE && chezToi.compte) { const p = await chezToi.detail(partie); return {ok: Boolean(p), status: p ? 200 : 404, json: async () => p}; }
     anciennes ??= lire("parties.json").catch(e => { anciennes = null; throw e; });
     const p = (await anciennes)[partie];
     return {ok: Boolean(p), status: p ? 200 : 404, json: async () => p};
@@ -35,7 +37,8 @@ window.fetch = async (u, ...reste) => {
     return {...d, journal};
   })();
   const d = await lue;
-  return {json: async () => demo ? {...d, direct: {...rejouee, morts: rejouee.morts.slice(0, demo)}} : d};
+  if (PUBLIQUE && chezToi.compte) await chezToi.pret;  // l'état gardé la dernière fois : la partie ouverte se rouvre au même endroit
+  return {json: async () => PUBLIQUE && chezToi.compte ? chezToi.completer(d) : demo ? {...d, direct: {...rejouee, morts: rejouee.morts.slice(0, demo)}} : d};
 };
 window.setInterval = (f, ...a) => f.name === "actualiser" ? 0 : vraiIntervalle(f, ...a);  // rien ne change tout seul ici
 // La page peut être affichée dans un cadre qui refuse de toucher à l'historique : la navigation doit marcher quand même.

@@ -1,4 +1,7 @@
+import json
+import re
 import unittest
+from pathlib import Path
 
 import decisions
 import recit
@@ -90,6 +93,17 @@ class Farm(unittest.TestCase):
         self.assertEqual((l["apres"]["jungle"], l["trous"]), (1, [6, 1]))
         self.assertAlmostEqual(l["camps"], .12, places=2)
         self.assertEqual(l["souls"], round(10 * 540 / (520 / 60)))
+
+
+class DansLeNavigateur(unittest.TestCase):
+    def test_modules(self):
+        """atelier.js charge ces fichiers dans le téléphone : ils ne peuvent importer qu'eux-mêmes et la bibliothèque standard."""
+        ici = Path(__file__).parent
+        modules = json.loads(re.search(r"MODULES = (\[.*?\])", (ici / "telephone/atelier.js").read_text("utf-8"))[1])
+        noms = {m[:-3] for m in modules if m.endswith(".py")}
+        for m in noms:
+            for nom in re.findall(r"^ *(?:import|from) (\w+)", (ici / f"{m}.py").read_text("utf-8"), re.M):
+                self.assertIn(nom, noms | {"bisect", "collections", "json", "math", "pathlib", "re", "statistics"}, m)
 
 
 class Page(unittest.TestCase):

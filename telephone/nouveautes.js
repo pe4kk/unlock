@@ -1,9 +1,9 @@
 // L'onglet « Nouveautés » et la partie rejouée. Il vient après les scripts d'Unlock et réutilise leurs éléments.
 {
   const rubriquesDuPC = rubriques, conseilsDuPC = conseils, ouvrirDuPC = ouvrir, dessiner = actualiser;
-  rubriques = () => [{nom: "nouveautes", titre: "Nouveautés"}, ...rubriquesDuPC().filter(o => !PUBLIQUE || !o.attendu).map(o => PUBLIQUE && o.nom === "parties" ? {...o, titre: "Exemple"} : o)];
+  rubriques = () => [{nom: "nouveautes", titre: "Nouveautés"}, ...rubriquesDuPC().filter(o => !PUBLIQUE || !o.attendu)];
   conseils = (d, o) => o.nom === "nouveautes" ? page(d) : conseilsDuPC(d, o);
-  ouvrir = nom => { ouvrirDuPC(nom); barreDeDemo(); barreDuBas(); };
+  ouvrir = nom => { ouvrirDuPC(nom); barreDeDemo(); if (PUBLIQUE) chezToi.montrer(); barreDuBas(); };
 
   const date = j => { const d = new Date(`${j}T12:00:00`), s = d.toLocaleDateString("fr-FR", {weekday: "long", day: "numeric", month: "long"}); return s[0].toUpperCase() + s.slice(1); };
   const regle = titre => etat.onglets.flatMap(o => o.regles.map(r => ({o, r}))).find(x => x.r.titre === titre);
@@ -16,7 +16,7 @@
     retour = null; aller(`partie-${id}`); enHaut(0);
   }
   async function rejouer(n) {
-    demo = n || Number(PUBLIQUE); retour = null;
+    demo = n || Number(!aSoi()); retour = null;
     await dessiner();
     aller(n ? "parties" : "nouveautes"); enHaut(0);
     if (n) $("suivante")?.focus({preventScroll: true});
@@ -25,7 +25,7 @@
     $("demo")?.remove();
     if (demo) { $("message").textContent = PUBLIQUE && ouvert !== "parties" ? "" : "Démonstration"; }
     if (!demo || ouvert !== "parties") return;
-    const total = rejouee.morts.length, b = el("section", "demo", el("p", "", el("b", "", `Mort ${demo} sur ${total}. `), PUBLIQUE ? "Une partie inventée, pour montrer ce qu'Unlock affiche." : "C'est une de tes vraies parties, rejouée comme si tu y étais."),
+    const total = rejouee.morts.length, b = el("section", "demo", el("p", "", el("b", "", `Mort ${demo} sur ${total}. `), PUBLIQUE ? "En attendant, un exemple : une partie inventée." : "C'est une de tes vraies parties, rejouée comme si tu y étais."),
       el("div", "", demo < total ? Object.assign(bouton("principal", () => rejouer(demo + 1), "Mort suivante"), {id: "suivante"}) : Object.assign(bouton("principal", () => rejouer(1), "Revoir du début"), {id: "suivante"}),
         bouton("second", () => rejouer(0), PUBLIQUE ? "Accueil" : "Quitter")));
     b.id = "demo"; $("direct").before(b);
@@ -49,10 +49,10 @@
   const points = liste => liste.map(([gras, suite]) => el("li", "", el("b", "", `${gras} : `), suite));
   function page(d) {
     const j = d.journal, n = d.onglets.reduce((n, o) => n + o.regles.length, 0), vues = new Set(d.onglets.flatMap(o => o.regles.flatMap(r => r.sources.map(s => s.video)))), x = exemple(), heros = monHeros();
-    const boutons = PUBLIQUE ? [bouton("principal", () => { aller("lane"); enHaut(0); }, "Conseils de lane"), bouton("second", () => rejouer(1), "Voir un exemple de partie")]
+    const boutons = PUBLIQUE ? [bouton("principal", () => { aller("parties"); enHaut(0); }, "Voir mes parties"), bouton("second", () => { aller("lane"); enHaut(0); }, "Conseils de lane")]
       : [bouton("principal", () => aller("parties"), "Voir mes parties"), bouton("second", () => rejouer(1), "Revoir une partie, mort par mort")];
     const tete = el("header", "bandeau heros accroche", image(d.images.fonds?.[heros], null, "fond"), image(d.images.cartes?.[heros], null, "affiche"),
-      el("div", "", el("h1", "", j.titre), el("p", "", `${n} conseils illustrés, tirés de ${vues.size} vidéos.${PUBLIQUE ? "" : ` ${d.nombre} de tes parties analysées.`}`), el("div", "choix", ...boutons), PUBLIQUE ? el("p", "ou", "Cette page est publique : elle ne montre les parties de personne. Les tiennes sont dans Unlock, sur ton PC, ou sur ta page privée.") : null));
+      el("div", "", el("h1", "", j.titre), el("p", "", `${n} conseils illustrés, tirés de ${vues.size} vidéos.${d.nombre ? ` ${d.nombre} de tes parties analysées.` : ""}`), el("div", "choix", ...boutons), aSoi() ? null : el("p", "ou", "Donne ton pseudo Steam dans « Mes parties » : l'analyse se fait dans ton téléphone, et personne d'autre ne la voit.")));
     const erreurs = x && carte(portrait(x.p.heros, 84), `${x.r.n} morts sur ${x.p.morts.length} ${x.r.mot}`, `Ta partie de ${jour(x.p)}, expliquée mort par mort`, () => { ouvrirPartie(x.p.id); });
     const cartes = liste => liste.map(([titre, texte]) => versRegle(titre, texte)).filter(Boolean), nouveaux = cartes(j.nouveaux ?? []);
     return [tete,
@@ -80,9 +80,9 @@
   function barreDuBas() {
     const noms = rubriques(), heros = noms.filter(o => o.heros), ici = noms.find(o => o.nom === (siFarm(ouvert) ?? ouvert));
     if (ici?.heros) dernierHeros = ouvert;
-    const vers = [["nouveautes", "Accueil"], ...(PUBLIQUE ? [] : [["parties", "Parties"]]), ["lane", "Lane"], ["macro", "Macro"], ["combat", "Combats"]].filter(([n]) => noms.some(o => o.nom === n));
+    const vers = [["nouveautes", "Accueil"], ["parties", "Parties"], ["lane", "Lane"], ["macro", "Macro"], ["combat", "Combats"]].filter(([n]) => noms.some(o => o.nom === n));
     if (heros.length) vers.push(["heros", "Héros"]);
-    const actif = ici?.heros ? "heros" : PUBLIQUE && ouvert === "parties" || /^carnet/.test(ouvert) ? "nouveautes" : idPartie(ouvert) ? "parties" : siFarm(ouvert) ?? ouvert;
+    const actif = ici?.heros ? "heros" : /^carnet/.test(ouvert) ? "nouveautes" : idPartie(ouvert) ? "parties" : siFarm(ouvert) ?? ouvert;
     bas.replaceChildren(...vers.map(([nom, titre]) => {
       const b = bouton("", () => { retour = null; aller(nom === "heros" ? dernierHeros ?? heros[0].nom : nom); enHaut(0); }, dessin(nom), titre);
       b.dataset.nom = nom; if (nom === actif) b.setAttribute("aria-current", "page");

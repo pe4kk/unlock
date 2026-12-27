@@ -6,6 +6,7 @@ Un coach gratuit pour Deadlock, qui tourne à côté du jeu. Il analyse tes part
 faible, te fixe un objectif et apprend des vidéos YouTube. La suite prévue est dans [ROADMAP.md](ROADMAP.md).
 
 **À voir en ligne, même sur téléphone : <https://pe4kk.github.io/unlock/>**
+Donne-y ton pseudo Steam : tes parties sont analysées dans ton navigateur, et rien n'est envoyé ailleurs.
 
 ## Installation (Windows)
 
@@ -86,6 +87,7 @@ Tant que ces règles n'existent pas, c'est le PC qui regarde les vidéos.
 - Le coach ne modifie pas le jeu et ne lit pas sa mémoire. Pendant la partie, il lit seulement le
   journal du jeu et la diffusion spectateur.
 - Unlock est un projet de fan, sans lien avec Valve. Son logo s'inspire de celui de Deadlock.
+- Sur la page en ligne, le code Python tourne dans le navigateur avec [Pyodide](https://pyodide.org) (licence MPL 2.0).
 - Les images viennent de deadlock-api.com et appartiennent à Valve. Les polices sont libres : Barlow, Limelight, Outfit et IBM Plex Sans (licence OFL), Special Elite (licence Apache 2.0).
 - Les parties viennent de <https://deadlock-api.com>, un service communautaire indépendant de
   Valve : il reçoit l'identifiant de ton compte Steam et de tes parties, qui y sont publiques.

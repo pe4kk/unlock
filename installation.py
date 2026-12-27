@@ -131,6 +131,9 @@ def installer():
                 if not f.name.startswith("cles") or f.name == "cles.exemple.toml":
                     shutil.copy2(f, PROGRAMME / f.name)
         shutil.copytree(coach.ICI / "interface", PROGRAMME / "interface", dirs_exist_ok=True)
+        (PROGRAMME / "notes").mkdir(exist_ok=True)
+        for nom in ("meilleurs.json", "reperes.json"):  # les repères des très bons joueurs
+            shutil.copy2(coach.ICI / "notes" / nom, PROGRAMME / "notes" / nom)
     config, _ = coach.lire_config()
     demander_cle(config)
     # L'ancienne version passait par une tâche planifiée : elle ferait double emploi.

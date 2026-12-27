@@ -32,12 +32,13 @@ def page():
 
 def publique():
     """index.html à la racine et telephone/public.json : la page que GitHub affiche à tout le monde."""
-    import relecture
+    import compagnon, relecture
     onglets, cfg, vues, c = conseils()
     etat = {"message": "", "ia": "", "videos": "", "maj": "", "parties": [], "toutes": [], "onglets": onglets, "images": {k: c.images.get(k, {}) for k in ("heros", "fonds", "cartes", "competences")}, "terrain": c.images.get("terrain"),
-            "attendus": cfg["heros"][:1], "nombre": 0, "farm": relecture.farm(), "file": en_attente(cfg, vues), "profil": {}, "objectif": None, "dernier": None, "suivi": None,
+            "attendus": cfg["heros"][:1], "nombre": 0, "farm": relecture.farm(), "reperes": compagnon.REPERES, "file": en_attente(cfg, vues), "profil": {}, "objectif": None, "dernier": None, "suivi": None,
             "direct": {"message": "", "partie": None, "morts": []}}
     (ICI / "public.json").write_text(json.dumps(etat, ensure_ascii=False), "utf-8")
+    (ICI / "atelier.json").write_text(json.dumps({k: c.images[k] for k in ("noms", "classes")}, ensure_ascii=False), "utf-8")
     (ICI / "vide.json").write_text("{}\n", "utf-8")
     t = page().replace('<html lang="fr">', '<html lang="fr" data-publique>')
     t = re.sub(r'<meta name="claude:search"[^>]*>', '<meta name="description" content="Un coach gratuit pour Deadlock : conseils illustrés de lane, de macro et de combat, et une explication à chaque mort.">', t)
@@ -45,9 +46,11 @@ def publique():
     for f in ("nouveautes.css", "avant.js", "nouveautes.js"): t = t.replace(f'"{f}"', f'"telephone/{f}"')
     t = t.replace('<link rel="stylesheet"', '<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">\n<link rel="manifest" href="manifest.webmanifest">\n'
                   '<meta name="theme-color" content="#260f15">\n<meta name="apple-mobile-web-app-title" content="Unlock">\n<link rel="stylesheet"', 1)
+    t = t.replace('<script src="telephone/avant.js"></script>', '<script src="telephone/chez-toi.js"></script>\n<script src="telephone/avant.js"></script>')
+    python = re.search(r"MODULES = (\[.*?\])", (ICI / "atelier.js").read_text("utf-8"))[1]  # analysés dans le téléphone : la version change avec eux
     # Une page gardée ouverte sur le téléphone resterait à l'ancienne version : avant.js compare ce numéro et recharge.
     fichiers = sorted(set(re.findall(r'(?:src|href)="((?:interface|telephone)/[^"]+)"', t)))
-    version = hashlib.sha1(b"".join([t.encode()] + [(RACINE / f).read_bytes() for f in [*fichiers, "telephone/public.json", "telephone/journal.json"]])).hexdigest()[:10]
+    version = hashlib.sha1(b"".join([t.encode()] + [(RACINE / f).read_bytes() for f in [*fichiers, *json.loads(python), "telephone/atelier.js", "telephone/atelier.json", "telephone/public.json", "telephone/journal.json"]])).hexdigest()[:10]
     for f in fichiers: t = t.replace(f'"{f}"', f'"{f}?v={version}"')
     t = t.replace("data-publique>", f'data-publique data-version="{version}">')
     (ICI / "version.json").write_text(json.dumps(version) + "\n", "utf-8")
