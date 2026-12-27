@@ -71,6 +71,7 @@ videos = [
   "https://www.youtube.com/watch?v=mOyPbucB8NI",  # Violet : guide (Eskay)
   "https://www.youtube.com/watch?v=8NgjimzR8HY",  # Paradox : partie commentée (Tangerine)
   "https://www.youtube.com/watch?v=IibNGGJN1eU",  # Paradox : une partie de Lomein, joueur de Cloud9
+  "https://www.youtube.com/watch?v=DvTj_lI8sRE",  # Paradox : une autre partie de Lomein
   "https://www.youtube.com/watch?v=jKqXJfRawzc",  # Violet : 20 tips (AndrewChicken)
   "https://www.youtube.com/watch?v=WXtUARTbHW8",  # Violet : déplacements (pinnkpawz)
 ]
@@ -83,8 +84,9 @@ vues_min = 300              # écarte les vidéos quasi inconnues
 age_max_jours = 365         # une vidéo plus vieille est ignorée
 age_max_build_jours = 60    # un conseil de build expire vite, un principe non
 minutes_par_morceau = 5     # une vidéo est regardée par morceaux : plus c'est court, plus c'est détaillé
-minutes_par_morceau_partie = 10  # parties entières et streams, pleins de temps morts : deux fois plus de vidéo par jour
+minutes_par_morceau_partie = 10  # parties entières et streams, pleins de temps morts : deux fois plus de vidéo par jour (5 pour celles de la liste)
 zooms_par_morceau = 1       # passages revus image par image
+zooms_par_morceau_partie = 3  # davantage dans une partie : ce que le joueur fait compte plus que ce qu'il dit
 
 [ia]
 # Essayés dans l'ordre : si l'un est indisponible ou épuisé, on passe au suivant.

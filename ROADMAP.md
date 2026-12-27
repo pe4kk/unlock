@@ -38,6 +38,9 @@
   sinon, un dossier où déposer un extrait enregistré à la main, qu'Unlock ferait regarder. Pas de robot qui télécharge
   Twitch : ses conditions l'interdisent, et un seul stream userait plusieurs jours de quota gratuit.
   Avec son profil Steam, s'il est d'accord, Unlock pourrait aussi étudier ses parties automatiquement.
+- **Étudier Lomein à l'image** : ses parties de Paradox sont suivies action par action, même sans commentaire. Quand
+  plusieurs parties seront vues, garder ce qu'il refait à chaque fois : minute de départ de lane, trajets, ordre d'achat,
+  moment d'entrée en combat. Une action vue une seule fois ne devient pas un conseil.
 - **Mesurer les progrès** : une courbe de ton point faible semaine après semaine.
 
 ## 4. Plus ambitieux

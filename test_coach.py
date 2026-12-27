@@ -145,7 +145,7 @@ class Tests(unittest.TestCase):
     def test_partie_en_grands_morceaux(self):
         """Une partie est vue par morceaux deux fois plus longs, avec sa consigne."""
         self.config["limites"].update(minutes_par_jour=60, duree_max=20)
-        for chaine, attendu in (("Paz", 4), ("Cursed Apple POVs", 2)):
+        for chaine, imposee, attendu in (("Paz", 0, 4), ("Cursed Apple POVs", 0, 2), ("Cursed Apple POVs", 1, 4)):
             demandes = []
 
             class Faux:
@@ -155,12 +155,13 @@ class Tests(unittest.TestCase):
                     demandes.append(parties[1]["text"])
                     return {"est_deadlock": True, "resume": "", "fiches": []}
             base = coach.ouvrir_base(":memory:")
-            base.execute("INSERT INTO videos(id,titre,chaine,duree) VALUES('x','Paradox',?,1200)", (chaine,))
+            base.execute("INSERT INTO videos(id,titre,chaine,duree,imposee) VALUES('x','Paradox',?,1200,?)",
+                         (chaine, imposee))
             with mock.patch("builtins.print"):
                 coach.regarder(base, Faux(), base.execute("SELECT * FROM videos").fetchone(), self.config)
             base.close()
             self.assertEqual(len(demandes), attendu)
-            self.assertEqual(all("temps morts" in t for t in demandes), attendu == 2)
+            self.assertEqual(all("FAIT" in t for t in demandes), chaine != "Paz")
 
     def test_longue_video_par_morceaux_et_reprise(self):
         self.config["limites"].update(minutes_par_jour=21, minutes_par_morceau=10)

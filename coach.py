@@ -443,9 +443,19 @@ Règles :
 
 CONSIGNE_PARTIE = """
 
-C'est une partie ou un stream, pas un guide. Passe les temps morts (menus, attente, discussion sans rapport).
-Garde les décisions qui changent la partie : quand il pousse, tourne, recule, farme ou se regroupe, et ce que
-ça lui rapporte ou lui coûte. Ne devine pas ses raisons : s'il ne les dit pas, laisse pourquoi vide."""
+C'est une partie ou un stream, pas un guide. REGARDE ce que le joueur suivi FAIT : l'image compte plus que la voix,
+et une partie sans aucun commentaire doit donner autant de fiches. Suis-le comme un analyste, sans les temps morts.
+- Lane : où il se tient, à quel moment il tire sur les sbires, les orbes ou le héros, quand il pousse ou tient la
+  vague, quand il part et revient, les caisses et healing bats qu'il prend et le trajet suivi.
+- Après la lane : où il va juste après chaque vague, kill, mort ou objectif, quand il farme, tourne, recule ou frappe
+  une structure, et qui est visible sur la minimap à ce moment.
+- Combat : ce qu'il attend avant d'entrer, l'ordre de ses compétences et objets, sa cible, comment il ressort.
+- Achats : l'ordre des objets et la minute de jeu.
+Dans details, écris : l'heure affichée dans le jeu, l'état (vie, vague, nombre d'alliés et d'ennemis visibles), son action,
+puis le résultat observé dans les secondes qui suivent. Note aussi ses erreurs et ce qui échoue.
+Commence passage par « Vu : » (tu l'observes) ou « Dit : » (il l'explique). Quand il dit une chose et en fait une autre,
+note les deux. Ne devine pas ses raisons : s'il ne les dit pas, laisse pourquoi vide. Une action faite une seule fois
+n'est pas une habitude : importance 1, sauf si elle décide de la partie. Mets a_revoir à true pour les actions rapides."""
 
 
 def secondes(minute):
@@ -535,7 +545,8 @@ def regarder(base, gemini, v, config, jusqua=None, apres=None):
     si le quota s'arrête au milieu. Renvoie (nombre de fiches, vidéo terminée ?)."""
     limites, heros = config["limites"], config["heros"]
     partie = est_partie(v)
-    pas = limites["minutes_par_morceau_partie" if partie else "minutes_par_morceau"] * 60
+    # Une partie choisie à la main est suivie de près ; les autres passent par grands morceaux.
+    pas = limites["minutes_par_morceau_partie" if partie and not v["imposee"] else "minutes_par_morceau"] * 60
     duree = min(v["duree"] or limites["duree_max"] * 60, limites["duree_max"] * 60)
     debut, resumes, total = v["vu_jusqua"] or 0, json.loads(v["resumes"] or "[]"), 0
     while debut < duree:
@@ -557,7 +568,7 @@ def regarder(base, gemini, v, config, jusqua=None, apres=None):
         modele = gemini.utilise
         ajouter_consommation(base, fin - debut)
         fiches = verifier_a_l_image(base, gemini, v["id"], fiches_valides(r, heros, debut, fin),
-                                    limites["zooms_par_morceau"])
+                                    limites["zooms_par_morceau_partie" if partie else "zooms_par_morceau"])
         if r.get("est_deadlock"):
             resumes.append({"debut": debut, "fin": fin, "modele": modele, "resume": str(r.get("resume", ""))})
         hors_sujet = not debut and not r.get("est_deadlock")
