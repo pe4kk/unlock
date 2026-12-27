@@ -33,8 +33,11 @@
 - **Bilan de lane à 9 minutes** : souls, sbires et morts face à tes deux adversaires directs, en une pop-up.
 - **Achats** : signaler un objet qui manque face aux dégâts vraiment reçus dans la partie.
 - **Comparer aux meilleurs** : tes chiffres de Paradox et Violet face à ceux des joueurs les mieux classés.
-- **Étudier average** : ses vidéos YouTube (chaîne AVG) sont déjà dans la file. Avec son profil Steam, s'il est public,
-  Unlock pourrait aussi étudier ses parties automatiquement.
+- **Étudier average** : ses vidéos YouTube (chaîne AVG) et les matchs de Cloud9 en tournoi sont dans la file. Pour ses
+  streams Twitch, dans l'ordre : lui demander de les exporter sur YouTube (en public, Gemini ne lit rien d'autre) ;
+  sinon, un dossier où déposer un extrait enregistré à la main, qu'Unlock ferait regarder. Pas de robot qui télécharge
+  Twitch : ses conditions l'interdisent, et un seul stream userait plusieurs jours de quota gratuit.
+  Avec son profil Steam, s'il est d'accord, Unlock pourrait aussi étudier ses parties automatiquement.
 - **Mesurer les progrès** : une courbe de ton point faible semaine après semaine.
 
 ## 4. Plus ambitieux
