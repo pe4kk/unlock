@@ -243,10 +243,11 @@ def a_travailler(b, c, dits, loin, ou, dans):
         pistes.append((12, "structures", f"vous n'avez pas su finir : aucune structure prise après {horodatage(derniere)}, soit {round((duree - derniere) / 60)} min.", None))
     rates = [f for f in c["combats"] if f["debut"] >= APRES_LANE and f["perdus"] > f["tues"] and loin(f) and f not in dits
              and duree - f["debut"] > SUITE and moteur.situer(loin(f)[2:4], b.get("sud"), None)[0] != "base"]  # rentrer acheter n'est pas une erreur
-    if rates:
+    perdus = [f for f in c["combats"] if f["debut"] >= APRES_LANE and f["perdus"] > f["tues"]]
+    if len(rates) >= 2 and len(rates) > .35 * len(perdus):  # même les meilleurs manquent près d'un combat perdu sur trois
         f = max(rates, key=lambda f: f["perdus"] - f["tues"])
         lieu = ou(loin(f)[2:4])
-        pistes.append((5 + 1.5 * len(rates) + f["perdus"] - f["tues"], "participation", (f"{len(rates)} combats perdus sans toi. " if len(rates) > 1 else "un combat perdu sans toi. ")
+        pistes.append((5 + 1.5 * len(rates) + f["perdus"] - f["tues"], "participation", f"{len(rates)} combats perdus sans toi, sur {len(perdus)}. "
                        + f"À {horodatage(f['debut'])}, {f['perdus']} alliés meurent pendant que tu es à {10 * round(loin(f)[5] / 10)} m{f', {lieu}' if lieu else ''}.", f))
     verdicts = {m["seconde"]: (m.get("verdict") or {}).get("genre") for m in b["morts"]}
     for t, d in c["miennes"]:

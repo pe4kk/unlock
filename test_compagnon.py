@@ -239,6 +239,13 @@ class Recit(unittest.TestCase):
             texte, = self.lignes(self.raconter(self.combat(900, mes=mes, moi=moi), fin, winning_team=1), "Le tournant")
             self.assertEqual(attendu in texte if attendu else "Tu " not in texte, True, texte)
 
+    def test_un_seul_combat_manque_n_est_pas_un_reproche(self):
+        def equipe(*instants):
+            allies = [joueur(p, 0, 300, [mort(t + p, metres=300) for t in instants]) for p in (2, 3, 4)]
+            return [joueur(1, 0, 100), *allies, joueur(7, 1, 300), joueur(8, 1, 300)]
+        dit = lambda *t: any("sans toi" in x for x in self.lignes(self.raconter(equipe(*t), winning_team=1), "À travailler"))
+        self.assertEqual((dit(800), dit(750, 900, 1050)), (False, True))
+
     def test_victoire_sans_mort_a_toujours_quelque_chose_a_travailler(self):
         r = self.raconter([joueur(1, 0, 300, assigned_lane=1), joueur(2, 0, 300), joueur(7, 1, 310, assigned_lane=1)], [(600, 5000), (1200, 9000)])
         self.assertIn("aucune mort", self.lignes(r, "Bien joué")[0])
