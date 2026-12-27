@@ -40,7 +40,8 @@ def publique():
     t = re.sub(r'<meta name="claude:search"[^>]*>', '<meta name="description" content="Un coach gratuit pour Deadlock : conseils illustrés de lane, de macro et de combat, et une explication à chaque mort.">', t)
     for f in ("page.css", "schemas.js", "page.js"): t = t.replace(f'"{f}"', f'"interface/{f}"')
     for f in ("nouveautes.css", "avant.js", "nouveautes.js"): t = t.replace(f'"{f}"', f'"telephone/{f}"')
-    t = t.replace('<link rel="stylesheet"', '<link rel="apple-touch-icon" href="telephone/icone-180.png">\n<link rel="stylesheet"', 1)
+    t = t.replace('<link rel="stylesheet"', '<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">\n<link rel="manifest" href="manifest.webmanifest">\n'
+                  '<meta name="theme-color" content="#10171a">\n<meta name="apple-mobile-web-app-title" content="Unlock">\n<link rel="stylesheet"', 1)
     (RACINE / "index.html").write_text(t, "utf-8")
     (RACINE / ".nojekyll").touch()
 

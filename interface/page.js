@@ -441,7 +441,7 @@ function bandeau(o) {
   const b = el("header", o.heros ? "bandeau heros" : "bandeau"), jouees = etat.parties.filter(p => p.heros === o.titre), gagnees = jouees.filter(p => p.victoire).length;
   const fond = image(o.heros ? etat.images.fonds?.[o.titre] : `${BASE}shop/images/main_menu/${({lane: "menu_learn", macro: "three_lane_map_db_image", combat: "bg_city"})[o.nom] ?? "bg_city"}.webp`, null, "fond");
   b.append(...[fond, o.heros ? image(etat.images.cartes?.[o.titre], null, "affiche") : null, el("div", "", el("h1", "", o.titre), el("p", "", o.heros
-    ? jouees.length ? `${pluriel(jouees.length, "partie")} parmi tes 10 dernières, ${pluriel(gagnees, "victoire")}.` : "Aucune partie récente avec ce héros." : SOUS_TITRES[o.nom] ?? ""))].filter(Boolean));
+    ? jouees.length ? `${pluriel(jouees.length, "partie")} parmi tes 10 dernières, ${pluriel(gagnees, "victoire")}.` : etat.nombre ? "Aucune partie récente avec ce héros." : "Ses conseils, ses objets et ses compétences." : SOUS_TITRES[o.nom] ?? ""))].filter(Boolean));
   return b;
 }
 // Résumé des descriptions du jeu, pour les héros dont les conseils arrivent.

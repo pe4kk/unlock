@@ -306,7 +306,7 @@ function apercu(s, ctx) {
     if (s?.type === "scenes") return el("span", "apercu", ...varier(s, ctx, c => [scene(s.scenes.find(x => x.ton === "bien") ?? s.scenes[0], c)]));
     const noms = {suite: () => s.etapes.map(e => e[0]), frise: () => s.moments.map(e => e[1]), choix: () => s.lignes.map(e => e[2]), paliers: () => s.colonnes.flatMap(e => e[1]),
       duel: () => { const x = s.scenes.find(x => x.ton === "bien") ?? s.scenes[0]; return [...x.nous, ...x.eux].map(e => e[0] === "toi" ? ctx.heros : e[0]); }}[s?.type]?.();
-    const petite = noms?.findLast(n => typeof n === "object" && n && (n.pions?.length || n.fleches));  // une étape dessinée : elle remplit la vignette
+    const petite = noms?.findLast(n => typeof n === "object" && n && (n.pions?.length || n.fleches || n.zones?.length));  // une étape dessinée : elle remplit la vignette
     if (petite) return el("span", "apercu", scene(petite, ctx));
     return noms ? el("span", "apercu", ...noms.slice(0, 4).map(n => icone(n, ctx, noms.length > 3 ? 30 : 36))) : s?.type === "jauge" ? el("span", "apercu", GENRES.jauge({scenes: [{...s.scenes[0], legende: "", ton: null}]}, ctx)) : null;
   } catch { return null; }

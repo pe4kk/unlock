@@ -67,7 +67,7 @@
       ...j.jours.map(q => el("section", "tuile large journee", el("h3", "", date(q.jour)), el("p", "note", q.resume), el("ul", "", ...q.points.map(([gras, suite]) => el("li", "", el("b", "", `${gras} : `), suite))))),
       el("h2", "", "Les vidéos regardées"),
       el("section", "tuile large vues", ...vues.map(([id, v]) => dehors(`https://www.youtube.com/watch?v=${encodeURIComponent(id)}`, image(`https://i.ytimg.com/vi/${encodeURIComponent(id)}/mqdefault.jpg`, null, ""), el("span", "", el("b", "", v.titre), el("small", "", `${pluriel(v.n, "conseil")}`)))),
-        el("p", "note", `${d.file ?? j.file} autres vidéos attendent, dont 5 d'average. Unlock en regarde chaque jour.`)),
+        el("p", "note", `${d.file ?? j.file} autres vidéos attendent, la lane et la macro d'abord. Unlock en regarde chaque jour.`)),
       el("h2", "", "Les notes des deux critiques"),
       el("section", "tuile large notes", ...j.notes.map(([qui, avant, apres]) => { const i = el("i", "toi"), a = el("em", ""); i.style.width = `${apres * 10}%`; a.style.left = `${avant * 10}%`;
         return el("div", "", el("h4", "", qui), el("div", "", el("span", "piste", i, a), el("b", "", `${apres.toLocaleString("fr-FR")} / 10`)), el("small", "", `au départ : ${avant.toLocaleString("fr-FR", {minimumFractionDigits: 1})}`)); }), el("p", "note", j.reserve)),
