@@ -40,6 +40,7 @@ def publique():
     t = re.sub(r'<meta name="claude:search"[^>]*>', '<meta name="description" content="Un coach gratuit pour Deadlock : conseils illustrés de lane, de macro et de combat, et une explication à chaque mort.">', t)
     for f in ("page.css", "schemas.js", "page.js"): t = t.replace(f'"{f}"', f'"interface/{f}"')
     for f in ("nouveautes.css", "avant.js", "nouveautes.js"): t = t.replace(f'"{f}"', f'"telephone/{f}"')
+    t = t.replace('<link rel="stylesheet"', '<link rel="apple-touch-icon" href="telephone/icone-180.png">\n<link rel="stylesheet"', 1)
     (RACINE / "index.html").write_text(t, "utf-8")
     (RACINE / ".nojekyll").touch()
 
@@ -99,7 +100,7 @@ def main(donnees, sortie):
         (sortie / nom).write_text(json.dumps(d, ensure_ascii=False), "utf-8")
     (sortie / "index.html").write_text(page(), "utf-8")
     for f in [*(RACINE / "interface").glob("*.*"), ICI / "avant.js", ICI / "nouveautes.js", ICI / "nouveautes.css", donnees / "popup.webp"]:
-        if f.exists(): shutil.copy(f, sortie / f.name)
+        if f.exists() and f.suffix not in (".ico", ".svg"): shutil.copy(f, sortie / f.name)
     (sortie / "images.json").write_text("{}", "utf-8")
     s = servir(sortie); liste = sortie.parent / "adresses.json"
     subprocess.run(["node", str(ICI / "images.js"), f"http://127.0.0.1:{s.server_port}/", str(liste)], check=True, timeout=240)

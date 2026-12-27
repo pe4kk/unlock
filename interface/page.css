@@ -27,7 +27,7 @@ footer{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;ma
 #barre{position:sticky;top:0;z-index:5;background:var(--creux);border-bottom:1px solid var(--trait)}
 #barre>div{max-width:1240px;margin:auto;padding:0 24px;display:flex;align-items:center;gap:28px;height:62px}
 #logo{display:flex;align-items:center;gap:10px;font-size:29px;color:var(--texte);text-decoration:none}
-#logo svg{width:30px}#logo rect{fill:var(--or)}#logo path{fill:var(--fond)}
+#logo svg{width:34px;height:34px}
 #onglets{display:flex;gap:4px;flex:1;overflow-x:auto;scrollbar-width:none;align-self:stretch}
 #onglets button{display:flex;align-items:center;gap:8px;padding:0 13px;white-space:nowrap;color:var(--doux);border-bottom:3px solid transparent;font-weight:600}
 #onglets button:hover{color:var(--texte)}#onglets button[aria-selected=true]{color:var(--texte);border-color:var(--or)}

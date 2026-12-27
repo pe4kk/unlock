@@ -1,3 +1,5 @@
+<img src="interface/logo.svg" width="140" alt="Logo d'Unlock : un œil dont la pupille est une serrure">
+
 # Unlock
 
 Un coach gratuit pour Deadlock, qui tourne à côté du jeu. Il analyse tes parties tout seul, trouve ton point
@@ -78,6 +80,7 @@ Tant que ces règles n'existent pas, c'est le PC qui regarde les vidéos.
 
 - Le coach ne modifie pas le jeu et ne lit pas sa mémoire. Pendant la partie, il lit seulement le
   journal du jeu et la diffusion spectateur.
+- Unlock est un projet de fan, sans lien avec Valve. Son logo s'inspire de celui de Deadlock.
 - Les images viennent de deadlock-api.com et appartiennent à Valve. La police Barlow est libre (licence OFL).
 - Les parties viennent de <https://deadlock-api.com>, un service communautaire indépendant de
   Valve : il reçoit l'identifiant de ton compte Steam et de tes parties, qui y sont publiques.

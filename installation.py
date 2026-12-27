@@ -108,7 +108,7 @@ def raccourcis(python):
     for dossier, nom, cible, options in liens:
         script += (f"$l = $w.CreateShortcut((Join-Path ([Environment]::GetFolderPath({ps(dossier)})) {ps(nom + '.lnk')}))\n"
                    f"$l.TargetPath = {ps(cible)}; $l.Arguments = {ps(options)}; "
-                   f"$l.WorkingDirectory = {ps(PROGRAMME)}; $l.Save()\n")
+                   f"$l.WorkingDirectory = {ps(PROGRAMME)}; $l.IconLocation = {ps(PROGRAMME / 'interface' / 'unlock.ico')}; $l.Save()\n")
     return script + retirer_raccourcis(ANCIEN_NOM)
 
 
