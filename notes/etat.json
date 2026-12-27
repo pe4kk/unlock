@@ -963,8 +963,8 @@
    "duree": null,
    "vues": null,
    "statut": "a_voir",
-   "essais": 1,
-   "erreur": "réponse incomplète de Gemini (fin : MAX_TOKENS)",
+   "essais": 0,
+   "erreur": null,
    "imposee": 1,
    "vu_jusqua": 900,
    "resumes": [
@@ -1108,8 +1108,8 @@
    "duree": null,
    "vues": null,
    "statut": "a_voir",
-   "essais": 1,
-   "erreur": "réponse incomplète de Gemini (fin : MAX_TOKENS)",
+   "essais": 0,
+   "erreur": null,
    "imposee": 1,
    "vu_jusqua": 2400,
    "resumes": [
@@ -1435,11 +1435,11 @@
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "vue",
+   "statut": "a_voir",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 6000,
+   "vu_jusqua": 0,
    "resumes": []
   },
   {

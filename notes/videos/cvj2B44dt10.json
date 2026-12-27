@@ -7,8 +7,8 @@
   "duree": null,
   "vues": null,
   "statut": "a_voir",
-  "essais": 1,
-  "erreur": "réponse incomplète de Gemini (fin : MAX_TOKENS)",
+  "essais": 0,
+  "erreur": null,
   "imposee": 1,
   "vu_jusqua": 900,
   "resumes": [

@@ -7,7 +7,8 @@
 .aller b{display:block;font:600 21px/1.18 var(--titre);text-wrap:balance}.aller small{display:block;color:var(--doux);font-size:15px;line-height:1.35;margin-top:4px}
 .popup{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center}.popup img{max-width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px #0009}.popup p{flex:1 1 260px;margin:0}
 .journee{margin-bottom:12px}.journee ul,.tuile>ul,.retour-pc{margin:10px 0 0;padding-left:20px}.journee li,.tuile>ul li,.retour-pc li{margin:7px 0}
-.vues a{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:center;color:var(--texte);text-decoration:none;padding:7px 0}.vues img{width:112px;height:63px;object-fit:cover;border-radius:6px}.vues small,.notes small{display:block;color:var(--doux);font-size:15px}.vues a:hover b{color:#ffd684}
+.notes small{display:block;color:var(--doux);font-size:15px}
+.vers-carnet>svg{width:64px;height:64px;justify-self:center;fill:none;stroke:var(--or);stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round}
 .notes>div{margin-bottom:16px}.notes>div>div{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.notes .piste{position:relative}.notes .piste em{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--texte)}
 .demo{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;background:#2b2a1d;border-radius:12px;padding:14px 18px;margin-bottom:18px}.demo p{margin:0;flex:1 1 260px}.demo div{display:flex;gap:10px}
 .publique #accueil{display:none}

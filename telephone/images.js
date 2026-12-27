@@ -15,6 +15,7 @@ const {chromium} = require("playwright");
         for (const i of document.images) i.loading = "eager";
         for (const m of document.querySelectorAll("#parties .ouvre")) { m.click(); for (const i of document.images) i.loading = "eager"; }
         await new Promise(ok => setTimeout(ok, 400));
+        for (const i of document.images) i.loading = "eager";  // le carnet arrive un peu après
       }, nom);
     }
     for (let n = 1; n <= await p.evaluate(() => rejouee.morts.length); n++) await p.evaluate(async n => { demo = n; await actualiser(); aller("parties"); for (const i of document.images) i.loading = "eager"; await new Promise(ok => setTimeout(ok, 250)); }, n);

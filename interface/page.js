@@ -395,20 +395,22 @@ function lecteur(s, titre = "Voir le vrai moment", fond = null) {
 const SURVOLS = [["Broadway, au milieu", "bleue", 167], ["Greenwich, la verte", "verte", 215], ["York, la jaune", "jaune", 294]];
 const survols = ctx => el("div", "survols", ...SURVOLS.map(([nom, lane, seconde]) =>
   lecteur({titre: "New Update Guide (zwordz)", video: "XAO2YvPjKoo", seconde}, nom, apercu({type: "scenes", scenes: [{lane, calques: ["structures"], pions: []}]}, ctx))));
+// Ouvre YouTube à la bonne seconde.
+function lien(s, classe, ...contenu) {
+  const a = el("a", classe, ...contenu);
+  a.href = `https://www.youtube.com/watch?v=${encodeURIComponent(s.video)}&t=${Number(s.seconde)}s`;
+  a.target = "_blank"; a.rel = "noopener";
+  return a;
+}
+const vignette = video => { const i = image(`https://i.ytimg.com/vi/${encodeURIComponent(video)}/mqdefault.jpg`, 128, "", ""); i.height = 72; return i; };
 // Une vignette par vidéo, et un lien par passage, à la bonne seconde.
 function liens(regle) {
   const videos = {};
   for (const s of regle.sources) (videos[s.video] ??= []).push(s);
-  const lien = (s, classe, ...contenu) => {
-    const a = el("a", classe, ...contenu);
-    a.href = `https://www.youtube.com/watch?v=${encodeURIComponent(s.video)}&t=${Number(s.seconde)}s`;
-    a.target = "_blank"; a.rel = "noopener";
-    return a;
-  };
   return el("div", "videos", ...Object.values(videos).map(passages => {
-    const [s] = passages, vue = image(`https://i.ytimg.com/vi/${encodeURIComponent(s.video)}/mqdefault.jpg`, 128, "", ""), v = lien(s, "vignette", vue, el("i", "", "▶"));
-    vue.height = 72; v.setAttribute("aria-label", `Voir ${s.titre} à ${horloge(s.seconde)}`);
-    return el("div", "", v, el("span", "", el("b", "", s.titre), el("span", "passages", ...[...passages].sort((a, b) => a.seconde - b.seconde).slice(0, 8).map(q => lien(q, "", el("u", "", horloge(q.seconde)), ` ${q.quoi ?? "voir ce passage"}`)))));
+    const [s] = passages, v = lien(s, "vignette", vignette(s.video), el("i", "", "▶"));
+    v.setAttribute("aria-label", `Voir ${s.titre} à ${horloge(s.seconde)}`);
+    return el("div", "", v, el("span", "", el("b", "", s.titre), el("span", "passages", ...[...passages].sort((a, b) => a.seconde - b.seconde).slice(0, 8).map(q => lien(q, "", el("u", "", horloge(q.seconde)), ` ${q.quoi ?? "voir ce passage"}`))), notesDeLaSource(s.video)));
   }));
 }
 function detail(r, ctx) {
@@ -469,8 +471,117 @@ function recherche() {
   chercher();
   return [el("h1", "", "Chercher un conseil"), champ, combien, idees, liste];
 }
+
+// ---------------------------------------------------------------- carnet
+
+// Toutes les notes prises dans les vidéos, telles quelles. Elles pèsent lourd : on ne les lit que si on les ouvre.
+const CARNET = {liste: null, quand: 0, videos: {}, encours: null};
+const NOMS_DES_THEMES = {lane: "Lane", macro: "Macro", matchup: "Matchups", objectifs: "Objectifs", economie: "Souls et farm", positionnement: "Placement",
+  combat: "Combats", mouvement: "Déplacements", mecanique: "Mécaniques", build: "Objets", etat_d_esprit: "État d'esprit", reglages: "Réglages", "": "Autres notes"};
+const theme = f => f.theme in NOMS_DES_THEMES ? f.theme : "";
+let rangement = "ordre";
+async function lireNotes(adresse) { const r = await fetch(adresse); if (!r.ok) throw new Error(`${adresse} : ${r.status}`); return r.json(); }
+async function chargerListe() {
+  if (!CARNET.liste || Date.now() - CARNET.quand > 6e5) {
+    CARNET.encours ??= lireNotes("/carnet.json").then(l => { CARNET.liste = l; CARNET.quand = Date.now(); }).finally(() => { CARNET.encours = null; });
+    if (CARNET.liste) CARNET.encours.catch(() => { /* l'ancienne liste reste */ }); else await CARNET.encours;
+  }
+  return CARNET.liste;
+}
+const dansLaListe = id => CARNET.liste?.find(e => e.id === id);
+const idCarnet = nom => /^carnet-([\w-]{11})$/.exec(nom)?.[1];
+const notesPretes = id => CARNET.liste && CARNET.videos[id] && CARNET.videos[id].empreinte === dansLaListe(id)?.empreinte;
+async function chargerCarnet(nom) {
+  const id = idCarnet(nom);
+  await chargerListe();
+  if (id && !notesPretes(id)) CARNET.videos[id] = {...await lireNotes(`/carnet/${id}.json`), empreinte: dansLaListe(id)?.empreinte};
+}
+const minutes = s => `${Math.max(1, Math.round(s / 60))} min`;
+function avancement(e) {
+  if (!e.notes) return "Aucune note";
+  if (e.statut === "vue") return `Vue en entier, ${e.duree ? minutes(e.duree) : `${minutes(e.vu)} environ`}`;
+  return `${minutes(e.vu)} vues${e.duree ? ` sur ${Math.round(e.duree / 60)}` : ""}${e.statut === "a_voir" ? ", la suite arrive" : ""}`;
+}
+const chaineEt = e => [e.chaine?.trim(), avancement(e)].filter(Boolean).join(". ");
+// Mène aux notes d'une vidéo, et permet de revenir où on était, avec ce qui était déplié.
+function versNotes(id, classe, ...contenu) {
+  const nom = `carnet-${id}`, b = bouton(classe, () => {
+    retour = {ouvert, y: scrollY, titre: nom, rang: [...document.querySelectorAll("[data-vers]")].filter(x => x.dataset.vers === nom).indexOf(b), ids: lecture().ids};
+    aller(nom); enHaut(0);
+  }, ...contenu);
+  b.dataset.vers = nom;
+  return b;
+}
+function notesDeLaSource(id) {
+  const b = versNotes(id, "lien toutes", "Toutes les notes de cette vidéo");
+  b.hidden = true;  // la vidéo n'est pas forcément dans le carnet
+  const montrer = () => { const n = dansLaListe(id)?.notes; if (n) { b.textContent = n > 1 ? `Lire les ${n} notes de cette vidéo` : "Lire la note de cette vidéo"; b.hidden = false; } };
+  if (CARNET.liste) montrer(); else chargerListe().then(montrer, () => { /* le conseil suffit */ });
+  return b;
+}
+const total = l => l.reduce((n, e) => n + e.notes, 0);
+function attendre(nom) {
+  const p = el("p", "note", "Chargement des notes…");
+  p.setAttribute("role", "status");
+  chargerCarnet(nom).then(() => { if (ouvert === nom) ouvrir(nom); },
+    () => {
+      const absente = CARNET.liste && !dansLaListe(idCarnet(nom));
+      p.replaceChildren(absente ? "Cette vidéo n'est pas dans le carnet." : "Les notes ne sont pas encore arrivées. Il faut Internet la première fois.");
+      p.after(absente ? bouton("puce", () => { retour = null; aller("carnet"); }, "Toutes les vidéos du carnet") : bouton("puce", () => ouvrir(nom), "Réessayer"));
+    });
+  return [el("h1", "", "Le carnet"), p];
+}
+function carnet() {
+  if (!CARNET.liste) return attendre("carnet");
+  chargerListe();  // au-delà de dix minutes, la prochaine ouverture sera à jour
+  const l = [...CARNET.liste].sort((a, b) => b.notes - a.notes), lues = l.filter(e => e.notes), vides = l.filter(e => !e.notes), file = etat.file ?? etat.journal?.file;
+  return [el("h1", "", "Le carnet"), el("p", "resume", `${pluriel(total(lues), "note")} prises dans ${pluriel(lues.length, "vidéo")}. Choisis une vidéo pour tout lire, avec le moment exact.`),
+    el("div", "carnet", ...lues.map(e => versNotes(e.id, "video", vignette(e.id), el("span", "", el("b", "", e.titre), el("small", "", chaineEt(e)),
+      el("small", "combien", el("b", "", pluriel(e.notes, "note")), ` ${e.themes.map(t => NOMS_DES_THEMES[t]?.toLowerCase()).filter(Boolean).join(", ")}`))))),
+    vides.length ? el("p", "note", `L'IA n'a rien noté dans : ${vides.map(e => e.titre).join(" ; ")}.`) : null,
+    el("p", "note", `${file ? `${file} autres vidéos attendent, la lane et la macro d'abord. ` : ""}C'est une IA qui prend ces notes, et elle peut se tromper : ouvre la vidéo en cas de doute.`)].filter(Boolean);
+}
+// Un pli dont le contenu n'est dessiné qu'à l'ouverture : une vidéo peut avoir des centaines de notes.
+function pliPlein(id, titre, contenu) {
+  const d = plier(id, titre);
+  d.remplir = () => { if (d.open && d.children.length === 1) d.append(el("div", "", ...contenu())); };
+  d.addEventListener("toggle", d.remplir);
+  return d;
+}
+const instant = (video, seconde, quoi) => { const a = lien({video, seconde}, "instant", `▶ ${horloge(seconde)}`); a.setAttribute("aria-label", `Voir la vidéo à ${horloge(seconde)}${quoi ? ` : ${quoi}` : ""}`); return a; };
+function fiche(video, f, rang) {
+  const plus = [["Comment faire", f.details], ["Pourquoi", f.pourquoi], ["Erreur fréquente", f.erreur], ["Dans la vidéo", f.passage], ["Vérifié à l'image", f.vu]].filter(([, t]) => t);
+  const mots = [rangement === "ordre" ? NOMS_DES_THEMES[theme(f)] : null, f.heros && f.heros !== "general" ? f.heros : null].filter(Boolean).join(", ");
+  return el("article", "fiche", instant(video, f.seconde, f.conseil), el("div", "", el("p", "sur", f.importance === 3 ? el("b", "", mots ? "Important. " : "Important") : null, mots), el("p", "faire", ...riche(f.conseil)),
+    f.situation ? el("p", "note", f.situation) : null, plus.length ? pliPlein(`note-${video}-${rang}`, "Détails", () => plus.map(([nom, t]) => el("p", "", el("b", "", `${nom} : `), ...riche(t)))) : null));
+}
+function notesDe(id) {
+  if (!notesPretes(id)) return attendre(`carnet-${id}`);
+  const {video: v, fiches} = CARNET.videos[id], e = dansLaListe(id) ?? {notes: fiches.length, statut: v.statut, vu: v.vu_jusqua, duree: v.duree}, resumes = v.resumes ?? [];
+  const PAS = 600, cle = rangement === "ordre" ? f => Math.floor(f.seconde / PAS) : theme;
+  const groupes = new Map((rangement === "ordre" ? [] : Object.keys(NOMS_DES_THEMES)).map(t => [t, []]));
+  fiches.forEach((f, i) => groupes.set(cle(f), [...groupes.get(cle(f)) ?? [], [f, i]]));
+  const blocs = [...groupes].filter(([, l]) => l.length).map(([k, l], i) => {
+    const h = Object.assign(el("h2", "", rangement === "ordre" ? `De ${horloge(k * PAS)} à ${horloge((k + 1) * PAS)}` : NOMS_DES_THEMES[k], el("small", "", pluriel(l.length, "note"))), {id: `notes-${i}`});
+    return {h, court: rangement === "ordre" ? horloge(k * PAS) : `${NOMS_DES_THEMES[k]} (${l.length})`, corps: el("section", "fiches", ...l.map(([f, i]) => fiche(id, f, i)))};
+  });
+  const choix = ([nom, titre]) => { const b = bouton("", () => { rangement = nom; ouvrir(ouvert); $(`ranger-${nom}`).focus({preventScroll: true}); }, titre); b.id = `ranger-${nom}`; b.setAttribute("aria-pressed", rangement === nom); return b; };
+  const ranger = el("div", "ranger", ...[["ordre", "Dans l'ordre"], ["theme", "Par thème"]].map(choix));
+  ranger.setAttribute("role", "group"); ranger.setAttribute("aria-label", "Ranger les notes");
+  const affiche = lien({video: id, seconde: 0}, "vignette", vignette(id), el("i", "", "▶"));
+  affiche.setAttribute("aria-label", "Ouvrir la vidéo sur YouTube");
+  return [bouton("lien tout-le-carnet", () => { retour = null; aller("carnet"); enHaut(0); }, "Toutes les vidéos du carnet"),
+    el("header", "entete", affiche, el("div", "", el("h1", "", v.titre || "Vidéo sans titre"), el("p", "note", `${chaineEt({...e, chaine: v.chaine})}.`), el("p", "etiquette", pluriel(fiches.length, "note")))),
+    resumes.length ? pliPlein(`resume-${id}`, resumes.some(r => r.deroule?.length) ? "La vidéo racontée, minute par minute" : "Le résumé de la vidéo", () => resumes.flatMap(r => [el("h4", "", `De ${horloge(r.debut)} à ${horloge(r.fin)}`), el("p", "", r.resume),
+      r.deroule?.length ? el("div", "deroule", ...r.deroule.map(x => el("div", "", instant(id, enSecondes(x.minute), x.quoi), el("span", "", x.quoi)))) : null].filter(Boolean))) : null,
+    ranger, blocs.length > 1 ? el("nav", "puces", ...blocs.map(b => bouton("puce", () => b.h.scrollIntoView({block: "start"}), b.court))) : null,
+    ...blocs.flatMap(b => blocs.length > 1 ? [b.h, b.corps] : [b.corps])].filter(Boolean);
+}
+
 function conseils(d, o) {
   if (o.nom === "recherche") return recherche();
+  if (o.nom === "carnet") return carnet();
+  if (idCarnet(o.nom)) return notesDe(idCarnet(o.nom));
   const heros = o.heros ? o.titre : monHeros(), ctx = r => contexte(heros, r.icones);
   const {poids, pourquoi} = classer(d);
   const priorites = [...o.regles].sort((a, b) => poids(b) - poids(a)).slice(0, 3);
@@ -601,16 +712,18 @@ function accueil(d) {
 
 function rubriques() {
   const faits = etat.onglets.map(o => o.titre);
-  return [{nom: "parties", titre: "Mes parties"}, ...etat.onglets, ...(etat.onglets.length ? etat.attendus ?? [] : []).filter(h => !faits.includes(h)).map(h => ({nom: `attendu-${h}`, titre: h, heros: true, attendu: true})), ...(etat.onglets.length ? [{nom: "recherche", titre: "Chercher"}] : [])];
+  return [{nom: "parties", titre: "Mes parties"}, ...etat.onglets, ...(etat.onglets.length ? etat.attendus ?? [] : []).filter(h => !faits.includes(h)).map(h => ({nom: `attendu-${h}`, titre: h, heros: true, attendu: true})), ...(etat.onglets.length ? [{nom: "carnet", titre: "Carnet"}, {nom: "recherche", titre: "Chercher"}] : [])];
 }
 const enHaut = y => scrollTo({top: y, behavior: "instant"});  // une remontée animée s'arrête en route quand le contenu change
 function ouvrir(nom) {
-  const noms = rubriques(), o = noms.find(o => o.nom === nom) ?? noms[0];
+  // Une vidéo du carnet n'a pas son propre onglet : c'est celui du carnet qui reste allumé.
+  const noms = rubriques(), o = noms.find(o => o.nom === nom) ?? (idCarnet(nom) ? {nom, titre: "Carnet"} : noms[0]);
   ouvert = o.nom;
+  const allume = idCarnet(ouvert) ? "carnet" : ouvert;
   $("onglets").replaceChildren(...(noms.length > 1 ? noms.map(({nom, titre, heros}, i) => {
     const b = bouton("", () => { retour = null; aller(nom); enHaut(0); $(`onglet-${nom}`).focus({preventScroll: true}); }, heros ? portrait(titre, 26) : null, titre);
-    b.id = `onglet-${nom}`; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", nom === ouvert);
-    b.setAttribute("aria-controls", nom === "parties" ? "parties" : "conseils"); b.tabIndex = nom === ouvert ? 0 : -1;
+    b.id = `onglet-${nom}`; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", nom === allume);
+    b.setAttribute("aria-controls", nom === "parties" ? "parties" : "conseils"); b.tabIndex = nom === allume ? 0 : -1;
     b.onkeydown = e => {
       const j = {ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: noms.length - 1}[e.key];
       if (j != null) { e.preventDefault(); const n = noms[(j + noms.length) % noms.length].nom; retour = null; aller(n); enHaut(0); $(`onglet-${n}`).focus({preventScroll: true}); }
@@ -619,16 +732,19 @@ function ouvrir(nom) {
   }) : []));
   $("onglets").querySelector("[aria-selected=true]")?.scrollIntoView({block: "nearest", inline: "center"});
   $("parties").hidden = ouvert !== "parties"; $("conseils").hidden = ouvert === "parties";
-  $("conseils").setAttribute("aria-labelledby", `onglet-${ouvert}`);
+  $("conseils").setAttribute("aria-labelledby", `onglet-${allume}`);
   $("conseils").replaceChildren(...(ouvert === "parties" ? [] : o.attendu || o.heros && o.regles.length < 5 ? enPreparation(o.titre, o.regles) : conseils(etat, o)));
   $("retour").hidden = !retour;
+  if (retour) $("retour").firstElementChild.textContent = retour.ouvert === "parties" ? "← Retour à la partie" : "← Retour";
 }
 // Chaque onglet a son adresse : Précédent et Recharger marchent comme sur un site. Avec « / », elle ne désigne
 // aucun élément de la page : sinon le navigateur ferait défiler tout seul.
 function aller(nom) { if (nom !== ouvert) history.pushState(null, "", `#/${encodeURIComponent(nom)}`); ouvrir(nom); }
 const adresse = () => { try { return decodeURIComponent(location.hash.replace(/^#\/?/, "")) || "parties"; } catch { return "parties"; } };
 function revenir() {
-  const r = retour; retour = null; ouvrir(r.ouvert); scrollTo({top: r.y, behavior: "instant"});
+  const r = retour; retour = null; ouvrir(r.ouvert);
+  for (const e of document.querySelectorAll("#conseils details")) if (r.ids?.includes(e.dataset.id)) { e.open = true; e.remplir?.(); }
+  scrollTo({top: r.y, behavior: "instant"});
   [...document.querySelectorAll("[data-vers]")].filter(b => b.dataset.vers === r.titre)[r.rang]?.focus({preventScroll: true});
 }
 $("retour").onclick = () => history.back();
@@ -658,6 +774,7 @@ async function actualiser() {
   if (!d.parties) return;
   const contenu = JSON.stringify([d.objectif, d.dernier, d.suivi, d.profil, d.parties, d.onglets, d.images, d.direct, d.parties.length ? 0 : d.message]);
   if (contenu === vu) return;
+  if (/^carnet/.test(ouvert)) await chargerCarnet(ouvert).catch(() => { /* la page propose de réessayer */ });  // rechargée ici : elle doit retrouver sa place
   vu = contenu; etat = d;
   const actif = document.activeElement?.id, reprise = laisse?.ouvert === ouvert ? laisse : null, y = reprise?.y ?? scrollY;
   laisse = null;

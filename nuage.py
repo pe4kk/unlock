@@ -2,10 +2,13 @@
 
     python3 nuage.py               regarde ce que le quota du jour permet, pendant 9 minutes au plus
     python3 nuage.py --minutes 30  pareil, plus longtemps
+    python3 nuage.py --relire <id> revoit les morceaux notés avec l'ancienne méthode, moins complète, et remplace leurs
+                                   notes (identifiant ou lien YouTube). À relancer jusqu'à « tout est relu »
 
 Tout ce qui doit durer est dans notes/, car la machine est effacée après chaque session :
   etat.json          les vidéos connues et le temps déjà utilisé
   videos/<id>.json   une vidéo et ses fiches
+  carnet.json        la liste des vidéos regardées, que la page affiche
   regles/            les règles, rédigées ensuite par Claude à partir des fiches
 La vraie clé Gemini est ajoutée en route par le proxy : ce programme ne la voit jamais.
 """
@@ -18,6 +21,7 @@ import sys
 import time
 from contextlib import closing
 
+import carnet
 import coach
 
 NOTES = coach.ICI / "notes"
@@ -94,15 +98,28 @@ def ecrire(chemin, contenu):
     os.replace(provisoire, chemin)
 
 
+def sans_deroule(video):
+    """Le déroulé, long, reste dans le fichier de la vidéo : inutile de le répéter dans etat.json."""
+    resumes = video.get("resumes")
+    if not isinstance(resumes, list):
+        return video
+    return {**video, "resumes": [{k: x for k, x in r.items() if k != "deroule"} for r in resumes]}
+
+
 def sauver(base, notes):
-    videos = lignes(base, "SELECT * FROM videos ORDER BY id")
+    videos, liste, etat = lignes(base, "SELECT * FROM videos ORDER BY id"), [], []
     for v in videos:
         fiches = [{k: x for k, x in f.items() if k not in ("id", "video")} for f in
                   lignes(base, "SELECT * FROM fiches WHERE video=? ORDER BY seconde, id", v["id"])]
         if fiches or v["statut"] == "vue":
-            ecrire(notes / "videos" / f"{v['id']}.json", {"video": v, "fiches": fiches})
+            contenu = {"video": v, "fiches": fiches}
+            ecrire(notes / "videos" / f"{v['id']}.json", contenu)
+            liste.append(carnet.entree(contenu))
+            v = sans_deroule(v)
+        etat.append(v)
+    ecrire(notes / "carnet.json", liste)
     ecrire(notes / "etat.json", {
-        "consommation": lignes(base, "SELECT * FROM consommation ORDER BY jour"), "videos": videos})
+        "consommation": lignes(base, "SELECT * FROM consommation ORDER BY jour"), "videos": etat})
 
 
 # ---------------------------------------------------------------- passage du jour
@@ -111,33 +128,42 @@ def compter(base):
     return dict(base.execute("SELECT video, count(*) FROM fiches GROUP BY video").fetchall())
 
 
-def raison_de_l_arret(base, gemini, config, jusqua):
-    if not base.execute("SELECT 1 FROM videos WHERE statut='a_voir'").fetchone():
+def raison_de_l_arret(base, gemini, config, jusqua, relire=None):
+    limites = config["limites"]
+    besoin = (limites["minutes_par_morceau_partie"] + 2) * 60
+    if relire:
+        restants = coach.a_relire(base, relire)
+        if not restants:
+            return "tout est relu"
+        besoin = max(fin - debut for debut, fin in restants)
+    elif not base.execute("SELECT 1 FROM videos WHERE statut='a_voir'").fetchone():
         return "plus de vidéo à regarder"
     if gemini.panne:
         return ("quota Gemini atteint" if "429" in gemini.panne else "Gemini indisponible") + f" ({gemini.panne})"
     if time.time() > jusqua:
         return "durée maximale atteinte, relance la commande pour continuer"
-    limites = config["limites"]
-    if coach.consomme(base) + (limites["minutes_par_morceau_partie"] + 2) * 60 > limites["minutes_par_jour"] * 60:
+    if coach.consomme(base) + besoin > limites["minutes_par_jour"] * 60:
         return "minutes du jour utilisées"
-    return "vidéos restantes en échec, à réessayer au prochain passage"
+    return ("morceaux restants" if relire else "vidéos restantes") + " en échec, à réessayer au prochain passage"
 
 
-def passage(notes, config, minutes):
+def passage(notes, config, minutes, relire=None):
     jusqua = time.time() + minutes * 60
     with closing(reconstruire(notes)) as base:  # un fichier abîmé arrête tout ici, avant d'écrire quoi que ce soit
-        regarder(base, notes, config, jusqua)
+        regarder(base, notes, config, jusqua, relire)
 
 
-def regarder(base, notes, config, jusqua):
+def regarder(base, notes, config, jusqua, relire=None):
     # Un appel bloqué ne doit pas user toute la durée permise.
     gemini = Gemini("ajoutee-par-le-proxy", config["ia"]["modeles"], attente=5, delai=280)
     avant, vues = compter(base), 0
     try:
-        vues = coach.nourrir(base, gemini, config, {}, notes / "regles", regles=False, jusqua=jusqua,
-                             apres=lambda: sauver(base, notes))
-        raison = raison_de_l_arret(base, gemini, config, jusqua)
+        if relire:
+            coach.relire(base, gemini, relire, config, jusqua, apres=lambda: sauver(base, notes))
+        else:
+            vues = coach.nourrir(base, gemini, config, {}, notes / "regles", regles=False, jusqua=jusqua,
+                                 apres=lambda: sauver(base, notes))
+        raison = raison_de_l_arret(base, gemini, config, jusqua, relire)
     except coach.CleRefusee as e:
         raison = f"clé Gemini absente ou refusée ({e})"
     except coach.Indisponible as e:
@@ -150,7 +176,10 @@ def regarder(base, notes, config, jusqua):
         sauver(base, notes)
     nouvelles = {v: n - avant.get(v, 0) for v, n in compter(base).items() if n > avant.get(v, 0)}
     restantes = base.execute("SELECT count(*) FROM videos WHERE statut='a_voir'").fetchone()[0]
-    print(f"\nVidéos terminées : {vues} (encore {restantes} à voir)")
+    if relire:
+        print(f"\nMorceaux à relire : {len(coach.a_relire(base, relire))}")
+    else:
+        print(f"\nVidéos terminées : {vues} (encore {restantes} à voir)")
     print(f"Nouvelles notes : {sum(nouvelles.values())}")
     for v, n in sorted(nouvelles.items()):
         print(f"  {notes / 'videos' / v}.json : {n}")
@@ -160,9 +189,17 @@ def regarder(base, notes, config, jusqua):
 def principal(args):
     options = argparse.ArgumentParser(description="Regarde des vidéos et range les notes dans notes/.")
     options.add_argument("--minutes", type=float, default=9, help="aucun nouveau morceau après cette durée")
-    minutes = options.parse_args(args).minutes
+    options.add_argument("--relire", metavar="ID", help="revoit cette vidéo avec la méthode actuelle, plus complète")
+    # Un identifiant YouTube peut commencer par un tiret : sans le « = », il passerait pour une option.
+    if "--relire" in args[:-1]:
+        i = args.index("--relire")
+        args = [*args[:i], f"--relire={args[i + 1]}", *args[i + 2:]]
+    choix = options.parse_args(args)
+    relire = coach.id_video(choix.relire) if choix.relire is not None else None
+    if choix.relire is not None and not relire:
+        options.error("--relire attend l'identifiant ou le lien d'une vidéo YouTube")
     try:
-        passage(NOTES, coach.lire_toml(coach.ICI / "config.toml"), minutes)
+        passage(NOTES, coach.lire_toml(coach.ICI / "config.toml"), choix.minutes, relire)
         return 0
     except (coach.Erreur, OSError, ValueError, KeyError, sqlite3.Error) as e:
         print(f"Erreur : {type(e).__name__} {e}", file=sys.stderr)

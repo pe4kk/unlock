@@ -12,6 +12,8 @@
       "jour": "2026-12-27",
       "resume": "Une nuit de travail avec deux critiques, l'un habitué, l'autre qui découvrait Unlock.",
       "points": [
+        ["Le carnet de notes", "tout ce que l'IA a noté dans chaque vidéo, dans l'ordre ou par thème, avec le moment exact"],
+        ["Des notes plus complètes", "l'IA raconte d'abord la vidéo minute par minute, puis en tire chaque idée"],
         ["Les trois lanes refaites en 3D", "la carte actuelle vue de haut, mesurée sur 2,9 millions de positions de joueurs"],
         ["Des images de la bonne carte", "les photos prises dans les décors d'avant la mise à jour sont remplacées"],
         ["Les vraies lanes, survolées", "un vol au-dessus de chaque lane de la carte actuelle"],

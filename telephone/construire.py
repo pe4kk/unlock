@@ -3,7 +3,7 @@
 python3 telephone/construire.py --public
 python3 telephone/construire.py <données> <sortie>
 <données> contient etat.json et direct.json (tes parties : jamais dans le dépôt) et popup.webp.
-Les conseils sont relus dans notes/regles. Seuls les fichiers de <sortie> sont à publier.
+Les conseils sont relus dans notes/regles, et le carnet dans notes/. Seuls les fichiers de <sortie> sont à publier.
 """
 import concurrent.futures, functools, hashlib, http.server, io, json, os, re, shutil, subprocess, sys, tempfile, threading, urllib.request
 from datetime import datetime
@@ -80,6 +80,18 @@ def une_image(adresse, dossier):
         return adresse, None
 
 
+def copier_carnet(sortie):
+    """Toutes les notes des vidéos : la liste, puis un fichier par vidéo, lu seulement quand on l'ouvre.
+    La page publique, elle, lit directement notes/ dans le dépôt."""
+    import carnet
+    liste = carnet.liste_valide(carnet.lire([RACINE / "notes"]))
+    shutil.rmtree(sortie / "carnet", ignore_errors=True)
+    for e in liste:
+        if e["notes"]:
+            carnet.ecrire(sortie / "carnet" / f"{e['id']}.json", carnet.video_valide(json.loads(carnet.lire([RACINE / "notes"], e["id"]))))
+    carnet.ecrire(sortie / "carnet.json", liste)
+
+
 def servir(dossier):
     class Muet(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *a): pass
@@ -103,6 +115,7 @@ def main(donnees, sortie):
     (sortie / "index.html").write_text(page(), "utf-8")
     for f in [*(RACINE / "interface").glob("*.*"), ICI / "avant.js", ICI / "nouveautes.js", ICI / "nouveautes.css", donnees / "popup.webp"]:
         if f.exists() and f.suffix not in (".ico", ".svg"): shutil.copy(f, sortie / f.name)
+    copier_carnet(sortie)
     (sortie / "images.json").write_text("{}", "utf-8")
     s = servir(sortie); liste = sortie.parent / "adresses.json"
     subprocess.run(["node", str(ICI / "images.js"), f"http://127.0.0.1:{s.server_port}/", str(liste)], check=True, timeout=240)

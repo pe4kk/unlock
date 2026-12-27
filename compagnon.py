@@ -24,6 +24,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 import analyse
+import carnet
 import coach
 import direct
 import moteur
@@ -674,6 +675,8 @@ def servir(compagnon, port=PORT):
         if f.suffix in genres:
             pages[f"/interface/{f.name}"] = f.read_bytes(), genres[f.suffix]
 
+    notes = coach.DONNEES / "notes", coach.ICI / "notes"  # la copie à jour, sinon celle livrée avec le programme
+
     class Reponse(BaseHTTPRequestHandler):
         def do_GET(self):
             hote = (self.headers.get("Host") or "").split(":")[0]
@@ -681,6 +684,10 @@ def servir(compagnon, port=PORT):
                 return self.send_error(403)
             if self.path == "/etat.json":
                 corps, genre = json.dumps({**compagnon.etat, "direct": compagnon.direct.etat}).encode(), "application/json"
+            elif m := re.fullmatch(rf"/carnet(?:/({carnet.IDENTIFIANT}))?\.json", self.path):
+                corps, genre = carnet.lire(notes, m[1]), "application/json"
+                if corps is None:
+                    return self.send_error(404)
             elif self.path in pages:
                 corps, genre = pages[self.path]
             else:
@@ -720,6 +727,7 @@ def principal(args):
         if "--discret" not in args:
             webbrowser.open(adresse)
         threading.Thread(target=compagnon.direct.tourner, daemon=True).start()
+        threading.Thread(target=carnet.tourner, args=(coach.DONNEES / "notes",), daemon=True).start()
         compagnon.tourner()
     except KeyboardInterrupt:
         pass

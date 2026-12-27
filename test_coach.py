@@ -39,6 +39,8 @@ def details(i, titre="Deadlock Paradox guide", duree="PT10M", date=HIER, vues="5
 
 class Google:
     """Faux serveur : renvoie vidéos, fiches, zooms et règles."""
+    deroule = [{"minute": "0:20", "quoi": "il tire sur la vague"}]
+
     def __init__(self, videos, fiches, verdict="confirme", echec=None):
         self.videos, self.fiches, self.verdict, self.echec, self.appels = videos, fiches, verdict, echec, []
 
@@ -60,7 +62,7 @@ class Google:
                 {"titre": "Vraie", "quoi_faire": "q", "erreur": "e", "verification": "v", "fiches": [1, 999]},
                 {"titre": "Inventée", "quoi_faire": "q", "erreur": "e", "verification": "v", "fiches": [999]}],
                 "contradictions": []})
-        return gemini_dit({"est_deadlock": True, "resume": "r", "fiches": self.fiches})
+        return gemini_dit({"est_deadlock": True, "deroule": self.deroule, "resume": "r", "fiches": self.fiches})
 
 
 class Tests(unittest.TestCase):
@@ -97,6 +99,55 @@ class Tests(unittest.TestCase):
             self.assertEqual(self.gemini.json([], {"required": ["a"]}), {"a": 1})
         with mock.patch.object(coach, "http", return_value=coupee), self.assertRaises(coach.VideoIllisible):
             self.gemini.json([], {"required": ["a"]})
+        # Les autres modèles sont épuisés : on le sait trop long, ce n'est pas « revenir demain ».
+        with mock.patch.object(coach, "http", side_effect=[coupee, *(erreur(429) for _ in range(3))]), \
+                self.assertRaises(coach.TropLong):
+            self.gemini.json([], {"required": ["a"]})
+
+    def test_deroule_avant_les_fiches(self):
+        """Gemini écrit les champs dans l'ordre du schéma : le déroulé doit venir avant ce qu'on en tire."""
+        self.assertEqual(coach.schema_fiches(["Paradox"])["required"], ["est_deadlock", "deroule", "resume", "fiches"])
+        for mots in ("deroule", "3 fiches par minute", "tutoie", "fiche inventée"):
+            self.assertIn(mots, coach.consigne_video(["Paradox"]))
+
+    def test_deroule_garde(self):
+        r = {"deroule": [{"minute": "12:20", "quoi": " b "}, {"minute": "2:00", "quoi": "a"}, {"minute": "59:00", "quoi": "hors"},
+                         {"minute": 3, "quoi": "x"}, {"minute": "2:30", "quoi": ""}, "n'importe quoi"]}
+        self.assertEqual(coach.deroule_valide(r, 600, 1200), [{"minute": "12:00", "quoi": "a"}, {"minute": "12:20", "quoi": "b"}])
+        self.assertEqual(coach.deroule_valide({}, 0, 600), [])
+        self.nourrir(Google([details("aaaaaaaaaaa")], [fiche()]))
+        resumes = json.loads(self.base.execute("SELECT resumes FROM videos").fetchone()[0])
+        self.assertEqual(resumes[0]["deroule"], [{"minute": "0:20", "quoi": "il tire sur la vague"}])
+
+    def morceaux(self, trop_long, duree=600, **limites):
+        """Regarde une vidéo ; les morceaux de plus de `trop_long` secondes débordent. Renvoie les morceaux demandés."""
+        self.config["limites"].update(limites)
+        self.base.execute("INSERT INTO videos(id,titre,duree,publiee) VALUES('aaaaaaaaaaa','t',?,?)", (duree, HIER))
+        demandes = []
+
+        def json_(parties, schema):
+            e = parties[0]["videoMetadata"]
+            debut, fin = int(e["startOffset"][:-1]), int(e["endOffset"][:-1])
+            demandes.append((debut, fin))
+            if fin - debut > trop_long:
+                raise coach.TropLong("réponse incomplète de Gemini (fin : MAX_TOKENS)")
+            return {"est_deadlock": True, "deroule": [], "resume": "r", "fiches": [fiche(minute=coach.horodatage(debut + 5))]}
+        with mock.patch.object(self.gemini, "json", side_effect=json_), mock.patch("builtins.print"), \
+                mock.patch.object(self.gemini, "disponibles"), mock.patch.object(coach, "decouvrir"):
+            coach.nourrir(self.base, self.gemini, self.config, {}, self.dossier, regles=False)
+        return demandes
+
+    def test_morceau_trop_long_recoupe(self):
+        self.assertEqual(self.morceaux(150, minutes_par_morceau=5),
+                         [(0, 300), (0, 150), (150, 300), (300, 600), (300, 450), (450, 600)])
+        self.assertEqual(self.statuts(), {"aaaaaaaaaaa": "vue"})
+        self.assertEqual([l[0] for l in self.base.execute("SELECT seconde FROM fiches")], [5, 155, 305, 455])
+        self.assertEqual(coach.consomme(self.base), 1200)  # Google compte aussi les réponses coupées
+
+    def test_morceau_court_et_trop_long(self):
+        """Sous 150 secondes, recouper ne sert plus à rien : c'est un échec, comme avant."""
+        self.assertEqual(self.morceaux(100, minutes_par_morceau=5), [(0, 300), (0, 150)])
+        self.assertEqual(tuple(self.base.execute("SELECT statut, essais, vu_jusqua FROM videos").fetchone()), ("a_voir", 1, 0))
 
     def test_flux(self):
         xml = ('<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/"'
@@ -160,7 +211,7 @@ class Tests(unittest.TestCase):
 
                 def json(self, parties, schema):
                     demandes.append(parties[1]["text"])
-                    return {"est_deadlock": True, "resume": "", "fiches": []}
+                    return {"est_deadlock": True, "deroule": [], "resume": "", "fiches": []}
             base = coach.ouvrir_base(":memory:")
             base.execute("INSERT INTO videos(id,titre,chaine,duree,imposee) VALUES('x','Paradox',?,1200,?)",
                          (chaine, imposee))

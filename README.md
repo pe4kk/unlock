@@ -54,17 +54,22 @@ non dépensées, ultime gardé, farm trop lent, aucune structure frappée. Deux 
 - **Objectif** : un seul, sur 5 parties, calculé d'après tes habitudes.
 - **Vidéos** : Gemini les regarde dans le cloud, sans ton PC, et prend des notes détaillées. Claude
   les trie et rédige les règles, que ton PC télécharge tout seul.
+- **Carnet** : toutes les notes de chaque vidéo, dans l'ordre ou par thème. Chacune ouvre la vidéo au bon moment.
 
 ## Les vidéos, sans le PC
 
 Une tâche planifiée réveille Claude une fois par jour. Il lance `python3 nuage.py`, lit les nouvelles
 notes, puis met à jour les règles :
 
-- `notes/videos/<id>.json` : tout ce que Gemini a noté dans une vidéo ;
+- `notes/videos/<id>.json` : tout ce que Gemini a noté dans une vidéo, avec le déroulé minute par minute ;
+- `notes/carnet.json` : la liste des vidéos regardées, écrite toute seule ;
 - `notes/regles/` : les conseils par onglet (`lane`, `macro`, `combat`, puis un par héros). Les `.json`
   sont rédigés à la main et lus par la page du coach ; `python3 regles.py` en fait des `.md`, à lire
   sur téléphone. [notes/SCHEMAS.md](notes/SCHEMAS.md) explique comment dessiner un schéma et relier un conseil
   aux morts mesurées dans les parties (`moteur.py` fait le choix).
+
+Une vidéo notée avant le déroulé a moins de notes. `python3 nuage.py --relire <id>` la revoit et remplace ses notes,
+morceau par morceau, seulement si les nouvelles sont au moins aussi nombreuses.
 
 La clé Gemini est enregistrée dans les secrets réseau de l'environnement cloud, jamais dans ce dépôt.
 Tant que ces règles n'existent pas, c'est le PC qui regarde les vidéos.

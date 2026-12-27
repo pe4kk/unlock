@@ -14,6 +14,7 @@ from pathlib import Path
 from unittest import mock
 
 import analyse as a
+import carnet
 import coach
 import compagnon as c
 import installation
@@ -292,13 +293,23 @@ class Boucle(unittest.TestCase):
 
     def test_page(self):
         self.comp.publier()
+        ailleurs = mock.patch.object(coach, "DONNEES", self.dossier)
+        ailleurs.start()
+        self.addCleanup(ailleurs.stop)
         serveur = c.servir(self.comp, 0)
         self.addCleanup(serveur.server_close)
         self.addCleanup(serveur.shutdown)
         racine = f"http://127.0.0.1:{serveur.server_port}"
         self.assertIn(b"<title>Unlock</title>", urllib.request.urlopen(racine).read())
         self.assertEqual(json.load(urllib.request.urlopen(racine + "/etat.json"))["parties"], [])
-        for chemin, entetes in (("/cles.toml", {}), ("/etat.json", {"Host": "site-malveillant.com"})):
+        notes = coach.DONNEES / "notes"
+        (notes / "videos").mkdir(parents=True)
+        (notes / "carnet.json").write_text("[1]", encoding="utf-8")
+        (notes / "videos" / "-aaaaaaaaaa.json").write_text("[2]", encoding="utf-8")
+        self.assertEqual(urllib.request.urlopen(racine + "/carnet.json").read(), b"[1]")
+        self.assertEqual(urllib.request.urlopen(racine + "/carnet/-aaaaaaaaaa.json").read(), b"[2]")
+        for chemin, entetes in (("/cles.toml", {}), ("/etat.json", {"Host": "site-malveillant.com"}), ("/carnet/zzzzzzzzzzz.json", {}),
+                                ("/carnet/../carnet.json", {}), ("/carnet.json", {"Host": "site-malveillant.com"})):
             with self.assertRaises(urllib.error.HTTPError):
                 urllib.request.urlopen(urllib.request.Request(racine + chemin, headers=entetes))
 
@@ -386,6 +397,83 @@ class ReglesEnLigne(unittest.TestCase):
                 with self.assertRaises(SystemExit):
                     self.comp.tourner_ia()
             self.assertEqual((commenter.call_count, nourrir.call_count), (1, videos))
+
+
+class Carnet(unittest.TestCase):
+    """Les notes des vidéos, copiées sur le PC."""
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.dossier, self.en_ligne, self.demandes = Path(tmp.name) / "notes", {}, []
+        for cible in (mock.patch("builtins.print"), mock.patch.object(carnet.urllib.request, "urlopen", self.urlopen)):
+            cible.start()
+            self.addCleanup(cible.stop)
+        for i in ("aaaaaaaaaaa", "-bbbbbbbbbb"):
+            self.publier(i, "un", "deux")
+        self.publier("ccccccccccc")
+
+    def urlopen(self, url, timeout=None):
+        nom = url.removeprefix(carnet.EN_LIGNE)
+        self.demandes.append(nom)
+        r = self.en_ligne.get(nom, urllib.error.HTTPError(url, 404, "absent", {}, None))
+        if isinstance(r, Exception):
+            raise r
+        return io.BytesIO(r if isinstance(r, bytes) else json.dumps(r).encode())
+
+    def publier(self, i, *conseils):
+        contenu = {"video": {"id": i, "titre": "T", "statut": "vue", "vu_jusqua": 60, "resumes": [{"debut": 0, "fin": 60, "resume": "r"}]},
+                   "fiches": [{"seconde": n, "conseil": x, "theme": "lane", "en_trop": 1} for n, x in enumerate(conseils)]}
+        self.en_ligne[f"videos/{i}.json"] = contenu
+        liste = {e["id"]: e for e in self.en_ligne.get("carnet.json", [])} | {i: carnet.entree(contenu)}
+        self.en_ligne["carnet.json"] = list(liste.values())
+
+    def lire(self, video=None):
+        return json.loads(carnet.lire([self.dossier], video))
+
+    def telecharger(self):
+        self.demandes = []
+        return carnet.telecharger(self.dossier)
+
+    def test_ne_reprend_que_ce_qui_change(self):
+        self.assertTrue(self.telecharger())
+        self.assertEqual(self.demandes, ["carnet.json", "videos/aaaaaaaaaaa.json", "videos/-bbbbbbbbbb.json"])  # rien à lire dans ccc
+        self.assertEqual([(e["id"], e["notes"], e["themes"]) for e in self.lire()],
+                         [("aaaaaaaaaaa", 2, ["lane"]), ("-bbbbbbbbbb", 2, ["lane"]), ("ccccccccccc", 0, [])])
+        d = self.lire("aaaaaaaaaaa")
+        self.assertEqual([f["conseil"] for f in d["fiches"]], ["un", "deux"])
+        self.assertNotIn("en_trop", d["fiches"][0])
+        self.assertEqual(d["video"]["resumes"], [{"debut": 0, "fin": 60, "resume": "r", "deroule": []}])  # ancien fichier, sans déroulé
+        self.publier("aaaaaaaaaaa", "un", "trois")  # autant de notes, mais une autre
+        self.assertTrue(self.telecharger())
+        self.assertEqual(self.demandes, ["carnet.json", "videos/aaaaaaaaaaa.json"])
+
+    def test_une_panne_ne_perd_rien(self):
+        self.telecharger()
+        avant = self.lire()
+        for panne in (urllib.error.URLError("x"), http.client.IncompleteRead(b""), b"[" * 100_000, b"\xff", b"<html>", {}, [1], [{"id": "../../../x"}]):
+            self.en_ligne["carnet.json"], garde = panne, self.en_ligne["carnet.json"]
+            self.assertFalse(self.telecharger())
+            self.assertEqual(self.lire(), avant)
+            self.en_ligne["carnet.json"] = garde
+        self.publier("aaaaaaaaaaa", "neuf")
+        self.publier("ddddddddddd", "neuf")
+        for panne in (urllib.error.URLError("x"), {"video": 1}, [], b"{", {"video": {"id": "aaaaaaaaaaa"}, "fiches": []}):
+            self.en_ligne["videos/aaaaaaaaaaa.json"], garde = panne, self.en_ligne["videos/aaaaaaaaaaa.json"]
+            self.assertFalse(self.telecharger())
+            self.assertEqual([f["conseil"] for f in self.lire("aaaaaaaaaaa")["fiches"]], ["un", "deux"])
+            self.assertEqual(self.lire()[0], avant[0])
+            self.en_ligne["videos/aaaaaaaaaaa.json"] = garde
+        self.assertTrue(self.telecharger())
+        self.assertEqual([e["notes"] for e in self.lire()], [1, 2, 0, 1])
+
+    def test_notes_publiees(self):
+        """La liste publiée correspond aux fichiers : sinon les PC refuseraient les notes."""
+        notes = coach.ICI / "notes"
+        videos = [json.loads(f.read_text(encoding="utf-8")) for f in (notes / "videos").glob("*.json")]
+        liste = carnet.liste_valide(carnet.lire([notes]))
+        self.assertEqual({e["id"]: e["empreinte"] for e in liste}, {v["video"]["id"]: carnet.entree(v)["empreinte"] for v in videos})
+        for v in videos:
+            self.assertEqual(len(carnet.video_valide(v)["fiches"]), len(v["fiches"]))
 
 
 class Installation(unittest.TestCase):
