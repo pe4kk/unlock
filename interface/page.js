@@ -408,7 +408,49 @@ function classer(d) {
     : reponses(r) > 1 ? `Répond à ${reponses(r)} de tes morts récentes` : null;
   return {poids, pourquoi};
 }
+const etroit = () => matchMedia("(max-width:900px)").matches;
+// Sans partie analysée, rien n'est « à toi » : ce sont les conseils les plus importants pour tout le monde.
+const titrePriorites = () => etat.nombre ? "Tes 3 priorités" : "Les 3 essentiels";
+// Un conseil replié. Son contenu n'est dessiné qu'à l'ouverture.
+function pliable(r, heros, note, rang) {
+  const ctx = contexte(heros, r.icones);
+  const c = el("details", "conseil", el("summary", "", apercu(r.schema, ctx), el("span", "", el("b", "", rang ? el("i", "no", String(rang)) : null, r.titre), note ? el("small", "etiquette", note) : null)));
+  c.dataset.titre = r.titre; c.dataset.id = r.titre;
+  c.remplir = () => { if (c.open && c.children.length === 1) c.append(corps(r, ctx)); };
+  c.addEventListener("toggle", c.remplir);
+  return c;
+}
+
+// La recherche : tous les mots tapés doivent être dans le conseil, sans tenir compte des accents.
+let cherche = "";
+const simple = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+function trouves(mots) {
+  const m = simple(mots).split(/[^a-z0-9]+/).filter(Boolean).map(x => { const court = x.replace(/s$/, ""); return new RegExp(`(^|[^a-z0-9])${court}${court.length > 3 ? "" : "s?(?![a-z0-9]|-toi)"}`); });  // « bats » trouve les bats, pas les combats
+  if (!m.length) return [];
+  return etat.onglets.flatMap(o => o.regles.map(r => {
+    const titre = simple(r.titre), tout = simple([r.titre, r.quoi_faire, r.details, r.erreur, r.groupe, o.titre].filter(Boolean).join(" "));
+    return {o, r, n: m.every(x => x.test(tout)) ? 1 + m.filter(x => x.test(titre)).length : 0};
+  })).filter(x => x.n).sort((a, b) => b.n - a.n);
+}
+function recherche() {
+  const champ = Object.assign(el("input", ""), {id: "champ", type: "search", value: cherche, placeholder: "Un mot : bats, vague, Walker…", autocomplete: "off", enterKeyHint: "search"});
+  champ.setAttribute("aria-label", "Chercher un conseil");
+  const combien = el("p", "note"), liste = el("div", "grille"), idees = el("nav", "puces", ...["healing bats", "vague", "caisses", "Guardian", "Walker", "pont"].filter(x => trouves(x).length)
+    .map(x => bouton("puce", () => { champ.value = x; chercher(); }, x)));
+  combien.setAttribute("role", "status");
+  function chercher() {
+    cherche = champ.value;
+    const t = trouves(cherche), vide = !cherche.trim();
+    combien.textContent = vide ? "Essaie par exemple :" : t.length ? `${pluriel(t.length, "conseil")}` : "Aucun conseil avec ces mots. Essaie un seul mot, ou :";
+    idees.hidden = !vide && t.length > 0;
+    liste.replaceChildren(...t.map(({o, r}) => pliable(r, o.heros ? o.titre : monHeros(), o.titre)));
+  }
+  champ.oninput = chercher; champ.onkeydown = e => { if (e.key === "Enter") champ.blur(); };
+  chercher();
+  return [el("h1", "", "Chercher un conseil"), champ, combien, idees, liste];
+}
 function conseils(d, o) {
+  if (o.nom === "recherche") return recherche();
   const heros = o.heros ? o.titre : monHeros(), ctx = r => contexte(heros, r.icones);
   const {poids, pourquoi} = classer(d);
   const priorites = [...o.regles].sort((a, b) => poids(b) - poids(a)).slice(0, 3);
@@ -416,9 +458,10 @@ function conseils(d, o) {
   const groupes = [...new Set(o.regles.filter(r => !priorites.includes(r)).map(groupe))];
   const cles = (PAR_THEME[o.nom] ?? []).filter(k => d.profil[k]);
   const ancre = (nom, i) => bouton("puce", () => $(`groupe-${i}`).scrollIntoView({block: "start"}), nom);
-  return [bandeau(o), el("nav", "puces", bouton("puce", () => $("priorites").scrollIntoView({block: "start"}), "Tes 3 priorités"), ...groupes.map(ancre)),
-    Object.assign(el("h2", "", "Tes 3 priorités"), {id: "priorites"}),
+  return [bandeau(o), el("nav", "puces", bouton("puce", () => $("priorites").scrollIntoView({block: "start"}), titrePriorites()), ...groupes.map(ancre)),
+    Object.assign(el("h2", "", titrePriorites()), {id: "priorites"}),
     ...priorites.map((r, i) => {
+      if (etroit()) { const c = pliable(r, heros, pourquoi(r), i + 1); if (!i) { c.open = true; c.remplir(); } return c; }  // au téléphone, le reste de la page doit rester proche
       const c = el("article", "priorite", el("header", "", el("span", "rang", String(i + 1)), el("div", "", pourquoi(r) ? el("p", "etiquette", pourquoi(r)) : null, el("h3", "", r.titre))), corps(r, ctx(r)));
       c.dataset.titre = r.titre; c.tabIndex = -1;
       return c;
@@ -426,13 +469,7 @@ function conseils(d, o) {
     ...groupes.flatMap((g, i) => {
       const liste = o.regles.filter(r => groupe(r) === g && !priorites.includes(r));
       const titre = el("h2", "", g); titre.id = `groupe-${i}`;
-      return [titre, el("div", "grille", ...liste.map(r => {
-        const c = el("details", "conseil", el("summary", "", apercu(r.schema, ctx(r)), el("span", "", el("b", "", r.titre), pourquoi(r) ? el("small", "etiquette", pourquoi(r)) : null)));
-        c.dataset.titre = r.titre; c.dataset.id = r.titre;
-        c.remplir = () => { if (c.open && c.children.length === 1) c.append(corps(r, ctx(r))); };
-        c.addEventListener("toggle", c.remplir);
-        return c;
-      }))];
+      return [titre, el("div", "grille", ...liste.map(r => pliable(r, heros, pourquoi(r))))];
     }),
     cles.length ? el("h2", "", "Dans tes parties") : null, cles.length ? el("div", "tuiles", ...cles.map(k => el("section", "tuile", comparaison(k, [d.profil[k].moi, d.profil[k].equipe])))) : null].filter(Boolean);
 }
@@ -471,8 +508,8 @@ function enPreparation(nom, siens = []) {
     ...(mesures.length ? [el("h2", "", `Tes chiffres avec ${nom}`), el("p", "note", `Moyenne sur ${jouees.length > 1 ? `${jouees.length} parties récentes` : "une partie récente"}, face à tes coéquipiers.`),
       el("div", "tuiles", ...mesures.map(k => el("section", "tuile", comparaison(k, [moyenne(k, 0), moyenne(k, 1)]))))] : []),
     ...competences(nom),
-    el("h2", "", `Trois conseils généraux utiles avec ${nom}`), ...trois.map(carte),
-    el("section", "tuile large", el("h3", "", `Bientôt : les conseils des meilleurs joueurs de ${nom}`), el("p", "", `L'IA regarde de nouvelles vidéos chaque jour, et les guides ${nom} sont en tête de liste. Cet onglet se remplira tout seul.`))];
+    el("h2", "", `Trois conseils généraux utiles avec ${nom}`), ...trois.map(r => etroit() ? pliable(r, nom, pourquoi(r)) : carte(r)),
+    el("section", "tuile large", el("h3", "", `Bientôt : les conseils des meilleurs joueurs de ${nom}`), el("p", "", `L'IA regarde de nouvelles vidéos chaque jour, et des guides ${nom} sont dans la liste. Cet onglet se remplira tout seul.`))];
   const vers = titres.map(([court, long]) => [court, page.find(e => e.tagName === "H2" && e.textContent === long)]).filter(([, h]) => h);
   page.splice(1, 0, el("nav", "puces", ...vers.map(([court, h]) => bouton("puce", () => h.scrollIntoView({block: "start"}), court))));
   return page;
@@ -543,7 +580,7 @@ function accueil(d) {
 
 function rubriques() {
   const faits = etat.onglets.map(o => o.titre);
-  return [{nom: "parties", titre: "Mes parties"}, ...etat.onglets, ...(etat.onglets.length ? etat.attendus ?? [] : []).filter(h => !faits.includes(h)).map(h => ({nom: `attendu-${h}`, titre: h, heros: true, attendu: true}))];
+  return [{nom: "parties", titre: "Mes parties"}, ...etat.onglets, ...(etat.onglets.length ? etat.attendus ?? [] : []).filter(h => !faits.includes(h)).map(h => ({nom: `attendu-${h}`, titre: h, heros: true, attendu: true})), ...(etat.onglets.length ? [{nom: "recherche", titre: "Chercher"}] : [])];
 }
 const enHaut = y => scrollTo({top: y, behavior: "instant"});  // une remontée animée s'arrête en route quand le contenu change
 function ouvrir(nom) {

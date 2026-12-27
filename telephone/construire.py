@@ -20,6 +20,7 @@ RECHERCHE = ("Unlock, un coach pour le jeu Deadlock, en français. On y voit ses
 def page():
     t = (RACINE / "page.html").read_text("utf-8")
     t = re.sub(r"<title>.*?</title>", f'<title>Unlock</title>\n<meta name="claude:search" content="{RECHERCHE}">', t)
+    t = t.replace("width=device-width,initial-scale=1", "width=device-width,initial-scale=1,viewport-fit=cover")
     t = t.replace("<!doctype html>", "<!DOCTYPE html>").replace('href="/"', 'href="#nouveautes"').replace("Connexion…", "Chargement…")
     t = t.replace('<link rel="stylesheet" href="/interface/page.css">', '<link rel="stylesheet" href="page.css">\n<link rel="stylesheet" href="nouveautes.css">')
     t = t.replace('<script src="/interface/schemas.js"></script>\n<script src="/interface/page.js"></script>',

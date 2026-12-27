@@ -7,7 +7,7 @@ const {chromium} = require("playwright");
     p.on("request", r => { if (/^https:/.test(r.url())) vues.add(r.url()); });
     p.on("pageerror", e => { console.error("ERREUR", e.message); process.exitCode = 1; });
     await p.route(/^https:/, r => r.fulfill({status: 200, contentType: "image/svg+xml", body: "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='9'/>"}));
-    await p.goto(adresse); await p.waitForSelector("#onglets button");
+    await p.goto(adresse); await p.waitForSelector("#onglets button", {state: "attached"});
     for (const nom of await p.evaluate(() => rubriques().map(o => o.nom))) {
       await p.evaluate(async nom => {
         aller(nom);

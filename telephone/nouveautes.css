@@ -1,4 +1,4 @@
-.accroche{min-height:300px}.accroche h1{max-width:12em}
+.accroche{min-height:240px}.accroche h1{max-width:12em}
 .choix{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.choix button,.demo button{min-height:46px;font-size:17px}
 .second{border:1px solid #5b6b6f;border-radius:8px;padding:9px 20px;font-weight:600;background:#192225cc}.second:hover{background:#222d31}
 .cartes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px}
@@ -11,3 +11,18 @@
 .notes>div{margin-bottom:16px}.notes>div>div{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.notes .piste{position:relative}.notes .piste em{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--texte)}
 .demo{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;background:#2b2a1d;border-radius:12px;padding:14px 18px;margin-bottom:18px}.demo p{margin:0;flex:1 1 260px}.demo div{display:flex;gap:10px}
 .publique #accueil{display:none}
+.projet{background:var(--carte);border-radius:12px;padding:0 18px;margin-top:10px}.projet>summary{padding:15px 0;font-weight:600}.projet[open]{padding-bottom:16px}.projet ul,.retour-pc{padding-left:20px;margin:6px 0}.projet li{margin:7px 0}.projet .journee+.journee{margin-top:20px}
+#bas,#loupe,.bascule{display:none}
+@media(max-width:900px){
+  .telephone #onglets{display:none}.telephone #barre>div{flex-wrap:nowrap;height:54px;padding:0 6px 0 14px}html:has(.telephone){scroll-padding-top:66px}
+  .telephone main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+  #loupe{display:grid;place-items:center;width:46px;height:46px;flex:none;border-radius:10px;color:var(--texte)}.telephone #message:empty{display:block}
+  #bas svg,#loupe svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+  #loupe[aria-current]{color:var(--or)}
+  #bas{position:fixed;left:0;right:0;bottom:0;z-index:7;display:flex;background:var(--creux);border-top:1px solid var(--trait);padding:0 4px env(safe-area-inset-bottom)}
+  #bas button{flex:1 1 0;min-width:0;height:60px;display:grid;justify-items:center;align-content:center;gap:3px;font-size:14px;font-weight:600;line-height:1.1;color:var(--doux);text-align:center;box-shadow:inset 0 3px transparent}
+  #bas [aria-current]{color:var(--or);box-shadow:inset 0 3px var(--or)}#bas :focus-visible{outline-offset:-4px}
+  .telephone #retour{bottom:calc(60px + env(safe-area-inset-bottom))}
+  .bascule{display:flex;gap:8px;margin-bottom:12px}.bascule button{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:10px;background:var(--carte);color:var(--doux);font-weight:600}.bascule [aria-current]{color:var(--texte);box-shadow:inset 0 0 0 2px var(--or)}
+  .choix button{flex:1 1 auto;text-align:center}
+}
