@@ -652,27 +652,12 @@ class Images3D(unittest.TestCase):
 
 
 class Modeles(unittest.TestCase):
-    """Un faux outil et de fausses fiches : le vrai export ne marche qu'avec le jeu installé."""
-    FICHES = 'generic =\n{\n\thero_atlas =\n\t{\n\t\tm_strModelName = resource_name:"models/heroes_wip/abrams/abrams.vmdl"\n\t}\n\thero_artist =\n\t{\n\t\tm_HeroID = 86\n\t\tm_strModelName = resource_name:"models/heroes_wip/peintre/peintre.vmdl"\n\t}\n\thero_vide =\n\t{\n\t}\n\thero_chrono =\n\t{\n\t\tm_strModelName = "models/heroes_wip/temps/temps.vmdl"\n\t}\n}\n'
-
-    def test_trouve_le_modele_du_bon_heros(self):
-        import modeles
-        self.assertEqual(modeles.chemin_du_modele(self.FICHES, "hero_artist"), "models/heroes_wip/peintre/peintre.vmdl_c")
-        self.assertEqual(modeles.chemin_du_modele(self.FICHES, "hero_chrono"), "models/heroes_wip/temps/temps.vmdl_c")
-        for absent in ("hero_vide", "hero_inconnu"):
-            with self.assertRaises(modeles.Souci): modeles.chemin_du_modele(self.FICHES, absent)
-
-    def test_exporte_chaque_heros_deux_fois(self):
-        import modeles
-        demandes = []
-        def faux(exe, *o):
-            demandes.append(o)
-            if "-d" in o: return self.FICHES
-            Path(o[o.index("-o") + 1]).write_bytes(b"glb"); return ""
-        with tempfile.TemporaryDirectory() as d, mock.patch.object(modeles, "SORTIE", Path(d)), mock.patch.object(modeles, "outil", lambda: "x"), mock.patch.object(modeles, "lancer", faux), mock.patch("builtins.print"):
-            modeles.exporter()
-            self.assertEqual({f.name for f in Path(d).iterdir()}, {"violet.glb", "violet-animations.glb", "paradox.glb", "paradox-animations.glb"})
-        self.assertEqual(len(demandes), 5)
+    def test_le_fichier_autonome_reste_lisible_par_windows(self):
+        brut = (coach.ICI / "modeles-3d.bat").read_bytes()
+        self.assertFalse(brut.startswith(b"\xef\xbb\xbf")); self.assertEqual(brut.count(b"\n"), brut.count(b"\r\n"))
+        lot, suite = brut.split(b"\r\n#SUITE#\r\n")
+        lot.decode("ascii")
+        for heros in (b"hero_artist", b"hero_chrono"): self.assertIn(heros, suite)
 
 
 if __name__ == "__main__":

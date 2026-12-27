@@ -2,3 +2,5 @@ cles*
 !cles.exemple.toml
 donnees/
 __pycache__/
+modeles/
+outils-modeles/
