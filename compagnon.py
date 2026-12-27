@@ -444,7 +444,7 @@ class Compagnon:
         """Une ligne de la liste des parties. Le détail se demande partie par partie, à /partie/<numéro>.json."""
         court = (recit.raconter(bilan, None) or {}).get("court", "") if bilan["comptee"] else "Non comptée"
         return {**{k: bilan[k] for k in ("id", "date", "heros", "victoire", "kda", "duree", "comptee")}, "mot": court,
-                "pertinence": pertinence.noter(bilan, derniere, self.config["heros"])}
+                "mots_cles": pertinence.mots_cles(bilan), "pertinence": pertinence.noter(bilan, derniere, self.config["heros"])}
 
     def detail(self, numero):
         bilan = self.bilans.get(numero)

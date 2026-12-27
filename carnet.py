@@ -17,7 +17,7 @@ import urllib.request
 EN_LIGNE = "https://raw.githubusercontent.com/pe4kk/unlock/main/notes/"
 TAILLE = 3_000_000  # octets
 IDENTIFIANT = r"[A-Za-z0-9_-]{11}"
-TEXTES = ("heros", "theme", "situation", "conseil", "details", "pourquoi", "erreur", "passage", "vu")
+TEXTES = ("heros", "theme", "phase", "etat", "situation", "conseil", "details", "pourquoi", "erreur", "passage", "vu")
 
 
 def entree(contenu):

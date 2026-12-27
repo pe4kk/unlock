@@ -169,6 +169,12 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(coach.fiches_valides(r, ["Paradox"], 0, 600)), 1)
         self.assertEqual(coach.fiches_valides({**r, "est_deadlock": False}, ["Paradox"], 0, 600), [])
 
+    def test_quand_vaut_le_conseil(self):
+        """La phase et l'avance sont gardées si elles sont connues, laissées vides sinon."""
+        r = {"est_deadlock": True, "fiches": [fiche(phase="milieu", etat="derriere"), fiche(phase="apéro", etat=None)]}
+        gardees = coach.fiches_valides(r, ["Paradox"], 0, 600)
+        self.assertEqual([(g["phase"], g["etat"]) for g in gardees], [("milieu", "derriere"), ("", "")])
+
     def test_parcours_complet(self):
         g = Google([details("aaaaaaaaaaa"), details("bbbbbbbbbbb", titre="Database deadlock", duree="PT50S"),
                     details("ccccccccccc", titre="Autre jeu")], [fiche(a_revoir=True)])

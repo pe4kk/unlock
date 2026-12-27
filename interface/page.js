@@ -392,19 +392,20 @@ const triees = () => {
   const l = (etat.toutes ?? []).filter(p => (!TRI.heros || p.heros === TRI.heros) && (!TRI.resultat || p.victoire === (TRI.resultat === "v")));
   return parUtilite() ? l.sort((a, b) => (b.pertinence?.note ?? 0) - (a.pertinence?.note ?? 0) || b.date - a.date) : l;
 };
-// L'œil du logo s'ouvre d'autant plus que la partie a des choses à t'apprendre (pertinence.py).
-const OEIL = ["M4 18Q29 32 54 18M14 24l-4 6M29 26v7M44 24l4 6", "M4 20Q29 9 54 20Q29 31 4 20", "M4 20Q29 0 54 20Q29 40 4 20", "M4 21Q29 -10 54 21Q29 52 4 21M11 6l3 4M29 1v4M47 6l-3 4"];
-function oeil(q) {
-  const s = el("span", `oeil n${q.niveau}`);
-  s.innerHTML = `<svg viewBox="0 0 58 40" aria-hidden="true"><path d="${OEIL[q.niveau]}"/>${q.niveau ? `<circle cx="29" cy="${q.niveau > 2 ? 21 : 20}" r="${[0, 4, 6.5, 9][q.niveau]}"/>` : ""}</svg>`;
-  s.append(el("small", "", q.mot));
+// La note sur 10 dit ce que la partie peut t'apprendre, pas si tu as bien joué (pertinence.py).
+function jauge(q) {
+  const s = el("span", `jauge n${q.niveau}`), i = el("i"), sur10 = Math.floor(q.note / 10 + .5);
+  i.style.width = `${Math.max(3, q.note)}%`;
+  s.append(el("span", "piste", i), el("b", "", `${sur10}/10`), el("small", "", q.mot));
   return s;
 }
+const motsCles = mots => el("span", "mots-cles", ...(mots ?? []).map(([mot, ton, sens]) => Object.assign(el("span", ton, mot), {title: sens})));
 const phrase = l => { const s = l.join(", "); return s && s[0].toUpperCase() + s.slice(1) + "."; };
 function rangee(p) {
   const b = bouton("rangee", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, portrait(p.heros, 44), el("span", "", el("b", "", p.heros), el("small", "", jour(p))),
     el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", phrase(p.pertinence?.raisons.slice(0, 2) ?? []) || p.mot || "Voir les explications"));
-  if (p.pertinence && p.comptee) b.append(oeil(p.pertinence));
+  if (p.mots_cles?.length) b.append(motsCles(p.mots_cles));
+  if (p.pertinence && p.comptee) b.append(jauge(p.pertinence));
   b.dataset.partie = p.id;
   return b;
 }
@@ -438,8 +439,9 @@ function pageDePartie(p) {
   const avant = i > 0 ? l[i - 1] : null, q = l[i]?.comptee && l[i].pertinence;
   const pas = () => el("nav", "pas-a-pas", ...(parUtilite() ? [vers(avant, "← Précédente"), bouton("second", versListe, "Toutes"), vers(l[i + 1], "Suivante →")]
     : [vers(l[i + 1], "← Avant"), bouton("second", versListe, "Toutes"), vers(avant, "Après →")]));
-  const pourquoi = q ? el("div", "pourquoi", oeil(q), el("p", "", q.raisons.length ? phrase(q.raisons) : "Partie sans suspense ni erreur marquante.")) : "";
-  return [pas(), el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", p.heros), el("p", "note", jour(p))), bilan(p)), pourquoi, ...partie(p), pas()].filter(Boolean);
+  const pourquoi = q ? el("section", "pourquoi", el("h3", "", "À revoir ?"), jauge(q), el("p", "", q.raisons.length ? phrase(q.raisons) : "Partie sans suspense ni erreur marquante."),
+    ...(l[i].mots_cles ?? []).map(([mot, ton, sens]) => el("p", "mots-cles", el("span", ton, mot), ` ${sens}`))) : "";
+  return [pas(), el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", p.heros), el("p", "note", jour(p))), bilan(p)), ...partie(p), pourquoi, pas()].filter(Boolean);
 }
 function versListe() {
   const id = idPartie(ouvert);
@@ -622,6 +624,7 @@ function recherche() {
 
 // Toutes les notes prises dans les vidéos, telles quelles. Elles pèsent lourd : on ne les lit que si on les ouvre.
 const CARNET = {liste: null, quand: 0, videos: {}, encours: null};
+const QUAND = {lane: "avant 9 min", milieu: "de 9 à 25 min", fin: "après 25 min", devant: "quand vous êtes devant", a_egalite: "à égalité", derriere: "quand vous êtes derrière"};
 const NOMS_DES_THEMES = {lane: "Lane", macro: "Macro", matchup: "Matchups", objectifs: "Objectifs", economie: "Souls et farm", positionnement: "Placement",
   combat: "Combats", mouvement: "Déplacements", mecanique: "Mécaniques", build: "Objets", etat_d_esprit: "État d'esprit", reglages: "Réglages", "": "Autres notes"};
 const theme = f => f.theme in NOMS_DES_THEMES ? f.theme : "";
@@ -697,7 +700,7 @@ function pliPlein(id, titre, contenu) {
 const instant = (video, seconde, quoi) => { const a = lien({video, seconde}, "instant", `▶ ${horloge(seconde)}`); a.setAttribute("aria-label", `Voir la vidéo à ${horloge(seconde)}${quoi ? ` : ${quoi}` : ""}`); return a; };
 function fiche(video, f, rang) {
   const plus = [["Comment faire", f.details], ["Pourquoi", f.pourquoi], ["Erreur fréquente", f.erreur], ["Dans la vidéo", f.passage], ["Vérifié à l'image", f.vu]].filter(([, t]) => t);
-  const mots = [rangement === "ordre" ? NOMS_DES_THEMES[theme(f)] : null, f.heros && f.heros !== "general" ? f.heros : null].filter(Boolean).join(", ");
+  const mots = [rangement === "ordre" ? NOMS_DES_THEMES[theme(f)] : null, f.heros && f.heros !== "general" ? f.heros : null, QUAND[f.phase], QUAND[f.etat]].filter(Boolean).join(", ");
   return el("article", "fiche", instant(video, f.seconde, f.conseil), el("div", "", el("p", "sur", f.importance === 3 ? el("b", "", mots ? "Important. " : "Important") : null, mots), el("p", "faire", ...riche(f.conseil)),
     f.situation ? el("p", "note", f.situation) : null, plus.length ? pliPlein(`note-${video}-${rang}`, "Détails", () => plus.map(([nom, t]) => el("p", "", el("b", "", `${nom} : `), ...riche(t)))) : null));
 }
