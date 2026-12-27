@@ -1,0 +1,87 @@
+# Réglages du coach. Modifiable avec le Bloc-notes.
+
+heros = ["Paradox", "Violet"]
+
+# Recherches YouTube lancées à chaque passage (il faut la clé YouTube).
+# {heros} est remplacé par chacun de tes héros.
+recherches = [
+  "Deadlock {heros} guide",
+  "Deadlock {heros} coaching",
+  "Deadlock {heros} gameplay commentary",
+  "Deadlock tips common mistakes",
+]
+
+# Chaînes à suivre (sans clé). Sur YouTube : page de la chaîne > « ...plus » >
+# Partager la chaîne > Copier l'ID de la chaîne. L'ID commence par UC.
+chaines = [
+  "UCPAdg0t1CEuMRTzbzRHMCXw",  # Midknight : coachings
+  "UC4qvHOve6iZSMqPzo77au4A",  # Tangerine : parties commentées
+  "UCPYJLrKiUU8u4JeZ-QmETNg",  # Paz : guides et macro
+  "UCtHJA3hcQiBEi2DcXhsX0Tw",  # DuckFilms : macro
+  "UCHp2wNAk3cOzgtksJPG2sQQ",  # Shotty : fondamentaux
+  "UCxJ9JO1hiP3ZPXbUejGXqIg",  # Ando : Paradox
+  "UCutVx4q1bJhFjz89gILD_Pw",  # AVG : average, joueur de Cloud9 (extraits commentés de ses streams Twitch)
+]
+
+# Vidéos choisies : elles passent en premier, dans cet ordre. Colle simplement les liens.
+videos = [
+  "https://www.youtube.com/watch?v=c32x_V3a6qk",  # Paradox : How to Position, coaching (Midknight)
+  "https://www.youtube.com/watch?v=19gKDmxn0Gc",  # Paradox : You Can't Just Farm, coaching (Midknight)
+  "https://www.youtube.com/watch?v=SNmByf4pHHs",  # Lane : The Only Lane Guide (Shotty)
+  "https://www.youtube.com/watch?v=-lL1fJ9zhVw",  # Macro : bien assiéger les Walkers (average)
+  "https://www.youtube.com/watch?v=kW6zL2_22X4",  # Violet : guide complet (Paz)
+  "https://www.youtube.com/watch?v=lz40rN-cGrY",  # Violet : guide en 3 minutes (3 Minute Deadlock)
+  "https://www.youtube.com/watch?v=gqufCrjMaOY",  # Lane : comment gagner sa lane (average)
+  "https://www.youtube.com/watch?v=2nnVJR_gCqM",  # Macro : guide complet (Paz)
+  "https://www.youtube.com/watch?v=mOyPbucB8NI",  # Violet : guide (Eskay)
+  "https://www.youtube.com/watch?v=aH9CZWtbsQ4",  # Macro : contrer une équipe qui se bat sans arrêt (average)
+  "https://www.youtube.com/watch?v=wQCYfKbIkW4",  # Macro : monter en classé (average)
+  "https://www.youtube.com/watch?v=OBudvZQlCpc",  # Paradox : 10 Tips (Ando)
+  "https://www.youtube.com/watch?v=FLzp9VJbCdM",  # Lane : le guide ultime, en français
+  "https://www.youtube.com/watch?v=YUPVyxAro2Q",  # Macro : perdre des parties gagnées (DuckFilms)
+  "https://www.youtube.com/watch?v=64gI8rQOyKc",  # Violet : partie commentée (Paz)
+  "https://www.youtube.com/watch?v=cz3vBILDWMI",  # Lane : tout savoir (Midknight)
+  "https://www.youtube.com/watch?v=gwEul-FAWUk",  # Macro : en 30 minutes, patch de décembre (DuckFilms)
+  "https://www.youtube.com/watch?v=8NgjimzR8HY",  # Paradox : partie commentée (Tangerine)
+  "https://www.youtube.com/watch?v=sVy6xb9e16c",  # Lane : gestion des vagues (TheRealRaven)
+  "https://www.youtube.com/watch?v=mcJWvKxgTy0",  # Macro : convertir une avance (Midknight)
+  "https://www.youtube.com/watch?v=jKqXJfRawzc",  # Violet : 20 tips (AndrewChicken)
+  "https://www.youtube.com/watch?v=dvs92LW8T_I",  # Lane : guide 2026
+  "https://www.youtube.com/watch?v=cf85nPXOSSQ",  # Macro : quand tourner (Ghoul)
+  "https://www.youtube.com/watch?v=qi8css3PxxQ",  # Combats : bouger comme un pro (average)
+  "https://www.youtube.com/watch?v=TD8fyjmrcDw",  # Lane : les 10 premières minutes (Shotty)
+  "https://www.youtube.com/watch?v=AOprsvGL9Ag",  # Macro : fin de partie (DuckFilms)
+  "https://www.youtube.com/watch?v=NNbrCxDiS4o",  # Macro : farmer mieux (Shotty)
+  "https://www.youtube.com/watch?v=WXtUARTbHW8",  # Violet : déplacements (pinnkpawz)
+  "https://www.youtube.com/watch?v=DEAb-LfSXq0",  # Macro : milieu de partie (Sensu)
+  "https://www.youtube.com/watch?v=mxn9MlOiYBg",  # Macro : Walkers ou Rifts, coaching (Midknight)
+]
+
+[limites]
+minutes_par_jour = 340      # Gemini gratuit : 8 h de YouTube par jour au maximum
+duree_min = 4               # en minutes : écarte les Shorts
+duree_max = 60              # en minutes : les vidéos plus longues sont ignorées
+vues_min = 300              # écarte les vidéos quasi inconnues
+age_max_jours = 365         # une vidéo plus vieille est ignorée
+age_max_build_jours = 60    # un conseil de build expire vite, un principe non
+minutes_par_morceau = 5     # une vidéo est regardée par morceaux : plus c'est court, plus c'est détaillé
+zooms_par_morceau = 1       # passages revus image par image
+
+[ia]
+# Essayés dans l'ordre : si l'un est indisponible ou épuisé, on passe au suivant.
+# Quota gratuit : environ 20 demandes par jour pour chaque modèle, bien plus pour le « lite ».
+# Pas de « lite » ici : il entend mal et ses notes sont fausses trop souvent. Mieux vaut attendre demain.
+modeles = ["gemini-flash-latest", "gemini-3.6-flash", "gemini-3-flash-preview"]
+# Pour commenter tes parties : le modèle léger, dont le quota gratuit est plus large.
+modeles_commentaire = ["gemini-flash-lite-latest", "gemini-flash-latest"]
+
+[compagnon]
+# 0 = le compte connecté dans Steam sur ce PC. Sinon, ton SteamID64 (7656119...).
+compte = 0
+
+# Explications en pleine partie. Il faut l'option de lancement -condebug dans Steam et jouer en
+# « fenêtré sans bordure ».
+[direct]
+popup = true
+duree = 14          # secondes à l'écran
+cote = "droite"     # ou "gauche"
