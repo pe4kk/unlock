@@ -156,3 +156,4 @@ span.case{display:inline-grid;place-items:center;overflow:hidden;flex:none;width
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 .derniere-mort .presents{flex-wrap:wrap}
+@media(max-width:600px){.derniere-mort .presents .portrait{width:50px;height:50px}.derniere-mort .presents,.derniere-mort .presents>span{gap:8px}}
