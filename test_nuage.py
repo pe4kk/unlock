@@ -31,7 +31,7 @@ class Nuage(unittest.TestCase):
         self.notes = Path(tmp.name) / "notes"
         self.config = tomllib.loads((coach.ICI / "config.toml").read_text(encoding="utf-8"))
         self.config.update(videos=["aaaaaaaaaaa"], chaines=[])
-        self.config["limites"].update(minutes_par_morceau=10, duree_max=20, minutes_par_jour=340)
+        self.config["limites"].update(minutes_par_morceau=10, minutes_par_morceau_partie=10, duree_max=20, minutes_par_jour=340)
         pause = mock.patch.object(coach.time, "sleep")
         pause.start()
         self.addCleanup(pause.stop)

@@ -50,7 +50,7 @@ videos = [
   "https://www.youtube.com/watch?v=jKqXJfRawzc",  # Violet : 20 tips (AndrewChicken)
   "https://www.youtube.com/watch?v=dvs92LW8T_I",  # Lane : guide 2026
   "https://www.youtube.com/watch?v=cf85nPXOSSQ",  # Macro : quand tourner (Ghoul)
-  "https://www.youtube.com/watch?v=C6NU5dv6wrM",  # Macro : la victoire la plus rapide de Cloud9 en tournoi, commentée (Night Shift)
+  "https://www.youtube.com/watch?v=C6NU5dv6wrM",  # Macro : la victoire la plus rapide de Cloud9 en tournoi (Night Shift)
   "https://www.youtube.com/watch?v=qi8css3PxxQ",  # Combats : bouger comme un pro (average)
   "https://www.youtube.com/watch?v=TD8fyjmrcDw",  # Lane : les 10 premières minutes (Shotty)
   "https://www.youtube.com/watch?v=AOprsvGL9Ag",  # Macro : fin de partie (DuckFilms)
@@ -61,13 +61,14 @@ videos = [
 ]
 
 [limites]
-minutes_par_jour = 340      # Gemini gratuit : 8 h de YouTube par jour au maximum
+minutes_par_jour = 450      # Gemini gratuit : 8 h de YouTube par jour au maximum
 duree_min = 4               # en minutes : écarte les Shorts
 duree_max = 100             # en minutes : au-delà, une vidéo choisie est coupée, les autres sont ignorées
 vues_min = 300              # écarte les vidéos quasi inconnues
 age_max_jours = 365         # une vidéo plus vieille est ignorée
 age_max_build_jours = 60    # un conseil de build expire vite, un principe non
 minutes_par_morceau = 5     # une vidéo est regardée par morceaux : plus c'est court, plus c'est détaillé
+minutes_par_morceau_partie = 10  # parties entières et streams, pleins de temps morts : deux fois plus de vidéo par jour
 zooms_par_morceau = 1       # passages revus image par image
 
 [ia]

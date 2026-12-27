@@ -131,6 +131,37 @@ class Tests(unittest.TestCase):
         r = {"est_deadlock": True, "fiches": [fiche(minute="2:05"), fiche(minute="12:05"), fiche(minute="25:00")]}
         self.assertEqual([f["seconde"] for f in coach.fiches_valides(r, ["Paradox"], 600, 1200)], [725, 725])
 
+    def test_parties_et_guides(self):
+        def partie(titre, chaine=""):
+            return coach.est_partie({"titre": titre, "chaine": chaine})
+        self.assertTrue(partie("Why Lomein's Paradox is FEARED", "Cursed Apple POVs"))
+        self.assertTrue(partie("Cloud9 vs YFP (Finals Match)", "Deadlock Night Shift"))
+        self.assertTrue(partie("Average Mirage | DEADLOCK ETERNUS POV"))
+        self.assertFalse(partie("How A Rank #1 Pro Theory Crafts Violet", "AVG"))
+        self.assertFalse(partie("Pro Deadlock Vod Review", "Paz"))
+        self.assertFalse(partie("VOD Reviewing my Viewers Episode 1 ! Beginner Macro Guide", "Tangerine"))
+        self.assertFalse(partie(None, None))
+
+    def test_partie_en_grands_morceaux(self):
+        """Une partie est vue par morceaux deux fois plus longs, avec sa consigne."""
+        self.config["limites"].update(minutes_par_jour=60, duree_max=20)
+        for chaine, attendu in (("Paz", 4), ("Cursed Apple POVs", 2)):
+            demandes = []
+
+            class Faux:
+                utilise, modeles, modeles_legers = "m", ["m"], []
+
+                def json(self, parties, schema):
+                    demandes.append(parties[1]["text"])
+                    return {"est_deadlock": True, "resume": "", "fiches": []}
+            base = coach.ouvrir_base(":memory:")
+            base.execute("INSERT INTO videos(id,titre,chaine,duree) VALUES('x','Paradox',?,1200)", (chaine,))
+            with mock.patch("builtins.print"):
+                coach.regarder(base, Faux(), base.execute("SELECT * FROM videos").fetchone(), self.config)
+            base.close()
+            self.assertEqual(len(demandes), attendu)
+            self.assertEqual(all("temps morts" in t for t in demandes), attendu == 2)
+
     def test_longue_video_par_morceaux_et_reprise(self):
         self.config["limites"].update(minutes_par_jour=21, minutes_par_morceau=10)
         g = Google([details("aaaaaaaaaaa", duree="PT31M")], [fiche(minute="1:00")])

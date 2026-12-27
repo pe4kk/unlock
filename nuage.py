@@ -119,7 +119,7 @@ def raison_de_l_arret(base, gemini, config, jusqua):
     if time.time() > jusqua:
         return "durée maximale atteinte, relance la commande pour continuer"
     limites = config["limites"]
-    if coach.consomme(base) + (limites["minutes_par_morceau"] + 2) * 60 > limites["minutes_par_jour"] * 60:
+    if coach.consomme(base) + (limites["minutes_par_morceau_partie"] + 2) * 60 > limites["minutes_par_jour"] * 60:
         return "minutes du jour utilisées"
     return "vidéos restantes en échec, à réessayer au prochain passage"
 
