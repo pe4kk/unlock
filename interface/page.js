@@ -422,7 +422,7 @@ function pros() {
   table.style.setProperty("--colonnes", PROS.noms.length + toi);
   return el("section", "tuile large", el("p", "", "Ils ne tuent pas plus de sbires que leurs adversaires. Ils tapent le Guardian deux fois plus, et remplissent leurs temps morts avec la jungle et les caisses."),
     el("div", "table", table), el("p", "faire", "Ta wave est poussée ? Tire sur le Guardian, puis pars aux caisses. Reviens pour la wave suivante."),
-    el("p", "note", "Moyennes à 9 min sur 491 parties classées ou normales : 167 d'average, 154 de Lomein, 170 de MikaelS sur Paradox. « En face » : leurs adversaires de lane. Ce que font les meilleurs n'explique pas tout, mais ce sont surtout des choix, pas de la visée."));
+    el("p", "note", "Moyennes à 9 min sur 491 parties classées ou normales : 167 d'average, 154 de Lomein, 170 de MikaelS sur Paradox. « En face » : leurs adversaires de lane. Ce que font les meilleurs n'explique pas tout, mais ce sont surtout des choix, pas de la visée. Ça dépend aussi du héros : à 9 min, les meilleures Violet font environ 900 dégâts aux structures, 440 souls de jungle et 500 de caisses."));
 }
 // Les trois lanes de la carte actuelle, filmées en caméra libre. Seule l'image de York existe : les autres montrent leur plan.
 const SURVOLS = [["Broadway, la mid lane", "bleue", 167], ["Greenwich, la verte", "verte", 215], ["York, la jaune", "jaune", 294]];

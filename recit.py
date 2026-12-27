@@ -19,7 +19,11 @@ SUITE = 90           # secondes : ce qui tombe juste après un combat
 APRES_LANE = 12 * 60
 LANE = {1: "jaune", 5: "jaune", 3: "bleue", 7: "bleue", 4: "verte", 8: "verte"}  # numéros de Valve, vérifiés sur dix parties
 POIDS = {"Guardian": 1, "Base Guardian": 1, "Walker": 2, "Shrine": 3, "Patron": 4, "Mid Boss": 3}
-MEILLEURS = {"caisses9": 780, "jungle9": 1000, "structures9": 2000}  # average, Lomein et MikaelS : voir PROS dans page.js
+# À 9 min. Violet et Paradox : 23 et 55 joueurs du haut des classements du héros, 229 et 546 parties d'après City Never Sleeps (moyenne de chacun, puis médiane).
+# Les autres héros : average, Lomein et MikaelS, voir PROS dans page.js.
+MEILLEURS = {"Violet": ("Les meilleures Violet", {"caisses9": 500, "jungle9": 440, "structures9": 900}),
+             "Paradox": ("Les meilleurs Paradox", {"caisses9": 510, "jungle9": 500, "structures9": 1500}),
+             None: ("Les meilleurs du monde", {"caisses9": 780, "jungle9": 1000, "structures9": 2000})}
 
 
 # ---------------------------------------------------------------- les faits
@@ -264,7 +268,8 @@ def a_travailler(b, c, dits, loin, ou, dans):
         pistes.append((4 + 5 * (1 - mes["structures"][0] / mes["structures"][1]), "structures", f"{rond(mes['structures'][0])} dégâts aux structures, contre {rond(mes['structures'][1])} en moyenne dans l'équipe.", None))
     if "participation" in mes and mes["participation"][0] < .7 * mes["participation"][1]:
         pistes.append((4 + 5 * (1 - mes["participation"][0] / mes["participation"][1]), "participation", f"tu participes à {round(mes['participation'][0])} % des kills, contre {round(mes['participation'][1])} % pour tes coéquipiers.", None))
+    qui, repere = MEILLEURS.get(b["heros"], MEILLEURS[None])
     for k, quoi in (("jungle9", "souls de jungle"), ("caisses9", "souls de caisses"), ("structures9", "dégâts aux structures")):
-        if k in mes and mes[k][0] < .8 * MEILLEURS[k]:
-            pistes.append((3 * (1 - mes[k][0] / MEILLEURS[k]), k, f"à 9 min, {moteur.milliers(mes[k][0])} {quoi}. Les meilleurs du monde : {moteur.milliers(MEILLEURS[k])}.", None))
+        if k in mes and mes[k][0] < .8 * repere[k]:
+            pistes.append((3 * (1 - mes[k][0] / repere[k]), k, f"à 9 min, {moteur.milliers(mes[k][0])} {quoi}. {qui} : {moteur.milliers(repere[k])}.", None))
     return pistes

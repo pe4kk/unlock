@@ -19,5 +19,16 @@
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "Sur les sbires : ton arme suffit.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 70], ["sbires_e", 55, 47], ["ennemi", 65, 32, "Haze"]], "fleches": [["tir toi", 51.5, 63, 54, 53]]}, {"ton": "bien", "legende": "Sur le héros : tes tirs renforcés.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 70], ["sbires_e", 52, 45], ["ennemi", 65, 32, "Haze"]], "fleches": [["tir toi", 53, 64, 63.5, 38]], "textes": [[74, 54, "Empower", "violet"]]}]},
   "details": "Empower, c'est ta touche 1 (Living Ink) : tes 3 prochaines balles se guident et font plus mal. Chaque balle qui touche un héros recharge un peu toutes tes compétences."
+ },
+ {
+  "titre": "Cherche les combats, surtout lane gagnée",
+  "quoi_faire": "Pousse ta wave, puis va te battre avec ton équipe. Combat gagné ? Prenez tout de suite une structure.",
+  "erreur": "Rester seul à farmer la jungle quand tu es en avance.",
+  "pour": ["participation", "structures"],
+  "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 951, "quoi": "lane gagnée : aller jouer ailleurs"}],
+  "groupe": "Après la lane",
+  "niveau": "intermediaire",
+  "details": "Vérifié sur 164 parties de 23 des meilleures Violet, toutes avec une lane gagnée. De 9 à 20 min, elles sont dans 53 % des kills de leur équipe, contre 48 % pour les autres héros dans le même cas, et prennent moins de jungle que leurs coéquipiers. Celles qui restent le plus souvent seules gagnent 50 % de leurs parties, les autres 69 %.",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu farmes seul dans la jungle, ton équipe se bat sans toi.", "vue": [0.68, 0.45, 0.6], "calques": ["lanes", "structures", "camps"], "tombees": [[0.88, 0.41]], "pions": [["toi", 0.78, 0.36], ["allie", 0.5, 0.55, "Dynamo"], ["allie", 0.56, 0.58, "Paradox"], ["ennemi", 0.5, 0.43, "Haze"], ["ennemi", 0.56, 0.41, "Seven"]]}, {"ton": "bien", "legende": "Ta wave est poussée : tu arrives sur le combat par le côté.", "vue": [0.68, 0.45, 0.6], "calques": ["lanes", "structures", "camps"], "tombees": [[0.88, 0.41]], "pions": [["sbires", 0.865, 0.4], ["toi", 0.82, 0.48], ["allie", 0.5, 0.55, "Dynamo"], ["allie", 0.56, 0.58, "Paradox"], ["ennemi", 0.5, 0.43, "Haze"], ["ennemi", 0.56, 0.41, "Seven"]], "fleches": [["toi", 0.79, 0.48, 0.61, 0.45]]}]}
  }
 ]
