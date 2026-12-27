@@ -1,0 +1,225 @@
+{
+ "quoi": "Déplacements à pied, hors combat, de 7 à 45 min. Moyennes de tous les joueurs des parties classées ou normales où jouent les meilleurs mondiaux, depuis City Never Sleeps (deadlock-api.com, 27 décembre 2026). vitesse en m/s, slide et air en % du temps.",
+ "heros": {
+  "Abrams": {
+   "vitesse": 8.74,
+   "slide": 10.4,
+   "air": 28.5
+  },
+  "Apollo": {
+   "vitesse": 8.94,
+   "slide": 8.7,
+   "air": 35.4
+  },
+  "Baba": {
+   "vitesse": 8.93,
+   "slide": 6.4,
+   "air": 25.8
+  },
+  "Bebop": {
+   "vitesse": 8.88,
+   "slide": 9.0,
+   "air": 23.9
+  },
+  "Billy": {
+   "vitesse": 8.94,
+   "slide": 10.3,
+   "air": 28.4
+  },
+  "Calico": {
+   "vitesse": 10.78,
+   "slide": 5.3,
+   "air": 17.1
+  },
+  "Celeste": {
+   "vitesse": 9.27,
+   "slide": 9.1,
+   "air": 46.4
+  },
+  "Deadman Danny": {
+   "vitesse": 9.41,
+   "slide": 6.8,
+   "air": 52.0
+  },
+  "Drifter": {
+   "vitesse": 9.54,
+   "slide": 8.0,
+   "air": 23.0
+  },
+  "Dynamo": {
+   "vitesse": 8.53,
+   "slide": 7.5,
+   "air": 22.4
+  },
+  "Graves": {
+   "vitesse": 8.66,
+   "slide": 10.0,
+   "air": 26.3
+  },
+  "Grey Talon": {
+   "vitesse": 8.29,
+   "slide": 8.1,
+   "air": 29.5
+  },
+  "Haze": {
+   "vitesse": 9.79,
+   "slide": 10.8,
+   "air": 20.6
+  },
+  "Holliday": {
+   "vitesse": 9.53,
+   "slide": 8.4,
+   "air": 35.9
+  },
+  "Infernus": {
+   "vitesse": 8.84,
+   "slide": 11.0,
+   "air": 24.3
+  },
+  "Ivy": {
+   "vitesse": 10.17,
+   "slide": 10.2,
+   "air": 25.0
+  },
+  "Kelvin": {
+   "vitesse": 9.36,
+   "slide": 7.6,
+   "air": 21.3
+  },
+  "Lady Geist": {
+   "vitesse": 8.56,
+   "slide": 10.3,
+   "air": 28.5
+  },
+  "Lash": {
+   "vitesse": 9.26,
+   "slide": 8.2,
+   "air": 41.1
+  },
+  "McGinnis": {
+   "vitesse": 8.33,
+   "slide": 9.5,
+   "air": 23.9
+  },
+  "Mina": {
+   "vitesse": 9.18,
+   "slide": 10.9,
+   "air": 40.1
+  },
+  "Mirage": {
+   "vitesse": 8.36,
+   "slide": 9.3,
+   "air": 27.5
+  },
+  "Mo & Krill": {
+   "vitesse": 10.04,
+   "slide": 6.7,
+   "air": 19.8
+  },
+  "Nurse Harrow": {
+   "vitesse": 8.53,
+   "slide": 8.5,
+   "air": 27.5
+  },
+  "Paige": {
+   "vitesse": 8.52,
+   "slide": 7.6,
+   "air": 25.0
+  },
+  "Paradox": {
+   "vitesse": 8.98,
+   "slide": 9.5,
+   "air": 29.0
+  },
+  "Pocket": {
+   "vitesse": 9.07,
+   "slide": 9.2,
+   "air": 31.7
+  },
+  "Rat King": {
+   "vitesse": 8.74,
+   "slide": 8.5,
+   "air": 21.2
+  },
+  "Rem": {
+   "vitesse": 8.99,
+   "slide": 6.2,
+   "air": 26.0
+  },
+  "Seven": {
+   "vitesse": 8.92,
+   "slide": 10.8,
+   "air": 27.4
+  },
+  "Shiv": {
+   "vitesse": 9.09,
+   "slide": 14.5,
+   "air": 30.1
+  },
+  "Silver": {
+   "vitesse": 8.89,
+   "slide": 9.8,
+   "air": 28.5
+  },
+  "Sinclair": {
+   "vitesse": 8.72,
+   "slide": 7.3,
+   "air": 24.1
+  },
+  "Solomon": {
+   "vitesse": 7.85,
+   "slide": 6.9,
+   "air": 29.3
+  },
+  "The Doorman": {
+   "vitesse": 8.58,
+   "slide": 7.9,
+   "air": 22.8
+  },
+  "Venator": {
+   "vitesse": 8.73,
+   "slide": 11.6,
+   "air": 26.9
+  },
+  "Victor": {
+   "vitesse": 8.85,
+   "slide": 10.9,
+   "air": 25.3
+  },
+  "Vindicta": {
+   "vitesse": 8.53,
+   "slide": 8.3,
+   "air": 21.5
+  },
+  "Violet": {
+   "vitesse": 9.15,
+   "slide": 16.7,
+   "air": 24.3
+  },
+  "Viscous": {
+   "vitesse": 8.85,
+   "slide": 9.0,
+   "air": 29.0
+  },
+  "Vyper": {
+   "vitesse": 10.21,
+   "slide": 37.6,
+   "air": 21.2
+  },
+  "Warden": {
+   "vitesse": 9.11,
+   "slide": 11.0,
+   "air": 23.1
+  },
+  "Wraith": {
+   "vitesse": 9.18,
+   "slide": 10.9,
+   "air": 24.1
+  },
+  "Yamato": {
+   "vitesse": 9.05,
+   "slide": 9.2,
+   "air": 28.0
+  }
+ }
+}

@@ -127,6 +127,25 @@ class Analyse(unittest.TestCase):
         self.assertEqual(self.erreurs([mort(900)], allie, joueur(7, 1, 310)), [[]])
         self.assertEqual(self.erreurs([mort(900)], allie, joueur(7, 1, 310), retards={2: 40}), [[]])
 
+    def test_deplacements(self):
+        """5 m par seconde, un slide sur quatre ; ni la zipline, ni les combats, ni la mort ne comptent."""
+        info = partie([joueur(1, 0, lambda t: 5 * (t % 40), [mort(900)])])
+        t = info["match_info"]["match_paths"]["paths"][0]
+        n = len(t["x_pos"])
+        self.assertIsNone(analyser(info)["deplacements"])  # relevé sans les gestes
+        t["move_type"] = [4 if i % 4 == 0 else 0 for i in range(n)]
+        t["combat_type"] = [0] * n
+        d = analyser(info)["deplacements"]
+        self.assertAlmostEqual(d["vitesse"], 5, delta=.3)
+        self.assertAlmostEqual(d["slide"], 25, delta=2)
+        self.assertEqual(d["air"], 0)
+        t["combat_type"] = [1] * n
+        self.assertIsNone(analyser(info)["deplacements"])
+        t["combat_type"], t["move_type"] = [0] * n, [6] * n
+        self.assertIsNone(analyser(info)["deplacements"])
+        b = lambda h, v: {"heros": h, "deplacements": {"vitesse": v}}
+        self.assertEqual(a.moyennes_des_pas([b("Violet", 7), b("Violet", 8), b("Violet", 9), b("Haze", 7), {"heros": "Haze"}]), {"Violet": {"parties": 3, "vitesse": 8}})
+
     def test_modes_speciaux_non_comptes(self):
         moi = joueur(1, 0, 300)
         self.assertTrue(analyser(partie([moi]))["comptee"])

@@ -33,6 +33,10 @@
   de peu sur 297 parties neuves (+10 % de morts évitables chez les moins bien classés). Reste à faire : l'améliorer.
   Examen passé aussi pour le reste, sur 363 parties. Caisses et jungle : les meilleurs en prennent presque deux fois plus à 9 min, mais à souls
   égales, cela n'explique pas une victoire. Combats manqués : même les meilleurs en manquent près d'un sur trois, donc un seul n'est plus reproché.
+  Examen des déplacements et du rythme, sur 680 parties à douze joueurs. La vitesse et les slides séparent nettement les niveaux, mais entre
+  deux équipes de même niveau ils ne disent pas qui gagne : ils sont montrés, pas reprochés. À avance égale, deux choses comptent :
+  prendre une structure dans les 90 s après un combat gagné (cote x1,5 [1,2-2,0]) et jouer dans la moitié ennemie de 7 à 15 min (x1,26 [1,02-1,57]).
+  Reste à faire : mesurer cette conversion partie par partie, et ce que font les meilleurs quand ils sont derrière.
   Puis comparer ses verdicts à l'avis du joueur sur ses propres morts, et à celui des coachs dans les vidéos d'analyse.
   Enfin, apprendre des meilleurs ce qu'ils font dans la même situation, au lieu d'écrire les règles à la main.
 - **Une seule consigne en direct** : la page de la partie en cours donne jusqu'à trois ordres à la fois (reculer, acheter,

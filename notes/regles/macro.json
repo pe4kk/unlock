@@ -9,7 +9,7 @@
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu cours après le dernier ennemi.", "vue": [0.72, 0.33, 0.4], "pions": [["toi", 0.72, 0.345], ["ennemi", 0.62, 0.3, "Haze"]], "fleches": [["toi", 0.695, 0.335, 0.645, 0.31], ["ennemi", 0.6, 0.29, 0.56, 0.265]]}, {"ton": "bien", "legende": "Il s’enfuit ? Prends le Walker à côté.", "vue": [0.72, 0.33, 0.4], "pions": [["toi", 0.77, 0.37], ["allie", 0.81, 0.39, "Dynamo"], ["ennemi", 0.62, 0.3, "Haze"]], "fleches": [["tir toi", 0.777, 0.345, 0.793, 0.3], ["ennemi", 0.6, 0.29, 0.56, 0.265]]}]},
   "quand": [{"structures": [0, 0], "minute": [12, null], "duree": [240, null]}],
-  "details": "Vers 10 minutes, garde surtout le Guardian du mid : il donne plus de contrôle sur la carte qu'un simple kill."
+  "details": "Vérifié sur 1 422 combats gagnés, dans 680 parties récentes. À avance égale, l'équipe qui prend une structure dans les 90 s gagne plus souvent la partie : 58 % contre 52 % quand c'est serré, 50 % contre 31 % quand elle était loin derrière. Vers 10 minutes, garde surtout le Guardian du mid : il donne plus de contrôle sur la carte qu'un simple kill."
  },
  {
   "titre": "Pas d'information, pas de push",
@@ -50,7 +50,7 @@
   "erreur": "Le commencer seul ou sans avantage.",
   "pour": [],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1003, "quoi": "quand le lancer"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1535, "quoi": "jamais seul"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1013, "quoi": "lâcher le boss s'ils arrivent"}],
-  "details": "Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple.",
+  "details": "Sur 1 422 combats gagnés, ceux suivis d'un Mid Boss mènent aussi plus souvent à la victoire, à avance égale. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple.",
   "groupe": "Objectifs",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["mort Haze", "Un ennemi mort", "Vous êtes plus nombreux"], [{"vue": [0.5, 0.38, 0.86], "calques": ["lanes", "structures"], "tombees": [[0.1726, 0.4077], [0.5, 0.4167], [0.878, 0.4137]], "pions": [["sbires", 0.17, 0.42], ["sbires", 0.5, 0.43], ["sbires", 0.88, 0.42]], "fleches": [["allie", 0.18, 0.375, 0.215, 0.335], ["allie", 0.515, 0.385, 0.54, 0.365], ["allie", 0.86, 0.38, 0.825, 0.335]]}, "Waves poussées", "Les lanes avancent seules"], ["rejuvenator", "Équipe réunie", "Lancez le Mid Boss ensemble"], ["signe sortie", "Ils arrivent ?", "Lâchez le boss, battez-vous"]]}
@@ -169,7 +169,7 @@
   "titre": "Tu es en avance ? Quitte tes camps du fond",
   "quoi_faire": "Sers-toi de ton avance pendant que tu l'as : va chercher un Walker, un duel ou le Rift.",
   "erreur": "Farmer tranquillement derrière : l'ennemi rattrape son retard.",
-  "details": "Le Walker est souvent le plus simple : moins disputé que le reste, il oblige l'ennemi à venir à toi. AVG assiège quand son équipe a environ 8 000 souls d'avance. À égalité, c'est celui qui défend qui a l'avantage.",
+  "details": "À avance égale à 15 min, l'équipe qui a passé le plus de temps dans la moitié ennemie de 7 à 15 min gagne plus souvent (680 parties). Le Walker est souvent le plus simple : moins disputé que le reste, il oblige l'ennemi à venir à toi. AVG assiège quand son équipe a environ 8 000 souls d'avance. À égalité, c'est celui qui défend qui a l'avantage.",
   "pour": ["structures"],
   "sources": [{"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 300, "quoi": "forcer au lieu de farmer"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 170, "quoi": "le Walker pour creuser l'écart"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 190, "quoi": "l'avance qu'il faut"}],
   "groupe": "Farmer et acheter",
@@ -219,5 +219,27 @@
   "groupe": "Aller aider",
   "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"legende": "Violet garde la side lane, Paradox reste près du centre.", "vue": [0.5, 0.5, 0.95], "pions": [["toi", 0.857, 0.49, "Violet"], ["allie", 0.57, 0.51, "Paradox"]], "zones": [["allie", 0.57, 0.51, 0.1]]}]}
+ },
+ {
+  "titre": "Traverse la carte en slide, pas en courant",
+  "groupe": "Te déplacer",
+  "niveau": "general",
+  "quoi_faire": "Fais un dash, saute pendant le dash, puis maintiens accroupi juste avant de toucher le sol. Refais-le dès que ta stamina revient.",
+  "erreur": "Faire un dash, puis finir le trajet en courant.",
+  "details": "Mesuré sur leurs parties : après 7 min, hors combat, les meilleures Violet passent 18 % de leur temps en slide, average 12 %. En slide, ils vont à 14 m/s, contre 7 m/s en courant. Les pentes et les escaliers font aussi glisser. Garde quand même un dash si un ennemi peut être tout près.",
+  "pour": [],
+  "sources": [{"titre": "How To Move Like A Pro In Deadlock! (average)", "video": "qi8css3PxxQ", "seconde": 0, "quoi": "la vidéo entière sur les déplacements"}],
+  "schema": {"type": "suite", "etapes": [["signe dash", "Dash", "Vers là où tu vas"], ["signe saut", "Saute pendant le dash", "Tu vas bien plus loin"], ["signe slide", "Accroupi avant le sol", "Tu glisses au lieu de freiner"], ["signe vitesse", "Saute à la fin du slide", "Tu gardes ta vitesse"]]}
+ },
+ {
+  "titre": "Après 7 minutes, sors de ta lane",
+  "groupe": "Te déplacer",
+  "niveau": "intermediaire",
+  "quoi_faire": "Pousse ta wave, puis pars : jungle, caisses ou une autre lane. Reviens pour la wave suivante.",
+  "erreur": "Rester dans ta lane quand il n'y a plus de sbires à tuer.",
+  "details": "Mesuré sur 545 parties des meilleurs joueurs de Violet et de Paradox, d'average, de Lomein et de MikaelS. De 7 à 15 min, ils passent environ 24 % de leur temps dans leur lane, 40 % dans la jungle et 23 % dans une autre lane. Quand il n'y a personne à aider, prends la jungle en chemin.",
+  "pour": ["souls20", "participation"],
+  "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 951, "quoi": "lane gagnée : aller jouer ailleurs"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ta wave est loin devant, et tu attends la suivante.", "vue": [0.72, 0.5, 0.6], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.88, 0.5], ["sbires", 0.865, 0.4]]}, {"ton": "bien", "legende": "Tu passes par les camps, vers la lane voisine.", "vue": [0.72, 0.5, 0.6], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.82, 0.52], ["sbires", 0.865, 0.4], ["allie", 0.52, 0.56, "Dynamo"]], "fleches": [["toi", 0.795, 0.525, 0.6, 0.55]]}]}
  }
 ]

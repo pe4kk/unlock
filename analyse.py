@@ -5,7 +5,7 @@ import statistics
 
 from coach import Erreur, horodatage
 
-VERSION = 9               # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 10              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -90,6 +90,36 @@ class Trajets:
         k = bisect.bisect([a for a, _ in r], instant)
         proche = min(r[max(0, k - 1):k + 1], key=lambda a: abs(a[0] - instant))
         return round(instant / self.pas + proche[1]) - 1
+
+
+GLISSE, EN_L_AIR, ZIPLINE = 4, (7, 8), 6  # numéros de Valve
+MESURE_DES_PAS = (7 * 60, 45 * 60)  # après la lane, quand on traverse la carte
+
+
+def deplacements(j, trajets, duree):
+    """Comment ce joueur se déplace après la lane, à pied et hors combat : mètres par seconde, part du temps en slide et en l'air."""
+    s, t = j["player_slot"], trajets.trajets.get(j["player_slot"]) or {}
+    genres, combats = t.get("move_type") or [], t.get("combat_type") or []
+    n = metres = glisse = air = 0
+    avant = None
+    for instant in range(MESURE_DES_PAS[0], min(int(duree) - 20, MESURE_DES_PAS[1])):
+        i = trajets._indice(s, instant) if genres and combats and en_vie(j, instant) else -1
+        lieu = trajets.position(s, instant) if 0 <= i < min(len(genres), len(combats)) else None
+        if lieu and avant and ZIPLINE not in (genres[i], avant[1]) and not combats[i]:
+            pas = math.dist(lieu, avant[0]) / UNITES_PAR_METRE
+            if pas < 40:  # au-delà : téléportation ou retour en jeu
+                n, metres, glisse, air = n + 1, metres + pas, glisse + (genres[i] == GLISSE), air + (genres[i] in EN_L_AIR)
+        avant = (lieu, genres[i]) if lieu else None
+    return {"vitesse": round(metres / n, 2), "slide": round(100 * glisse / n, 1), "air": round(100 * air / n, 1)} if n >= 120 else None
+
+
+def moyennes_des_pas(bilans):
+    """{héros: déplacements moyens et nombre de parties}, à partir de trois parties mesurées avec ce héros."""
+    par_heros = {}
+    for b in bilans:
+        if b.get("deplacements"):
+            par_heros.setdefault(b["heros"], []).append(b["deplacements"])
+    return {h: {"parties": len(l), **{k: round(statistics.mean(d[k] for d in l), 2) for k in l[0]}} for h, l in par_heros.items() if len(l) >= 3}
 
 
 def en_vie(joueur, instant):
@@ -327,6 +357,7 @@ def analyser(partie, compte, noms):
                     round(statistics.mean(releve(j, s["time_stamp_s"]) for j in equipe if j is not moi))]
                    for s in moi.get("stats") or []] if coequipiers else [],
         "avances": avances(info, moi),
+        "deplacements": deplacements(moi, trajets, duree),
         "chronique": raconter_faits(info, moi, trajets, noms),
         "degats_subis": degats_subis(info, moi["player_slot"], noms),
         "mesures": mesures,

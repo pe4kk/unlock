@@ -6,7 +6,7 @@
 
 Après un combat gagné, prends un objectif. Et ne lâche pas deux Walkers pour deux kills.
 
-**Détails :** Vers 10 minutes, garde surtout le Guardian du mid : il donne plus de contrôle sur la carte qu'un simple kill.
+**Détails :** Vérifié sur 1 422 combats gagnés, dans 680 parties récentes. À avance égale, l'équipe qui prend une structure dans les 90 s gagne plus souvent la partie : 58 % contre 52 % quand c'est serré, 50 % contre 31 % quand elle était loin derrière. Vers 10 minutes, garde surtout le Guardian du mid : il donne plus de contrôle sur la carte qu'un simple kill.
 
 **Erreur fréquente :** Courir après un dernier ennemi pendant que les structures tombent.
 
@@ -62,7 +62,7 @@ Pas besoin de soin ? Achète au Secret Shop le plus proche et reste dans l'actio
 
 Lance-le quand vous êtes plus nombreux et que les lanes avancent.
 
-**Détails :** Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple.
+**Détails :** Sur 1 422 combats gagnés, ceux suivis d'un Mid Boss mènent aussi plus souvent à la victoire, à avance égale. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple.
 
 **Erreur fréquente :** Le commencer seul ou sans avantage.
 
@@ -227,7 +227,7 @@ Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gag
 
 Sers-toi de ton avance pendant que tu l'as : va chercher un Walker, un duel ou le Rift.
 
-**Détails :** Le Walker est souvent le plus simple : moins disputé que le reste, il oblige l'ennemi à venir à toi. AVG assiège quand son équipe a environ 8 000 souls d'avance. À égalité, c'est celui qui défend qui a l'avantage.
+**Détails :** À avance égale à 15 min, l'équipe qui a passé le plus de temps dans la moitié ennemie de 7 à 15 min gagne plus souvent (680 parties). Le Walker est souvent le plus simple : moins disputé que le reste, il oblige l'ennemi à venir à toi. AVG assiège quand son équipe a environ 8 000 souls d'avance. À égalité, c'est celui qui défend qui a l'avantage.
 
 **Erreur fréquente :** Farmer tranquillement derrière : l'ennemi rattrape son retard.
 
@@ -293,3 +293,29 @@ Envoie sur les côtés ceux qui nettoient vite et survivent seuls. Violet, Seven
 ▶ [You Can't Just Farm (Midknight), 12:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=735s)  
 ▶ [How to Position (Midknight), 17:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1030s)  
 ▶ [You Can't Just Farm (Midknight), 11:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=715s)  
+
+## 21. Traverse la carte en slide, pas en courant
+
+*Général*
+
+Fais un dash, saute pendant le dash, puis maintiens accroupi juste avant de toucher le sol. Refais-le dès que ta stamina revient.
+
+**Détails :** Mesuré sur leurs parties : après 7 min, hors combat, les meilleures Violet passent 18 % de leur temps en slide, average 12 %. En slide, ils vont à 14 m/s, contre 7 m/s en courant. Les pentes et les escaliers font aussi glisser. Garde quand même un dash si un ennemi peut être tout près.
+
+**Erreur fréquente :** Faire un dash, puis finir le trajet en courant.
+
+▶ [How To Move Like A Pro In Deadlock! (average), 0:00](https://www.youtube.com/watch?v=qi8css3PxxQ&t=0s)  
+
+## 22. Après 7 minutes, sors de ta lane
+
+*Intermédiaire*
+
+Pousse ta wave, puis pars : jungle, caisses ou une autre lane. Reviens pour la wave suivante.
+
+**Détails :** Mesuré sur 545 parties des meilleurs joueurs de Violet et de Paradox, d'average, de Lomein et de MikaelS. De 7 à 15 min, ils passent environ 24 % de leur temps dans leur lane, 40 % dans la jungle et 23 % dans une autre lane. Quand il n'y a personne à aider, prends la jungle en chemin.
+
+**Erreur fréquente :** Rester dans ta lane quand il n'y a plus de sbires à tuer.
+
+**Corrige :** souls à 20 min, participation aux kills
+
+▶ [The Only Lane Guide (Shotty), 15:51](https://www.youtube.com/watch?v=SNmByf4pHHs&t=951s)  

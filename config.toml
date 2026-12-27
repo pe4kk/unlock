@@ -30,6 +30,8 @@ chaines = [
 # Vidéos choisies : elles passent en premier, dans cet ordre. Colle simplement les liens.
 videos = [
   # La lane et la macro d'abord, les héros à la fin.
+  "https://www.youtube.com/watch?v=qi8css3PxxQ",  # Déplacements : bouger comme un pro (average)
+  "https://www.youtube.com/watch?v=WXtUARTbHW8",  # Violet : déplacements (pinnkpawz)
   "https://www.youtube.com/watch?v=qdhDH57b-vw",  # Lane : les deux chauves-souris de soin les plus proches de chaque lane
   "https://www.youtube.com/watch?v=SNmByf4pHHs",  # Lane : The Only Lane Guide (Shotty)
   "https://www.youtube.com/watch?v=cvj2B44dt10",  # Lane : gagner sa lane, même en retard
@@ -64,7 +66,6 @@ videos = [
   "https://www.youtube.com/watch?v=NNbrCxDiS4o",  # Macro : farmer mieux (Shotty)
   "https://www.youtube.com/watch?v=wQCYfKbIkW4",  # Macro : monter en classé (average)
   "https://www.youtube.com/watch?v=C6NU5dv6wrM",  # Macro : la victoire la plus rapide de Cloud9 en tournoi (Night Shift)
-  "https://www.youtube.com/watch?v=qi8css3PxxQ",  # Combats : bouger comme un pro (average)
   "https://www.youtube.com/watch?v=c32x_V3a6qk",  # Paradox : How to Position, coaching (Midknight)
   "https://www.youtube.com/watch?v=19gKDmxn0Gc",  # Paradox : You Can't Just Farm, coaching (Midknight)
   "https://www.youtube.com/watch?v=OBudvZQlCpc",  # Paradox : 10 Tips (Ando)
@@ -80,7 +81,6 @@ videos = [
   "https://www.youtube.com/watch?v=iS4OcsMWOZ0",  # Lane : Lomein, 15 kills en 15 minutes contre une équipe pro
   "https://www.youtube.com/watch?v=DvTj_lI8sRE",  # Paradox : une autre partie de Lomein
   "https://www.youtube.com/watch?v=jKqXJfRawzc",  # Violet : 20 tips (AndrewChicken)
-  "https://www.youtube.com/watch?v=WXtUARTbHW8",  # Violet : déplacements (pinnkpawz)
 ]
 
 [limites]

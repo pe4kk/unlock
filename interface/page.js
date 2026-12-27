@@ -342,6 +342,20 @@ function lienPour(k, heros, texte) {
     ({o, r, note: (o.heros ? 2 : 0) + (r.pour[0] === k ? 3 : 0) + (PAR_THEME[o.nom]?.includes(k) ? 1 : 0)}))).sort((a, b) => b.note - a.note)[0];
   return choix ? versConseil(choix.o.nom, choix.r.titre, texte) : null;
 }
+// Comment tu traverses la carte, à côté des joueurs de très haut niveau sur le même héros. Repères : notes/reperes.json.
+const PAS = [["vitesse", "Vitesse à pied", v => `${v.toLocaleString("fr-FR", {minimumFractionDigits: 1, maximumFractionDigits: 1})} m/s`], ["slide", "Temps passé en slide", v => `${Math.round(v)} %`], ["air", "Temps passé en l'air", v => `${Math.round(v)} %`]];
+function deplacements(moi, heros, parties = 1) {
+  const eux = etat.reperes?.[heros];
+  if (!moi || !eux) return null;
+  const barre = (v, max, classe, mot, dire) => { const i = el("i", classe); i.style.width = `${Math.max(1, 100 * v / max)}%`; return el("div", "barre", el("span", "", mot), el("span", "piste", i), el("b", "", dire(v))); };
+  const trajet = v => Math.round(100 / v), ecart = trajet(moi.vitesse) - trajet(eux.vitesse);
+  const conseil = ecart >= 1 ? etat.onglets.flatMap(o => o.regles.map(r => ({o, r}))).find(({r}) => r.groupe === "Te déplacer") : null;
+  return el("section", "tuile", el("h3", "", parties > 1 ? `Tes déplacements avec ${heros}` : "Tes déplacements"),
+    el("p", "", ecart >= 1 ? `Pour faire 100 m, tu mets ${trajet(moi.vitesse)} s. Les très bons ${heros} en mettent ${trajet(eux.vitesse)}.` : `Tu traverses la carte aussi vite que les très bons ${heros}.`),
+    ...PAS.map(([k, nom, dire]) => { const max = Math.max(moi[k], eux[k]) || 1; return el("div", "comparaison", el("h4", "", nom), barre(moi[k], max, "toi", "Toi", dire), barre(eux[k], max, "eux", "Très bons", dire)); }),
+    conseil ? el("p", "", "Le conseil : ", versConseil(conseil.o.nom, conseil.r.titre)) : null,
+    el("p", "note", `Après 7 min, hors combat et hors zipline${parties > 1 ? `, en moyenne sur ${parties} parties` : ""}.`));
+}
 // Ce qui a manqué dans la partie, avec le conseil qui y répond.
 function revue(p) {
   if (!p.comptee || !p.revue.length) return null;
@@ -364,10 +378,10 @@ function partie(p) {
 }
 // Avec un tournant à raconter, sa courbe occupe toute une colonne ; sinon les tuiles vont par deux.
 function details(p) {
-  const [a, b, c, d] = [revue(p), avance(p), origine(p), degats(p)];
-  if (!a || !b || !c) return [el("div", "tuiles paires", a, b, c, d)];
-  d?.classList.add("large");
-  return [el("div", "tuiles paires", el("div", "pile", a, c), b), d];
+  const [a, b, c, d, e] = [revue(p), avance(p), origine(p), degats(p), deplacements(p.deplacements, p.heros)];
+  if (!a || !b || !c) return [el("div", "tuiles paires", a, b, c, d, e)];
+  if (!d || !e) (d ?? e)?.classList.add("large");
+  return [el("div", "tuiles paires", el("div", "pile", a, c), b), el("div", "tuiles paires", d, e)];
 }
 function rangee(p) {
   const r = revient(p.morts);
@@ -397,9 +411,12 @@ function profil(d) {
     const q = d.profil[k], [classe, mot] = AVIS[q.avis];
     return el("tr", "", el("td", "", MESURES[k]), el("td", "", valeur(k, q.moi)), el("td", "", valeur(k, q.equipe)), el("td", classe, mot));
   })));
+  const suivi = h => d.onglets.some(o => o.heros && o.titre === h);  // les héros que tu travailles d'abord
+  const pas = Object.entries(d.pas ?? {}).filter(([h]) => d.reperes?.[h]).sort((a, b) => (b[0] === monHeros()) - (a[0] === monHeros()) || suivi(b[0]) - suivi(a[0]) || b[1].parties - a[1].parties).slice(0, 2);
   return [el("h2", "", `Ton profil sur ${d.nombre} parties`),
+    pas.length ? el("div", "tuiles paires", ...pas.map(([h, m]) => deplacements(m, h, m.parties))) : null,
     el("div", "tuiles", tuile(bas, net(bas, "faible") ? "Ton point faible" : "Le plus à surveiller", "faible"), tuile(haut, net(haut, "fort") ? "Ton point fort" : "Ce que tu fais le mieux", "fort")),
-    plier("profil", `Voir les ${cles.length} mesures`, el("div", "table", table), el("p", "note", "Moyennes par partie. Les chiffres à 9 min sont comparés à tes adversaires de lane, les autres à tes coéquipiers des mêmes parties. Le héros joué compte aussi : certains frappent naturellement plus les structures."))];
+    plier("profil", `Voir les ${cles.length} mesures`, el("div", "table", table), el("p", "note", "Moyennes par partie. Les chiffres à 9 min sont comparés à tes adversaires de lane, les autres à tes coéquipiers des mêmes parties. Le héros joué compte aussi : certains frappent naturellement plus les structures."))].filter(Boolean);
 }
 
 // ---------------------------------------------------------------- conseils
@@ -835,7 +852,7 @@ async function actualiser() {
   $("message").className = d.direct?.partie ? "direct" : "";
   $("ia").textContent = [d.ia, d.videos].filter(Boolean).join(". ");
   if (!d.parties) return;
-  const contenu = JSON.stringify([d.objectif, d.dernier, d.suivi, d.profil, d.parties, d.onglets, d.images, d.direct, d.parties.length ? 0 : d.message]);
+  const contenu = JSON.stringify([d.objectif, d.dernier, d.suivi, d.profil, d.pas, d.parties, d.onglets, d.images, d.direct, d.parties.length ? 0 : d.message]);
   if (contenu === vu) return;
   if (/^carnet/.test(ouvert)) await chargerCarnet(ouvert).catch(() => { /* la page propose de réessayer */ });  // rechargée ici : elle doit retrouver sa place
   vu = contenu; etat = d;
