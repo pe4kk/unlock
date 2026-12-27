@@ -8,3 +8,4 @@ La vraie page d'Unlock, avec un onglet « Nouveautés » et une partie rejouée 
 - Les conseils sont relus dans `notes/regles` à chaque construction.
 - `journal.json` : ce qui a été fait, jour par jour. Le plus récent en premier.
 - Pour une mise à jour, seuls les fichiers modifiés sont à renvoyer : souvent `etat.json`, `journal.json`, `images.json` et les nouvelles images.
+- `<sortie>` doit être dans le dossier de travail de la session (`/home/user/random-stuff/deadlock-coach/donnees/telephone/site`, jamais envoyé sur GitHub), sinon l'envoi de la page privée est refusé.
