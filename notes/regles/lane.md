@@ -342,3 +342,103 @@ N'y va pas tôt dans la partie. À partir de 8 minutes, prends plutôt les deux 
 ▶ [The Only Lane Guide (Shotty), 22:58](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1378s)  
 ▶ [The Only Lane Guide (Shotty), 23:28](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1408s)  
 ▶ [The Only Lane Guide (Shotty), 23:36](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1416s)  
+
+## 28. La vague d'abord, le combat ensuite
+
+Tue leurs sbires avant d'attaquer le héros. Tant qu'ils sont en vie, ils te tirent dessus et te font perdre l'échange.
+
+**Détails :** Ta vague arrive alors chez lui : il doit choisir entre prendre ses souls et te répondre. Frappe-le à ce moment, depuis un escalier ou un rebord.
+
+**Erreur fréquente :** Foncer sur le héros parce que tu as une bonne occasion, avec toute sa vague encore debout.
+
+**Corrige :** sbires tués à 9 min, morts avant 9 min
+
+▶ [How to Win Your Lane (Metro Deadlock), 0:50](https://www.youtube.com/watch?v=cvj2B44dt10&t=50s)  
+▶ [How to Win Your Lane (Metro Deadlock), 0:30](https://www.youtube.com/watch?v=cvj2B44dt10&t=30s)  
+▶ [How to Win Your Lane (Metro Deadlock), 1:15](https://www.youtube.com/watch?v=cvj2B44dt10&t=75s)  
+
+## 29. Orbe disputée : mets-toi devant, puis frappe-la
+
+Saute entre l'ennemi et ton orbe : ton corps arrête ses tirs. Puis prends-la d'un coup de mêlée.
+
+**Détails :** Si vous tirez en même temps, le jeu donne l'orbe à celui dont c'est le sbire : prends d'abord les tiennes, vole les siennes ensuite.
+
+**Erreur fréquente :** Laisser l'orbe monter à découvert. S'il la détruit, tu perds la moitié des souls du sbire.
+
+**Corrige :** souls à 9 min, sbires tués à 9 min
+
+▶ [How to Win Your Lane (Metro Deadlock), 3:00](https://www.youtube.com/watch?v=cvj2B44dt10&t=180s)  
+▶ [How to Win Your Lane (Metro Deadlock), 2:00](https://www.youtube.com/watch?v=cvj2B44dt10&t=120s)  
+▶ [How to Win Your Lane (Metro Deadlock), 2:15](https://www.youtube.com/watch?v=cvj2B44dt10&t=135s)  
+
+## 30. Blessé ? Écarte ton allié de l'orbe de soin
+
+Le sbire soigneur lâche un soin vert, partagé entre ceux qui sont à côté. Demande à ton allié de s'éloigner pour tout prendre.
+
+**Détails :** Personne n'est blessé ? Tue ce sbire en dernier, et garde-le pour l'échange suivant.
+
+**Erreur fréquente :** Le tuer alors que vous avez toute votre vie : le soin est perdu.
+
+**Corrige :** morts avant 9 min
+
+▶ [How to Win Your Lane (Metro Deadlock), 4:55](https://www.youtube.com/watch?v=cvj2B44dt10&t=295s)  
+▶ [How to Win Your Lane (Metro Deadlock), 4:30](https://www.youtube.com/watch?v=cvj2B44dt10&t=270s)  
+
+## 31. À deux : l'un nettoie, l'autre frappe
+
+Celui qui tue le plus vite les sbires s'occupe de la vague. L'autre tire sur les héros.
+
+**Détails :** Paradox nettoie bien avec Pulse Grenade, surtout au milieu, où les sbires restent groupés. Annonce ton rôle dès la première vague.
+
+**Erreur fréquente :** Faire tous les deux la même chose, sans vous parler.
+
+**Corrige :** sbires tués à 9 min, souls à 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 22:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1335s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 25:41](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1541s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 25:00](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1500s)  
+
+## 32. À 2:00, prends ton petit camp
+
+Pars un peu avant, pour le vider dès qu'il apparaît. Ensuite, rentre te soigner si tu es blessé : ton allié prend la vague.
+
+**Détails :** Revenir avec toute ta vie vaut plus que quelques souls : c'est l'avantage le plus important de la lane, selon AVG.
+
+**Erreur fréquente :** Laisser l'ennemi le prendre, ou rester blessé en lane pour quelques souls de plus.
+
+**Corrige :** souls à 9 min, morts avant 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 33:25](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2005s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 34:10](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2050s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 34:45](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2085s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 10:48](https://www.youtube.com/watch?v=gqufCrjMaOY&t=648s)  
+
+## 33. Tu gagnes ta lane ? Tire sur le Guardian
+
+Pousse la vague, avance avec elle et tire sur le Guardian. Un héros se soigne, un Guardian jamais.
+
+**Détails :** Répète : la vague, l'avance, le Guardian. Ne meurs pas pour le finir : s'il doit tomber dans la minute, il tombera.
+
+**Erreur fréquente :** Partir aux caisses pendant qu'ils sont blessés : ils se soignent, et ton avance disparaît.
+
+**Corrige :** dégâts aux structures, souls à 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 36:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2175s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 31:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1875s)  
+▶ [How to Win Your Lane (Metro Deadlock), 7:40](https://www.youtube.com/watch?v=cvj2B44dt10&t=460s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 39:30](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2370s)  
+
+## 34. Ta lane est perdue ? Va aider une autre
+
+Tu ne peux ni les battre ni sauver ton Guardian ? Pars attaquer une autre lane. Ton allié reste et prend toutes les souls de la vague.
+
+**Détails :** Avant de partir, vérifie que ton allié peut tenir seul sans mourir. Dans l'exemple, il finit avec 600 souls d'avance sur ses deux adversaires.
+
+**Erreur fréquente :** Attendre sous ton Guardian en perdant un peu plus à chaque vague.
+
+**Corrige :** souls à 9 min, participation aux kills
+
+▶ [Rank #1 Player Teaches Lane (AVG), 8:00](https://www.youtube.com/watch?v=gqufCrjMaOY&t=480s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 11:05](https://www.youtube.com/watch?v=gqufCrjMaOY&t=665s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 8:35](https://www.youtube.com/watch?v=gqufCrjMaOY&t=515s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 16:05](https://www.youtube.com/watch?v=gqufCrjMaOY&t=965s)  

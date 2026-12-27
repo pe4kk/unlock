@@ -376,10 +376,10 @@ function profil(d) {
 // ---------------------------------------------------------------- conseils
 
 // Le moment exact, lu sur place : rien ne vient de YouTube avant d'appuyer. Une page qui ne peut pas l'afficher ouvre YouTube.
-function lecteur(regle) {
-  const s = regle.sources?.[0];
+function lecteur(s, titre = "Voir le vrai moment", fond = null) {
   if (!s) return null;
-  const video = encodeURIComponent(s.video), a = el("a", "lecteur", image(`https://i.ytimg.com/vi/${video}/hq2.jpg`, 480, "", ""), el("i", "", "▶"), el("span", "", el("b", "", "Voir le vrai moment"), el("small", "", `${s.titre}, à ${horloge(s.seconde)}`)));
+  fond?.querySelector("svg")?.setAttribute("preserveAspectRatio", "xMidYMid slice");
+  const video = encodeURIComponent(s.video), a = el("a", "lecteur", fond ?? image(`https://i.ytimg.com/vi/${video}/hq2.jpg`, 480, "", ""), el("i", "", "▶"), el("span", "", el("b", "", titre), el("small", "", `${s.titre}, à ${horloge(s.seconde)}`)));
   a.href = `https://www.youtube.com/watch?v=${video}&t=${Number(s.seconde)}s`; a.target = "_blank"; a.rel = "noopener";
   if (/^(127\.0\.0\.1|localhost|.+\.github\.io)$/.test(location.hostname)) a.addEventListener("click", e => {
     if (e.ctrlKey || e.metaKey || e.shiftKey) return;
@@ -391,6 +391,10 @@ function lecteur(regle) {
   });
   return a;
 }
+// Les trois lanes de la carte actuelle, filmées en caméra libre. Seule l'image de York existe : les autres montrent leur plan.
+const SURVOLS = [["Broadway, au milieu", "bleue", 167], ["Greenwich, la verte", "verte", 215], ["York, la jaune", "jaune", 294]];
+const survols = ctx => el("div", "survols", ...SURVOLS.map(([nom, lane, seconde]) =>
+  lecteur({titre: "New Update Guide (zwordz)", video: "XAO2YvPjKoo", seconde}, nom, lane === "jaune" ? null : apercu({type: "scenes", scenes: [{lane, calques: ["structures"], pions: []}]}, ctx))));
 // Une vignette par vidéo, et un lien par passage, à la bonne seconde.
 function liens(regle) {
   const videos = {};
@@ -409,7 +413,7 @@ function liens(regle) {
 }
 function detail(r, ctx) {
   const dessins = r.schema ? JSON.stringify(r.schema) : "", objets = (r.objets ?? []).filter(([nom]) => !dessins.includes(`"${nom}"`));
-  return [schema(r.schema, ctx), lecteur(r), el("div", "mots", el("div", "", el("p", "faire", ...riche(r.quoi_faire)), r.details ? el("p", "", ...riche(r.details)) : null,
+  return [schema(r.schema, ctx), lecteur(r.sources?.[0]), el("div", "mots", el("div", "", el("p", "faire", ...riche(r.quoi_faire)), r.details ? el("p", "", ...riche(r.details)) : null,
     objets.length ? el("div", "objets", ...objets.map(([nom, , adresse]) => el("span", "", image(adresse, 30), nom))) : null),
     el("div", "", el("p", "erreur", el("b", "", "✗ Erreur fréquente"), ...riche(r.erreur)))), liens(r)].filter(Boolean);
 }
@@ -474,7 +478,7 @@ function conseils(d, o) {
   const groupes = [...new Set(o.regles.filter(r => !priorites.includes(r)).map(groupe))];
   const cles = (PAR_THEME[o.nom] ?? []).filter(k => d.profil[k]);
   const ancre = (nom, i) => bouton("puce", () => $(`groupe-${i}`).scrollIntoView({block: "start"}), nom);
-  return [bandeau(o), el("nav", "puces", bouton("puce", () => $("priorites").scrollIntoView({block: "start"}), titrePriorites()), ...groupes.map(ancre)),
+  return [bandeau(o), el("nav", "puces", bouton("puce", () => $("priorites").scrollIntoView({block: "start"}), titrePriorites()), ...(o.nom === "lane" ? [bouton("puce", () => $("survols").scrollIntoView({block: "start"}), "Les vraies lanes")] : []), ...groupes.map(ancre)),
     Object.assign(el("h2", "", titrePriorites()), {id: "priorites"}),
     ...priorites.map((r, i) => {
       if (etroit()) { const c = pliable(r, heros, pourquoi(r), i + 1); if (!i) { c.open = true; c.remplir(); } return c; }  // au téléphone, le reste de la page doit rester proche
@@ -482,6 +486,7 @@ function conseils(d, o) {
       c.dataset.titre = r.titre; c.tabIndex = -1;
       return c;
     }),
+    ...(o.nom === "lane" ? [Object.assign(el("h2", "", "Les vraies lanes, survolées"), {id: "survols"}), survols(ctx({}))] : []),
     ...groupes.flatMap((g, i) => {
       const liste = o.regles.filter(r => groupe(r) === g && !priorites.includes(r));
       const titre = el("h2", "", g); titre.id = `groupe-${i}`;

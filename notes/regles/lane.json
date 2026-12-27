@@ -270,5 +270,75 @@
   "groupe": "Farmer",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu y vas seul et trop tôt : tu ressors presque mort.", "photo": "petite pièce"}, {"ton": "bien", "legende": "Dès 8 minutes, les deux machines ensemble : ton allié surveille.", "photo": "deux machines", "zones": [["bien", 14, 37, 11], ["bien", 84, 34, 12]]}]},
   "quand": [{"minute": [2, 10], "lieu": ["jungle"], "vie": [0, 50]}]
+ },
+ {
+  "titre": "La vague d'abord, le combat ensuite",
+  "quoi_faire": "Tue leurs sbires avant d'attaquer le héros. Tant qu'ils sont en vie, ils te tirent dessus et te font perdre l'échange.",
+  "erreur": "Foncer sur le héros parce que tu as une bonne occasion, avec toute sa vague encore debout.",
+  "details": "Ta vague arrive alors chez lui : il doit choisir entre prendre ses souls et te répondre. Frappe-le à ce moment, depuis un escalier ou un rebord.",
+  "pour": ["sbires9", "morts9"],
+  "groupe": "Échanger des coups",
+  "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 50, "quoi": "jamais avec leurs sbires en vie"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 30, "quoi": "tuer la vague au plus vite"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 75, "quoi": "le frapper sous sa tour"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Sa vague est en vie : tu prends les tirs de tout le monde.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 51, 66], ["sbires_e", 50, 43], ["sbires_e", 62, 47], ["ennemi", 66, 31, "Haze"]], "fleches": [["tir ennemi", 50.3, 49, 50.8, 58], ["tir ennemi", 59.5, 52, 54.5, 60]]}, {"ton": "bien", "legende": "1. Sa vague. 2. Lui, quand il n’a plus de sbires.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 49, 72], ["sbires_e", 52, 48], ["ennemi", 66, 31, "Haze"]], "fleches": [["tir toi", 49.8, 64, 51.5, 54], ["tir toi", 53, 67, 64, 39]], "numeros": [[44, 58, "1"], [65, 54, "2"]]}]}
+ },
+ {
+  "titre": "Orbe disputée : mets-toi devant, puis frappe-la",
+  "quoi_faire": "Saute entre l'ennemi et ton orbe : ton corps arrête ses tirs. Puis prends-la d'un coup de mêlée.",
+  "erreur": "Laisser l'orbe monter à découvert. S'il la détruit, tu perds la moitié des souls du sbire.",
+  "details": "Si vous tirez en même temps, le jeu donne l'orbe à celui dont c'est le sbire : prends d'abord les tiennes, vole les siennes ensuite.",
+  "pour": ["souls9", "sbires9"],
+  "groupe": "Farmer",
+  "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 180, "quoi": "se mettre devant et frapper"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 120, "quoi": "la moitié des souls est dans l'orbe"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 135, "quoi": "les tiennes d'abord"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu es loin : il voit ton orbe et la détruit.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["image", 57, 51, "orbe", 0.8], ["toi", 49, 70], ["ennemi", 65, 31, "Haze"]], "fleches": [["tir ennemi", 63.5, 38, 58.5, 46]]}, {"ton": "bien", "legende": "Ton corps bloque ses tirs, et tu la prends.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["image", 54, 61, "orbe", 0.8], ["toi", 58, 49], ["ennemi", 65, 31, "Haze"]], "fleches": [["tir ennemi", 63.5, 38, 60.5, 42]]}]}
+ },
+ {
+  "titre": "Blessé ? Écarte ton allié de l'orbe de soin",
+  "quoi_faire": "Le sbire soigneur lâche un soin vert, partagé entre ceux qui sont à côté. Demande à ton allié de s'éloigner pour tout prendre.",
+  "erreur": "Le tuer alors que vous avez toute votre vie : le soin est perdu.",
+  "details": "Personne n'est blessé ? Tue ce sbire en dernier, et garde-le pour l'échange suivant.",
+  "pour": ["morts9"],
+  "groupe": "Échanger des coups",
+  "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 295, "quoi": "un seul prend tout le soin"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 270, "quoi": "le garder pour plus tard"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous êtes tous les deux à côté : le soin est partagé.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 49, 58, null, 1, 30], ["allie", 62, 58, "Dynamo", 1, 100], ["image", 55.5, 45, "soin", 1]], "zones": [["bien", 55.5, 49, 16]]}, {"ton": "bien", "legende": "Il s’écarte : tout le soin est pour toi.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 51, 56, null, 1, 30], ["allie", 43, 76, "Dynamo", 1, 100], ["image", 57, 44, "soin", 1]], "fleches": [["allie", 55, 64, 49, 71]], "zones": [["bien", 55.5, 48, 12]]}]}
+ },
+ {
+  "titre": "À deux : l'un nettoie, l'autre frappe",
+  "quoi_faire": "Celui qui tue le plus vite les sbires s'occupe de la vague. L'autre tire sur les héros.",
+  "erreur": "Faire tous les deux la même chose, sans vous parler.",
+  "details": "Paradox nettoie bien avec Pulse Grenade, surtout au milieu, où les sbires restent groupés. Annonce ton rôle dès la première vague.",
+  "pour": ["sbires9", "souls9"],
+  "groupe": "Premières minutes",
+  "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1335, "quoi": "Paradox à la vague, Warden aux tirs"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1541, "quoi": "le plus fort en combat attaque"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1500, "quoi": "au milieu, les sbires sont groupés"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "Paradox bombe la vague, son allié tire sur le héros.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 45, 72, "Paradox"], ["allie", 62, 64, "Warden"], ["sbires_e", 49, 47], ["ennemi", 65, 32, "Haze"]], "fleches": [["tir toi", 45.8, 64, 47.5, 55], ["allie", 62.5, 56, 64.4, 40]], "zones": [["violet", 49, 47, 8]], "textes": [[33, 48, "Ta bombe", "violet"]]}]}
+ },
+ {
+  "titre": "À 2:00, prends ton petit camp",
+  "quoi_faire": "Pars un peu avant, pour le vider dès qu'il apparaît. Ensuite, rentre te soigner si tu es blessé : ton allié prend la vague.",
+  "erreur": "Laisser l'ennemi le prendre, ou rester blessé en lane pour quelques souls de plus.",
+  "details": "Revenir avec toute ta vie vaut plus que quelques souls : c'est l'avantage le plus important de la lane, selon AVG.",
+  "pour": ["souls9", "morts9"],
+  "groupe": "Premières minutes",
+  "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2005, "quoi": "y être avant lui"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2050, "quoi": "puis rentrer se soigner"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2085, "quoi": "la vie avant les souls"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 648, "quoi": "ne pas céder ce camp"}],
+  "schema": {"type": "suite", "etapes": [[{"lane": "verte", "petit": true, "zoom": 1.5, "autour": [55, 58], "pions": [["toi", 50, 72, null, 1.2], ["sbires_e", 56, 52]], "fleches": [["tir toi", 52, 65, 55, 57]]}, "Nettoie la vague", "Juste avant 2:00"], ["petit camp", "Vide ton camp", "Dès 2:00"], ["signe croix", "Blessé ? Rentre", "Ton allié garde la vague"]]}
+ },
+ {
+  "titre": "Tu gagnes ta lane ? Tire sur le Guardian",
+  "quoi_faire": "Pousse la vague, avance avec elle et tire sur le Guardian. Un héros se soigne, un Guardian jamais.",
+  "erreur": "Partir aux caisses pendant qu'ils sont blessés : ils se soignent, et ton avance disparaît.",
+  "details": "Répète : la vague, l'avance, le Guardian. Ne meurs pas pour le finir : s'il doit tomber dans la minute, il tombera.",
+  "pour": ["structures", "souls9"],
+  "groupe": "Attaquer leur Guardian",
+  "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2175, "quoi": "les dégâts au Guardian restent"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1875, "quoi": "vague, avance, Guardian"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 460, "quoi": "ne pas partir aux caisses"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2370, "quoi": "ne pas mourir pour le finir"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ils sont blessés et tu pars aux caisses : ils se soignent.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [58, 33], "pions": [["toi", 52, 48], ["ennemi", 78, 22, "Haze", 1, 20]], "fleches": [["toi", 45, 47, 36, 45, 29, 43.5]], "calques": ["structures", "caisses"], "textes": [[37, 55, "Les caisses"]]}, {"ton": "bien", "legende": "Ta vague prend ses tirs, tu tires sur le Guardian.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [58, 33], "pions": [["toi", 57, 47], ["sbires", 61, 28], ["ennemi", 80, 20, "Haze", 1, 20]], "fleches": [["tir toi", 61, 41, 66, 17]]}]}
+ },
+ {
+  "titre": "Ta lane est perdue ? Va aider une autre",
+  "quoi_faire": "Tu ne peux ni les battre ni sauver ton Guardian ? Pars attaquer une autre lane. Ton allié reste et prend toutes les souls de la vague.",
+  "erreur": "Attendre sous ton Guardian en perdant un peu plus à chaque vague.",
+  "details": "Avant de partir, vérifie que ton allié peut tenir seul sans mourir. Dans l'exemple, il finit avec 600 souls d'avance sur ses deux adversaires.",
+  "pour": ["souls9", "participation"],
+  "groupe": "Défendre ton Guardian",
+  "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 480, "quoi": "surnombre ailleurs, souls ici"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 665, "quoi": "partir au lieu d'attendre"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 515, "quoi": "ton allié peut-il tenir ?"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 965, "quoi": "600 souls d'avance"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous attendez à deux : ils prennent tout.", "vue": [0.68, 0.53, 0.62], "pions": [["toi", 0.8, 0.61], ["allie", 0.87, 0.62, "Dynamo"], ["ennemi", 0.84, 0.5, "Haze"], ["ennemi", 0.91, 0.49, "Seven"]], "fleches": [["ennemi", 0.838, 0.53, 0.828, 0.555], ["ennemi", 0.9, 0.525, 0.885, 0.56]]}, {"ton": "bien", "legende": "Tu passes au milieu : 3 contre 2 là-bas, et ton allié farme seul ici.", "vue": [0.68, 0.53, 0.62], "pions": [["depart", 0.79, 0.6], ["allie", 0.85, 0.63, "Dynamo"], ["ennemi", 0.86, 0.49, "Haze"], ["ennemi", 0.92, 0.5, "Seven"], ["toi", 0.57, 0.55], ["allie", 0.45, 0.55, "Ivy"], ["allie", 0.46, 0.62, "Abrams"], ["ennemi", 0.48, 0.46, "Bebop"], ["ennemi", 0.54, 0.45, "Wraith"]], "fleches": [["toi", 0.755, 0.595, 0.62, 0.56]]}]}
  }
 ]

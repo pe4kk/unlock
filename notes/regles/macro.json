@@ -24,7 +24,7 @@
   "quoi_faire": "Quand les ennemis se regroupent d'un côté, prends quelque chose de l'autre : lane, jungle ou structure.",
   "erreur": "Foncer là où ils t'attendent.",
   "pour": ["structures", "inferiorite"],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 815, "quoi": "le côté fort, le côté faible"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 815, "quoi": "le côté fort, le côté faible"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 855, "quoi": "quand ils regardent ailleurs"}],
   "groupe": "Attaquer",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous foncez là où ils sont cinq.", "vue": [0.5, 0.4, 1.05], "pions": [["toi", 0.3, 0.5], ["allie", 0.36, 0.52], ["ennemi", 0.15, 0.36], ["ennemi", 0.22, 0.4], ["ennemi", 0.29, 0.35], ["ennemi", 0.2, 0.28], ["ennemi", 0.32, 0.27]], "fleches": [["toi", 0.28, 0.47, 0.25, 0.44]]}, {"ton": "bien", "legende": "Ils sont à gauche : prends le Walker à droite.", "vue": [0.5, 0.4, 1.05], "pions": [["toi", 0.8, 0.44], ["allie", 0.87, 0.46], ["ennemi", 0.15, 0.36], ["ennemi", 0.22, 0.4], ["ennemi", 0.29, 0.35], ["ennemi", 0.2, 0.28], ["ennemi", 0.32, 0.27]], "fleches": [["toi", 0.8, 0.4, 0.8, 0.31]]}]},
   "quand": [{"chez_eux": true, "ecart": [1, null], "minute": [9, null]}]
@@ -108,5 +108,15 @@
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 930, "quoi": "prends-les pour toi"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 908, "quoi": "avec des amis"}],
   "groupe": "Farmer et acheter",
   "schema": {"type": "choix", "lignes": [["Violet", "Tu joues seul", "machine", "Prends-le pour toi"], ["Dynamo", "Tu joues avec des amis", "Infernus", "Pour celui qui fait les dégâts"]]}
+ },
+ {
+  "titre": "Assiège le Walker petit à petit",
+  "quoi_faire": "Pousse la vague jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur réponse. Puis recule, et recommence à la vague suivante.",
+  "erreur": "Vouloir le finir d'un coup, sans ta vague : ils t'attendent dessous, plus résistants.",
+  "details": "Un petit avantage suffit : ton ultime prêt, ou un défenseur blessé. Ils se cachent presque toujours derrière ses jambes ou sur le rebord à sa gauche : vise là. Au milieu, attends-toi à voir toute l'équipe arriver.",
+  "pour": ["structures"],
+  "groupe": "Attaquer",
+  "sources": [{"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 100, "quoi": "le siège lent expliqué"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 550, "quoi": "5 à 10 secondes d'avance"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 530, "quoi": "où ils se cachent"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 330, "quoi": "quel avantage il te faut"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Sans vague, tu plonges dessous : tout le monde te tire dessus.", "vue": [0.79, 0.31, 0.3], "tombees": [[0.878, 0.4137]], "pions": [["toi", 0.815, 0.315], ["ennemi", 0.76, 0.26, "Haze"], ["ennemi", 0.85, 0.262, "Seven"]], "fleches": [["tir ennemi", 0.773, 0.274, 0.797, 0.3], ["tir ennemi", 0.843, 0.277, 0.83, 0.296]]}, {"ton": "bien", "legende": "Ta vague est dessous : tu frappes de loin, puis tu recules.", "vue": [0.79, 0.31, 0.3], "tombees": [[0.878, 0.4137]], "pions": [["sbires", 0.803, 0.32], ["toi", 0.85, 0.365], ["ennemi", 0.755, 0.262, "Haze"]], "fleches": [["tir toi", 0.846, 0.343, 0.814, 0.284], ["toi", 0.866, 0.377, 0.885, 0.395]]}]}
  }
 ]

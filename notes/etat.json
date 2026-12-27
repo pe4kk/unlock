@@ -6,7 +6,7 @@
   },
   {
    "jour": "2026-12-27",
-   "secondes": 316
+   "secondes": 5608
   }
  ],
  "videos": [
@@ -35,8 +35,27 @@
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 900,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cet extrait se concentre sur la stratégie du 'slow siege' (siège lent) des Walkers dans Deadlock. Le joueur explique qu'il ne s'agit pas de détruire l'objectif le plus vite possible, mais de le grignoter tout en mettant la pression sur les défenseurs ennemis. Cette tactique permet de transformer une avance en âmes en un avantage décisif (snowball). L'auteur identifie des héros clés pour cet exercice, comme Lash pour le déplacement, ou Geist et Apollo pour leurs dégâts de zone capables de toucher simultanément le Walker et les joueurs adverses. Enfin, il souligne l'importance du timing, notamment lors d'événements comme le Rift qui divisent l'attention de l'équipe ennemie."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-3-flash-preview",
+     "resume": "L'extrait traite de la stratégie de \"slow siege\" des Walkers dans Deadlock. L'auteur explique que gagner ses duels en isolation permet de dicter le rythme et de snowball. L'avantage ne se mesure pas qu'en âmes, mais aussi en PV et en disponibilité des ultimes. Détruire un Walker offre des ressources, réduit le contrôle de carte ennemi et facilite le counter-jungling. Bien que combattre sous un Walker soit statistiquement désavantageux à cause des résistances ennemies, l'attaquant possède l'avantage de l'initiative et de la prévisibilité de la position adverse. Cette manœuvre est décrite comme un test de compétence mécanique (\"skill check\") essentiel pour transformer une avance individuelle en victoire d'équipe."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cet extrait traite de la macro-stratégie et de la prise d'initiative après avoir poussé une lane. L'auteur explique qu'une fois la vague de sbires écrasée, le joueur a le choix entre se téléporter pour rejoindre son équipe sur un objectif comme le Rift ou isoler un adversaire pour un duel. Il introduit le concept de 'slow siege' comme un facteur de chaos qui exploite le manque de connaissances des joueurs, particulièrement efficace dans les rangs intermédiaires. À haut niveau, ces mouvements sont anticipés, transformant souvent l'avantage macro en un combat d'équipe 6v6. L'extrait souligne l'importance de maîtriser le 1v1 sous un Walker et d'utiliser les distractions sur la carte (combats ailleurs, Rift) pour lancer des offensives imprévisibles."
+    }
+   ]
   },
   {
    "id": "19gKDmxn0Gc",
@@ -354,6 +373,20 @@
    "resumes": []
   },
   {
+   "id": "DvTj_lI8sRE",
+   "titre": "C9 LOMEIN MAKES PARADOX LOOK COMPLETELY BROKEN | DEADLOCK ETERNUS POV",
+   "chaine": "Deadlock PRO POVS",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "FLzp9VJbCdM",
    "titre": "Le GUIDE ULTIME du LANING sur DEADLOCK (Eternus 2026)",
    "chaine": "Wouks - Deadlock Academy",
@@ -583,7 +616,7 @@
    "publiee": "2026-10-07",
    "duree": null,
    "vues": 102883,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
@@ -930,11 +963,30 @@
    "duree": null,
    "vues": null,
    "statut": "a_voir",
-   "essais": 0,
-   "erreur": null,
+   "essais": 1,
+   "erreur": "réponse incomplète de Gemini (fin : MAX_TOKENS)",
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 900,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-3-flash-preview",
+     "resume": "L'extrait explique que Deadlock est avant tout un MOBA où la gestion des creeps est primordiale en phase de lane. Le conseil principal est de toujours pousser sa vague en premier pour forcer l'adversaire sous son Guardian, ce qui facilite le harcèlement et libère du temps pour d'autres activités comme le farm de camps ou les ganks. La vidéo détaille l'importance économique des orbes d'âmes, soulignant qu'un 'deny' crée un écart de 100 âmes. Plusieurs techniques avancées sont présentées, comme le blocage corporel des orbes ou le fait de feindre un repli pour surprendre l'ennemi. Enfin, l'utilisation stratégique du Healing Trooper est abordée, notamment en utilisant ses points de vie comme une ressource pour échanger des coups avant de se soigner."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-3-flash-preview",
+     "resume": "L'extrait se concentre sur l'optimisation de la phase de lane et la gestion de l'avantage. L'auteur souligne l'importance des premiers achats d'objets (800 souls) juste après avoir poussé la première vague, en adaptant le choix (régénération, dégâts de monstres ou harcèlement) à l'état de la lane. Une section majeure explique comment identifier une \"winning lane\" par la pression sur le Guardian et l'avantage de points de vie. L'erreur principale identifiée est de relâcher la pression pour aller chercher des caisses (boxes), ce qui permet à l'adversaire de se soigner via les troopers. Au contraire, maintenir la pression permet de détruire le Guardian plus tôt, ouvrant ainsi la carte pour le farm de jungle et les décalages. Enfin, l'auteur met en garde contre les plongeons sous tour (tower dives) trop risqués qui pourraient redonner l'avantage à l'ennemi. Il recommande de toujours pousser la vague avant de tenter une action offensive majeure."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cet extrait détaille les stratégies à adopter selon l'état de la lane : gagnante, équilibrée ou perdante. En lane gagnante, il faut maintenir la pression sans s'exposer inutilement pour des caisses, voire décaler si la tour est imprenable. En lane équilibrée, la priorité est de vider les vagues avant de farmer les caisses proches dès 3 minutes, tout en surveillant les pics de puissance comme l'Ultimate débloqué à 4k de net worth. En lane perdante, l'objectif est de sécuriser les âmes et de vider les vagues rapidement pour protéger le Guardian, notamment avec l'objet Monster Rounds. Enfin, la gestion de la santé comme ressource et la communication des \"miss\" sont cruciales pour transformer une égalité en avantage."
+    }
+   ]
   },
   {
    "id": "cz3vBILDWMI",
@@ -1056,11 +1108,60 @@
    "duree": null,
    "vues": null,
    "statut": "a_voir",
-   "essais": 0,
-   "erreur": null,
+   "essais": 1,
+   "erreur": "réponse incomplète de Gemini (fin : MAX_TOKENS)",
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 2400,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait, le créateur Eternus (joueur du haut du classement Eternus) introduit un guide dédié aux méthodes avancées pour remporter sa lane dans Deadlock. Avant d'aborder les conseils tactiques, il présente ses statistiques personnelles sur Statlocker.gg pour établir sa crédibilité, affichant environ 60 % de victoires en lane en solo et duo queue avec un faible taux de défaite. Il bascule ensuite sur un tableau blanc virtuel pour poser la définition exacte d'une lane gagnée. Selon lui, gagner sa voie s'articule autour de deux critères principaux : accumuler une différence nette de souls par rapport à ses adversaires et détruire la tour ennemie dans un temps raisonnable. Il précise que perdre sa propre tour en premier n'empêche pas de gagner la lane si l'on possède l'avantage économique. Enfin, il énumère les différents types d'avantages (ultime, objets, vie, boost de tyrolienne) permettant de forcer l'objectif adverse."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait, le coach aborde la philosophie générale de la phase de lane et la prise de décision en situation défavorable. Il explique d'abord l'importance de l'avantage de zip boost lorsqu'un ennemi éliminé revient rapidement sur la lane avec peu de points de vie. Il détaille ensuite l'interdépendance entre défense et développement économique : défendre une lane sans faire de caisses ou de camps de jungle revient à perdre la partie. Pour remporter une lane, il est impératif de conserver un avantage dans au moins un domaine comme les HP, l'économie ou la pression. Lorsque la lane est inéluctablement perdue, le joueur doit évaluer si la tour tombera sous deux minutes. Si la perte est inévitable, il vaut mieux abandonner la tour, demander à son coéquipier de farmer en sécurité et décaler pour ganker une autre lane."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait, le coach aborde les règles fondamentales de la phase de lane applicables à tous les héros du jeu. Il rédige des conseils clés pour les débutants, insistant sur le fait de casser les caisses à 3 minutes et de ne jamais céder gratuitement le camp neutre des 2 minutes. Il explique ensuite le concept stratégique reposant sur deux ressources centrales : la puissance du personnage et le temps. Lorsqu'un joueur perd lourdement sa lane et ne peut plus compenser son retard par le farm, son temps doit être réinvesti ailleurs, notamment en allant ganker une autre voie. Il définit la position perdante par un déficit cumulé d'avantages (âmes, objets, PV, ultime, boost de zip). Enfin, il illustre son propos par un exemple concret sur Shiv où il choisit de couper l'hémorragie dès 2 minutes en abandonnant la lane pour préserver son économie."
+    },
+    {
+     "debut": 900,
+     "fin": 1200,
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cet extrait se concentre sur la prise de décision stratégique en phase de lane et l'exploitation des avantages. L'auteur explique qu'en situation de lane 1v2 difficile avec un coéquipier passif, il est préférable d'abandonner la lane pour gank ailleurs. Cette rotation permet de créer un avantage numérique sur d'autres lanes tout en offrant un bonus économique au coéquipier resté seul, qui récupère alors toutes les souls en solo sous sa tour. L'auteur souligne que certains héros comme Seven ou Mo & Krill ne sont pas assez menaçants pour détruire une tour rapidement en début de partie, ce qui justifie ce départ. Enfin, il insiste sur l'obligation d'attaquer dès que l'on possède un avantage d'Ultimate, car ne pas agir permet simplement à l'adversaire de revenir à une situation neutre."
+    },
+    {
+     "debut": 1200,
+     "fin": 1500,
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cet extrait se concentre sur l'analyse pratique de la phase de lane dès le chargement de la partie. Le commentateur explique l'importance de déterminer la 'win condition' de sa lane en fonction des héros présents et de leurs forces respectives. Il prend l'exemple d'un duo Paradox et Warden contre Bebop et Yamato, soulignant comment un changement de lane adverse (Bebop passant au milieu) modifie la stratégie. La tactique recommandée consiste à utiliser la portée de Paradox et ses grenades pour contrôler l'espace et forcer le push de la tour. L'utilisation des éléments du décor, comme les camions en mid-lane, est présentée comme essentielle pour dicter les échanges à courte portée. Enfin, l'anticipation des objets de contre, comme Rebuttal face à Bebop, est illustrée comme un facteur clé de victoire."
+    },
+    {
+     "debut": 1500,
+     "fin": 1800,
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cet extrait se concentre sur la psychologie et la stratégie de la phase de lane, particulièrement au milieu. L'intervenant explique que les sbires y sont plus regroupés, facilitant le nettoyage de vague (wave clear) avec des capacités de zone comme les grenades. Il souligne l'importance d'identifier la condition de victoire de la lane, qui est souvent de détruire la tour adverse plutôt que de simplement échanger des coups. Un point clé est l'utilisation de l'avantage de régénération d'Infernus pour forcer des échanges, pendant que le partenaire s'occupe de la vague. Enfin, il conseille d'adapter ses achats d'objets, comme Monster Rounds, pour soutenir directement cet objectif de pression sur la tour."
+    },
+    {
+     "debut": 1800,
+     "fin": 2100,
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cette séquence de jeu Deadlock se concentre sur les stratégies avancées de phase de lane. L'auteur explique qu'un joueur de haut niveau peut dominer une lane même en infériorité numérique (1v2) contre des adversaires moins expérimentés. Un point clé abordé est l'alignement des achats d'objets, comme les Monster Rounds, avec des objectifs précis comme la destruction des tours. La vidéo illustre également la notion de 'knowledge check' et de gestion du tempo : en anticipant l'apparition des camps de jungle à 2 minutes, le joueur peut optimiser son économie et ses points de vie. Enfin, l'extrait souligne que l'avantage de PV (HP advantage) est le facteur le plus crucial en lane, surpassant même une légère avance en âmes."
+    },
+    {
+     "debut": 2100,
+     "fin": 2400,
+     "modele": "gemini-3-flash-preview",
+     "resume": "Dans cet extrait, le narrateur explique comment exploiter un avantage de points de vie (PV) durant la phase de lane. Il souligne que contrairement aux héros qui peuvent se régénérer, les dégâts infligés aux tours sont permanents. Lorsqu'un joueur domine en PV, il doit maintenir une pression constante pour soit tuer l'adversaire (lethal), soit détruire la tour, plutôt que de farmer passivement la jungle. L'exemple montre comment la peur de perdre une tour prématurément pousse l'ennemi à commettre des erreurs de placement fatales. Enfin, il conseille de ne pas mourir pour achever une tour déjà condamnée, car sa destruction est inévitable si l'avantage est conservé."
+    }
+   ]
   },
   {
    "id": "gwEul-FAWUk",
@@ -1279,17 +1380,23 @@
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 300,
+   "vu_jusqua": 600,
    "resumes": [
     {
      "debut": 0,
      "fin": 300,
      "modele": "gemini-3.6-flash",
      "resume": "Le guide présente l'utilisation optimale des Healing Bats (Healing Snacks) sur Deadlock suite aux récents patchs. Les Healing Bats apparaissent toutes les 120 secondes sur 36 emplacements de la carte, soignent 14% des PV max en 4 secondes et ont une portée de ramassage de 3,5 mètres. Grâce à ces soins gratuits et fréquents, il n'est plus indispensable d'acheter des objets de soin en début de lane. L'auteur détaille les trajets les plus simples et rapides pour récupérer les deux Healing Bats les plus proches de chaque lane (Yellow, Green, Blue) selon l'équipe (Archmother ou Hidden King). Il montre les sauts de mur, l'utilisation des conteneurs, tyroliennes et bouches d'aération nécessaires pour revenir immédiatement en lane."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cette conclusion de vidéo, l'auteur MightyCookie remercie les spectateurs d'avoir regardé la vidéo et les invite à s'abonner et à laisser un j'aime. Il sollicite également des retours dans les commentaires pour savoir quel type de contenu la communauté souhaite voir par la suite, hésitant entre des guides consacrés à la macro, des explications centrées sur la mentalité et la psychologie dans Deadlock, ou encore des guides spécifiques sur les héros."
     }
    ]
   },
@@ -1328,11 +1435,11 @@
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
+   "vu_jusqua": 6000,
    "resumes": []
   },
   {
@@ -1482,12 +1589,19 @@
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 300,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cette vidéo est un guide exhaustif sur la localisation et l'obtention des Healing Snacks (chauves-souris de soin) dans Deadlock. L'auteur commence par expliquer les mécaniques de base : apparition à 2:30, réapparition toutes les 3 minutes et soin de 10% des PV max. Le reste de l'extrait détaille les emplacements spécifiques dans les lanes Mid, Yellow et Green, ainsi que dans la zone de Chinatown. L'accent est mis sur les techniques de mouvement avancées (wall jumps, mantle slides, dash jumps) nécessaires pour atteindre ces ressources souvent placées en hauteur, permettant ainsi aux joueurs de maintenir leur présence sur la carte sans retourner à la base."
+    }
+   ]
   },
   {
    "id": "z_wDPrswcic",

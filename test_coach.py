@@ -91,6 +91,13 @@ class Tests(unittest.TestCase):
         self.assertEqual(coach.secondes("1:02:03"), 3723)
         self.assertIsNone(coach.secondes("vers 3 min"))
 
+    def test_reponse_trop_longue(self):
+        coupee = json.dumps({"candidates": [{"finishReason": "MAX_TOKENS", "content": {"parts": [{"text": '{"a": ['}]}}]})
+        with mock.patch.object(coach, "http", side_effect=[coupee, gemini_dit({"a": 1})]):
+            self.assertEqual(self.gemini.json([], {"required": ["a"]}), {"a": 1})
+        with mock.patch.object(coach, "http", return_value=coupee), self.assertRaises(coach.VideoIllisible):
+            self.gemini.json([], {"required": ["a"]})
+
     def test_flux(self):
         xml = ('<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/"'
                ' xmlns="http://www.w3.org/2005/Atom"><entry><yt:videoId>abcdefghijk</yt:videoId><title>T</title>'

@@ -127,7 +127,12 @@ class Gemini:
                     brut = http(f"{GEMINI}/models/{modele}:generateContent",
                                 self.cle, corps, delai=self.delai)
                     self.utilise = modele
-                    return self._lire(json.loads(brut), schema)
+                    try:
+                        return self._lire(json.loads(brut), schema)
+                    except VideoIllisible as e:
+                        if "MAX_TOKENS" not in str(e) or modele == self.modeles[-1]:
+                            raise
+                        break  # réponse trop longue, souvent une boucle : un autre modèle s'en sort
                 except urllib.error.HTTPError as e:
                     corps_erreur = e.read()
                     texte = message_erreur(corps_erreur)

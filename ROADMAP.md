@@ -28,8 +28,8 @@
 
 - **Une seule consigne en direct** : la page de la partie en cours donne jusqu'à trois ordres à la fois (reculer, acheter,
   frapper une structure). À vérifier en vraie partie, puis garder le plus utile et replier le reste.
-- **Les vraies lanes vues de haut** : trois captures d'un replay en caméra libre, interface cachée, pour remplacer le fond
-  gris des plans de lane. Les pions sont déjà placés en %, seul le fond change.
+- **Les vraies lanes vues de haut** : l'onglet Lane montre déjà un survol filmé des trois. Il manque trois images fixes
+  (replay en caméra libre, interface cachée) pour remplacer le fond gris des plans. Les pions sont déjà placés en %, seul le fond change.
 - **Fiche par adversaire** : avant ou pendant la lane, quoi craindre de Haze, Seven ou Ivy, et quel objet y répond.
 - **Bilan de lane à 9 minutes** : souls, sbires et morts face à tes deux adversaires directs, en une pop-up.
 - **Achats** : signaler un objet qui manque face aux dégâts vraiment reçus dans la partie.

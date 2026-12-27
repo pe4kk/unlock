@@ -12,6 +12,10 @@
       "jour": "2026-12-27",
       "resume": "Une nuit de travail avec deux critiques, l'un habitué, l'autre qui découvrait Unlock.",
       "points": [
+        ["Les vraies lanes, survolées", "un vol au-dessus de chaque lane de la carte actuelle"],
+        ["Voir le vrai moment", "chaque conseil lance la vidéo à la bonne seconde, sans quitter l'appli"],
+        ["Les lanes vues de haut", "plus de têtes collées sur des photos : tout se lit sur un plan"],
+        ["Huit conseils de lane et de macro", "tirés de trois nouvelles vidéos"],
         ["Des schémas partout", "sur la vraie carte ou sur de vraies images du jeu, avec toi, tes alliés et les ennemis"],
         ["Un conseil pour tes erreurs", "la cause de mort qui revient dans une partie est écrite en haut, avec le conseil qui y répond"],
         ["Les passages vidéo", "chaque conseil mène à la bonne seconde de la vidéo, et dit ce qu'on y voit"],
@@ -54,7 +58,9 @@
     ["Tes progrès", "ton point faible, semaine après semaine"]
   ],
   "nouveaux": [
-    ["Blessé ? Prends les deux healing bats de ta lane", "Quand y aller, et ce qu'elles rendent"],
-    ["Apprends le saut des healing bats de ta lane", "Le bon trajet pour chaque lane"]
+    ["La vague d'abord, le combat ensuite", "Quand attaquer le héros d'en face"],
+    ["Tu gagnes ta lane ? Tire sur le Guardian", "Quoi faire de ton avance"],
+    ["Ta lane est perdue ? Va aider une autre", "Et pourquoi ton allié y gagne"],
+    ["Assiège le Walker petit à petit", "Macro, avec la vague"]
   ]
 }

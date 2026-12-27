@@ -6,17 +6,23 @@
   "publiee": "",
   "duree": null,
   "vues": null,
-  "statut": "a_voir",
+  "statut": "vue",
   "essais": 0,
   "erreur": null,
   "imposee": 1,
-  "vu_jusqua": 300,
+  "vu_jusqua": 600,
   "resumes": [
    {
     "debut": 0,
     "fin": 300,
     "modele": "gemini-3.6-flash",
     "resume": "Le guide présente l'utilisation optimale des Healing Bats (Healing Snacks) sur Deadlock suite aux récents patchs. Les Healing Bats apparaissent toutes les 120 secondes sur 36 emplacements de la carte, soignent 14% des PV max en 4 secondes et ont une portée de ramassage de 3,5 mètres. Grâce à ces soins gratuits et fréquents, il n'est plus indispensable d'acheter des objets de soin en début de lane. L'auteur détaille les trajets les plus simples et rapides pour récupérer les deux Healing Bats les plus proches de chaque lane (Yellow, Green, Blue) selon l'équipe (Archmother ou Hidden King). Il montre les sauts de mur, l'utilisation des conteneurs, tyroliennes et bouches d'aération nécessaires pour revenir immédiatement en lane."
+   },
+   {
+    "debut": 300,
+    "fin": 600,
+    "modele": "gemini-3.6-flash",
+    "resume": "Dans cette conclusion de vidéo, l'auteur MightyCookie remercie les spectateurs d'avoir regardé la vidéo et les invite à s'abonner et à laisser un j'aime. Il sollicite également des retours dans les commentaires pour savoir quel type de contenu la communauté souhaite voir par la suite, hésitant entre des guides consacrés à la macro, des explications centrées sur la mentalité et la psychologie dans Deadlock, ou encore des guides spécifiques sur les héros."
    }
   ]
  },

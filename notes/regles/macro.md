@@ -30,6 +30,7 @@ Quand les ennemis se regroupent d'un côté, prends quelque chose de l'autre : l
 **Corrige :** dégâts aux structures, morts en infériorité
 
 ▶ [You Can't Just Farm (Midknight), 13:35](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=815s)  
+▶ [How To Siege Walkers (AVG), 14:15](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=855s)  
 
 ## 4. Achète au Secret Shop si tu as encore ta vie
 
@@ -122,3 +123,18 @@ Un bonus permanent est libre ? Prends-le pour toi.
 
 ▶ [The Only Lane Guide (Shotty), 15:30](https://www.youtube.com/watch?v=SNmByf4pHHs&t=930s)  
 ▶ [The Only Lane Guide (Shotty), 15:08](https://www.youtube.com/watch?v=SNmByf4pHHs&t=908s)  
+
+## 12. Assiège le Walker petit à petit
+
+Pousse la vague jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur réponse. Puis recule, et recommence à la vague suivante.
+
+**Détails :** Un petit avantage suffit : ton ultime prêt, ou un défenseur blessé. Ils se cachent presque toujours derrière ses jambes ou sur le rebord à sa gauche : vise là. Au milieu, attends-toi à voir toute l'équipe arriver.
+
+**Erreur fréquente :** Vouloir le finir d'un coup, sans ta vague : ils t'attendent dessous, plus résistants.
+
+**Corrige :** dégâts aux structures
+
+▶ [How To Siege Walkers (AVG), 1:40](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=100s)  
+▶ [How To Siege Walkers (AVG), 9:10](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=550s)  
+▶ [How To Siege Walkers (AVG), 8:50](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=530s)  
+▶ [How To Siege Walkers (AVG), 5:30](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=330s)  
