@@ -90,6 +90,9 @@ class Choisir(unittest.TestCase):
         for f in (ICI / "notes" / "regles").glob("*.json"):
             for r in compagnon.regles_valides(f.read_bytes()):
                 self.assertTrue(r.get("schema") and r.get("groupe"), r["titre"])
+                schema = r["schema"]
+                for scene in [*schema.get("scenes", []), *(e[0] for e in schema.get("etapes", []) if isinstance(e[0], dict))]:
+                    self.assertFalse(scene.get("photo") and (scene.get("pions") or scene.get("fleches")), f"pion sur une photo : {r['titre']}")
             for r in json.loads(f.read_text(encoding="utf-8")):
                 if "quand" in r:
                     moteur.verifier(r["quand"])

@@ -94,8 +94,20 @@ function retourner(s) {
   return {...s, vue: [1 - s.vue[0], 1 - s.vue[1], s.vue[2]], pions: points(s.pions, 1), zones: points(s.zones, 1), textes: points(s.textes, 0), numeros: points(s.numeros, 0), tombees: points(s.tombees, 0),
     fleches: s.fleches?.map(([genre, ...p]) => [genre, ...p.map(v => 1 - v)]), barres: s.barres?.map(p => p.map(v => typeof v === "number" ? 1 - v : v))};
 }
-// Une scène : un bout de la vraie carte (vue : centre et largeur), ou un décor.
+// Une lane vue de haut, d'un Guardian à l'autre, sur la vraie carte. On y place tout en % de l'image : [0, 0] en haut à gauche, ta base en bas.
+const PLANS = {verte: [.84, .5], bleue: [.5, .5], jaune: [.16, .5]}, PLAN = {large: .23, haut: 330};
+function deplier(s) {
+  const [cx, cy] = PLANS[s.lane], k = PLAN.large, kh = k * PLAN.haut / L, zoom = Number(s.zoom) || 1, [ax, ay] = s.autour ?? [50, 50];
+  const mx = x => cx + (x / 100 - .5) * k, my = y => cy + (y / 100 - .5) * kh;
+  const points = (liste, de) => liste?.map(p => p.map((v, i) => i === de ? mx(v) : i === de + 1 ? my(v) : v));
+  const suite = p => p.map((v, i) => typeof v !== "number" ? v : i % 2 ? my(v) : mx(v));
+  return {hauteur: s.petit ? 240 : PLAN.haut, ...s, plan: true, vue: [mx(ax), my(ay), k / zoom], calques: s.calques ?? ["structures"],
+    pions: points(s.pions, 1), textes: points(s.textes, 0), numeros: points(s.numeros, 0), zones: points(s.zones, 1)?.map(z => z.map((v, i) => i === 3 ? v / 100 * k : v)),
+    fleches: s.fleches?.map(([genre, ...p]) => [genre, ...suite(p)]), barres: s.barres?.map(suite)};
+}
+// Une scène : un bout de la vraie carte (vue : centre et largeur), une lane vue de haut, ou un décor.
 function scene(s, ctx) {
+  if (Object.hasOwn(PLANS, s.lane ?? "")) s = deplier(s);
   if (ctx.sol === 1 && s.vue) { s = retourner(s); ctx = {...ctx, equipe: 1}; }
   // Un conseil à deux héros nommés : si tu joues celui dessiné en allié, « TOI » change de place.
   if (s.pions?.some(p => p[0] === "toi" && p[3] && p[3] !== ctx.heros) && s.pions.some(p => p[0] === "allie" && p[3] === ctx.heros)) {
@@ -117,13 +129,18 @@ function scene(s, ctx) {
       trait("path", {d: "M0 0 10 5 0 10Z", fill: c})));
   defs.append(trait("pattern", {id: `${id}-brique`, width: 22, height: 14, patternUnits: "userSpaceOnUse"}, trait("rect", {width: 22, height: 14, fill: "#5e4338"}),
     trait("path", {d: "M0 0H22M0 7H22M6 0V7M17 7V14", stroke: "#432e26", "stroke-width": 1.4, fill: "none"})));
-  svg.append(defs, trait("rect", {width: L, height: H, fill: "#343f43"}), dessin);
+  svg.append(defs, trait("rect", {width: L, height: H, fill: s.plan ? "#66757a" : "#343f43"}), dessin);
   const mettre = (...x) => dessin.append(...x.filter(Boolean)), poses = [], mots = [];  // les structures dessinées, et les mots à écrire en dernier
   // Un mot qui tomberait sur une structure monte ou descend juste assez.
   const libre = (x, y, large) => [0, -14, 14, -26, 26, -38].map(d => y + d).find(v => v > 12 && v < H - 3 && !poses.some(p => Math.abs(p.x - x) < p.r + large && v > p.y - p.r - 2 && v - 11 < p.y + p.r)) ?? y;
 
   if (vue) {
     mettre(trait("image", {href: CARTE, x: L / 2 - vue[0] * e, y: H / 2 - vue[1] * e, width: e, height: e, transform: sens < 0 ? `rotate(180 ${L / 2} ${H / 2})` : null}));
+    if (s.plan) for (const [nom, ligne] of Object.entries(ctx.terrain?.lanes ?? {})) {  // la rue : une bande claire, et son milieu en pointillé
+      const points = ligne.map(([x, y]) => `${X(x)},${Y(y)}`).join(" "), zoom = PLAN.large / vue[2];
+      mettre(trait("polyline", {points, fill: "none", stroke: LANES[nom], "stroke-width": 46 * zoom, "stroke-linejoin": "round", opacity: .13}),
+        trait("polyline", {points, fill: "none", stroke: LANES[nom], "stroke-width": 2.5, "stroke-dasharray": "12 10", opacity: .55}));
+    }
     const t = ctx.terrain ?? {}, calques = s.calques ?? ["lanes", "structures"];
     const dedans = ([x, y]) => X(x) > -20 && X(x) < L + 20 && Y(y) > -20 && Y(y) < H + 20;
     if (calques.includes("lanes")) for (const [nom, ligne] of Object.entries(t.lanes ?? {}))
@@ -174,7 +191,7 @@ function scene(s, ctx) {
         "stroke-dasharray": tir ? "2 7" : null, "marker-end": `url(#${id}-${COULEURS[qui] ? qui : "neutre"})`}));
   }
   let a = 0, n = 0;
-  const pions = (s.pions ?? []).map(([genre, x, y, nom, taille, vie]) => ({genre, nom, vie, x: X(x), y: Y(y), r: (nombre(taille) || 1) * (vue ? 16 : 21)}));
+  const pions = (s.pions ?? []).map(([genre, x, y, nom, taille, vie]) => ({genre, nom, vie, x: X(x), y: Y(y), r: (nombre(taille) || 1) * (s.plan ? 18 : vue ? 16 : 21)}));
   if (vue) {
     const heros = pions.filter(p => p.genre !== "image" && !p.genre.startsWith("sbires"));
     ecarter(heros, 33);
@@ -287,9 +304,15 @@ const GENRES = {
   // Des crans pleins ou vides : endurance, recharges.
   jauge: (s, ctx) => el("div", "scenes", ...s.scenes.map(x => el("figure", x.ton ?? "", el("div", x.qui && x.qui !== "toi" ? "crans eux" : "crans", image(ctx.portraits?.[!x.qui || x.qui === "toi" ? ctx.heros : x.qui], 52, "portrait"), ...Array.from({length: x.total}, (_, i) => el("i", i < x.plein ? "plein" : ""))), legende(x)))),
 };
+// Le même cas dans une vraie partie : l'image seule, sans pion dessus.
+function vrai(s) {
+  if (!Object.hasOwn(PHOTOS, s.vrai?.photo ?? "")) return null;
+  const h = 210, svg = trait("svg", {viewBox: `0 0 ${L} ${h}`, class: "scene", role: "img", "aria-label": s.vrai.legende}, photo(s.vrai.photo, L, h));
+  return el("figure", "vrai", svg, el("figcaption", "", el("b", "", "Dans le jeu"), el("span", "", s.vrai.legende)));
+}
 // Les chaînes dont viennent les photos, avec un lien vers la vidéo.
 function credits(s) {
-  const noms = [...(s.scenes ?? []).map(x => x.photo), ...(s.etapes ?? []).map(e => e[0].photo ?? e[0]), ...(s.lignes ?? []).flatMap(e => [e[0], e[2]]), ...(s.moments ?? []).map(e => e[1])];
+  const noms = [s.vrai?.photo, ...(s.scenes ?? []).map(x => x.photo), ...(s.etapes ?? []).map(e => e[0].photo ?? e[0]), ...(s.lignes ?? []).flatMap(e => [e[0], e[2]]), ...(s.moments ?? []).map(e => e[1])];
   const vues = [...new Map(noms.filter(n => n && Object.hasOwn(PHOTOS, n)).map(n => [PHOTOS[n][0], PHOTOS[n][5]]))];
   return vues.length ? el("p", "credits", vues.length > 1 ? "Images du jeu : " : "Image du jeu : ", ...vues.flatMap(([video, chaine], i) => {
     const a = el("a", "", vues.filter(v => v[1] === chaine).length > 1 ? `${chaine} (${1 + vues.slice(0, i).filter(v => v[1] === chaine).length})` : chaine); a.href = `https://www.youtube.com/watch?v=${video}`; a.target = "_blank"; a.rel = "noopener";
@@ -297,7 +320,7 @@ function credits(s) {
   })) : null;
 }
 function schema(s, ctx) {
-  try { return Object.hasOwn(GENRES, s?.type) ? el("div", "schema", GENRES[s.type](s, ctx), s.type !== "scenes" && s.type !== "duel" && s.type !== "jauge" && s.scenes ? GENRES.scenes(s, ctx) : null, credits(s)) : null; }
+  try { return Object.hasOwn(GENRES, s?.type) ? el("div", "schema", GENRES[s.type](s, ctx), s.type !== "scenes" && s.type !== "duel" && s.type !== "jauge" && s.scenes ? GENRES.scenes(s, ctx) : null, vrai(s), credits(s)) : null; }
   catch (e) { console.warn("schéma illisible", e); return null; }  // le texte du conseil suffit
 }
 // Une petite image pour reconnaître un conseil replié : sa bonne scène, ou ses premières icônes.

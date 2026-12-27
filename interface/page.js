@@ -375,6 +375,22 @@ function profil(d) {
 
 // ---------------------------------------------------------------- conseils
 
+// Le moment exact, lu sur place : rien ne vient de YouTube avant d'appuyer. Une page qui ne peut pas l'afficher ouvre YouTube.
+function lecteur(regle) {
+  const s = regle.sources?.[0];
+  if (!s) return null;
+  const video = encodeURIComponent(s.video), a = el("a", "lecteur", image(`https://i.ytimg.com/vi/${video}/hq2.jpg`, 480, "", ""), el("i", "", "▶"), el("span", "", el("b", "", "Voir le vrai moment"), el("small", "", `${s.titre}, à ${horloge(s.seconde)}`)));
+  a.href = `https://www.youtube.com/watch?v=${video}&t=${Number(s.seconde)}s`; a.target = "_blank"; a.rel = "noopener";
+  if (/^(127\.0\.0\.1|localhost|.+\.github\.io)$/.test(location.hostname)) a.addEventListener("click", e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    const f = document.createElement("iframe");
+    f.className = "lecteur"; f.title = s.titre; f.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture"; f.allowFullscreen = true; f.referrerPolicy = "strict-origin-when-cross-origin";
+    f.src = `https://www.youtube.com/embed/${video}?start=${Math.max(0, Number(s.seconde) - 3)}&autoplay=1&playsinline=1&rel=0`;
+    a.replaceWith(f); f.focus();
+  });
+  return a;
+}
 // Une vignette par vidéo, et un lien par passage, à la bonne seconde.
 function liens(regle) {
   const videos = {};
@@ -393,7 +409,7 @@ function liens(regle) {
 }
 function detail(r, ctx) {
   const dessins = r.schema ? JSON.stringify(r.schema) : "", objets = (r.objets ?? []).filter(([nom]) => !dessins.includes(`"${nom}"`));
-  return [schema(r.schema, ctx), el("div", "mots", el("div", "", el("p", "faire", ...riche(r.quoi_faire)), r.details ? el("p", "", ...riche(r.details)) : null,
+  return [schema(r.schema, ctx), lecteur(r), el("div", "mots", el("div", "", el("p", "faire", ...riche(r.quoi_faire)), r.details ? el("p", "", ...riche(r.details)) : null,
     objets.length ? el("div", "objets", ...objets.map(([nom, , adresse]) => el("span", "", image(adresse, 30), nom))) : null),
     el("div", "", el("p", "erreur", el("b", "", "✗ Erreur fréquente"), ...riche(r.erreur)))), liens(r)].filter(Boolean);
 }

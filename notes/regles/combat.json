@@ -16,7 +16,7 @@
   "pour": ["morts"],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2275, "quoi": "chercher la hauteur"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2035, "quoi": "en défense aussi"}],
   "groupe": "Avant de te battre",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu te bats au fond : ils tirent tous sur toi.", "photo": "ruelle", "pions": [["toi", 36, 50], ["ennemi", 12, 12, "Haze"], ["ennemi", 84, 16, "Seven"]], "fleches": [["tir ennemi", 17, 19, 30, 42], ["tir ennemi", 77, 22, 44, 45]]}, {"ton": "bien", "legende": "D’en haut, tu vois tout : tu tires, puis tu te caches.", "photo": "hauteur", "pions": [["toi", 22, 42], ["ennemi", 89, 20, "Haze"], ["ennemi", 75, 52, "Seven"]], "fleches": [["tir toi", 30, 38, 80, 22], ["tir toi", 31, 44, 66, 51]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Au fond de la rue : tout le monde peut te tirer dessus.", "photo": "ruelle"}, {"ton": "bien", "legende": "D’en haut, tu vois tout : tu tires, puis tu te caches.", "photo": "hauteur"}]}
  },
  {
   "titre": "Sache t'arrêter",
@@ -25,7 +25,7 @@
   "pour": ["morts", "isolee"],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1455, "quoi": "s'arrêter à temps"}],
   "groupe": "Pendant le combat",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu forces le kill : tu meurs juste avant lui.", "photo": "taxi", "pions": [["toi", 38, 44, null, 1, 5], ["ennemi", 64, 40, "Haze", 1, 20]], "fleches": [["tir ennemi", 56, 40, 46, 43]]}, {"ton": "bien", "legende": "Il a perdu la moitié de sa vie : tu recules, tu as gagné l’échange.", "photo": "taxi", "pions": [["depart", 58, 42], ["toi", 18, 48, null, 1, 45], ["ennemi", 84, 38, "Haze", 1, 50]], "fleches": [["toi", 50, 43, 26, 47]], "textes": [[40, 60, "Tu recules", "toi"]]}]},
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu forces le kill : tu meurs juste avant lui.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 56, 56, null, 1, 5], ["ennemi", 62, 40, "Haze", 1, 20]], "fleches": [["tir ennemi", 61, 46, 57.5, 51]]}, {"ton": "bien", "legende": "Il a perdu la moitié de sa vie : tu recules, tu as gagné l’échange.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["depart", 57, 54], ["toi", 49, 72, null, 1, 45], ["ennemi", 63, 35, "Haze", 1, 50]], "fleches": [["toi", 55.5, 59, 51, 66]], "textes": [[37, 60, "Tu recules", "toi"]]}]},
   "quand": [{"ennemis": [1, 1], "vie": [0, 60], "duree": [30, null]}]
  },
  {
@@ -35,7 +35,7 @@
   "pour": [],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1570, "quoi": "parade trop tôt"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1907, "quoi": "ennemi trop loin"}],
   "groupe": "Pendant le combat",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu pares alors qu’il est loin : ta parade part dans le vide.", "pions": [["toi", 18, 36], ["ennemi", 80, 36, "Abrams"]], "zones": [["neutre", 18, 36, 14]], "photo": "barricade"}, {"ton": "bien", "legende": "Il est au contact et frappe : pare maintenant.", "pions": [["toi", 40, 36], ["ennemi", 58, 36, "Abrams"]], "zones": [["bien", 40, 36, 14]], "photo": "barricade"}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu pares alors qu’il est loin : ta parade part dans le vide.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 52, 66], ["ennemi", 63, 37, "Abrams"]], "zones": [["neutre", 52, 66, 8]]}, {"ton": "bien", "legende": "Il est au contact et frappe : pare maintenant.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 54, 60], ["ennemi", 60, 45, "Abrams"]], "zones": [["bien", 54, 60, 8]]}]}
  },
  {
   "titre": "N'utilise pas toute ton endurance d'un coup",
@@ -63,7 +63,7 @@
   "pour": [],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1455, "quoi": "rentrer à l'abri"}],
   "groupe": "Pendant le combat",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Dehors, elle lâche quelqu’un sur toi.", "photo": "ivy", "pions": [["toi", 14, 50], ["ennemi", 82, 18, "Ivy"]], "fleches": [["ennemi", 73, 22, 24, 44]], "textes": [[60, 64, "Dehors", "mal"]]}, {"ton": "bien", "legende": "À l’intérieur, elle ne peut plus t’atteindre.", "photo": "couloir", "pions": [["toi", 20, 50]], "textes": [[62, 60, "Dans un bâtiment", "bien"]]}]},
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Dehors, elle lâche quelqu’un sur toi.", "lane": "jaune", "petit": true, "zoom": 1.35, "autour": [50, 60], "pions": [["toi", 41, 62], ["ennemi", 50, 36, "Ivy"]], "fleches": [["ennemi", 48, 43, 43, 54]], "textes": [[24, 63, "Dehors", "mal"]]}, {"ton": "bien", "legende": "Dans un bâtiment, elle ne peut plus t’atteindre.", "lane": "jaune", "petit": true, "zoom": 1.35, "autour": [50, 60], "pions": [["toi", 54, 75], ["ennemi", 50, 36, "Ivy"]], "textes": [[74, 62, "Un bâtiment", "bien"]]}]},
   "quand": [{"tueur": ["Ivy"], "minute": [8, null]}]
  },
  {
@@ -74,6 +74,6 @@
   "pour": ["morts"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1132, "quoi": "tirer pour finir"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1100, "quoi": "le réflexe à perdre"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1120, "quoi": "parer après un rebord"}],
   "groupe": "Pendant le combat",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu veux finir au poing : il pare, tu es étourdi.", "pions": [["toi", 46, 38], ["ennemi", 62, 38, "Haze"]], "barres": [], "textes": [[62, 14, "Parade", "mal"]], "zones": [["ennemi", 62, 38, 13]], "photo": "boulevard"}, {"ton": "bien", "legende": "Reste à distance et tire encore.", "pions": [["toi", 18, 42], ["ennemi", 80, 34, "Haze"]], "fleches": [["tir toi", 26, 41, 72, 35]], "photo": "boulevard"}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu veux finir au poing : il pare, tu es étourdi.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 55, 58], ["ennemi", 60, 44, "Haze", 1, 10]], "zones": [["ennemi", 60, 44, 8]], "textes": [[75, 45, "Parade", "mal"]]}, {"ton": "bien", "legende": "Reste à distance et tire encore.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 51, 68], ["ennemi", 63, 37, "Haze", 1, 10]], "fleches": [["tir toi", 53, 61, 61, 43]]}]}
  }
 ]

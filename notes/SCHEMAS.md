@@ -53,9 +53,23 @@ Avec `vue: [x, y, largeur]`, c'est la vraie carte du jeu, de 0 à 1. Ta base est
 Patrons : 0.44, 0.87 (toi) et 0.56, 0.13 (eux). `calques` : `lanes`, `structures` (par défaut), `camps`, `caisses`,
 `boutiques`, `soins`, `bonus`, `urne`.
 
+Pour un principe de lane ou de combat, prends plutôt le **plan de lane** : `lane` (`verte`, `bleue` ou `jaune`), la lane vue
+de haut d'un Guardian à l'autre, avec les têtes et les sbires dessus. Tout se place en %, `[0, 0]` en haut à gauche, y
+compris le rayon d'une zone et les `barres`. `zoom` et `autour: [x, y]` serrent le cadre, `petit: true` le raccourcit.
+
+| | verte | bleue | jaune |
+|---|---|---|---|
+| Le milieu de la rue, y = 75 / 60 / 45 / 30 | 50 / 52 / 60 / 63 | 53 / 51 / 48 / 48 | 37 / 40 / 47 / 50 |
+| Ton Guardian, le leur | 45, 94 · 66, 9 | 50, 90 · 50, 10 | 32, 91 · 55, 6 |
+| Pour se cacher | l'édifice ouvert 66, 71 | derrière le bâtiment 74, 82 | dans le bâtiment 54, 75 |
+
+Réglage habituel : `{"lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53]}`, soit x de 19 à 93 et y de 26 à 80.
+
+`vrai: {"photo": …, "legende": …}`, à côté de `scenes`, ajoute dessous le même cas en vraie image, sans rien dessus.
+
 Sans `vue`, la scène mesure 100 sur 70. Préfère une vraie image du jeu : `photo` vaut un nom de `PHOTOS`, dans
-`interface/schemas.js` (`pont`, `fosse`, `toit`, `égouts`, `vague`, `couloir`, `angle`, `taxi`, `avenue`, `rue`, `mur`, `poussee`…, deux conseils au plus par photo). Pose les pions sur
-les vrais personnages et les flèches le long du sol. Pour en ajouter une, choisis une des trois vues que YouTube sert pour
+`interface/schemas.js` (`pont`, `fosse`, `toit`, `égouts`, `vague`, `couloir`, `angle`, `taxi`, `avenue`, `rue`, `mur`, `poussee`…, deux conseils au plus par photo). Jamais de pion ni
+de flèche sur une photo : la 2D sur la 3D ne se lit pas (un test le refuse). Un cercle ou un mot suffit. Pour en ajouter une, choisis une des trois vues que YouTube sert pour
 chaque vidéo (`maxres1` à `maxres3`), avec sa chaîne, et cadre-la sans webcam ni minimap. L'image reste chez YouTube, elle
 n'est jamais copiée dans le dépôt, et sa source s'affiche toute seule sous le schéma. Ces noms marchent aussi comme images
 d'une `suite`, d'un `choix` ou d'une `frise`. `"mort Haze"` éteint le portrait d'un héros.
