@@ -33,7 +33,118 @@ Occupe vite un point haut ou couvert : le gazebo sur les lanes de côté, le pon
 ▶ [The Only Lane Guide (Shotty), 4:35](https://www.youtube.com/watch?v=SNmByf4pHHs&t=275s)  
 ▶ [The Only Lane Guide (Shotty), 5:00](https://www.youtube.com/watch?v=SNmByf4pHHs&t=300s)  
 
-## 4. Blessé ? Prends les deux healing bats de ta lane
+## 4. Gagnes-tu ta lane ? Regarde où meurent les vagues
+
+Après quelques vagues, regarde où les sbires se battent. Chez eux, tu gagnes : mets la pression. Au milieu, c'est égal : reste propre. Chez toi, tu perds : pense d'abord à tes souls.
+
+**Détails :** Deux autres signes : qui a le plus de vie, et qui a le plus de souls. Pour AVG, gagner sa lane, c'est avoir plus de souls qu'eux à deux et faire tomber leur Guardian assez tôt.
+
+**Erreur fréquente :** Ne regarder que les Guardians. Le tien peut tomber en premier alors que tu as plus de souls qu'eux.
+
+**Corrige :** souls à 9 min
+
+▶ [How to Win Your Lane (Metro Deadlock), 6:26](https://www.youtube.com/watch?v=cvj2B44dt10&t=386s)  
+▶ [How to Win Your Lane (Metro Deadlock), 10:25](https://www.youtube.com/watch?v=cvj2B44dt10&t=625s)  
+▶ [How to Win Your Lane (Metro Deadlock), 13:57](https://www.youtube.com/watch?v=cvj2B44dt10&t=837s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 3:30](https://www.youtube.com/watch?v=gqufCrjMaOY&t=210s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 13:35](https://www.youtube.com/watch?v=gqufCrjMaOY&t=815s)  
+
+## 5. Un seul avantage suffit pour attaquer
+
+Avant chaque échange, cherche ce que tu as de plus que lui : la vie, l'ultime, un objet, des souls ou la tyrolienne. Tu en as un ? Avance. Aucun ? Recule et prépares-en un.
+
+**Détails :** Si tu es derrière partout, attendre qu'il se trompe ne marche pas : AVG conseille alors d'aller aider une autre lane.
+
+**Erreur fréquente :** Regarder seulement les souls. Avec autant de souls que lui, tu peux avoir plus de vie ou ton ultime.
+
+**Corrige :** souls à 9 min, morts avant 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 4:40](https://www.youtube.com/watch?v=gqufCrjMaOY&t=280s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 7:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=435s)  
+▶ [How To Siege Walkers (AVG), 5:30](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=330s)  
+
+## 6. Teste-le avec un petit échange
+
+Dès que tu as un petit avantage, fais un court échange et regarde sa réaction. Il recule ou panique ? Continue. Il répond bien ? Reste prudent.
+
+**Détails :** Selon AVG, beaucoup de joueurs craquent quand on les presse sans arrêt. Un très bon joueur, lui, sait répondre : contre lui, un petit avantage de vague ne suffit pas.
+
+**Erreur fréquente :** Trop respecter ton adversaire sans avoir rien essayé.
+
+**Corrige :** souls à 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 26:40](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1600s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 27:19](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1639s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 32:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1935s)  
+
+## 7. Lane perdue ? Pose-toi une seule question
+
+Après la partie, demande-toi : mauvais plan, ou bon plan mal joué ? Mauvais plan, change d'objectif la prochaine fois. Mal joué, entraîne ce qui a raté : tes tirs ou tes parades.
+
+**Détails :** Un bon plan raté une fois reste un bon plan. Ne l'abandonne pas pour ça.
+
+**Erreur fréquente :** Accuser la malchance, puis refaire pareil.
+
+▶ [Rank #1 Player Teaches Lane (AVG), 29:21](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1761s)  
+▶ [You Can't Just Farm (Midknight), 17:53](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1073s)  
+
+## 8. Avant la première vague : de près ou de loin ?
+
+Au chargement, regarde les quatre héros de ta lane. Demande-toi qui gagne de près et qui gagne de loin. Puis reste à la distance qui t'arrange.
+
+**Détails :** Paradox tire de loin : garde tes distances, surtout contre un gros héros comme Bebop, facile à toucher. Violet se bat de plus près, d'après Shotty.
+
+**Erreur fréquente :** T'approcher avec un héros qui tire loin : tu perds ton avantage et tu lui offres son combat préféré.
+
+**Corrige :** morts avant 9 min, souls à 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 20:35](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1235s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 22:50](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1370s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 23:10](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1390s)  
+▶ [The Only Lane Guide (Shotty), 4:15](https://www.youtube.com/watch?v=SNmByf4pHHs&t=255s)  
+▶ [The Only Lane Guide (Shotty), 17:43](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1063s)  
+
+## 9. Première minute : regarde qui arrive en face
+
+Dès le départ, regarde la carte et vois qui va sur quelle lane. Dis-le à ton allié : votre plan dépend d'eux.
+
+**Détails :** Dans l'exemple, Bebop part au milieu. AVG comprend tout de suite que leur Guardian peut tomber vite.
+
+**Erreur fréquente :** Découvrir ton adversaire au moment où il te tire dessus.
+
+**Corrige :** souls à 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 21:25](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1285s)  
+
+## 10. Un échange égal ne l'est pas pour tout le monde
+
+Vous perdez 100 PV chacun ? C'est celui qui récupère le plus vite qui a gagné. Si c'est toi, recommence. Si c'est lui, évite ces petits échanges.
+
+**Détails :** Drifter est le plus fort à ce jeu : 3,5 PV rendus par seconde, sans aucun objet. Paradox n'en rend que 1 et Violet 2 (chiffres du jeu, décembre 2026). Contre un héros qui ne peut pas te tuer seul, comme Billy dans l'exemple, tu peux aussi accepter l'échange.
+
+**Erreur fréquente :** Croire que vous êtes à égalité parce que les deux barres ont baissé pareil.
+
+**Corrige :** morts avant 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 26:03](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1563s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 33:05](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1985s)  
+
+## 11. Qui craindre, qui punir sur ta lane
+
+Repère ces héros dès le début. Chacun demande une réponse différente.
+
+**Détails :** Mo & Krill a l'air solide, mais il est faible en début de partie. Recule aussi quand Rat King pose son ultime : environ 400 dégâts. Et Shiv, avec le sien, peut t'enlever la moitié de ta vie. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.
+
+**Erreur fréquente :** Jouer pareil contre tout le monde.
+
+▶ [You Can't Just Farm (Midknight), 1:03](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=63s)  
+▶ [You Can't Just Farm (Midknight), 7:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=465s)  
+▶ [You Can't Just Farm (Midknight), 8:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=495s)  
+▶ [How to Position (Midknight), 5:45](https://www.youtube.com/watch?v=c32x_V3a6qk&t=345s)  
+▶ [How to Position (Midknight), 37:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2235s)  
+▶ [The Only Lane Guide (Shotty), 6:15](https://www.youtube.com/watch?v=SNmByf4pHHs&t=375s)  
+
+## 12. Blessé ? Prends les deux healing bats de ta lane
 
 Dès 2:30, passe par les deux chauves-souris de soin les plus proches entre deux vagues. Chacune rend 14 % de ta vie maximale en 4 secondes, puis revient 2 minutes plus tard.
 
@@ -45,7 +156,7 @@ Dès 2:30, passe par les deux chauves-souris de soin les plus proches entre deux
 
 ▶ [Your Lane Has 2 Healing Bats (Mightycookie), 0:20](https://www.youtube.com/watch?v=qdhDH57b-vw&t=20s)  
 
-## 5. Apprends le saut des healing bats de ta lane
+## 13. Apprends le saut des healing bats de ta lane
 
 Retiens deux trajets par lane, ceux de ton côté de la carte. Un saut contre un mur suffit presque toujours.
 
@@ -63,7 +174,7 @@ Retiens deux trajets par lane, ceux de ton côté de la carte. Un saut contre un
 ▶ [Your Lane Has 2 Healing Bats (Mightycookie), 3:44](https://www.youtube.com/watch?v=qdhDH57b-vw&t=224s)  
 ▶ [Your Lane Has 2 Healing Bats (Mightycookie), 4:25](https://www.youtube.com/watch?v=qdhDH57b-vw&t=265s)  
 
-## 6. À 3 minutes, pars casser les caisses à tour de rôle
+## 14. À 3 minutes, pars casser les caisses à tour de rôle
 
 L'un de vous quitte la lane environ 1 min 30 pour vider les caisses. L'autre tient la vague en jouant prudemment.
 
@@ -76,8 +187,9 @@ L'un de vous quitte la lane environ 1 min 30 pour vider les caisses. L'autre tie
 ▶ [The Only Lane Guide (Shotty), 7:25](https://www.youtube.com/watch?v=SNmByf4pHHs&t=445s)  
 ▶ [The Only Lane Guide (Shotty), 8:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=520s)  
 ▶ [The Only Lane Guide (Shotty), 9:05](https://www.youtube.com/watch?v=SNmByf4pHHs&t=545s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 10:42](https://www.youtube.com/watch?v=gqufCrjMaOY&t=642s)  
 
-## 7. Nettoie la vague avant d'aller chercher les orbes
+## 15. Nettoie la vague avant d'aller chercher les orbes
 
 Les orbes de souls restent 18 secondes. Tue d'abord les sbires, prends l'espace, puis récupère-les.
 
@@ -87,7 +199,7 @@ Les orbes de souls restent 18 secondes. Tue d'abord les sbires, prends l'espace,
 
 ▶ [How to Position (Midknight), 1:03](https://www.youtube.com/watch?v=c32x_V3a6qk&t=63s)  
 
-## 8. Tire sur les orbes au lieu d'aller au corps à corps
+## 16. Tire sur les orbes au lieu d'aller au corps à corps
 
 Confirme les orbes à distance, et n'utilise le coup de mêlée que si personne ne peut te punir.
 
@@ -98,7 +210,7 @@ Confirme les orbes à distance, et n'utilise le coup de mêlée que si personne 
 ▶ [You Can't Just Farm (Midknight), 3:02](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=182s)  
 ▶ [You Can't Just Farm (Midknight), 2:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=175s)  
 
-## 9. Pousse ta vague avant de partir
+## 17. Pousse ta vague avant de partir
 
 Avant d'aller aider une autre lane, envoie d'abord ta vague chez l'ennemi.
 
@@ -110,8 +222,9 @@ Avant d'aller aider une autre lane, envoie d'abord ta vague chez l'ennemi.
 
 ▶ [How to Position (Midknight), 10:17](https://www.youtube.com/watch?v=c32x_V3a6qk&t=617s)  
 ▶ [You Can't Just Farm (Midknight), 11:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=705s)  
+▶ [How to Position (Midknight), 9:48](https://www.youtube.com/watch?v=c32x_V3a6qk&t=588s)  
 
-## 10. Passe par les caisses quand tu te déplaces
+## 18. Passe par les caisses quand tu te déplaces
 
 Choisis un trajet avec des caisses et des soins : tu gagnes des souls et tu vois où sont les ennemis avant d'attaquer.
 
@@ -125,7 +238,7 @@ Choisis un trajet avec des caisses et des soins : tu gagnes des souls et tu vois
 ▶ [You Can't Just Farm (Midknight), 4:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=255s)  
 ▶ [You Can't Just Farm (Midknight), 4:26](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=266s)  
 
-## 11. Frappe quand il a utilisé ses compétences
+## 19. Frappe quand il a utilisé ses compétences
 
 Dès que l'ennemi gaspille ses compétences sur les sbires, échange des dégâts, surtout si ta vague est là.
 
@@ -138,9 +251,11 @@ Dès que l'ennemi gaspille ses compétences sur les sbires, échange des dégât
 ▶ [You Can't Just Farm (Midknight), 1:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=105s)  
 ▶ [You Can't Just Farm (Midknight), 1:20](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=80s)  
 
-## 12. Attention aux sbires ennemis
+## 20. Attention aux sbires ennemis
 
 Ne reste pas à découvert devant leur vague.
+
+**Détails :** À l'inverse, s'il s'avance au milieu de tes sbires, frappe-le : ils tirent avec toi.
 
 **Erreur fréquente :** Oublier leurs tirs : 200 PV perdus rien qu'avec ça dans la partie analysée.
 
@@ -148,8 +263,9 @@ Ne reste pas à découvert devant leur vague.
 
 ▶ [You Can't Just Farm (Midknight), 0:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=45s)  
 ▶ [The Only Lane Guide (Shotty), 3:55](https://www.youtube.com/watch?v=SNmByf4pHHs&t=235s)  
+▶ [You Can't Just Farm (Midknight), 1:34](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=94s)  
 
-## 13. Trop bas en PV : rentre
+## 21. Trop bas en PV : rentre
 
 Mieux vaut un aller-retour à la base que mourir sous ton Guardian.
 
@@ -158,8 +274,9 @@ Mieux vaut un aller-retour à la base que mourir sous ton Guardian.
 **Corrige :** morts avant 9 min, morts à peine revenu
 
 ▶ [You Can't Just Farm (Midknight), 3:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=225s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 34:45](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2085s)  
 
-## 14. Tu perds la course aux vagues : Monster Rounds
+## 22. Tu perds la course aux vagues : Monster Rounds
 
 Si leurs vagues avancent plus vite que les tiennes, achète-le tôt.
 
@@ -171,8 +288,10 @@ Si leurs vagues avancent plus vite que les tiennes, achète-le tôt.
 
 ▶ [How to Position (Midknight), 34:30](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2070s)  
 ▶ [10 Tips Paradox (Ando), 1:15](https://www.youtube.com/watch?v=OBudvZQlCpc&t=75s)  
+▶ [How to Win Your Lane (Metro Deadlock), 5:49](https://www.youtube.com/watch?v=cvj2B44dt10&t=349s)  
+▶ [How to Win Your Lane (Metro Deadlock), 14:14](https://www.youtube.com/watch?v=cvj2B44dt10&t=854s)  
 
-## 15. Attends ton moment fort
+## 23. Attends ton moment fort
 
 Repère quand ton héros devient dangereux (une compétence, un objet) et garde les vrais échanges pour ce moment.
 
@@ -184,7 +303,7 @@ Repère quand ton héros devient dangereux (une compétence, un objet) et garde 
 
 ▶ [The Only Lane Guide (Shotty), 1:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=100s)  
 
-## 16. Tu perds tes échanges : deuxième objet défensif
+## 24. Tu perds tes échanges : deuxième objet défensif
 
 Ton deuxième achat doit te garder en vie, pas ajouter des dégâts.
 
@@ -195,8 +314,9 @@ Ton deuxième achat doit te garder en vie, pas ajouter des dégâts.
 **Corrige :** morts avant 9 min
 
 ▶ [The Only Lane Guide (Shotty), 6:55](https://www.youtube.com/watch?v=SNmByf4pHHs&t=415s)  
+▶ [How to Win Your Lane (Metro Deadlock), 5:27](https://www.youtube.com/watch?v=cvj2B44dt10&t=327s)  
 
-## 17. Soigne-toi en cassant des caisses
+## 25. Soigne-toi en cassant des caisses
 
 Si tu as Healing Rite ou de la régénération, fais le tour des caisses pendant que ta vie remonte.
 
@@ -206,7 +326,7 @@ Si tu as Healing Rite ou de la régénération, fais le tour des caisses pendant
 
 ▶ [The Only Lane Guide (Shotty), 7:30](https://www.youtube.com/watch?v=SNmByf4pHHs&t=450s)  
 
-## 18. Retiens les horaires du début
+## 26. Retiens les horaires du début
 
 Connais-les par cœur pour y être avant l'ennemi.
 
@@ -220,7 +340,7 @@ Connais-les par cœur pour y être avant l'ennemi.
 ▶ [The Only Lane Guide (Shotty), 7:25](https://www.youtube.com/watch?v=SNmByf4pHHs&t=445s)  
 ▶ [The Only Lane Guide (Shotty), 9:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=580s)  
 
-## 19. Sers-toi du petit camp comme d'un piège
+## 27. Sers-toi du petit camp comme d'un piège
 
 Si ton héros le vide lentement, laisse l'ennemi s'en approcher et tire-lui dessus pendant qu'il est occupé.
 
@@ -231,7 +351,7 @@ Si ton héros le vide lentement, laisse l'ennemi s'en approcher et tire-lui dess
 ▶ [The Only Lane Guide (Shotty), 6:10](https://www.youtube.com/watch?v=SNmByf4pHHs&t=370s)  
 ▶ [The Only Lane Guide (Shotty), 6:15](https://www.youtube.com/watch?v=SNmByf4pHHs&t=375s)  
 
-## 20. On te plonge sous ton Guardian : monte sur le toit
+## 28. On te plonge sous ton Guardian : monte sur le toit
 
 Dès qu'ils montent l'escalier vers toi, grimpe sur le toit d'à côté et tourne autour. S'ils te suivent, le Guardian leur tire dessus.
 
@@ -245,7 +365,7 @@ Dès qu'ils montent l'escalier vers toi, grimpe sur le toit d'à côté et tourn
 ▶ [The Only Lane Guide (Shotty), 12:13](https://www.youtube.com/watch?v=SNmByf4pHHs&t=733s)  
 ▶ [The Only Lane Guide (Shotty), 11:48](https://www.youtube.com/watch?v=SNmByf4pHHs&t=708s)  
 
-## 21. Ton Guardian est perdu ? Garde ta vie
+## 29. Ton Guardian est perdu ? Garde ta vie
 
 Si le défendre peut te tuer, recule et laisse-le tomber.
 
@@ -257,7 +377,7 @@ Si le défendre peut te tuer, recule et laisse-le tomber.
 
 ▶ [The Only Lane Guide (Shotty), 15:00](https://www.youtube.com/watch?v=SNmByf4pHHs&t=900s)  
 
-## 22. À 4:50, nettoie la vague, puis prends le bonus du pont
+## 30. À 4:50, nettoie la vague, puis prends le bonus du pont
 
 Dépense tes souls, tue toute la vague à 4:50, puis sois au pont à 5:00 pile.
 
@@ -271,8 +391,9 @@ Dépense tes souls, tue toute la vague à 4:50, puis sois au pont à 5:00 pile.
 ▶ [The Only Lane Guide (Shotty), 10:00](https://www.youtube.com/watch?v=SNmByf4pHHs&t=600s)  
 ▶ [The Only Lane Guide (Shotty), 10:46](https://www.youtube.com/watch?v=SNmByf4pHHs&t=646s)  
 ▶ [The Only Lane Guide (Shotty), 11:16](https://www.youtube.com/watch?v=SNmByf4pHHs&t=676s)  
+▶ [The Only Lane Guide (Shotty), 10:35](https://www.youtube.com/watch?v=SNmByf4pHHs&t=635s)  
 
-## 23. Dépense tes souls avant de te battre
+## 31. Dépense tes souls avant de te battre
 
 Tu reviens des caisses ou des camps ? Passe acheter avant de reprendre le combat.
 
@@ -286,7 +407,7 @@ Tu reviens des caisses ou des camps ? Passe acheter avant de reprendre le combat
 ▶ [The Only Lane Guide (Shotty), 10:16](https://www.youtube.com/watch?v=SNmByf4pHHs&t=616s)  
 ▶ [The Only Lane Guide (Shotty), 10:00](https://www.youtube.com/watch?v=SNmByf4pHHs&t=600s)  
 
-## 24. Cale tes sorties sur les vagues : toutes les 30 secondes
+## 32. Cale tes sorties sur les vagues : toutes les 30 secondes
 
 Vague tuée ? Tu as 15 à 20 secondes pour des caisses, puis tu reviens pour la suivante.
 
@@ -299,8 +420,9 @@ Vague tuée ? Tu as 15 à 20 secondes pour des caisses, puis tu reviens pour la 
 ▶ [The Only Lane Guide (Shotty), 20:39](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1239s)  
 ▶ [The Only Lane Guide (Shotty), 20:27](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1227s)  
 ▶ [The Only Lane Guide (Shotty), 22:20](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1340s)  
+▶ [How to Win Your Lane (Metro Deadlock), 1:30](https://www.youtube.com/watch?v=cvj2B44dt10&t=90s)  
 
-## 25. À 5 minutes, passe par les égouts
+## 33. À 5 minutes, passe par les égouts
 
 Descends l'escalier juste derrière ton Guardian : les caisses des égouts viennent d'apparaître.
 
@@ -312,7 +434,7 @@ Descends l'escalier juste derrière ton Guardian : les caisses des égouts vienn
 
 ▶ [The Only Lane Guide (Shotty), 21:35](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1295s)  
 
-## 26. Au milieu : un sur le pont, un dessous
+## 34. Au milieu : un sur le pont, un dessous
 
 Avec Paradox, prends le pont. Avec Violet, joue dessous : celui qui a le plus de vie ou tire de près descend.
 
@@ -328,7 +450,7 @@ Avec Paradox, prends le pont. Avec Violet, joue dessous : celui qui a le plus de
 ▶ [The Only Lane Guide (Shotty), 16:45](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1005s)  
 ▶ [The Only Lane Guide (Shotty), 20:00](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1200s)  
 
-## 27. La petite pièce à côté de la lane est un piège
+## 35. La petite pièce à côté de la lane est un piège
 
 N'y va pas tôt dans la partie. À partir de 8 minutes, prends plutôt les deux machines ensemble au fond de la jungle.
 
@@ -343,7 +465,7 @@ N'y va pas tôt dans la partie. À partir de 8 minutes, prends plutôt les deux 
 ▶ [The Only Lane Guide (Shotty), 23:28](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1408s)  
 ▶ [The Only Lane Guide (Shotty), 23:36](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1416s)  
 
-## 28. La vague d'abord, le combat ensuite
+## 36. La vague d'abord, le combat ensuite
 
 Tue leurs sbires avant d'attaquer le héros. Tant qu'ils sont en vie, ils te tirent dessus et te font perdre l'échange.
 
@@ -357,7 +479,7 @@ Tue leurs sbires avant d'attaquer le héros. Tant qu'ils sont en vie, ils te tir
 ▶ [How to Win Your Lane (Metro Deadlock), 0:30](https://www.youtube.com/watch?v=cvj2B44dt10&t=30s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 1:15](https://www.youtube.com/watch?v=cvj2B44dt10&t=75s)  
 
-## 29. Orbe disputée : mets-toi devant, puis frappe-la
+## 37. Orbe disputée : mets-toi devant, puis frappe-la
 
 Saute entre l'ennemi et ton orbe : ton corps arrête ses tirs. Puis prends-la d'un coup de mêlée.
 
@@ -371,7 +493,7 @@ Saute entre l'ennemi et ton orbe : ton corps arrête ses tirs. Puis prends-la d'
 ▶ [How to Win Your Lane (Metro Deadlock), 2:00](https://www.youtube.com/watch?v=cvj2B44dt10&t=120s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 2:15](https://www.youtube.com/watch?v=cvj2B44dt10&t=135s)  
 
-## 30. Blessé ? Écarte ton allié de l'orbe de soin
+## 38. Blessé ? Écarte ton allié de l'orbe de soin
 
 Le sbire soigneur lâche un soin vert, partagé entre ceux qui sont à côté. Demande à ton allié de s'éloigner pour tout prendre.
 
@@ -384,7 +506,7 @@ Le sbire soigneur lâche un soin vert, partagé entre ceux qui sont à côté. D
 ▶ [How to Win Your Lane (Metro Deadlock), 4:55](https://www.youtube.com/watch?v=cvj2B44dt10&t=295s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 4:30](https://www.youtube.com/watch?v=cvj2B44dt10&t=270s)  
 
-## 31. À deux : l'un nettoie, l'autre frappe
+## 39. À deux : l'un nettoie, l'autre frappe
 
 Celui qui tue le plus vite les sbires s'occupe de la vague. L'autre tire sur les héros.
 
@@ -398,11 +520,11 @@ Celui qui tue le plus vite les sbires s'occupe de la vague. L'autre tire sur les
 ▶ [Rank #1 Player Teaches Lane (AVG), 25:41](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1541s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 25:00](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1500s)  
 
-## 32. À 2:00, prends ton petit camp
+## 40. À 2:00, prends ton petit camp
 
 Pars un peu avant, pour le vider dès qu'il apparaît. Ensuite, rentre te soigner si tu es blessé : ton allié prend la vague.
 
-**Détails :** Revenir avec toute ta vie vaut plus que quelques souls : c'est l'avantage le plus important de la lane, selon AVG.
+**Détails :** Revenir avec toute ta vie vaut plus que quelques souls : c'est l'avantage le plus important de la lane, selon AVG. Ton héros vide un camp d'un coup, comme Mo & Krill ? Tu peux aussi aller voler le leur.
 
 **Erreur fréquente :** Laisser l'ennemi le prendre, ou rester blessé en lane pour quelques souls de plus.
 
@@ -412,8 +534,9 @@ Pars un peu avant, pour le vider dès qu'il apparaît. Ensuite, rentre te soigne
 ▶ [Rank #1 Player Teaches Lane (AVG), 34:10](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2050s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 34:45](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2085s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 10:48](https://www.youtube.com/watch?v=gqufCrjMaOY&t=648s)  
+▶ [The Only Lane Guide (Shotty), 5:35](https://www.youtube.com/watch?v=SNmByf4pHHs&t=335s)  
 
-## 33. Tu gagnes ta lane ? Tire sur le Guardian
+## 41. Tu gagnes ta lane ? Tire sur le Guardian
 
 Pousse la vague, avance avec elle et tire sur le Guardian. Un héros se soigne, un Guardian jamais.
 
@@ -427,12 +550,19 @@ Pousse la vague, avance avec elle et tire sur le Guardian. Un héros se soigne, 
 ▶ [Rank #1 Player Teaches Lane (AVG), 31:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1875s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 7:40](https://www.youtube.com/watch?v=cvj2B44dt10&t=460s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 39:30](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2370s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 28:01](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1681s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 28:41](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1721s)  
+▶ [How to Win Your Lane (Metro Deadlock), 8:19](https://www.youtube.com/watch?v=cvj2B44dt10&t=499s)  
+▶ [How to Win Your Lane (Metro Deadlock), 8:44](https://www.youtube.com/watch?v=cvj2B44dt10&t=524s)  
+▶ [How to Win Your Lane (Metro Deadlock), 9:47](https://www.youtube.com/watch?v=cvj2B44dt10&t=587s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 18:10](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1090s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 37:10](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2230s)  
 
-## 34. Ta lane est perdue ? Va aider une autre
+## 42. Ta lane est perdue ? Va aider une autre
 
 Tu ne peux ni les battre ni sauver ton Guardian ? Pars attaquer une autre lane. Ton allié reste et prend toutes les souls de la vague.
 
-**Détails :** Avant de partir, vérifie que ton allié peut tenir seul sans mourir. Dans l'exemple, il finit avec 600 souls d'avance sur ses deux adversaires.
+**Détails :** Avant de partir, vérifie que ton allié peut tenir seul sans mourir. Dans l'exemple, il finit avec 600 souls d'avance sur ses deux adversaires. Repère simple : si ton Guardian doit tomber dans les 2 minutes même avec toi, pars.
 
 **Erreur fréquente :** Attendre sous ton Guardian en perdant un peu plus à chaque vague.
 
@@ -442,3 +572,221 @@ Tu ne peux ni les battre ni sauver ton Guardian ? Pars attaquer une autre lane. 
 ▶ [Rank #1 Player Teaches Lane (AVG), 11:05](https://www.youtube.com/watch?v=gqufCrjMaOY&t=665s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 8:35](https://www.youtube.com/watch?v=gqufCrjMaOY&t=515s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 16:05](https://www.youtube.com/watch?v=gqufCrjMaOY&t=965s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 9:05](https://www.youtube.com/watch?v=gqufCrjMaOY&t=545s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 14:45](https://www.youtube.com/watch?v=gqufCrjMaOY&t=885s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 15:09](https://www.youtube.com/watch?v=gqufCrjMaOY&t=909s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 15:38](https://www.youtube.com/watch?v=gqufCrjMaOY&t=938s)  
+
+## 43. Ton ultime est prêt, pas le sien ? Attaque
+
+C'est ton meilleur moment : force un combat avant qu'il ait le sien. Il vient de rater son ultime ? Avance aussi.
+
+**Détails :** Regarde aussi les souls : l'ultime arrive vers 3 000 ou 4 000 souls au total, selon Metro. Pour AVG, l'ultime d'en face est la première chose à surveiller : c'est la plus facile à voir.
+
+**Erreur fréquente :** Garder ton ultime en attendant le moment parfait. Pendant ce temps, il récupère le sien.
+
+**Corrige :** souls à 9 min, participation aux kills
+
+▶ [Rank #1 Player Teaches Lane (AVG), 17:10](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1030s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 19:10](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1150s)  
+▶ [How to Win Your Lane (Metro Deadlock), 13:08](https://www.youtube.com/watch?v=cvj2B44dt10&t=788s)  
+▶ [How to Win Your Lane (Metro Deadlock), 13:48](https://www.youtube.com/watch?v=cvj2B44dt10&t=828s)  
+
+## 44. Il revient tout juste en lane ? Attaque-le
+
+Un ennemi qui revient vite par la tyrolienne n'a pas toujours toute sa vie. Et il ne peut plus rentrer rapidement. Mets-lui la pression dès son arrivée.
+
+**Détails :** Son accélération sur la tyrolienne met du temps à revenir : s'il repart se soigner, il abandonne sa lane. Même chose s'il revient blessé de la jungle ou d'une autre lane.
+
+**Erreur fréquente :** Le laisser reprendre ses sbires et se soigner tranquillement.
+
+**Corrige :** souls à 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 5:00](https://www.youtube.com/watch?v=gqufCrjMaOY&t=300s)  
+▶ [How to Win Your Lane (Metro Deadlock), 12:47](https://www.youtube.com/watch?v=cvj2B44dt10&t=767s)  
+
+## 45. Au milieu, sers-toi des camions
+
+Reste derrière un camion et laisse l'ennemi approcher. Quand il est tout près, sors d'un dash et frappe.
+
+**Détails :** Le camion bloque la vue et les tirs de loin. C'est encore mieux pour un héros fort de près. Paradox peut sortir avec Kinetic Carbine déjà chargée.
+
+**Erreur fréquente :** Rester debout au milieu de la route, sans rien devant toi.
+
+**Corrige :** morts avant 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 24:30](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1470s)  
+
+## 46. Au milieu, va prendre leur healing bat
+
+Tu es blessé et l'adversaire est loin ? Prends le conduit d'air près du pont, saute vers le toit d'en face, puis laisse-toi tomber sur leur bat.
+
+**Détails :** Tu te soignes, et lui perd son soin. Casse les caisses sur le chemin du retour. La vidéo montre ce trajet en partant du côté Hidden King.
+
+**Erreur fréquente :** Y aller sans savoir où est ton adversaire.
+
+**Corrige :** morts avant 9 min
+
+▶ [Your Lane Has 2 Healing Bats (Mightycookie), 4:03](https://www.youtube.com/watch?v=qdhDH57b-vw&t=243s)  
+
+## 47. Prends une healing bat sans quitter la tyrolienne
+
+Sur la lane verte, une bat est suspendue près des arbres, le long de la tyrolienne. En passant à côté, fais un dash sur le côté pour l'attraper.
+
+**Détails :** Tu te soignes en revenant de la base, sans perdre de temps.
+
+**Erreur fréquente :** Descendre au sol pour la chercher : tu perds toute ta vitesse.
+
+**Corrige :** morts avant 9 min
+
+▶ [All About Healing Snacks In 3 Minutes, 1:56](https://www.youtube.com/watch?v=z_qu1o2SxIc&t=116s)  
+
+## 48. Tu défends ? Casse des caisses en même temps
+
+Ils poussent chez toi : celui de vous deux qui nettoie le plus vite garde la vague. L'autre va prendre des caisses ou un camp. Défendre sans rien gagner, c'est perdre plus lentement.
+
+**Détails :** Si tu mènes, c'est l'inverse : reste et garde la pression. Les vidéos ne sont pas d'accord sur le reste. AVG conseille de gêner l'ennemi quand il va aux caisses. Metro préfère éviter le combat quand tu es en retard.
+
+**Erreur fréquente :** Rester à deux sous ton Guardian, sans rien farmer.
+
+**Corrige :** souls à 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 5:45](https://www.youtube.com/watch?v=gqufCrjMaOY&t=345s)  
+▶ [How to Win Your Lane (Metro Deadlock), 14:23](https://www.youtube.com/watch?v=cvj2B44dt10&t=863s)  
+▶ [How to Win Your Lane (Metro Deadlock), 9:02](https://www.youtube.com/watch?v=cvj2B44dt10&t=542s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 7:45](https://www.youtube.com/watch?v=gqufCrjMaOY&t=465s)  
+
+## 49. Lane à égalité : chacun son côté pour les caisses
+
+Après 3 minutes, videz la vague ensemble. Puis partez chacun d'un côté casser quelques caisses, et revenez pour la vague suivante.
+
+**Détails :** Reste à couvert le reste du temps. Contre de bons joueurs, ne pars pas longtemps : ils plongent vite sur celui qui reste seul.
+
+**Erreur fréquente :** Chercher un gros combat alors que personne n'a l'avantage, et prendre des dégâts pour rien.
+
+**Corrige :** souls à 9 min
+
+▶ [How to Win Your Lane (Metro Deadlock), 11:04](https://www.youtube.com/watch?v=cvj2B44dt10&t=664s)  
+▶ [How to Win Your Lane (Metro Deadlock), 10:52](https://www.youtube.com/watch?v=cvj2B44dt10&t=652s)  
+▶ [The Only Lane Guide (Shotty), 22:20](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1340s)  
+
+## 50. Attends que les sbires se regroupent, puis lance ta compétence
+
+Une compétence de zone bien placée touche trois ou quatre sbires d'un coup. Attends qu'ils soient serrés, puis lance-la au centre.
+
+**Détails :** Au milieu, ils restent groupés tout seuls. Sur les lanes de côté, ils s'écartent autour des piliers : profite d'un coin de mur où ils se tassent.
+
+**Erreur fréquente :** La lancer sur un sbire isolé, et finir toute la vague au tir.
+
+**Corrige :** sbires tués à 9 min, souls à 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 25:00](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1500s)  
+▶ [You Can't Just Farm (Midknight), 15:24](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=924s)  
+▶ [How to Position (Midknight), 35:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2110s)  
+
+## 51. Cache-toi, puis casse ses orbes
+
+Vague poussée ? Passe derrière un mur : il croit que tu es parti. Quand il tue un sbire sans surveiller l'orbe, ressors et détruis-la.
+
+**Détails :** Beaucoup de joueurs se relâchent quand ils se croient seuls. Mais prends d'abord tes orbes à toi : elles rapportent plus sûrement.
+
+**Erreur fréquente :** Rester toujours visible : il protège chacune de ses orbes.
+
+**Corrige :** souls à 9 min
+
+▶ [How to Win Your Lane (Metro Deadlock), 3:30](https://www.youtube.com/watch?v=cvj2B44dt10&t=210s)  
+▶ [How to Win Your Lane (Metro Deadlock), 2:15](https://www.youtube.com/watch?v=cvj2B44dt10&t=135s)  
+
+## 52. 800 souls : achète ton premier objet
+
+Dès que tu as 800 souls, pousse ta vague, puis passe à la boutique de ta lane.
+
+**Détails :** Plus tu achètes tôt, plus l'objet te sert longtemps. Pousse la vague avant de partir, sinon tu perds des sbires.
+
+**Erreur fréquente :** Rester en lane avec tes souls en poche : l'adversaire devient plus fort avant toi.
+
+**Corrige :** souls à 9 min, souls à 20 min
+
+▶ [How to Win Your Lane (Metro Deadlock), 5:18](https://www.youtube.com/watch?v=cvj2B44dt10&t=318s)  
+▶ [How to Win Your Lane (Metro Deadlock), 5:05](https://www.youtube.com/watch?v=cvj2B44dt10&t=305s)  
+
+## 53. Choisis ton premier objet selon ton plan
+
+Demande-toi ce que tu veux faire sur cette lane, puis achète l'objet qui t'y aide.
+
+**Détails :** AVG prend parfois Monster Rounds avant High-Velocity Rounds, quand il veut faire tomber le Guardian vite. Rebuttal ne sert que si tu réussis tes parades. Tous coûtent 800 souls.
+
+**Erreur fréquente :** Acheter toujours le même, sans regarder qui est en face.
+
+**Corrige :** souls à 9 min, dégâts aux structures
+
+▶ [Rank #1 Player Teaches Lane (AVG), 28:59](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1739s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 30:55](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1855s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 23:35](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1415s)  
+▶ [How to Win Your Lane (Metro Deadlock), 6:01](https://www.youtube.com/watch?v=cvj2B44dt10&t=361s)  
+▶ [How to Win Your Lane (Metro Deadlock), 6:11](https://www.youtube.com/watch?v=cvj2B44dt10&t=371s)  
+
+## 54. Grosse vague sous ton Guardian : reste à l'abri
+
+Reste derrière ton Guardian et tue les sbires un par un, le plus vite possible. Ne cours pas dans la rue par peur de le perdre.
+
+**Détails :** Avec quatre sbires ou plus à chaque vague, ton Guardian tombe vite. À l'inverse, envoie-leur une grosse vague et guette celui qui panique.
+
+**Erreur fréquente :** Paniquer et sortir à découvert : c'est là que l'ennemi te tue.
+
+**Corrige :** morts avant 9 min, sbires tués à 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 38:00](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2280s)  
+▶ [The Only Lane Guide (Shotty), 11:48](https://www.youtube.com/watch?v=SNmByf4pHHs&t=708s)  
+▶ [How to Win Your Lane (Metro Deadlock), 14:04](https://www.youtube.com/watch?v=cvj2B44dt10&t=844s)  
+
+## 55. Ton Guardian tombe en premier ? Rien n'est perdu
+
+Compte tes avantages : souls, vie, ultime, objets. Il t'en reste un ? Sers-t'en tout de suite pour attaquer leur Guardian.
+
+**Détails :** Pour AVG, ce qui compte, c'est l'écart de souls entre vous. Perdre ton Guardian avant eux n'empêche pas de gagner la lane.
+
+**Erreur fréquente :** Te décourager et ne plus mettre aucune pression.
+
+**Corrige :** dégâts aux structures, souls à 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 4:01](https://www.youtube.com/watch?v=gqufCrjMaOY&t=241s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 3:30](https://www.youtube.com/watch?v=gqufCrjMaOY&t=210s)  
+
+## 56. Il part aux caisses ? Frappe son Guardian
+
+S'il s'en va après chaque vague, pousse la tienne plus vite. Puis tire sur son Guardian pendant qu'il n'est pas là.
+
+**Détails :** Quelques tirs à chaque absence suffisent : à force, le Guardian tombe tôt.
+
+**Erreur fréquente :** Le laisser farmer ses caisses sans que ça lui coûte rien.
+
+**Corrige :** dégâts aux structures, souls à 9 min
+
+▶ [How to Win Your Lane (Metro Deadlock), 11:34](https://www.youtube.com/watch?v=cvj2B44dt10&t=694s)  
+
+## 57. Plonger sous leur Guardian : seulement si tu peux ressortir
+
+Il est presque mort et ton héros sait fuir ou encaisser ? Vas-y. Sinon, reste derrière et tire sur le Guardian.
+
+**Détails :** Yamato et Apollo savent plonger. Un héros lourd ou sans fuite n'y va que si l'ennemi est à un tir de mourir. Le pire est d'hésiter, et de ne faire ni l'un ni l'autre.
+
+**Erreur fréquente :** Mourir en le tuant : un partout, et c'est celui qui était en retard qui y gagne.
+
+**Corrige :** morts avant 9 min, dégâts aux structures
+
+▶ [Rank #1 Player Teaches Lane (AVG), 37:20](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2240s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 36:50](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2210s)  
+▶ [How to Win Your Lane (Metro Deadlock), 9:32](https://www.youtube.com/watch?v=cvj2B44dt10&t=572s)  
+
+## 58. Leur vague reste collée à leur Guardian ? N'y va pas seul
+
+Ils laissent mourir les sbires près de chez eux, sans les pousser. Appelle ton allié avant d'aller chercher tes souls.
+
+**Détails :** On appelle ça geler la vague. Ça arrive surtout quand ton allié est parti aux caisses.
+
+**Erreur fréquente :** T'avancer seul pour quelques sbires : tu es loin de chez toi, et ils sont deux.
+
+**Corrige :** morts seul en zone ennemie, morts en infériorité, morts avant 9 min
+
+▶ [The Only Lane Guide (Shotty), 11:34](https://www.youtube.com/watch?v=SNmByf4pHHs&t=694s)  

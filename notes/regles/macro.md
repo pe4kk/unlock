@@ -4,6 +4,8 @@
 
 Après un combat gagné, prends un objectif. Et ne lâche pas deux Walkers pour deux kills.
 
+**Détails :** Vers 10 minutes, garde surtout le Guardian du milieu : il donne plus de contrôle sur la carte qu'un simple kill.
+
 **Erreur fréquente :** Courir après un dernier ennemi pendant que les structures tombent.
 
 **Corrige :** dégâts aux structures
@@ -20,6 +22,7 @@ Avant d'avancer sur une lane, regarde combien d'ennemis tu vois sur la carte. S'
 **Corrige :** morts seul en zone ennemie, morts en infériorité
 
 ▶ [How to Position (Midknight), 21:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1275s)  
+▶ [How To Siege Walkers (AVG), 14:35](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=875s)  
 
 ## 3. Attaque le côté où ils ne sont pas
 
@@ -31,6 +34,7 @@ Quand les ennemis se regroupent d'un côté, prends quelque chose de l'autre : l
 
 ▶ [You Can't Just Farm (Midknight), 13:35](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=815s)  
 ▶ [How To Siege Walkers (AVG), 14:15](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=855s)  
+▶ [How To Siege Walkers (AVG), 4:45](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=285s)  
 
 ## 4. Achète au Secret Shop si tu as encore ta vie
 
@@ -42,6 +46,7 @@ Pas besoin de soin ? Achète au Secret Shop le plus proche et reste dans l'actio
 
 ▶ [How to Position (Midknight), 21:50](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1310s)  
 ▶ [You Can't Just Farm (Midknight), 8:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=525s)  
+▶ [You Can't Just Farm (Midknight), 11:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=710s)  
 
 ## 5. Mid Boss : après un kill, vagues poussées
 
@@ -53,6 +58,7 @@ Lance-le quand vous êtes plus nombreux et que les lanes avancent.
 
 ▶ [You Can't Just Farm (Midknight), 16:43](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1003s)  
 ▶ [How to Position (Midknight), 25:35](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1535s)  
+▶ [You Can't Just Farm (Midknight), 16:53](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1013s)  
 
 ## 6. Ils ont le Rejuvenator : joue prudent
 
@@ -99,12 +105,13 @@ Vide les camps de jungle et casse les caisses pendant tes déplacements.
 
 ▶ [You Can't Just Farm (Midknight), 15:08](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=908s)  
 ▶ [You Can't Just Farm (Midknight), 4:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=255s)  
+▶ [You Can't Just Farm (Midknight), 21:24](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1284s)  
 
 ## 10. Lane gagnée : va jouer chez eux
 
 Leur Guardian est tombé avant 8 minutes ? Entre dans leur jungle et va aider une autre lane.
 
-**Détails :** Tu es plus fort que ton adversaire, donc sûrement aussi que ceux des autres lanes. Garde toujours de l'endurance pour t'enfuir : mourir chez eux annule tout.
+**Détails :** Tu es plus fort que ton adversaire, donc sûrement aussi que ceux des autres lanes. Garde toujours de l'endurance pour t'enfuir : mourir chez eux annule tout. Leur Guardian résiste, trop bien défendu ? Pousse ta vague et va quand même aider ailleurs.
 
 **Erreur fréquente :** Rester sur la lane gagnée, sans rien en faire.
 
@@ -112,6 +119,8 @@ Leur Guardian est tombé avant 8 minutes ? Entre dans leur jungle et va aider un
 
 ▶ [The Only Lane Guide (Shotty), 15:51](https://www.youtube.com/watch?v=SNmByf4pHHs&t=951s)  
 ▶ [The Only Lane Guide (Shotty), 16:25](https://www.youtube.com/watch?v=SNmByf4pHHs&t=985s)  
+▶ [How to Win Your Lane (Metro Deadlock), 8:00](https://www.youtube.com/watch?v=cvj2B44dt10&t=480s)  
+▶ [How to Win Your Lane (Metro Deadlock), 10:18](https://www.youtube.com/watch?v=cvj2B44dt10&t=618s)  
 
 ## 11. Seul en file : garde les bonus permanents
 
@@ -128,7 +137,7 @@ Un bonus permanent est libre ? Prends-le pour toi.
 
 Pousse la vague jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur réponse. Puis recule, et recommence à la vague suivante.
 
-**Détails :** Un petit avantage suffit : ton ultime prêt, ou un défenseur blessé. Ils se cachent presque toujours derrière ses jambes ou sur le rebord à sa gauche : vise là. Au milieu, attends-toi à voir toute l'équipe arriver.
+**Détails :** Un petit avantage suffit : ton ultime prêt, ou un défenseur blessé. Ils se cachent presque toujours derrière ses jambes ou sur le rebord à sa gauche : vise là. Au milieu, attends-toi à voir toute l'équipe arriver. Une fois tombé, leurs camps de ce côté deviennent faciles à prendre.
 
 **Erreur fréquente :** Vouloir le finir d'un coup, sans ta vague : ils t'attendent dessous, plus résistants.
 
@@ -138,3 +147,109 @@ Pousse la vague jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur
 ▶ [How To Siege Walkers (AVG), 9:10](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=550s)  
 ▶ [How To Siege Walkers (AVG), 8:50](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=530s)  
 ▶ [How To Siege Walkers (AVG), 5:30](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=330s)  
+▶ [How To Siege Walkers (AVG), 5:50](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=350s)  
+▶ [How To Siege Walkers (AVG), 8:15](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=495s)  
+▶ [How To Siege Walkers (AVG), 6:45](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=405s)  
+
+## 13. Un ennemi seul sur un côté : allez-y à plusieurs
+
+Il pousse une lane loin de son équipe ? Appelle un allié et arrivez ensemble, par surprise.
+
+**Détails :** Attends près du centre plutôt que sur une lane de côté : tu peux surveiller les deux côtés et arriver vite.
+
+**Erreur fréquente :** Le laisser farmer tranquille, ou aller le défier seul.
+
+**Corrige :** participation aux kills
+
+▶ [How to Position (Midknight), 16:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=970s)  
+▶ [How to Position (Midknight), 15:25](https://www.youtube.com/watch?v=c32x_V3a6qk&t=925s)  
+
+## 14. Vague poussée jusqu'au Walker : décide tout de suite
+
+Tu as deux bons choix : partir aider ton équipe ailleurs, ou rester battre le défenseur s'il est seul. Choisis avant qu'ils réagissent.
+
+**Détails :** Ne compte pas trop sur des inconnus pour te suivre. Et contre de très bons joueurs, ton départ se devine : ils te suivent, et vous vous retrouvez à six contre six.
+
+**Erreur fréquente :** Rester là sans but : tu perds les quelques secondes que tu viens de gagner.
+
+**Corrige :** dégâts aux structures, participation aux kills
+
+▶ [How To Siege Walkers (AVG), 10:27](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=627s)  
+▶ [How To Siege Walkers (AVG), 11:40](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=700s)  
+▶ [How To Siege Walkers (AVG), 12:40](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=760s)  
+
+## 15. Rift : soyez tous là quand il s'ouvre
+
+Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gagner ta lane ? Vas-y directement.
+
+**Détails :** Dans la partie analysée, un Rift s'ouvre à 30:15 et l'équipe n'est pas en place. Tu es trop loin pour venir ? C'est souvent le bon moment pour un Walker : presque tout le monde regarde ailleurs.
+
+**Erreur fréquente :** Y aller seul, ou arriver quand le combat a déjà commencé.
+
+▶ [You Can't Just Farm (Midknight), 30:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1815s)  
+▶ [You Can't Just Farm (Midknight), 9:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=555s)  
+▶ [You Can't Just Farm (Midknight), 29:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1795s)  
+▶ [How To Siege Walkers (AVG), 4:45](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=285s)  
+
+## 16. Tu es en avance ? Quitte tes camps du fond
+
+Sers-toi de ton avance pendant que tu l'as : va chercher un Walker, un duel ou le Rift.
+
+**Détails :** Le Walker est souvent le plus simple : moins disputé que le reste, il oblige l'ennemi à venir à toi. AVG assiège quand son équipe a environ 8 000 souls d'avance. À égalité, c'est celui qui défend qui a l'avantage.
+
+**Erreur fréquente :** Farmer tranquillement derrière : l'ennemi rattrape son retard.
+
+**Corrige :** dégâts aux structures
+
+▶ [How To Siege Walkers (AVG), 5:00](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=300s)  
+▶ [How To Siege Walkers (AVG), 2:50](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=170s)  
+▶ [How To Siege Walkers (AVG), 3:10](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=190s)  
+
+## 17. Après un combat, enchaîne plusieurs healing bats
+
+Au lieu de rentrer à la base, passe par des bats proches les unes des autres. Ta vie remonte en route.
+
+**Détails :** Du côté jaune, il y en a toute une série entre la lane et la jungle. Chacune rend 14 % de ta vie. Cette vidéo parle encore de 10 % : c'était avant le patch du 26 novembre 2026.
+
+**Erreur fréquente :** En chercher une seule au hasard, puis rentrer quand même.
+
+▶ [All About Healing Snacks In 3 Minutes, 1:11](https://www.youtube.com/watch?v=z_qu1o2SxIc&t=71s)  
+▶ [All About Healing Snacks In 3 Minutes, 2:58](https://www.youtube.com/watch?v=z_qu1o2SxIc&t=178s)  
+▶ [You Can't Just Farm (Midknight), 4:26](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=266s)  
+
+## 18. Avant d'aller aider, choisis la bonne cible
+
+Va vers un ennemi trop avancé ou fragile. S'il est au fond, collé à son Guardian, choisis une autre lane.
+
+**Détails :** Dans l'exemple d'AVG, Paradox tue un ennemi au milieu, puis un autre sur la lane d'après : deux lanes vont mieux d'un coup.
+
+**Erreur fréquente :** Attaquer quelqu'un bien protégé chez lui : tu perds ton temps, et ta lane en souffre.
+
+**Corrige :** participation aux kills, souls à 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 16:23](https://www.youtube.com/watch?v=gqufCrjMaOY&t=983s)  
+▶ [How to Position (Midknight), 10:22](https://www.youtube.com/watch?v=c32x_V3a6qk&t=622s)  
+
+## 19. Il a disparu de ta lane ? Préviens les autres
+
+Il ne revient pas pour sa vague ? Dis-le tout de suite, au micro ou sur la carte. Il est peut-être parti attaquer une autre lane.
+
+**Détails :** Ça arrive surtout sur une lane calme, où il ne se passe rien.
+
+**Erreur fréquente :** Le voir partir et ne rien dire.
+
+▶ [How to Win Your Lane (Metro Deadlock), 12:06](https://www.youtube.com/watch?v=cvj2B44dt10&t=726s)  
+
+## 20. Milieu de partie : qui garde les lanes de côté ?
+
+Envoie sur les côtés ceux qui nettoient vite et survivent seuls. Violet, Seven, Deadman Danny, Vindicta ou Shiv le font bien.
+
+**Détails :** Tu joues Paradox ? Demande au micro à l'un d'eux de prendre ta place, et reste près du centre pour attraper un ennemi isolé.
+
+**Erreur fréquente :** Y laisser un héros qui n'est pas fait pour ça, comme Paradox.
+
+**Corrige :** dégâts aux structures
+
+▶ [You Can't Just Farm (Midknight), 12:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=735s)  
+▶ [How to Position (Midknight), 17:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1030s)  
+▶ [You Can't Just Farm (Midknight), 11:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=715s)  

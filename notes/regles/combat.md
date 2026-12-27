@@ -36,10 +36,13 @@ Tu lui as pris la moitié de sa vie et ça tourne mal ? Recule, tu as déjà gag
 
 Attends que l'ennemi soit assez près pour frapper.
 
+**Détails :** Surpris dans une pièce étroite, comme une boutique, la parade est ta meilleure défense.
+
 **Erreur fréquente :** Parer trop tôt, ou juste après avoir éloigné l'ennemi.
 
 ▶ [How to Position (Midknight), 26:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1570s)  
 ▶ [You Can't Just Farm (Midknight), 31:47](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1907s)  
+▶ [How to Position (Midknight), 2:08](https://www.youtube.com/watch?v=c32x_V3a6qk&t=128s)  
 
 ## 5. N'utilise pas toute ton endurance d'un coup
 
@@ -66,6 +69,8 @@ Regarde ce qui te tue le plus, puis achète l'objet qui y répond.
 ▶ [10 Tips Paradox (Ando), 1:33](https://www.youtube.com/watch?v=OBudvZQlCpc&t=93s)  
 ▶ [How to Position (Midknight), 38:05](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2285s)  
 ▶ [10 Tips Paradox (Ando), 5:21](https://www.youtube.com/watch?v=OBudvZQlCpc&t=321s)  
+▶ [You Can't Just Farm (Midknight), 33:35](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=2015s)  
+▶ [How to Position (Midknight), 33:35](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2015s)  
 
 ## 7. Tu entends l'ultime d'Ivy : rentre dans un bâtiment
 
@@ -88,3 +93,30 @@ Il lui reste très peu de vie ? Tire deux balles de plus.
 ▶ [The Only Lane Guide (Shotty), 18:52](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1132s)  
 ▶ [The Only Lane Guide (Shotty), 18:20](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1100s)  
 ▶ [The Only Lane Guide (Shotty), 18:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1120s)  
+
+## 9. Un deuxième ennemi arrive ? Pars tout de suite
+
+Tu tenais ton duel, mais quelqu'un d'autre te tire dessus. Recule immédiatement, sans chercher à finir.
+
+**Détails :** À un contre un, tu pouvais tenir. À un contre deux, même une vie pleine descend très vite.
+
+**Erreur fréquente :** Poursuivre ta cible sous les tirs du deuxième.
+
+**Corrige :** morts en infériorité, morts avant 9 min
+
+▶ [Rank #1 Player Teaches Lane (AVG), 33:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1995s)  
+▶ [How to Position (Midknight), 28:05](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1685s)  
+
+## 10. Pour fuir, prends de la hauteur
+
+Monte : une corde, un rebord, un toit. Beaucoup d'ennemis te suivent mal en hauteur.
+
+**Détails :** La vidéo le montre contre Infernus. Une tyrolienne passe à côté ? Prends-la : tu iras plus vite que ceux qui te poursuivent.
+
+**Erreur fréquente :** Courir tout droit dans la rue : tu restes facile à toucher.
+
+**Corrige :** morts
+
+▶ [How to Position (Midknight), 30:30](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1830s)  
+▶ [The Only Lane Guide (Shotty), 12:00](https://www.youtube.com/watch?v=SNmByf4pHHs&t=720s)  
+▶ [You Can't Just Farm (Midknight), 32:40](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1960s)  
