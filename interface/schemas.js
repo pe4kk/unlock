@@ -12,28 +12,27 @@ const JEU = {
   caisse: "shop/images/minimap/item_crate_spawn", urne: "shop/images/minimap/soul_jar_marker",
   "sbire et orbe": "shop/images/getting_started/lane_training_trooper_coin", logo: "shop/images/main_menu/logo_logo",
 };
-// Vraies images du jeu : YouTube sert trois vues de chaque vidéo. [vidéo, vue, cadre x, y, largeur en %, chaîne, petit cadre].
+// Vraies images du jeu, toutes de la carte « City Never Sleeps » (la minimap y montre les quartiers en carrés gris), sauf `bonus`, cadré sur l'objet seul : YouTube sert trois vues de chaque vidéo. [vidéo, vue, cadre x, y, largeur en %, chaîne, petit cadre].
 const PHOTOS = {
-  "vue d'en haut": ["VjswdS70VUQ", 1, 23, 14, 53, "The Amber Hand"],
   hauteur: ["jKqXJfRawzc", 3, 26, 22, 40, "AndrewChicken"], ruelle: ["qi8css3PxxQ", 3, 28, 27, 40, "AVG"],
-  pont: ["DEAb-LfSXq0", 1, 36, 25, 40, "Sensu"], fosse: ["rF_970WfWAc", 1, 14, 14, 64, "NitroNat2"],
-  "petite pièce": ["EM2ekxpxz60", 1, 33, 17, 45, "J Vo"], "deux machines": ["TYk1kx_rK0w", 2, 6, 10, 55, "V3sr"],
-  "machine": ["XQ9Me39F8Fw", 1, 20, 11, 57, "Djinnsenng Games", [54, 11, 24]], "égouts": ["5KYooN40m7c", 1, 20, 2, 78, "Nolker Deadlock", [68, 42, 32]],
-  barricade: ["dvs92LW8T_I", 1, 30, 4, 69, "Metro Deadlock"], avenue: ["gu0o5zaY1Ac", 1, 38, 20, 48, "Patron Saint"], place: ["lt5Lqi2ShZ4", 2, 56, 14, 44, "Side Quest"], taxi: ["FsN1rnj_VQ0", 1, 50, 12, 38, "Goober70"], boulevard: ["qsa0t5AdJKA", 3, 31, 13, 47, "Midknight"],
-  vague: ["DbunQheCEKg", 3, 20, 8, 56, "Side Quest"], sbire: ["DbunQheCEKg", 3, 14, 31, 22, "Side Quest", [30, 38, 7]], ivy: ["BV0x6QGkPcg", 2, 18, 15, 37, "Salendurrella"], "tire sur un sbire": ["lt5Lqi2ShZ4", 2, 38, 27, 30, "Side Quest"], "sbire arrive": ["cTjdCuImgUQ", 1, 56, 46, 30, "ovvcci"], "retour en lane": ["cTjdCuImgUQ", 1, 2, 22, 46, "ovvcci"], orbe: ["Qib5-898IhI", 2, 44.5, 33, 20.5, "Save Slot Replay", [54.5, 36, 12]], rue: ["QMXSA11WOAg", 2, 31, 20, 50, "TheBrakeTrain"], mur: ["QMXSA11WOAg", 1, 22, 12, 56, "TheBrakeTrain"], "lane violet": ["lz40rN-cGrY", 3, 30, 13, 44, "3 Minute Deadlock"], "living ink": ["T0jI9Uk95Qc", 3, 28, 14, 42, "Deadlock Pro Gameplay"],
+  // Nos images 3D : le fichier à la place de la vidéo, pas de chaîne.
+  pont: ["lane-pont.webp", 0, 14, 0, 80],
+  "deux machines": ["TYk1kx_rK0w", 2, 6, 10, 55, "V3sr"],
+  "machine": ["XQ9Me39F8Fw", 1, 20, 11, 57, "Djinnsenng Games", [54, 11, 24]], "égouts": ["9L0QtSVC32o", 1, 30, 12, 42, "FpvDronemancer", [34, 34, 26]],
+  avenue: ["19gKDmxn0Gc", 2, 31, 20, 46, "Midknight"], boulevard: ["qsa0t5AdJKA", 3, 31, 13, 47, "Midknight"],
+  vague: ["DbunQheCEKg", 3, 20, 8, 56, "Side Quest"], sbire: ["DbunQheCEKg", 3, 14, 31, 22, "Side Quest", [30, 38, 7]], "tire sur un sbire": ["RIJYwW_LSwE", 1, 28, 30, 32, "RyanCentral"], "sbire arrive": ["cTjdCuImgUQ", 1, 56, 46, 30, "ovvcci"], "retour en lane": ["cTjdCuImgUQ", 1, 2, 22, 46, "ovvcci"], orbe: ["Qib5-898IhI", 2, 44.5, 33, 20.5, "Save Slot Replay", [54.5, 36, 12]], "lane violet": ["lz40rN-cGrY", 3, 30, 13, 44, "3 Minute Deadlock"], "living ink": ["T0jI9Uk95Qc", 3, 28, 14, 42, "Deadlock Pro Gameplay"],
   poussee: ["ICGa6m4E_cA", 2, 31, 14, 53, "Zerggy"],
-  couloir: ["qsa0t5AdJKA", 1, 30, 12, 48, "Midknight"], angle: ["ls2P06a74HU", 2, 26, 10, 42, "Leif"], terrasse: ["D8PiCCqQo5g", 3, 21, 10, 50, "Leif"],
-  "walker de loin": ["DEAb-LfSXq0", 2, 20, 11, 75, "Sensu"], "walker entier": ["DEAb-LfSXq0", 2, 33, 15, 62, "Sensu"], walker: ["DEAb-LfSXq0", 2, 60, 12, 39, "Sensu", [66, 14, 30]],
-  "sous le guardian": ["cz3vBILDWMI", 3, 27, 19, 50, "Midknight"], toit: ["AOprsvGL9Ag", 1, 14, 12, 70, "DuckFilms"],
-  zipline: ["VZ3h-vNzXnw", 3, 2, 8, 46, "Leif", [10, 30, 26]],
-  caisse: ["X94oxlqTOU4", 3, 40, 36, 38, "M1-Demo", [42.5, 51, 14]], bonus: ["xuNED2jnEBY", 1, 28, 12, 36, "Karebu", [38, 28, 18]],
+  couloir: ["qsa0t5AdJKA", 1, 30, 12, 48, "Midknight"], angle: ["ls2P06a74HU", 2, 26, 10, 42, "Leif"],
+  "walker entier": ["3x-eogGmmdA", 2, 32, 3, 48, "MichaHil"], walker: ["3x-eogGmmdA", 2, 51, 6, 28, "MichaHil"],
+  "sous le guardian": ["8NgjimzR8HY", 2, 31, 14, 46, "Tangerine"], toit: ["AOprsvGL9Ag", 1, 14, 12, 70, "DuckFilms"],
+  zipline: ["64gI8rQOyKc", 3, 27, 13, 46, "Paz", [33, 8, 24]],
+  caisse: ["X94oxlqTOU4", 3, 40, 36, 38, "M1-Demo", [42.5, 51, 14]], bonus: ["xuNED2jnEBY", 1, 40, 27, 15, "Karebu"],
   boutique: ["N9cmZnSj_JU", 2, 4, 0, 80, "Gart", [28, 0, 40]],
 };
 // Les compteurs du jeu restés sur une photo : [x, y, largeur, hauteur] à couvrir, puis le décalage du morceau de la même photo qui les remplace, et son ombre.
 const RETOUCHES = {
-  vague: [[1, 51, 19, 18, -1, -16], [-3, -4, 106, 9, 0, 5.5]], mur: [[-6, 47.5, 20.6, 30, 52, 0, .42]], hauteur: [[-3, 58, 15, 16, 78, -9]], "vue d'en haut": [[-3, 51, 14, 21, 43, -38]], ruelle: [[-3, 55, 11, 12, 10, 0]],
-  "petite pièce": [[28, 19.5, 10.5, 7, 0, 7], [14, 30.5, 6.5, 5, 0, -6]], "tire sur un sbire": [[44, 42, 8, 6.5, 9, 0]],
-  "deux machines": [[-2, 48.5, 10, 5, 22, 0], [-3, 57, 12, 15, 21, 0], [8, 57, 10, 15, 10, 0], [27, 51, 10, 21, -10, 0], [36, 51, 8, 21, -17, 0]], machine: [[2, 49, 18, 20, 40, 0]], terrasse: [[-3, 14, 11, 6, 0, 8]],
+  vague: [[1, 51, 19, 18, -1, -16], [-3, -4, 106, 9, 0, 5.5]], hauteur: [[-3, 58, 15, 16, 78, -9]], ruelle: [[-3, 55, 11, 12, 10, 0]],
+  "deux machines": [[-2, 48.5, 10, 5, 22, 0], [-3, 57, 12, 15, 21, 0], [8, 57, 10, 15, 10, 0], [27, 51, 10, 21, -10, 0], [36, 51, 8, 21, -17, 0]], machine: [[2, 49, 18, 20, 40, 0]],
 };
 // Les problèmes sans image dans le jeu : une vie qui baisse, un contrôle, une brûlure.
 const SIGNES = {
@@ -45,9 +44,11 @@ const SIGNES = {
 function photo(nom, l, h, petit = false) {
   if (!Object.hasOwn(PHOTOS, nom)) return null;
   const [video, vue, ...reste] = PHOTOS[nom], [x, y, part] = petit && reste[4] || reste, W = 100 * l / part, H = W * 9 / 16;
-  return vignetteSvg(`https://i.ytimg.com/vi/${video}/maxres${vue}.jpg`, W / 2 - x / 100 * W, H / 2 - Math.min(y / 100 * H, H - h), W, H, {preserveAspectRatio: "none"});
+  return vignetteSvg(vue ? `https://i.ytimg.com/vi/${video}/maxres${vue}.jpg` : VUES3D + video, W / 2 - x / 100 * W, H / 2 - Math.min(y / 100 * H, H - h), W, H, {preserveAspectRatio: "none"});
 }
 const CARTE = BASE + "maps/minimap_midtown_mid.png";
+// Nos trois lanes refaites en 3D et vues de haut : chacune couvre un quart de la carte en largeur, à la même échelle que le plan du jeu.
+const VUES3D = new URL(".", document.currentScript.src).href, VUE3D = {large: .25, haut: .25 * 2368 / 2688};
 const imageDuJeu = nom => Object.hasOwn(JEU, nom) ? `${BASE}${JEU[nom]}.webp` : null;
 const COULEURS = {toi: "#e8b64c", allie: "#5aa9e6", ennemi: "#ef6f5c", neutre: "#c3cac7", bien: "#6cc79a", mal: "#ef6f5c", violet: "#a77bd8"};
 const LANES = {jaune: "#f1cc30", bleue: "#29b1cc", verte: "#59b247"};
@@ -78,6 +79,8 @@ const DECORS = {
     trait("rect", {width: L, height: h, fill: n % 2 ? "#1c2f38" : "#10171a", opacity: .55})],
   dessus: h => [trait("rect", {width: L, height: h, fill: "#2a3438"}), ...[12, h - 12].map(y => trait("line", {x1: 0, x2: L, y1: y, y2: y, stroke: "#5d6d70", "stroke-width": 3})),
     trait("line", {x1: 0, x2: L, y1: h / 2, y2: h / 2, stroke: "#4c5a5e", "stroke-width": 3, "stroke-dasharray": "18 16"})],
+  fosse: h => [trait("rect", {width: L, height: h, fill: "#4a4644"}), ...[[.47, "#5d5752"], [.42, "#2c2a2f"], [.36, "#211f26"]].map(([r, fill]) =>
+    trait("circle", {cx: L / 2, cy: h * .52, r: h * r, fill, stroke: "#767069", "stroke-width": 1.5}))],
 };
 // Écarte les pions qui se touchent, sans les emmener loin de leur vraie place.
 function ecarter(points, mini) {
@@ -135,10 +138,11 @@ function scene(s, ctx) {
 
   if (vue) {
     mettre(trait("image", {href: CARTE, x: L / 2 - vue[0] * e, y: H / 2 - vue[1] * e, width: e, height: e, transform: sens < 0 ? `rotate(180 ${L / 2} ${H / 2})` : null}));
-    if (s.plan) for (const [nom, ligne] of Object.entries(ctx.terrain?.lanes ?? {})) {  // la rue : une bande claire, et son milieu en pointillé
-      const points = ligne.map(([x, y]) => `${X(x)},${Y(y)}`).join(" "), zoom = PLAN.large / vue[2];
-      mettre(trait("polyline", {points, fill: "none", stroke: LANES[nom], "stroke-width": 46 * zoom, "stroke-linejoin": "round", opacity: .13}),
-        trait("polyline", {points, fill: "none", stroke: LANES[nom], "stroke-width": 2.5, "stroke-dasharray": "12 10", opacity: .55}));
+    if (s.plan) for (const [nom, [cx, cy]] of Object.entries(PLANS)) {  // la vraie lane, en 3D, posée pile sur le plan
+      const l = VUE3D.large * e, h = VUE3D.haut * e;
+      if (Math.abs(X(cx) - L / 2) > (l + L) / 2) continue;
+      mettre(vignetteSvg(`${VUES3D}lane-${nom}.webp`, X(cx), Y(cy), l, h, {transform: sens < 0 ? `rotate(180 ${X(cx)} ${Y(cy)})` : null}),
+        trait("rect", {width: L, height: H, fill: "#0b1114", opacity: .14}));
     }
     const t = ctx.terrain ?? {}, calques = s.calques ?? ["lanes", "structures"];
     const dedans = ([x, y]) => X(x) > -20 && X(x) < L + 20 && Y(y) > -20 && Y(y) < H + 20;
@@ -312,7 +316,7 @@ function vrai(s) {
 // Les chaînes dont viennent les photos, avec un lien vers la vidéo.
 function credits(s) {
   const noms = [s.vrai?.photo, ...(s.scenes ?? []).map(x => x.photo), ...(s.etapes ?? []).map(e => e[0].photo ?? e[0]), ...(s.lignes ?? []).flatMap(e => [e[0], e[2]]), ...(s.moments ?? []).map(e => e[1])];
-  const vues = [...new Map(noms.filter(n => n && Object.hasOwn(PHOTOS, n)).map(n => [PHOTOS[n][0], PHOTOS[n][5]]))];
+  const vues = [...new Map(noms.filter(n => n && Object.hasOwn(PHOTOS, n) && PHOTOS[n][1]).map(n => [PHOTOS[n][0], PHOTOS[n][5]]))];
   return vues.length ? el("p", "credits", vues.length > 1 ? "Images du jeu : " : "Image du jeu : ", ...vues.flatMap(([video, chaine], i) => {
     const a = el("a", "", vues.filter(v => v[1] === chaine).length > 1 ? `${chaine} (${1 + vues.slice(0, i).filter(v => v[1] === chaine).length})` : chaine); a.href = `https://www.youtube.com/watch?v=${video}`; a.target = "_blank"; a.rel = "noopener";
     return [i ? ", " : "", a];

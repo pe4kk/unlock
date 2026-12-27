@@ -150,6 +150,6 @@
   "pour": [],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1585, "quoi": "le mur sur le Rejuvenator"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1618, "quoi": "la bombe dans la fosse"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1595, "quoi": "rester en retrait"}],
   "groupe": "Objectifs",
-  "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "Reste au bord : ton mur sur le Rejuvenator, ta bombe dans la fosse.", "photo": "fosse", "barres": [[42, 24, 42, 46, "Ton mur"]], "zones": [["violet", 62, 40, 15, "Ta bombe"]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "Reste au bord : ton mur sur le Rejuvenator, ta bombe dans la fosse.", "decor": "fosse", "pions": [["image", 50, 30, "rejuvenator", 1.2], ["toi", 18, 56], ["ennemi", 60, 44, "Haze"], ["ennemi", 44, 46, "Seven"]], "barres": [[41, 16, 59, 16, "Ton mur"]], "zones": [["violet", 52, 45, 17, "Ta bombe"]], "fleches": [["tir toi", 24, 54, 40, 48]]}]}
  }
 ]

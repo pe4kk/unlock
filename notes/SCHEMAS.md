@@ -63,19 +63,21 @@ compris le rayon d'une zone et les `barres`. `zoom` et `autour: [x, y]` serrent 
 | Ton Guardian, le leur | 45, 94 · 66, 9 | 50, 90 · 50, 10 | 32, 91 · 55, 6 |
 | Pour se cacher | l'édifice ouvert 66, 71 | derrière le bâtiment 74, 82 | dans le bâtiment 54, 75 |
 
+Le fond est la vraie lane refaite en 3D (`interface/lane-*.webp`, voir `lanes3d/LISEZMOI.md`), à la même échelle que la carte : un pion en % tombe au bon endroit.
+
 Réglage habituel : `{"lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53]}`, soit x de 19 à 93 et y de 26 à 80.
 
 `vrai: {"photo": …, "legende": …}`, à côté de `scenes`, ajoute dessous le même cas en vraie image, sans rien dessus.
 
 Sans `vue`, la scène mesure 100 sur 70. Préfère une vraie image du jeu : `photo` vaut un nom de `PHOTOS`, dans
-`interface/schemas.js` (`pont`, `fosse`, `toit`, `égouts`, `vague`, `couloir`, `angle`, `taxi`, `avenue`, `rue`, `mur`, `poussee`…, deux conseils au plus par photo). Jamais de pion ni
+`interface/schemas.js` (`pont`, `toit`, `égouts`, `vague`, `couloir`, `angle`, `avenue`, `poussee`…, deux conseils au plus par photo). Jamais de pion ni
 de flèche sur une photo : la 2D sur la 3D ne se lit pas (un test le refuse). Un cercle ou un mot suffit. Pour en ajouter une, choisis une des trois vues que YouTube sert pour
 chaque vidéo (`maxres1` à `maxres3`), avec sa chaîne, et cadre-la sans webcam ni minimap. Elle doit montrer la carte
-d'après « City Never Sleeps » (29 septembre 2026) : sur la minimap de l'image entière, un disque sombre rempli de carrés. L'image reste chez YouTube, elle
+d'après « City Never Sleeps » (29 septembre 2026) : sur la minimap de l'image entière, un disque sombre rempli de carrés gris, et souvent le nom du quartier. Un disque uni ou une lane du milieu en zigzag : ancienne carte, à refuser. L'image reste chez YouTube, elle
 n'est jamais copiée dans le dépôt, et sa source s'affiche toute seule sous le schéma. Ces noms marchent aussi comme images
 d'une `suite`, d'un `choix` ou d'une `frise`. `"mort Haze"` éteint le portrait d'un héros.
 
-Sur la carte, `tombees` : `[[x, y]]` barre une structure déjà détruite. Sans photo, `decor` : `rue` (par défaut), `facade` (vue de côté) ou `dessus`.
+Sur la carte, `tombees` : `[[x, y]]` barre une structure déjà détruite. Sans photo, `decor` : `rue` (par défaut), `facade` (vue de côté), `dessus` ou `fosse` (celle du Mid Boss, vue de haut).
 
 - `pions` : `["toi" | "allie" | "ennemi" | "sbires" | "sbires_e" | "sbire_e" | "?" | "image", x, y, nom, taille, vie]` (`vie` en % ajoute une barre). `"depart"` montre où tu étais avant de bouger
 - `fleches` : `["toi" | "allie" | "ennemi", x1, y1, x2, y2, …]`. Trait plein : on se déplace. `"tir toi"`, en pointillé :

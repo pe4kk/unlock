@@ -668,7 +668,7 @@ class Serveur(ThreadingHTTPServer):
 
 
 def servir(compagnon, port=PORT):
-    genres = {".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".woff2": "font/woff2"}
+    genres = {".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".woff2": "font/woff2", ".webp": "image/webp"}
     pages = {"/": ((coach.ICI / "page.html").read_bytes(), "text/html; charset=utf-8")}
     for f in (coach.ICI / "interface").iterdir():  # rien d'autre que ces fichiers n'est jamais servi
         if f.suffix in genres:

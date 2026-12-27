@@ -12,9 +12,10 @@
       "jour": "2026-12-27",
       "resume": "Une nuit de travail avec deux critiques, l'un habitué, l'autre qui découvrait Unlock.",
       "points": [
+        ["Les trois lanes refaites en 3D", "la carte actuelle vue de haut, mesurée sur 2,9 millions de positions de joueurs"],
+        ["Des images de la bonne carte", "les photos prises dans les décors d'avant la mise à jour sont remplacées"],
         ["Les vraies lanes, survolées", "un vol au-dessus de chaque lane de la carte actuelle"],
         ["Voir le vrai moment", "chaque conseil lance la vidéo à la bonne seconde, sans quitter l'appli"],
-        ["Les lanes vues de haut", "plus de têtes collées sur des photos : tout se lit sur un plan"],
         ["Huit conseils de lane et de macro", "tirés de trois nouvelles vidéos"],
         ["Des schémas partout", "sur la vraie carte ou sur de vraies images du jeu, avec toi, tes alliés et les ennemis"],
         ["Un conseil pour tes erreurs", "la cause de mort qui revient dans une partie est écrite en haut, avec le conseil qui y répond"],
@@ -52,6 +53,7 @@
   ],
   "suite": [
     ["Plus de conseils", "les vidéos en attente, surtout la lane, les matchups et la macro"],
+    ["Des explications en 3D", "les héros dans la vraie lane : hauteur, angles, murs"],
     ["Une fenêtre plus rapide", "dès la mort, si le journal du jeu le permet"],
     ["Une fiche par adversaire", "quoi craindre et quel objet y répond"],
     ["Un bilan de lane à 9 minutes", "souls, sbires et morts face à tes adversaires directs"],

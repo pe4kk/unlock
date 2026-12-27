@@ -394,7 +394,7 @@ function lecteur(s, titre = "Voir le vrai moment", fond = null) {
 // Les trois lanes de la carte actuelle, filmées en caméra libre. Seule l'image de York existe : les autres montrent leur plan.
 const SURVOLS = [["Broadway, au milieu", "bleue", 167], ["Greenwich, la verte", "verte", 215], ["York, la jaune", "jaune", 294]];
 const survols = ctx => el("div", "survols", ...SURVOLS.map(([nom, lane, seconde]) =>
-  lecteur({titre: "New Update Guide (zwordz)", video: "XAO2YvPjKoo", seconde}, nom, lane === "jaune" ? null : apercu({type: "scenes", scenes: [{lane, calques: ["structures"], pions: []}]}, ctx))));
+  lecteur({titre: "New Update Guide (zwordz)", video: "XAO2YvPjKoo", seconde}, nom, apercu({type: "scenes", scenes: [{lane, calques: ["structures"], pions: []}]}, ctx))));
 // Une vignette par vidéo, et un lien par passage, à la bonne seconde.
 function liens(regle) {
   const videos = {};

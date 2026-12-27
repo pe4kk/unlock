@@ -27,7 +27,7 @@
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 275, "quoi": "le gazebo et les hauteurs"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 300, "quoi": "les tenir dès le début"}],
   "details": "De là, tu vois tout, tu tires sans trop prendre de dégâts et tu tues les sbires tranquillement.",
   "groupe": "Premières minutes",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Au milieu de la rue, tout le monde te touche.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 54, 58], ["ennemi", 61, 34, "Haze"], ["ennemi", 76, 42, "Seven"]], "fleches": [["tir ennemi", 60, 40, 56, 51], ["tir ennemi", 72, 45, 60, 54]]}, {"ton": "bien", "legende": "Dans le gazebo, à côté de ton Guardian : tu te caches vite et tu vois la lane.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 66, 71], ["ennemi", 63, 33, "Haze"], ["sbires_e", 56, 46]], "fleches": [["tir toi", 65, 63, 63.5, 40]], "textes": [[82, 63, "Gazebo", "bien"]]}], "vrai": {"photo": "vue d'en haut", "legende": "La même idée au milieu : d’un point haut, tu vois toute la lane."}},
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Au milieu de la rue, tout le monde te touche.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 54, 58], ["ennemi", 61, 34, "Haze"], ["ennemi", 76, 42, "Seven"]], "fleches": [["tir ennemi", 60, 40, 56, 51], ["tir ennemi", 72, 45, 60, 54]]}, {"ton": "bien", "legende": "Dans le gazebo, à côté de ton Guardian : tu te caches vite et tu vois la lane.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 66, 71], ["ennemi", 63, 33, "Haze"], ["sbires_e", 56, 46]], "fleches": [["tir toi", 65, 63, 63.5, 40]], "textes": [[82, 63, "Gazebo", "bien"]]}]},
   "quand": [{"minute": [2.5, 10], "lieu": ["lane"], "vie": [40, 100]}]
  },
  {
@@ -248,7 +248,7 @@
   "pour": ["souls9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1295, "quoi": "les caisses des égouts"}],
   "groupe": "Farmer",
-  "schema": {"type": "scenes", "scenes": [{"legende": "1. L’escalier est juste derrière ton Guardian, au milieu.", "vue": [0.49, 0.62, 0.34], "zones": [["bien", 0.487, 0.625, 0.03]], "pions": [["toi", 0.55, 0.6]], "fleches": [["toi", 0.535, 0.605, 0.512, 0.618]], "textes": [[0.487, 0.685, "Escalier", "bien"]]}, {"legende": "2. En bas, casse toutes les caisses, puis remonte.", "photo": "égouts", "zones": [["toi", 31, 51, 10], ["toi", 85, 52, 17]], "textes": [[50, 64, "Caisses (décor de Noël)"]]}]}
+  "schema": {"type": "scenes", "scenes": [{"legende": "1. L’escalier est juste derrière ton Guardian, au milieu.", "vue": [0.49, 0.62, 0.34], "zones": [["bien", 0.487, 0.625, 0.03]], "pions": [["toi", 0.55, 0.6]], "fleches": [["toi", 0.535, 0.605, 0.512, 0.618]], "textes": [[0.487, 0.685, "Escalier", "bien"]]}, {"legende": "2. En bas, casse toutes les caisses, puis remonte.", "photo": "égouts"}]}
  },
  {
   "titre": "Au milieu : un sur le pont, un dessous",
@@ -258,7 +258,7 @@
   "pour": ["morts9", "sbires9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1030, "quoi": "Paradox sur le pont"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1063, "quoi": "Violet dessous"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1175, "quoi": "ne pas descendre fragile"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1005, "quoi": "la lane la plus dure"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1200, "quoi": "tirer de plus loin"}],
   "groupe": "Premières minutes",
-  "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "Paradox tire d’en haut. Violet attend en bas celui qui descend.", "photo": "pont", "textes": [[46, 16, "Paradox : sur le pont", "toi"], [50, 63, "Violet : dessous", "allie"]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "Paradox tire d’en haut. Violet attend en bas celui qui descend.", "photo": "pont", "textes": [[37, 18.5, "Paradox : sur le pont", "toi"], [67, 59, "Violet : dessous", "allie"]]}]}
  },
  {
   "titre": "La petite pièce à côté de la lane est un piège",
@@ -268,7 +268,7 @@
   "pour": ["morts9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1360, "quoi": "la pièce à éviter"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1378, "quoi": "80 dégâts par coup"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1408, "quoi": "les deux machines"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1416, "quoi": "un allié surveille"}],
   "groupe": "Farmer",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu y vas seul et trop tôt : tu ressors presque mort.", "photo": "petite pièce"}, {"ton": "bien", "legende": "Dès 8 minutes, les deux machines ensemble : ton allié surveille.", "photo": "deux machines", "zones": [["bien", 14, 37, 11], ["bien", 84, 34, 12]]}]},
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu y vas seul et trop tôt : tu ressors presque mort.", "photo": "machine"}, {"ton": "bien", "legende": "Dès 8 minutes, les deux machines ensemble : ton allié surveille.", "photo": "deux machines", "zones": [["bien", 14, 37, 11], ["bien", 84, 34, 12]]}]},
   "quand": [{"minute": [2, 10], "lieu": ["jungle"], "vie": [0, 50]}]
  },
  {

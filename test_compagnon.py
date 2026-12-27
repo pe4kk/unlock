@@ -3,6 +3,7 @@ import http.client
 import io
 import json
 import os
+import re
 import sqlite3
 import tempfile
 import time
@@ -430,6 +431,24 @@ class Installation(unittest.TestCase):
                 mock.patch.object(installation.webbrowser, "open"):
             installation.demander_cle({"ia": {"modeles_commentaire": ["m"]}})
         self.assertEqual(coach.lire_cles(coach.DONNEES), {"gemini": "BONNE"})
+
+
+
+class Images3D(unittest.TestCase):
+    """Les trois lanes en 3D : un fichier manquant laisserait un trou dans tous les schémas de lane."""
+
+    def test_les_images_existent_et_ont_la_taille_annoncee(self):
+        import struct
+        dossier = coach.ICI / "interface"; js = (dossier / "schemas.js").read_text("utf-8")
+        large, haut = map(int, re.search(r"haut: \.25 \* (\d+) / (\d+)", js).groups()[::-1])
+        voulues = {f"lane-{n}.webp" for n in ("verte", "bleue", "jaune")} | set(re.findall(r'\["([\w-]+\.webp)", 0', js))
+        for nom in voulues:
+            brut = (dossier / nom).read_bytes()
+            self.assertEqual(brut[8:12], b"WEBP", nom)
+            self.assertLess(len(brut), 600_000, nom)
+            if nom != "lane-pont.webp" and brut[12:16] == b"VP8 ":
+                l, h = (v & 0x3FFF for v in struct.unpack("<HH", brut[26:30]))
+                self.assertAlmostEqual(h / l, haut / large, places=2, msg=nom)
 
 
 if __name__ == "__main__":
