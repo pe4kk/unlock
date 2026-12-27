@@ -853,9 +853,9 @@ def toutes_les_regles(base, gemini, config, dossier):
             print(f"Règles {h} non mises à jour : {e}")
 
 
-def nourrir(base, gemini, config, cles, dossier, regles=True, jusqua=None, apres=None):
+def nourrir(base, gemini, config, cles, dossier, regles=True, jusqua=None, apres=None, seulement=None):
     """Regarde ce que le quota du jour permet. jusqua : instant après lequel rien de neuf ne commence.
-    apres : appelée après chaque morceau enregistré."""
+    apres : appelée après chaque morceau enregistré. seulement : l'identifiant de la seule vidéo à regarder."""
     gemini.modeles_legers = config["ia"]["modeles_commentaire"]
     gemini.disponibles()  # clé refusée : on s'arrête avant d'accuser les vidéos
     print("Recherche de vidéos...")
@@ -863,6 +863,8 @@ def nourrir(base, gemini, config, cles, dossier, regles=True, jusqua=None, apres
     choisies = [id_video(l) for l in config["videos"]]
     file = sorted(base.execute("SELECT * FROM videos WHERE statut='a_voir'"),
                   key=lambda v: priorite(v, config["heros"], choisies), reverse=True)
+    if seulement:
+        file = [v for v in file if v["id"] == seulement]
     vues, avance = 0, False
     for v in file:
         if (jusqua and time.time() > jusqua

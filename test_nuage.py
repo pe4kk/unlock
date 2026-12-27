@@ -193,10 +193,10 @@ class Relire(Dossier):
         return test_coach.gemini_dit({"est_deadlock": True, "resume": "neuf", "fiches": fiches,
                                       "deroule": [{"minute": coach.horodatage(debut), "quoi": "vu"}]})
 
-    def relire(self, minutes=9, video="aaaaaaaaaaa"):
+    def relire(self, minutes=9, video="aaaaaaaaaaa", voir=None):
         sortie, self.demandes = io.StringIO(), []
         with mock.patch.object(coach, "http", self.http), redirect_stdout(sortie):
-            nuage.passage(self.notes, self.config, minutes, video)
+            nuage.passage(self.notes, self.config, minutes, None if voir else video, voir)
         return sortie.getvalue()
 
     def conseils(self):
@@ -235,6 +235,16 @@ class Relire(Dossier):
         self.assertEqual(self.conseils(), ["neuf 0"] * 5 + ["neuf 600"] * 5)
         self.assertLess(texte.index("Je relis"), texte.index("Vidéos terminées"))
 
+    def test_voir_une_seule_video(self):
+        """--voir : ni relecture ni autre vidéo avant celle demandée."""
+        self.config["videos"] = ["aaaaaaaaaaa", "bbbbbbbbbbb", "ccccccccccc"]
+        self.relire(voir="ccccccccccc")
+        self.assertTrue(self.demandes)
+        self.assertEqual({v["id"] for v in self.lire("etat.json")["videos"] if v["vu_jusqua"]}, {"aaaaaaaaaaa", "ccccccccccc"})
+        self.assertEqual(self.conseils(), [f"ancien {s}" for s in self.ANCIENNES])
+        self.assertIn("déjà vue", self.relire(voir="ccccccccccc"))
+        self.assertEqual(self.demandes, [])
+
     def test_moins_de_notes(self):
         """Une relecture moins riche ne remplace rien, et n'est pas refaite à chaque passage."""
         self.nouvelles = 2
@@ -264,13 +274,14 @@ class Relire(Dossier):
         self.assertEqual(self.conseils()[-3:], ["ancien 600", "ancien 700", "ancien 1200"])
 
     def test_commande(self):
-        for args, attendu in ((["--relire", "-lL1fJ9zhVw", "--minutes", "3"], (3, "-lL1fJ9zhVw")), (["--relire=abcdefghijk"], (9, "abcdefghijk")),
-                              (["--relire", "https://youtu.be/abcdefghijk?t=3"], (9, "abcdefghijk")), ([], (9, None))):
+        for args, attendu in ((["--relire", "-lL1fJ9zhVw", "--minutes", "3"], (3, "-lL1fJ9zhVw", None)), (["--relire=abcdefghijk"], (9, "abcdefghijk", None)),
+                              (["--relire", "https://youtu.be/abcdefghijk?t=3"], (9, "abcdefghijk", None)), ([], (9, None, None)),
+                              (["--voir", "-lL1fJ9zhVw"], (9, None, "-lL1fJ9zhVw"))):
             with mock.patch.object(nuage, "passage") as p:
                 self.assertEqual(nuage.principal(args), 0)
             self.assertEqual(p.call_args.args[2:], attendu)
         with mock.patch("sys.stderr", io.StringIO()):
-            for args in (["--relire", "court"], ["--relire"]):
+            for args in (["--relire", "court"], ["--relire"], ["--voir", "court"], ["--relire", "a" * 11, "--voir", "b" * 11]):
                 with self.assertRaises(SystemExit):
                     nuage.principal(args)
             with mock.patch.object(nuage, "NOTES", self.notes), mock.patch.object(coach, "http", self.http), \
