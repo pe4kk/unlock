@@ -201,6 +201,22 @@ class Tests(unittest.TestCase):
         self.assertFalse(partie("VOD Reviewing my Viewers Episode 1 ! Beginner Macro Guide", "Tangerine"))
         self.assertFalse(partie(None, None))
 
+    def test_reperes_mesures(self):
+        """Les repères d'un joueur ne vont que dans la consigne de ses vidéos."""
+        for chaine, attendu in (("MikaelS", True), ("Cursed Apple POVs", False), ("Paz", False)):
+            vus = []
+
+            class Faux:
+                utilise, modeles, modeles_legers = "m", ["m"], []
+
+                def json(self, parties, schema):
+                    vus.append(parties[1]["text"])
+                    return {"est_deadlock": True, "resume": "r", "deroule": [], "fiches": []}
+            v = {"id": "n9Cjz5WdHE4", "titre": "Bombmaxxing", "chaine": chaine}
+            coach.regarder_morceau(coach.ouvrir_base(":memory:"), Faux(), v, 0, 300, self.config)
+            self.assertEqual("Repères mesurés" in vus[0], attendu)
+            self.assertEqual("À copier" in vus[0], chaine != "Paz")
+
     def test_partie_en_grands_morceaux(self):
         """Une partie est vue par morceaux deux fois plus longs, avec sa consigne."""
         self.config["limites"].update(minutes_par_jour=60, duree_max=20)

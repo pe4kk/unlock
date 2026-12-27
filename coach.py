@@ -491,7 +491,25 @@ Dans details, écris : l'heure affichée dans le jeu, l'état (vie, vague, nombr
 puis le résultat observé dans les secondes qui suivent. Note aussi ses erreurs et ce qui échoue.
 Commence passage par « Vu : » (tu l'observes) ou « Dit : » (il l'explique). Quand il dit une chose et en fait une autre,
 note les deux. Ne devine pas ses raisons : s'il ne les dit pas, laisse pourquoi vide. Une action faite une seule fois
-n'est pas une habitude : importance 1, sauf si elle décide de la partie. Mets a_revoir à true pour les actions rapides."""
+n'est pas une habitude : importance 1, sauf si elle décide de la partie. Mets a_revoir à true pour les actions rapides.
+
+Sois très rigoureux : c'est souvent un des meilleurs joueurs du monde, et tout ce qu'il fait n'est pas bon à copier.
+- N'écris que ce qui se voit ou s'entend. Un chiffre illisible, un héros ou un objet dont tu n'es pas sûr : ne l'écris pas.
+- Sépare la décision (où aller, quand, quoi frapper) de l'exécution (viser, réagir, enchaîner vite). Les décisions passent
+  en premier : ce sont elles qu'un autre joueur peut reprendre.
+- Finis details par « À copier : oui » si un joueur moyen peut refaire la même chose, sinon par « À copier : difficile, »
+  suivi de ce que ça demande. Une prise de risque qui ne marche que grâce à sa visée est difficile.
+- Un coup qui réussit n'est pas forcément un bon choix : si l'ennemi s'est trompé ou si c'était un pari, dis-le."""
+
+
+# Ce que les chiffres publics disent déjà d'un joueur. Gemini cherche comment il le fait, sans rien inventer pour coller.
+REPERES = {"MikaelS": """
+
+Repères mesurés sur ses 170 parties de Paradox depuis le 29 septembre 2026, face à ses adversaires de lane :
+deux fois plus de dégâts aux structures à 9 minutes, et déjà quatre fois plus à 3 minutes ; deux fois plus de denies ;
+40 % de souls de jungle en plus à 9 minutes. Sa précision est la même que celle des autres très bons Paradox.
+Note surtout COMMENT il y arrive : à quel moment exact de la wave il tire sur le Guardian, où il se place, quand il quitte
+la lane pour la jungle et quand il revient. Si l'extrait montre autre chose, écris ce que tu vois, pas ces repères."""}
 
 
 def secondes(minute):
@@ -598,7 +616,7 @@ def regarder_morceau(base, gemini, v, debut, fin, config):
     try:
         r = gemini.json([partie_video(v["id"], startOffset=f"{debut}s", endOffset=f"{fin}s"),
                          {"text": f"Extrait : de {horodatage(debut)} à {horodatage(fin)} dans la vidéo. "
-                                  f"Donne les minutes dans la vidéo entière.\n\n{consigne_video(heros)}{CONSIGNE_PARTIE if partie else ''}"}],
+                                  f"Donne les minutes dans la vidéo entière.\n\n{consigne_video(heros)}{CONSIGNE_PARTIE + REPERES.get(v['chaine'], '') if partie else ''}"}],
                         schema_fiches(heros))
     except TropLong:
         ajouter_consommation(base, fin - debut)  # Google l'a comptée quand même
