@@ -1,6 +1,7 @@
 """Regarde les vidéos depuis une session Claude dans le cloud, sans le PC du joueur.
 
-    python3 nuage.py               regarde ce que le quota du jour permet, pendant 9 minutes au plus
+    python3 nuage.py               regarde ce que le quota du jour permet, pendant 9 minutes au plus. Les vidéos de la liste
+                                   notées avec l'ancienne méthode sont relues d'abord
     python3 nuage.py --minutes 30  pareil, plus longtemps
     python3 nuage.py --relire <id> revoit les morceaux notés avec l'ancienne méthode, moins complète, et remplace leurs
                                    notes (identifiant ou lien YouTube). À relancer jusqu'à « tout est relu »
@@ -161,6 +162,10 @@ def regarder(base, notes, config, jusqua, relire=None):
         if relire:
             coach.relire(base, gemini, relire, config, jusqua, apres=lambda: sauver(base, notes))
         else:
+            # Peu de vidéos sont vraiment bonnes : on finit d'abord d'en tirer tout ce qu'elles disent.
+            for v in lignes(base, "SELECT id FROM videos WHERE imposee=1 ORDER BY id='gqufCrjMaOY' DESC, id"):
+                if not gemini.panne and coach.a_relire(base, v["id"]):
+                    coach.relire(base, gemini, v["id"], config, jusqua, apres=lambda: sauver(base, notes))
             vues = coach.nourrir(base, gemini, config, {}, notes / "regles", regles=False, jusqua=jusqua,
                                  apres=lambda: sauver(base, notes))
         raison = raison_de_l_arret(base, gemini, config, jusqua, relire)

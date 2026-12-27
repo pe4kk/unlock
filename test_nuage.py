@@ -227,6 +227,14 @@ class Relire(Dossier):
         self.assertEqual(self.demandes, [(0, 600)])  # seulement ce qui manquait
         self.assertEqual(self.conseils(), ["neuf 0"] * 5 + ["neuf 600"] * 5)
 
+    def test_passage_ordinaire_relit_d_abord(self):
+        """Sans --relire aussi : une vidéo de la liste est relue avant que d'autres soient regardées."""
+        self.config["videos"] = ["aaaaaaaaaaa", "bbbbbbbbbbb"]
+        texte = self.relire(video=None)
+        self.assertEqual(self.demandes[:2], [(0, 600), (600, 1200)])
+        self.assertEqual(self.conseils(), ["neuf 0"] * 5 + ["neuf 600"] * 5)
+        self.assertLess(texte.index("Je relis"), texte.index("Vidéos terminées"))
+
     def test_moins_de_notes(self):
         """Une relecture moins riche ne remplace rien, et n'est pas refaite à chaque passage."""
         self.nouvelles = 2
