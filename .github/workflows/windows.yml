@@ -1,0 +1,18 @@
+# Essaie Unlock sur un vrai Windows : les tests, l'installation, la page et la pop-up. Aucune partie, aucun compte, aucune clé.
+name: Essai Windows
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["*.py", "*.bat", "*.toml", "page.html", ".github/workflows/windows.yml"]
+permissions:
+  contents: read
+jobs:
+  essai:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests
+        run: py -3 -m unittest -q
+        env: {PYTHONUTF8: "0"}
