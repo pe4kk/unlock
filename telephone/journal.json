@@ -12,6 +12,7 @@
       "jour": "2026-12-28",
       "resume": "Tes choix sur la mini-map, et pourquoi certains gagnent plus que les autres, mesuré sur plus de 800 joueurs. Et de nouveaux conseils, surtout pour se déplacer et pour Violet.",
       "points": [
+        ["Unlock sur PC, plus simple", "un seul fichier à télécharger, plus de clé à donner, et un bouton pour couper la pop-up ou tout arrêter. Tes réglages survivent aux mises à jour"],
         ["Les Guardians dans les schémas", "le tien en bleu, le leur en rouge, à leur vraie place dans les trois lanes"],
         ["Touche un mot clé", "dans une partie, chaque mot clé mène aux morts, aux choix ou aux chiffres qui l'expliquent. Un bouton te ramène"],
         ["Tes parties d'un côté, ton profil de l'autre", "deux pages au lieu d'une très longue : ta liste commence deux fois plus haut"],
@@ -84,10 +85,15 @@
       ]
     }
   ],
+  "installation": [
+    ["Télécharge l'installateur sur ton PC", "un seul petit fichier, sans compte et sans clé"],
+    ["Double-clique dessus", "s'il te manque Python, un logiciel gratuit, il propose de l'installer"],
+    ["Ouvre les Paramètres", "« Tout est prêt ? » te dit ce qu'il reste à régler dans Steam et dans le jeu"]
+  ],
+  "avertissement": "Windows peut afficher un avertissement : ce fichier n'est pas signé, comme beaucoup de petits projets de fans. S'il refuse de l'ouvrir, ne baisse pas ta sécurité : ce site suffit pour revoir tes parties.",
   "retour": [
     ["Lance « Mettre à jour »", "tout ce que tu vois ici arrive sur ton PC"],
-    ["Ajoute -condebug", "dans Steam, propriétés de Deadlock, options de lancement"],
-    ["Mets le jeu en fenêtré sans bordure", "pour que la fenêtre d'Unlock passe devant"],
+    ["Ouvre les Paramètres", "« Tout est prêt ? » vérifie Steam, ton compte et le jeu, et te dit ce qu'il reste à régler"],
     ["Joue une partie", "les explications arrivent à chaque mort, puis la revue à la fin"]
   ],
   "suite": [

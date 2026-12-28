@@ -10,16 +10,20 @@ Donne-y ton pseudo Steam : tes parties sont analysées dans ton navigateur, et y
 
 ## Installation (Windows)
 
-1. Installe [Python](https://www.python.org/downloads/) (3.11 ou plus).
-2. [Télécharge Unlock](https://github.com/pe4kk/unlock/archive/refs/heads/main.zip) et décompresse-le.
-3. Double-clique sur `installer.bat`. S'il demande une clé Gemini, colle celle que tu crées sur
-   <https://aistudio.google.com/apikey>, dans un projet **sans facturation**.
+Le site suffit pour revoir tes parties. L'installation ajoute les explications **pendant** la partie. Elle est en test.
 
-C'est tout. Le coach démarre ensuite avec Windows, sans fenêtre. L'icône « Unlock » du
-bureau ouvre la page. Le menu Démarrer permet de mettre à jour ou de désinstaller.
+1. Télécharge [installer.bat](https://pe4kk.github.io/unlock/installer.bat), un seul petit fichier.
+2. Double-clique dessus. S'il te manque Python, un logiciel gratuit, il te propose de l'installer.
+3. La page s'ouvre. Dans les Paramètres, en haut à droite, « Tout est prêt ? » dit ce qu'il reste à régler.
+
+Windows peut afficher un avertissement, car ce fichier n'est pas signé : c'est normal pour un petit projet de fan, et tout
+le code est lisible ici. Si Windows refuse de l'ouvrir, ne baisse pas ta sécurité : sers-toi du site.
+
+Unlock démarre ensuite avec Windows, sans fenêtre. L'icône « Unlock » du bureau ouvre la page. Les Paramètres permettent de
+choisir tes héros, de couper la pop-up, de mettre à jour et d'arrêter Unlock. Le menu Démarrer permet de le désinstaller.
 
 Tout est dans `C:\Users\<toi>\DeadlockCoach` : `programme` est remplacé à chaque mise à jour,
-`donnees` (clé, règles, historique) ne l'est jamais. En cas de souci : `donnees\journal.txt`.
+`donnees` (réglages, historique) ne l'est jamais. En cas de souci : `donnees\journal.txt`.
 
 ## Pendant la partie : une pop-up à chaque mort
 
@@ -36,7 +40,7 @@ non dépensées, ultime gardé, farm trop lent, aucune structure frappée. Deux 
 - La pop-up arrive **environ 35 secondes après la mort** : c'est le retard de la diffusion spectateur. En
   début de partie tu auras déjà réapparu ; en fin de partie tu seras encore mort.
 - Elle ne prend jamais la souris ni le clavier, et disparaît seule. Pour la couper ou la déplacer :
-  `[direct]` dans `config.toml`.
+  les Paramètres.
 - Une partie peut ne pas être diffusée. Elle est alors analysée après coup, comme d'habitude.
 - Elle ne parle que de ce qui t'est déjà arrivé, jamais de la position actuelle des ennemis. Valve n'a pas
   publié de règle claire sur ce genre d'outil : à toi de voir si tu l'utilises en partie classée.
@@ -72,15 +76,14 @@ notes, puis met à jour les règles :
 Une vidéo notée avant le déroulé a moins de notes. `python3 nuage.py --relire <id>` la revoit et remplace ses notes,
 morceau par morceau, seulement si les nouvelles sont au moins aussi nombreuses.
 
-La clé Gemini est enregistrée dans les secrets réseau de l'environnement cloud, jamais dans ce dépôt.
-Tant que ces règles n'existent pas, c'est le PC qui regarde les vidéos.
+La clé Gemini du projet est enregistrée dans les secrets réseau de l'environnement cloud, jamais dans ce dépôt.
+Unlock ne demande aucune clé aux joueurs : ton PC télécharge seulement les conseils déjà rédigés.
 
 ## Limites
 
 - Les données ne montrent ni la visée, ni les compétences utilisées : un Swap raté ne se voit pas.
 - Les positions sont recalées, mais restent fausses de plus de 35 m dans environ 5 % des cas.
 - L'IA peut se tromper sur une vidéo : ouvre le lien avant d'adopter une règle.
-- Quand le quota gratuit de Gemini est atteint, les statistiques continuent et l'IA reprend plus tard.
 
 ## Vie privée et sécurité
 
@@ -91,17 +94,12 @@ Tant que ces règles n'existent pas, c'est le PC qui regarde les vidéos.
 - Les images viennent de deadlock-api.com et appartiennent à Valve. Les polices sont libres : Barlow, Limelight, Outfit et IBM Plex Sans (licence OFL), Special Elite (licence Apache 2.0).
 - Les parties viennent de <https://deadlock-api.com>, un service communautaire indépendant de
   Valve : il reçoit l'identifiant de ton compte Steam et de tes parties, qui y sont publiques.
-- Gemini reçoit les statistiques de tes dernières parties. En version gratuite, Google peut
-  réutiliser ce qui lui est envoyé.
-- Ta clé reste sur ton PC. Ne publie jamais `cles.toml`.
 - « Mettre à jour » télécharge et exécute le code de ce dépôt GitHub : protège ton compte GitHub
   avec la double authentification.
 
-## Réglages
+## Pour ceux qui codent
 
-`config.toml` : héros, chaînes et vidéos YouTube, limites. Une mise à jour le remplace.
-Une clé `youtube` dans `donnees\cles.toml` permet de chercher au-delà des chaînes suivies
-(<https://console.cloud.google.com>, « YouTube Data API v3 »).
-
-Commandes utiles : `py coach.py verifier`, `py coach.py nourrir`, `py coach.py etat`.
-Tests : `py -m unittest`.
+`config.toml` : vidéos et chaînes suivies par le projet, valeurs de départ. Une mise à jour le remplace ; les choix du
+joueur sont dans `donnees\reglages.json`.
+Tests : `py -m unittest`. À chaque changement, `.github/essai.py` refait tout le parcours sur un vrai Windows, avec un Steam
+et un Deadlock factices : installation, pop-up, mise à jour, désinstallation.
