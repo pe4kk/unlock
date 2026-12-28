@@ -1,27 +1,19 @@
 {
- "jour": "2026-12-27",
- "base": "près de 6 600 parties de très haut niveau, dont 3 000 parties classées de joueurs pros",
- "notes": [
-  {"titre": "Un allié tombe en premier, tu es à 40 ou 90 m : y aller aide", "statut": "retrouvee",
-   "texte": "À situation égale, l'équipe gagne ce combat 7 à 17 fois de plus sur 100 quand un joueur la rejoint. Mais il meurt 14 à 20 fois de plus sur 100. Sur la partie entière, le gain est petit : 1 point environ.",
-   "conseil": "Rejoins si le combat est encore jouable. S'il est déjà perdu, tu ne fais qu'ajouter une mort."},
-  {"titre": "Un ennemi tombe en premier : ton équipe n'a pas besoin de toi", "statut": "retrouvee",
-   "texte": "Rejoindre ne change presque rien au résultat de ce combat. Le gain sur la partie est de 1 à 2 points au mieux.",
-   "conseil": "Prends plutôt ce que ce combat libère : wave, camp ou structure."},
-  {"titre": "Deux de moins : ne reste pas chez eux", "statut": "retrouvee",
-   "texte": "Quand ton équipe a deux joueurs vivants de moins, 28 à 30 % des joueurs restés chez eux meurent dans la minute, contre 19 % de ton côté de la carte.",
-   "conseil": "Compte les vivants avant d'avancer. À deux de moins, repasse de ton côté."},
-  {"titre": "Deux ennemis de moins, au calme : une structure ou une wave", "statut": "retrouvee",
-   "texte": "Frapper une structure à ce moment-là va avec 2 points de chances de gagner en plus, une wave avec un demi-point à un point. Aller en jungle va avec un peu moins que la moyenne, et rentrer à la base avec 3 points de moins.",
-   "conseil": "Carte ouverte : structure d'abord, sinon wave. La jungle attendra."},
-  {"titre": "Les pros devancent les autres avant 9 min par la jungle et les caisses", "statut": "retrouvee",
-   "texte": "Ils tirent autant de souls des sbires qu'un joueur Sentinel : 412 contre 402 par minute. L'écart vient de la jungle (96 contre 33) et des caisses (93 contre 35).",
-   "conseil": "Entre deux waves, va chercher un camp ou des caisses."},
-  {"titre": "Un pro en retard prend presque trois fois moins de camps chez eux", "statut": "a_confirmer",
-   "texte": "Entre 9 et 15 min : 0,05 camp ennemi par minute quand il est derrière, 0,16 quand il est devant. On ne sait pas encore si c'est un choix, ou si la carte ne le permet plus.",
-   "conseil": "Derrière, reste sur tes waves et ta jungle."},
-  {"titre": "Après un combat gagné, une structure tout de suite ne se voit pas dans les chances", "statut": "a_confirmer",
-   "texte": "Dans les 45 s qui suivent, ceux qui frappent une structure ne gagnent pas nettement plus que les autres : 0 à 0,5 point, dans la marge d'erreur. Cela ne contredit pas le conseil « Une structure vaut plus qu'un kill », qui compare les équipes sur 90 s. Il faudra trancher.",
-   "conseil": "Frappe la structure si une wave est là. Sinon, ne force pas."}
- ]
+  "jour": "2026-12-28",
+  "base": "près de 6 600 parties de très haut niveau, dont 3 000 parties classées de joueurs pros",
+  "notes": [
+    {"titre": "70 % de victoires, presque personne ne le tient", "statut": "gagnants", "texte": "479 joueurs gagnaient au moins 70 % de leurs parties classées en novembre. En décembre : 56 %. Une part était une bonne série, et leur rang est monté, donc leurs adversaires aussi. Sur trois mois et 150 parties au moins, 10 joueurs sur 2 252 du haut du classement tiennent 70 %. Le top 25 est à 62 %.", "conseil": "Ne juge pas ton niveau sur 20 parties. Regarde si ton rang monte."},
+    {"titre": "Le plus gros écart : le combat, surtout à un contre un", "statut": "gagnants", "texte": "Après 9 min, ceux qui vont grimper gagnent 68 % de leurs combats à un contre un, les autres 55 %. À héros, vie et souls égaux, il reste environ 10 points d'écart : c'est la façon de jouer le combat. Dans les combats à plusieurs, cet écart devient presque nul.", "conseil": "Travaille un ou deux héros jusqu'à connaître tes dégâts par cœur : quand ton enchaînement tue, et quand il ne tue pas."},
+    {"titre": "Ils ne se battent pas plus, ils en tirent plus", "statut": "gagnants", "texte": "Autant de combats par minute, avec autant d'alliés autour et la même vie au départ. Mais 26 kills pour 100 combats contre 21, et 14 % de leurs combats finissent par leur mort, contre 16 %.", "conseil": "Pas besoin de chercher plus de combats. Finis ceux que tu prends, et sors avant de mourir."},
+    {"titre": "Les souls en plus : jungle et kills, pas les sbires", "statut": "gagnants", "texte": "Avant 9 min, ils prennent autant de sbires que les autres. Entre 9 et 20 min, leur avance vient des kills et de la jungle. Le top 50 fait pareil, avec un peu plus de sbires en prime.", "conseil": "Tes waves suffisent. Ajoute un camp entre deux waves."},
+    {"titre": "Mouvement et placement comptent surtout tout en haut", "statut": "gagnants", "texte": "Chez les joueurs de rang moyen, vitesse, slides, dashs et temps passé en lane ou en jungle ne changent presque pas entre les deux groupes. Le top 50, lui, va 5 % plus vite, passe plus de temps en l'air (35 % contre 30 %) et plus de temps du côté ennemi (34 % contre 28 %).", "conseil": "À ton rang, le combat et la jungle d'abord. Le mouvement fin viendra après."},
+    {"titre": "Un allié tombe en premier, tu es à 40 ou 90 m : y aller aide", "statut": "retrouvee", "texte": "À situation égale, l'équipe gagne ce combat 7 à 17 fois de plus sur 100 quand un joueur la rejoint. Mais il meurt 14 à 20 fois de plus sur 100. Sur la partie entière, le gain est petit : 1 point environ.", "conseil": "Rejoins si le combat est encore jouable. S'il est déjà perdu, tu ne fais qu'ajouter une mort."},
+    {"titre": "Un ennemi tombe en premier : ton équipe n'a pas besoin de toi", "statut": "retrouvee", "texte": "Rejoindre ne change presque rien au résultat de ce combat. Le gain sur la partie est de 1 à 2 points au mieux.", "conseil": "Prends plutôt ce que ce combat libère : wave, camp ou structure."},
+    {"titre": "Deux de moins : ne reste pas chez eux", "statut": "retrouvee", "texte": "Quand ton équipe a deux joueurs vivants de moins, 28 à 30 % des joueurs restés chez eux meurent dans la minute, contre 19 % de ton côté de la carte.", "conseil": "Compte les vivants avant d'avancer. À deux de moins, repasse de ton côté."},
+    {"titre": "Deux ennemis de moins, au calme : une structure ou une wave", "statut": "retrouvee", "texte": "Frapper une structure à ce moment-là va avec 2 points de chances de gagner en plus, une wave avec un demi-point à un point. Aller en jungle va avec un peu moins que la moyenne, et rentrer à la base avec 3 points de moins.", "conseil": "Carte ouverte : structure d'abord, sinon wave. La jungle attendra."},
+    {"titre": "Les pros devancent les autres avant 9 min par la jungle et les caisses", "statut": "retrouvee", "texte": "Ils tirent autant de souls des sbires qu'un joueur Sentinel : 412 contre 402 par minute. L'écart vient de la jungle (96 contre 33) et des caisses (93 contre 35).", "conseil": "Entre deux waves, va chercher un camp ou des caisses."},
+    {"titre": "Un pro en retard prend presque trois fois moins de camps chez eux", "statut": "a_confirmer", "texte": "Entre 9 et 15 min : 0,05 camp ennemi par minute quand il est derrière, 0,16 quand il est devant. On ne sait pas encore si c'est un choix, ou si la carte ne le permet plus.", "conseil": "Derrière, reste sur tes waves et ta jungle."},
+    {"titre": "Après un combat gagné, une structure tout de suite ne se voit pas dans les chances", "statut": "a_confirmer", "texte": "Dans les 45 s qui suivent, ceux qui frappent une structure ne gagnent pas nettement plus que les autres : 0 à 0,5 point, dans la marge d'erreur. Cela ne contredit pas le conseil « Une structure vaut plus qu'un kill », qui compare les équipes sur 90 s. Il faudra trancher.", "conseil": "Frappe la structure si une wave est là. Sinon, ne force pas."}
+  ],
+  "gagnants": "Deux comparaisons : plus de 320 joueurs de rang moyen qui ont ensuite grimpé de plus de deux rangs, face à autant de joueurs partis du même rang qui ont peu bougé ; puis les 50 premiers du classement, face à d'autres très bons joueurs. À héros égal, et victoires et défaites comptées à parts égales. Un écart montre ce qu'ils font de différent, pas ce qui suffit pour gagner."
 }

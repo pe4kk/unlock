@@ -725,6 +725,7 @@ function etude() {
   if (!E) return [];
   const groupe = (statut, titre, mot) => { const l = E.notes.filter(n => n.statut === statut); return l.length ? [el("h3", "", titre), el("p", "note", mot), el("section", "fiches", ...l.map(n => el("article", `fiche etude ${statut}`, el("h4", "", n.titre), el("p", "", n.texte), el("p", "", el("b", "", "Donc : "), n.conseil))))] : []; };
   return [Object.assign(el("h2", "", "Ce que disent les parties des meilleurs"), {id: "etude"}), el("p", "", `Notes tirées de ${E.base}.`),
+    ...groupe("gagnants", "Ce qui sépare les gros gagnants des autres", E.gagnants),
     ...groupe("retrouvee", "Retrouvé deux fois", "Le même constat chez les Eternus, puis chez les pros."), ...groupe("a_confirmer", "À confirmer", "Vu une seule fois, ou pas assez net : à prendre avec prudence.")];
 }
 function notesDe(id) {

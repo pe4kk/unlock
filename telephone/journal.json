@@ -9,6 +9,14 @@
   "file": 0,
   "jours": [
     {
+      "jour": "2026-12-28",
+      "resume": "Pourquoi certains gagnent plus que les autres, mesuré sur plus de 800 joueurs.",
+      "points": [
+        ["Ce qui sépare les gros gagnants des autres", "dans le carnet : le combat d'abord, surtout à un contre un, puis la jungle. À rang moyen, le mouvement et le placement changent peu"],
+        ["70 % de victoires, un chiffre trompeur", "479 joueurs à 70 % ou plus en novembre sont tombés à 56 % en décembre : bonne série, et adversaires plus forts"]
+      ]
+    },
+    {
       "jour": "2026-12-27",
       "resume": "Une nuit de travail avec deux critiques, l'un habitué, l'autre qui découvrait Unlock.",
       "points": [
