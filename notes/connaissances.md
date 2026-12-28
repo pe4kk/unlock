@@ -141,8 +141,9 @@
 **Au mid, un joueur sur le pont et un dessous pendant les deux premières minutes.**
 - Pourquoi : Celui du haut force l'ennemi à passer dessous, où l'autre l'attend.
 - Quand : En haut : qui a la meilleure arme, comme Vindicta ou Rat King. Dessous : Billy ou Venator.
-- Limites : Si tu rates beaucoup de tirs, le haut du pont perd son intérêt.
+- Limites : Si tu rates beaucoup de tirs, le haut du pont perd son intérêt. Violet : les parties où elle tient le plus le pont sont plus souvent des lanes gagnées, mais chez un même joueur l'écart disparaît. Elle ou son allié en haut : pas de différence mesurée. Aucune raison de l'y envoyer à tout prix.
 - Preuve du 2026-10-07 : [Shotty, 17:08](https://youtu.be/SNmByf4pHHs?t=1028), un sur le pont, un dessous
+- Preuve du 2026-12-28 : deadlock-api, Phantom et plus, du 30/11 au 28/12/2026, 5 676 lanes de Violet au mid. Beaucoup de pont de 0:20 à 1:00 contre presque pas : 59,9 % de lanes gagnées contre 53,4 % ; à rangs et héros égaux +4,2 points (± 3,8) ; même joueur +0,3 (± 5,4). Position estimée, juste 9 fois sur 10
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
 
 **Silver est très forte en lane.**
