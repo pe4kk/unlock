@@ -48,6 +48,7 @@ def publique():
     t = t.replace('<link rel="stylesheet"', '<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">\n<link rel="manifest" href="manifest.webmanifest">\n'
                   '<meta name="theme-color" content="#260f15">\n<meta name="apple-mobile-web-app-title" content="Unlock">\n<link rel="stylesheet"', 1)
     t = t.replace('<script src="telephone/avant.js"></script>', '<script src="telephone/chez-toi.js"></script>\n<script src="telephone/avant.js"></script>')
+    t = t.replace('<script src="telephone/nouveautes.js">', '<script src="telephone/partage.js"></script>\n<script src="telephone/avis.js"></script>\n<script src="telephone/nouveautes.js">')
     python = re.search(r"MODULES = (\[.*?\])", (ICI / "atelier.js").read_text("utf-8"))[1]  # analysés dans le téléphone : la version change avec eux
     # Une page gardée ouverte sur le téléphone resterait à l'ancienne version : avant.js compare ce numéro et recharge.
     fichiers = sorted(set(re.findall(r'(?:src|href)="((?:interface|telephone)/[^"]+)"', t)))
@@ -132,7 +133,7 @@ def main(donnees, sortie):
     shutil.rmtree(sortie / "partie", ignore_errors=True); (sortie / "partie").mkdir()
     (sortie / "parties.json").unlink(missing_ok=True)
     for n, p in entieres.items(): (sortie / "partie" / f"{int(n)}.json").write_text(json.dumps(p, ensure_ascii=False), "utf-8")
-    # Tes avis partent dans la base de la page privée : ce script n'est jamais dans la page publique.
+    # Tes avis partent dans la base de la page privée ; partage.js, lui, n'est que dans la page publique.
     (sortie / "index.html").write_text(page().replace('<script src="nouveautes.js">', '<script src="avis.js"></script>\n<script src="nouveautes.js">'), "utf-8")
     for f in [*(q for q in (RACINE / "interface").glob("*.*") if q.name != "pc.js"), ICI / "avant.js", ICI / "avis.js", ICI / "nouveautes.js", ICI / "nouveautes.css", donnees / "popup.webp"]:
         if f.exists() and f.suffix not in (".ico", ".svg"): shutil.copy(f, sortie / f.name)

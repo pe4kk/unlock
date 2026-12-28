@@ -106,7 +106,7 @@ def chaines_py(t):
 
 
 # Les fichiers dont les textes se voient. Le reste (nuage.py, regles.py…) ne parle qu'à ceux qui tiennent le projet.
-CODE = ("page.html", "interface/page.js", "interface/schemas.js", "interface/apparence.js", "interface/pc.js", "telephone/chez-toi.js", "telephone/nouveautes.js", "telephone/avis.js",
+CODE = ("page.html", "interface/page.js", "interface/schemas.js", "interface/apparence.js", "interface/pc.js", "telephone/chez-toi.js", "telephone/nouveautes.js", "telephone/avis.js", "telephone/partage.js",
         "telephone/atelier.js", "analyse.py", "communs.py", "relecture.py", "decisions.py", "pertinence.py", "moteur.py", "recit.py", "popup.py", "direct.py",
         "compagnon.py", "reglages.py", "installation.py")
 JAMAIS_VUS = re.compile(  # pour les journaux et les vérifications : des textes français que le joueur ne lit pas

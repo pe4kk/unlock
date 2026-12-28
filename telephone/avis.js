@@ -1,7 +1,8 @@
-// Page privée seulement : tes avis sur les consignes partent aussi dans la base de cette page, où Claude les lit pour corriger le choix.
-// Ils y retrouvent aussi tes autres appareils, avec tes réglages.
-// La page publique et le PC n'ont pas ce script : rien n'y est envoyé. Une fiche par partie et par sujet, `avis` à 0 quand tu annules.
-{
+// Tes avis sur les consignes partent aussi dans une base, où Claude les lit pour corriger le choix, et retrouvent tes autres appareils avec tes réglages.
+// Page privée : la base de la page. Page publique : le service de partage.js, seulement si tu as activé le partage ; sinon ce script ne fait rien.
+// Le PC n'a pas ce script. Une fiche par partie et par sujet, `avis` à 0 quand tu annules.
+const partage = typeof PARTAGE === "undefined" ? null : PARTAGE;
+if (!partage || partage.code) {
   const RAISONS = [["faux", "C'est faux"], ["evitable", "Je ne pouvais pas faire autrement"], ["secondaire", "Pas le plus important"], ["connu", "Je le sais déjà"], ["flou", "Pas clair"]];
   const CLE = "unlock-avis-a-envoyer";  // {fiche: contenu} : ce qui n'est pas encore arrivé, gardé pour la prochaine visite
   const attente = {}, fiches = {};
@@ -11,7 +12,7 @@
   const RECUE = "Envoyé à Claude.", RELIEE = "Tes avis te suivent sur tous tes appareils.", SEULE = "Page pas reliée : tes avis restent sur cet appareil pour l'instant.";
   let base = null, etatEnvoi = "", question = null, envoi = null;
 
-  const ouverture = window.claude?.use ? window.claude.use("db").catch(() => null) : Promise.resolve(null);
+  const ouverture = partage ? partage.ouvrir() : window.claude?.use ? window.claude.use("db").catch(() => null) : Promise.resolve(null);
   const redessiner = () => { for (const b of document.querySelectorAll(".pourquoi-non")) b.replaceWith(suiteAvis.demande(b.partie)); };
   const dire = t => { etatEnvoi = t; for (const e of document.querySelectorAll(".envoi")) e.textContent = t; };
 

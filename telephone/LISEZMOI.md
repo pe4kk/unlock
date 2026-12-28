@@ -17,4 +17,6 @@ La vraie page d'Unlock, avec un accueil, une barre en bas de l'écran et une par
 - `journal.json` : ce qui a été fait, jour par jour. Le plus récent en premier.
   `nouveaux` : les derniers conseils ajoutés, montrés en haut de l'accueil (quatre au plus, `[titre exact du conseil, précision courte]`). À remplacer chaque jour.
 - Pour une mise à jour, seuls les fichiers modifiés sont à renvoyer : souvent `etat.json`, `journal.json`, `images.json` et les nouvelles images.
+- `partage.js` : le partage entre appareils, page publique seulement. Éteint tant que `service` est vide ou que le joueur ne l'active pas.
+  Le service est dans `partage/` : `service.js` (Cloudflare Workers) et `schema.sql` (base D1, liée sous le nom `DB`). `node partage/essai.mjs` l'essaie sans rien envoyer.
 - `<sortie>` doit être dans le dossier de travail de la session (`/home/user/random-stuff/deadlock-coach/donnees/telephone/site`, jamais envoyé sur GitHub), sinon l'envoi de la page privée est refusé.
