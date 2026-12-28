@@ -165,10 +165,10 @@
 **En fin de partie, Paradox peut passer aux bombes avec Escalating Exposure et Echo Shard ensemble.**
 - Pourquoi : Escalating Exposure augmente les dégâts spirit, Echo Shard relance la bombe.
 - Quand : Partie longue, build bombes, les deux objets.
-- Limites : Un build reste un choix personnel. La winrate est un indice : 231 parties, c'est peu (6 points de marge), et ces objets s'achètent tard. Un autre objet du même prix, Mystic Reverb, est à 57 %.
+- Limites : Les chiffres ne confirment pas ce choix : Echo Shard gagne nettement moins que les autres objets du même prix achetés au même moment. Les deux ensemble : trop peu de parties pour conclure. Un build reste un choix personnel.
 - Preuve du 2026-12-20 : [Ando, 0:53](https://youtu.be/OBudvZQlCpc?t=53), très forte en fin de partie avec ces deux objets
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, achetés dans 1,8 % et 10,7 % des parties
-- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 31/10 au 28/12/2026, les deux ensemble : 55,8 % de victoires sur 231 parties ; Echo Shard sans l'autre : 47 % sur environ 1 370
+- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 31/10 au 28/12/2026, Echo Shard acheté de 18 à 30 min : 48,7 % sur 1 192 achats, contre 60,5 % pour les autres objets du même prix achetés au même moment. Escalating Exposure de 29 à 38 min : 58,1 % sur 191, contre 53,9 % (7 points de marge). Les deux ensemble : 55,4 % sur 233. Moyenne de Paradox : 48,7 %
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
 
 **Warp Stone donne à Paradox la fuite qui lui manque.**
@@ -176,18 +176,21 @@
 - Quand : Face à des héros qui te rejoignent toujours.
 - Limites : Un joueur sur cinq l'achète à haut niveau.
 - Preuve du 2026-12-20 : [Ando, 4:31](https://youtu.be/OBudvZQlCpc?t=271), un des meilleurs objets sur elle
-- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 20,5 % des parties, en hausse depuis le 30/09 (12,5 %) ; 50 % de victoires, comme les objets du même prix achetés au même moment
+- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 20,5 % des parties, en hausse depuis le 30/09 (12,5 %) ; du 31/10 au 28/12, acheté de 15 à 25 min : 48,6 % sur 2 654 achats, contre 50,2 % pour les autres objets du même prix achetés au même moment
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
 
 **Metal Skin aide Paradox contre une équipe qui fait surtout des dégâts d'arme.**
 - Quand : Regarde les dégâts reçus : si l'arme domine, prends-le.
-- Limites : Réponse à une situation, pas un achat de base. La vidéo date de mars.
+- Limites : Les chiffres ne le confirment pas : il gagne moins que les autres objets du même prix achetés au même moment. On l'achète peut-être quand on perd déjà. La vidéo date de mars.
 - Preuve du 2026-03-03 : [Midknight, 32:37](https://youtu.be/c32x_V3a6qk?t=1957), très bon contre Drifter et Silver
-- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 1,7 % des parties de Paradox ; 37 % de victoires sur 212, mais c'est un objet qu'on prend quand on perd
+- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 1,7 % des parties de Paradox
+- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 31/10 au 28/12/2026, Paradox, acheté de 20 à 32 min : 42,9 % sur 282 achats, contre 49,3 % pour les autres objets du même prix achetés au même moment
+- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, tous les héros contre Haze, de 20 à 32 min : 41,4 % sur 4 288 achats, contre 49,6 % pour les autres objets du même prix achetés au même moment
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
 
 **Sur Violet, Spirit Resilience est l'objet de défense adapté le plus acheté parmi Spirit Resilience, Counterspell, Dispel Magic et Metal Skin ; Counterspell monte contre Lash, Dispel Magic contre Infernus et Shiv.**
 - Quand : Quand les capacités te tuent le plus, vers 20 à 25 min.
-- Limites : Une habitude d'achat, pas la preuve que l'objet fait gagner. Metal Skin gagne peu, mais c'est un objet qu'on prend quand on perd.
-- Preuve du 2026-12-28 : deadlock-api, Phantom et plus, du 30/11 au 28/12/2026, 15 454 parties de Violet : Spirit Resilience 25,2 %, Counterspell 17,5 % (25,9 % contre Lash), Dispel Magic 10,9 % (22,0 % contre Infernus, 15,5 % contre Shiv), Metal Skin 3,5 % (7,1 % contre Haze, 37 % de victoires)
+- Limites : Une habitude d'achat, pas la preuve que l'objet fait gagner. Seul Spirit Resilience gagne un peu plus que les autres objets du même prix achetés au même moment.
+- Preuve du 2026-12-28 : deadlock-api, Phantom et plus, du 30/11 au 28/12/2026, 15 454 parties de Violet : Spirit Resilience 25,2 %, Counterspell 17,5 % (25,9 % contre Lash), Dispel Magic 10,9 % (22,0 % contre Infernus, 15,5 % contre Shiv), Metal Skin 3,5 % (7,1 % contre Haze)
+- Preuve du 2026-12-28 : deadlock-api, Phantom et plus, du 30/11 au 28/12/2026, victoires, face aux autres objets du même prix achetés au même moment : Spirit Resilience 54,5 % contre 51,4 % (2 588 achats) ; Counterspell contre Lash 48,1 % contre 49,4 % (770) ; Dispel Magic contre Infernus 55,8 % contre 55,1 % (362), contre Shiv 50,9 % contre 52,4 % (383) ; Metal Skin contre Haze 36,2 % contre 50,7 % (229)
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé

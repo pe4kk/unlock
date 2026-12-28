@@ -228,7 +228,7 @@ Un ennemi entre dans ta base pendant que tes alliés reviennent ? Mets-toi dans 
 
 Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en fin de partie.
 
-**Détails :** Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando : à haut niveau, peu de Paradox les achètent. Ensemble, 56 % de victoires sur 231 parties ; Echo Shard sans l'autre, 47 % sur environ 1 370. C'est un indice, pas une preuve.
+**Détails :** Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando, et les chiffres ne le confirment pas. À partir du rang Ascendant, Echo Shard acheté entre 18 et 30 min gagne 49 % des parties (1 192 achats), contre 60 % avec les autres objets du même prix achetés au même moment. Pour les deux ensemble, 233 parties : trop peu pour conclure.
 
 **Erreur fréquente :** Rester sur la Carbine en fin de partie : l'ennemi la contre facilement avec Spellbreaker.
 

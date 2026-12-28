@@ -114,11 +114,11 @@
   "titre": "Contre les capacités, prends Spirit Resilience",
   "quoi_faire": "Garde ton build, mais regarde ce qui te tue. Si ce sont surtout des capacités, prends Spirit Resilience vers 20 à 25 min.",
   "erreur": "Finir la partie sans aucun objet de défense adapté à l'équipe d'en face.",
-  "details": "Ce que font les Violet de rang Phantom et plus, en décembre 2026 : Spirit Resilience dans 25 % des parties, vers 25 min. Dispel Magic dans 22 % des parties contre Infernus et 16 % contre Shiv, 11 % en général. Counterspell dans 26 % contre Lash, 17 % en général. Metal Skin reste rare, même contre Haze (7 %), et gagne peu : garde-le pour une Haze qui te tue aux balles. C'est une habitude, pas une preuve.",
+  "details": "Violet de rang Phantom et plus, en décembre 2026 : ceux qui achètent Spirit Resilience entre 20 et 30 min gagnent 54 % de leurs parties (2 588 achats), contre 51 % avec les autres objets du même prix achetés au même moment. Dispel Magic contre Infernus ou Shiv et Counterspell contre Lash ne gagnent ni plus ni moins que les autres : prends-les si leurs effets sont ton vrai problème. Contre Haze, évite Metal Skin : 36 % (229 achats), contre 51 %. C'est un indice, pas une preuve.",
   "pour": ["morts"],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2015, "quoi": "lire d'où viennent les dégâts"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 93, "quoi": "contre les contrôles"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 2015, "quoi": "enlever les effets"}],
   "groupe": "Objets",
   "niveau": "intermediaire",
-  "schema": {"type": "choix", "lignes": [["signe flamme", "Les capacités te tuent", "Spirit Resilience", "Spirit Resilience, le premier à apprendre"], ["Infernus", "Contre Infernus ou Shiv", "Dispel Magic", "Dispel Magic enlève tout, sauf les ults"], ["Lash", "Contre Lash", "Counterspell", "Counterspell, avec un parry au bon moment"], ["Haze", "Ses balles te tuent", "Metal Skin", "Metal Skin arrête ses balles"]]}
+  "schema": {"type": "choix", "lignes": [["signe flamme", "Les capacités te tuent", "Spirit Resilience", "Spirit Resilience, le premier à apprendre"], ["Infernus", "Contre Infernus ou Shiv", "Dispel Magic", "Dispel Magic enlève tout, sauf les ults"], ["Lash", "Contre Lash", "Counterspell", "Counterspell, avec un parry au bon moment"]]}
  }
 ]

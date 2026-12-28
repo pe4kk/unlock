@@ -1055,7 +1055,7 @@
 "Un ennemi domine la partie ? Protégez-vous tous": "One enemy dominates the game? Everyone buys defence",
 "Achète un objet contre ses dégâts, et demande à ton équipe d'en faire autant.": "Buy an item against their damage, and ask your team to do the same.",
 "Acheter seulement des dégâts pour essayer de le tuer avant.": "Only buying damage to try to kill them first.",
-"Vu contre une Haze très en avance. Si leur équipe pose beaucoup d'effets (silence, saignement, ralentissement), Dispel Magic les enlève.": "Seen against a very fed Haze. If their team applies lots of effects (silence, bleed, slow), Dispel Magic removes them.",
+"Vu contre une Haze très en avance. Si leur équipe pose beaucoup d'effets (silence, saignement, ralentissement), Dispel Magic les enlève. N'achète pas Metal Skin par réflexe contre Haze : à partir du rang Ascendant, 41 % de victoires sur 4 288 achats, contre 50 % avec les autres objets du même prix achetés au même moment. Garde-le pour bloquer son ult.": "Seen against a very fed Haze. If their team applies lots of effects (silence, bleed, slow), Dispel Magic removes them. Don't buy Metal Skin by reflex against Haze: from Ascendant rank up, 41% wins over 4,288 purchases, against 50% with other items of the same price bought at the same time. Save it to block their ult.",
 "Ses balles te tuent": "Their bullets kill you",
 "Dévie une partie de ses balles": "Deflects some of their bullets",
 "Son ult te tue": "Their ult kills you",
@@ -1284,7 +1284,7 @@
 "Les paliers de ton build": "The stages of your build",
 "Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en fin de partie.": "Start with weapon items for the Carbine, then switch to bombs late game.",
 "Rester sur la Carbine en fin de partie : l'ennemi la contre facilement avec Spellbreaker.": "Sticking with the Carbine late game: the enemy counters it easily with Spellbreaker.",
-"Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando : à haut niveau, peu de Paradox les achètent. Ensemble, 56 % de victoires sur 231 parties ; Echo Shard sans l'autre, 47 % sur environ 1 370. C'est un indice, pas une preuve.": "Advice from December 2026: a build can change with the next patch. The two late items are Ando's pick: at high level, few Paradox players buy them. Together, 56% wins over 231 games; Echo Shard without the other, 47% over about 1,370. It's a hint, not proof.",
+"Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando, et les chiffres ne le confirment pas. À partir du rang Ascendant, Echo Shard acheté entre 18 et 30 min gagne 49 % des parties (1 192 achats), contre 60 % avec les autres objets du même prix achetés au même moment. Pour les deux ensemble, 233 parties : trop peu pour conclure.": "Advice from December 2026: a build can change with the next patch. The two late items are Ando's pick, and the numbers don't confirm it. From Ascendant rank up, Echo Shard bought between 18 and 30 min wins 49% of games (1,192 purchases), against 60% with other items of the same price bought at the same time. For both together, 233 games: too few to conclude.",
 "Objets": "Items",
 "Début de partie": "Early game",
 "Puis commence à bouger": "Then start roaming",
@@ -1417,12 +1417,11 @@
 "Contre les capacités, prends Spirit Resilience": "Against abilities, buy Spirit Resilience",
 "Garde ton build, mais regarde ce qui te tue. Si ce sont surtout des capacités, prends Spirit Resilience vers 20 à 25 min.": "Keep your build, but look at what kills you. If it's mostly abilities, buy Spirit Resilience around 20 to 25 min.",
 "Finir la partie sans aucun objet de défense adapté à l'équipe d'en face.": "Ending the game without a single defensive item suited to the enemy team.",
-"Ce que font les Violet de rang Phantom et plus, en décembre 2026 : Spirit Resilience dans 25 % des parties, vers 25 min. Dispel Magic dans 22 % des parties contre Infernus et 16 % contre Shiv, 11 % en général. Counterspell dans 26 % contre Lash, 17 % en général. Metal Skin reste rare, même contre Haze (7 %), et gagne peu : garde-le pour une Haze qui te tue aux balles. C'est une habitude, pas une preuve.": "What Violet players ranked Phantom and above do, in December 2026: Spirit Resilience in 25% of games, around 25 min. Dispel Magic in 22% of games against Infernus and 16% against Shiv, 11% overall. Counterspell in 26% against Lash, 17% overall. Metal Skin stays rare, even against Haze (7%), and rarely wins: save it for a Haze who kills you with bullets. It's a habit, not proof.",
+"Violet de rang Phantom et plus, en décembre 2026 : ceux qui achètent Spirit Resilience entre 20 et 30 min gagnent 54 % de leurs parties (2 588 achats), contre 51 % avec les autres objets du même prix achetés au même moment. Dispel Magic contre Infernus ou Shiv et Counterspell contre Lash ne gagnent ni plus ni moins que les autres : prends-les si leurs effets sont ton vrai problème. Contre Haze, évite Metal Skin : 36 % (229 achats), contre 51 %. C'est un indice, pas une preuve.": "Violet players ranked Phantom and above, in December 2026: those who buy Spirit Resilience between 20 and 30 min win 54% of their games (2,588 purchases), against 51% with other items of the same price bought at the same time. Dispel Magic against Infernus or Shiv and Counterspell against Lash win neither more nor less than the others: buy them if those effects are your real problem. Against Haze, avoid Metal Skin: 36% (229 purchases), against 51%. It's a hint, not proof.",
 "Les capacités te tuent": "Abilities kill you",
 "Spirit Resilience, le premier à apprendre": "Spirit Resilience, the first one to learn",
 "Contre Infernus ou Shiv": "Against Infernus or Shiv",
 "Contre Lash": "Against Lash",
 "Counterspell, avec un parry au bon moment": "Counterspell, with a well-timed parry",
-"Dispel Magic enlève tout, sauf les ults": "Dispel Magic removes everything except ults",
-"Metal Skin arrête ses balles": "Metal Skin stops their bullets"
+"Dispel Magic enlève tout, sauf les ults": "Dispel Magic removes everything except ults"
 }

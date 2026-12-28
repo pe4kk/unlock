@@ -79,7 +79,7 @@
   "titre": "Un ennemi domine la partie ? Protégez-vous tous",
   "quoi_faire": "Achète un objet contre ses dégâts, et demande à ton équipe d'en faire autant.",
   "erreur": "Acheter seulement des dégâts pour essayer de le tuer avant.",
-  "details": "Vu contre une Haze très en avance. Si leur équipe pose beaucoup d'effets (silence, saignement, ralentissement), Dispel Magic les enlève.",
+  "details": "Vu contre une Haze très en avance. Si leur équipe pose beaucoup d'effets (silence, saignement, ralentissement), Dispel Magic les enlève. N'achète pas Metal Skin par réflexe contre Haze : à partir du rang Ascendant, 41 % de victoires sur 4 288 achats, contre 50 % avec les autres objets du même prix achetés au même moment. Garde-le pour bloquer son ult.",
   "pour": ["morts"],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 870, "quoi": "toute l'équipe en armure"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 2015, "quoi": "enlever les effets"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 890, "quoi": "ce que ça leur coûte"}],
   "groupe": "Achats",

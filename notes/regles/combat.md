@@ -109,7 +109,7 @@ Regarde ce qui te tue le plus, puis achète l'objet qui y répond.
 
 Achète un objet contre ses dégâts, et demande à ton équipe d'en faire autant.
 
-**Détails :** Vu contre une Haze très en avance. Si leur équipe pose beaucoup d'effets (silence, saignement, ralentissement), Dispel Magic les enlève.
+**Détails :** Vu contre une Haze très en avance. Si leur équipe pose beaucoup d'effets (silence, saignement, ralentissement), Dispel Magic les enlève. N'achète pas Metal Skin par réflexe contre Haze : à partir du rang Ascendant, 41 % de victoires sur 4 288 achats, contre 50 % avec les autres objets du même prix achetés au même moment. Garde-le pour bloquer son ult.
 
 **Erreur fréquente :** Acheter seulement des dégâts pour essayer de le tuer avant.
 
