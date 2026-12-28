@@ -1,6 +1,6 @@
 // Page publique seulement : le partage entre tes appareils. Éteint au départ : rien ne part tant que tu ne l'actives pas dans les Paramètres.
 // Un code tiré au hasard ouvre ton espace dans le service (partage/service.js) ; avis.js s'en sert comme de la base de la page privée.
-const PARTAGE = {service: "", code: "", ouvrir: null};
+const PARTAGE = {service: "https://unlock-partage.powder-ski.workers.dev", code: "", ouvrir: null};
 {
   const CLE = "unlock-partage", LETTRES = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
   const garder = code => { try { if (code) localStorage.setItem(CLE, code); else localStorage.removeItem(CLE); return (localStorage.getItem(CLE) ?? "") === code; } catch { return false; } };
