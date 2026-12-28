@@ -75,6 +75,17 @@ class Moments(unittest.TestCase):
         self.assertEqual(c["zones"][0][4], "1 contre 4")
         self.assertTrue(all(c["vue"][2] / 2 <= v <= 1 - c["vue"][2] / 2 for v in c["vue"][:2]))
 
+    def test_film(self):
+        """Cinq signes par image, une image toutes les deux secondes, et des tirets pendant ta mort."""
+        film = decisions.filmer(fil({0: self.ici}, morts={0: [(1000, 30, self.ici, 6)]}), 990, 1010)
+        moi = film["joueurs"][0][2]
+        self.assertEqual((len(film["joueurs"]), len(moi)), (12, 11 * 5))
+        self.assertEqual((moi[:5], moi[-5:]), ("i0i0z", "-----"))
+        self.assertEqual(film["morts"][0][:2], [1000, 0])
+        monte = recit.monter(film, [.5, .5, .3])  # les deux bases sont hors du cadre
+        self.assertEqual([j[1] for j in monte["joueurs"]], ["toi"])
+        self.assertEqual(monte["morts"][0][1], 0)
+
     def test_trajet(self):
         f = fil()
         f.lieux[0] = [(20 * decisions.METRE * t / 3, 0) for t in range(1501)]

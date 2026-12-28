@@ -287,6 +287,79 @@ function scene(s, ctx) {
   return svg;
 }
 
+// Une scène rejouée : la carte ne bouge pas, les joueurs s'y déplacent avec le curseur. Le film vient de decisions.filmer : par joueur et
+// par image, cinq signes (x, y, vie en base 36). figee : la scène dessinée, montrée tant qu'on ne touche pas au curseur.
+const IMAGE = 2, SAUT = .18, VITESSE = 2.5;  // secondes entre deux images ; plus loin, c'est une téléportation ; vitesse de lecture
+function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
+  const joueurs = film.joueurs.map(([nom, qui, s]) => ({nom, qui, images: (s.match(/.{5}/g) ?? []).map(m => m[0] === "-" ? null
+    : {x: parseInt(m.slice(0, 2), 36) / 1295, y: parseInt(m.slice(2, 4), 36) / 1295, vie: parseInt(m[4], 36) / 35})}));
+  const duree = (Math.max(...joueurs.map(j => j.images.length)) - 1) * IMAGE, sens = ctx.equipe === 1 ? -1 : 1, e = L / vue[2], H = L;
+  const X = x => sens * (x - vue[0]) * e + L / 2, Y = y => sens * (y - vue[1]) * e + H / 2, moi = joueurs.find(j => j.qui === "toi");
+  const faits = [...film.morts.map(([t, k, x, y, tueur]) => ({t: t - film.t, k, x, y, camp: joueurs[k].qui, qui: joueurs[k].nom, tueur, mot: `${joueurs[k].qui === "toi" ? "Ta mort" : `Mort de ${joueurs[k].nom}`}${tueur ? `, par ${tueur}` : ""}`})),
+    ...film.prises.map(([t, nom, nous]) => ({t: t - film.t, camp: nous ? "ennemi" : "allie", mot: `${nous ? "Vous prenez" : "Ils prennent"} ${/^(Mid|Patron)/.test(nom) ? "le" : "un"} ${nom}`}))].sort((a, b) => a.t - b.t);
+  const place = (j, t) => {  // entre deux images, on avance tout droit, sauf téléportation
+    const i = Math.min(j.images.length - 1, Math.floor(t / IMAGE)), a = j.images[i], b = j.images[i + 1], k = t / IMAGE - i;
+    return !a ? null : !b || Math.hypot(a.x - b.x, a.y - b.y) > SAUT ? a : {x: a.x + (b.x - a.x) * k, y: a.y + (b.y - a.y) * k, vie: a.vie + (b.vie - a.vie) * k};
+  };
+  let svg, calque, trace, pions, t = Math.min(duree, Math.max(0, depart - film.t)), marche = 0, touche = false;
+  const cadre = el("div", "ecran", figee), curseur = el("input", "curseur"), temps = el("output", "", horloge(film.t + t)), jouer = bouton("lire", () => marche ? arreter() : lancer(), "▶");
+  Object.assign(curseur, {type: "range", min: 0, max: duree, step: .5, value: t});
+  curseur.setAttribute("aria-label", "Avancer ou reculer dans la scène");
+  const reperes = faits.map(f => { const i = el("i", f.camp); i.style.left = `calc(11px + (100% - 22px) * ${Math.min(1, f.t / duree)})`; return i; });
+  const visage = nom => { const i = el("img"); Object.assign(i, {src: ctx.portraits?.[nom] ?? "", alt: nom, width: 26, height: 26}); return i; };
+  const lignes = faits.map(f => { const b = bouton(`fait ${f.camp}`, () => { arreter(); aller(Math.max(0, f.t - 1)); }, el("b", "", horloge(film.t + f.t)), ...(f.qui ? [f.tueur ? visage(f.tueur) : null, f.tueur ? "→" : null, visage(f.qui)] : [f.mot]));
+    b.setAttribute("aria-label", `${horloge(film.t + f.t)}, ${f.mot}`); b.title = f.mot; return b; });
+  function ouvrir() {  // la carte vide et les pions ne sont dessinés qu'au premier geste
+    svg = scene({...fond, vue, hauteur: H, pions: [], fleches: [], legende: "La scène rejouée"}, ctx);
+    const defs = trait("defs", {}), id = `f${++numeroSvg}`; calque = trait("g", {}); trace = trait("polyline", {fill: "none", stroke: COULEURS.toi, "stroke-width": 3.5, "stroke-linejoin": "round", "stroke-linecap": "round", opacity: .75});
+    svg.append(defs, trace, calque);
+    pions = joueurs.map((j, n) => {
+      const r = j.qui === "toi" ? 14 : 12.5, c = COULEURS[j.qui], forme = plus => j.qui === "ennemi" ? trait("rect", {x: -r, y: -r, width: 2 * r, height: 2 * r, rx: 4, ...plus}) : trait("circle", {r, ...plus});
+      defs.append(trait("clipPath", {id: `${id}-${n}`}, forme({})));
+      const vie = trait("rect", {x: -12, y: -r - 6, height: 3, width: 24, fill: j.qui === "ennemi" ? COULEURS.ennemi : COULEURS.bien}), croix = trait("path", {d: `M${-r * .75} ${-r * .75}l${1.5 * r} ${1.5 * r}m0 ${-1.5 * r}l${-1.5 * r} ${1.5 * r}`, stroke: "#fff", "stroke-width": 3, "stroke-linecap": "round"});
+      const barre = trait("g", {}, trait("rect", {x: -13, y: -r - 7, width: 26, height: 5, rx: 1, fill: "#10171a"}), vie), portrait = vignetteSvg(ctx.portraits?.[j.nom], 0, 0, 2 * r, 2 * r, {"clip-path": `url(#${id}-${n})`});
+      const g = trait("g", {}, trait("title", {}, j.nom), forme({fill: "#4a6067"}), ...[portrait].filter(Boolean), forme({fill: "none", stroke: c, "stroke-width": j.qui === "toi" ? 3.5 : 2.5}), barre, croix);
+      return {j, g, vie, barre, croix, r};
+    });
+    calque.append(...pions.filter(p => p.j.qui !== "toi").map(p => p.g), ...pions.filter(p => p.j.qui === "toi").map(p => p.g));
+    cadre.replaceChildren(svg);
+  }
+  function dessiner() {
+    const vus = [];
+    for (const [n, p] of pions.entries()) {
+      const chute = film.morts.findLast(m => m[1] === n && m[0] - film.t <= t), ici = place(p.j, t), depuis = chute && t - (chute[0] - film.t);
+      const mort = chute && (!ici || depuis < 3), lieu = mort ? {x: chute[2], y: chute[3], vie: 0} : ici;
+      p.g.style.display = lieu ? "" : "none";
+      if (!lieu) continue;
+      p.croix.style.display = mort ? "" : "none"; p.barre.style.display = mort ? "none" : ""; p.g.style.opacity = mort ? .6 : 1;
+      p.vie.setAttribute("width", 24 * lieu.vie); vus.push({p, x: X(lieu.x), y: Y(lieu.y)});
+    }
+    ecarter(vus, 27);
+    for (const v of vus) v.p.g.setAttribute("transform", `translate(${v.x.toFixed(1)} ${v.y.toFixed(1)})`);
+    const pas = []; let avant = null;  // ton trajet depuis le début, repris à zéro après une mort ou une téléportation
+    for (let s = 0; moi && s <= t; s += IMAGE) { const q = moi.images[s / IMAGE]; if (!q || avant && Math.hypot(q.x - avant.x, q.y - avant.y) > SAUT) pas.length = 0; if (q) pas.push(`${X(q.x)},${Y(q.y)}`); avant = q; }
+    const q = moi && place(moi, t); if (q) pas.push(`${X(q.x)},${Y(q.y)}`);
+    trace.setAttribute("points", pas.join(" "));
+  }
+  function aller(v) {
+    if (!svg) ouvrir();
+    t = Math.min(duree, Math.max(0, v)); curseur.value = t; temps.textContent = horloge(film.t + t); curseur.setAttribute("aria-valuetext", temps.textContent);
+    lignes.forEach((l, i) => l.classList.toggle("passe", faits[i].t <= t));
+    dessiner();
+  }
+  function arreter() { cancelAnimationFrame(marche); marche = 0; jouer.textContent = "▶"; jouer.setAttribute("aria-label", "Rejouer la scène"); }
+  function lancer() {
+    if (!touche || t >= duree) aller(0);
+    touche = true; jouer.textContent = "❚❚"; jouer.setAttribute("aria-label", "Mettre en pause");
+    let avant = performance.now();
+    const pas = n => { if (!cadre.isConnected) return arreter(); aller(t + (n - avant) / 1000 * VITESSE); avant = n; if (t >= duree) return arreter(); marche = requestAnimationFrame(pas); };
+    marche = requestAnimationFrame(pas);
+  }
+  curseur.addEventListener("input", () => { arreter(); touche = true; aller(Number(curseur.value)); });
+  arreter();
+  return [cadre, el("div", "commandes", jouer, el("span", "glisse", curseur, ...reperes), temps), faits.length ? el("div", "faits", ...lignes) : null].filter(Boolean);
+}
+
 const TONS = {mal: ["À éviter", "✗"], bien: ["À faire", "✓"]};
 function legende(s) {
   const [mot, signe] = TONS[s.ton] ?? ["", ""];

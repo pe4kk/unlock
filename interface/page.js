@@ -164,7 +164,8 @@ function carteDesMorts(p, choisie, choisir) {
     const cx = Math.min(1.02 - largeur / 2, Math.max(largeur / 2 - .02, m.carte[0])), cy = Math.min(1.02 - largeur / 2, Math.max(largeur / 2 - .02, m.carte[1]));
     const s = scene({vue: [cx, cy, largeur], hauteur: 360, legende: `Ta mort à ${m.temps}, avec les joueurs autour`,
       pions: [...m.autour.map(([h, allie, x, y]) => [allie ? "allie" : "ennemi", x, y, h, .8]), ["toi", ...m.carte, p.heros, .9]]}, {...contexte(p.heros), equipe: camp(p)});
-    return el("figure", "carte", s, el("figcaption", "", el("span", "", `${m.temps} : le moment de ta mort`), bouton("lien", () => choisir(null), "Voir toutes tes morts")));
+    const rejeu = m.film ? rejouer({film: m.film, vue: m.cadre, depart: m.seconde, figee: s, fond: {}}, {...contexte(p.heros), equipe: camp(p)}, horloge) : [s];
+    return el("figure", "carte", ...rejeu, el("figcaption", "", el("span", "", `${m.temps} : le moment de ta mort`), bouton("lien", () => choisir(null), "Voir toutes tes morts")));
   }
   for (let i = 0; i < 12; i++) {  // les épingles ne se cachent ni entre elles, ni le nom des bases
     ecarter(vues, .098);
@@ -323,8 +324,10 @@ function global(p) {
   if (!r) return null;
   const carte = c => {
     const pions = c.pions.map(([h, qui, x, y, mort]) => [qui, x, y, h, .8, null, mort]).sort((a, b) => (a[0] === "toi") - (b[0] === "toi"));
-    const s = scene({vue: c.vue, hauteur: 360, pions, tombees: c.tombees.map(([lane, genre, nous]) => structure(lane, genre, nous ? 1 - camp(p) : camp(p))).filter(Boolean), legende: `La mini-map à ${c.temps}`}, {...contexte(p.heros), equipe: camp(p)});
-    return el("figure", "carte", s, el("figcaption", "", el("span", "", c.lieu === undefined ? `Les morts de ${c.temps}. En bleu les vôtres, en rouge les leurs.` : `${c.temps}${c.lieu ? `, ${c.lieu}` : ""}. Une croix : mort dans ce combat.`)));
+    const tombees = c.tombees.map(([lane, genre, nous]) => structure(lane, genre, nous ? 1 - camp(p) : camp(p))).filter(Boolean);
+    const s = scene({vue: c.vue, hauteur: 360, pions, tombees, legende: `La mini-map à ${c.temps}`}, {...contexte(p.heros), equipe: camp(p)});
+    const rejeu = c.film ? rejouer({film: c.film, vue: c.vue, depart: c.t, figee: s, fond: {tombees}}, {...contexte(p.heros), equipe: camp(p)}, horloge) : [s];
+    return el("figure", "carte", ...rejeu, el("figcaption", "", el("span", "", c.lieu === undefined ? `Les morts de ${c.temps}. En bleu les vôtres, en rouge les leurs.` : `${c.temps}${c.lieu ? `, ${c.lieu}` : ""}. Une croix : mort dans ce combat.`)));
   };
   return el("section", "tuile large global", el("h3", "", r.titre), ...r.lignes.map(l => {
     const lien = l.mesure && p.comptee ? lienPour(l.mesure, p.heros, "Voir le conseil") : null;
@@ -391,7 +394,9 @@ function carteDuChoix(p, c) {
   const s = scene({vue: k.vue, hauteur: 360, pions, zones: k.zones.map(z => z.slice(0, 4)), textes, fleches, legende: `La mini-map à ${k.temps}. ${k.legende}`,
     tombees: k.tombees.map(([lane, genre, nous]) => structure(lane, genre, nous ? 1 - camp(p) : camp(p))).filter(Boolean)}, {...contexte(p.heros), equipe: camp(p)});
   const cles = [["toi", "toi"], ["allie", "alliés"], ["ennemi", "ennemis"], fleches.length && ["trajet", g === "retour_trop_vite" ? "ton trajet" : "ton trajet ensuite"], saut && ["saut", "téléportation"], pions.some(q => q[6]) && ["croix", c.nous === undefined ? "tu meurs" : "meurt dans ce combat"], pions.some(q => q[5] != null) && ["vie", "vie"]].filter(Boolean);
-  return el("figure", "carte", s, el("figcaption", "", el("span", "", el("b", "", `${k.temps}${k.lieu ? `, tu es ${k.lieu}` : ""}. `), k.legende), el("span", "cles", ...cles.map(([cle, mot]) => el("span", "", el("i", cle), mot)))));
+  const fond = {zones: k.zones.filter(z => z[0] !== "neutre").map(z => z.slice(0, 4)), textes: textes.filter((_, i) => k.zones[i][0] !== "neutre"), tombees: k.tombees.map(([lane, genre, nous]) => structure(lane, genre, nous ? 1 - camp(p) : camp(p))).filter(Boolean)};
+  const rejeu = k.film ? rejouer({film: k.film, vue: k.vue, depart: k.t, figee: s, fond}, {...contexte(p.heros), equipe: camp(p)}, horloge) : [s];
+  return el("figure", "carte", ...rejeu, el("figcaption", "", el("span", "", el("b", "", `${k.temps}${k.lieu ? `, tu es ${k.lieu}` : ""}. `), k.legende), el("span", "cles", ...cles.map(([cle, mot]) => el("span", "", el("i", cle), mot)))));
 }
 // Tes choix, jugés dix secondes avant ce qui s'est passé (decisions.py).
 function choix(p) {

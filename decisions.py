@@ -218,6 +218,36 @@ def chemin(f, debut, fin):
     return points if len(points) > 1 else []
 
 
+CHIFFRES = "0123456789abcdefghijklmnopqrstuvwxyz"
+IMAGE = 2  # secondes entre deux images d'un film
+
+
+def filmer(f, debut, fin):
+    """La scène rejouée : une image toutes les deux secondes. Par joueur, cinq signes par image : x, y (deux chiffres en base 36) et la vie ; « ----- » s'il est mort."""
+    debut, fin = max(0, int(debut)), min(f.duree, int(fin))
+    def image(k, t):
+        if not f.vivant(k, t):
+            return "-----"
+        x, y = (round(v * 1295) for v in analyse.sur_carte(*f.lieux[k][t]))
+        return "".join(CHIFFRES[n] for n in (x // 36, x % 36, y // 36, y % 36, round(35 * max(0, min(100, f.vies[k][t])) / 100)))
+    return {"t": debut, "joueurs": [[j.get("heros"), "toi" if k == f.moi else "allie" if k in f.nous else "ennemi", "".join(image(k, t) for t in range(debut, fin + 1, IMAGE))]
+                                    for k, j in enumerate(f.joueurs)],
+            "morts": [[t, k, *analyse.sur_carte(*ici), tueur] for t, k, ici, tueur in f.chutes if debut <= t <= fin],
+            "prises": [[t, n, e == f.camp, LANE_DE.get(i)] for t, e, n, i in f.prises if debut <= t <= fin]}
+
+
+def fenetre(f, m, t, ta_mort, chutes):
+    """Du début à la fin de ce qu'il faut revoir : le combat entier, et ce que tu fais après s'il est gagné."""
+    g = m["genre"]
+    if "cote" in m:
+        return t - 6, min(t + 50, max(x for x, *_ in chutes) + 6)
+    if g in ("avance_prise", "avance_perdue"):
+        return max(t - 40, chutes[0][0] - AVANT), min(t + APRES, ta_mort + 4)
+    if g == "carte_ouverte":
+        return t - 2, min(t + APRES, ta_mort + 4)
+    return max(m["t"] + 1, t - 30) if g == "retour_trop_vite" else t - 6, min(t + 30, ta_mort + 4)
+
+
 def dessiner(f, m, autour=(), chutes=()):
     """Ce qu'il faut pour dessiner la carte d'un moment : qui était où, ton trajet, qui meurt, la structure en jeu.
     autour : les deux premiers du combat ; ceux à moins de PRES sont ceux que cote() a comptés."""
@@ -226,11 +256,14 @@ def dessiner(f, m, autour=(), chutes=()):
     ta_mort = next((x for x, k, *_ in f.chutes if k == moi and x >= t), math.inf)
     fin = min(f.duree, ta_mort, t + (AVANT + 10 if "cote" in m else 25 if g == "seul_a_moins" else APRES))
     compte = [bool(autour) and f.vivant(k, t) and min(distance(f.lieux[k][t], a) for a in autour) < PRES for k in range(len(f.joueurs))]
-    morts = {k for _, k, *_ in chutes} | ({moi} if g in ("retour_trop_vite", "seul_a_moins") else set())
+    morts = {k for _, k, *_ in (chutes if "cote" in m else ())} | ({moi} if g in ("retour_trop_vite", "seul_a_moins") else set())
     pions = [[j.get("heros"), "toi" if k == moi else "allie" if k in f.nous else "ennemi", *analyse.sur_carte(*f.lieux[k][t]), f.vies[k][t], compte[k], k in morts]
              for k, j in enumerate(f.joueurs) if f.vivant(k, t)]
     p = {"t": t, "pions": pions, "chemin": [analyse.sur_carte(*x) for x in chemin(f, m["t"] if g == "retour_trop_vite" else t, int(fin))],
          "prises": [[LANE_DE.get(i), n, e == f.camp] for s, e, n, i in f.prises if s <= t]}
+    a, b = fenetre(f, m, t, ta_mort, chutes)
+    p["film"] = filmer(f, a, b)
+    p["suivi"] = [analyse.sur_carte(*f.lieux[moi][s]) for s in range(p["film"]["t"], int(min(f.duree, b, ta_mort - 1)) + 1, 4) if f.vivant(moi, s)]
     if f.vivant(moi, t):
         ici = f.lieux[moi][t]
         allies = [(distance(f.lieux[k][t], ici), k) for k in f.nous if k != moi and f.vivant(k, t) and not compte[k]]
@@ -304,9 +337,9 @@ def moments(f, combien=5):
             suite = ensuite(f, fin)
             meilleurs = semblables("gagne2", fin, v(fin))
             if prises:
-                garder("avance_prise", True, fin, .8 + .3 * sum(map(analyse.POIDS.get, prises)), prises=prises, tues=tues, perdus=perdus, suite=suite)
+                garder("avance_prise", True, fin, .8 + .3 * sum(map(analyse.POIDS.get, prises)), chutes=g, prises=prises, tues=tues, perdus=perdus, suite=suite)
             elif suite in ("base", "trajet", "combat"):
-                garder("avance_perdue", False, fin, 1.6 if suite != "combat" else 1.2, tues=tues, perdus=perdus, suite=suite, meilleurs=meilleurs)
+                garder("avance_perdue", False, fin, 1.6 if suite != "combat" else 1.2, chutes=g, tues=tues, perdus=perdus, suite=suite, meilleurs=meilleurs)
     for t, retour in miennes:
         if t < DEBUT or t > f.duree - 60:
             continue

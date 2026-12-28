@@ -5,7 +5,7 @@ import statistics
 
 from communs import Erreur, horodatage
 
-VERSION = 16              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 17              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -311,11 +311,21 @@ def raconter_faits(info, moi, trajets, noms):
     return c
 
 
-def juger_les_choix(info, moi, trajets, lieux, noms):
+def juger_les_choix(info, moi, trajets, lieux, noms, combats, chutes):
     import decisions  # même raison
     fil = decisions.depuis(info, moi, trajets, lieux)
+    def nommer(film):
+        for j in film["joueurs"]:
+            j[0] = noms.get(j[0], "?")
+        return film
+    if fil:  # les scènes à rejouer : chaque combat, et chacune de tes morts
+        for c in combats:
+            c["film"] = nommer(decisions.filmer(fil, c["debut"] - 10, min(c["fin"] + 8, c["debut"] + 60)))
+        for m in chutes:
+            m["film"] = nommer(decisions.filmer(fil, m["seconde"] - 14, m["seconde"] + 4))
     moments = decisions.moments(fil)
     for m in moments:
+        nommer(m["plan"]["film"])
         for p in (*m["plan"]["pions"], *filter(None, [m["plan"].get("allie")])):
             p[0] = noms.get(p[0], "?")
     return {"moments": moments, "farm": decisions.farmer(fil)}
@@ -353,6 +363,8 @@ def analyser(partie, compte, noms):
     victoire = moi["team"] == info.get("winning_team")
     coequipiers = [origine_des_souls(j) for j in equipe if j is not moi]
     miens = origine_des_souls(moi)
+    chronique = raconter_faits(info, moi, trajets, noms)
+    choix = juger_les_choix(info, moi, trajets, lieux, noms, (chronique or {}).get("combats", ()), miennes)
     return {
         "id": info["match_id"], "date": info.get("start_time") or 0, "duree": horodatage(duree),
         "heros": noms.get(moi["hero_id"], "?"), "victoire": victoire,
@@ -368,9 +380,9 @@ def analyser(partie, compte, noms):
                    for s in moi.get("stats") or []] if coequipiers else [],
         "avances": avances(info, moi),
         "deplacements": deplacements(moi, trajets, duree),
-        "chronique": raconter_faits(info, moi, trajets, noms),
+        "chronique": chronique,
         "degats_subis": degats_subis(info, moi["player_slot"], noms),
-        "mesures": mesures, **juger_les_choix(info, moi, trajets, lieux, noms),
+        "mesures": mesures, **choix,
         "morts": [{**m, "temps": horodatage(m["seconde"]),
                    "autour": [[noms.get(h, "?"), *reste] for h, *reste in m["autour"]],
                    "tueur": noms.get(m["tueur"], "?") if m["tueur"] is not None else "sbires ou structure"}

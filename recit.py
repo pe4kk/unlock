@@ -125,7 +125,8 @@ def raconter(b, terrain):
         vus = [p[2:4] for p in f["places"] if p[4] or p[1] == "toi"] or [f["centre"]]
         milieu = [(min(v) + max(v)) / 2 for v in zip(*vus)]
         large = large or max(max(v) - min(v) for v in zip(*vus)) > .34  # trop dispersés pour un gros plan
-        return {"vue": [.5, .5, 1] if large else [*(min(1 - .19, max(.19, v)) for v in milieu), .38], "pions": [p[:5] for p in f["places"]],
+        vue = [.5, .5, 1] if large else [*(min(1 - .19, max(.19, v)) for v in milieu), .38]
+        return {"vue": vue, "t": f["debut"] - 3, "film": monter(f.get("film"), vue), "pions": [p[:5] for p in f["places"]],
                 "tombees": [[p[3], p[2], p[1]] for p in dans(0, f["debut"]) if p[3]], "temps": horodatage(f["debut"]), "lieu": ou(f["centre"])}
 
     # 1. la lane
@@ -329,6 +330,27 @@ def raconter_choix(m):
     raise ValueError(g)
 
 
+def monter(film, vue):
+    """Le film sans les joueurs qui ne passent jamais dans le cadre."""
+    if not film:
+        return None
+    la = lambda x, y: all(abs(v - c) <= vue[2] / 2 + .03 for v, c in zip((x, y), vue))
+    def passe(s):
+        return any(la(int(s[i:i + 2], 36) / 1295, int(s[i + 2:i + 4], 36) / 1295) for i in range(0, len(s), 5) if s[i] != "-")
+    morts = [m for m in film["morts"] if la(*m[2:4])]
+    gardes = [k for k, j in enumerate(film["joueurs"]) if passe(j[2])]
+    rang = {k: n for n, k in enumerate(gardes)}
+    return {**film, "joueurs": [film["joueurs"][k] for k in gardes],
+            "morts": [[t, rang[k], x, y, film["joueurs"][q][0] if q is not None else None] for t, k, x, y, q in morts if k in rang],
+            "prises": [[t, n, nous, ("jaune", "bleue", "verte")[l] if l is not None else None] for t, n, nous, l in film["prises"]]}
+
+
+def cadrer(points, marge, mini):
+    bornes = [(min(v), max(v)) for v in zip(*points)]
+    large = min(1, max(mini, max(b - a for a, b in bornes) + marge))
+    return [round(min(1 - large / 2, max(large / 2, (a + b) / 2)), 4) for a, b in bornes] + [round(large, 4)]
+
+
 def carte_du_choix(m, sud, terrain):
     """La mini-map d'un moment : cadrée sur ce qui compte, avec sa légende. En grand, les joueurs comptés dans les chances."""
     p, g = m["plan"], m["genre"]
@@ -341,9 +363,9 @@ def carte_du_choix(m, sud, terrain):
         rayon = max(math.dist(centre, q) for q in comptes) + .02
     points = [*([[c - rayon for c in centre], [c + rayon for c in centre]] if comptes else []), *p["chemin"], *(c[:2] for c in cibles), *([moi[2:4]] if moi else [])] or [[.5, .5]]
     proche = p.get("allie") if g in ("mauvais_combat", "combat_gache", "seul_a_moins") else None
-    bornes = [(min(v), max(v)) for v in zip(*points)]
-    large = min(1, max(.32, max(b - a for a, b in bornes) + .1))
-    vue = [round(min(1 - large / 2, max(large / 2, (a + b) / 2)), 4) for a, b in bornes] + [round(large, 4)]
+    vue = cadrer(points, .1, .32)
+    if (entier := cadrer([*points, *p["suivi"]], .1, .32))[2] <= max(.6, vue[2]):  # toute la scène à rejouer, si elle reste lisible
+        vue = entier
     legende, zones, vies = [], [], "vies" in (m.get("raisons") or [])
     if comptes:
         zones.append(["neutre", *(round(c, 4) for c in centre), round(rayon, 4), f"{m['nous']} contre {m['eux']}"])
@@ -362,7 +384,7 @@ def carte_du_choix(m, sud, terrain):
         zones.append(["toi", x, y, .04, f"{nom.capitalize()} à {metres} m" if metres is not None else f"{nom if nom == 'Mid Boss' else nom.capitalize()} pris"])
         if metres is not None:
             legende.append(f"La structure la plus proche encore debout : un {nom.capitalize()}, à {metres} m.")
-    return {"vue": vue, "zones": zones, "chemin": [v for q in p["chemin"] for v in q], "temps": horodatage(p["t"]), "legende": " ".join(legende),
+    return {"vue": vue, "zones": zones, "chemin": [v for q in p["chemin"] for v in q], "t": p["t"], "temps": horodatage(p["t"]), "legende": " ".join(legende), "film": monter(p["film"], vue),
             "lieu": moteur.situer(moi[2:4], sud, terrain)[1] if moi and sud is not None else None,
             "pions": [[h, qui, x, y, vie if vies and compte else None, mort, not comptes or compte or qui == "toi"] for h, qui, x, y, vie, compte, mort in p["pions"]],
             "tombees": [[("jaune", "bleue", "verte")[l], n, nous] for l, n, nous in p["prises"] if l is not None]}

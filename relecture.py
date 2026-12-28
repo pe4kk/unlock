@@ -53,7 +53,8 @@ def relire(bilan, regles, images, direct_vu=()):
         vus = next((d for d in direct_vu if abs(d["seconde"] - m["seconde"]) <= 4), {})
         faits = {**m["faits"], **{k: v for k, v in vus.items() if v is not None and not (m["faits"].get("verdict") and k in ("verdict", "allies", "ennemis", "chez_eux"))}, "heros": bilan["heros"],
                  "tueur": m["tueur"]}
-        morts.append({k: v for k, v in m.items() if k != "faits"}
+        cadre = [*(min(1.02 - .15, max(.15 - .02, v)) for v in m["carte"]), .3] if m["carte"] else None
+        morts.append({k: v for k, v in m.items() if k not in ("faits", "film")} | ({"cadre": cadre, "film": recit.monter(m.get("film"), cadre)} if cadre else {})
                      | expliquer(faits, m["carte"], bilan.get("sud"), regles, deja, images.get("terrain")))
     subis = bilan.get("degats_subis")
     if subis:
