@@ -21,11 +21,11 @@ function bouton(classe, action, ...contenu) {
   return b;
 }
 const portrait = (heros, taille = 28) => image(etat.images?.heros?.[heros], taille, "portrait");
-const nombre = n => Math.round(n).toLocaleString("fr-FR");
+const nombre = n => Math.round(n).toLocaleString(LOCALE);
 const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? "s" : ""}`;
 const horloge = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 // Le jour de la semaine suffit pour les six derniers jours ; au-delà, il faut la date.
-const jour = p => new Date(p.date * 1000).toLocaleString("fr-FR", Date.now() / 1000 - p.date < 6 * 86400 ? {weekday: "long", hour: "2-digit", minute: "2-digit"} : {weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"});
+const jour = p => new Date(p.date * 1000).toLocaleString(LOCALE, Date.now() / 1000 - p.date < 6 * 86400 ? {weekday: "long", hour: "2-digit", minute: "2-digit"} : {weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"});
 
 // Les mots du jeu, expliqués au survol, au toucher et au clavier.
 const LEXIQUE = {
@@ -46,7 +46,7 @@ function cadrerLaBulle(a) {
   a.style.setProperty("--decale", `${Math.min(0, innerWidth - 10 - large - x)}px`);
 }
 function riche(texte) {
-  const morceaux = texte.split(MOTS_DU_LEXIQUE), vus = new Set();
+  const morceaux = traduire(texte).split(MOTS_DU_LEXIQUE), vus = new Set();
   return morceaux.map((m, i) => {
     if (i % 2 === 0) return m;
     if (vus.has(m)) return m;
@@ -95,7 +95,7 @@ const PAR_THEME = {
   lane: EN_LANE, macro: ["structures", "souls20", "isolee", "enchainee"], combat: ["degats", "participation", "inferiorite"],
 };
 const valeur = (k, v) => k === "participation" ? `${Math.round(v)} %` : v >= 100 ? nombre(v)
-  : v.toLocaleString("fr-FR", {maximumFractionDigits: 1});
+  : v.toLocaleString(LOCALE, {maximumFractionDigits: 1});
 
 let etat = {onglets: []}, ouvert = "parties", retour = null;
 const contexte = (heros, icones) => ({terrain: etat.terrain, portraits: etat.images?.heros, heros, icones});
@@ -506,7 +506,7 @@ function lienPour(k, heros, texte, lane) {
   return choix ? versConseil(choix.o.nom, choix.r.titre, texte) : null;
 }
 // Comment tu traverses la carte, à côté des joueurs de très haut niveau sur le même héros. Repères : notes/reperes.json.
-const PAS = [["vitesse", "Vitesse à pied", v => `${v.toLocaleString("fr-FR", {minimumFractionDigits: 1, maximumFractionDigits: 1})} m/s`], ["slide", "Temps passé en slide", v => `${Math.round(v)} %`], ["air", "Temps passé en l'air", v => `${Math.round(v)} %`]];
+const PAS = [["vitesse", "Vitesse à pied", v => `${v.toLocaleString(LOCALE, {minimumFractionDigits: 1, maximumFractionDigits: 1})} m/s`], ["slide", "Temps passé en slide", v => `${Math.round(v)} %`], ["air", "Temps passé en l'air", v => `${Math.round(v)} %`]];
 function deplacements(moi, heros, parties = 1) {
   const eux = etat.reperes?.[heros];
   if (!moi || !eux) return null;
@@ -578,7 +578,7 @@ function versChoix(i) {
   for (let d = c; d; d = d.parentElement?.closest("details")) if (d.localName === "details") d.open = true;
   c.scrollIntoView({block: "start"}); c.focus({preventScroll: true});
 }
-const FARM = [["souls", "Souls par minute", nombre], ["jungle", "dont jungle", nombre], ["caisses", "dont caisses", nombre], ["camps", "Camps par minute", v => v.toLocaleString("fr-FR", {maximumFractionDigits: 2})], ["trou", "Entre deux farms", v => `${Math.round(v)} s`]];
+const FARM = [["souls", "Souls par minute", nombre], ["jungle", "dont jungle", nombre], ["caisses", "dont caisses", nombre], ["camps", "Camps par minute", v => v.toLocaleString(LOCALE, {maximumFractionDigits: 2})], ["trou", "Entre deux farms", v => `${Math.round(v)} s`]];
 function farm(p) {
   if (!p.comptee || !p.farm_lu?.lignes?.length) return null;
   const {lignes, qui, mots} = p.farm_lu, net = (k, a, b) => b && Math.abs(a - b) / b >= .15 ? (a > b) === (k !== "trou") ? "bien" : "mal" : "";
@@ -785,7 +785,7 @@ const vignette = video => { const i = image(`https://i.ytimg.com/vi/${encodeURIC
 function liens(regle) {
   const videos = {};
   for (const s of regle.sources) (videos[s.video] ??= []).push(s);
-  const dit = regle.date ? `Vidéo du ${new Date(`${regle.date}T12:00:00`).toLocaleDateString("fr-FR", {day: "numeric", month: "long", year: "numeric"})}. Un patch sorti depuis a pu changer les chiffres.` : "Date de la vidéo inconnue : vérifie les chiffres en jeu.";
+  const dit = regle.date ? `Vidéo du ${new Date(`${regle.date}T12:00:00`).toLocaleDateString(LOCALE, {day: "numeric", month: "long", year: "numeric"})}. Un patch sorti depuis a pu changer les chiffres.` : "Date de la vidéo inconnue : vérifie les chiffres en jeu.";
   return plier(`sources-${regle.titre}`, "D'où ça vient", el("div", "videos", el("p", "note datee", dit), ...Object.values(videos).map(passages => {
     const [s] = passages, v = lien(s, "vignette", vignette(s.video), el("i", "", "▶"));
     v.setAttribute("aria-label", `Voir ${s.titre} à ${horloge(s.seconde)}`);
@@ -853,7 +853,7 @@ function presque(a, b) {
   return x.slice(1) === y.slice(1) || x === y.slice(1) || x.slice(1) === y || x[0] === y[1] && x[1] === y[0] && x.slice(2) === y.slice(2);
 }
 function trouves(mots) {
-  const textes = etat.onglets.flatMap(o => o.regles.map(r => ({o, r, titre: simple(r.titre), tout: simple([r.titre, r.quoi_faire, r.details, r.erreur, r.groupe, o.titre].filter(Boolean).join(" "))})));
+  const textes = etat.onglets.flatMap(o => o.regles.map(r => ({o, r, titre: simple(traduire(r.titre)), tout: simple([r.titre, r.quoi_faire, r.details, r.erreur, r.groupe, o.titre].filter(Boolean).flatMap(s => LANGUE === "fr" ? s : [traduire(s), s]).join(" "))})));
   const test = x => { const court = x.replace(/s$/, ""); return new RegExp(`(^|[^a-z0-9])${court}${court.length > 3 ? "" : "s?(?![a-z0-9]|-toi)"}`); };  // « bats » trouve les bats, pas les combats
   let vocabulaire = null;
   const m = simple(mots).split(/[^a-z0-9]+/).filter(Boolean).map(x => {
@@ -870,7 +870,7 @@ function recherche() {
   const champ = Object.assign(el("input", ""), {id: "champ", type: "search", value: cherche, placeholder: "Un mot : bats, wave, Walker…", autocomplete: "off", enterKeyHint: "search"});
   champ.setAttribute("aria-label", "Chercher un conseil");
   const combien = el("p", "note"), liste = el("div", "grille"), idees = el("nav", "puces", ...["healing bats", "wave", "caisses", "Guardian", "Walker", "pont"].filter(x => trouves(x).length)
-    .map(x => bouton("puce", () => { champ.value = x; chercher(); }, x)));
+    .map(x => bouton("puce", () => { champ.value = traduire(x); chercher(); }, x)));
   combien.setAttribute("role", "status");
   function chercher() {
     cherche = champ.value;
@@ -908,6 +908,7 @@ async function chargerCarnet(nom) {
   const id = idCarnet(nom);
   await chargerListe();
   if (id && !notesPretes(id)) CARNET.videos[id] = {...await lireNotes(`/carnet/${id}.json`), empreinte: dansLaListe(id)?.empreinte};
+  if (id && LANGUE !== "fr") await lireNotes(`/carnet/${id}.en.json`).then(ajouterTraductions, () => { /* pas encore traduite : en français */ });
 }
 const minutes = s => `${Math.max(1, Math.round(s / 60))} min`;
 function avancement(e) {
@@ -1089,7 +1090,7 @@ function enPreparation(nom, siens = []) {
 // ---------------------------------------------------------------- le farm, dans Macro et dans chaque héros
 
 const siFarm = nom => /^(.+)-farm$/.exec(nom)?.[1];
-const MOMENTS_FARM = ["Avant 9 min", "9 à 15 min", "15 à 25 min", "25 à 35 min"], DEUX = v => v.toLocaleString("fr-FR", {maximumFractionDigits: 2});
+const MOMENTS_FARM = ["Avant 9 min", "9 à 15 min", "15 à 25 min", "25 à 35 min"], DEUX = v => v.toLocaleString(LOCALE, {maximumFractionDigits: 2});
 const LIGNES_FARM = [["souls", "Souls par minute", nombre], ["sbires", "Souls des sbires, par minute", nombre], ["jungle", "Souls de la jungle, par minute", nombre], ["caisses", "Souls des caisses, par minute", nombre],
   ["camps", "Camps par minute", DEUX], ["camps_eux", "dont camps chez eux", DEUX], ["trou", "Temps entre deux farms", v => `${Math.round(v)} s`], ["apres_jungle", "En jungle après une wave", v => `${Math.round(v)} %`]];
 let tranche = 1;  // 9 à 15 min : là où l'écart est le plus grand
@@ -1338,4 +1339,4 @@ async function actualiser() {
   enHaut(y);
   if (reprise) { const pose = scrollY; setTimeout(() => { if (Math.abs(scrollY - pose) < 90) enHaut(y); }, 700); }  // les images ont fini de prendre leur place
 }
-actualiser(); setInterval(actualiser, 5000);
+languePrete.then(() => { actualiser(); setInterval(actualiser, 5000); });

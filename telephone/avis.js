@@ -68,8 +68,8 @@
       if (q?.partie !== String(p.id)) return bloc;
       const donner = (raison, mot) => { q.f = {...q.f, raison, mot, le: new Date().toISOString()}; poster(q.nom, q.f); redessiner(); };
       const choix = el("div", "raisons", ...RAISONS.map(([k, t]) => {
-        const b = bouton("", () => { donner(q.f.raison === k ? "" : k, q.f.mot ?? ""); [...document.querySelectorAll(".raisons button")].find(x => x.textContent === t && x.offsetParent)?.focus({preventScroll: true}); }, t);
-        b.setAttribute("aria-pressed", q.f.raison === k); return b; }));
+        const b = bouton("", () => { donner(q.f.raison === k ? "" : k, q.f.mot ?? ""); [...document.querySelectorAll(`.raisons [data-raison=${k}]`)].find(x => x.offsetParent)?.focus({preventScroll: true}); }, t);
+        b.dataset.raison = k; b.setAttribute("aria-pressed", q.f.raison === k); return b; }));
       choix.setAttribute("role", "group"); choix.setAttribute("aria-label", "Pourquoi tu n'es pas d'accord");
       const champ = Object.assign(el("input"), {type: "text", maxLength: 300, value: q.mot, placeholder: "Avec tes mots, si tu veux", enterKeyHint: "send"});
       champ.setAttribute("aria-label", "Avec tes mots"); champ.oninput = () => { q.mot = champ.value; };

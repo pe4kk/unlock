@@ -1,7 +1,7 @@
 # Unlock : règles de travail
 
-Coach gratuit pour Deadlock. Tout est en français : l'application, le code, les commits. Lire ensuite, selon la tâche :
-`README.md`, `ROADMAP.md`, `notes/SCHEMAS.md` (écrire un conseil), `telephone/LISEZMOI.md` (les pages en ligne), `lanes3d/LISEZMOI.md` (les lanes en 3D).
+Coach gratuit pour Deadlock. Le code, les commits et les textes d'origine sont en français ; le joueur choisit français ou anglais dans les Paramètres. Lire ensuite, selon la tâche :
+`README.md` (et `README.en.md`), `ROADMAP.md`, `notes/SCHEMAS.md` (écrire un conseil), `telephone/LISEZMOI.md` (les pages en ligne), `lanes3d/LISEZMOI.md` (les lanes en 3D).
 
 ## Parler à l'utilisateur
 En français, simplement et court : il ne code pas. Dire la vraie note, ce qui rate et ce qui n'a pas été essayé.
@@ -19,10 +19,18 @@ En français, simplement et court : il ne code pas. Dire la vraie note, ce qui r
 - Un seul compte par sujet : les combats perdus sans toi viennent toujours de `recit.sans_toi`.
 - Les `.bat` gardent leurs fins de ligne Windows.
 
+## Deux langues
+- Écris chaque texte en français dans le code ou les conseils, comme avant. Puis `python3 traduction.py` liste ceux qui n'ont pas d'anglais :
+  remplis `interface/anglais/conseils.json`, `page.json` ou `journal.json`. `{}` en français, `{1}`, `{2}`… en anglais pour ce qui change.
+- Un test échoue tant qu'il en manque un. Un conseil modifié est un nouveau texte : retire aussi l'ancienne ligne.
+- Ne compose pas une phrase avec des bouts trop courts : l'ordre des mots change en anglais. Mieux vaut une phrase entière avec `{}`.
+- `interface/langue.js` et `langue.py` font la même chose, l'un pour la page, l'autre pour la pop-up et l'installateur : change les deux.
+- Les notes des vidéos : `nuage.py` les traduit après chaque passage. S'il en reste : `python3 traduction.py --carnet`.
+
 ## Vérifier, puis envoyer
 1. `python3 -m unittest`
 2. `python3 telephone/construire.py --public` après tout changement de l'interface, des conseils ou de l'analyse.
-3. Regarder une vraie capture (Playwright), à 390 px et sur grand écran.
+3. Regarder une vraie capture (Playwright), à 390 px et sur grand écran, en français et en anglais (`locale: "fr-FR"` ou `"en-GB"`).
 4. Après l'envoi, « Essai Windows » (GitHub Actions) refait toute l'installation sur un vrai Windows : `gh api repos/{owner}/{repo}/actions/runs`.
 
 ## Juger une partie

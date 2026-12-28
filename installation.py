@@ -19,13 +19,31 @@ from pathlib import Path
 
 import coach
 import compagnon
+import langue
 import reglages
 
 NOM, ANCIEN_NOM = "Unlock", "Coach Deadlock"
 RACINE = coach.DONNEES.parent  # garde son nom d'origine : la clé et l'historique y sont déjà
 PROGRAMME = RACINE / "programme"
 VERSION_EN_LIGNE = "https://github.com/pe4kk/unlock/archive/refs/heads/main.zip"
+SUITES = {"fr": (" - mettre à jour", " - désinstaller"), "en": (" - update", " - uninstall")}  # les noms du menu Démarrer
 FICHIERS = ("*.py", "*.html", "*.toml", "*.md", "*.bat")
+
+
+def en_francais():
+    """La langue choisie dans les Paramètres, sinon celle de Windows."""
+    if choisie := reglages.lire().get("langue"):
+        return choisie == "fr"
+    try:
+        import ctypes
+        return ctypes.windll.kernel32.GetUserDefaultUILanguage() & 0x3FF == 0x0C
+    except (AttributeError, OSError):
+        return True
+
+
+def dire(texte, afficher=print):
+    """Un message, dans la langue du joueur."""
+    return afficher(texte if en_francais() else "\n".join(langue.livre().traduire(ligne) for ligne in texte.split("\n")))
 
 
 def anciens_dossiers():
@@ -47,14 +65,14 @@ def occupe():
 def arreter():
     if not occupe():
         return
-    print("Arrêt du compagnon en cours...")
-    print("Si une ancienne fenêtre noire du compagnon est ouverte, ferme-la.")
+    dire("Arrêt du compagnon en cours...")
+    dire("Si une ancienne fenêtre noire du compagnon est ouverte, ferme-la.")
     compagnon.ARRET.parent.mkdir(parents=True, exist_ok=True)
     compagnon.ARRET.write_text("")
     limite = time.time() + 90  # il peut être au milieu d'un téléchargement
     while occupe():
         if time.time() > limite:
-            input("Ferme l'ancienne fenêtre noire du compagnon, puis appuie sur Entrée. ")
+            dire("Ferme l'ancienne fenêtre noire du compagnon, puis appuie sur Entrée. ", input)
             limite = time.time() + 10
         time.sleep(1)
 
@@ -66,7 +84,7 @@ def ps(texte):
 def retirer_raccourcis(*noms):
     """Noms exacts seulement : « Unlock* » pourrait toucher un autre logiciel."""
     fichiers = ",".join(ps(nom + suite + ".lnk") for nom in noms
-                        for suite in ("", " - mettre à jour", " - désinstaller"))
+                        for suite in ("", *SUITES["fr"], *SUITES["en"]))
     return ("foreach ($d in 'Desktop','Startup','Programs') { foreach ($f in " + fichiers + ") { "
             "Remove-Item -LiteralPath (Join-Path ([Environment]::GetFolderPath($d)) $f) "
             "-ErrorAction SilentlyContinue } }\n")
@@ -101,17 +119,19 @@ def attendre(secondes=40):
 
 def raccourcis(python):
     """Bureau, menu Démarrer et démarrage avec Windows."""
+    maj, retirer = SUITES["fr" if en_francais() else "en"]
     liens = [("Desktop", NOM, python, "compagnon.py"),
              ("Startup", NOM, python, "compagnon.py --discret"),
              ("Programs", NOM, python, "compagnon.py"),
-             ("Programs", NOM + " - mettre à jour", console(), "installation.py maj --pause"),
-             ("Programs", NOM + " - désinstaller", console(), "installation.py retirer --pause")]
+             ("Programs", NOM + maj, console(), "installation.py maj --pause"),
+             ("Programs", NOM + retirer, console(), "installation.py retirer --pause")]
     script = "$ErrorActionPreference = 'Stop'; $w = New-Object -ComObject WScript.Shell\n"
     for dossier, nom, cible, options in liens:
         script += (f"$l = $w.CreateShortcut((Join-Path ([Environment]::GetFolderPath({ps(dossier)})) {ps(nom + '.lnk')}))\n"
                    f"$l.TargetPath = {ps(cible)}; $l.Arguments = {ps(options)}; "
                    f"$l.WorkingDirectory = {ps(PROGRAMME)}; $l.IconLocation = {ps(PROGRAMME / 'interface' / 'unlock.ico')}; $l.Save()\n")
-    return script + retirer_raccourcis(ANCIEN_NOM)
+    autres = [NOM + s for l in SUITES.values() for s in l if s not in (maj, retirer)]  # la langue a pu changer
+    return script + retirer_raccourcis(ANCIEN_NOM, *autres)
 
 
 def powershell(script):
@@ -123,7 +143,7 @@ def powershell(script):
 
 
 def installer():
-    print(f"Installation de {NOM}\n")
+    dire(f"Installation de {NOM}\n")
     arreter()
     coach.recuperer_ancienne_version(anciens_dossiers())
     garder_les_choix()
@@ -142,24 +162,24 @@ def installer():
     sans_fenetre = Path(sys.executable).with_name("pythonw.exe")
     python = sans_fenetre if sans_fenetre.exists() else Path(sys.executable)
     if powershell(raccourcis(python)):
-        print("Les raccourcis n'ont pas pu être créés. Tu peux lancer le coach avec lancer.bat.")
+        dire("Les raccourcis n'ont pas pu être créés. Tu peux lancer le coach avec lancer.bat.")
     subprocess.Popen([str(python), str(PROGRAMME / "compagnon.py")], cwd=PROGRAMME)
     if not attendre():
         raise coach.Erreur(f"Unlock est installé mais ne démarre pas. Ce qui cloche est écrit dans {coach.DONNEES / 'journal.txt'}")
-    print("\nC'est installé. La page s'ouvre dans ton navigateur.\n"
+    dire("\nC'est installé. La page s'ouvre dans ton navigateur.\n"
           "Ouvre les Paramètres, en haut à droite : « Tout est prêt ? » te dit s'il reste quelque chose à régler.\n"
           "Unlock se lance ensuite tout seul avec Windows.\n"
           f"Pour revoir la page : icône « {NOM} » sur ton bureau.")
 
 
 def mettre_a_jour():
-    print("Téléchargement de la dernière version...")
+    dire("Téléchargement de la dernière version...")
     with urllib.request.urlopen(VERSION_EN_LIGNE, timeout=120) as r:
         archive = zipfile.ZipFile(io.BytesIO(r.read()))
     with tempfile.TemporaryDirectory() as d:
         archive.extractall(d)
         nouveau = next(Path(d).glob("*/installation.py")).parent
-        print("Vérification...")
+        dire("Vérification...")
         # Une version cassée ne remplace jamais celle qui marche.
         if subprocess.run([str(console()), "-m", "unittest", "-q"], cwd=nouveau).returncode:
             raise coach.Erreur("La nouvelle version ne passe pas ses tests. Rien n'a été changé.")
@@ -169,8 +189,8 @@ def mettre_a_jour():
 def desinstaller():
     arreter()
     powershell(retirer_raccourcis(NOM, ANCIEN_NOM))
-    print(f"Le coach ne se lancera plus. Pour tout effacer, y compris ton historique,\n"
-          f"supprime le dossier {RACINE}")
+    dire(f"Le coach ne se lancera plus. Pour tout effacer, y compris ton historique, "
+         f"supprime le dossier {RACINE}")
 
 
 if __name__ == "__main__":
@@ -182,8 +202,8 @@ if __name__ == "__main__":
     try:
         {"": installer, "maj": mettre_a_jour, "retirer": desinstaller}[args[0] if args else ""]()
     except (coach.Erreur, OSError, subprocess.SubprocessError, zipfile.BadZipFile) as e:
-        print(f"Erreur : {e}")
+        dire(f"Erreur : {e}")
         code = 1
     if "--pause" in sys.argv:
-        input("\nAppuie sur Entrée pour fermer cette fenêtre. ")
+        dire("\nAppuie sur Entrée pour fermer cette fenêtre. ", input)
     sys.exit(code)

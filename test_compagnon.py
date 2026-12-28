@@ -500,7 +500,7 @@ class ReglesEnLigne(unittest.TestCase):
         self.reponses = {"paradox.json": [{**REGLE, "en_trop": 1}], "general.json": [REGLE]}
         self.comp.actualiser_regles()
         self.comp.actualiser_regles()  # trop tôt : pas de nouvelle demande
-        self.assertEqual(self.demandes, ["lane.json", "macro.json", "combat.json", "paradox.json", "general.json"])
+        self.assertEqual(self.demandes, ["lane.json", "macro.json", "combat.json", "paradox.json", "general.json", "conseils.json"])
         attendu = {"paradox.json": [REGLE], "general.json": [REGLE]}
         self.assertEqual(self.en_place(), attendu)
         for r in (urllib.error.HTTPError("u", 404, "r", {}, None), urllib.error.URLError("x"),
@@ -567,7 +567,7 @@ class Carnet(unittest.TestCase):
 
     def test_ne_reprend_que_ce_qui_change(self):
         self.assertTrue(self.telecharger())
-        self.assertEqual(self.demandes, ["carnet.json", "videos/aaaaaaaaaaa.json", "videos/-bbbbbbbbbb.json"])  # rien à lire dans ccc
+        self.assertEqual([d for d in self.demandes if not d.startswith("anglais/")], ["carnet.json", "videos/aaaaaaaaaaa.json", "videos/-bbbbbbbbbb.json"])  # rien à lire dans ccc
         self.assertEqual([(e["id"], e["notes"], e["themes"]) for e in self.lire()],
                          [("aaaaaaaaaaa", 2, ["lane"]), ("-bbbbbbbbbb", 2, ["lane"]), ("ccccccccccc", 0, [])])
         d = self.lire("aaaaaaaaaaa")
@@ -576,7 +576,7 @@ class Carnet(unittest.TestCase):
         self.assertEqual(d["video"]["resumes"], [{"debut": 0, "fin": 60, "resume": "r", "deroule": []}])  # ancien fichier, sans déroulé
         self.publier("aaaaaaaaaaa", "un", "trois")  # autant de notes, mais une autre
         self.assertTrue(self.telecharger())
-        self.assertEqual(self.demandes, ["carnet.json", "videos/aaaaaaaaaaa.json"])
+        self.assertEqual([d for d in self.demandes if not d.startswith("anglais/")], ["carnet.json", "videos/aaaaaaaaaaa.json"])
 
     def test_une_panne_ne_perd_rien(self):
         self.telecharger()

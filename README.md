@@ -2,6 +2,8 @@
 
 # Unlock
 
+[Read this in English](README.en.md)
+
 Un coach gratuit pour Deadlock, qui tourne à côté du jeu. Il analyse tes parties tout seul, trouve ton point
 faible, te fixe un objectif et apprend des vidéos YouTube. La suite prévue est dans [ROADMAP.md](ROADMAP.md).
 
@@ -59,6 +61,7 @@ non dépensées, ultime gardé, farm trop lent, aucune structure frappée. Deux 
 - **Objectif** : un seul, sur 5 parties, calculé d'après tes habitudes.
 - **Vidéos** : Gemini les regarde dans le cloud, sans ton PC, et prend des notes détaillées. Claude
   les trie et rédige les règles, que ton PC télécharge tout seul.
+- **Français ou anglais** : la langue se choisit dans les Paramètres. Les notes des vidéos sont traduites par une IA.
 - **Carnet** : toutes les notes de chaque vidéo, dans l'ordre ou par thème. Chacune ouvre la vidéo au bon moment.
 
 ## Les vidéos, sans le PC

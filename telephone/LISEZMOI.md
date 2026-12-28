@@ -13,6 +13,7 @@ La vraie page d'Unlock, avec un accueil, une barre en bas de l'écran et une par
 - Les conseils sont relus dans `notes/regles` à chaque construction.
 - Le carnet : la page publique lit directement `notes/carnet.json` et `notes/videos/` dans le dépôt. La page privée en reçoit
   une copie, `carnet.json` et `carnet/<id>.json`, à renvoyer quand des vidéos ont été regardées.
+- L'anglais : `interface/langue.js` lit `interface/anglais/*.json` et `notes/anglais/<id>.json`. La page privée en reçoit une copie, `anglais/` et `carnet/<id>.en.json`, à renvoyer avec le reste.
 - `journal.json` : ce qui a été fait, jour par jour. Le plus récent en premier.
   `nouveaux` : les derniers conseils ajoutés, montrés en haut de l'accueil (quatre au plus, `[titre exact du conseil, précision courte]`). À remplacer chaque jour.
 - Pour une mise à jour, seuls les fichiers modifiés sont à renvoyer : souvent `etat.json`, `journal.json`, `images.json` et les nouvelles images.

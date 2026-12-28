@@ -24,9 +24,15 @@
     const fenetre = creer("dialog", {id: "parametres"}, creer("header", {}, creer("h2", {id: "titre-parametres", textContent: "Paramètres"}), fermer));
     fenetre.setAttribute("aria-labelledby", "titre-parametres");
     const cocher = () => {
-      for (const r of fenetre.querySelectorAll("input[type=radio]")) r.checked = r.name === "visuel" ? VISUELS[r.value][1] === racine.dataset.police && VISUELS[r.value][2] === racine.dataset.couleurs : racine.dataset[r.name] === r.value;
+      for (const r of fenetre.querySelectorAll("input[type=radio]:not([name=langue])")) r.checked = r.name === "visuel" ? VISUELS[r.value][1] === racine.dataset.police && VISUELS[r.value][2] === racine.dataset.couleurs : racine.dataset[r.name] === r.value;
     };
     const couleurs = id => creer("i", {}, ...REGLAGES.couleurs.choix.find(c => c[0] === id)[2].map(c => { const b = creer("b"); b.style.background = c; return b; }));
+    // Toujours écrit dans les deux langues : on doit pouvoir le trouver sans comprendre le reste.
+    fenetre.append(creer("fieldset", {id: "choix-langue"}, creer("legend", {textContent: "Langue · Language", translate: false}), ...Object.entries(LANGUES).map(([id, nom]) => {
+      const rond = creer("input", {type: "radio", name: "langue", id: `langue-${id}`, value: id, checked: id === LANGUE});
+      rond.onchange = () => changerDeLangue(id);
+      return creer("label", {}, rond, creer("span", {textContent: nom, translate: false, lang: id}));
+    })));
     fenetre.append(creer("fieldset", {}, creer("legend", {textContent: "Visuel"}), ...VISUELS.map(([nom, police, teinte], n) => {
       const rond = creer("input", {type: "radio", name: "visuel", id: `visuel-${n}`, value: n}), texte = creer("span", {textContent: nom});
       texte.style.fontFamily = REGLAGES.police.choix.find(c => c[0] === police)[2];

@@ -23,7 +23,7 @@ def page():
     t = t.replace("width=device-width,initial-scale=1", "width=device-width,initial-scale=1,viewport-fit=cover")
     t = t.replace("<!doctype html>", "<!DOCTYPE html>").replace('href="/"', 'href="#nouveautes"').replace("Connexion…", "Chargement…")
     t = t.replace('<link rel="stylesheet" href="/interface/page.css">', '<link rel="stylesheet" href="page.css">\n<link rel="stylesheet" href="nouveautes.css">')
-    t = t.replace('"/interface/apparence.', '"apparence.')
+    t = t.replace('"/interface/apparence.', '"apparence.').replace('"/interface/langue.js"', '"langue.js"')
     t = t.replace('<script src="/interface/schemas.js"></script>\n<script src="/interface/page.js"></script>',
                   "\n".join(f'<script src="{f}"></script>' for f in ("avant.js", "schemas.js", "page.js", "nouveautes.js")))
     t = t.replace('<script src="/interface/pc.js"></script>\n', "")  # les réglages du PC n'ont rien à faire ici
@@ -43,7 +43,7 @@ def publique():
     (ICI / "vide.json").write_text("{}\n", "utf-8")
     t = page().replace('<html lang="fr">', '<html lang="fr" data-publique>')
     t = re.sub(r'<meta name="claude:search"[^>]*>', '<meta name="description" content="Un coach gratuit pour Deadlock : conseils illustrés de lane, de macro et de combat, et une explication à chaque mort.">', t)
-    for f in ("page.css", "apparence.css", "apparence.js", "schemas.js", "page.js"): t = t.replace(f'"{f}"', f'"interface/{f}"')
+    for f in ("page.css", "apparence.css", "langue.js", "apparence.js", "schemas.js", "page.js"): t = t.replace(f'"{f}"', f'"interface/{f}"')
     for f in ("nouveautes.css", "avant.js", "nouveautes.js"): t = t.replace(f'"{f}"', f'"telephone/{f}"')
     t = t.replace('<link rel="stylesheet"', '<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">\n<link rel="manifest" href="manifest.webmanifest">\n'
                   '<meta name="theme-color" content="#260f15">\n<meta name="apple-mobile-web-app-title" content="Unlock">\n<link rel="stylesheet"', 1)
@@ -51,7 +51,7 @@ def publique():
     python = re.search(r"MODULES = (\[.*?\])", (ICI / "atelier.js").read_text("utf-8"))[1]  # analysés dans le téléphone : la version change avec eux
     # Une page gardée ouverte sur le téléphone resterait à l'ancienne version : avant.js compare ce numéro et recharge.
     fichiers = sorted(set(re.findall(r'(?:src|href)="((?:interface|telephone)/[^"]+)"', t)))
-    version = hashlib.sha1(b"".join([t.encode()] + [(RACINE / f).read_bytes() for f in [*fichiers, *json.loads(python), "telephone/atelier.js", "telephone/atelier.json", "telephone/public.json", "telephone/partie-exemple.json", "telephone/journal.json"]])).hexdigest()[:10]
+    version = hashlib.sha1(b"".join([t.encode()] + [(RACINE / f).read_bytes() for f in [*fichiers, *json.loads(python), "telephone/atelier.js", "telephone/atelier.json", "telephone/public.json", "telephone/partie-exemple.json", "telephone/journal.json", *(f"interface/anglais/{f.name}" for f in sorted((RACINE / "interface/anglais").glob("*.json")))]])).hexdigest()[:10]
     for f in fichiers: t = t.replace(f'"{f}"', f'"{f}?v={version}"')
     t = t.replace("data-publique>", f'data-publique data-version="{version}">')
     (ICI / "version.json").write_text(json.dumps(version) + "\n", "utf-8")
@@ -101,6 +101,8 @@ def copier_carnet(sortie):
     for e in liste:
         if e["notes"]:
             carnet.ecrire(sortie / "carnet" / f"{e['id']}.json", carnet.video_valide(json.loads(carnet.lire([RACINE / "notes"], e["id"]))))
+            if anglais := carnet.lire([RACINE / "notes"], e["id"], True):
+                (sortie / "carnet" / f"{e['id']}.en.json").write_bytes(anglais)
     carnet.ecrire(sortie / "carnet.json", liste)
 
 
@@ -134,6 +136,7 @@ def main(donnees, sortie):
     (sortie / "index.html").write_text(page().replace('<script src="nouveautes.js">', '<script src="avis.js"></script>\n<script src="nouveautes.js">'), "utf-8")
     for f in [*(q for q in (RACINE / "interface").glob("*.*") if q.name != "pc.js"), ICI / "avant.js", ICI / "avis.js", ICI / "nouveautes.js", ICI / "nouveautes.css", donnees / "popup.webp"]:
         if f.exists() and f.suffix not in (".ico", ".svg"): shutil.copy(f, sortie / f.name)
+    shutil.copytree(RACINE / "interface/anglais", sortie / "anglais", dirs_exist_ok=True)
     planches = [f for f in sorted(donnees.glob("heros-*.webp")) if not f.stem.endswith("-mini")]  # figurines de tes héros, images du jeu : page privée seulement
     for f in sorted(donnees.glob("heros-*.webp")): shutil.copy(f, sortie / f.name)  # avec leur petite version, `-mini`, pour les vignettes
     if planches:
