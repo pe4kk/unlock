@@ -89,7 +89,7 @@
   "details": "Fais un dash au moment où tu l'actives, plutôt qu'un saut : tu vas bien plus loin.",
   "groupe": "Survivre",
   "niveau": "intermediaire",
-  "schema": {"type": "suite", "etapes": [["Kinetic Carbine", "Active la Carbine", "", "3"], ["Kinetic Dash", "Dash au même moment", "Plus loin qu’un saut"], ["Kinetic Carbine", "Cours", "30 % plus vite"], ["Haze", "Tire à la fin", "Le tir coupe la vitesse"]]},
+  "schema": {"type": "suite", "etapes": [["Kinetic Carbine", "Active la Carbine", "", "3"], ["signe vitesse", "Dash au même moment", "Plus loin qu’un saut"], ["Kinetic Carbine", "Cours", "30 % plus vite"], ["Haze", "Tire à la fin", "Le tir coupe la vitesse"]]},
   "quand": [{"vie": [0, 40], "duree": [15, null], "minute": [2, null]}]
  },
  {
@@ -136,15 +136,15 @@
  },
  {
   "titre": "Attends que l'ennemi mobile ait utilisé ses dashs",
-  "quoi_faire": "Contre un héros comme Lash, laisse-le dépenser sa mobilité, puis lance ton combo.",
+  "quoi_faire": "Contre un héros comme Drifter, laisse-le dépenser sa mobilité, puis lance ton combo.",
   "erreur": "Lancer ton combo pendant qu'il peut encore s'échapper.",
   "pour": [],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1141, "quoi": "attendre ses dashs"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 321, "quoi": "Slowing Hex"}],
   "details": "Slowing Hex aide à le garder dans la bombe après le Swap.",
   "groupe": "Combo",
   "niveau": "avance",
-  "schema": {"type": "jauge", "scenes": [{"ton": "mal", "total": 3, "plein": 3, "legende": "Tu attaques alors que ses dashs sont prêts : il sort de ta bombe.", "qui": "Lash"}, {"ton": "bien", "total": 3, "plein": 0, "legende": "Il a tout dépensé : tu lances ton combo.", "qui": "Lash"}]},
-  "quand": [{"tueur": ["Lash"], "minute": [5, null]}]
+  "schema": {"type": "jauge", "scenes": [{"ton": "mal", "total": 3, "plein": 3, "legende": "Tu attaques alors que ses dashs sont prêts : il sort de ta bombe.", "qui": "Drifter"}, {"ton": "bien", "total": 3, "plein": 0, "legende": "Il a tout dépensé : tu lances ton combo.", "qui": "Drifter"}]},
+  "quand": [{"tueur": ["Drifter", "Lash"], "minute": [5, null]}]
  },
  {
   "titre": "Tu hésites à lancer ton Swap ? Lance-le",
@@ -176,7 +176,7 @@
   "erreur": "Rester sur la Carbine en fin de partie : l'ennemi la contre facilement avec Spellbreaker.",
   "pour": [],
   "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 18, "quoi": "le début"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 43, "quoi": "le mid game"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 57, "quoi": "la fin"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 200, "quoi": "passer aux bombes"}],
-  "details": "Conseil de décembre 2026 : un build peut changer au prochain patch.",
+  "details": "Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando : à haut niveau, peu de Paradox les achètent.",
   "groupe": "Objets",
   "niveau": "general",
   "schema": {"type": "paliers", "colonnes": [["Début de partie", ["Long Range", "Sharpshooter"], "Puis commence à bouger"], ["Milieu de partie", ["Express Shot", "Tankbuster"], "Pour la Carbine"], ["Fin de partie", ["Escalating Exposure", "Echo Shard"], "Pour les bombes"]]}
@@ -190,7 +190,7 @@
   "details": "Metal Skin est encore meilleur avec Superior Duration. Regarde le détail des dégâts reçus avant de choisir ton armure.",
   "groupe": "Objets",
   "niveau": "general",
-  "schema": {"type": "choix", "lignes": [["signe sortie", "Engager ou t’échapper", "Warp Stone", "Warp Stone"], ["signe vitesse", "Te déplacer tôt dans la partie", "Kinetic Dash", "Kinetic Dash"], ["signe balle", "Gros dégâts d’arme", "Metal Skin", "Metal Skin"]]}
+  "schema": {"type": "choix", "lignes": [["signe sortie", "Engager ou t’échapper", "Warp Stone", "Warp Stone"], ["signe vitesse", "Te déplacer tôt dans la partie", "Extra Stamina", "Extra Stamina"], ["signe balle", "Gros dégâts d’arme", "Metal Skin", "Metal Skin"]]}
  },
  {
   "titre": "Au Mid Boss : mur sur le Rejuvenator, bombe dans la fosse",

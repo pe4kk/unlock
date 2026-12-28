@@ -306,7 +306,7 @@ Il ne revient pas pour sa wave ? Dis-le tout de suite, au micro ou sur la carte.
 
 *Intermédiaire*
 
-Envoie sur les côtés ceux qui nettoient vite et survivent seuls. Violet, Seven, Deadman Danny, Vindicta ou Shiv le font bien.
+Envoie sur les côtés ceux qui nettoient vite et survivent seuls. Violet, Seven ou Deadman Danny le font bien.
 
 **Détails :** Tu joues Paradox ? Demande au micro à l'un d'eux de prendre ta place, et reste près du centre pour attraper un ennemi isolé.
 

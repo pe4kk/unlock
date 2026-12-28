@@ -184,7 +184,7 @@ Lance le Swap juste avant qu'il disparaisse derrière le mur : il est obligé d'
 
 *Avancé*
 
-Contre un héros comme Lash, laisse-le dépenser sa mobilité, puis lance ton combo.
+Contre un héros comme Drifter, laisse-le dépenser sa mobilité, puis lance ton combo.
 
 **Détails :** Slowing Hex aide à le garder dans la bombe après le Swap.
 
@@ -228,7 +228,7 @@ Un ennemi entre dans ta base pendant que tes alliés reviennent ? Mets-toi dans 
 
 Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en fin de partie.
 
-**Détails :** Conseil de décembre 2026 : un build peut changer au prochain patch.
+**Détails :** Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando : à haut niveau, peu de Paradox les achètent.
 
 **Erreur fréquente :** Rester sur la Carbine en fin de partie : l'ennemi la contre facilement avec Spellbreaker.
 

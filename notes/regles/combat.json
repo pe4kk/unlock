@@ -15,11 +15,11 @@
   "titre": "Quand accepter un duel",
   "quoi_faire": "Seul contre seul, vas-y si tes compétences sont prêtes, s'il a déjà utilisé ses dashs, et si personne d'autre n'est proche. S'il manque un de ces trois points, attends.",
   "erreur": "Continuer le duel quand toutes tes compétences sont en cooldown : recule tout de suite.",
-  "details": "Après 9 min, les joueurs qui vont grimper gagnent 68 % de ces duels, les autres 55 % : c'est le plus gros écart mesuré dans les parties. Ne le prends pas contre un héros qui peut te tuer d'un coup, comme Vindicta avec son ult prêt. Violet : ta recharge vient des tirs qui touchent, donc garde-le en vue. Paradox : plus fort avec un allié, sers-toi du Swap pour le ramener vers lui.",
+  "details": "Après 9 min, les joueurs qui vont grimper gagnent 68 % de ces duels, les autres 55 % : c'est le plus gros écart mesuré dans les parties. Ne le prends pas contre un héros qui peut te tuer d'un coup, comme Silver avec son ult prêt. Violet : ta recharge vient des tirs qui touchent, donc garde-le en vue. Paradox : plus fort avec un allié, sers-toi du Swap pour le ramener vers lui.",
   "pour": ["degats", "participation"],
   "groupe": "Avant de te battre",
   "niveau": "intermediaire",
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 560, "quoi": "tout est en cooldown, il fallait partir"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1141, "quoi": "attendre que Drifter ait utilisé ses dashs"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1955, "quoi": "il ne peut pas te tuer d'un coup : accepte"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 495, "quoi": "Vindicta avec son ult prêt : refuse"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 560, "quoi": "tout est en cooldown, il fallait partir"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1141, "quoi": "attendre que Drifter ait utilisé ses dashs"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1955, "quoi": "il ne peut pas te tuer d'un coup : accepte"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 495, "quoi": "Silver avec son ult prêt : refuse"}],
   "schema": {"type": "duel", "scenes": [{"ton": "mal", "nous": [["toi", 100]], "eux": [["Haze", 70], ["Drifter", 100]], "legende": "Un deuxième ennemi est proche : refuse, même s'il est blessé."}, {"ton": "bien", "nous": [["toi", 100]], "eux": [["Haze", 80]], "legende": "Il est seul, sans dash, et tes compétences sont prêtes : attaque."}]}
  },
  {

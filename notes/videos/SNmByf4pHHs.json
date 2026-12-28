@@ -224,7 +224,7 @@
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Face à des héros de combat rapproché (Abrams, Shiv)",
+   "situation": "Face à des héros de combat rapproché (Billy, Rat King, Shiv)",
    "conseil": "Ne contestez pas trop agressivement leurs camps de jungle.",
    "erreur": "Sacrifier sa barre de vie pour empêcher l'adversaire de prendre un petit camp.",
    "passage": "You'll end up losing the health trade for maybe what, it's only like 100 souls.",
@@ -728,7 +728,7 @@
    "vu": null,
    "theme": "matchup",
    "importance": 2,
-   "details": "Sous le pont, vous êtes vulnérable aux stuns (Bebop, Viscous) et aux dégâts de zone sans pouvoir fuir.",
+   "details": "Sous le pont, vous êtes vulnérable aux stuns (Paige, Venator) et aux dégâts de zone sans pouvoir fuir.",
    "pourquoi": "Les héros fragiles meurent instantanément s'ils sont immobilisés dans un espace restreint.",
    "phase": null,
    "etat": null

@@ -126,13 +126,13 @@
   "titre": "Qui craindre, qui punir sur ta lane",
   "quoi_faire": "Repère ces héros dès le début. Chacun demande une réponse différente.",
   "erreur": "Jouer pareil contre tout le monde.",
-  "details": "Mo & Krill a l'air solide, mais il est faible en début de partie. Recule aussi quand Rat King pose son ult : environ 400 dégâts. Et Shiv, avec le sien, peut t'enlever la moitié de ta vie. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.",
+  "details": "Rat King a l'air solide, mais il est faible en début de partie. Recule seulement quand il pose son ult : environ 400 dégâts. Silver est très forte en lane, surtout avec son ult. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.",
   "pour": [],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 63, "quoi": "Mo & Krill, faible en lane"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 465, "quoi": "un dash contre les rats"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 495, "quoi": "l'ult de Rat King"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 345, "quoi": "Vindicta et son ult"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2235, "quoi": "le combo de Shiv"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 375, "quoi": "le camp d'Abrams ou de Shiv"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 63, "quoi": "Rat King, faible en lane"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 465, "quoi": "un dash contre les rats"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 495, "quoi": "l'ult de Rat King"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 345, "quoi": "Silver et son ult"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2235, "quoi": "respecter Silver"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 375, "quoi": "le camp de Billy, Rat King ou Shiv"}],
   "groupe": "Matchups",
   "niveau": "intermediaire",
-  "schema": {"type": "choix", "lignes": [["Mo & Krill", "Mo & Krill, en début de partie", "signe balle", "Tire-lui dessus de loin"], ["Vindicta", "Vindicta a son ult", "signe sortie", "Garde tes distances"], ["Rat King", "Ses rats te collent", "signe vitesse", "Fais un dash pour t'en défaire"], ["Abrams", "Abrams ou Shiv prend un petit camp", "signe sortie", "Ne va pas le disputer de près"]]},
-  "quand": [{"tueur": ["Vindicta", "Rat King", "Abrams", "Shiv"], "minute": [0, 12]}]
+  "schema": {"type": "choix", "lignes": [["Rat King", "Rat King, en début de partie", "signe balle", "Tire-lui dessus de loin"], ["Silver", "Silver a son ult", "signe sortie", "Garde tes distances"], ["Rat King", "Ses rats te collent", "signe vitesse", "Fais un dash pour t'en défaire"], ["Billy", "Billy ou Shiv prend un petit camp", "signe sortie", "Ne va pas le disputer de près"]]},
+  "quand": [{"tueur": ["Silver", "Rat King", "Billy", "Shiv"], "minute": [0, 12]}]
  },
  {
   "titre": "Blessé ? Prends les deux healing bats de ta lane",
@@ -303,12 +303,12 @@
  {
   "titre": "Sers-toi du petit camp comme d'un piège",
   "quoi_faire": "Si ton héros le vide lentement, laisse l'ennemi s'en approcher et tire-lui dessus pendant qu'il est occupé.",
-  "erreur": "Disputer un camp à Abrams ou Shiv de près : tu peux perdre la moitié de ta vie pour une centaine de souls.",
+  "erreur": "Disputer un camp à Billy, Rat King ou Shiv de près : tu peux perdre la moitié de ta vie pour une centaine de souls.",
   "pour": ["morts9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 370, "quoi": "le camp comme appât"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 375, "quoi": "sans trop insister"}],
   "groupe": "Trades",
   "niveau": "avance",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "De près contre lui : la moitié de ta vie pour 100 souls.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [36, 75], "pions": [["image", 19, 88, "monstre", 0.9], ["toi", 38, 87], ["ennemi", 28, 87, "Abrams"]], "textes": [[52, 88, "−50 % de vie", "mal"]]}, {"ton": "bien", "legende": "Il est occupé avec le camp : tu lui tires dessus de loin.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [36, 75], "pions": [["image", 14, 88, "monstre", 0.9], ["toi", 52, 80], ["ennemi", 24, 88, "Abrams"]], "fleches": [["tir toi", 47, 82, 30, 87]]}]},
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "De près contre lui : la moitié de ta vie pour 100 souls.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [36, 75], "pions": [["image", 19, 88, "monstre", 0.9], ["toi", 38, 87], ["ennemi", 28, 87, "Billy"]], "textes": [[52, 88, "−50 % de vie", "mal"]]}, {"ton": "bien", "legende": "Il est occupé avec le camp : tu lui tires dessus de loin.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [36, 75], "pions": [["image", 14, 88, "monstre", 0.9], ["toi", 52, 80], ["ennemi", 24, 88, "Billy"]], "fleches": [["tir toi", 47, 82, 30, 87]]}]},
   "quand": [{"minute": [2, 10], "lieu": ["jungle"]}]
  },
  {
@@ -451,7 +451,7 @@
   "titre": "À 2:00, prends ton petit camp",
   "quoi_faire": "Pars un peu avant, pour le vider dès qu'il apparaît. Ensuite, rentre te soigner si tu es blessé : ton allié prend la wave.",
   "erreur": "Laisser l'ennemi le prendre, ou rester blessé en lane pour quelques souls de plus.",
-  "details": "Revenir avec toute ta vie vaut plus que quelques souls : c'est l'avantage le plus important de la lane, selon AVG. Ton héros vide un camp d'un coup, comme Mo & Krill ? Tu peux aussi aller voler le leur.",
+  "details": "Revenir avec toute ta vie vaut plus que quelques souls : c'est l'avantage le plus important de la lane, selon AVG. Ton héros vide un camp d'un coup, comme Mina ? Tu peux aussi aller voler le leur.",
   "pour": ["jungle9", "souls9", "morts9"],
   "groupe": "Premières minutes",
   "niveau": "intermediaire",

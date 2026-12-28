@@ -21,7 +21,7 @@ Engage quand vous êtes plus nombreux, ou par surprise.
 
 Seul contre seul, vas-y si tes compétences sont prêtes, s'il a déjà utilisé ses dashs, et si personne d'autre n'est proche. S'il manque un de ces trois points, attends.
 
-**Détails :** Après 9 min, les joueurs qui vont grimper gagnent 68 % de ces duels, les autres 55 % : c'est le plus gros écart mesuré dans les parties. Ne le prends pas contre un héros qui peut te tuer d'un coup, comme Vindicta avec son ult prêt. Violet : ta recharge vient des tirs qui touchent, donc garde-le en vue. Paradox : plus fort avec un allié, sers-toi du Swap pour le ramener vers lui.
+**Détails :** Après 9 min, les joueurs qui vont grimper gagnent 68 % de ces duels, les autres 55 % : c'est le plus gros écart mesuré dans les parties. Ne le prends pas contre un héros qui peut te tuer d'un coup, comme Silver avec son ult prêt. Violet : ta recharge vient des tirs qui touchent, donc garde-le en vue. Paradox : plus fort avec un allié, sers-toi du Swap pour le ramener vers lui.
 
 **Erreur fréquente :** Continuer le duel quand toutes tes compétences sont en cooldown : recule tout de suite.
 

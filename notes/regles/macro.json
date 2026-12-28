@@ -224,11 +224,11 @@
  },
  {
   "titre": "Milieu de partie : qui garde les side lanes ?",
-  "quoi_faire": "Envoie sur les côtés ceux qui nettoient vite et survivent seuls. Violet, Seven, Deadman Danny, Vindicta ou Shiv le font bien.",
+  "quoi_faire": "Envoie sur les côtés ceux qui nettoient vite et survivent seuls. Violet, Seven ou Deadman Danny le font bien.",
   "erreur": "Y laisser un héros qui n'est pas fait pour ça, comme Paradox.",
   "details": "Tu joues Paradox ? Demande au micro à l'un d'eux de prendre ta place, et reste près du centre pour attraper un ennemi isolé.",
   "pour": ["structures"],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 735, "quoi": "Seven, Violet ou Danny"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1030, "quoi": "Vindicta ou Shiv"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 715, "quoi": "demander au micro"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 735, "quoi": "Seven, Violet ou Danny"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1030, "quoi": "rester à côté de l'allié"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 715, "quoi": "demander au micro"}],
   "groupe": "Aller aider",
   "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"legende": "Violet garde la side lane, Paradox reste près du centre.", "vue": [0.5, 0.5, 0.95], "pions": [["toi", 0.857, 0.49, "Violet"], ["allie", 0.57, 0.51, "Paradox"]], "zones": [["allie", 0.57, 0.51, 0.1]]}]}

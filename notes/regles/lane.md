@@ -174,7 +174,7 @@ Vous perdez 100 PV chacun ? C'est celui qui récupère le plus vite qui a gagné
 
 Repère ces héros dès le début. Chacun demande une réponse différente.
 
-**Détails :** Mo & Krill a l'air solide, mais il est faible en début de partie. Recule aussi quand Rat King pose son ult : environ 400 dégâts. Et Shiv, avec le sien, peut t'enlever la moitié de ta vie. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.
+**Détails :** Rat King a l'air solide, mais il est faible en début de partie. Recule seulement quand il pose son ult : environ 400 dégâts. Silver est très forte en lane, surtout avec son ult. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.
 
 **Erreur fréquente :** Jouer pareil contre tout le monde.
 
@@ -417,7 +417,7 @@ Connais-les par cœur pour y être avant l'ennemi.
 
 Si ton héros le vide lentement, laisse l'ennemi s'en approcher et tire-lui dessus pendant qu'il est occupé.
 
-**Erreur fréquente :** Disputer un camp à Abrams ou Shiv de près : tu peux perdre la moitié de ta vie pour une centaine de souls.
+**Erreur fréquente :** Disputer un camp à Billy, Rat King ou Shiv de près : tu peux perdre la moitié de ta vie pour une centaine de souls.
 
 **Corrige :** morts avant 9 min
 
@@ -625,7 +625,7 @@ Celui qui tue le plus vite les sbires s'occupe de la wave. L'autre tire sur les 
 
 Pars un peu avant, pour le vider dès qu'il apparaît. Ensuite, rentre te soigner si tu es blessé : ton allié prend la wave.
 
-**Détails :** Revenir avec toute ta vie vaut plus que quelques souls : c'est l'avantage le plus important de la lane, selon AVG. Ton héros vide un camp d'un coup, comme Mo & Krill ? Tu peux aussi aller voler le leur.
+**Détails :** Revenir avec toute ta vie vaut plus que quelques souls : c'est l'avantage le plus important de la lane, selon AVG. Ton héros vide un camp d'un coup, comme Mina ? Tu peux aussi aller voler le leur.
 
 **Erreur fréquente :** Laisser l'ennemi le prendre, ou rester blessé en lane pour quelques souls de plus.
 

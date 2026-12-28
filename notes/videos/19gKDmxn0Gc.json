@@ -608,8 +608,8 @@
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Face à Mo & Krill durant la phase de lane.",
-   "conseil": "N'ayez pas peur de punir Mo & Krill agressivement.",
+   "situation": "Face à Rat King durant la phase de lane.",
+   "conseil": "N'ayez pas peur de punir Rat King agressivement.",
    "erreur": "Être trop passif par peur de sa résistance supposée.",
    "passage": "People are afraid to bully him in lane... but he's a tank who's weak in lane.",
    "seconde": 63,
@@ -680,7 +680,7 @@
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Mo & Krill a utilisé tous ses sorts sur les troopers ; Paradox a ses propres sbires et son Time Wall, c'est le moment idéal pour trade.",
+   "details": "Rat King a utilisé tous ses sorts sur les troopers ; Paradox a ses propres sbires et son Time Wall, c'est le moment idéal pour trade.",
    "pourquoi": "L'adversaire est sans défense et ne peut pas répliquer efficacement.",
    "phase": null,
    "etat": null
@@ -912,16 +912,16 @@
   {
    "heros": "Paradox",
    "type": "principe",
-   "situation": "Tu joues contre un Pocket (Racket).",
+   "situation": "Tu joues contre Rat King.",
    "conseil": "N'essaie pas de baser ton jeu sur le Kinetic Carbine contre lui, il est trop difficile à toucher.",
-   "erreur": "Gaspiller le temps de charge du Carbine sur un Pocket au lieu de viser des cibles plus statiques.",
+   "erreur": "Gaspiller le temps de charge du Carbine sur Rat King au lieu de viser des cibles plus statiques.",
    "passage": "you pretty much can never carbine the Racket",
    "seconde": 435,
    "vu": null,
    "theme": "matchup",
    "importance": 2,
-   "details": "La mobilité et les capacités d'esquive de Pocket rendent le tir chargé de Paradox très peu fiable.",
-   "pourquoi": "Le Carbine demande une ligne de vue claire et un temps de charge que Pocket peut facilement punir ou éviter.",
+   "details": "La mobilité et les capacités d'esquive de Rat King rendent le tir chargé de Paradox très peu fiable.",
+   "pourquoi": "Le Carbine demande une ligne de vue claire et un temps de charge que Rat King peut facilement punir ou éviter.",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
   },
@@ -976,7 +976,7 @@
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Ratnanya (Viscous) active son ultime à proximité de toi.",
+   "situation": "Rat King active son ultime à proximité de toi.",
    "conseil": "Recule immédiatement pour sortir de la zone d'effet et éviter les 400 dégâts de l'explosion.",
    "erreur": "Rester au corps à corps pendant l'animation de l'ultime ennemi.",
    "passage": "His ult does 400 damage... you could have spaced back a little.",
@@ -1000,7 +1000,7 @@
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Dans l'exemple, Holiday (Ivy) ulte mal et le coach dit que Paradox doit l'aider car l'ennemi va passer derrière elle.",
+   "details": "Dans l'exemple, une alliée ulte mal et le coach dit que Paradox doit l'aider car l'ennemi va passer derrière elle.",
    "pourquoi": "Un allié qui rate son ultime devient souvent une cible prioritaire et facile.",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
@@ -1080,7 +1080,7 @@
    "vu": null,
    "theme": "positionnement",
    "importance": 1,
-   "details": "Holiday (Ivy) saute devant Paradox, ce qui gâche ses tirs. C'est un manque de coordination spatiale.",
+   "details": "Holliday saute devant Paradox, ce qui gâche ses tirs. C'est un manque de coordination spatiale.",
    "pourquoi": "Les alliés ont des collisions qui bloquent les tirs alliés dans Deadlock.",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
@@ -1720,7 +1720,7 @@
    "vu": null,
    "theme": "macro",
    "importance": 3,
-   "details": "Paradox est un 'pick hero'. Tu dois appeler tes alliés (comme Seven ou Lash) pour aller chercher des kills dans la jungle adverse.",
+   "details": "Paradox est un 'pick hero'. Tu dois appeler tes alliés (comme Seven ou Deadman Danny) pour aller chercher des kills dans la jungle adverse.",
    "pourquoi": "Ton rôle n'est pas juste de farmer, mais de forcer des combats avantageux grâce à ton kit de sorts.",
    "phase": "milieu",
    "etat": "peu_importe"
@@ -1752,7 +1752,7 @@
    "vu": null,
    "theme": "macro",
    "importance": 2,
-   "details": "Le coach suggère de demander à un Seven ou une Lash de venir avec toi pour un invade.",
+   "details": "Le coach suggère de demander à un Seven ou un Deadman Danny de venir avec toi pour un invade.",
    "pourquoi": "Isoler une cible ne sert à rien si tu n'as pas les dégâts pour la tuer instantanément.",
    "phase": "milieu",
    "etat": "peu_importe"
@@ -1904,7 +1904,7 @@
   {
    "heros": "general",
    "type": "principe",
-   "situation": "L'équipe ennemie comporte un tank (Shiv) et plusieurs héros fragiles.",
+   "situation": "L'équipe ennemie comporte un tank (Rat King) et plusieurs héros fragiles.",
    "conseil": "Identifie les cibles prioritaires. Si un ennemi a trop de résistances, concentre tes efforts sur le reste de la composition qui est 'squishy'.",
    "erreur": "S'acharner sur le tank ennemi pendant que les carrys adverses font des dégâts.",
    "passage": "Shiv does have some decent resistances to be fair but the rest of their comp is pretty squishy.",
@@ -1912,7 +1912,7 @@
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Le coach note que le shred de Crippling Headshot n'affecte pas le 3 de Shiv, rendant ce dernier difficile à tuer.",
+   "details": "Le coach note que le shred de Crippling Headshot n'affecte pas le 3 de Rat King, rendant ce dernier difficile à tuer.",
    "pourquoi": "Optimiser tes dégâts sur les cibles que tu peux réellement tuer rapidement.",
    "phase": "fin",
    "etat": "peu_importe"
@@ -1960,7 +1960,7 @@
    "vu": null,
    "theme": "economie",
    "importance": 1,
-   "details": "Le coach remarque que l'allié Viscous (Violet) n'a aucun item de dégâts à part Surge of Power à 28:30.",
+   "details": "Le coach remarque que Violet, dans son équipe, n'a aucun item de dégâts à part Surge of Power à 28:30.",
    "pourquoi": "Si ton allié ne peut pas finir les cibles, tu dois adapter ton focus et ton build.",
    "phase": "fin",
    "etat": "peu_importe"
@@ -1984,7 +1984,7 @@
   {
    "heros": "Violet",
    "type": "build",
-   "situation": "Tu joues Viscous (Violet) en fin de partie.",
+   "situation": "Tu joues Violet en fin de partie.",
    "conseil": "Ne te contente pas de Surge of Power comme unique item offensif ; tu as besoin de plus de puissance pour rester pertinent.",
    "erreur": "Négliger les items de dégâts sur un héros qui a pourtant du potentiel de kill.",
    "passage": "her only damage item is surge of power like that that does not feel good.",
