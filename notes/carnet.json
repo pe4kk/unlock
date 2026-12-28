@@ -23,13 +23,13 @@
   "duree": null,
   "vu": 2400,
   "statut": "vue",
-  "notes": 110,
+  "notes": 108,
   "themes": [
    "combat",
    "macro",
-   "build"
+   "economie"
   ],
-  "empreinte": "5923d1e26714"
+  "empreinte": "79f93a8f328d"
  },
  {
   "id": "OBudvZQlCpc",
@@ -125,7 +125,7 @@
    "macro",
    "combat"
   ],
-  "empreinte": "09a0828c52d9"
+  "empreinte": "b72b0ec52c8f"
  },
  {
   "id": "qdhDH57b-vw",

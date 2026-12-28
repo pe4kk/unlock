@@ -1778,7 +1778,7 @@
   {
    "heros": "general",
    "type": "build",
-   "situation": "Tu build Infernus pour dominer les duels en lane.",
+   "situation": "Tu build Drifter pour dominer les duels en lane.",
    "conseil": "Achète l'objet Melee Lifesteal pour compléter ta régénération naturelle.",
    "erreur": "",
    "passage": "His item build with like melee lifesteal is also designed for that as well.",
@@ -1787,7 +1787,7 @@
    "theme": "build",
    "importance": 2,
    "details": "Cela renforce ta capacité à rester agressif sans devoir retourner à la base.",
-   "pourquoi": "Le kit d'Infernus est conçu pour prendre et rendre des dégâts en continu.",
+   "pourquoi": "Le kit de Drifter est conçu pour prendre et rendre des dégâts en continu.",
    "phase": "lane",
    "etat": "peu_importe"
   },

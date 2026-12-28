@@ -26,6 +26,7 @@ from datetime import datetime, timedelta, timezone
 from http.client import HTTPException
 from pathlib import Path
 
+import connaissances
 from communs import Erreur, horodatage
 
 ICI = Path(__file__).resolve().parent
@@ -710,7 +711,7 @@ def regarder_morceau(base, gemini, v, debut, fin, config):
     try:
         r = gemini.json([partie_video(v["id"], startOffset=f"{debut}s", endOffset=f"{fin}s"), *parties_heros(reperes_du_jeu),
                          {"text": f"Extrait : de {horodatage(debut)} à {horodatage(fin)} dans la vidéo. "
-                                  f"Donne les minutes dans la vidéo entière.\n\n{consigne_video(heros)}{consigne_heros(reperes_du_jeu)}{CONSIGNE_PARTIE + reperes(v) if partie else ''}"}],
+                                  f"Donne les minutes dans la vidéo entière.\n\n{consigne_video(heros)}{consigne_heros(reperes_du_jeu)}{connaissances.consigne()}{CONSIGNE_PARTIE + reperes(v) if partie else ''}"}],
                         schema_fiches(heros, reperes_du_jeu))
     except TropLong:
         ajouter_consommation(base, fin - debut)  # Google l'a comptée quand même

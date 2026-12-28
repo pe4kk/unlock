@@ -879,22 +879,6 @@
   },
   {
    "heros": "Paradox",
-   "type": "build",
-   "situation": "Tu cherches à améliorer ta mobilité et ta régénération en milieu de partie.",
-   "conseil": "Achète Kinetic Dash (K-Dash) et Healing Booster pour stabiliser ton gameplay.",
-   "erreur": "Négliger les objets de régénération active au profit de dégâts purs quand tu subis trop de pression.",
-   "passage": "healing booster with K-dash did feel a lot better",
-   "seconde": 375,
-   "vu": null,
-   "theme": "build",
-   "importance": 2,
-   "details": "L'ajout d'Extra Regen en complément permet de rester plus longtemps sur la carte sans être forcé de reculer.",
-   "pourquoi": "Ces objets offrent le meilleur ratio survie/utilité pour Paradox dans les escarmouches.",
-   "phase": "milieu",
-   "etat": "peu_importe"
-  },
-  {
-   "heros": "Paradox",
    "type": "principe",
    "situation": "Ton équipe se regroupe pour contester le Mid Boss dans le 'pit'.",
    "conseil": "Ne surestime pas ta capacité à contester seule le pit face aux nouveaux héros du jeu.",
@@ -1659,22 +1643,6 @@
    "details": "Le parry étourdit les monstres et permet de les tuer plus vite tout en économisant tes points de vie.",
    "pourquoi": "Cela rend ton farm beaucoup plus efficace et te permet de rester sur la carte plus longtemps sans retourner à la base.",
    "phase": "toute_la_partie",
-   "etat": "peu_importe"
-  },
-  {
-   "heros": "Paradox",
-   "type": "build",
-   "situation": "Tu cherches à augmenter ton sustain et tes dégâts de tir en milieu de partie.",
-   "conseil": "Achète Siphon Bullets pour voler des PV aux ennemis à chaque tir réussi.",
-   "erreur": "Négliger les objets de vol de vie (lifesteal) sur un héros qui doit souvent s'exposer.",
-   "passage": "Siphon Bullets... I guess Siphon's fundamentally OP.",
-   "seconde": 1320,
-   "vu": null,
-   "theme": "build",
-   "importance": 2,
-   "details": "Cet objet est excellent sur Paradox pour rester en vie lors des échanges prolongés après un Swap.",
-   "pourquoi": "Cela améliore ta capacité de duel et ta survie en combat d'équipe.",
-   "phase": "milieu",
    "etat": "peu_importe"
   },
   {

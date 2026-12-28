@@ -174,7 +174,7 @@ Vous perdez 100 PV chacun ? C'est celui qui récupère le plus vite qui a gagné
 
 Repère ces héros dès le début. Chacun demande une réponse différente.
 
-**Détails :** Rat King a l'air solide, mais il est faible en début de partie. Recule seulement quand il pose son ult : environ 400 dégâts. Silver est très forte en lane, surtout avec son ult. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.
+**Détails :** Rat King a l'air solide, mais il est faible en début de partie. Recule seulement quand il pose son ult : environ 400 dégâts. Silver est très forte en lane selon Midknight, surtout avec son ult ; sur la partie entière, elle ne gagne pas plus que les autres. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.
 
 **Erreur fréquente :** Jouer pareil contre tout le monde.
 
