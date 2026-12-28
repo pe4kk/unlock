@@ -162,10 +162,13 @@
 - Preuve du 2026-10-07 : [Shotty, 17:46](https://youtu.be/SNmByf4pHHs?t=1066), bon exemple de héros à mettre sous le pont
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
 
-**En fin de partie, Paradox peut passer aux bombes avec Escalating Exposure et Echo Shard.**
-- Limites : Un joueur le recommande, presque personne à haut niveau ne le fait. À présenter comme un choix, pas comme la norme.
+**En fin de partie, Paradox peut passer aux bombes avec Escalating Exposure et Echo Shard ensemble.**
+- Pourquoi : Escalating Exposure augmente les dégâts spirit, Echo Shard relance la bombe.
+- Quand : Partie longue, build bombes, les deux objets.
+- Limites : Un build reste un choix personnel. La winrate est un indice : 231 parties, c'est peu (6 points de marge), et ces objets s'achètent tard. Un autre objet du même prix, Mystic Reverb, est à 57 %.
 - Preuve du 2026-12-20 : [Ando, 0:53](https://youtu.be/OBudvZQlCpc?t=53), très forte en fin de partie avec ces deux objets
-- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, Escalating Exposure 1,8 %, Echo Shard 10,7 %
+- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, achetés dans 1,8 % et 10,7 % des parties
+- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 31/10 au 28/12/2026, les deux ensemble : 55,8 % de victoires sur 231 parties ; Echo Shard sans l'autre : 47 % sur environ 1 370
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
 
 **Warp Stone donne à Paradox la fuite qui lui manque.**
@@ -173,12 +176,12 @@
 - Quand : Face à des héros qui te rejoignent toujours.
 - Limites : Un joueur sur cinq l'achète à haut niveau.
 - Preuve du 2026-12-20 : [Ando, 4:31](https://youtu.be/OBudvZQlCpc?t=271), un des meilleurs objets sur elle
-- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 20,5 % des parties, en hausse depuis le 30/09 (12,5 %)
+- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 20,5 % des parties, en hausse depuis le 30/09 (12,5 %) ; 50 % de victoires, comme les objets du même prix achetés au même moment
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
 
 **Metal Skin aide Paradox contre une équipe qui fait surtout des dégâts d'arme.**
 - Quand : Regarde les dégâts reçus : si l'arme domine, prends-le.
 - Limites : Réponse à une situation, pas un achat de base. La vidéo date de mars.
 - Preuve du 2026-03-03 : [Midknight, 32:37](https://youtu.be/c32x_V3a6qk?t=1957), très bon contre Drifter et Silver
-- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 1,7 % des parties de Paradox
+- Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 1,7 % des parties de Paradox ; 37 % de victoires sur 212, mais c'est un objet qu'on prend quand on perd
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier

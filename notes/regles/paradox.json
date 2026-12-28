@@ -176,7 +176,7 @@
   "erreur": "Rester sur la Carbine en fin de partie : l'ennemi la contre facilement avec Spellbreaker.",
   "pour": [],
   "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 18, "quoi": "le début"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 43, "quoi": "le mid game"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 57, "quoi": "la fin"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 200, "quoi": "passer aux bombes"}],
-  "details": "Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando : à haut niveau, peu de Paradox les achètent.",
+  "details": "Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando : à haut niveau, peu de Paradox les achètent. Ensemble, 56 % de victoires sur 231 parties ; Echo Shard sans l'autre, 47 % sur environ 1 370. C'est un indice, pas une preuve.",
   "groupe": "Objets",
   "niveau": "general",
   "schema": {"type": "paliers", "colonnes": [["Début de partie", ["Long Range", "Sharpshooter"], "Puis commence à bouger"], ["Milieu de partie", ["Express Shot", "Tankbuster"], "Pour la Carbine"], ["Fin de partie", ["Escalating Exposure", "Echo Shard"], "Pour les bombes"]]}
