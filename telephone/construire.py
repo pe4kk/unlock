@@ -132,8 +132,8 @@ def main(donnees, sortie):
     (sortie / "index.html").write_text(page(), "utf-8")
     for f in [*(RACINE / "interface").glob("*.*"), ICI / "avant.js", ICI / "nouveautes.js", ICI / "nouveautes.css", donnees / "popup.webp"]:
         if f.exists() and f.suffix not in (".ico", ".svg"): shutil.copy(f, sortie / f.name)
-    planches = sorted(donnees.glob("heros-*.webp"))  # figurines de tes héros, images du jeu : page privée seulement
-    for f in planches: shutil.copy(f, sortie / f.name)
+    planches = [f for f in sorted(donnees.glob("heros-*.webp")) if not f.stem.endswith("-mini")]  # figurines de tes héros, images du jeu : page privée seulement
+    for f in sorted(donnees.glob("heros-*.webp")): shutil.copy(f, sortie / f.name)  # avec leur petite version, `-mini`, pour les vignettes
     if planches:
         heros = {f.stem[6:].capitalize(): {"image": f.name, "taille": 80, "pieds": .718, "tete": 50} for f in planches}
         (sortie / "heros.js").write_text(f"window.FIGURINES_HEROS = {json.dumps(heros)};\n", "utf-8")

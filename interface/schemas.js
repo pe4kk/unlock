@@ -49,6 +49,7 @@ function photo(nom, l, h, petit = false) {
 }
 const CARTE = BASE + "maps/minimap_midtown_mid.png";
 // Nos trois lanes refaites en 3D et vues de haut : chacune couvre un quart de la carte en largeur, à la même échelle que le plan du jeu.
+const petite3D = nom => leger ? nom.replace(".webp", "-mini.webp") : nom;
 const VUES3D = new URL(".", document.currentScript.src).href, VUE3D = {large: .25, haut: .25 * 2368 / 2688};
 const imageDuJeu = nom => Object.hasOwn(JEU, nom) ? `${BASE}${JEU[nom]}.webp` : null;
 // Nos figurines : une planche par couleur, une pose par ligne, une direction par colonne (0 vers la droite, puis tous les 45°, sens inverse des aiguilles).
@@ -59,7 +60,7 @@ function figurine(camp, pose, dx, dy, x, y, heros) {
   // Une planche de héros n'a pas la couleur de son camp : c'est le cercle au sol qui la donne.
   return trait("g", {}, trait("ellipse", {cx: x, cy: y, rx: pose === "mort" ? 21 : 12, ry: pose === "mort" ? 12 : 7.5, fill: "#05080a", "fill-opacity": .5, ...(propre && {stroke: COULEURS[camp], "stroke-width": 2})}),
     trait("svg", {x: x - t / 2, y: y - t * pieds, width: t, height: t, viewBox: `${d} ${Math.max(0, POSES.indexOf(pose))} 1 1`},
-      trait("image", {href: VUES3D + (propre?.image ?? `figurines-${camp}.webp`), width: 8, height: POSES.length, preserveAspectRatio: "none"})));
+      trait("image", {href: VUES3D + petite3D(propre?.image ?? `figurines-${camp}.webp`), width: 8, height: POSES.length, preserveAspectRatio: "none"})));
 }
 const COULEURS = {toi: "#e8b64c", allie: "#5aa9e6", ennemi: "#ef6f5c", neutre: "#c3cac7", bien: "#6cc79a", mal: "#ef6f5c", violet: "#a77bd8"};
 const LANES = {jaune: "#f1cc30", bleue: "#29b1cc", verte: "#59b247"};
@@ -152,7 +153,7 @@ function scene(s, ctx) {
     if (s.plan) for (const [nom, [cx, cy]] of Object.entries(PLANS)) {  // la vraie lane, en 3D, posée pile sur le plan
       const l = VUE3D.large * e, h = VUE3D.haut * e;
       if (Math.abs(X(cx) - L / 2) > (l + L) / 2) continue;
-      mettre(vignetteSvg(`${VUES3D}lane-${nom}.webp`, X(cx), Y(cy), l, h, {transform: sens < 0 ? `rotate(180 ${X(cx)} ${Y(cy)})` : null}),
+      mettre(vignetteSvg(`${VUES3D}${petite3D(`lane-${nom}.webp`)}`, X(cx), Y(cy), l, h, {transform: sens < 0 ? `rotate(180 ${X(cx)} ${Y(cy)})` : null}),
         trait("rect", {y: -90, width: L, height: H + 90, fill: "#0b1114", opacity: .14}));
     }
     const t = ctx.terrain ?? {}, calques = s.calques ?? ["lanes", "structures"];
@@ -449,7 +450,9 @@ function schema(s, ctx) {
   catch (e) { console.warn("schéma illisible", e); return null; }  // le texte du conseil suffit
 }
 // Une petite image pour reconnaître un conseil replié : sa bonne scène, ou ses premières icônes.
+let leger = false;  // dans une vignette, des images deux fois plus petites suffisent
 function apercu(s, ctx) {
+  leger = true;
   try {
     if (s?.type === "scenes") return el("span", "apercu", ...varier(s, ctx, c => [scene(s.scenes.find(x => x.ton === "bien") ?? s.scenes[0], c)]));
     const noms = {suite: () => s.etapes.map(e => e[0]), frise: () => s.moments.map(e => e[1]), choix: () => s.lignes.map(e => e[2]), paliers: () => s.colonnes.flatMap(e => e[1]),
@@ -457,5 +460,5 @@ function apercu(s, ctx) {
     const petite = noms?.findLast(n => typeof n === "object" && n && (n.pions?.length || n.fleches || n.zones?.length));  // une étape dessinée : elle remplit la vignette
     if (petite) return el("span", "apercu", scene(petite, ctx));
     return noms ? el("span", "apercu", ...noms.slice(0, 4).map(n => icone(n, ctx, noms.length > 3 ? 30 : 36))) : s?.type === "jauge" ? el("span", "apercu", GENRES.jauge({scenes: [{...s.scenes[0], legende: "", ton: null}]}, ctx)) : null;
-  } catch { return null; }
+  } catch { return null; } finally { leger = false; }
 }

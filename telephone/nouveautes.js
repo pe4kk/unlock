@@ -49,10 +49,10 @@
     const tete = ma ? el("header", "bandeau heros accroche", ...fond, el("div", "", ...objectif(d)))
       : el("header", "bandeau heros accroche", ...fond, el("div", "", el("h1", "", j.titre), el("p", "", `${n} conseils illustrés, tirés de ${vues.size} vidéos. Et tes propres parties, expliquées.`), el("div", "choix", bouton("principal", () => { aller("parties"); enHaut(0); }, "Voir mes parties"), exemple() ? bouton("second", () => { retour = null; aller(`partie-${exemple()}`); enHaut(0); }, "Voir un exemple") : null),
         aSoi() ? null : el("p", "ou", "Donne ton pseudo Steam dans « Parties » : l'analyse se fait sur ton appareil, et personne d'autre ne la voit.")));
-    const derniere = ma && carte(portrait(p.heros, 84), `${p.heros}, ${p.victoire ? "victoire" : "défaite"}, ${jour(p)}`, p.essentiel?.phrase ? `La prochaine fois : ${p.essentiel.phrase[0].toLowerCase()}${p.essentiel.phrase.slice(1)}` : p.recit?.titre ?? "Voir ce qu'elle t'apprend", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); });
+    const derniere = ma && derniereEnLigne(d) || ma && carte(portrait(p.heros, 84), `${p.heros}, ${p.victoire ? "victoire" : "défaite"}, ${jour(p)}`, p.essentiel?.phrase ? `La prochaine fois : ${p.essentiel.phrase[0].toLowerCase()}${p.essentiel.phrase.slice(1)}` : p.recit?.titre ?? "Voir ce qu'elle t'apprend", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); });
     const cartes = liste => liste.map(([titre, texte]) => versRegle(titre, texte)).filter(Boolean), nouveaux = cartes((ma ? j.nouveaux : j.a_voir) ?? []).slice(0, 3), [recent, ...avant] = j.jours;
     return [tete,
-      ...(derniere ? [el("h2", "", "Ta dernière partie"), el("div", "cartes", derniere)] : []),
+      ...(derniere ? [el("h2", "", "Ta dernière partie"), derniere] : []),
       ...(nouveaux.length ? [el("h2", "", ma ? "Trois conseils récents" : "Pour bien commencer"), el("div", "cartes", ...nouveaux)] : []),
       el("h2", "", "Aller plus loin"), el("div", "cartes", versCarnet()),
       replie("pc", "Unlock sur PC (en test)", el("p", "", "Cette version n'a pas encore tourné sur un vrai Windows : attends-toi à des ratés."), el("ol", "retour-pc", ...points(j.retour)),

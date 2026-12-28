@@ -138,6 +138,17 @@ function trouver(conseil) {
 
 // ---------------------------------------------------------------- objectif
 
+// Les cinq parties de l'objectif : réussies, ratées, à jouer.
+function suiviDesParties(d) {
+  const o = d.objectif, suivi = el("ol", "suivi");
+  for (let i = 0; i < 5; i++) {
+    const c = d.suivi.cases[i];
+    const e = el("li", c ? (c.ok ? "ok" : "rate") : "", c ? (AU_MOINS.includes(o.axe) ? (c.ok ? "✓" : "✗") : String(c.valeur)) : String(i + 1));
+    e.setAttribute("aria-label", c ? `Partie ${i + 1} : ${c.ok ? "réussi" : "raté"}` : `Partie ${i + 1} à jouer`);
+    suivi.append(e);
+  }
+  return suivi;
+}
 function objectif(d, reduit = false) {
   const o = d.objectif, bloc = [];
   if (d.dernier && !reduit) bloc.push(el("p", d.dernier.reussi ? "resultat bien" : "resultat mal",
@@ -147,17 +158,11 @@ function objectif(d, reduit = false) {
       el("p", "", d.nombre >= 3 ? "Je surveille tes prochaines parties et je te préviens si un point faible apparaît."
         : "Je choisirai le point qui te fait perdre le plus de parties.")];
   }
-  const a = AXES[o.axe], jouees = d.suivi.cases.filter(Boolean).length, suivi = el("ol", "suivi");
-  for (let i = 0; i < 5; i++) {
-    const c = d.suivi.cases[i];
-    const e = el("li", c ? (c.ok ? "ok" : "rate") : "", c ? (AU_MOINS.includes(o.axe) ? (c.ok ? "✓" : "✗") : String(c.valeur)) : String(i + 1));
-    e.setAttribute("aria-label", c ? `Partie ${i + 1} : ${c.ok ? "réussi" : "raté"}` : `Partie ${i + 1} à jouer`);
-    suivi.append(e);
-  }
+  const a = AXES[o.axe], jouees = d.suivi.cases.filter(Boolean).length;
   const but = el("p", "but", a.but(o)), avec = o.heros?.length ? ` Seules tes parties avec ${o.heros.join(" ou ")} comptent.` : "";
   if (reduit) return [el("p", "sur", "Ton objectif du moment"), but];
   return [...bloc, el("p", "sur", "Ton objectif"), but, el("p", "", `${a.conseil} ${a.avant(o)}${avec}`), MESURES[o.axe] && lienPour(o.axe, monHeros()) ? el("p", "", "Comment faire : ", lienPour(o.axe, monHeros())) : null,
-    el("div", "avancee", suivi, el("span", "", jouees ? `${jouees} partie${jouees > 1 ? "s" : ""} sur 5` : "Tes 5 prochaines parties"))];
+    el("div", "avancee", suiviDesParties(d), el("span", "", jouees ? `${jouees} partie${jouees > 1 ? "s" : ""} sur 5` : "Tes 5 prochaines parties"))];
 }
 // La mesure de l'objectif, partie après partie : est-ce que ça monte ?
 function progres(d) {
@@ -166,7 +171,8 @@ function progres(d) {
   const W = innerWidth < 700 ? 360 : 760, H = 190, g = 46, r = 104, max = Math.max(...l.flatMap(q => [q[1], q[2]]), 1) * 1.08, X = i => g + (W - g - r) * i / (l.length - 1), Y = v => 14 + (H - 44) * (1 - v / max);
   const moitie = Math.floor(l.length / 2), moyenne = q => q.reduce((n, x) => n + x[1], 0) / q.length, [avant, apres] = [moyenne(l.slice(0, moitie)), moyenne(l.slice(-moitie))], gain = AU_MOINS.includes(k) ? apres / Math.max(avant, .1) : avant / Math.max(apres, .1);
   const s = trait("svg", {viewBox: `0 0 ${W} ${H}`, class: "courbe", role: "img", "aria-label": `${MESURES[k]}, sur tes ${l.length} dernières parties : ${valeur(k, avant)} en moyenne au début, ${valeur(k, apres)} à la fin`});
-  for (const v of [0, max / 2.16, max / 1.08]) s.append(trait("line", {x1: g, x2: W - r, y1: Y(v), y2: Y(v), class: "grille"}), texteSvg(valeur(k, Math.round(v)), g - 8, Y(v) + 4, {"text-anchor": "end", class: "axe"}));
+  const pas = [1, 2, 2.5, 5].flatMap(x => [.1, 1, 10, 100, 1000, 10000].map(d => x * d)).sort((a, b) => a - b).find(x => max / x <= 4);
+  for (let v = 0; v <= max; v += pas) s.append(trait("line", {x1: g, x2: W - r, y1: Y(v), y2: Y(v), class: "grille"}), texteSvg(valeur(k, pas < 1 ? v : Math.round(v)), g - 8, Y(v) + 4, {"text-anchor": "end", class: "axe"}));
   for (const [i, c] of [[2, COULEURS.allie], [1, COULEURS.toi]]) s.append(trait("polyline", {points: l.map((q, n) => `${X(n)},${Y(q[i])}`).join(" "), fill: "none", stroke: c, "stroke-width": 2, "stroke-linejoin": "round"}));
   l.forEach((q, n) => { const c = trait("circle", {cx: X(n), cy: Y(q[1]), r: 4, fill: COULEURS.toi}); c.append(trait("title", {}, `${jour({date: q[0]})} : ${valeur(k, q[1])}, contre ${valeur(k, q[2])}`)); s.append(c); });
   const [moi, eux] = l.at(-1).slice(1), ecart = Math.abs(Y(moi) - Y(eux)) < 18 ? (moi >= eux ? 1 : -1) * 9 : 0;
@@ -397,7 +403,7 @@ function aRetenir(p, q) {
     : e.de === "mort" ? [el("p", "but", e.phrase), el("p", "", `À ${m.temps} : ${m.points[0].titre[0].toLowerCase()}${m.points[0].titre.slice(1)}.`)]
     : lien ? [el("p", "but", lien)] : [el("p", "but", "Refais pareil")];
   return el("section", "retenir", el("p", "sur", "La prochaine fois"), ...quoi,
-    n ? el("div", "pourquoi", el("h3", "", "Pourquoi revoir cette partie"), jauge(n), el("p", "", n.raisons.length ? n.raisons.map(x => `${x}.`).join(" ") : "Partie sans suspense ni erreur marquante."),
+    n ? el("div", "pourquoi", el("h3", "", n.niveau >= 2 ? "Pourquoi revoir cette partie" : "Pas besoin de la revoir en entier"), jauge(n), el("p", "", n.raisons.length ? n.raisons.map(x => `${x}.`).join(" ") : "Partie sans suspense ni erreur marquante."),
       ...(q.mots_cles ?? []).map(([mot, ton, sens]) => el("p", "mots-cles", el("span", ton, mot), ` ${sens[0].toUpperCase()}${sens.slice(1)}`))) : null);
 }
 // Ta lane à 9 min : un conseil de lane gagnée ne sert à rien quand elle est perdue.
@@ -474,8 +480,8 @@ function choix(p) {
     li.dataset.choix = i; li.tabIndex = -1;
     return li;
   }, autres = p.choix.map((_, i) => i).filter(i => i !== premier);
-  return Object.assign(el("section", "tuile large choix-de-partie", el("h3", "", "Tes choix"), el("p", "note", "Jugés sur la situation dix secondes avant, pas sur le résultat. Les chances viennent de milliers de parties : elles indiquent, elles ne prouvent pas. Les cartes montrent même les joueurs que tu ne voyais pas."),
-    el("p", "cles", ...CLES.map(([cle, mot]) => el("span", "", el("i", cle), mot))), el("ol", "", ligne(premier)),
+  return Object.assign(el("section", "tuile large choix-de-partie", el("h3", "", "Tes choix"), el("p", "note", "Jugés sur la situation dix secondes avant, pas sur le résultat."),
+    plier("cles", "Lire les cartes et les chances", el("p", "cles", ...CLES.map(([cle, mot]) => el("span", "", el("i", cle), mot))), el("p", "note", "Les cartes montrent même les joueurs que tu ne voyais pas. Les chances viennent de milliers de parties : elles indiquent, elles ne prouvent pas.")), el("ol", "", ligne(premier)),
     autres.length ? plier("choix", autres.length > 1 ? `Tes ${autres.length} autres choix` : "Ton autre choix", el("ol", "", ...autres.map(ligne))) : null), {id: "p-choix"});
 }
 function versChoix(i) {
@@ -532,13 +538,18 @@ function jauge(q) {
 }
 const motsCles = mots => el("span", "mots-cles", ...(mots ?? []).map(([mot, ton, sens]) => Object.assign(el("span", ton, mot), {title: sens})));
 const travaille = h => (etat.profil_de?.length ? etat.profil_de : etat.onglets.filter(o => o.heros).map(o => o.titre)).includes(h);  // les héros que tu travailles d'abord
-function rangee(p) {
+function rangee(p, phrase) {
   const b = bouton("rangee", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, portrait(p.heros, 44), el("span", "", el("b", "", p.heros), el("small", "", jour(p))),
-    el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", p.lecon ? `${p.lecon.mot[0].toUpperCase()}${p.lecon.mot.slice(1)} : ${p.lecon.texte[0].toLowerCase()}${p.lecon.texte.slice(1)}` : p.mot || "Voir les explications"));
+    el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", phrase ? phrase : p.lecon ? `${p.lecon.mot[0].toUpperCase()}${p.lecon.mot.slice(1)} : ${p.lecon.texte[0].toLowerCase()}${p.lecon.texte.slice(1)}` : p.mot || "Voir les explications"));
   if (p.mots_cles?.length) b.append(motsCles(p.mots_cles));
   if (p.pertinence && p.comptee) b.append(jauge(p.pertinence));
   b.dataset.partie = p.id;
   return b;
+}
+// La plus récente, avec ce qu'il faut en retenir : ici et sur l'accueil.
+function derniereEnLigne(d) {
+  const p = d.parties[0], q = d.toutes?.find(q => q.id === p.id), t = p.essentiel?.phrase;
+  return q ? rangee(q, t && `La prochaine fois : ${t[0].toLowerCase()}${t.slice(1)}`) : null;
 }
 function toutes() {
   const total = etat.toutes ?? [];
@@ -549,14 +560,15 @@ function toutes() {
   const choix = (quoi, v, ...mots) => { const b = bouton("", () => refaire(quoi, v), ...mots); b.dataset.tri = quoi + v; b.setAttribute("aria-pressed", TRI[quoi] === v); return b; };
   const l = triees(), gagnees = l.filter(p => p.victoire).length, plus = l.length - TRI.combien - 3;
   const parHeros = el("div", "tri-heros", choix("heros", "", "Tous"), ...heros.map(([h, n]) => { const b = choix("heros", h, portrait(h, 30), h, el("small", "", String(n))); b.setAttribute("aria-label", `${h}, ${pluriel(n, "partie")}`); return b; }));
-  const ordre = total.some(p => p.pertinence) && el("div", "ranger tri-resultat", choix("ordre", "utile", "À revoir d'abord"), choix("ordre", "date", "Les plus récentes"));
+  const ordre = total.some(p => p.pertinence) && el("select", "ordre", ...[["utile", "À revoir d'abord"], ["date", "Les plus récentes"]].map(([v, mot]) => Object.assign(el("option", "", mot), {value: v})));
+  if (ordre) { ordre.id = "ordre"; ordre.value = TRI.ordre; ordre.setAttribute("aria-label", "Ranger tes parties"); ordre.onchange = () => { refaire("ordre", ordre.value); $("ordre").focus({preventScroll: true}); }; }
   // Trois parties, trois leçons différentes : la plus utile de chaque sujet.
   const sujets = new Set(), trois = parUtilite() && !TRI.resultat ? l.filter(p => p.pertinence?.niveau >= 2 && p.lecon?.ton === "mal" && !sujets.has(p.lecon.mot) && sujets.add(p.lecon.mot)).slice(0, 3) : [], reste = trois.length === 3 ? l.filter(p => !trois.includes(p)) : l;
-  return [el("h2", "", "Tes parties"), ordre, parHeros,
+  return [el("div", "titre-et-tri", el("h2", "", "Tes parties"), ordre || null), parHeros,
     el("div", "ranger tri-resultat", choix("resultat", "", "Toutes"), choix("resultat", "v", "Victoires"), choix("resultat", "d", "Défaites")),
-    el("p", "note", l.length ? `${TRI.heros ? `${TRI.heros} : ` : ""}${pluriel(l.length, "partie")}${TRI.resultat ? "" : `, ${pluriel(gagnees, "victoire")}`}. ${parUtilite() ? "En haut, celles qui peuvent t'apprendre le plus : jouées à peu de chose, avec des erreurs qui ont compté. La note sur 10 dit ce que tu peux y apprendre, pas si tu as bien joué." : "Choisis-en une pour la voir en détail."}` : "Aucune partie comme ça pour l'instant."),
-    ...(trois.length === 3 ? [el("h3", "", "Trois à revoir, trois leçons différentes"), ...trois.map(rangee), el("h3", "", "Les autres")] : []),
-    ...reste.slice(0, TRI.combien).map(rangee),
+    el("p", "note", l.length ? `${TRI.heros ? `${TRI.heros} : ` : ""}${pluriel(l.length, "partie")}${TRI.resultat ? "" : `, ${pluriel(gagnees, "victoire")}`}. ${parUtilite() ? "La note sur 10 dit ce que tu peux y apprendre, pas si tu as bien joué." : "Choisis-en une pour la voir en détail."}` : "Aucune partie comme ça pour l'instant."),
+    ...(trois.length === 3 ? [el("h3", "", "Trois à revoir, trois leçons différentes"), ...trois.map(p => rangee(p)), el("h3", "", "Les autres")] : []),
+    ...reste.slice(0, TRI.combien).map(p => rangee(p)),
     plus > 0 ? bouton("second", () => { const d = TRI.combien; TRI.combien += 20; $("avant").replaceChildren(...toutes()); $("avant").querySelectorAll(".rangee")[d]?.focus({preventScroll: true}); }, `Voir ${Math.min(20, plus)} parties de plus`) : null].filter(Boolean);
 }
 async function chargerPartie(id) {
@@ -629,8 +641,14 @@ function profil(d) {
     plier("profil", `Voir les ${cles.length} mesures`, el("div", "table", table), el("p", "note", "Moyennes par partie. « Eux » : tes adversaires de lane pour les chiffres à 9 min, tes coéquipiers pour les autres. Le héros joué compte aussi : certains frappent naturellement plus les structures.")),
     pas.length ? plier("pas", "Bonus : tes déplacements", el("div", "tuiles paires", ...pas.map(([h, m]) => deplacements(m, h, m.parties)))) : null].filter(Boolean);
 }
-// En haut de l'onglet : aller droit à ses parties ou à son profil.
-const raccourcis = d => d.parties?.length ? [el("nav", "puces", ...[["Tes parties", "avant"], ["Tes progrès et ton profil", "profil"]].map(([mot, id]) => bouton("puce", () => $(id).scrollIntoView({block: "start"}), mot)))] : [];
+// En haut de l'onglet : ses parties d'un côté, son profil de l'autre, et l'objectif en une ligne.
+function raccourcis(d) {
+  if (!d.parties?.length) return [];
+  const versPage = nom => () => { retour = null; aller(nom); enHaut(0); };
+  const n = el("nav", "deux-pages", ...[["parties", "Parties"], ["profil", "Profil et objectif"]].map(([nom, titre]) => { const b = bouton("", versPage(nom), titre); b.dataset.page = nom; return b; }));
+  n.setAttribute("aria-label", "Tes parties");
+  return [n, d.objectif ? bouton("but-court", versPage("profil"), el("span", "", el("small", "", "Ton objectif"), el("b", "", AXES[d.objectif.axe].but(d.objectif))), suiviDesParties(d)) : null].filter(Boolean);
+}
 
 // ---------------------------------------------------------------- conseils
 
@@ -677,11 +695,11 @@ function liens(regle) {
   const videos = {};
   for (const s of regle.sources) (videos[s.video] ??= []).push(s);
   const dit = regle.date ? `Vidéo du ${new Date(`${regle.date}T12:00:00`).toLocaleDateString("fr-FR", {day: "numeric", month: "long", year: "numeric"})}. Un patch sorti depuis a pu changer les chiffres.` : "Date de la vidéo inconnue : vérifie les chiffres en jeu.";
-  return el("div", "videos", el("p", "note datee", dit), ...Object.values(videos).map(passages => {
+  return plier(`sources-${regle.titre}`, "D'où ça vient", el("div", "videos", el("p", "note datee", dit), ...Object.values(videos).map(passages => {
     const [s] = passages, v = lien(s, "vignette", vignette(s.video), el("i", "", "▶"));
     v.setAttribute("aria-label", `Voir ${s.titre} à ${horloge(s.seconde)}`);
     return el("div", "", v, el("span", "", el("b", "", s.titre), el("span", "passages", ...[...passages].sort((a, b) => a.seconde - b.seconde).slice(0, 8).map(q => lien(q, "", el("u", "", horloge(q.seconde)), ` ${q.quoi ?? "voir ce passage"}`))), notesDeLaSource(s.video)));
-  }));
+  })));
 }
 function detail(r, ctx) {
   const dessins = r.schema ? JSON.stringify(r.schema) : "", objets = (r.objets ?? []).filter(([nom]) => !dessins.includes(`"${nom}"`));
@@ -927,7 +945,7 @@ function conseils(d, o) {
   if (niveau) for (const b of blocs) b.open = true;
   return [bandeau(o), niveau ? null : Object.assign(el("h2", "", titrePriorites()), {id: "priorites"}),
     ...priorites.map((r, i) => {
-      if (etroit()) { const c = pliable(r, heros, pourquoi(r), i + 1); if (!i) { c.open = true; c.remplir(); } return c; }  // au téléphone, le reste de la page doit rester proche
+      if (etroit()) return pliable(r, heros, pourquoi(r), i + 1);  // au téléphone, les trois se voient d'un coup
       const c = el("article", "priorite", el("header", "", el("span", "rang", String(i + 1)), el("div", "", pourquoi(r) ? el("p", "etiquette", pourquoi(r)) : null, el("h3", "", r.titre))), corps(r, ctx(r)));
       c.dataset.titre = r.titre; c.tabIndex = -1;
       return c;
@@ -998,7 +1016,8 @@ function constats(F, heros, eux, moi) {
     const manque = i == null ? 0 : lire(eux, i, "souls") - lire(ref, i, "souls");
     if (manque >= 50) {
       const sources = [["de la jungle", "jungle"], ["des caisses", "caisses"], ["des sbires", "sbires"]].map(([nom, c]) => [nom, lire(eux, i, c) - lire(ref, i, c)]).sort((a, b) => b[1] - a[1]).filter(([, n]) => n >= .15 * manque);
-      mots.push(["Le plus gros écart", `${MOMENTS_FARM[i].replace("Avant", "avant")}. Les ${heros ? `meilleurs avec ${heros}` : "meilleurs"} font ${nombre(lire(eux, i, "souls"))} souls par minute, ${qui} ${nombre(lire(ref, i, "souls"))}.${sources.length ? ` L'écart vient d'abord ${sources.map(([nom, n]) => `${nom} (${nombre(n)} de plus)`).join(" et ")}.` : ""}`]);
+      mots.titre = `${MOMENTS_FARM[i]}, ${moi ? "il te manque" : "il manque souvent"} ${nombre(manque)} souls par minute`;
+      mots.push(["", `Les ${heros ? `meilleurs avec ${heros}` : "meilleurs"} font ${nombre(lire(eux, i, "souls"))} souls par minute, ${qui} ${nombre(lire(ref, i, "souls"))}.${sources.length ? ` L'écart vient d'abord ${sources.map(([nom, n]) => `${nom} (${nombre(n)} de plus)`).join(" et ")}.` : ""}`]);
     } else if (i != null) mots.push(["Bonne nouvelle", `tu farmes presque autant que les ${heros ? `meilleurs avec ${heros}` : "meilleurs"} jusqu'à 25 min.`]);
     const [a, b] = [lire(eux, 1, "apres_jungle"), lire(ref, 1, "apres_jungle")];
     if (a - b >= 5) mots.push(["Après la wave", `entre 9 et 15 min, ils vont en jungle après ${a} % de leurs waves, ${qui} après ${b} %. Wave nettoyée : regarde le camp le plus proche avant d'aller te battre.`]);
@@ -1034,7 +1053,7 @@ function pageFarm(o) {
   const siens = etat.onglets.filter(x => !x.heros || x.titre === heros).flatMap(x => x.regles.filter(r => /^Farmer/.test(r.groupe) || x.heros && r.pour?.some(k => ["sbires9", "jungle9", "caisses9", "souls20"].includes(k))).map(r => ({x, r})));
   const {poids, pourquoi} = classer(etat), liste = siens.sort((a, b) => (b.x.heros ? 9 : 0) - (a.x.heros ? 9 : 0) || poids(b.r) - poids(a.r)).slice(0, heros ? 6 : 20), grille = l => el("div", "grille", ...l.map(({r}) => pliable(r, heros ?? monHeros(), pourquoi(r))));
   return [tete, versFarm(o),
-    mots.length ? el("section", "retenir", el("h3", "", "À retenir"), ...mots.map(([nom, texte]) => el("p", "", el("b", "", `${nom} : `), texte))) : null,
+    mots.length ? el("section", "retenir", el("p", "sur", "À retenir"), mots.titre ? el("p", "but", mots.titre) : null, ...mots.map(([nom, texte]) => el("p", "", nom ? el("b", "", `${nom} : `) : null, texte))) : null,
     rubrique("chiffres-farm", "Les chiffres, moment par moment", 0, mesures), heros ? null : situations,
     liste.length ? el("h2", "", "Les conseils pour farmer") : null, liste.length ? grille(liste.slice(0, 4)) : null, liste.length > 4 ? rubrique("autres-farm", "Les autres conseils pour farmer", liste.length - 4, grille(liste.slice(4))) : null,
     el("p", "note", `Les meilleurs : ${pros ? "joueurs de Cloud9, Leviathan et Buff Enjoyers, et têtes de classement" + (heros ? ", complétés par YFP et NTMR" : "") + ", dans leurs parties classées seulement" : "joueurs Eternus, le plus haut rang du jeu"}${heros ? "" : ". Sentinel : un rang un peu au-dessus de la moyenne"}. Ces chiffres décrivent ce qu'ils font : ils ne prouvent pas que c'est ce qui fait gagner.${moi ? ` Toi : moyenne de ${toi.nombre} parties.` : ""}`)].filter(Boolean);
@@ -1116,11 +1135,11 @@ let adresseInconnue = nom => idPartie(nom) ? "Cette partie n'est pas dans ta lis
 function ouvrir(nom) {
   // Une vidéo du carnet n'a pas son propre onglet : c'est celui du carnet qui reste allumé.
   const noms = rubriques(), connue = noms.find(o => o.nom === nom), leFarm = siFarm(nom) && noms.find(o => o.nom === siFarm(nom));
-  const o = connue ?? (leFarm ? {...leFarm, nom, farm: true} : idCarnet(nom) ? {nom, titre: "Carnet"} : etat.toutes?.some(p => String(p.id) === idPartie(nom)) ? {nom, titre: "Parties"} : noms[0]);
+  const o = connue ?? (leFarm ? {...leFarm, nom, farm: true} : idCarnet(nom) ? {nom, titre: "Carnet"} : nom === "profil" && etat.parties?.length ? {nom, titre: "Parties"} : etat.toutes?.some(p => String(p.id) === idPartie(nom)) ? {nom, titre: "Parties"} : noms[0]);
   if (o.nom !== nom) perdu = adresseInconnue(nom);
   $("avis").hidden = !perdu; $("avis").textContent = perdu;
   ouvert = o.nom;
-  const heros = noms.filter(o => o.heros), ici = heros.find(o => o.nom === (siFarm(ouvert) ?? ouvert)), desParties = ouvert === "parties" || Boolean(idPartie(ouvert));
+  const heros = noms.filter(o => o.heros), ici = heros.find(o => o.nom === (siFarm(ouvert) ?? ouvert)), desParties = ouvert === "parties" || ouvert === "profil" || Boolean(idPartie(ouvert));
   if (ici) dernierHeros = ouvert;
   const allume = ici ? "heros" : siFarm(ouvert) ? siFarm(ouvert) : idCarnet(ouvert) ? "carnet" : desParties ? "parties" : ouvert;
   // Les héros partagent un onglet : on passe de l'un à l'autre en haut de leur page. La recherche est la loupe.
@@ -1139,7 +1158,8 @@ function ouvrir(nom) {
   $("onglets").querySelector("[aria-selected=true]")?.scrollIntoView({block: "nearest", inline: "center"});
   loupe.hidden = !etat.onglets.length; loupe.toggleAttribute("aria-current", ouvert === "recherche");
   $("parties").hidden = !desParties; $("conseils").hidden = desParties;
-  $("parties").classList.toggle("seule", Boolean(idPartie(ouvert)));
+  $("parties").classList.toggle("seule", Boolean(idPartie(ouvert))); $("parties").classList.toggle("au-profil", ouvert === "profil");
+  for (const b of document.querySelectorAll("#raccourcis [data-page]")) b.toggleAttribute("aria-current", b.dataset.page === ouvert);
   if (idPartie(ouvert)) montrerPartie(idPartie(ouvert));
   if (allume === "recherche") $("conseils").setAttribute("aria-label", "Chercher"); else $("conseils").setAttribute("aria-labelledby", `onglet-${allume}`);
   const contenu = desParties ? [] : o.farm ? pageFarm(o) : o.attendu || o.heros && o.regles.length < 5 ? enPreparation(o.titre, o.regles) : conseils(etat, o);
@@ -1204,7 +1224,8 @@ async function actualiser() {
   $("objectif").hidden = Boolean(suivie) || !d.parties.length;
   $("objectif").replaceChildren(...[fond, image(d.images.cartes?.[monHeros()], null, "affiche"), el("div", "", ...objectif(d))].filter(Boolean));
   for (const id of ["derniere", "profil"]) $(id).hidden = Boolean(suivie);  // en jeu, seulement la partie en cours
-  $("derniere").replaceChildren(...(p ? [el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", `Dernière partie : ${p.heros}`), el("p", "note", jour(p))), bilan(p)), el("section", "tuile large", p.recit ? el("h3", "", p.recit.titre) : null, p.essentiel?.phrase ? el("p", "", el("b", "or", "La prochaine fois : "), ...riche(p.essentiel.phrase)) : null, bouton("principal", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, "Voir cette partie en détail"))] : []));
+  const enLigne = p && (d.toutes ?? []).length > 1 && derniereEnLigne(d);
+  $("derniere").replaceChildren(...(enLigne ? [el("h2", "", "Ta dernière partie"), enLigne] : p ? [el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", `Dernière partie : ${p.heros}`), el("p", "note", jour(p))), bilan(p)), el("section", "tuile large", p.recit ? el("h3", "", p.recit.titre) : null, p.essentiel?.phrase ? el("p", "", el("b", "or", "La prochaine fois : "), ...riche(p.essentiel.phrase)) : null, bouton("principal", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, "Voir cette partie en détail"))] : []));
   $("raccourcis").hidden = Boolean(suivie); $("raccourcis").replaceChildren(...raccourcis(d));
   $("profil").replaceChildren(...profil(d));
   $("avant").replaceChildren(...toutes());

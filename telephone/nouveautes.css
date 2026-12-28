@@ -1,7 +1,7 @@
 .accroche{min-height:240px}.accroche h1{max-width:12em}
 .choix{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.choix button,.demo button{min-height:46px;font-size:17px}
 .second{border:1px solid var(--bord);border-radius:8px;padding:9px 20px;font-weight:600;background:color-mix(in srgb,var(--carte) 80%,transparent)}.second:hover{background:var(--survol)}
-.cartes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px}
+.cartes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:12px}
 .aller{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;text-align:left;background:var(--carte);border-radius:12px;padding:12px;min-height:108px;width:100%}
 .aller:hover{background:var(--survol)}.aller .apercu{width:120px;height:84px}.aller>.portrait{justify-self:center}
 .aller b{display:block;font:600 calc(21px*var(--e))/1.18 var(--titre);text-wrap:balance}.aller small{display:block;color:var(--doux);font-size:15px;line-height:1.35;margin-top:4px}
@@ -29,4 +29,6 @@
 .pseudo{display:flex;gap:10px;margin-top:18px;max-width:560px}.pseudo input{flex:1;min-width:0}.joueurs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px;margin-top:12px}.joueur{display:flex;gap:12px;align-items:center;min-height:64px;padding:8px;text-align:left;background:var(--creux);font-weight:600}.joueur img{border-radius:4px}.joueur span{overflow-wrap:anywhere}
 .pseudo input{font:19px var(--corps);color:var(--texte);background:var(--creux);border:1px solid var(--bord);border-radius:10px;padding:13px 16px}.pseudo input::placeholder{color:var(--doux)}
 @media(max-width:900px){.telephone .sommaire{top:54px}html:has(.telephone #parties.seule:not([hidden])){scroll-padding-top:112px}}
-@media(max-width:900px){.accroche:has(.but)::before{background:color-mix(in srgb,var(--fond) 86%,transparent)}}
+
+@media(max-width:360px){#bas button{font-size:12.5px;letter-spacing:-.01em}}
+.telephone #derniere:has(>.rangee){display:none}/* déjà sur l'accueil */

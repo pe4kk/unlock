@@ -317,7 +317,7 @@ def raconter_choix(m):
     if g == "avance_perdue":
         apres = {"base": "tu rentres à la base", "trajet": "tu marches sans rien prendre", "combat": "tu restes au combat"}[f["suite"]]
         return {"titre": "Combat gagné, rien de pris", "texte": f"{f['tues']} morts à {f['perdus']} pour vous, puis {apres}. Aucune structure dans les 90 s.",
-                "conseil": "Après un combat gagné : la structure la plus proche si une wave y est, sinon la wave suivante."}
+                "conseil": "Combat gagné ? Une structure tout de suite, sinon pousse la wave."}
     if g == "retour_trop_vite":
         return {"titre": "Mort juste après ton retour", "texte": f"Tu étais revenu en jeu depuis {f['secondes']} s.",
                 "conseil": "Reviens par une wave ou un camp près de chez toi, avec un allié."}
