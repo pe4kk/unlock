@@ -158,12 +158,12 @@
   "schema": {"type": "suite", "etapes": [[{"vue": [0.17, 0.6, 0.3], "calques": ["lanes", "structures", "soins"], "zones": [["bien", 0.1012, 0.6458, 0.022], ["bien", 0.2128, 0.5781, 0.022]]}, "Lane jaune", "Une de chaque côté"], [{"vue": [0.545, 0.625, 0.34], "calques": ["lanes", "structures", "soins"], "zones": [["bien", 0.5833, 0.5536, 0.022], ["bien", 0.5878, 0.7024, 0.022]]}, "Lane bleue", "La deuxième est loin"], [{"vue": [0.81, 0.59, 0.3], "calques": ["lanes", "structures", "soins"], "zones": [["bien", 0.8694, 0.6376, 0.022], ["bien", 0.7646, 0.5166, 0.022]]}, "Lane verte", "Une de chaque côté"]]}
  },
  {
-  "titre": "À 3 minutes, pars casser les caisses à tour de rôle",
-  "quoi_faire": "L'un de vous quitte la lane environ 1 min 30 pour vider les caisses. L'autre tient la wave en jouant prudemment.",
+  "titre": "Caisses : petit tour à 3 minutes, grand tour vers 6",
+  "quoi_faire": "À 3 minutes, casse celles qui sont sur ton chemin. Vers 6 minutes, l'un de vous fait le grand tour pendant que l'autre tient la wave.",
   "erreur": "Rester à deux sur la lane et laisser toutes les caisses.",
   "pour": ["caisses9", "souls9", "souls20"],
-  "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 445, "quoi": "les caisses apparaissent"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 520, "quoi": "un part, l'autre tient"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 545, "quoi": "le trajet à suivre"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 642, "quoi": "les caisses à 3 minutes"}],
-  "details": "Pars de l'arrière de ta base et reviens vers l'avant. Shotty conseille ça surtout aux débutants et aux rangs bas.",
+  "sources": [{"titre": "Win In The First 10 Mins (Shotty)", "video": "TD8fyjmrcDw", "seconde": 388, "quoi": "attendre plutôt 6 minutes"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 445, "quoi": "les caisses apparaissent"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 520, "quoi": "un part, l'autre tient"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 545, "quoi": "le trajet à suivre"}],
+  "details": "Depuis le 26 novembre 2026, une caisse vaut 24 souls à 3 minutes, contre 28 avant, puis 30 à 6 minutes. Shotty conseille donc maintenant d'attendre un peu. Pars de l'arrière de ta base et reviens vers l'avant.",
   "groupe": "Farmer",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous restez à deux sur la lane : les caisses attendent.", "vue": [0.79, 0.655, 0.42], "calques": ["lanes", "structures", "caisses"], "pions": [["toi", 0.815, 0.54], ["allie", 0.875, 0.575, "Dynamo"], ["sbires", 0.862, 0.53]]}, {"ton": "bien", "legende": "Toi : les caisses, de l’arrière vers l’avant. Ton allié tient la lane.", "vue": [0.79, 0.68, 0.42], "calques": ["lanes", "structures", "caisses"], "fleches": [["toi", 0.7, 0.775, 0.74, 0.7, 0.725, 0.64, 0.775, 0.6]], "pions": [["toi", 0.7, 0.775], ["allie", 0.83, 0.555, "Dynamo"], ["sbires", 0.86, 0.53]]}]}
@@ -329,7 +329,7 @@
   "erreur": "Mourir pour un Guardian déjà condamné : ils ont le Guardian et le kill.",
   "details": "Le Guardian tombé, ils ont accès à plus de bonus. Ta mort en plus agrandit encore l'écart.",
   "pour": ["morts9"],
-  "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 900, "quoi": "sauver sa vie"}],
+  "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 900, "quoi": "sauver sa vie"}, {"titre": "Win In The First 10 Mins (Shotty)", "video": "TD8fyjmrcDw", "seconde": 742, "quoi": "ne pas mourir pour un Guardian"}, {"titre": "Win In The First 10 Mins (Shotty)", "video": "TD8fyjmrcDw", "seconde": 39, "quoi": "une lane qui ne se gagne pas"}],
   "groupe": "Défendre ton Guardian",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes : ils prennent le Guardian et le kill.", "vue": [0.79, 0.64, 0.4], "pions": [["toi", 0.835, 0.615], ["ennemi", 0.87, 0.555, "Haze"], ["ennemi", 0.8, 0.545, "Seven"], ["sbires_e", 0.835, 0.535]]}, {"ton": "bien", "legende": "Tu recules vers ton Walker : ils n’ont que le Guardian.", "vue": [0.79, 0.67, 0.4], "pions": [["toi", 0.8, 0.68], ["ennemi", 0.87, 0.565, "Haze"], ["ennemi", 0.79, 0.565, "Seven"]], "fleches": [["toi", 0.795, 0.705, 0.775, 0.735]]}]},
