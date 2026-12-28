@@ -14,6 +14,7 @@ from pathlib import Path
 import analyse
 
 METRE = analyse.UNITES_PAR_METRE
+BASE = 100                     # mètres : la taille de ta base
 PRES, PORTEE = 40, 90          # mètres : dans le combat ; assez près pour y aller en dix secondes
 AVANT, APRES, SUITE = 10, 45, 180  # secondes : la cote, ce que tu fais ensuite, l'effet sur la partie
 NET = .6                       # en dessous, le moment ne pesait plus sur la partie
@@ -61,7 +62,7 @@ class Fil:
             if camp != self.camp:  # les structures à prendre, et l'instant où elles tombent
                 lane = min(range(3), key=lambda i: abs((.2, .5, .8)[i] - x))
                 chute = min((t for t, e, n, i in self.prises if e == self.camp and n.lower() == nom and (nom == "patron" or LANE_DE.get(i) == lane)), default=math.inf)
-                self.debout.append((((x * 2 - 1) * analyse.CARTE, (1 - y * 2) * analyse.CARTE), chute))
+                self.debout.append((((x * 2 - 1) * analyse.CARTE, (1 - y * 2) * analyse.CARTE), chute, nom, lane))
 
     def vivant(self, k, t):
         return self.lieux[k][t] is not None and not any(a <= t < b for a, b in self.absent[k])
@@ -104,7 +105,7 @@ class Fil:
         a = self.activites[k][t]
         if a == SBIRES:
             ici = self.lieux[k][t]
-            return "structure" if k in self.nous and any(t < chute and distance(ici, s) < 32 for s, chute in self.debout) else "lane"
+            return "structure" if k in self.nous and any(t < chute and distance(ici, s) < 32 for s, chute, *_ in self.debout) else "lane"
         return "combat" if a == COMBAT else "jungle" if a == JUNGLE else "base" if self.a_la_base(k, t) else "trajet"
 
 
@@ -122,9 +123,16 @@ def depuis(info, moi, trajets, bases):
         for c, l in colonnes.items():
             v = t.get(c) or []
             l.append([v[i] if 0 <= i < len(v) else 0 for i in rangs])
-    gens = [{"equipe": j["team"], "releves": [s["time_stamp_s"] for s in j.get("stats") or []],
+    gens = [{"equipe": j["team"], "heros": j.get("hero_id"), "releves": [s["time_stamp_s"] for s in j.get("stats") or []],
              "morts": [(int(m["game_time_s"]), m.get("death_duration_s") or 0, (m["death_pos"]["x"], m["death_pos"]["y"]) if m.get("death_pos") else None,
                         place.get(m.get("killer_player_slot"))) for m in j.get("death_details") or []]} for j in joueurs]
+    for l, j in zip(lieux, gens):  # au retour, le relevé montre encore une seconde ou deux la zone d'attente, hors de la carte
+        for m, d, *_ in j["morts"]:
+            attente = l[m + d - 1] if 0 < m + d <= duree else None
+            for t in range(m + d, min(duree, m + d + 5) + 1):
+                if attente is None or l[t] is None or distance(l[t], attente) > 1:
+                    break
+                l[t] = None
     prises = [(o["destroyed_time_s"], 1 - o["team"], analyse.nom_objectif(o["team_objective_id"]), o["team_objective_id"])
               for o in info.get("objectives") or [] if o.get("destroyed_time_s") and o["team_objective_id"]]
     prises += [(b["destroyed_time_s"], b.get("team_claimed"), "Mid Boss", None) for b in info.get("mid_boss") or [] if b.get("destroyed_time_s")]
@@ -198,6 +206,48 @@ def semblables(situation, t, p):
     return next((MEILLEURS["situations"][c] for c in (f"{situation}.{phase}.{etat}", f"{situation}.{phase}", situation) if c in MEILLEURS["situations"]), None)
 
 
+# ---------------------------------------------------------------- la carte d'un moment
+
+def chemin(f, debut, fin):
+    """Ton trajet, un point toutes les trois secondes, sans les piétinements. Vide si tu ne bouges presque pas."""
+    points = []
+    for t in (*range(debut, fin, 3), fin):
+        ici = f.lieux[f.moi][min(t, f.duree)]
+        if ici is not None and (not points or distance(ici, points[-1]) >= 6):
+            points.append(ici)
+    return points if len(points) > 1 else []
+
+
+def dessiner(f, m, autour=(), chutes=()):
+    """Ce qu'il faut pour dessiner la carte d'un moment : qui était où, ton trajet, qui meurt, la structure en jeu.
+    autour : les deux premiers du combat ; ceux à moins de PRES sont ceux que cote() a comptés."""
+    g, moi = m["genre"], f.moi
+    t = max(m["t"] + min(5, m["secondes"] - 1), m["t"] + m["secondes"] - AVANT) if g == "retour_trop_vite" else m["t"]
+    ta_mort = next((x for x, k, *_ in f.chutes if k == moi and x >= t), math.inf)
+    fin = min(f.duree, ta_mort, t + (AVANT + 10 if "cote" in m else 25 if g == "seul_a_moins" else APRES))
+    compte = [bool(autour) and f.vivant(k, t) and min(distance(f.lieux[k][t], a) for a in autour) < PRES for k in range(len(f.joueurs))]
+    morts = {k for _, k, *_ in chutes} | ({moi} if g in ("retour_trop_vite", "seul_a_moins") else set())
+    pions = [[j.get("heros"), "toi" if k == moi else "allie" if k in f.nous else "ennemi", *analyse.sur_carte(*f.lieux[k][t]), f.vies[k][t], compte[k], k in morts]
+             for k, j in enumerate(f.joueurs) if f.vivant(k, t)]
+    p = {"t": t, "pions": pions, "chemin": [analyse.sur_carte(*x) for x in chemin(f, m["t"] if g == "retour_trop_vite" else t, int(fin))],
+         "prises": [[LANE_DE.get(i), n, e == f.camp] for s, e, n, i in f.prises if s <= t]}
+    if f.vivant(moi, t):
+        ici = f.lieux[moi][t]
+        allies = [(distance(f.lieux[k][t], ici), k) for k in f.nous if k != moi and f.vivant(k, t) and not compte[k]]
+        if allies:  # l'allié le plus proche qui n'est pas déjà du combat
+            d, k = min(allies)
+            p["allie"] = [f.joueurs[k].get("heros"), round(d)]
+        if g in ("avance_perdue", "carte_ouverte"):  # la plus proche encore debout ; le Walker ne se prend qu'après le Guardian de sa lane
+            debout = [(distance(s, ici), s, nom) for s, chute, nom, lane in f.debout if t < chute and nom != "patron"
+                      and not (nom == "walker" and any(n == "guardian" and l == lane and t < c for _, c, n, l in f.debout))]
+            p["cibles"] = [[*analyse.sur_carte(*s), nom, round(d)] for d, s, nom in sorted(debout)[:1]]
+    if g == "avance_prise":
+        p["cibles"] = [[*analyse.sur_carte(*s), nom, None] for s, chute, nom, _ in f.debout if t - 5 <= chute <= t + 90]
+        if "Mid Boss" in m["prises"]:
+            p["cibles"].append([.5, .5, "Mid Boss", None])
+    return p
+
+
 # ---------------------------------------------------------------- les moments
 
 def moments(f, combien=5):
@@ -209,12 +259,12 @@ def moments(f, combien=5):
     def v(t):
         t = max(0, min(f.duree, t))
         return memo.setdefault(t, chance(f, t))
-    def garder(genre, bien, t, poids, **faits):
+    def garder(genre, bien, t, poids, autour=(), chutes=(), **faits):
         apres = v(min(t + SUITE, f.duree))
         ouverte = 4 * v(t) * (1 - v(t))  # une partie déjà jouée n'apprend rien
         bouge = (apres - v(t)) * (1 if bien else -1)
         trouves.append({"genre": genre, "bien": bien, "t": t, "avant": round(100 * v(t)), "apres": round(100 * apres),
-                        "note": round(poids * ouverte * (1 + 4 * max(0, bouge)), 2), **faits})
+                        "note": round(poids * ouverte * (1 + 4 * max(0, bouge)), 2), "vu": (autour, chutes), **faits})
 
     miennes = [(t, t + d) for t, d, *_ in f.joueurs[moi]["morts"]]
     mort_vers = lambda a, b: next((t for t, _ in miennes if a <= t <= b), None)
@@ -227,7 +277,7 @@ def moments(f, combien=5):
         perdus, tues = sum(q[1] in f.nous for q in g), sum(q[1] in f.eux for q in g)
         autour = (f.lieux[k0][t], f.lieux[tueur][t])
         c = cote(f, t, autour, ici)
-        faits = {"cote": round(100 * c["p"]), "nous": c["nous"], "eux": c["eux"], "vies": c["vies"], "tues": tues, "perdus": perdus,
+        faits = {"autour": autour, "chutes": g, "cote": round(100 * c["p"]), "nous": c["nous"], "eux": c["eux"], "vies": c["vies"], "tues": tues, "perdus": perdus,
                  "raisons": [k for k, x in sorted(c["raisons"].items(), key=lambda r: r[1]) if x < -.25][:2]}
         a = min(distance(f.lieux[moi][t], i) for i in autour) if f.vivant(moi, t) else None
         dedans = a is not None and a < PRES
@@ -271,7 +321,7 @@ def moments(f, combien=5):
     # ils sont deux de moins et rien ne se passe autour de toi : le moment de prendre quelque chose
     libre = None
     for t in range(DEBUT, f.duree - 60, 5):
-        ouvert = f.vivant(moi, t) and f.vivants(f.nous, t) - f.vivants(f.eux, t) >= 2 and not any(f.pres(k, f.lieux[moi][t], t, 80) for k in f.eux)
+        ouvert = f.vivant(moi, t) and distance(f.lieux[moi][t], f.bases[True]) > BASE and f.vivants(f.nous, t) - f.vivants(f.eux, t) >= 2 and not any(f.pres(k, f.lieux[moi][t], t, 80) for k in f.eux)
         if ouvert and libre is None:
             suite, prises = ensuite(f, t), [p for p in f.prises if t <= p[0] <= t + 90 and p[1] == f.camp]
             if suite in ("base", "trajet") and not prises and not any(m["genre"] == "avance_perdue" and abs(m["t"] - t) < 60 for m in trouves):
@@ -287,6 +337,8 @@ def moments(f, combien=5):
     trouves = sorted((m for m in trouves if m["note"] >= NET), key=lambda m: -m["note"])
     prendre([m for m in trouves if not m["bien"]], combien - 1)
     prendre([m for m in trouves if m["bien"]], combien)
+    for m in choisis:
+        m["plan"] = dessiner(f, m, *m.pop("vu"))
     return sorted(choisis, key=lambda m: m["t"])
 
 

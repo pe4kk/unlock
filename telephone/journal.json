@@ -10,8 +10,10 @@
   "jours": [
     {
       "jour": "2026-12-28",
-      "resume": "Pourquoi certains gagnent plus que les autres, mesuré sur plus de 800 joueurs.",
+      "resume": "Tes choix sur la mini-map, et pourquoi certains gagnent plus que les autres, mesuré sur plus de 800 joueurs.",
       "points": [
+        ["Une mini-map pour chaque choix", "sous « Tes choix » : qui était où, combien contre combien, ton trajet ensuite et qui meurt"],
+        ["Un jugement plus juste", "« Carte ouverte, rien de pris » se compte quand tu sors de ta base, plus à la seconde où tu reviens en jeu"],
         ["Ce qui sépare les gros gagnants des autres", "dans le carnet : le combat d'abord, surtout à un contre un, puis la jungle. À rang moyen, le mouvement et le placement changent peu"],
         ["70 % de victoires, un chiffre trompeur", "479 joueurs à 70 % ou plus en novembre sont tombés à 56 % en décembre : bonne série, et adversaires plus forts"]
       ]

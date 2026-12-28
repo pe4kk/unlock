@@ -5,7 +5,7 @@ import statistics
 
 from communs import Erreur, horodatage
 
-VERSION = 11              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 16              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -311,10 +311,14 @@ def raconter_faits(info, moi, trajets, noms):
     return c
 
 
-def juger_les_choix(info, moi, trajets, lieux):
+def juger_les_choix(info, moi, trajets, lieux, noms):
     import decisions  # même raison
     fil = decisions.depuis(info, moi, trajets, lieux)
-    return {"moments": decisions.moments(fil), "farm": decisions.farmer(fil)}
+    moments = decisions.moments(fil)
+    for m in moments:
+        for p in (*m["plan"]["pions"], *filter(None, [m["plan"].get("allie")])):
+            p[0] = noms.get(p[0], "?")
+    return {"moments": moments, "farm": decisions.farmer(fil)}
 
 
 def analyser(partie, compte, noms):
@@ -366,7 +370,7 @@ def analyser(partie, compte, noms):
         "deplacements": deplacements(moi, trajets, duree),
         "chronique": raconter_faits(info, moi, trajets, noms),
         "degats_subis": degats_subis(info, moi["player_slot"], noms),
-        "mesures": mesures, **juger_les_choix(info, moi, trajets, lieux),
+        "mesures": mesures, **juger_les_choix(info, moi, trajets, lieux, noms),
         "morts": [{**m, "temps": horodatage(m["seconde"]),
                    "autour": [[noms.get(h, "?"), *reste] for h, *reste in m["autour"]],
                    "tueur": noms.get(m["tueur"], "?") if m["tueur"] is not None else "sbires ou structure"}

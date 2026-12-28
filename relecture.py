@@ -32,11 +32,13 @@ def expliquer(faits, carte, sud, regles, deja, terrain):
             "tot": faits.get("seconde", 0) < analyse.FIN_DE_LANE}
 
 
-def raconter_les_choix(moments):
+def raconter_les_choix(moments, sud=None, terrain=None):
     """Ce que font les meilleurs n'est dit qu'une fois par genre : répété à chaque ligne, on ne le lit plus."""
     choix, dits = [], set()
     for m in moments:
-        c = m | recit.raconter_choix(m)
+        c = {k: v for k, v in m.items() if k != "plan"} | recit.raconter_choix(m)
+        if m.get("plan"):
+            c["carte"] = recit.carte_du_choix(m, sud, terrain)
         if m["genre"] in dits:
             c["conseil"] = c["conseil"].split(" Les meilleurs, dans ce cas")[0]
         dits.add(m["genre"])
@@ -58,7 +60,7 @@ def relire(bilan, regles, images, direct_vu=()):
         classes = images.get("classes", {})
         subis = {**subis, "sources": [[h, *classes.get(n, [None, None]), d] for h, n, d in subis["sources"]]}
     return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "farm")}, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
-            "recit": recit.raconter(bilan, images.get("terrain")), "choix": raconter_les_choix(bilan.get("moments") or []), "farm_lu": recit.raconter_farm(bilan)}
+            "recit": recit.raconter(bilan, images.get("terrain")), "choix": raconter_les_choix(bilan.get("moments") or [], bilan.get("sud"), images.get("terrain")), "farm_lu": recit.raconter_farm(bilan)}
 
 
 def resumer(bilan, suivis, derniere=None):

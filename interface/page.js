@@ -371,12 +371,34 @@ function bilan(p) {
     ...[["Kills, morts, assists", p.kda.join(" / ")], ["Durée", p.duree],
       ...["structures", "degats"].filter(k => p.mesures[k]).map(k => [MESURES[k], nombre(p.mesures[k][0]), `coéquipiers : ${nombre(p.mesures[k][1])}`])].map(([n, v, ref]) => el("span", "", el("b", "", v), el("small", "", n), ref ? el("small", "", ref) : null)));
 }
+// La mini-map d'un choix : qui était où, ton trajet, qui meurt. Préparée par recit.carte_du_choix.
+function carteDuChoix(p, c) {
+  const k = c.carte, g = c.genre, pions = k.pions.map(([h, qui, x, y, vie, mort, grand]) => [qui, x, y, h, grand ? .85 : .55, vie, mort]).sort((a, b) => (a[0] === "toi") - (b[0] === "toi"));
+  // Le nom d'un cercle va dessous ou dessus : là où il gêne le moins.
+  const bas = camp(p) ? -1 : 1, gens = [...pions.map(q => q.slice(1, 3)), ...k.chemin.flatMap((x, i, l) => i % 2 ? [] : [[x, l[i + 1]]])];
+  const textes = k.zones.map(([, x, y, r, nom]) => {
+    const places = [bas * (r + .045 * k.vue[2]), -bas * (r + .02 * k.vue[2])].map(d => [x, y + d]).filter(([, b]) => Math.abs(b - k.vue[1]) < .47 * k.vue[2]);
+    const libre = ([a, b]) => Math.min(...gens.map(([u, v]) => Math.hypot((u - a) / 2, v - b)));
+    return [...places.sort((a, b) => libre(b) - libre(a))[0] ?? [x, y], nom];
+  });
+  // Plus de 100 m en trois secondes : une téléportation ou un départ de la base, en pointillé.
+  const fleches = [], points = k.chemin.flatMap((x, i, l) => i % 2 ? [] : [[x, l[i + 1]]]);
+  for (let i = 1; i < points.length; i++) {
+    const [a, b] = [points[i - 1], points[i]], genre = Math.hypot(a[0] - b[0], a[1] - b[1]) > .18 ? "tir toi" : "toi";
+    if (genre === "toi" && fleches.at(-1)?.[0] === "toi") fleches.at(-1).push(...b); else fleches.push([genre, ...a, ...b]);
+  }
+  const saut = fleches.some(f => f[0] !== "toi");
+  const s = scene({vue: k.vue, hauteur: 360, pions, zones: k.zones.map(z => z.slice(0, 4)), textes, fleches, legende: `La mini-map à ${k.temps}. ${k.legende}`,
+    tombees: k.tombees.map(([lane, genre, nous]) => structure(lane, genre, nous ? 1 - camp(p) : camp(p))).filter(Boolean)}, {...contexte(p.heros), equipe: camp(p)});
+  const cles = [["toi", "toi"], ["allie", "alliés"], ["ennemi", "ennemis"], fleches.length && ["trajet", g === "retour_trop_vite" ? "ton trajet" : "ton trajet ensuite"], saut && ["saut", "téléportation"], pions.some(q => q[6]) && ["croix", c.nous === undefined ? "tu meurs" : "meurt dans ce combat"], pions.some(q => q[5] != null) && ["vie", "vie"]].filter(Boolean);
+  return el("figure", "carte", s, el("figcaption", "", el("span", "", el("b", "", `${k.temps}${k.lieu ? `, tu es ${k.lieu}` : ""}. `), k.legende), el("span", "cles", ...cles.map(([cle, mot]) => el("span", "", el("i", cle), mot)))));
+}
 // Tes choix, jugés dix secondes avant ce qui s'est passé (decisions.py).
 function choix(p) {
   if (!p.choix?.length || !p.comptee) return null;
-  return el("section", "tuile large choix-de-partie", el("h3", "", "Tes choix"), el("p", "note", "Jugés sur ce qui était visible juste avant, pas sur le résultat. Les chances viennent de milliers de parties : elles indiquent, elles ne prouvent pas."),
+  return el("section", "tuile large choix-de-partie", el("h3", "", "Tes choix"), el("p", "note", "Jugés sur la situation juste avant, pas sur le résultat. Les chances viennent de milliers de parties : elles indiquent, elles ne prouvent pas. Les cartes montrent tous les joueurs, même ceux que tu ne pouvais pas voir."),
     el("ol", "", ...p.choix.map(c => el("li", c.bien ? "bien" : "mal", el("span", "heure", horloge(c.t)), el("div", "", el("b", "", c.titre), el("p", "", ...riche(c.texte)), c.conseil ? el("p", "faire", ...riche(c.conseil)) : null,
-      Math.abs(c.apres - c.avant) >= 5 ? el("small", "", `Chances de gagner la partie : ${c.avant} %, puis ${c.apres} % trois minutes après.`) : null)))));
+      Math.abs(c.apres - c.avant) >= 5 ? el("small", "", `Chances de gagner la partie : ${c.avant} %, puis ${c.apres} % trois minutes après.`) : null), c.carte ? carteDuChoix(p, c) : null))));
 }
 const FARM = [["souls", "Souls par minute", nombre], ["jungle", "dont jungle", nombre], ["caisses", "dont caisses", nombre], ["camps", "Camps par minute", v => v.toLocaleString("fr-FR", {maximumFractionDigits: 2})], ["trou", "Entre deux farms", v => `${Math.round(v)} s`]];
 function farm(p) {

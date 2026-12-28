@@ -64,6 +64,23 @@ class Moments(unittest.TestCase):
         self.assertIn("avance_perdue", genres())
         self.assertIn("avance_prise", genres(prises=[(1050, 0, "Walker", 7)]))
 
+    def test_carte_du_moment(self):
+        """La carte montre exactement ce que dit le texte : 1 contre 4, ta mort, et ton trajet."""
+        m = decisions.moments(fil({0: self.ici, **self.eux}, morts={0: [(1000, 30, self.ici, 6)]}))[0]
+        self.assertNotIn("vu", m)
+        p = m["plan"]
+        self.assertEqual([sum(q[5] and (q[1] == "ennemi") == eux for q in p["pions"]) for eux in (False, True)], [1, 4])
+        self.assertEqual([q[1] for q in p["pions"] if q[6]], ["toi"])
+        c = recit.carte_du_choix(m, True, None)
+        self.assertEqual(c["zones"][0][4], "1 contre 4")
+        self.assertTrue(all(c["vue"][2] / 2 <= v <= 1 - c["vue"][2] / 2 for v in c["vue"][:2]))
+
+    def test_trajet(self):
+        f = fil()
+        f.lieux[0] = [(20 * decisions.METRE * t / 3, 0) for t in range(1501)]
+        self.assertEqual(len(decisions.chemin(f, 100, 109)), 4)
+        self.assertEqual(decisions.chemin(fil(), 100, 109), [])
+
     def test_mort_au_retour(self):
         m = decisions.moments(fil(morts={0: [(1000, 30, A, 6), (1060, 30, A, 6)]}))
         self.assertEqual([x["secondes"] for x in m if x["genre"] == "retour_trop_vite"], [30])

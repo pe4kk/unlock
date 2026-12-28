@@ -329,6 +329,45 @@ def raconter_choix(m):
     raise ValueError(g)
 
 
+def carte_du_choix(m, sud, terrain):
+    """La mini-map d'un moment : cadrée sur ce qui compte, avec sa légende. En grand, les joueurs comptés dans les chances."""
+    p, g = m["plan"], m["genre"]
+    comptes = [q[2:4] for q in p["pions"] if q[5]]
+    moi = next((q for q in p["pions"] if q[1] == "toi"), None)
+    cibles = p.get("cibles") or []
+    if comptes:
+        a, b = max(((a, b) for a in comptes for b in comptes), key=lambda ab: math.dist(*ab))  # les deux plus éloignés
+        centre = [(u + v) / 2 for u, v in zip(a, b)]
+        rayon = max(math.dist(centre, q) for q in comptes) + .02
+    points = [*([[c - rayon for c in centre], [c + rayon for c in centre]] if comptes else []), *p["chemin"], *(c[:2] for c in cibles), *([moi[2:4]] if moi else [])] or [[.5, .5]]
+    proche = p.get("allie") if g in ("mauvais_combat", "combat_gache", "seul_a_moins") else None
+    bornes = [(min(v), max(v)) for v in zip(*points)]
+    large = min(1, max(.32, max(b - a for a, b in bornes) + .1))
+    vue = [round(min(1 - large / 2, max(large / 2, (a + b) / 2)), 4) for a, b in bornes] + [round(large, 4)]
+    legende, zones, vies = [], [], "vies" in (m.get("raisons") or [])
+    if comptes:
+        zones.append(["neutre", *(round(c, 4) for c in centre), round(rayon, 4), f"{m['nous']} contre {m['eux']}"])
+        legende.append("Dix secondes avant la première mort. En petit : à plus de 40 m du combat.")
+    elif g in ("avance_prise", "avance_perdue"):
+        legende.append("Juste après le combat : les morts n'y sont plus.")
+    elif g == "retour_trop_vite":
+        legende.append("Dix secondes avant ta mort." if p["t"] > m["t"] else "Ton retour en jeu.")
+    elif g == "seul_a_moins":
+        legende.append("Dix secondes avant ta mort.")
+    else:
+        legende.append("Le moment où la carte s'ouvre.")
+    if proche:
+        legende.append(f"Ton allié le plus proche{' hors du combat' if comptes else ''}, {proche[0]}, est à {proche[1]} m de toi.")
+    for x, y, nom, metres in cibles:
+        zones.append(["toi", x, y, .04, f"{nom.capitalize()} à {metres} m" if metres is not None else f"{nom if nom == 'Mid Boss' else nom.capitalize()} pris"])
+        if metres is not None:
+            legende.append(f"La structure la plus proche encore debout : un {nom.capitalize()}, à {metres} m.")
+    return {"vue": vue, "zones": zones, "chemin": [v for q in p["chemin"] for v in q], "temps": horodatage(p["t"]), "legende": " ".join(legende),
+            "lieu": moteur.situer(moi[2:4], sud, terrain)[1] if moi and sud is not None else None,
+            "pions": [[h, qui, x, y, vie if vies and compte else None, mort, not comptes or compte or qui == "toi"] for h, qui, x, y, vie, compte, mort in p["pions"]],
+            "tombees": [[("jaune", "bleue", "verte")[l], n, nous] for l, n, nous in p["prises"] if l is not None]}
+
+
 def habitude(ligne):
     """« Les meilleurs, dans ce cas : … » : leurs trois choix les plus fréquents, sur au moins 100 situations."""
     if not ligne or ligne[0] < 100:
