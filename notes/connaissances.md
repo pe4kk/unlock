@@ -153,10 +153,11 @@
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 49,9 % de victoires sur 8 632 parties
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
 
-**Billy est faible dans l'échange à distance en début de lane, mais dangereux de près : il se place là où l'ennemi doit s'approcher, comme sous le pont du mid.**
-- Pourquoi : Le passage étroit amène l'ennemi à sa portée.
-- Quand : Au mid, avec un allié qui tire depuis le pont.
-- Limites : Les deux vidéos ont cinq jours d'écart, sans patch entre elles. « Dangereux de près » est l'avis d'un joueur, pas une phrase des vidéos. Billy a été un peu renforcé le 30/10.
+**Billy est faible en début de lane quand l'ennemi le tient à distance : il peine à venir jusqu'à la wave.**
+- Pourquoi : Il tape de près : tant qu'il n'approche pas, il répond mal.
+- Quand : Contre lui : garde l'espace avec tes tirs ou une grenade. Avec lui : place-toi là où l'ennemi doit s'approcher, comme sous le pont du mid.
+- Limites : Average jouait Rat King avec Drifter, et juge Drifter plus fort que Billy même de près. Que Paradox puisse le tenir de la même façon à la Carbine est déduit. Les vidéos ont cinq jours d'écart, sans patch entre elles ; Billy a été un peu renforcé le 30/10.
+- Preuve du 2026-10-12 : [Average, 24:28](https://youtu.be/gqufCrjMaOY?t=1468), il ne peut pas venir sur la wave, la grenade de Rat King contrôle l'espace
 - Preuve du 2026-10-12 : [Average, 26:29](https://youtu.be/gqufCrjMaOY?t=1589), faible en lane
 - Preuve du 2026-10-07 : [Shotty, 17:46](https://youtu.be/SNmByf4pHHs?t=1066), bon exemple de héros à mettre sous le pont
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé

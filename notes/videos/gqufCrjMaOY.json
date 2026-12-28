@@ -1762,7 +1762,7 @@
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Tu joues Infernus (Drifter) en phase de lane.",
+   "situation": "Tu joues Drifter en phase de lane.",
    "conseil": "Provoque des échanges de tirs fréquents car ta régénération de PV est la plus haute du jeu.",
    "erreur": "Jouer trop défensif et ne pas exploiter cet avantage passif massif.",
    "passage": "Drifter has the highest base regen in the game... 3.5 health regen.",
@@ -1770,7 +1770,7 @@
    "vu": null,
    "theme": "matchup",
    "importance": 3,
-   "details": "Infernus possède 3.5 de Health Regen de base.",
+   "details": "Drifter possède 3,5 de Health Regen de base.",
    "pourquoi": "Même si tu perds l'échange mathématiquement, tu récupéreras tes PV bien plus vite que ton adversaire.",
    "phase": "lane",
    "etat": "peu_importe"
@@ -2010,7 +2010,7 @@
    "vu": null,
    "theme": "positionnement",
    "importance": 2,
-   "details": "Le joueur dash pour sortir de la ligne de mire de Billy et minimiser les dégâts subis pendant sa fuite.",
+   "details": "Après coup, le joueur dit qu'il aurait dû dash vers son allié pour l'aider à sortir et prendre moins de dégâts de Billy, au lieu de recharger pour tirer sur la tour.",
    "pourquoi": "Rester en ligne droite pendant une retraite permet à l'ennemi de placer des headshots faciles.",
    "phase": "toute_la_partie",
    "etat": "derriere"
@@ -2026,7 +2026,7 @@
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Paradox trade avec Billy car elle sait qu'il ne peut pas la tuer instantanément. Cela prépare un avantage de PV pour la suite.",
+   "details": "Average, sur Rat King, échange avec Billy car il sait que Billy ne peut pas le tuer seul. Dès que Paradox, l'alliée de Billy, l'attaque, il recule.",
    "pourquoi": "Créer un différentiel de PV oblige l'adversaire à jouer passivement ou à reset, te laissant le contrôle de la lane.",
    "phase": "lane",
    "etat": "peu_importe"
