@@ -24,6 +24,7 @@ FAITS = {  # tout ce qu'une règle peut demander. Un fait inconnu dans une parti
     "tueur": (TEXTE, "le héros qui t'a tué"),
     "allies": (NOMBRE, "alliés à moins de 35 m, dix secondes avant la mort"),
     "ennemis": (NOMBRE, "ennemis à moins de 35 m"),
+    "raison": (TEXTE, "ce qui rendait le combat mauvais : nombre, renforts, vies, souls ou terrain ; ou retour_trop_vite, seul_a_moins"),
     "verdict": (TEXTE, "evitable, echangee, ensemble ou indecise"),
     "ecart": (NOMBRE, "ennemis de plus que ton groupe, toi compris"),
     "chez_eux": (OUI_NON, "du côté ennemi de la carte"),

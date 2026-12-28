@@ -21,6 +21,7 @@ const {chromium} = require("playwright");
     for (const id of await p.evaluate(() => (etat.toutes ?? []).map(q => q.id))) await p.evaluate(async id => {
       aller(`partie-${id}`);
       for (let k = 0; k < 40 && !document.querySelector("#partie .pas-a-pas"); k++) await new Promise(ok => setTimeout(ok, 25));
+      for (const d of document.querySelectorAll("#partie details")) { d.open = true; d.remplir?.(); }
       for (const i of document.images) i.loading = "eager";
       for (const m of document.querySelectorAll("#partie .ouvre")) { m.click(); for (const i of document.images) i.loading = "eager"; }
       await new Promise(ok => setTimeout(ok, 60));

@@ -1,4 +1,4 @@
-# Bien laner
+# Lane
 
 ## 1. Avant 2 minutes : sbires, orbes et tirs de loin
 
@@ -174,7 +174,7 @@ Vous perdez 100 PV chacun ? C'est celui qui récupère le plus vite qui a gagné
 
 Repère ces héros dès le début. Chacun demande une réponse différente.
 
-**Détails :** Mo & Krill a l'air solide, mais il est faible en early game. Recule aussi quand Rat King pose son ult : environ 400 dégâts. Et Shiv, avec le sien, peut t'enlever la moitié de ta vie. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.
+**Détails :** Mo & Krill a l'air solide, mais il est faible en début de partie. Recule aussi quand Rat King pose son ult : environ 400 dégâts. Et Shiv, avec le sien, peut t'enlever la moitié de ta vie. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.
 
 **Erreur fréquente :** Jouer pareil contre tout le monde.
 
@@ -424,7 +424,7 @@ Si ton héros le vide lentement, laisse l'ennemi s'en approcher et tire-lui dess
 ▶ [The Only Lane Guide (Shotty), 6:10](https://www.youtube.com/watch?v=SNmByf4pHHs&t=370s)  
 ▶ [The Only Lane Guide (Shotty), 6:15](https://www.youtube.com/watch?v=SNmByf4pHHs&t=375s)  
 
-## 29. On te dive sous ton Guardian : monte sur le toit
+## 29. On t'attaque sous ton Guardian : monte sur le toit
 
 *Intermédiaire*
 
@@ -818,7 +818,7 @@ Ils poussent chez toi : celui de vous deux qui nettoie le plus vite garde la wav
 
 Après 3 minutes, videz la wave ensemble. Puis partez chacun d'un côté casser quelques caisses, et revenez pour la wave suivante.
 
-**Détails :** Reste à couvert le reste du temps. Contre de bons joueurs, ne pars pas longtemps : ils divent vite celui qui reste seul.
+**Détails :** Reste à couvert le reste du temps. Contre de bons joueurs, ne pars pas longtemps : ils attaquent vite celui qui reste seul, même sous son Guardian.
 
 **Erreur fréquente :** Chercher un gros combat alors que personne n'a l'avantage, et prendre des dégâts pour rien.
 
@@ -956,13 +956,13 @@ S'il s'en va après chaque wave, pousse la tienne plus vite. Puis tire sur son G
 
 ▶ [How to Win Your Lane (Metro Deadlock), 11:34](https://www.youtube.com/watch?v=cvj2B44dt10&t=694s)  
 
-## 61. Dive sous leur Guardian : seulement si tu peux ressortir
+## 61. Attaquer sous leur Guardian : seulement si tu peux ressortir
 
 *Avancé*
 
 Il est presque mort et ton héros sait fuir ou encaisser ? Vas-y. Sinon, reste derrière et tire sur le Guardian.
 
-**Détails :** Yamato et Apollo savent dive. Un héros lourd ou sans fuite n'y va que si l'ennemi est à un tir de mourir. Le pire est d'hésiter, et de ne faire ni l'un ni l'autre.
+**Détails :** On appelle ça un dive. Yamato et Apollo le font bien. Un héros lourd ou sans fuite n'y va que si l'ennemi est à un tir de mourir. Le pire est d'hésiter, et de ne faire ni l'un ni l'autre.
 
 **Erreur fréquente :** Mourir en le tuant : un partout, et c'est celui qui était en retard qui y gagne.
 
@@ -979,7 +979,7 @@ Il est presque mort et ton héros sait fuir ou encaisser ? Vas-y. Sinon, reste d
 
 Ils laissent mourir les sbires près de chez eux, sans les pousser. Appelle ton allié avant d'aller chercher tes souls.
 
-**Détails :** On appelle ça freeze la wave. Ça arrive surtout quand ton allié est parti aux caisses.
+**Détails :** Leur wave est gardée immobile exprès (« freeze »). Ça arrive surtout quand ton allié est parti aux caisses.
 
 **Erreur fréquente :** T'avancer seul pour quelques sbires : tu es loin de chez toi, et ils sont deux.
 

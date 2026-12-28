@@ -1,7 +1,7 @@
 [
  {
   "titre": "Ne tiens pas une side lane tout seul",
-  "quoi_faire": "En mid game, reste près du centre ou d'un allié. Laisse les side lanes aux héros qui les tiennent bien et demande-le au micro si besoin.",
+  "quoi_faire": "En milieu de partie, reste près du centre ou d'un allié. Laisse les side lanes aux héros qui les tiennent bien et demande-le au micro si besoin.",
   "erreur": "Farmer seul sur un côté : l'équipe adverse vient à plusieurs et tu n'as aucune compétence pour fuir.",
   "pour": ["isolee", "inferiorite"],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1030, "quoi": "les héros faits pour ça"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1110, "quoi": "seul, on te trouve"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 715, "quoi": "demander à un allié"}],
@@ -17,7 +17,7 @@
   "erreur": "Farmer en attendant la bonne occasion. Dans la partie analysée, le joueur a utilisé son Swap 12 fois en 43 minutes : trop peu.",
   "pour": ["participation"],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 780, "quoi": "chercher des kills"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1500, "quoi": "l'utiliser plus souvent"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1355, "quoi": "y aller à deux"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1350, "quoi": "créer l'occasion"}],
-  "details": "Si tu te demandes si tu peux tuer sans l'ult, utilise-le. Avec certains builds, il revient en une dizaine de secondes en late game.",
+  "details": "Si tu te demandes si tu peux tuer sans l'ult, utilise-le. Avec certains builds, il revient en une dizaine de secondes en fin de partie.",
   "groupe": "Placement",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["Paradoxical Swap", "Ton Swap est prêt", "C’est le signal"], ["Dynamo", "Appelle un allié", "Au micro ou au ping"], ["Haze", "Cible isolée", "Jungle ennemie, lane fragile"], ["Paradoxical Swap", "Attire-le vers vous", "Et finissez-le à deux", "4"]]},
@@ -29,22 +29,22 @@
   "erreur": "Repartir farmer après un kill sans toucher à la structure à côté.",
   "pour": ["structures"],
   "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 349, "quoi": "détruire vite"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 381, "quoi": "mourir pour un Shrine"}],
-  "details": "Echo Shard permet de lancer la bombe deux fois. En late game, mourir pour détruire un Shrine est un bon trade, selon Ando.",
+  "details": "Echo Shard permet de lancer la bombe deux fois. En fin de partie, mourir pour détruire un Shrine est un bon trade, selon Ando.",
   "groupe": "Placement",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["walker entier", "Structure mal défendue", "Un Walker ou un Shrine"], ["Pulse Grenade", "Première bombe", "", "1"], ["Echo Shard", "Deuxième bombe", "Echo Shard la recharge", "1"], ["Kinetic Carbine", "Finis de loin", "À la Carbine", "3"]]},
   "quand": [{"structures": [0, 0], "minute": [12, null], "duree": [240, null]}]
  },
  {
-  "titre": "Swappe de loin, vers ton équipe",
+  "titre": "Lance ton Swap de loin, vers ton équipe",
   "quoi_faire": "Utilise le Swap à longue portée, pour sortir un ennemi de sa position sûre et le livrer à tes alliés.",
-  "erreur": "Sauter au visage de l'ennemi pour le swapper à bout portant : tu te retrouves au milieu de son équipe.",
+  "erreur": "Sauter au visage de l'ennemi pour lancer ton Swap à bout portant : tu te retrouves au milieu de son équipe.",
   "pour": ["inferiorite"],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1720, "quoi": "swapper de loin"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1800, "quoi": "de loin, pas au corps"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2255, "quoi": "ne pas sauter dessus"}],
   "details": "Près de la fosse du Mid Boss, reste sur le bord ou à l'extérieur, bien en retrait, pour isoler vraiment ta cible.",
   "groupe": "Combo",
   "niveau": "intermediaire",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu swappes de tout près : tu restes seul au milieu d’eux.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 62, 44], ["ennemi", 52, 38, "Haze"], ["ennemi", 63, 31, "Seven"], ["ennemi", 74, 42, "Bebop"], ["allie", 44, 69, "Dynamo"], ["allie", 55, 73, "Ivy"]]}, {"ton": "bien", "legende": "De loin : vous échangez vos places, il tombe au milieu de ton équipe.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 66], ["allie", 39, 70, "Dynamo"], ["allie", 58, 73, "Ivy"], ["ennemi", 63, 34, "Haze"]], "fleches": [["toi", 54, 61, 67, 52, 67, 40], ["ennemi", 58, 36, 46, 44, 47, 59]], "textes": [[80, 35, "Tu arrives là", "toi"], [33, 55, "Il arrive là", "mal"]]}]},
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu lances ton Swap de tout près : tu restes seul au milieu d’eux.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 62, 44], ["ennemi", 52, 38, "Haze"], ["ennemi", 63, 31, "Seven"], ["ennemi", 74, 42, "Bebop"], ["allie", 44, 69, "Dynamo"], ["allie", 55, 73, "Ivy"]]}, {"ton": "bien", "legende": "De loin : vous échangez vos places, il tombe au milieu de ton équipe.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 66], ["allie", 39, 70, "Dynamo"], ["allie", 58, 73, "Ivy"], ["ennemi", 63, 34, "Haze"]], "fleches": [["toi", 54, 61, 67, 52, 67, 40], ["ennemi", 58, 36, 46, 44, 47, 59]], "textes": [[80, 35, "Tu arrives là", "toi"], [33, 55, "Il arrive là", "mal"]]}]},
   "quand": [{"ennemis": [3, null], "chez_eux": true, "minute": [9, null]}]
  },
  {
@@ -125,14 +125,14 @@
   "quand": [{"ultime": false, "allies": [1, null], "minute": [9, null]}]
  },
  {
-  "titre": "Swappe l'ennemi qui passe un angle",
+  "titre": "Prends au Swap l'ennemi qui passe un angle",
   "quoi_faire": "Lance le Swap juste avant qu'il disparaisse derrière le mur : il est obligé d'aller tout droit, donc facile à toucher.",
   "erreur": "Le lancer quand il peut encore changer de direction.",
   "pour": [],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1730, "quoi": "le bon moment"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1740, "quoi": "il va tout droit"}],
   "groupe": "Combo",
   "niveau": "avance",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu swappes en terrain ouvert : il esquive sur le côté.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 51, 69], ["ennemi", 61, 42, "Haze"]], "fleches": [["tir toi", 53, 62, 59, 48], ["ennemi", 56, 41, 46, 38], ["ennemi", 66, 43, 77, 47]]}, {"ton": "bien", "legende": "Il longe un mur avant de tourner : il ne peut aller que tout droit.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [66, 60], "pions": [["toi", 54, 58], ["ennemi", 78, 59, "Haze"]], "fleches": [["tir toi", 60, 58, 71, 58.5], ["ennemi", 84, 59.5, 89, 61, 89, 72]], "textes": [[74, 74, "Le mur"]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu lances ton Swap en terrain ouvert : il esquive sur le côté.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 51, 69], ["ennemi", 61, 42, "Haze"]], "fleches": [["tir toi", 53, 62, 59, 48], ["ennemi", 56, 41, 46, 38], ["ennemi", 66, 43, 77, 47]]}, {"ton": "bien", "legende": "Il longe un mur avant de tourner : il ne peut aller que tout droit.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [66, 60], "pions": [["toi", 54, 58], ["ennemi", 78, 59, "Haze"]], "fleches": [["tir toi", 60, 58, 71, 58.5], ["ennemi", 84, 59.5, 89, 61, 89, 72]], "textes": [[74, 74, "Le mur"]]}]}
  },
  {
   "titre": "Attends que l'ennemi mobile ait utilisé ses dashs",
@@ -147,7 +147,7 @@
   "quand": [{"tueur": ["Lash"], "minute": [5, null]}]
  },
  {
-  "titre": "Tu hésites à swapper ? Swappe",
+  "titre": "Tu hésites à lancer ton Swap ? Lance-le",
   "quoi_faire": "Une occasion se présente et tu ne sais pas si tu peux le tuer sans ton Swap ? Lance-le.",
   "erreur": "Garder ton Swap pour le moment parfait, qui n'arrive jamais.",
   "details": "Dans la partie commentée, 12 Swaps en 43 minutes : beaucoup trop peu, pour un cooldown d'environ 78 secondes. C'est en essayant que tu apprends quand il marche.",
@@ -155,12 +155,12 @@
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1225, "quoi": "le lancer dans le doute"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1501, "quoi": "12 fois en 43 minutes"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 2090, "quoi": "ne pas avoir peur de rater"}],
   "groupe": "Combo",
   "niveau": "general",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Haze s'enfuit blessée, et ton Swap reste prêt.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 48, 70], ["allie", 40, 76, "Dynamo"], ["ennemi", 62, 42, "Haze", null, 40]], "fleches": [["ennemi", 63.5, 37, 66, 30]]}, {"ton": "bien", "legende": "Tu swappes sans attendre : elle revient près de ton allié.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 48, 70], ["allie", 40, 76, "Dynamo"], ["ennemi", 62, 42, "Haze", null, 40]], "fleches": [["tir toi", 50.5, 64.5, 60, 47.5]]}]},
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Haze s'enfuit blessée, et ton Swap reste prêt.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 48, 70], ["allie", 40, 76, "Dynamo"], ["ennemi", 62, 42, "Haze", null, 40]], "fleches": [["ennemi", 63.5, 37, 66, 30]]}, {"ton": "bien", "legende": "Tu lances ton Swap sans attendre : elle revient près de ton allié.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 48, 70], ["allie", 40, 76, "Dynamo"], ["ennemi", 62, 42, "Haze", null, 40]], "fleches": [["tir toi", 50.5, 64.5, 60, 47.5]]}]},
   "quand": [{"ultime": true, "minute": [9, null]}]
  },
  {
-  "titre": "En défense de base, swappe-le dans ton spawn",
-  "quoi_faire": "Un ennemi entre dans ta base pendant que tes alliés reviennent ? Mets-toi dans ton spawn et swappe-le.",
+  "titre": "En défense de base, ramène-le dans ton spawn",
+  "quoi_faire": "Un ennemi entre dans ta base pendant que tes alliés reviennent ? Mets-toi dans ton spawn et lance ton Swap sur lui.",
   "erreur": "Aller le combattre dehors, seul, avant que ton équipe soit revenue.",
   "details": "Il arrive au milieu de tes alliés, et ta base le blesse aussi.",
   "pour": [],
@@ -172,14 +172,14 @@
  },
  {
   "titre": "Les paliers de ton build",
-  "quoi_faire": "Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en late game.",
-  "erreur": "Rester sur la Carbine en late game : l'ennemi la contre facilement avec Spellbreaker.",
+  "quoi_faire": "Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en fin de partie.",
+  "erreur": "Rester sur la Carbine en fin de partie : l'ennemi la contre facilement avec Spellbreaker.",
   "pour": [],
   "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 18, "quoi": "le début"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 43, "quoi": "le mid game"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 57, "quoi": "la fin"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 200, "quoi": "passer aux bombes"}],
   "details": "Conseil de décembre 2026 : un build peut changer au prochain patch.",
   "groupe": "Objets",
   "niveau": "general",
-  "schema": {"type": "paliers", "colonnes": [["Early game", ["Long Range", "Sharpshooter"], "Puis commence à bouger"], ["Mid game", ["Express Shot", "Tankbuster"], "Pour la Carbine"], ["Late game", ["Escalating Exposure", "Echo Shard"], "Pour les bombes"]]}
+  "schema": {"type": "paliers", "colonnes": [["Début de partie", ["Long Range", "Sharpshooter"], "Puis commence à bouger"], ["Milieu de partie", ["Express Shot", "Tankbuster"], "Pour la Carbine"], ["Fin de partie", ["Escalating Exposure", "Echo Shard"], "Pour les bombes"]]}
  },
  {
   "titre": "Prends de quoi te déplacer et survivre",

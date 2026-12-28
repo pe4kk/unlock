@@ -7,24 +7,20 @@
 .aller b{display:block;font:600 calc(21px*var(--e))/1.18 var(--titre);text-wrap:balance}.aller small{display:block;color:var(--doux);font-size:15px;line-height:1.35;margin-top:4px}
 .popup{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center}.popup img{max-width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px #0009}.popup p{flex:1 1 260px;margin:0}
 .journee{margin-bottom:12px}.journee ul,.tuile>ul,.retour-pc{margin:10px 0 0;padding-left:20px}.journee li,.tuile>ul li,.retour-pc li{margin:7px 0}
-.notes small{display:block;color:var(--doux);font-size:15px}
 .vers-carnet>svg{width:64px;height:64px;justify-self:center;fill:none;stroke:var(--or);stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round}
-.notes>div{margin-bottom:16px}.notes>div>div{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.notes .piste{position:relative}.notes .piste em{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--texte)}
 .demo{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;background:var(--survol);border-radius:12px;padding:14px 18px;margin-bottom:18px}.demo p{margin:0;flex:1 1 260px}.demo div{display:flex;gap:10px}
-.exemple #accueil,.sans-partie .bienvenue{display:none}#compte{margin-bottom:20px}
+.exemple #accueil,.sans-partie .bienvenue{display:none}.exemple-complet{margin-top:22px;padding-top:18px;border-top:1px solid var(--trait)}#compte{margin-bottom:20px}
 .projet{background:var(--carte);border-radius:12px;padding:0 18px;margin-top:10px}.projet>summary{padding:15px 0;font-weight:600}.projet[open]{padding-bottom:16px}.projet ul,.retour-pc{padding-left:20px;margin:6px 0}.projet li{margin:7px 0}.projet .journee+.journee{margin-top:20px}
-#bas,#loupe,.bascule{display:none}
+#bas{display:none}
 @media(max-width:900px){
   .telephone #onglets{display:none}.telephone #barre>div{flex-wrap:nowrap;height:54px;padding:0 6px 0 14px}html:has(.telephone){scroll-padding-top:66px}
   .telephone main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
-  #loupe{display:grid;place-items:center;width:46px;height:46px;flex:none;border-radius:10px;color:var(--texte)}.telephone #message:empty{display:block}
-  #bas svg,#loupe svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
-  #loupe[aria-current]{color:var(--or)}
+  .telephone #message:empty{display:block}
+  #bas svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
   #bas{position:fixed;left:0;right:0;bottom:0;z-index:7;display:flex;background:var(--creux);border-top:1px solid var(--trait);padding:0 4px env(safe-area-inset-bottom)}
   #bas button{flex:1 1 0;min-width:0;height:60px;display:grid;justify-items:center;align-content:center;gap:3px;font-size:14px;font-weight:600;line-height:1.1;color:var(--doux);text-align:center;box-shadow:inset 0 3px transparent}
   #bas [aria-current]{color:var(--or);box-shadow:inset 0 3px var(--or)}#bas :focus-visible{outline-offset:-4px}
   .telephone #retour{bottom:calc(60px + env(safe-area-inset-bottom))}
-  .bascule{display:flex;gap:8px;margin-bottom:12px}.bascule button{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:10px;background:var(--carte);color:var(--doux);font-weight:600}.bascule [aria-current]{color:var(--texte);box-shadow:inset 0 0 0 2px var(--or)}
   .choix button{flex:1 1 auto;text-align:center}
 }
 
@@ -32,3 +28,4 @@
 .compte{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;margin-bottom:16px}.compte p{margin:0}.compte small{display:block;color:var(--doux);font-size:15px}.compte>div{display:flex;gap:8px}.compte button:disabled{opacity:.5}
 .pseudo{display:flex;gap:10px;margin-top:18px;max-width:560px}.pseudo input{flex:1;min-width:0}.joueurs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px;margin-top:12px}.joueur{display:flex;gap:12px;align-items:center;min-height:64px;padding:8px;text-align:left;background:var(--creux);font-weight:600}.joueur img{border-radius:4px}.joueur span{overflow-wrap:anywhere}
 .pseudo input{font:19px var(--corps);color:var(--texte);background:var(--creux);border:1px solid var(--bord);border-radius:10px;padding:13px 16px}.pseudo input::placeholder{color:var(--doux)}
+@media(max-width:900px){.telephone .sommaire{top:54px}html:has(.telephone #parties.seule:not([hidden])){scroll-padding-top:112px}}

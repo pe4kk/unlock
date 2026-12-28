@@ -270,7 +270,7 @@ class Recit(unittest.TestCase):
         self.assertIn("aucune mort", self.lignes(r, "Bien joué")[0])
         travail = self.lignes(r, "À travailler")
         self.assertEqual(len(travail), 2)
-        self.assertTrue(all("Les meilleurs Paradox" in t for t in travail), travail)
+        self.assertTrue(all("Les meilleurs avec Paradox" in t for t in travail), travail)
 
     def test_partie_finie_trop_tard(self):
         r = self.raconter([joueur(1, 0, 300), joueur(7, 1, 310)], [(600, 15000), (1200, -4000)], winning_team=1,

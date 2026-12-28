@@ -2,13 +2,25 @@
  {
   "titre": "Ne cherche jamais un combat équitable",
   "quoi_faire": "Engage quand vous êtes plus nombreux, ou par surprise.",
-  "erreur": "Accepter un duel parce que tu penses pouvoir le gagner.",
+  "erreur": "Te battre à égalité ou à moins nombreux parce que tu penses pouvoir gagner.",
   "pour": ["inferiorite", "isolee", "enchainee"],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2210, "quoi": "pas de combat équitable"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 670, "quoi": "jouer avec les autres"}],
   "groupe": "Avant de te battre",
   "niveau": "general",
   "schema": {"type": "duel", "scenes": [{"ton": "mal", "nous": [["toi", 100]], "eux": [["Haze", 100]], "legende": "Tu prends un duel à égalité : tu peux le perdre."}, {"ton": "bien", "nous": [["toi", 100], ["Dynamo", 100], ["Abrams", 100]], "eux": [["Haze", 100]], "legende": "Trois contre un : engage."}]},
-  "quand": [{"allies": [0, 0], "ennemis": [2, null], "minute": [9, null]}, {"ecart": [2, null], "minute": [9, null]}, {"revenu": true, "allies": [0, 1], "ennemis": [2, null], "minute": [9, null], "duree": [0, 90]}]
+  "quand": [{"allies": [1, null], "ecart": [2, null], "minute": [9, null]}, {"raison": ["nombre"], "allies": [1, null]}],
+  "details": "Un duel seul contre seul est à part : regarde « Quand accepter un duel »."
+ },
+ {
+  "titre": "Quand accepter un duel",
+  "quoi_faire": "Seul contre seul, vas-y si tes compétences sont prêtes, s'il a déjà utilisé ses dashs, et si personne d'autre n'est proche. S'il manque un de ces trois points, attends.",
+  "erreur": "Continuer le duel quand toutes tes compétences sont en cooldown : recule tout de suite.",
+  "details": "Après 9 min, les joueurs qui vont grimper gagnent 68 % de ces duels, les autres 55 % : c'est le plus gros écart mesuré dans les parties. Ne le prends pas contre un héros qui peut te tuer d'un coup, comme Vindicta avec son ult prêt. Violet : ta recharge vient des tirs qui touchent, donc garde-le en vue. Paradox : plus fort avec un allié, sers-toi du Swap pour le ramener vers lui.",
+  "pour": ["degats", "participation"],
+  "groupe": "Avant de te battre",
+  "niveau": "intermediaire",
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 560, "quoi": "tout est en cooldown, il fallait partir"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1141, "quoi": "attendre que Lash ait utilisé ses dashs"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1955, "quoi": "il ne peut pas te tuer d'un coup : accepte"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 495, "quoi": "Vindicta avec son ult prêt : refuse"}],
+  "schema": {"type": "duel", "scenes": [{"ton": "mal", "nous": [["toi", 100]], "eux": [["Haze", 70], ["Drifter", 100]], "legende": "Un deuxième ennemi est proche : refuse, même s'il est blessé."}, {"ton": "bien", "nous": [["toi", 100]], "eux": [["Haze", 80]], "legende": "Il est seul, sans dash, et tes compétences sont prêtes : attaque."}]}
  },
  {
   "titre": "Bats-toi depuis les hauteurs",
@@ -129,7 +141,7 @@
   "groupe": "Pendant le combat",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Seul contre deux, tu restes et tu tires.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 52, 62, null, null, 60], ["ennemi", 60, 42, "Haze"], ["ennemi", 70, 52, "Seven"]], "fleches": [["tir toi", 54, 57, 58.5, 47.5], ["tir ennemi", 66, 53.5, 56, 60.5]]}, {"ton": "bien", "legende": "Tu pars dès que tu les vois, vers ton allié.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 47, 68, null, null, 90], ["allie", 36, 76, "Dynamo"], ["ennemi", 60, 42, "Haze"], ["ennemi", 70, 52, "Seven"]], "fleches": [["toi", 44, 70, 39.5, 73.5]]}]},
-  "quand": [{"allies": [0, 0], "ennemis": [2, null]}]
+  "quand": [{"allies": [0, 0], "ennemis": [2, null], "minute": [0, null]}, {"raison": ["nombre"], "allies": [0, 0]}]
  },
  {
   "titre": "Vise les fragiles, pas celui qui encaisse",

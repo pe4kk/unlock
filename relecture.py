@@ -2,6 +2,8 @@
 
 Le même code sert au compagnon sur PC et à la page publique, où il tourne dans le navigateur (telephone/chez-toi.js).
 """
+import collections
+
 import analyse
 import decisions
 import moteur
@@ -20,12 +22,19 @@ def a_analyser(historique):
     return [m["match_id"] for m in sorted(bonnes, key=lambda m: m.get("start_time") or 0)][-HISTORIQUE:]
 
 
-def expliquer(faits, carte, sud, regles, deja, terrain):
-    """Les erreurs d'une mort, l'endroit, et le conseil vidéo qui y répond. deja : conseils déjà donnés."""
+def expliquer(faits, carte, sud, regles, deja, terrain, choix=None):
+    """Les erreurs d'une mort, l'endroit, et le conseil vidéo qui y répond. deja : conseils déjà donnés. choix : la faute qui y mène, qui parle d'abord."""
     genre, lieu = moteur.situer(carte, sud, terrain) if sud is not None else (None, None)
     faits = {**faits, "lieu": genre}
     erreurs = moteur.points(faits)
-    conseil = moteur.choisir(regles, faits, erreurs, deja)
+    if choix:
+        raison = (choix.get("raisons") or [None])[0] if choix["genre"] == "mauvais_combat" else None
+        if "nous" in choix:  # un seul compte par mort : celui du choix
+            faits |= {"allies": choix["nous"] - 1, "ennemis": choix["eux"]}
+        faits["raison"] = raison or choix["genre"]
+        placement = {"isolee", "inferiorite", "enchainee"}  # le choix le dit déjà, avec son propre compte
+        erreurs = [{"titre": choix["titre"], "texte": choix["conseil"], "mesure": recit.SUJET.get(raison or choix["genre"], "inferiorite")}, *(e for e in erreurs if e["mesure"] not in placement)][:moteur.POINTS]
+    conseil = moteur.choisir(regles, faits, erreurs, deja) if not choix or choix["genre"] != "combat_gache" else None
     if conseil:
         deja.append(conseil["titre"])
     return {"lieu": lieu, "points": erreurs, "conseil": conseil,
@@ -33,42 +42,63 @@ def expliquer(faits, carte, sud, regles, deja, terrain):
 
 
 def raconter_les_choix(moments, sud=None, terrain=None):
-    """Ce que font les meilleurs n'est dit qu'une fois par genre : répété à chaque ligne, on ne le lit plus."""
-    choix, dits = [], set()
-    for m in moments:
-        c = {k: v for k, v in m.items() if k != "plan"} | recit.raconter_choix(m)
-        if m.get("plan"):
-            c["carte"] = recit.carte_du_choix(m, sud, terrain)
-        if m["genre"] in dits:
-            c["conseil"] = c["conseil"].split(" Les meilleurs, dans ce cas")[0]
-        dits.add(m["genre"])
-        choix.append(c)
-    return choix
+    return [{k: v for k, v in m.items() if k != "plan"} | recit.raconter_choix(m) | ({"carte": recit.carte_du_choix(m, sud, terrain)} if m.get("plan") else {}) for m in moments]
+
+
+def essentiel(choix, morts, histoire):
+    """Ce qu'il faut voir d'abord : {choix, mort, phrase}. Le choix qui a le plus pesé, la mort la plus utile, et une seule chose à faire la prochaine fois."""
+    rates = [i for i, c in enumerate(choix) if not c["bien"]]
+    rates = [i for i in rates if choix[i].get("genre") != "combat_gache"] or rates  # y aller était bon : à montrer seulement faute de mieux
+    i = max(rates or range(len(choix)), key=lambda i: choix[i].get("note", 0), default=None)
+    evitables = [n for n, m in enumerate(morts) if (m.get("verdict") or {}).get("genre") == "evitable"]
+    n = choix[i].get("mort") if i is not None and not choix[i]["bien"] else None
+    n = n if n is not None else next(iter(evitables), None)
+    if rates and choix[i]["conseil"]:
+        return {"choix": i, "mort": n, "phrase": choix[i]["conseil"].removeprefix("Le choix d'y aller était bon. "), "de": "choix"}
+    if n is not None and morts[n]["points"]:
+        return {"choix": i, "mort": n, "phrase": morts[n]["points"][0]["texte"], "de": "mort"}
+    piste = next((l for l in (histoire or {}).get("lignes", ()) if l["nom"] == "À travailler"), None)
+    return {"choix": i, "mort": n, "phrase": None, "de": "mesure", "mesure": piste.get("mesure")} if piste else {"choix": i, "mort": n, "phrase": None, "de": None}
+
+
+def sans_double(histoire, choix):
+    """Le tournant et un choix montrent souvent la même scène : une seule carte, et un renvoi vers le choix."""
+    for l in (histoire or {}).get("lignes", ()):
+        t = (l.get("carte") or {}).get("t")
+        i = next((i for i, c in enumerate(choix) if t is not None and c.get("carte") and abs(c["heure"] - t) <= 45), None)
+        if i is not None:
+            del l["carte"]
+            l["choix"] = i
+    return histoire
 
 
 def relire(bilan, regles, images, direct_vu=()):
     """Tout ce que la page montre d'une partie finie. Ce qui a été vu en direct est plus précis : on s'en sert."""
-    deja, morts = [], []
+    deja, morts, choix = [], [], raconter_les_choix(bilan.get("moments") or [], bilan.get("sud"), images.get("terrain"))
     for m in bilan["morts"]:
         vus = next((d for d in direct_vu if abs(d["seconde"] - m["seconde"]) <= 4), {})
         faits = {**m["faits"], **{k: v for k, v in vus.items() if v is not None and not (m["faits"].get("verdict") and k in ("verdict", "allies", "ennemis", "chez_eux"))}, "heros": bilan["heros"],
                  "tueur": m["tueur"]}
         cadre = [*(min(1.02 - .15, max(.15 - .02, v)) for v in m["carte"]), .3] if m["carte"] else None
+        faute = choix[m["choix"]] if m.get("choix") is not None and not choix[m["choix"]]["bien"] else None
         morts.append({k: v for k, v in m.items() if k not in ("faits", "film")} | ({"cadre": cadre, "film": recit.monter(m.get("film"), cadre)} if cadre else {})
-                     | expliquer(faits, m["carte"], bilan.get("sud"), regles, deja, images.get("terrain")))
+                     | expliquer(faits, m["carte"], bilan.get("sud"), regles, deja, images.get("terrain"), faute))
+        if faute:
+            faute["regle"] = morts[-1]["conseil"]  # un seul conseil pour la mort et pour le choix
     subis = bilan.get("degats_subis")
     if subis:
         classes = images.get("classes", {})
         subis = {**subis, "sources": [[h, *classes.get(n, [None, None]), d] for h, n, d in subis["sources"]]}
+    histoire = sans_double(recit.raconter(bilan, images.get("terrain")), choix)
     return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "farm")}, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
-            "recit": recit.raconter(bilan, images.get("terrain")), "choix": raconter_les_choix(bilan.get("moments") or [], bilan.get("sud"), images.get("terrain")), "farm_lu": recit.raconter_farm(bilan)}
+            "recit": histoire, "choix": choix, "essentiel": essentiel(choix, morts, histoire), "farm_lu": recit.raconter_farm(bilan)}
 
 
 def resumer(bilan, suivis, derniere=None):
     """Une ligne de la liste des parties. Le détail se demande partie par partie, à /partie/<numéro>.json."""
     court = (recit.raconter(bilan, None) or {}).get("court", "") if bilan["comptee"] else "Non comptée"
     return {**{k: bilan[k] for k in ("id", "date", "heros", "victoire", "kda", "duree", "comptee")}, "mot": court,
-            "mots_cles": pertinence.mots_cles(bilan), "pertinence": pertinence.noter(bilan, derniere, suivis)}
+            "mots_cles": (mots := pertinence.mots_cles(bilan)), "lecon": pertinence.lecon(mots), "pertinence": pertinence.noter(bilan, derniere, suivis)}
 
 
 def farm(bilans=()):
@@ -80,10 +110,20 @@ def farm(bilans=()):
             "heros": {h: {"nombre": joues.count(h), "farm": recit.farm_moyen([b for b in bilans if b["heros"] == h])} for h in dict.fromkeys(joues) if joues.count(h) >= 3}}}
 
 
+def profils(comptees, suivis):
+    """Le profil au choix : tes héros, tous les héros, ou un seul ; sur toutes les parties, ou sur les 20 dernières."""
+    joues = collections.Counter(b["heros"] for b in comptees)
+    siens, heros = analyse.des_siens(comptees, suivis)
+    groupes = ([[" et ".join(heros), siens]] if len(heros) > 1 else []) + [[h, [b for b in comptees if b["heros"] == h]] for h, n in sorted(joues.items(), key=lambda x: (x[0] not in suivis, -x[1])) if n >= 5] + [["Tous les héros", comptees]]
+    return [{"nom": nom, "periodes": [{"nombre": len(l[-n:]), "profil": analyse.profil(l[-n:])} for n in ((len(l), 20) if len(l) > 20 else (len(l),))]} for nom, l in groupes if l]
+
+
 def parties(bilans, regles, images, suivis, objectif, dernier, vus=None):
     """La part de l'état de la page qui dépend des parties. bilans : du plus ancien au plus récent."""
     comptees = [b for b in bilans if b["comptee"]]
+    siens, heros = analyse.des_siens(comptees, suivis)
     return {"parties": [relire(b, regles, images, (vus or {}).get(b["id"], ())) for b in bilans[::-1][:RECENTES]],
             "toutes": [resumer(b, suivis, bilans[-1]["date"]) for b in bilans[::-1]], "nombre": len(comptees),
-            "farm": farm(comptees), "profil": analyse.profil(comptees), "objectif": objectif, "dernier": dernier,
+            "farm": farm(comptees), "profil": analyse.profil(siens), "profil_de": heros, "profils": profils(comptees, suivis), "objectif": objectif, "dernier": dernier,
+            "progres": analyse.progres(siens, objectif["axe"]) if objectif else [],
             "suivi": analyse.suivre(comptees, objectif) if objectif else None, "pas": analyse.moyennes_des_pas(comptees)}

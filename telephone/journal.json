@@ -1,6 +1,6 @@
 {
   "titre": "Progresse en lane et en macro",
-  "popup": "Elle arrive environ 35 secondes après ta mort : qui t'a tué, l'erreur, et quoi faire. Image de test : elle n'a pas encore tourné sur un vrai Windows.",
+  "popup": "Elle arrive environ 35 secondes après ta mort : qui t'a tué, l'erreur, et quoi faire. Image de test.",
   "a_voir": [
     ["Avant 2 minutes : sbires, orbes et tirs de loin", "Lane, les toutes premières minutes"],
     ["Une structure vaut plus qu'un kill", "Macro, quoi faire après un combat gagné"],
@@ -12,6 +12,12 @@
       "jour": "2026-12-28",
       "resume": "Tes choix sur la mini-map, et pourquoi certains gagnent plus que les autres, mesuré sur plus de 800 joueurs. Et de nouveaux conseils, surtout pour se déplacer et pour Violet.",
       "points": [
+        ["Une seule chose à retenir par partie", "« La prochaine fois », tout en haut. Puis le choix et la mort les plus importants, le reste replié : la page est trois fois plus courte"],
+        ["Un seul verdict par mort", "le même mot dans le résumé, les choix et les morts, avec un seul conseil"],
+        ["Ton profil, sur tes héros", "point faible, objectif et priorités calculés sur les héros que tu joues, avec la courbe de tes progrès"],
+        ["Quand accepter un duel", "une nouvelle fiche dans Combats, avec l'étude des gros gagnants juste à côté"],
+        ["Une recherche qui pardonne", "« ulti », « wlaker » ou « téléporteur » trouvent les bons conseils"],
+        ["Un exemple complet", "la page publique montre une partie inventée en entier, avec ses choix et ses scènes à rejouer"],
         ["Les trois lanes, de nuit", "sous tous les schémas de lane : refaites de nuit comme en jeu, avec leurs rues, leurs toits et leurs lumières"],
         ["Une mini-map pour chaque choix", "sous « Tes choix » : qui était où, combien contre combien, ton trajet ensuite et qui meurt"],
         ["Rejoue la scène", "un curseur sous la mini-map : les joueurs bougent, perdent de la vie et meurent. Aussi pour le tournant de la partie et pour chacune de tes morts"],
@@ -27,7 +33,7 @@
     },
     {
       "jour": "2026-12-27",
-      "resume": "Une nuit de travail avec deux critiques, l'un habitué, l'autre qui découvrait Unlock.",
+      "resume": "Beaucoup de nouveautés d'un coup.",
       "points": [
         ["Tes parties, ici aussi", "sur la page publique, donne ton pseudo Steam une fois dans « Mes parties ». L'analyse se fait dans ton téléphone, avec le même code que sur le PC, et elle y reste"],
         ["Tes choix, jugés", "dans chaque partie, jusqu'à cinq moments : combat mal engagé, combat gagné sans rien prendre, mort juste après ton retour… Unlock regarde ce qui était visible dix secondes avant, et compare avec ce que font les meilleurs dans le même cas"],
@@ -60,8 +66,6 @@
         ["L'appli téléphone revue", "une barre en bas, un accueil centré sur les conseils et une recherche"],
         ["La lane et la macro d'abord", "les vidéos sur les waves, les healing bats et les matchups passent avant celles sur un héros"],
         ["Les healing bats", "quand les prendre, combien elles rendent et où sont les deux plus proches"],
-        ["Un vrai logo", "un œil dont la pupille est une serrure"],
-        ["Son propre dépôt GitHub", "avec une page que tout le monde peut ouvrir"],
         ["Un premier lancement guidé", "le temps restant s'affiche, et la seule chose à régler est expliquée"]
       ]
     },
@@ -75,11 +79,6 @@
       ]
     }
   ],
-  "notes": [
-    ["Le joueur habitué", 5.0, 9.2],
-    ["Celui qui découvre", 7.8, 9.03]
-  ],
-  "reserve": "Ils ont noté la clarté et l'esthétique, pas la justesse des conseils. Unlock a encore changé depuis.",
   "retour": [
     ["Lance « Mettre à jour »", "tout ce que tu vois ici arrive sur ton PC"],
     ["Ajoute -condebug", "dans Steam, propriétés de Deadlock, options de lancement"],
@@ -91,8 +90,7 @@
     ["Des explications en 3D", "les héros dans la vraie lane : hauteur, angles, murs"],
     ["Une fenêtre plus rapide", "dès la mort, si le journal du jeu le permet"],
     ["Une fiche par adversaire", "quoi craindre et quel objet y répond"],
-    ["Un bilan de lane à 9 minutes", "souls, sbires et morts face à tes adversaires directs"],
-    ["Tes progrès", "ton point faible, semaine après semaine"]
+    ["Un bilan de lane à 9 minutes", "souls, sbires et morts face à tes adversaires directs"]
   ],
   "nouveaux": [
     ["La wave d'abord, le combat ensuite", "Quand attaquer le héros d'en face"],

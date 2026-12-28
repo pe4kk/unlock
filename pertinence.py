@@ -25,10 +25,10 @@ def noter(b, derniere=None, suivis=()):
 
     # 1. La partie était-elle encore à prendre ? L'écart compte moins quand tout le monde est riche.
     ouverts = [abs(v) <= max(3000, 6 * t) for t, v in b["avances"]]
-    ajouter(25 * sum(ouverts) / len(ouverts), "partie longtemps serrée" if sum(ouverts) >= .7 * len(ouverts) else None)
+    ajouter(25 * sum(ouverts) / len(ouverts), "La partie est restée longtemps serrée" if sum(ouverts) >= .7 * len(ouverts) else None)
     t, mieux = max(b["avances"], key=lambda q: q[1])
     if not b["victoire"] and mieux >= 6000:
-        ajouter(min(22, 8 + mieux / 1500), f"vous meniez de {recit.rond(mieux)} souls " + (f"à {horodatage(t)}" if t < b["avances"][-1][0] else "à la fin"))
+        ajouter(min(22, 8 + mieux / 1500), f"Vous meniez de {recit.rond(mieux)} souls " + (f"à {horodatage(t)}" if t < b["avances"][-1][0] else "à la fin"))
 
     # 2. As-tu pesé dans le moment décisif ?
     if cle := recit.moment_cle(b):
@@ -38,29 +38,29 @@ def noter(b, derniere=None, suivis=()):
         mortes = [m for m, _ in c["miennes"] if debut <= m <= fin]
         absent = [f for f in dedans if any(p[1] == "toi" and not p[4] and p[5] > recit.LOIN for p in f["places"])]
         if not b["victoire"] and mortes:
-            ajouter(14, f"tu meurs au tournant, à {horodatage(mortes[0])}")
+            ajouter(14, f"Tu meurs au tournant de la partie, à {horodatage(mortes[0])}")
         elif not b["victoire"] and absent:
-            ajouter(12, "tu étais loin du combat décisif")
+            ajouter(12, "Tu étais loin du combat décisif")
 
     # 3. Les erreurs : une qui se répète apprend plus qu'une erreur isolée.
     genres = [(m.get("verdict") or {}).get("genre") for m in b["morts"]]
     if n := genres.count("evitable"):
-        ajouter(min(16, 3 + 4 * n), f"{n} mort{'s' if n > 1 else ''} évitable{'s' if n > 1 else ''}")
+        ajouter(min(16, 3 + 4 * n), f"{n} de tes morts pouvaient s'éviter" if n > 1 else "Une de tes morts pouvait s'éviter")
     vite = sum("enchainee" in m["erreurs"] for m in b["morts"])
     if vite >= 2:
-        ajouter(6, f"{vite} morts à peine revenu")
+        ajouter(6, f"{vite} fois, tu meurs à peine revenu en jeu")
 
     # 4. Tes choix, comparés à ceux des meilleurs (decisions.py) : ceux qui pesaient encore sur la partie.
     rates = [m for m in b.get("moments") or [] if not m["bien"]]
     if rates:
-        ajouter(min(14, 1.5 * sum(min(4, m["note"]) for m in rates)), f"{len(rates)} choix à revoir" if len(rates) >= 3 else None)
+        ajouter(min(14, 1.5 * sum(min(4, m["note"]) for m in rates)), f"{len(rates)} de tes choix sont à revoir" if len(rates) >= 3 else None)
 
     # 5. Ce qui te sert maintenant.
     if b["heros"] in suivis:
-        ajouter(12, "un héros que tu travailles")
+        ajouter(12, f"Tu travailles {b['heros']} en ce moment")
     if derniere:
         jours = (derniere - b["date"]) / 86400
-        ajouter(max(0, 10 - jours), "toute récente" if jours < 2 else None)
+        ajouter(max(0, 10 - jours), "Elle est toute récente" if jours < 2 else None)
     note = round(min(100, sum(n for n, _ in points)))
     raisons = [r for _, r in sorted(points, key=lambda p: -p[0]) if r]
     return {"note": note, "niveau": niveau(note), "mot": NIVEAUX[3 - niveau(note)][1], "raisons": raisons[:3]}
@@ -102,7 +102,7 @@ def mots_cles(b):
         elif len(dedans) >= 4 and gagnes >= .7 * len(dedans):
             mots.append((1.2 * gagnes / len(dedans) + .3, "team fight", BIEN, f"{gagnes} combats gagnés sur {len(dedans)} avec toi"))
         elif len(dedans) >= 4 and gagnes <= .3 * len(dedans):
-            mots.append((1.6 - gagnes / len(dedans), "team fight", MAL, f"{gagnes} combat{'s' if gagnes > 1 else ''} gagné{'s' if gagnes > 1 else ''} sur {len(dedans)} avec toi"))
+            mots.append((1.6 - gagnes / len(dedans), "team fight", MAL, f"{gagnes or 'aucun'} combat{'s' if gagnes > 1 else ''} gagné{'s' if gagnes > 1 else ''} sur {len(dedans)} avec toi"))
 
     genres = [m["genre"] for m in b.get("moments") or []]
     if (n := genres.count("mauvais_combat")) >= 2:
@@ -145,3 +145,11 @@ def mots_cles(b):
         if len(choisis) == 3 and not any(m[2] == ton for m in choisis) and (autre := next((m for m in mots if m[2] == ton), None)):
             choisis[2] = autre
     return [[mot, ton, texte] for _, mot, ton, texte in choisis]
+
+
+def lecon(mots):
+    """La leçon de la partie en une phrase, tirée du reproche le plus net, sinon du premier mot : {mot, ton, texte}."""
+    if not mots:
+        return None
+    mot, ton, texte = next((m for m in mots if m[1] == MAL), mots[0])
+    return {"mot": mot, "ton": ton, "texte": f"{texte[0].upper()}{texte[1:]}."}

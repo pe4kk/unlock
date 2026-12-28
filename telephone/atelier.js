@@ -24,9 +24,9 @@ def publier(bilans, garde):
     BILANS = {b["id"]: b for b in l}
     comptees = [b for b in l if b["comptee"]]
     objectif, dernier = json.loads(garde)
-    if comptees:
-        objectif, dernier = analyse.mettre_a_jour(comptees, objectif, dernier)
     suivis = [h for h, _ in collections.Counter(b["heros"] for b in l[-20:]).most_common(2)]
+    if comptees:
+        objectif, dernier = analyse.mettre_a_jour(comptees, objectif, dernier, suivis)
     return json.dumps([relecture.parties(l, REGLES, IMAGES, suivis, objectif, dernier), [objectif, dernier]])
 def detail(numero):
     b = BILANS.get(numero)

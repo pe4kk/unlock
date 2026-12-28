@@ -290,12 +290,13 @@ function scene(s, ctx) {
 // Une scène rejouée : la carte ne bouge pas, les joueurs s'y déplacent avec le curseur. Le film vient de decisions.filmer : par joueur et
 // par image, cinq signes (x, y, vie en base 36). figee : la scène dessinée, montrée tant qu'on ne touche pas au curseur.
 const IMAGE = 2, SAUT = .18, VITESSE = 2.5;  // secondes entre deux images ; plus loin, c'est une téléportation ; vitesse de lecture
+const deHeros = nom => /^[AEIOUÉ]/.test(nom) ? `d'${nom}` : `de ${nom}`;
 function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
   const joueurs = film.joueurs.map(([nom, qui, s]) => ({nom, qui, images: (s.match(/.{5}/g) ?? []).map(m => m[0] === "-" ? null
     : {x: parseInt(m.slice(0, 2), 36) / 1295, y: parseInt(m.slice(2, 4), 36) / 1295, vie: parseInt(m[4], 36) / 35})}));
   const duree = (Math.max(...joueurs.map(j => j.images.length)) - 1) * IMAGE, sens = ctx.equipe === 1 ? -1 : 1, e = L / vue[2], H = L;
   const X = x => sens * (x - vue[0]) * e + L / 2, Y = y => sens * (y - vue[1]) * e + H / 2, moi = joueurs.find(j => j.qui === "toi");
-  const faits = [...film.morts.map(([t, k, x, y, tueur]) => ({t: t - film.t, k, x, y, camp: joueurs[k].qui, qui: joueurs[k].nom, tueur, mot: `${joueurs[k].qui === "toi" ? "Ta mort" : `Mort de ${joueurs[k].nom}`}${tueur ? `, par ${tueur}` : ""}`})),
+  const faits = [...film.morts.map(([t, k, x, y, tueur]) => ({t: t - film.t, k, x, y, camp: joueurs[k].qui, qui: joueurs[k].nom, tueur, mot: `${joueurs[k].qui === "toi" ? "Ta mort" : `Mort ${deHeros(joueurs[k].nom)}`}${tueur ? `, par ${tueur}` : ""}`})),
     ...film.prises.map(([t, nom, nous]) => ({t: t - film.t, camp: nous ? "ennemi" : "allie", mot: `${nous ? "Vous prenez" : "Ils prennent"} ${/^(Mid|Patron)/.test(nom) ? "le" : "un"} ${nom}`}))].sort((a, b) => a.t - b.t);
   const place = (j, t) => {  // entre deux images, on avance tout droit, sauf téléportation
     const i = Math.min(j.images.length - 1, Math.floor(t / IMAGE)), a = j.images[i], b = j.images[i + 1], k = t / IMAGE - i;
@@ -305,6 +306,14 @@ function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
   const cadre = el("div", "ecran", figee), curseur = el("input", "curseur"), temps = el("output", "", horloge(film.t + t)), jouer = bouton("lire", () => marche ? arreter() : lancer(), "▶");
   Object.assign(curseur, {type: "range", min: 0, max: duree, step: .5, value: t});
   curseur.setAttribute("aria-label", "Avancer ou reculer dans la scène");
+  const enToutes = s => `${Math.floor(s / 60)} min ${String(Math.floor(s % 60)).padStart(2, "0")}`, debut = Math.max(0, (faits.find(f => f.qui)?.t ?? 3) - 3), dit = el("div", "dit");
+  curseur.setAttribute("aria-valuetext", enToutes(film.t + t));
+  const lent = bouton("lent", () => { const l = lent.getAttribute("aria-pressed") !== "true"; lent.setAttribute("aria-pressed", l); }, "Lent"); lent.setAttribute("aria-pressed", "false"); lent.title = "Rejouer à la vitesse du jeu";
+  // Ce qui se passe à cet instant, écrit sur la carte : pas besoin de la quitter des yeux.
+  function raconter() {
+    const passes = faits.filter(f => f.t <= t), f = passes.at(-1), morts = c => passes.filter(q => q.qui && (q.camp === "ennemi") === c).length;
+    dit.textContent = f && t - f.t <= 5 ? `${horloge(film.t + f.t)} : ${f.mot[0].toLowerCase() + f.mot.slice(1)}` : passes.some(q => q.qui) ? `Morts chez vous : ${morts(false)}, chez eux : ${morts(true)}` : "Personne n'est encore mort";
+  }
   const reperes = faits.map(f => { const i = el("i", f.camp); i.style.left = `calc(11px + (100% - 22px) * ${Math.min(1, f.t / duree)})`; return i; });
   const visage = nom => { const i = el("img"); Object.assign(i, {src: ctx.portraits?.[nom] ?? "", alt: nom, width: 26, height: 26}); return i; };
   const lignes = faits.map(f => { const b = bouton(`fait ${f.camp}`, () => { arreter(); aller(Math.max(0, f.t - 1)); }, el("b", "", horloge(film.t + f.t)), ...(f.qui ? [f.tueur ? visage(f.tueur) : null, f.tueur ? "→" : null, visage(f.qui)] : [f.mot]));
@@ -322,7 +331,7 @@ function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
       return {j, g, vie, barre, croix, r};
     });
     calque.append(...pions.filter(p => p.j.qui !== "toi").map(p => p.g), ...pions.filter(p => p.j.qui === "toi").map(p => p.g));
-    cadre.replaceChildren(svg);
+    cadre.replaceChildren(svg, dit);
   }
   function dessiner() {
     const vus = [];
@@ -341,23 +350,25 @@ function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
     const q = moi && place(moi, t); if (q) pas.push(`${X(q.x)},${Y(q.y)}`);
     trace.setAttribute("points", pas.join(" "));
   }
+  const rangee = el("div", "faits", ...lignes);  // une seule rangée : elle suit la scène
   function aller(v) {
     if (!svg) ouvrir();
-    t = Math.min(duree, Math.max(0, v)); curseur.value = t; temps.textContent = horloge(film.t + t); curseur.setAttribute("aria-valuetext", temps.textContent);
+    t = Math.min(duree, Math.max(0, v)); curseur.value = t; temps.textContent = horloge(film.t + t); curseur.setAttribute("aria-valuetext", enToutes(film.t + t)); raconter();
     lignes.forEach((l, i) => l.classList.toggle("passe", faits[i].t <= t));
+    const l = lignes.findLast((_, i) => faits[i].t <= t); rangee.scrollLeft = l ? l.offsetLeft - rangee.offsetLeft - 40 : 0;
     dessiner();
   }
   function arreter() { cancelAnimationFrame(marche); marche = 0; jouer.textContent = "▶"; jouer.setAttribute("aria-label", "Rejouer la scène"); }
   function lancer() {
-    if (!touche || t >= duree) aller(0);
+    if (!touche || t >= duree) aller(debut);
     touche = true; jouer.textContent = "❚❚"; jouer.setAttribute("aria-label", "Mettre en pause");
     let avant = performance.now();
-    const pas = n => { if (!cadre.isConnected) return arreter(); aller(t + (n - avant) / 1000 * VITESSE); avant = n; if (t >= duree) return arreter(); marche = requestAnimationFrame(pas); };
+    const pas = n => { if (!cadre.isConnected) return arreter(); aller(t + (n - avant) / 1000 * (lent.getAttribute("aria-pressed") === "true" ? 1 : VITESSE)); avant = n; if (t >= duree) return arreter(); marche = requestAnimationFrame(pas); };
     marche = requestAnimationFrame(pas);
   }
   curseur.addEventListener("input", () => { arreter(); touche = true; aller(Number(curseur.value)); });
   arreter();
-  return [cadre, el("div", "commandes", jouer, el("span", "glisse", curseur, ...reperes), temps), faits.length ? el("div", "faits", ...lignes) : null].filter(Boolean);
+  return [cadre, el("div", "commandes", jouer, el("span", "glisse", curseur, ...reperes), temps, lent), faits.length ? rangee : null].filter(Boolean);
 }
 
 const TONS = {mal: ["À éviter", "✗"], bien: ["À faire", "✓"]};

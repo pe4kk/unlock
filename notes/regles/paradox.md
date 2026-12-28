@@ -4,7 +4,7 @@
 
 *Général*
 
-En mid game, reste près du centre ou d'un allié. Laisse les side lanes aux héros qui les tiennent bien et demande-le au micro si besoin.
+En milieu de partie, reste près du centre ou d'un allié. Laisse les side lanes aux héros qui les tiennent bien et demande-le au micro si besoin.
 
 **Détails :** Tu peux rôder près d'une lane sans te montrer dessus, prêt à punir l'ennemi qui avance trop.
 
@@ -22,7 +22,7 @@ En mid game, reste près du centre ou d'un allié. Laisse les side lanes aux hé
 
 Dès que Paradoxical Swap est disponible, bouge : jungle ennemie, lane fragile, ennemi isolé. Appelle un allié avec toi.
 
-**Détails :** Si tu te demandes si tu peux tuer sans l'ult, utilise-le. Avec certains builds, il revient en une dizaine de secondes en late game.
+**Détails :** Si tu te demandes si tu peux tuer sans l'ult, utilise-le. Avec certains builds, il revient en une dizaine de secondes en fin de partie.
 
 **Erreur fréquente :** Farmer en attendant la bonne occasion. Dans la partie analysée, le joueur a utilisé son Swap 12 fois en 43 minutes : trop peu.
 
@@ -39,7 +39,7 @@ Dès que Paradoxical Swap est disponible, bouge : jungle ennemie, lane fragile, 
 
 Quand un Walker ou un Shrine est mal défendu, lance deux Pulse Grenades dessus, puis continue de loin avec Kinetic Carbine.
 
-**Détails :** Echo Shard permet de lancer la bombe deux fois. En late game, mourir pour détruire un Shrine est un bon trade, selon Ando.
+**Détails :** Echo Shard permet de lancer la bombe deux fois. En fin de partie, mourir pour détruire un Shrine est un bon trade, selon Ando.
 
 **Erreur fréquente :** Repartir farmer après un kill sans toucher à la structure à côté.
 
@@ -48,7 +48,7 @@ Quand un Walker ou un Shrine est mal défendu, lance deux Pulse Grenades dessus,
 ▶ [10 Tips Paradox (Ando), 5:49](https://www.youtube.com/watch?v=OBudvZQlCpc&t=349s)  
 ▶ [10 Tips Paradox (Ando), 6:21](https://www.youtube.com/watch?v=OBudvZQlCpc&t=381s)  
 
-## 4. Swappe de loin, vers ton équipe
+## 4. Lance ton Swap de loin, vers ton équipe
 
 *Intermédiaire*
 
@@ -56,7 +56,7 @@ Utilise le Swap à longue portée, pour sortir un ennemi de sa position sûre et
 
 **Détails :** Près de la fosse du Mid Boss, reste sur le bord ou à l'extérieur, bien en retrait, pour isoler vraiment ta cible.
 
-**Erreur fréquente :** Sauter au visage de l'ennemi pour le swapper à bout portant : tu te retrouves au milieu de son équipe.
+**Erreur fréquente :** Sauter au visage de l'ennemi pour lancer ton Swap à bout portant : tu te retrouves au milieu de son équipe.
 
 **Corrige :** morts en infériorité
 
@@ -169,7 +169,7 @@ Une fois ton Swap et le reste utilisés, passe derrière ton équipe et tire de 
 ▶ [How to Position (Midknight), 31:25](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1885s)  
 ▶ [How to Position (Midknight), 34:20](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2060s)  
 
-## 12. Swappe l'ennemi qui passe un angle
+## 12. Prends au Swap l'ennemi qui passe un angle
 
 *Avancé*
 
@@ -193,7 +193,7 @@ Contre un héros comme Lash, laisse-le dépenser sa mobilité, puis lance ton co
 ▶ [You Can't Just Farm (Midknight), 19:01](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1141s)  
 ▶ [10 Tips Paradox (Ando), 5:21](https://www.youtube.com/watch?v=OBudvZQlCpc&t=321s)  
 
-## 14. Tu hésites à swapper ? Swappe
+## 14. Tu hésites à lancer ton Swap ? Lance-le
 
 *Général*
 
@@ -209,11 +209,11 @@ Une occasion se présente et tu ne sais pas si tu peux le tuer sans ton Swap ? L
 ▶ [You Can't Just Farm (Midknight), 25:01](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1501s)  
 ▶ [You Can't Just Farm (Midknight), 34:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=2090s)  
 
-## 15. En défense de base, swappe-le dans ton spawn
+## 15. En défense de base, ramène-le dans ton spawn
 
 *Avancé*
 
-Un ennemi entre dans ta base pendant que tes alliés reviennent ? Mets-toi dans ton spawn et swappe-le.
+Un ennemi entre dans ta base pendant que tes alliés reviennent ? Mets-toi dans ton spawn et lance ton Swap sur lui.
 
 **Détails :** Il arrive au milieu de tes alliés, et ta base le blesse aussi.
 
@@ -226,11 +226,11 @@ Un ennemi entre dans ta base pendant que tes alliés reviennent ? Mets-toi dans 
 
 *Général*
 
-Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en late game.
+Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en fin de partie.
 
 **Détails :** Conseil de décembre 2026 : un build peut changer au prochain patch.
 
-**Erreur fréquente :** Rester sur la Carbine en late game : l'ennemi la contre facilement avec Spellbreaker.
+**Erreur fréquente :** Rester sur la Carbine en fin de partie : l'ennemi la contre facilement avec Spellbreaker.
 
 ▶ [10 Tips Paradox (Ando), 0:18](https://www.youtube.com/watch?v=OBudvZQlCpc&t=18s)  
 ▶ [10 Tips Paradox (Ando), 0:43](https://www.youtube.com/watch?v=OBudvZQlCpc&t=43s)  

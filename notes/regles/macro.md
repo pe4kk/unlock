@@ -302,7 +302,7 @@ Il ne revient pas pour sa wave ? Dis-le tout de suite, au micro ou sur la carte.
 
 ▶ [How to Win Your Lane (Metro Deadlock), 12:06](https://www.youtube.com/watch?v=cvj2B44dt10&t=726s)  
 
-## 21. Mid game : qui garde les side lanes ?
+## 21. Milieu de partie : qui garde les side lanes ?
 
 *Intermédiaire*
 
@@ -328,7 +328,7 @@ Regarde où sont tes alliés sur la carte, et cherche les kills de ce côté-là
 
 **Erreur fréquente :** Avancer loin du côté où il n'y a personne pour t'aider.
 
-**Corrige :** morts seul en zone ennemie, morts en infériorité, participation aux kills
+**Corrige :** morts seul en zone ennemie, morts en infériorité, participation aux kills, morts à peine revenu
 
 ▶ [You Can't Just Farm (Midknight), 13:00](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=780s)  
 ▶ [You Can't Just Farm (Midknight), 13:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=785s)  

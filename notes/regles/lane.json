@@ -75,7 +75,8 @@
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1761, "quoi": "les deux causes d'une lane perdue"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1073, "quoi": "bon plan, mauvaise exécution"}],
   "groupe": "Lire ta lane",
   "niveau": "intermediaire",
-  "schema": {"type": "choix", "lignes": [["guardian", "Tu visais le Guardian, il fallait chercher le kill", "mort Haze", "La prochaine fois, vise le kill"], ["signe balle", "Bon plan, mais tirs ratés", "tire sur un sbire", "Entraîne ta visée"], ["signe goutte", "Bon plan, mais parrys ratés", "Rebuttal", "Entraîne ton parry"]]}
+  "schema": {"type": "choix", "lignes": [["guardian", "Tu visais le Guardian, il fallait chercher le kill", "mort Haze", "La prochaine fois, vise le kill"], ["signe balle", "Bon plan, mais tirs ratés", "tire sur un sbire", "Entraîne ta visée"], ["signe goutte", "Bon plan, mais parrys ratés", "Rebuttal", "Entraîne ton parry"]]},
+  "lane": "perdue"
  },
  {
   "titre": "Compte les souls de ton duo, pas les tiennes",
@@ -125,12 +126,12 @@
   "titre": "Qui craindre, qui punir sur ta lane",
   "quoi_faire": "Repère ces héros dès le début. Chacun demande une réponse différente.",
   "erreur": "Jouer pareil contre tout le monde.",
-  "details": "Mo & Krill a l'air solide, mais il est faible en early game. Recule aussi quand Rat King pose son ult : environ 400 dégâts. Et Shiv, avec le sien, peut t'enlever la moitié de ta vie. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.",
+  "details": "Mo & Krill a l'air solide, mais il est faible en début de partie. Recule aussi quand Rat King pose son ult : environ 400 dégâts. Et Shiv, avec le sien, peut t'enlever la moitié de ta vie. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.",
   "pour": [],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 63, "quoi": "Mo & Krill, faible en lane"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 465, "quoi": "un dash contre les rats"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 495, "quoi": "l'ult de Rat King"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 345, "quoi": "Vindicta et son ult"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2235, "quoi": "le combo de Shiv"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 375, "quoi": "le camp d'Abrams ou de Shiv"}],
   "groupe": "Matchups",
   "niveau": "intermediaire",
-  "schema": {"type": "choix", "lignes": [["Mo & Krill", "Mo & Krill, en early game", "signe balle", "Tire-lui dessus de loin"], ["Vindicta", "Vindicta a son ult", "signe sortie", "Garde tes distances"], ["Rat King", "Ses rats te collent", "signe vitesse", "Fais un dash pour t'en défaire"], ["Abrams", "Abrams ou Shiv prend un petit camp", "signe sortie", "Ne va pas le disputer de près"]]},
+  "schema": {"type": "choix", "lignes": [["Mo & Krill", "Mo & Krill, en début de partie", "signe balle", "Tire-lui dessus de loin"], ["Vindicta", "Vindicta a son ult", "signe sortie", "Garde tes distances"], ["Rat King", "Ses rats te collent", "signe vitesse", "Fais un dash pour t'en défaire"], ["Abrams", "Abrams ou Shiv prend un petit camp", "signe sortie", "Ne va pas le disputer de près"]]},
   "quand": [{"tueur": ["Vindicta", "Rat King", "Abrams", "Shiv"], "minute": [0, 12]}]
  },
  {
@@ -251,7 +252,8 @@
   "details": "Cultist Sacrifice aide aussi à rattraper un retard, plus tard dans la partie.",
   "groupe": "Achats",
   "niveau": "intermediaire",
-  "schema": {"type": "choix", "lignes": [["sbire", "Leurs waves arrivent sous ton Guardian", "Monster Rounds", "Monster Rounds, 800 souls"], ["orbe", "Plus tard, pour rattraper le retard", "Cultist Sacrifice", "Cultist Sacrifice"]]}
+  "schema": {"type": "choix", "lignes": [["sbire", "Leurs waves arrivent sous ton Guardian", "Monster Rounds", "Monster Rounds, 800 souls"], ["orbe", "Plus tard, pour rattraper le retard", "Cultist Sacrifice", "Cultist Sacrifice"]]},
+  "lane": "perdue"
  },
  {
   "titre": "Attends ton moment fort",
@@ -274,7 +276,8 @@
   "groupe": "Achats",
   "niveau": "intermediaire",
   "schema": {"type": "choix", "lignes": [["signe coeur", "Tu manques de vie", "Extra Health", "Extra Health"], ["signe goutte", "Tu perds un peu de vie, souvent", "Extra Regen", "Extra Regen"], ["signe croix", "Tu dois te soigner sans rentrer", "Healing Rite", "Healing Rite"]]},
-  "quand": [{"minute": [4, 12], "revenu": true}]
+  "quand": [{"minute": [4, 12], "revenu": true}],
+  "lane": "perdue"
  },
  {
   "titre": "Soigne-toi en cassant des caisses",
@@ -309,7 +312,7 @@
   "quand": [{"minute": [2, 10], "lieu": ["jungle"]}]
  },
  {
-  "titre": "On te dive sous ton Guardian : monte sur le toit",
+  "titre": "On t'attaque sous ton Guardian : monte sur le toit",
   "quoi_faire": "Dès qu'ils montent l'escalier vers toi, grimpe sur le toit d'à côté et tourne autour. S'ils te suivent, le Guardian leur tire dessus.",
   "erreur": "Attendre qu'ils soient sur toi pour chercher une sortie.",
   "details": "Du toit, tu peux aussi tirer sur la wave. Vise d'abord le sbire soigneur. Ce toit existe sur les side lanes, pas au mid.",
@@ -329,7 +332,8 @@
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 900, "quoi": "sauver sa vie"}],
   "groupe": "Défendre ton Guardian",
   "niveau": "general",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes : ils prennent le Guardian et le kill.", "vue": [0.79, 0.64, 0.4], "pions": [["toi", 0.835, 0.615], ["ennemi", 0.87, 0.555, "Haze"], ["ennemi", 0.8, 0.545, "Seven"], ["sbires_e", 0.835, 0.535]]}, {"ton": "bien", "legende": "Tu recules vers ton Walker : ils n’ont que le Guardian.", "vue": [0.79, 0.67, 0.4], "pions": [["toi", 0.8, 0.68], ["ennemi", 0.87, 0.565, "Haze"], ["ennemi", 0.79, 0.565, "Seven"]], "fleches": [["toi", 0.795, 0.705, 0.775, 0.735]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes : ils prennent le Guardian et le kill.", "vue": [0.79, 0.64, 0.4], "pions": [["toi", 0.835, 0.615], ["ennemi", 0.87, 0.555, "Haze"], ["ennemi", 0.8, 0.545, "Seven"], ["sbires_e", 0.835, 0.535]]}, {"ton": "bien", "legende": "Tu recules vers ton Walker : ils n’ont que le Guardian.", "vue": [0.79, 0.67, 0.4], "pions": [["toi", 0.8, 0.68], ["ennemi", 0.87, 0.565, "Haze"], ["ennemi", 0.79, 0.565, "Seven"]], "fleches": [["toi", 0.795, 0.705, 0.775, 0.735]]}]},
+  "lane": "perdue"
  },
  {
   "titre": "À 4:50, nettoie la wave, puis prends le bonus du pont",
@@ -463,7 +467,8 @@
   "groupe": "Attaquer leur Guardian",
   "niveau": "intermediaire",
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2175, "quoi": "les dégâts au Guardian restent"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1875, "quoi": "wave, avance, Guardian"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 460, "quoi": "ne pas partir aux caisses"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2370, "quoi": "ne pas mourir pour le finir"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1681, "quoi": "au mid, vise le Guardian"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1721, "quoi": "mieux que de petits dégâts"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 499, "quoi": "la wave, avancer, tirer"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 524, "quoi": "ne pas le laisser se soigner"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 587, "quoi": "pousser avant de tirer"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1090, "quoi": "un avantage se joue tout de suite"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2230, "quoi": "la pression avant les caisses"}],
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ils sont blessés et tu pars aux caisses : ils se soignent.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [58, 33], "pions": [["toi", 52, 48], ["ennemi", 78, 22, "Haze", 1, 20]], "fleches": [["toi", 45, 47, 36, 45, 29, 43.5]], "calques": ["structures", "caisses"], "textes": [[37, 55, "Les caisses"]]}, {"ton": "bien", "legende": "Ta wave prend ses tirs, tu tires sur le Guardian.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [58, 33], "pions": [["toi", 57, 47], ["sbires", 61, 28], ["ennemi", 80, 20, "Haze", 1, 20]], "fleches": [["tir toi", 61, 41, 66, 17]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ils sont blessés et tu pars aux caisses : ils se soignent.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [58, 33], "pions": [["toi", 52, 48], ["ennemi", 78, 22, "Haze", 1, 20]], "fleches": [["toi", 45, 47, 36, 45, 29, 43.5]], "calques": ["structures", "caisses"], "textes": [[37, 55, "Les caisses"]]}, {"ton": "bien", "legende": "Ta wave prend ses tirs, tu tires sur le Guardian.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [58, 33], "pions": [["toi", 57, 47], ["sbires", 61, 28], ["ennemi", 80, 20, "Haze", 1, 20]], "fleches": [["tir toi", 61, 41, 66, 17]]}]},
+  "lane": "gagnee"
  },
  {
   "titre": "Ta lane est perdue ? Va aider une autre",
@@ -474,7 +479,8 @@
   "groupe": "Défendre ton Guardian",
   "niveau": "intermediaire",
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 480, "quoi": "surnombre ailleurs, souls ici"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 665, "quoi": "partir au lieu d'attendre"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 515, "quoi": "ton allié peut-il tenir ?"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 965, "quoi": "600 souls d'avance"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 545, "quoi": "deux minutes pour décider"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 885, "quoi": "prendre son camp, puis partir"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 909, "quoi": "partir aider le mid"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 938, "quoi": "le Guardian ne tombe pas aussitôt"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 910, "quoi": "une lane impossible à gagner"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 990, "quoi": "retourner la partie ailleurs"}],
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous attendez à deux : ils prennent tout.", "vue": [0.68, 0.53, 0.62], "pions": [["toi", 0.8, 0.61], ["allie", 0.87, 0.62, "Dynamo"], ["ennemi", 0.84, 0.5, "Haze"], ["ennemi", 0.91, 0.49, "Seven"]], "fleches": [["ennemi", 0.838, 0.53, 0.828, 0.555], ["ennemi", 0.9, 0.525, 0.885, 0.56]]}, {"ton": "bien", "legende": "Tu passes au mid : 3 contre 2 là-bas, et ton allié farme seul ici.", "vue": [0.68, 0.53, 0.62], "pions": [["depart", 0.79, 0.6], ["allie", 0.85, 0.63, "Dynamo"], ["ennemi", 0.86, 0.49, "Haze"], ["ennemi", 0.92, 0.5, "Seven"], ["toi", 0.57, 0.55], ["allie", 0.45, 0.55, "Ivy"], ["allie", 0.46, 0.62, "Abrams"], ["ennemi", 0.48, 0.46, "Bebop"], ["ennemi", 0.54, 0.45, "Wraith"]], "fleches": [["toi", 0.755, 0.595, 0.62, 0.56]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous attendez à deux : ils prennent tout.", "vue": [0.68, 0.53, 0.62], "pions": [["toi", 0.8, 0.61], ["allie", 0.87, 0.62, "Dynamo"], ["ennemi", 0.84, 0.5, "Haze"], ["ennemi", 0.91, 0.49, "Seven"]], "fleches": [["ennemi", 0.838, 0.53, 0.828, 0.555], ["ennemi", 0.9, 0.525, 0.885, 0.56]]}, {"ton": "bien", "legende": "Tu passes au mid : 3 contre 2 là-bas, et ton allié farme seul ici.", "vue": [0.68, 0.53, 0.62], "pions": [["depart", 0.79, 0.6], ["allie", 0.85, 0.63, "Dynamo"], ["ennemi", 0.86, 0.49, "Haze"], ["ennemi", 0.92, 0.5, "Seven"], ["toi", 0.57, 0.55], ["allie", 0.45, 0.55, "Ivy"], ["allie", 0.46, 0.62, "Abrams"], ["ennemi", 0.48, 0.46, "Bebop"], ["ennemi", 0.54, 0.45, "Wraith"]], "fleches": [["toi", 0.755, 0.595, 0.62, 0.56]]}]},
+  "lane": "perdue"
  },
  {
   "titre": "Ton ult est prêt, pas le sien ? Attaque",
@@ -563,13 +569,14 @@
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 345, "quoi": "défendre et farmer"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 863, "quoi": "un nettoie, l'autre farme"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 542, "quoi": "les caisses quand tu ne mènes plus"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 465, "quoi": "gêner leurs caisses"}],
   "groupe": "Farmer",
   "niveau": "intermediaire",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous restez à deux sous le Guardian : personne ne farme.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [45, 75], "calques": ["structures", "caisses"], "pions": [["toi", 55, 92], ["allie", 35, 92, "Dynamo"], ["sbires_e", 48, 74], ["ennemi", 53, 62, "Haze"]]}, {"ton": "bien", "legende": "Ton allié garde la wave, tu vides les caisses à côté.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [45, 75], "calques": ["structures", "caisses"], "pions": [["toi", 33, 88], ["allie", 54, 90, "Dynamo"], ["sbires_e", 48, 74], ["ennemi", 53, 62, "Haze"]], "fleches": [["tir allie", 52.6, 84, 50, 79.5], ["toi", 28.5, 86, 22, 82]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous restez à deux sous le Guardian : personne ne farme.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [45, 75], "calques": ["structures", "caisses"], "pions": [["toi", 55, 92], ["allie", 35, 92, "Dynamo"], ["sbires_e", 48, 74], ["ennemi", 53, 62, "Haze"]]}, {"ton": "bien", "legende": "Ton allié garde la wave, tu vides les caisses à côté.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [45, 75], "calques": ["structures", "caisses"], "pions": [["toi", 33, 88], ["allie", 54, 90, "Dynamo"], ["sbires_e", 48, 74], ["ennemi", 53, 62, "Haze"]], "fleches": [["tir allie", 52.6, 84, 50, 79.5], ["toi", 28.5, 86, 22, 82]]}]},
+  "lane": "perdue"
  },
  {
   "titre": "Lane à égalité : chacun son côté pour les caisses",
   "quoi_faire": "Après 3 minutes, videz la wave ensemble. Puis partez chacun d'un côté casser quelques caisses, et revenez pour la wave suivante.",
   "erreur": "Chercher un gros combat alors que personne n'a l'avantage, et prendre des dégâts pour rien.",
-  "details": "Reste à couvert le reste du temps. Contre de bons joueurs, ne pars pas longtemps : ils divent vite celui qui reste seul.",
+  "details": "Reste à couvert le reste du temps. Contre de bons joueurs, ne pars pas longtemps : ils attaquent vite celui qui reste seul, même sous son Guardian.",
   "pour": ["caisses9", "souls9"],
   "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 664, "quoi": "chacun son chemin"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 652, "quoi": "rester simple et prudent"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1340, "quoi": "ne pas partir trop longtemps"}],
   "groupe": "Farmer",
@@ -652,7 +659,8 @@
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 241, "quoi": "attaquer même sans Guardian"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 210, "quoi": "l'écart de souls d'abord"}],
   "groupe": "Défendre ton Guardian",
   "niveau": "intermediaire",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ton Guardian est tombé et tu ne tentes plus rien.", "vue": [0.85, 0.55, 0.32], "tombees": [[0.8274, 0.5923]], "pions": [["toi", 0.81, 0.625], ["ennemi", 0.855, 0.5, "Haze"], ["sbires_e", 0.838, 0.555]]}, {"ton": "bien", "legende": "Tu as plus de vie : avance avec ta wave vers leur Guardian.", "vue": [0.85, 0.48, 0.32], "tombees": [[0.8274, 0.5923]], "pions": [["toi", 0.848, 0.515, null, 1, 90], ["sbires", 0.868, 0.45], ["ennemi", 0.91, 0.415, "Haze", 1, 30]], "fleches": [["toi", 0.853, 0.482, 0.858, 0.468]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ton Guardian est tombé et tu ne tentes plus rien.", "vue": [0.85, 0.55, 0.32], "tombees": [[0.8274, 0.5923]], "pions": [["toi", 0.81, 0.625], ["ennemi", 0.855, 0.5, "Haze"], ["sbires_e", 0.838, 0.555]]}, {"ton": "bien", "legende": "Tu as plus de vie : avance avec ta wave vers leur Guardian.", "vue": [0.85, 0.48, 0.32], "tombees": [[0.8274, 0.5923]], "pions": [["toi", 0.848, 0.515, null, 1, 90], ["sbires", 0.868, 0.45], ["ennemi", 0.91, 0.415, "Haze", 1, 30]], "fleches": [["toi", 0.853, 0.482, 0.858, 0.468]]}]},
+  "lane": "perdue"
  },
  {
   "titre": "Il part aux caisses ? Frappe son Guardian",
@@ -666,10 +674,10 @@
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Il casse ses caisses et toi, tu attends.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [58, 33], "calques": ["structures", "caisses"], "pions": [["toi", 51, 51], ["ennemi", 82, 17, "Haze"]], "fleches": [["ennemi", 85.5, 21, 88, 26]]}, {"ton": "bien", "legende": "Ta wave est chez lui : tu tires sur son Guardian.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [58, 33], "calques": ["structures", "caisses"], "pions": [["toi", 57, 47], ["sbires", 61, 28], ["ennemi", 82, 17, "Haze"]], "fleches": [["tir toi", 60, 41, 65, 16.5], ["ennemi", 85.5, 21, 88, 26]]}]}
  },
  {
-  "titre": "Dive sous leur Guardian : seulement si tu peux ressortir",
+  "titre": "Attaquer sous leur Guardian : seulement si tu peux ressortir",
   "quoi_faire": "Il est presque mort et ton héros sait fuir ou encaisser ? Vas-y. Sinon, reste derrière et tire sur le Guardian.",
   "erreur": "Mourir en le tuant : un partout, et c'est celui qui était en retard qui y gagne.",
-  "details": "Yamato et Apollo savent dive. Un héros lourd ou sans fuite n'y va que si l'ennemi est à un tir de mourir. Le pire est d'hésiter, et de ne faire ni l'un ni l'autre.",
+  "details": "On appelle ça un dive. Yamato et Apollo le font bien. Un héros lourd ou sans fuite n'y va que si l'ennemi est à un tir de mourir. Le pire est d'hésiter, et de ne faire ni l'un ni l'autre.",
   "pour": ["morts9", "structures"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2240, "quoi": "les héros faits pour dive"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2210, "quoi": "choisir : le kill ou le Guardian"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 572, "quoi": "un partout te fait perdre ton avance"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2265, "quoi": "les héros faits pour ça"}],
   "groupe": "Attaquer leur Guardian",
@@ -680,7 +688,7 @@
   "titre": "Leur wave reste collée à leur Guardian ? N'y va pas seul",
   "quoi_faire": "Ils laissent mourir les sbires près de chez eux, sans les pousser. Appelle ton allié avant d'aller chercher tes souls.",
   "erreur": "T'avancer seul pour quelques sbires : tu es loin de chez toi, et ils sont deux.",
-  "details": "On appelle ça freeze la wave. Ça arrive surtout quand ton allié est parti aux caisses.",
+  "details": "Leur wave est gardée immobile exprès (« freeze »). Ça arrive surtout quand ton allié est parti aux caisses.",
   "pour": ["isolee", "inferiorite", "morts9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 694, "quoi": "appeler son allié"}],
   "groupe": "Attaquer leur Guardian",

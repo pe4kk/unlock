@@ -24,7 +24,7 @@ class Note(unittest.TestCase):
         mort = {"erreurs": ["enchainee"], "verdict": {"genre": "evitable"}}
         q = pertinence.noter(bilan(morts=[mort, mort]))
         self.assertGreater(q["note"], pertinence.noter(bilan())["note"])
-        self.assertIn("2 morts évitables", q["raisons"])
+        self.assertIn("2 de tes morts pouvaient s'éviter", q["raisons"])
 
     def test_une_avance_perdue_se_dit(self):
         q = pertinence.noter(bilan(avances=[[300, 0], [600, 12000], [900, -5000]]))

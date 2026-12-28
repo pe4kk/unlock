@@ -13,21 +13,18 @@ const locale = u => IMAGES_LOCALES[u] ? `i/${IMAGES_LOCALES[u]}` : u;
 }
 // Le direct rejoué : combien de morts sont déjà arrivées. 0 : pas de démonstration.
 const aSoi = () => !PUBLIQUE || Boolean(chezToi.compte);  // les parties montrées sont celles du lecteur, pas l'exemple
-let demo = aSoi() ? 0 : 1, rejouee = null, lue = null;
-let anciennes = null;  // les parties plus anciennes
+let demo = 0, rejouee = null, lue = null;
 let pret; const prete = new Promise(ok => { pret = ok; });
 const vraiFetch = window.fetch.bind(window), vraiIntervalle = window.setInterval.bind(window);
 async function lire(fichier) { const r = await vraiFetch(fichier); if (!r.ok) throw new Error(`${fichier} : ${r.status}`); return r.json(); }
 window.fetch = async (u, ...reste) => {
   // Le carnet : la page publique lit les notes là où elles sont dans le dépôt.
   if (/^\/carnet[./]/.test(u)) return vraiFetch(PUBLIQUE ? u.replace(/^\/carnet\//, "notes/videos/").replace(/^\/carnet/, "notes/carnet") : u.slice(1), ...reste);
-  // Le détail des parties, sauf les dix dernières qui sont dans etat.json : un seul fichier, lu quand on en ouvre une.
+  // Le détail des parties, sauf les dix dernières qui sont dans etat.json : un fichier chacune, lu quand on l'ouvre.
   const partie = /^\/partie\/(\d+)\.json$/.exec(u)?.[1];
   if (partie) {
     if (PUBLIQUE && chezToi.compte) { const p = await chezToi.detail(partie); return {ok: Boolean(p), status: p ? 200 : 404, json: async () => p}; }
-    anciennes ??= lire("parties.json").catch(e => { anciennes = null; throw e; });
-    const p = (await anciennes)[partie];
-    return {ok: Boolean(p), status: p ? 200 : 404, json: async () => p};
+    return vraiFetch(PUBLIQUE ? "telephone/partie-exemple.json" : `partie/${partie}.json`, ...reste);
   }
   if (u !== "/etat.json") return vraiFetch(u, ...reste);
   await prete;

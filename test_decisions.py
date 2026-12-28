@@ -3,6 +3,7 @@ import re
 import unittest
 from pathlib import Path
 
+import analyse
 import decisions
 import recit
 import relecture
@@ -98,15 +99,47 @@ class Moments(unittest.TestCase):
 
     def test_chaque_genre_se_raconte(self):
         commun = dict(cote=30, nous=2, eux=3, vies=(50, 90), tues=1, perdus=2, raisons=["vies"], metres=60, avec=50, prises=["Walker"], suite="base",
-                      meilleurs=[500, 5, 30, 10, 20, 1, 34], secondes=20, manque=2, duree=40, plus=2)
+                      secondes=20, manque=2, duree=40, plus=2)
         for g in ("mauvais_combat", "combat_gache", "combat_arrache", "combat_sans_toi", "combat_rejoint", "combat_evite", "avance_prise", "avance_perdue",
                   "retour_trop_vite", "seul_a_moins", "carte_ouverte"):
             r = recit.raconter_choix({"genre": g, **commun})
             self.assertTrue(r["titre"] and r["texte"], g)
 
-    def test_habitude(self):
-        self.assertEqual(recit.habitude([99, 5, 30, 10, 20, 1, 34]), "")
-        self.assertTrue(recit.habitude([500, 5, 30, 10, 20, 1, 34]).startswith("Les meilleurs, dans ce cas : 30 % se battent"))
+    def test_un_pourcentage_est_toujours_explique(self):
+        m = decisions.moments(fil({0: self.ici, **self.eux}, morts={0: [(1000, 30, self.ici, 6)]}))[0]
+        self.assertEqual(m["heure"], 1000)  # l'heure montrée est celle de la mort
+        self.assertIn("% de chances de le gagner : vous étiez moins nombreux", recit.raconter_choix(m)["texte"])
+
+    def test_plus_de_morts_que_de_joueurs_au_depart(self):
+        m = {"genre": "mauvais_combat", "cote": 26, "nous": 2, "eux": 1, "vies": (80, 90), "perdus": 4, "tues": 0, "raisons": ["souls", "vies"]}
+        t = recit.raconter_choix(m)["texte"]
+        self.assertIn("À 2 contre 1 au début, puis d'autres sont arrivés", t)
+        self.assertIn("ils étaient plus riches et vos vies étaient plus basses (80 % contre 90 %)", t)
+
+    def test_mourir_vite_dans_un_echange_n_est_pas_une_faute(self):
+        f = fil(morts={0: [(1000, 30, A, 6), (1060, 30, A, 6)]})
+        self.assertNotIn("retour_trop_vite", [x["genre"] for x in decisions.moments(f, excusees=[1060])])
+
+
+class UnSeulVerdict(unittest.TestCase):
+    def accorder(self, genre, verdict, **mort):
+        morts = [{"seconde": 1000, "erreurs": ["inferiorite"], "verdict": {"genre": verdict}, **mort}]
+        choix = [{"genre": genre, "heure": 1000, "fin": 1004}]
+        analyse.accorder(morts, choix)
+        return morts[0], choix[0]
+
+    def test_mauvais_choix_et_mort_echangee(self):
+        m, c = self.accorder("mauvais_combat", "echangee")
+        self.assertEqual((m["verdict"]["genre"], m["verdict"]["rapporte"], m["choix"], c["mort"]), ("evitable", True, 0, 0))
+
+    def test_bon_choix(self):
+        self.assertEqual(self.accorder("combat_gache", "evitable")[0]["verdict"]["genre"], "ensemble")
+        self.assertEqual(self.accorder("combat_arrache", "evitable")[0]["verdict"]["genre"], "echangee")
+
+    def test_debut_de_lane(self):
+        morts = [{"seconde": 300, "erreurs": [], "verdict": None}]
+        analyse.accorder(morts, [{"genre": "mauvais_combat", "heure": 300, "fin": 300}])
+        self.assertNotIn("choix", morts[0])
 
 
 class Farm(unittest.TestCase):
@@ -154,11 +187,24 @@ class Page(unittest.TestCase):
         self.assertIn("Le creux : avant 9 min, 300 souls", " ".join(creux["mots"]))
         self.assertTrue(all(len(l) == len(decisions.MEILLEURS["farm"]["champs"]) for l in decisions.MEILLEURS["farm"]["tous"]))
 
-    def test_habitude_dite_une_fois(self):
-        m = {"genre": "retour_trop_vite", "t": 600, "secondes": 20, "meilleurs": [500, 5, 30, 10, 20, 1, 34]}
-        a, b = relecture.raconter_les_choix([m, m])
-        self.assertIn("Les meilleurs", a["conseil"])
-        self.assertNotIn("Les meilleurs", b["conseil"])
+    def test_l_essentiel(self):
+        """Le choix qui a le plus pesé, la mort qui va avec, et une seule chose à faire."""
+        choix = [{"bien": True, "note": 9, "conseil": ""}, {"bien": False, "note": 2, "conseil": "Attends."}, {"bien": False, "note": 5, "conseil": "Recule.", "mort": 1}]
+        morts = [{"verdict": {"genre": "evitable"}, "points": []}, {"verdict": {"genre": "evitable"}, "points": []}]
+        e = relecture.essentiel(choix, morts, None)
+        self.assertEqual((e["choix"], e["mort"], e["phrase"]), (2, 1, "Recule."))
+
+    def test_une_seule_carte_par_scene(self):
+        h = {"lignes": [{"nom": "Le tournant", "carte": {"t": 1000}}, {"nom": "À travailler", "carte": {"t": 2000}}]}
+        relecture.sans_double(h, [{"heure": 1012, "carte": {"t": 1002}}])
+        self.assertEqual((h["lignes"][0].get("choix"), "carte" in h["lignes"][0], "carte" in h["lignes"][1]), (0, False, True))
+
+    def test_les_memes_reperes_partout(self):
+        """Le résumé et « Ton farm » citent la même source."""
+        qui, r = recit.repere_de_lane("Violet")
+        champs = decisions.MEILLEURS["farm"]["champs"]
+        self.assertEqual(qui, recit.raconter_farm({"heros": "Violet", "farm": [self.tranche]})["qui"])
+        self.assertAlmostEqual(r["jungle9"], recit.meilleurs_avec("Violet")[1][0][champs.index("jungle")] * 520 / 60, delta=5)
 
 
 if __name__ == "__main__":

@@ -200,12 +200,6 @@ def ensuite(f, t, secondes=APRES):
     return "lane" if n["lane"] >= 8 else "trajet"
 
 
-def semblables(situation, t, p):
-    """[nombre de cas, part de chaque choix en %…] chez les meilleurs, dans la situation la plus proche assez souvent vue."""
-    phase, etat = (t >= 900) + (t >= 1500), (p >= .35) + (p >= .65)
-    return next((MEILLEURS["situations"][c] for c in (f"{situation}.{phase}.{etat}", f"{situation}.{phase}", situation) if c in MEILLEURS["situations"]), None)
-
-
 # ---------------------------------------------------------------- la carte d'un moment
 
 def chemin(f, debut, fin):
@@ -283,8 +277,11 @@ def dessiner(f, m, autour=(), chutes=()):
 
 # ---------------------------------------------------------------- les moments
 
-def moments(f, combien=5):
-    """Les choix qui ont compté, du plus important au moins important : [{genre, bien, t, …}]. Le texte s'écrit dans recit.py."""
+def moments(f, combien=5, excusees=()):
+    """Les choix qui ont compté, du plus important au moins important : [{genre, bien, t, …}]. Le texte s'écrit dans recit.py.
+
+    heure : ce qui s'est passé, la seule heure montrée ; t : dix secondes avant, quand on pouvait encore choisir.
+    excusees : les morts échangées ou perdues à plusieurs. Mourir vite n'y est pas une faute."""
     if f is None:
         return []
     moi, trouves = f.moi, []
@@ -296,7 +293,7 @@ def moments(f, combien=5):
         apres = v(min(t + SUITE, f.duree))
         ouverte = 4 * v(t) * (1 - v(t))  # une partie déjà jouée n'apprend rien
         bouge = (apres - v(t)) * (1 if bien else -1)
-        trouves.append({"genre": genre, "bien": bien, "t": t, "avant": round(100 * v(t)), "apres": round(100 * apres),
+        trouves.append({"genre": genre, "bien": bien, "t": t, "heure": t, "avant": round(100 * v(t)), "apres": round(100 * apres),
                         "note": round(poids * ouverte * (1 + 4 * max(0, bouge)), 2), "vu": (autour, chutes), **faits})
 
     miennes = [(t, t + d) for t, d, *_ in f.joueurs[moi]["morts"]]
@@ -310,8 +307,13 @@ def moments(f, combien=5):
         perdus, tues = sum(q[1] in f.nous for q in g), sum(q[1] in f.eux for q in g)
         autour = (f.lieux[k0][t], f.lieux[tueur][t])
         c = cote(f, t, autour, ici)
+        poids = sorted(c["raisons"].items(), key=lambda r: r[1])
+        def raisons(l):  # les deux qui pèsent le plus, et au moins une : un pourcentage n'est jamais donné sans explication
+            return [k for i, (k, x) in enumerate(l) if abs(x) > (.15 if i else .02)][:2]
         faits = {"autour": autour, "chutes": g, "cote": round(100 * c["p"]), "nous": c["nous"], "eux": c["eux"], "vies": c["vies"], "tues": tues, "perdus": perdus,
-                 "raisons": [k for k, x in sorted(c["raisons"].items(), key=lambda r: r[1]) if x < -.25][:2]}
+                 "raisons": raisons([q for q in poids if q[1] < 0]), "atouts": raisons([q for q in poids[::-1] if q[1] > 0]), "heure": t0, "fin": fin}
+        if loin := max((o for o in tous if o is not g and len(o) >= 3 and abs(o[-1][0] - t0) <= 20), key=len, default=None):  # deux combats en même temps : le dire, pour que les comptes se comprennent
+            faits["ailleurs"] = [sum(q[1] in f.nous for q in loin), sum(q[1] in f.eux for q in loin), round(min(distance(q[2], ici) for q in loin), -1)]
         a = min(distance(f.lieux[moi][t], i) for i in autour) if f.vivant(moi, t) else None
         dedans = a is not None and a < PRES
         gros = min(3, len(g))
@@ -335,30 +337,29 @@ def moments(f, combien=5):
         if tues - perdus >= 2 and f.vivant(moi, fin) and fin < f.duree - SUITE and (dedans or distance(f.lieux[moi][fin], ici) < PRES):
             prises = [p[2] for p in f.prises if fin - 5 <= p[0] <= fin + 90 and p[1] == f.camp]
             suite = ensuite(f, fin)
-            meilleurs = semblables("gagne2", fin, v(fin))
             if prises:
                 garder("avance_prise", True, fin, .8 + .3 * sum(map(analyse.POIDS.get, prises)), chutes=g, prises=prises, tues=tues, perdus=perdus, suite=suite)
-            elif suite in ("base", "trajet", "combat"):
-                garder("avance_perdue", False, fin, 1.6 if suite != "combat" else 1.2, chutes=g, tues=tues, perdus=perdus, suite=suite, meilleurs=meilleurs)
+            elif suite in ("base", "trajet", "combat") and mort_vers(fin, fin + APRES) is None:  # mort juste après : rien pris n'est pas un choix
+                garder("avance_perdue", False, fin, 1.6 if suite != "combat" else 1.2, chutes=g, tues=tues, perdus=perdus, suite=suite)
     for t, retour in miennes:
         if t < DEBUT or t > f.duree - 60:
             continue
         depuis = max((r for _, r in miennes if r <= t), default=None)
-        if depuis is not None and t - depuis <= 75 and depuis > DEBUT:
-            garder("retour_trop_vite", False, int(depuis), 1.8, secondes=round(t - depuis), meilleurs=semblables("retour", depuis, v(int(depuis))))
+        if depuis is not None and t - depuis <= 75 and depuis > DEBUT and t not in excusees:
+            garder("retour_trop_vite", False, int(depuis), 1.8, secondes=round(t - depuis), heure=t)
         s = t - AVANT
         if f.vivant(moi, s):
             ici, manque = f.lieux[moi][s], f.vivants(f.eux, s) - f.vivants(f.nous, s)
             if manque >= 2 and f.avancee(ici) > .1 and not any(k != moi and f.pres(k, ici, s, PRES) for k in f.nous):
-                garder("seul_a_moins", False, s, 1.9, manque=manque, duree=round(retour - t))
+                garder("seul_a_moins", False, s, 1.9, manque=manque, duree=round(retour - t), heure=t)
     # ils sont deux de moins et rien ne se passe autour de toi : le moment de prendre quelque chose
     libre = None
     for t in range(DEBUT, f.duree - 60, 5):
         ouvert = f.vivant(moi, t) and distance(f.lieux[moi][t], f.bases[True]) > BASE and f.vivants(f.nous, t) - f.vivants(f.eux, t) >= 2 and not any(f.pres(k, f.lieux[moi][t], t, 80) for k in f.eux)
         if ouvert and libre is None:
             suite, prises = ensuite(f, t), [p for p in f.prises if t <= p[0] <= t + 90 and p[1] == f.camp]
-            if suite in ("base", "trajet") and not prises and not any(m["genre"] == "avance_perdue" and abs(m["t"] - t) < 60 for m in trouves):
-                garder("carte_ouverte", False, t, 1.3, suite=suite, plus=f.vivants(f.nous, t) - f.vivants(f.eux, t), meilleurs=semblables("plus", t, v(t)))
+            if suite in ("base", "trajet") and not prises and mort_vers(t, t + APRES) is None and not any(m["genre"] == "avance_perdue" and abs(m["t"] - t) < 60 for m in trouves):
+                garder("carte_ouverte", False, t, 1.3, suite=suite, plus=f.vivants(f.nous, t) - f.vivants(f.eux, t))
         libre = (libre or t) if ouvert else None
 
     # les plus nets d'abord, jamais deux fois le même instant ; au moins une réussite s'il y en a, deux moments au plus par genre

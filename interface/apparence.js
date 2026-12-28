@@ -4,6 +4,8 @@
     police: {titre: "Police", choix: [["detective", "Détective", '"Special Elite"'], ["theatre", "Théâtre", "Limelight"], ["origine", "D'origine", '"Barlow Condensed"']]},
     couleurs: {titre: "Couleurs", choix: [["theatre", "Théâtre", ["#1d0c11", "#31151c", "#ecc27a", "#fbeedd"]], ["detective", "Détective", ["#d8ccb1", "#ebe2cc", "#951d1d", "#1d1812"]], ["origine", "D'origine", ["#0f1618", "#192225", "#e8b64c", "#f0eadc"]]]},
   };
+  // Des visuels tout faits : une police et des couleurs qui vont ensemble. Le premier est celui de départ.
+  const VISUELS = [["Détective et Théâtre", "detective", "theatre"], ["Détective", "detective", "detective"], ["Théâtre", "theatre", "theatre"], ["D'origine", "origine", "origine"]];
   const racine = document.documentElement;
   const memoire = (cle, valeur) => { try { return valeur === undefined ? localStorage.getItem(cle) : localStorage.setItem(cle, valeur); } catch { return null; } };
   function appliquer(quoi, valeur) {
@@ -21,14 +23,26 @@
     const fermer = creer("button", {type: "button", textContent: "×"}); fermer.setAttribute("aria-label", "Fermer");
     const fenetre = creer("dialog", {id: "parametres"}, creer("header", {}, creer("h2", {id: "titre-parametres", textContent: "Paramètres"}), fermer));
     fenetre.setAttribute("aria-labelledby", "titre-parametres");
+    const cocher = () => {
+      for (const r of fenetre.querySelectorAll("input")) r.checked = r.name === "visuel" ? VISUELS[r.value][1] === racine.dataset.police && VISUELS[r.value][2] === racine.dataset.couleurs : racine.dataset[r.name] === r.value;
+    };
+    const couleurs = id => creer("i", {}, ...REGLAGES.couleurs.choix.find(c => c[0] === id)[2].map(c => { const b = creer("b"); b.style.background = c; return b; }));
+    fenetre.append(creer("fieldset", {}, creer("legend", {textContent: "Visuel"}), ...VISUELS.map(([nom, police, teinte], n) => {
+      const rond = creer("input", {type: "radio", name: "visuel", id: `visuel-${n}`, value: n}), texte = creer("span", {textContent: nom});
+      texte.style.fontFamily = REGLAGES.police.choix.find(c => c[0] === police)[2];
+      rond.onchange = () => { for (const [quoi, id] of [["police", police], ["couleurs", teinte]]) { appliquer(quoi, id); memoire(`unlock-${quoi}`, id); } cocher(); };
+      return creer("label", {}, rond, texte, couleurs(teinte));
+    })));
+    const melange = creer("details", {}, creer("summary", {textContent: "Mélanger soi-même"}));
     for (const [quoi, {titre, choix}] of Object.entries(REGLAGES)) {
-      fenetre.append(creer("fieldset", {}, creer("legend", {textContent: titre}), ...choix.map(([id, nom, montre]) => {
-        const texte = creer("span", {textContent: nom}), rond = creer("input", {type: "radio", name: quoi, id: `${quoi}-${id}`, value: id, checked: racine.dataset[quoi] === id});
-        rond.onchange = () => { appliquer(quoi, id); memoire(`unlock-${quoi}`, id); };
+      melange.append(creer("fieldset", {}, creer("legend", {textContent: titre}), ...choix.map(([id, nom, montre]) => {
+        const texte = creer("span", {textContent: nom}), rond = creer("input", {type: "radio", name: quoi, id: `${quoi}-${id}`, value: id});
+        rond.onchange = () => { appliquer(quoi, id); memoire(`unlock-${quoi}`, id); cocher(); };
         if (quoi === "police") texte.style.fontFamily = montre;
-        return creer("label", {}, rond, texte, ...(quoi === "couleurs" ? [creer("i", {}, ...montre.map(c => { const b = creer("b"); b.style.background = c; return b; }))] : []));
+        return creer("label", {}, rond, texte, ...(quoi === "couleurs" ? [couleurs(id)] : []));
       })));
     }
+    fenetre.append(melange); cocher();
     fenetre.append(creer("p", {className: "note", textContent: "Ton choix est retenu sur cet appareil."}));
     fermer.onclick = () => fenetre.close();
     fenetre.onclick = e => { if (e.target === fenetre) { const r = fenetre.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) fenetre.close(); } };

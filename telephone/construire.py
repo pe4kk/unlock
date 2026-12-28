@@ -34,7 +34,7 @@ def publique():
     """index.html à la racine et telephone/public.json : la page que GitHub affiche à tout le monde."""
     import compagnon, relecture
     onglets, cfg, vues, c = conseils()
-    etat = {"message": "", "ia": "", "videos": "", "maj": "", "parties": [], "toutes": [], "onglets": onglets, "images": {k: c.images.get(k, {}) for k in ("heros", "fonds", "cartes", "competences")}, "terrain": c.images.get("terrain"),
+    etat = {"message": "", "ia": "", "videos": "", "maj": "", "parties": [], "toutes": [json.loads((ICI / "exemple-resume.json").read_text("utf-8"))], "onglets": onglets, "images": {k: c.images.get(k, {}) for k in ("heros", "fonds", "cartes", "competences")}, "terrain": c.images.get("terrain"),
             "attendus": cfg["heros"][:1], "nombre": 0, "farm": relecture.farm(), "reperes": compagnon.REPERES, "etude": compagnon.ETUDE, "file": en_attente(cfg, vues), "profil": {}, "objectif": None, "dernier": None, "suivi": None,
             "direct": {"message": "", "partie": None, "morts": []}}
     (ICI / "public.json").write_text(json.dumps(etat, ensure_ascii=False), "utf-8")
@@ -50,7 +50,7 @@ def publique():
     python = re.search(r"MODULES = (\[.*?\])", (ICI / "atelier.js").read_text("utf-8"))[1]  # analysés dans le téléphone : la version change avec eux
     # Une page gardée ouverte sur le téléphone resterait à l'ancienne version : avant.js compare ce numéro et recharge.
     fichiers = sorted(set(re.findall(r'(?:src|href)="((?:interface|telephone)/[^"]+)"', t)))
-    version = hashlib.sha1(b"".join([t.encode()] + [(RACINE / f).read_bytes() for f in [*fichiers, *json.loads(python), "telephone/atelier.js", "telephone/atelier.json", "telephone/public.json", "telephone/journal.json"]])).hexdigest()[:10]
+    version = hashlib.sha1(b"".join([t.encode()] + [(RACINE / f).read_bytes() for f in [*fichiers, *json.loads(python), "telephone/atelier.js", "telephone/atelier.json", "telephone/public.json", "telephone/partie-exemple.json", "telephone/journal.json"]])).hexdigest()[:10]
     for f in fichiers: t = t.replace(f'"{f}"', f'"{f}?v={version}"')
     t = t.replace("data-publique>", f'data-publique data-version="{version}">')
     (ICI / "version.json").write_text(json.dumps(version) + "\n", "utf-8")
@@ -124,7 +124,10 @@ def main(donnees, sortie):
     journal["file"] = en_attente(cfg, vues)
     for nom, d in (("etat.json", etat), ("journal.json", journal), ("direct.json", json.loads((donnees / "direct.json").read_text("utf-8")))):
         (sortie / nom).write_text(json.dumps(d, ensure_ascii=False), "utf-8")
-    if (donnees / "parties.json").exists(): shutil.copy(donnees / "parties.json", sortie / "parties.json")
+    shutil.rmtree(sortie / "partie", ignore_errors=True); (sortie / "partie").mkdir()
+    (sortie / "parties.json").unlink(missing_ok=True)
+    if (donnees / "parties.json").exists():
+        for n, p in json.loads((donnees / "parties.json").read_text("utf-8")).items(): (sortie / "partie" / f"{int(n)}.json").write_text(json.dumps(p, ensure_ascii=False), "utf-8")
     (sortie / "index.html").write_text(page(), "utf-8")
     for f in [*(RACINE / "interface").glob("*.*"), ICI / "avant.js", ICI / "nouveautes.js", ICI / "nouveautes.css", donnees / "popup.webp"]:
         if f.exists() and f.suffix not in (".ico", ".svg"): shutil.copy(f, sortie / f.name)

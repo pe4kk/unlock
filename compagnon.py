@@ -42,7 +42,7 @@ TAILLE_REGLES = 200_000   # octets
 CARTE = "https://assets-bucket.deadlock-api.com/assets-api-res/images/maps/minimap_midtown_mid.png"
 ETUDE = json.loads((coach.ICI / "notes" / "etude.json").read_text("utf-8"))  # ce que les parties des meilleurs montrent, à confirmer ou non
 REPERES = json.loads((coach.ICI / "notes" / "reperes.json").read_text("utf-8"))["heros"]  # déplacements des très bons joueurs
-THEMES = {"lane": "Bien laner", "macro": "Macro", "combat": "Combats"}
+THEMES = {"lane": "Lane", "macro": "Macro", "combat": "Combats"}
 
 
 def api(chemin, corps=None):
@@ -147,6 +147,7 @@ def regles_valides(brut):
     return [{**{k: texte(r, k, 3000) for k in ("titre", "quoi_faire", "erreur")},
              **{k: texte(r, k, 3000) for k in ("details", "groupe") if r.get(k)}, "pour": erreurs(r),
              **({"niveau": r["niveau"]} if r.get("niveau") in NIVEAUX else {}),
+             **({"lane": r["lane"]} if r.get("lane") in ("gagnee", "perdue") else {}),  # le conseil ne vaut que dans cet état de la lane
              **({"schema": schema(r)} if r.get("schema") else {}),
              **({"quand": r["quand"]} if compris(r.get("quand")) else {}),
              "sources": [source(s) for s in liste(r.get("sources"), 20)]} for r in liste(json.loads(brut), 90)]
@@ -246,17 +247,25 @@ def icones(schema, objets):
     return trouvees
 
 
+def dates_des_videos(dossier):
+    """La date de sortie des vidéos, quand on la connaît : un conseil trop vieux peut être faux depuis un patch."""
+    try:
+        return {v["id"]: v["publiee"] for v in json.loads((dossier.parent / "carnet.json").read_text("utf-8")) if v.get("publiee")}
+    except (OSError, ValueError, TypeError, KeyError):
+        return {}
+
+
 def onglets(dossier, heros, objets=None):
     """Un onglet par fichier de règles présent : d'abord les thèmes, puis les héros."""
     noms = {**THEMES, **{coach.slug(h): h for h in heros}, "general": "Autres conseils"}
-    trouves = []
+    trouves, dates = [], dates_des_videos(dossier)
     for nom, titre in noms.items():
         try:
             regles = json.loads((dossier / f"{nom}.json").read_text(encoding="utf-8"))
         except (OSError, ValueError):
             continue
         trouves.append({"nom": nom, "titre": titre, "heros": titre in heros,
-                        "regles": [{**r, "objets": cites(r, objets or {}), "icones": icones(r.get("schema"), objets or {})}
+                        "regles": [{**r, **({"date": d} if (d := max((dates.get(s["video"], "") for s in r["sources"]), default="")) else {}), "objets": cites(r, objets or {}), "icones": icones(r.get("schema"), objets or {})}
                                    for r in regles]})
     return trouves
 
@@ -392,7 +401,7 @@ class Compagnon:
         cle = f"objectif-{self.compte}"
         objectif, dernier = self.memoire.lire(cle) or (None, None)
         if not provisoire:
-            nouveau = analyse.mettre_a_jour(comptees, objectif, dernier)
+            nouveau = analyse.mettre_a_jour(comptees, objectif, dernier, self.config["heros"])
             if nouveau != (objectif, dernier):
                 objectif, dernier = nouveau
                 self.memoire.ecrire(cle, nouveau)

@@ -6,14 +6,33 @@
 
 Engage quand vous êtes plus nombreux, ou par surprise.
 
-**Erreur fréquente :** Accepter un duel parce que tu penses pouvoir le gagner.
+**Détails :** Un duel seul contre seul est à part : regarde « Quand accepter un duel ».
+
+**Erreur fréquente :** Te battre à égalité ou à moins nombreux parce que tu penses pouvoir gagner.
 
 **Corrige :** morts en infériorité, morts seul en zone ennemie, morts à peine revenu
 
 ▶ [How to Position (Midknight), 36:50](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2210s)  
 ▶ [How to Position (Midknight), 11:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=670s)  
 
-## 2. Bats-toi depuis les hauteurs
+## 2. Quand accepter un duel
+
+*Intermédiaire*
+
+Seul contre seul, vas-y si tes compétences sont prêtes, s'il a déjà utilisé ses dashs, et si personne d'autre n'est proche. S'il manque un de ces trois points, attends.
+
+**Détails :** Après 9 min, les joueurs qui vont grimper gagnent 68 % de ces duels, les autres 55 % : c'est le plus gros écart mesuré dans les parties. Ne le prends pas contre un héros qui peut te tuer d'un coup, comme Vindicta avec son ult prêt. Violet : ta recharge vient des tirs qui touchent, donc garde-le en vue. Paradox : plus fort avec un allié, sers-toi du Swap pour le ramener vers lui.
+
+**Erreur fréquente :** Continuer le duel quand toutes tes compétences sont en cooldown : recule tout de suite.
+
+**Corrige :** dégâts aux héros, participation aux kills
+
+▶ [You Can't Just Farm (Midknight), 9:20](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=560s)  
+▶ [You Can't Just Farm (Midknight), 19:01](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1141s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 32:35](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1955s)  
+▶ [How to Position (Midknight), 8:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=495s)  
+
+## 3. Bats-toi depuis les hauteurs
 
 *Intermédiaire*
 
@@ -26,7 +45,7 @@ Cherche un toit, un balcon ou un escalier avant de tirer.
 ▶ [How to Position (Midknight), 37:55](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2275s)  
 ▶ [How to Position (Midknight), 33:55](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2035s)  
 
-## 3. Sache t'arrêter
+## 4. Sache t'arrêter
 
 *Général*
 
@@ -38,7 +57,7 @@ Tu lui as pris la moitié de sa vie et ça tourne mal ? Recule, tu as déjà gag
 
 ▶ [You Can't Just Farm (Midknight), 24:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1455s)  
 
-## 4. Garde ton parry pour un vrai coup de mêlée
+## 5. Garde ton parry pour un vrai coup de mêlée
 
 *Général*
 
@@ -52,7 +71,7 @@ Attends que l'ennemi soit assez près pour frapper.
 ▶ [You Can't Just Farm (Midknight), 31:47](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1907s)  
 ▶ [How to Position (Midknight), 2:08](https://www.youtube.com/watch?v=c32x_V3a6qk&t=128s)  
 
-## 5. N'utilise pas toute ta stamina d'un coup
+## 6. N'utilise pas toute ta stamina d'un coup
 
 *Général*
 
@@ -66,7 +85,7 @@ Garde un dash pour fuir. Fais des dashs simples au sol plutôt que des doubles s
 ▶ [You Can't Just Farm (Midknight), 19:33](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1173s)  
 ▶ [How to Position (Midknight), 0:58](https://www.youtube.com/watch?v=c32x_V3a6qk&t=58s)  
 
-## 6. Achète l'objet qui répond à ton problème
+## 7. Achète l'objet qui répond à ton problème
 
 *Général*
 
@@ -84,7 +103,7 @@ Regarde ce qui te tue le plus, puis achète l'objet qui y répond.
 ▶ [You Can't Just Farm (Midknight), 33:35](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=2015s)  
 ▶ [How to Position (Midknight), 33:35](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2015s)  
 
-## 7. Un ennemi domine la partie ? Protégez-vous tous
+## 8. Un ennemi domine la partie ? Protégez-vous tous
 
 *Intermédiaire*
 
@@ -100,7 +119,7 @@ Achète un objet contre ses dégâts, et demande à ton équipe d'en faire autan
 ▶ [You Can't Just Farm (Midknight), 33:35](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=2015s)  
 ▶ [You Can't Just Farm (Midknight), 14:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=890s)  
 
-## 8. Tu entends l'ult d'Ivy : rentre dans un bâtiment
+## 9. Tu entends l'ult d'Ivy : rentre dans un bâtiment
 
 *Intermédiaire*
 
@@ -110,7 +129,7 @@ Mets-toi à couvert dès le son.
 
 ▶ [How to Position (Midknight), 24:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1455s)  
 
-## 9. Finis au tir, pas en mêlée
+## 10. Finis au tir, pas en mêlée
 
 *Intermédiaire*
 
@@ -126,7 +145,7 @@ Il lui reste très peu de vie ? Tire deux balles de plus.
 ▶ [The Only Lane Guide (Shotty), 18:20](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1100s)  
 ▶ [The Only Lane Guide (Shotty), 18:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1120s)  
 
-## 10. Un deuxième ennemi arrive ? Pars tout de suite
+## 11. Un deuxième ennemi arrive ? Pars tout de suite
 
 *Général*
 
@@ -141,7 +160,7 @@ Tu tenais ton duel, mais quelqu'un d'autre te tire dessus. Recule immédiatement
 ▶ [Rank #1 Player Teaches Lane (AVG), 33:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1995s)  
 ▶ [How to Position (Midknight), 28:05](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1685s)  
 
-## 11. Pour fuir, prends de la hauteur
+## 12. Pour fuir, prends de la hauteur
 
 *Intermédiaire*
 
@@ -159,7 +178,7 @@ Monte : une corde, un rebord, un toit. Beaucoup d'ennemis te suivent mal en haut
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 42:30](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2550s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 3:25](https://www.youtube.com/watch?v=qi8css3PxxQ&t=205s)  
 
-## 12. Seul contre plusieurs : pars au premier signe
+## 13. Seul contre plusieurs : pars au premier signe
 
 *Général*
 
@@ -176,7 +195,7 @@ Ils sont deux ou plus et tu es seul ? Utilise tes dashs tout de suite, vers ton 
 ▶ [You Can't Just Farm (Midknight), 9:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=595s)  
 ▶ [You Can't Just Farm (Midknight), 32:20](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1940s)  
 
-## 13. Vise les fragiles, pas celui qui encaisse
+## 14. Vise les fragiles, pas celui qui encaisse
 
 *Intermédiaire*
 

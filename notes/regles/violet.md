@@ -30,7 +30,7 @@ Achève les sbires avec ton arme, et garde tes tirs renforcés (« Empower ») p
 
 Tu as de l'avance en lane ? Peins juste devant tes sbires, près de ton Guardian : ils s'arrêtent. Place-toi devant la wave.
 
-**Détails :** On appelle ça un freeze. Pour casser ta peinture ou prendre ses sbires, il doit venir vers toi. À l'inverse, si tu veux frapper le Guardian, pousse.
+**Détails :** Ta wave reste immobile (« freeze »). Pour casser ta peinture ou prendre ses sbires, il doit venir vers toi. À l'inverse, si tu veux frapper le Guardian, pousse.
 
 **Erreur fréquente :** Pousser ta wave quand tu gagnes : il farme à l'abri sous son Guardian.
 

@@ -5,7 +5,7 @@ import statistics
 
 from communs import Erreur, horodatage
 
-VERSION = 17              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 20              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -199,6 +199,30 @@ def entourage(moi, t, joueurs, trajets, lieux):
     return {"allies": n[True], "ennemis": n[False], "chez_eux": math.dist(ici, a) - math.dist(ici, b) > MILIEU * math.dist(a, b)}
 
 
+FAUTES = ("mauvais_combat", "retour_trop_vite", "seul_a_moins")      # le choix était mauvais : la mort pouvait s'éviter
+REUSSITES = ("combat_arrache", "combat_rejoint", "avance_prise")
+
+
+def accorder(morts, moments):
+    """Une mort et le choix qui y mène disent la même chose : un seul verdict, repris partout. Change les morts et les moments."""
+    for m in morts:
+        if m["verdict"] and m["verdict"]["genre"] == "indecise" and "enchainee" in m["erreurs"]:
+            m["verdict"]["genre"] = "evitable"
+    for n, c in enumerate(moments):
+        fin = c.get("fin", c["heure"]) + 5 * ("fin" in c)
+        i = next((i for i, m in enumerate(morts) if c["heure"] - 1 <= m["seconde"] <= fin and m["verdict"] and "choix" not in m), None)
+        if i is None or c["genre"] not in (*FAUTES, *REUSSITES, "combat_gache"):
+            continue
+        v = morts[i]["verdict"]
+        if c["genre"] in FAUTES:
+            v["rapporte"], v["genre"] = v["genre"] == "echangee", "evitable"
+        elif c["genre"] == "combat_gache":  # y aller était le bon choix, mais le combat est perdu : ni une faute, ni un échange
+            v["genre"], morts[i]["erreurs"] = "ensemble", []
+        elif v["genre"] == "evitable":
+            v["genre"], morts[i]["erreurs"] = "echangee", []
+        morts[i]["choix"], c["mort"] = n, i
+
+
 def morts_de(moi, joueurs, trajets, lieux, prises=()):
     par_place = {j["player_slot"]: j for j in joueurs}
     morts, retour = [], None
@@ -323,7 +347,7 @@ def juger_les_choix(info, moi, trajets, lieux, noms, combats, chutes):
             c["film"] = nommer(decisions.filmer(fil, c["debut"] - 10, min(c["fin"] + 8, c["debut"] + 60)))
         for m in chutes:
             m["film"] = nommer(decisions.filmer(fil, m["seconde"] - 14, m["seconde"] + 4))
-    moments = decisions.moments(fil)
+    moments = decisions.moments(fil, excusees=[m["seconde"] for m in chutes if m["verdict"] and m["verdict"]["genre"] in ("echangee", "ensemble")])
     for m in moments:
         nommer(m["plan"]["film"])
         for p in (*m["plan"]["pions"], *filter(None, [m["plan"].get("allie")])):
@@ -365,6 +389,7 @@ def analyser(partie, compte, noms):
     miens = origine_des_souls(moi)
     chronique = raconter_faits(info, moi, trajets, noms)
     choix = juger_les_choix(info, moi, trajets, lieux, noms, (chronique or {}).get("combats", ()), miennes)
+    accorder(miennes, choix["moments"])  # après les mesures : elles comparent des joueurs jugés de la même façon
     return {
         "id": info["match_id"], "date": info.get("start_time") or 0, "duree": horodatage(duree),
         "heros": noms.get(moi["hero_id"], "?"), "victoire": victoire,
@@ -404,27 +429,35 @@ def revue(mesures):
 
 # ---------------------------------------------------------------- profil et objectif
 
+def des_siens(bilans, suivis):
+    """(les parties des héros que tu travailles, ces héros), ou (toutes, []) s'il y en a moins de cinq."""
+    siens = [b for b in bilans if b["heros"] in suivis]
+    return (siens, [h for h in suivis if any(b["heros"] == h for b in siens)]) if len(siens) >= 5 else (bilans, [])
+
+
 def profil(bilans):
-    """Compare le joueur à ses coéquipiers des mêmes parties : ça neutralise victoires et défaites."""
+    """Compare le joueur à ses coéquipiers des mêmes parties : ça neutralise victoires et défaites. Avec peu de parties, il faut un écart plus net."""
     lignes = {}
     for k, haut in MESURES.items():
         paires = [b["mesures"][k] for b in bilans if k in b["mesures"]]
-        if len(paires) < 10:
+        if len(paires) < 5:
             continue
+        net = 2 if len(paires) >= 10 else 2.8
         ecarts = [m - e for m, e in paires]
         erreur = statistics.stdev(ecarts) / math.sqrt(len(ecarts))
         z = statistics.mean(ecarts) / erreur * (1 if haut else -1) if erreur else 0
         lignes[k] = {"moi": statistics.mean(m for m, _ in paires),
                      "equipe": statistics.mean(e for _, e in paires), "z": round(z, 1),
-                     "avis": "fort" if z >= 2 else "faible" if z <= -2 else "moyen"}
+                     "avis": "fort" if z >= net else "faible" if z <= -net else "moyen"}
     return lignes
 
 
-def nouvel_objectif(bilans, dernier=None):
-    """Sur 5 parties : le point faible le plus net, sinon l'erreur la plus fréquente."""
+def nouvel_objectif(bilans, dernier=None, suivis=()):
+    """Sur 5 parties des héros que tu travailles : le point faible le plus net, sinon l'erreur la plus fréquente."""
     if len(bilans) < 3:
         return None
-    recents = bilans[-30:]
+    siens, heros = des_siens(bilans, suivis)
+    recents = siens[-30:]
     forces = profil(recents)
     choix = []
     for k in MORTS:
@@ -435,7 +468,7 @@ def nouvel_objectif(bilans, dernier=None):
     for k in AU_MOINS:
         paires = [b["mesures"][k] for b in recents if k in b["mesures"]]  # une partie très courte n'a pas de bilan de lane
         reussites = 5 * statistics.mean(m >= r for m, r in paires) if paires else 5
-        if reussites < 4 and forces.get(k, {}).get("z", 0) <= -1:
+        if reussites < 4 and forces.get(k, {}).get("z", 0) <= -.5:
             choix.append((forces[k]["z"], 0, k, {"cible": round(reussites) + 1, "habitude": round(reussites)}))
     # Un objectif réussi laisse sa place ; un objectif raté peut revenir.
     if dernier and dernier["reussi"] and len(choix) > 1:
@@ -443,12 +476,13 @@ def nouvel_objectif(bilans, dernier=None):
     if not choix:
         return None
     _, _, axe, valeurs = min(choix)
-    return {"axe": axe, **valeurs, "depuis": bilans[-1]["date"]}
+    return {"axe": axe, **valeurs, "depuis": bilans[-1]["date"], "heros": heros}
 
 
 def suivre(bilans, objectif):
     cases = []
-    for b in [b for b in bilans if b["date"] > objectif["depuis"] and objectif["axe"] in b["mesures"]][:5]:
+    for b in [b for b in bilans if b["date"] > objectif["depuis"] and objectif["axe"] in b["mesures"]
+              and (not objectif.get("heros") or b["heros"] in objectif["heros"])][:5]:
         moi, equipe = b["mesures"][objectif["axe"]]
         if objectif["axe"] in AU_MOINS:
             cases.append({"valeur": int(moi >= equipe), "ok": moi >= equipe})
@@ -459,11 +493,16 @@ def suivre(bilans, objectif):
     return {"cases": cases, "total": total, "fini": len(cases) == 5, "reussi": reussi}
 
 
-def mettre_a_jour(bilans, actuel, dernier):
+def mettre_a_jour(bilans, actuel, dernier, suivis=()):
     """Renvoie (objectif en cours, dernier objectif terminé)."""
-    if actuel:
+    if actuel and "heros" in actuel:  # sans héros : un objectif d'une ancienne version, calculé sur toutes les parties
         s = suivre(bilans, actuel)
         if not s["fini"]:
             return actuel, dernier
         dernier = {**actuel, "total": s["total"], "reussi": s["reussi"]}
-    return nouvel_objectif(bilans, dernier), dernier
+    return nouvel_objectif(bilans, dernier, suivis), dernier
+
+
+def progres(bilans, axe, combien=20):
+    """[date, toi, la référence] pour la mesure de l'objectif, sur les dernières parties."""
+    return [[b["date"], *(round(v, 1) for v in b["mesures"][axe])] for b in bilans if axe in b["mesures"]][-combien:]
