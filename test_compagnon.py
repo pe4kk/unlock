@@ -656,6 +656,15 @@ class Images3D(unittest.TestCase):
                 l, h = (v & 0x3FFF for v in struct.unpack("<HH", brut[26:30]))
                 self.assertAlmostEqual(h / l, haut / large, places=2, msg=nom)
 
+    def test_les_deux_gardiens_sont_la(self):
+        dossier = coach.ICI / "interface"
+        for camp in ("allie", "ennemi"):
+            brut = (dossier / f"gardien-{camp}.webp").read_bytes()
+            self.assertEqual(brut[12:16], b"VP8X"); self.assertLess(len(brut), 40_000)
+            l, h = (int.from_bytes(brut[i:i + 3], "little") + 1 for i in (24, 27))
+            large, haut = (int(re.search(rf"GARDIEN = .*?{x}: (\d+)", (dossier / "schemas.js").read_text("utf-8"))[1]) for x in ("large", "haut"))
+            self.assertAlmostEqual(l / h, large / haut, places=2)
+
     def test_les_figurines_ont_leurs_poses(self):
         dossier = coach.ICI / "interface"; js = (dossier / "schemas.js").read_text("utf-8")
         poses = re.findall(r'"(\w+)"', re.search(r"const POSES = \[(.+?)\]", js)[1])

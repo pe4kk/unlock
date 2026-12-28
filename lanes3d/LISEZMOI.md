@@ -26,3 +26,6 @@ Les photos du jeu ont servi à comparer, jamais de texture. Aucun modèle 3D imp
 **Les figurines** (`figurines.py`, puis `interface/figurines-*.webp`) : un pion neutre, sans visage, entièrement dessiné par ce code. 6 poses, 8 directions, 3 couleurs :
 
     python figurines.py brut/ && python figurines.py brut/ --planches ../interface
+
+**Les Guardians** (`scene/gardien.py`) : le même colosse à York, à Greenwich et dans les schémas ; Broadway garde le sien, en bois. Tous à leurs places officielles. La vue de haut est rendue sans eux :
+les schémas posent le leur (`python gardiens.py ../interface`), aux couleurs de ton camp, et le barrent quand il est tombé.

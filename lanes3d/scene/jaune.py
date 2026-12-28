@@ -1554,6 +1554,10 @@ for a in((1420,1800,96,84,70,6),(1430,1716,70,66,50,-8),(1500,1808,64,60,46,14),
 for a in STAT_H: vase(*a)   # toits absents de la maquette : posées sur ce qui se voit d'en haut
 NU.vider()
 HAUT.extend(o for o in bpy.data.objects if o not in avant)
+# ================================================================== gardiens (J004, J005, J010 au nord ; J109, J110, J115, J126 au sud) : cachés vus de haut, où la page pose les siens
+exec(compile(open(f'{ICI}/gardien.py').read(),'gardien.py','exec')); from peint_verte import peint as _peint_fonte
+_fonte=lambda nom,c:_peint_fonte(nom,c,rug=.6,met=.1,usure=.5,rayon=2.5,touche=40,coulures=0,pied=0,brosse=.04)
+CACHE.extend(gardien(318,2012,hi+8,-90,_fonte('fonte anthracite',(104,112,112)),(150,190,176))); CACHE.extend(gardien(-913,-1922,sol(-913,-1922),90,_fonte('fonte rouille',(176,92,46)),(255,176,70)))
 # ================================================================== tyrolienne : trait fin à hauteur d'homme, ruban lisible vu de haut
 o=tyrolienne(); HAUT.append(o); c=o.copy(); c.data=o.data.copy(); c.data.bevel_depth=.62*K; c.data.materials.clear(); c.data.materials.append(mat('fil',(255,136,74),.5,0,1.5,brosse=0)); [setattr(p,'radius',q_) for s in c.data.splines for p,q_ in zip(s.points,[R.uniform(.35,1.7) for _ in s.points])]; bpy.context.scene.collection.objects.link(c); CACHE.append(c)
 finir()

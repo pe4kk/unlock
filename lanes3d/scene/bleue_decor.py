@@ -5,7 +5,7 @@ poser('camion court',228,118,lo,90); poser('camion',-228,-118,lo,-90)
 poser('bus',-270,2682,hi,-90,(1.1,1.25,1.14)); poser('camion court',282,-2660,hi,90); poser('berline',725,2768,hi,27,1.15); poser('taxi',-725,-2768,hi,207,TX)
 poser('chariot',505,1790,hi+6,-90); poser('chariot',-436,-1560,hi+6,90); poser('chariot',-428,-1418,hi+6,84); deux('benne',528,2245,0,hi+6); deux('cabine',525,1088,-90,hi+6); poser('cabine',430,-1275,hi+6,150); poser('kiosque taxi',-436,1245,hi+6,8,.74)
 poser('boutique',-900,1158,hi+18,180,(1.03,.86,.86)); poser('boutique',892,-1160,hi+18,0,(1.03,.86,.86))
-poser('monument nord',3,930,hi+14); poser('monument sud',-3,-928,hi+14); poser('gardien nord',0,1880,hi,-90,.7); poser('gardien sud',45,-1640,hi,90,.7)
+poser('monument nord',3,930,hi+14); poser('monument sud',-3,-928,hi+14); VUE['photo']+=[poser('gardien nord',0,1856,hi,-90,.9),poser('gardien sud',0,-1856,hi,90,.9)]
 for s in(1,-1):
     P=lambda n,x,y,r=0,z=None: poser(n,s*x,s*y,hi+6 if z is None else z,r+(0 if s>0 else 180))
     poser('barriere',s*-214,s*1262,hi,9+(0 if s>0 else 180),.8); poser('barriere',s*-196,s*1212,hi,9+(0 if s>0 else 180),.8); [P('cone',x,y) for x,y in((-318,1290),(-90,1250),(-120,1300),(-250,1316))]

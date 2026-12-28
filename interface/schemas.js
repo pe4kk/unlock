@@ -53,6 +53,8 @@ const petite3D = nom => leger ? nom.replace(".webp", "-mini.webp") : nom;
 const VUES3D = new URL(".", document.currentScript.src).href, VUE3D = {large: .25, haut: .25 * 2368 / 2688};
 const imageDuJeu = nom => Object.hasOwn(JEU, nom) ? `${BASE}${JEU[nom]}.webp` : null;
 // Nos figurines : une planche par couleur, une pose par ligne, une direction par colonne (0 vers la droite, puis tous les 45°, sens inverse des aiguilles).
+// Le Guardian de chaque lane, dessiné par nous : le tien de dos, celui d'en face tourné vers toi. `pieds` : où il touche le sol, en part de la hauteur ; `tete` : la place qu'il lui faut au-dessus.
+const GARDIEN = {large: 42, haut: 61, pieds: .88, tete: 47};
 const POSES = ["repos", "course", "tir", "slide", "sort", "mort"], FIGURINE = {taille: 66, pieds: .68, tete: 41, badge: 10.5};
 // window.FIGURINES_HEROS : un héros peut avoir sa propre planche, {Héros: {image, taille, pieds, tete}}. Aucune n'est dans le dépôt : voir telephone/LISEZMOI.md.
 function figurine(camp, pose, dx, dy, x, y, heros) {
@@ -144,6 +146,7 @@ function scene(s, ctx) {
   defs.append(trait("pattern", {id: `${id}-brique`, width: 22, height: 14, patternUnits: "userSpaceOnUse"}, trait("rect", {width: 22, height: 14, fill: "#5e4338"}),
     trait("path", {d: "M0 0H22M0 7H22M6 0V7M17 7V14", stroke: "#432e26", "stroke-width": 1.4, fill: "none"})));
   svg.append(defs, trait("rect", {y: s.plan ? -90 : 0, width: L, height: s.plan ? H + 90 : H, fill: s.plan ? "#66757a" : "#343f43"}), dessin);
+  const bord = s.plan ? Math.min(...[-1, 1].map(k => Y(.5 + k * VUE3D.haut / 2))) : 0;  // le haut de l'image de la lane : on ne montre jamais plus loin
   const mettre = (...x) => dessin.append(...x.filter(Boolean)), poses = [], mots = [];  // les structures dessinées, et les mots à écrire en dernier
   // Un mot qui tomberait sur une structure monte ou descend juste assez.
   const libre = (x, y, large) => [0, -14, 14, -26, 26, -38].map(d => y + d).find(v => v > 12 && v < H - 3 && !poses.some(p => Math.abs(p.x - x) < p.r + large && v > p.y - p.r - 2 && v - 11 < p.y + p.r)) ?? y;
@@ -173,6 +176,13 @@ function scene(s, ctx) {
     const tombee = (x, y) => (s.tombees ?? []).some(p => Math.hypot(x - p[0], y - p[1]) < .05);
     if (calques.includes("structures")) for (const [x, y, genre, equipe] of (t.structures ?? []).filter(dedans)) {
       if (tombee(x, y)) { mettre(trait("path", {d: `M${X(x) - 8} ${Y(y) - 8}l16 16m0-16l-16 16`, stroke: "#8d9996", "stroke-width": 4, "stroke-linecap": "round"})); continue; }
+      if (s.plan && genre === "guardian") {
+        const camp = equipe === (ctx.equipe ?? 0) ? "allie" : "ennemi", {large, haut, pieds, tete} = GARDIEN, py = Math.max(Y(y), bord + tete);  // l'image de la lane s'arrête juste derrière lui
+        poses.push({x: X(x), y: py, r: 18, debout: tete});
+        mettre(trait("ellipse", {cx: X(x), cy: py, rx: 18, ry: 9.5, fill: "#05080a", "fill-opacity": .5, stroke: COULEURS[camp], "stroke-width": 2}),
+          vignetteSvg(`${VUES3D}gardien-${camp}.webp`, X(x), py - haut * (pieds - .5), large, haut));
+        continue;
+      }
       const c = equipe === (ctx.equipe ?? 0) ? COULEURS.allie : COULEURS.ennemi, r = genre === "patron" ? 15 : 11;
       poses.push({x: X(x), y: Y(y), r});
       mettre(trait("rect", {x: X(x) - r, y: Y(y) - r, width: 2 * r, height: 2 * r, rx: 4, fill: "#10171a", stroke: c, "stroke-width": 2}),
@@ -228,9 +238,8 @@ function scene(s, ctx) {
     }
     if (!s.ton) ecarter(heros, 33);
   }
-  if (figurines) {  // une figurine debout dépasse du point qu'elle marque : on montre un peu plus de rue au-dessus
-    const bord = Math.min(...[-1, 1].map(k => Y(.5 + k * VUE3D.haut / 2)));  // jamais au-delà de l'image de la lane
-    haut = Math.ceil(Math.min(90, Math.max(0, -bord), Math.max(0, ...pions.filter(p => /^(toi|allie|ennemi)$/.test(p.genre)).map(p => (p.vie != null ? 78 : 66) + (window.FIGURINES_HEROS ? 9 : 0) - p.y))));
+  if (s.plan) {  // une figurine ou un Guardian debout dépasse du point qu'il marque : on montre un peu plus de rue au-dessus
+    haut = Math.ceil(Math.min(90, Math.max(0, -bord), Math.max(0, ...poses.filter(q => q.debout).map(q => q.debout - q.y), ...(figurines ? pions : []).filter(p => /^(toi|allie|ennemi)$/.test(p.genre)).map(p => (p.vie != null ? 78 : 66) + (window.FIGURINES_HEROS ? 9 : 0) - p.y))));
     svg.setAttribute("viewBox", `0 ${-haut} ${L} ${H + haut}`);
   }
   if (figurines) pions.sort((p, q) => p.y - q.y);  // celui de devant cache celui de derrière
