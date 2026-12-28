@@ -1,4 +1,5 @@
 // Page privée seulement : tes avis sur les consignes partent aussi dans la base de cette page, où Claude les lit pour corriger le choix.
+// Ils y retrouvent aussi tes autres appareils, avec tes réglages.
 // La page publique et le PC n'ont pas ce script : rien n'y est envoyé. Une fiche par partie et par sujet, `avis` à 0 quand tu annules.
 {
   const RAISONS = [["faux", "C'est faux"], ["evitable", "Je ne pouvais pas faire autrement"], ["secondaire", "Pas le plus important"], ["connu", "Je le sais déjà"], ["flou", "Pas clair"]];
@@ -7,6 +8,7 @@
   try { Object.assign(attente, JSON.parse(localStorage.getItem(CLE)) ?? {}); } catch { /* rien en attente */ }
   const retenir = () => { try { localStorage.setItem(CLE, JSON.stringify(attente)); } catch { /* il reste la page ouverte */ } };
   const nomDe = (partie, sujet) => `${partie}-${sujet}`;
+  const RECUE = "Envoyé à Claude.", RELIEE = "Tes avis te suivent sur tous tes appareils.", SEULE = "Page pas reliée : tes avis restent sur cet appareil pour l'instant.";
   let base = null, etatEnvoi = "", question = null, envoi = null;
 
   const ouverture = window.claude?.use ? window.claude.use("db").catch(() => null) : Promise.resolve(null);
@@ -18,40 +20,81 @@
     if (envoi) return envoi;
     return envoi = (async () => {
       base = await ouverture;
-      if (!base) { if (Object.keys(attente).length) dire("Pas encore envoyé : gardé sur cet appareil."); return; }
+      if (!base) { dire("Pas encore envoyé : gardé sur cet appareil."); return; }
       for (let nom; (nom = Object.keys(attente)[0]);) {
         const f = attente[nom];
         try { await base.doc(`avis/${nom}`).set(f); } catch { dire("Pas encore envoyé. Nouvel essai à ta prochaine visite."); return; }
         fiches[nom] = f;
         if (attente[nom] === f) { delete attente[nom]; retenir(); }
       }
-      dire("Envoyé à Claude.");
+      dire(RECUE);
     })().finally(() => { envoi = null; });
   }
   function poster(nom, f) { attente[nom] = f; retenir(); dire("Envoi…"); envoyer(); }
 
-  // Tes avis donnés sur un autre appareil reviennent ; ceux d'avant ce script partent.
-  async function rattraper() {
-    base = await ouverture;
-    if (!base) return;
-    let lu;
-    try { lu = await base.collection("avis").limit(1000).get(); } catch { return; }
-    let change = false;
+  // Tes avis donnés sur un autre appareil arrivent, même page ouverte ; ceux de cet appareil que la base n'a pas partent.
+  function recevoir(lu) {
+    const parties = new Set();
     for (const d of lu.docs) {
       const f = d.data(); fiches[d.id] = f;
       if (attente[d.id] || !f?.partie || !f.sujet) continue;
       if ((AVIS[f.partie]?.[f.sujet] ?? 0) === (f.avis || 0)) continue;
-      const a = AVIS[f.partie] ??= {}; change = true;
+      const a = AVIS[f.partie] ??= {}; parties.add(String(f.partie));
       if (f.avis) a[f.sujet] = f.avis; else delete a[f.sujet];
       if (!Object.keys(a).length) delete AVIS[f.partie];
     }
-    if (!lu.metadata.fromCache) for (const [partie, a] of Object.entries(AVIS)) for (const [sujet, avis] of Object.entries(a)) {
+    if (parties.size) { garderAvis(); for (const b of document.querySelectorAll(".consigne")) if (parties.has(b.dataset.partie)) b.replaceWith(consigne(b.partie)); }
+    if (lu.metadata.fromCache) return;  // une copie peut être en retard : ne rien en conclure
+    for (const [partie, a] of Object.entries(AVIS)) for (const [sujet, avis] of Object.entries(a)) {
       const nom = nomDe(partie, sujet);
       if (!fiches[nom] && !attente[nom]) attente[nom] = {partie, sujet, avis, le: new Date().toISOString()};
     }
     retenir();
-    if (change) { garderAvis(); for (const b of document.querySelectorAll(".consigne")) b.replaceWith(consigne(b.partie)); }
-    if (Object.keys(attente).length) envoyer();
+    if (Object.keys(attente).length) envoyer(); else if (etatEnvoi !== RECUE) dire(RELIEE);
+  }
+
+  // Tes réglages : la police, les couleurs, la langue et le tri des parties. `vus` : ce que cet appareil et la base avaient en commun.
+  // Changé ici depuis : il part. Changé ailleurs : il arrive.
+  const REGLAGES = ["police", "couleurs", "langue", "tri"], VUS = "unlock-reglages-vus";
+  const local = k => { try { return localStorage.getItem(`unlock-${k}`); } catch { return null; } };
+  const ecrire = (k, v) => { try { localStorage.setItem(k, v); return localStorage.getItem(k) === v; } catch { return false; } };
+  let distants = null, reglage = null;
+  async function reglages() {
+    if (!distants || reglage) return;
+    let vus = {}; try { vus = JSON.parse(localStorage.getItem(VUS)) ?? {}; } catch { /* premier passage */ }
+    const neufs = {...distants}; let part = false, autreLangue = false;
+    for (const k of REGLAGES) {
+      const ici = local(k), la = distants[k] ?? null;
+      if (ici === la) continue;
+      if (ici !== null && (la === null || k in vus && ici !== vus[k])) { neufs[k] = ici; part = true; }
+      else if (la !== null && ecrire(`unlock-${k}`, la)) {
+        if (k === "langue") autreLangue = la !== LANGUE;
+        if (k === "tri") { try { Object.assign(TRI, JSON.parse(la)); } catch { /* tri illisible */ } if ($("avant").childElementCount) $("avant").replaceChildren(...toutes()); }
+      }
+    }
+    dispatchEvent(new Event("storage"));  // apparence.js reprend la police et les couleurs
+    if (part) {
+      reglage = base.doc("reglages/page").set(neufs);
+      try { await reglage; distants = neufs; } catch { reglage = null; return; }  // il repartira à la prochaine visite
+      reglage = null;
+    }
+    ecrire(VUS, JSON.stringify(Object.fromEntries(REGLAGES.map(k => [k, distants[k] ?? null]))));
+    if (autreLangue) location.reload();  // toute la page est à réécrire, et la langue est déjà gardée : une seule fois
+    else if (part) reglages();  // changé encore pendant l'envoi
+  }
+  for (const quoi of ["change", "click"]) addEventListener(quoi, () => setTimeout(reglages));
+
+  async function relier() {
+    const lent = setTimeout(() => dire(SEULE), 10000);
+    const perdue = () => { clearTimeout(lent); dire(SEULE); };
+    base = await ouverture;
+    if (!base) return perdue();
+    base.collection("avis").limit(1000).onSnapshot(lu => { if (!lu.metadata.fromCache) clearTimeout(lent); recevoir(lu); }, perdue);
+    base.doc("reglages/page").onSnapshot(s => {
+      if (s.metadata.fromCache || s.metadata.hasPendingWrites) return;
+      distants = {...s.data()}; reglages();
+      const note = document.querySelector("#parametres .note"); if (note) note.textContent = "Ton choix te suit sur tous tes appareils.";
+    }, () => { distants = null; });
   }
 
   suiteAvis = {
@@ -65,7 +108,8 @@
     // Juste après un refus : pourquoi ? Un toucher suffit, les mots sont en plus.
     demande(p) {
       const bloc = el("div", "pourquoi-non"), q = question; bloc.partie = p;
-      if (q?.partie !== String(p.id)) return bloc;
+      const statut = el("p", "envoi", etatEnvoi); statut.setAttribute("role", "status");
+      if (q?.partie !== String(p.id)) { bloc.classList.add("calme"); bloc.append(statut); return bloc; }
       const donner = (raison, mot) => { q.f = {...q.f, raison, mot, le: new Date().toISOString()}; poster(q.nom, q.f); redessiner(); };
       const choix = el("div", "raisons", ...RAISONS.map(([k, t]) => {
         const b = bouton("", () => { donner(q.f.raison === k ? "" : k, q.f.mot ?? ""); [...document.querySelectorAll(`.raisons [data-raison=${k}]`)].find(x => x.offsetParent)?.focus({preventScroll: true}); }, t);
@@ -75,10 +119,9 @@
       champ.setAttribute("aria-label", "Avec tes mots"); champ.oninput = () => { q.mot = champ.value; };
       const formulaire = el("form", "", champ, Object.assign(el("button", "", "Envoyer"), {type: "submit"}));
       formulaire.onsubmit = e => { e.preventDefault(); if (champ.value.trim()) { donner(q.f.raison ?? "", champ.value.trim()); } };
-      const statut = el("p", "envoi", etatEnvoi); statut.setAttribute("role", "status");
       bloc.append(el("p", "demande", `Pourquoi pas « ${q.f.phrase || "cette consigne"} » ?`), choix, formulaire, statut);
       return bloc;
     },
   };
-  rattraper();
+  relier();
 }

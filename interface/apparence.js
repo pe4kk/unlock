@@ -16,14 +16,15 @@
   }
   const relire = () => { for (const quoi in REGLAGES) appliquer(quoi, memoire(`unlock-${quoi}`)); };
   relire();
-  addEventListener("storage", relire);
+  let cocher = () => {};
+  addEventListener("storage", () => { relire(); cocher(); });
 
   const creer = (balise, reste = {}, ...dedans) => { const e = Object.assign(document.createElement(balise), reste); e.append(...dedans); return e; };
   function installer() {
     const fermer = creer("button", {type: "button", textContent: "×"}); fermer.setAttribute("aria-label", "Fermer");
     const fenetre = creer("dialog", {id: "parametres"}, creer("header", {}, creer("h2", {id: "titre-parametres", textContent: "Paramètres"}), fermer));
     fenetre.setAttribute("aria-labelledby", "titre-parametres");
-    const cocher = () => {
+    cocher = () => {
       for (const r of fenetre.querySelectorAll("input[type=radio]:not([name=langue])")) r.checked = r.name === "visuel" ? VISUELS[r.value][1] === racine.dataset.police && VISUELS[r.value][2] === racine.dataset.couleurs : racine.dataset[r.name] === r.value;
     };
     const couleurs = id => creer("i", {}, ...REGLAGES.couleurs.choix.find(c => c[0] === id)[2].map(c => { const b = creer("b"); b.style.background = c; return b; }));
