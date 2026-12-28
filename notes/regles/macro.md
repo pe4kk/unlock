@@ -281,7 +281,7 @@ Au lieu de rentrer à la base, passe par des bats proches les unes des autres. T
 
 Va vers un ennemi trop avancé ou fragile. S'il est au fond, collé à son Guardian, choisis une autre lane.
 
-**Détails :** Dans l'exemple d'AVG, Paradox tue un ennemi au mid, puis un autre sur la lane d'après : deux lanes vont mieux d'un coup.
+**Détails :** Dans l'exemple d'AVG, Drifter aide à tuer au mid, puis tue un ennemi sur la lane d'après : deux lanes vont mieux d'un coup.
 
 **Erreur fréquente :** Attaquer quelqu'un bien protégé chez lui : tu perds ton temps, et ta lane en souffre.
 

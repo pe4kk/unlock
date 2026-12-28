@@ -93,23 +93,23 @@
   "titre": "Avant la première wave : de près ou de loin ?",
   "quoi_faire": "Au chargement, regarde les quatre héros de ta lane. Demande-toi qui gagne de près et qui gagne de loin. Puis reste à la distance qui t'arrange.",
   "erreur": "T'approcher avec un héros qui tire loin : tu perds ton avantage et tu lui offres son combat préféré.",
-  "details": "Paradox tire de loin : garde tes distances, surtout contre un gros héros comme Bebop, facile à toucher. Violet se bat de plus près, d'après Shotty.",
+  "details": "Paradox tire de loin : garde tes distances, surtout contre un gros héros comme Billy, facile à toucher. Violet se bat de plus près, d'après Shotty.",
   "pour": ["morts9", "souls9"],
-  "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1235, "quoi": "comment gagner cette lane"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1370, "quoi": "où tu gagnes, où tu perds"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1390, "quoi": "Bebop, facile à toucher de loin"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 255, "quoi": "profiter de sa portée"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1063, "quoi": "Violet joue de plus près"}],
+  "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1235, "quoi": "comment gagner cette lane"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1370, "quoi": "où tu gagnes, où tu perds"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1390, "quoi": "Billy, facile à toucher de loin"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 255, "quoi": "profiter de sa portée"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1063, "quoi": "Violet joue de plus près"}],
   "groupe": "Matchups",
   "niveau": "intermediaire",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Paradox va au contact de Bebop : c'est là qu'il est fort.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [50, 55], "pions": [["toi", 51, 55, "Paradox"], ["ennemi", 48, 42, "Bebop"]], "zones": [["ennemi", 48, 42, 15]]}, {"ton": "bien", "legende": "De loin, Paradox le touche facilement et garde sa vie.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [50, 55], "pions": [["toi", 53, 74, "Paradox"], ["ennemi", 48, 38, "Bebop"]], "zones": [["ennemi", 48, 38, 15]], "fleches": [["tir toi", 52.4, 66, 49, 47]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Paradox va au contact de Billy : c'est là qu'il est fort.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [50, 55], "pions": [["toi", 51, 55, "Paradox"], ["ennemi", 48, 42, "Billy"]], "zones": [["ennemi", 48, 42, 15]]}, {"ton": "bien", "legende": "De loin, Paradox le touche facilement et garde sa vie.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [50, 55], "pions": [["toi", 53, 74, "Paradox"], ["ennemi", 48, 38, "Billy"]], "zones": [["ennemi", 48, 38, 15]], "fleches": [["tir toi", 52.4, 66, 49, 47]]}]}
  },
  {
   "titre": "Première minute : regarde qui arrive en face",
   "quoi_faire": "Dès le départ, regarde la carte et vois qui va sur quelle lane. Dis-le à ton allié : votre plan dépend d'eux.",
   "erreur": "Découvrir ton adversaire au moment où il te tire dessus.",
-  "details": "Dans l'exemple, Bebop part au mid. AVG comprend tout de suite que leur Guardian peut tomber vite.",
+  "details": "Dans l'exemple, Billy part au mid. AVG comprend tout de suite que leur Guardian peut tomber vite.",
   "pour": ["souls9"],
-  "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1285, "quoi": "Bebop change de lane"}],
+  "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1285, "quoi": "Billy change de lane"}],
   "groupe": "Matchups",
   "niveau": "intermediaire",
-  "schema": {"type": "scenes", "scenes": [{"legende": "Bebop part au mid : en face de toi, il ne reste que Yamato.", "vue": [0.68, 0.36, 0.62], "pions": [["toi", 0.865, 0.51], ["allie", 0.815, 0.5, "Warden"], ["ennemi", 0.565, 0.235, "Bebop"], ["ennemi", 0.845, 0.345, "Yamato"]], "fleches": [["ennemi", 0.535, 0.28, 0.524, 0.335, 0.507, 0.38]]}]}
+  "schema": {"type": "scenes", "scenes": [{"legende": "Billy part au mid : en face de toi, il ne reste que Yamato.", "vue": [0.68, 0.36, 0.62], "pions": [["toi", 0.865, 0.51], ["allie", 0.815, 0.5, "Warden"], ["ennemi", 0.565, 0.235, "Billy"], ["ennemi", 0.845, 0.345, "Yamato"]], "fleches": [["ennemi", 0.535, 0.28, 0.524, 0.335, 0.507, 0.38]]}]}
  },
  {
   "titre": "Un trade égal ne l'est pas pour tout le monde",
@@ -444,7 +444,7 @@
   "pour": ["sbires9", "souls9"],
   "groupe": "Premières minutes",
   "niveau": "general",
-  "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1335, "quoi": "Paradox à la wave, Warden aux tirs"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1541, "quoi": "le plus fort en combat attaque"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1500, "quoi": "au mid, les sbires sont groupés"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1590, "quoi": "celui qui encaisse devant"}],
+  "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1298, "quoi": "Rat King à la wave, Drifter aux tirs"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1541, "quoi": "le plus fort en combat attaque"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1500, "quoi": "au mid, les sbires sont groupés"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1590, "quoi": "celui qui encaisse devant"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "Paradox bombe la wave, son allié tire sur le héros.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 45, 72, "Paradox"], ["allie", 62, 64, "Warden"], ["sbires_e", 49, 47], ["ennemi", 65, 32, "Haze"]], "fleches": [["tir toi", 45.8, 64, 47.5, 55], ["allie", 62.5, 56, 64.4, 40]], "zones": [["violet", 49, 47, 8]], "textes": [[33, 48, "Ta bombe", "violet"]]}]}
  },
  {
@@ -634,10 +634,10 @@
   "erreur": "Acheter toujours le même, sans regarder qui est en face.",
   "details": "AVG prend parfois Monster Rounds avant High-Velocity Rounds, quand il veut faire tomber le Guardian vite. Rebuttal ne sert que si tu réussis tes parrys. Tous coûtent 800 souls.",
   "pour": ["souls9", "structures"],
-  "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1739, "quoi": "l'objet qui sert ton plan"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1855, "quoi": "Monster Rounds pour le Guardian"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1415, "quoi": "Rebuttal contre Bebop"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 361, "quoi": "pour les compétences"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 371, "quoi": "pour les headshots"}],
+  "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1739, "quoi": "l'objet qui sert ton plan"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1855, "quoi": "Monster Rounds pour le Guardian"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1399, "quoi": "Rebuttal contre Billy"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 361, "quoi": "pour les compétences"}, {"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 371, "quoi": "pour les headshots"}],
   "groupe": "Achats",
   "niveau": "intermediaire",
-  "schema": {"type": "choix", "lignes": [["guardian", "Faire tomber leur Guardian", "Monster Rounds", "Monster Rounds"], ["signe balle", "Faire des headshots", "Headshot Booster", "Headshot Booster"], ["signe eclair", "Attaquer avec tes compétences", "Mystic Burst", "Mystic Burst"], ["Bebop", "Bebop en face", "Rebuttal", "Rebuttal, si tu sais parer"]]}
+  "schema": {"type": "choix", "lignes": [["guardian", "Faire tomber leur Guardian", "Monster Rounds", "Monster Rounds"], ["signe balle", "Faire des headshots", "Headshot Booster", "Headshot Booster"], ["signe eclair", "Attaquer avec tes compétences", "Mystic Burst", "Mystic Burst"], ["Billy", "Billy en face", "Rebuttal", "Rebuttal, si tu sais parer"]]}
  },
  {
   "titre": "Grosse wave sous ton Guardian : reste à l'abri",

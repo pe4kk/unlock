@@ -3,7 +3,7 @@
   "id": "gqufCrjMaOY",
   "titre": "Rank #1 Player Teaches How To Win Lane!",
   "chaine": "AVG",
-  "publiee": "",
+  "publiee": "2026-10-12",
   "duree": null,
   "vues": null,
   "statut": "a_voir",
@@ -224,7 +224,7 @@
     "debut": 900,
     "fin": 1200,
     "modele": "gemini-3-flash-preview",
-    "resume": "Dans cet extrait, l'auteur explique comment réagir face à une lane perdue d'avance, notamment en 1v2. Il démontre par l'exemple qu'abandonner son coéquipier passif pour gank le milieu peut créer un avantage économique massif pour ce dernier (600 souls d'avance en solo farm) tout en débloquant la carte. La seconde partie se concentre sur la théorie de l'Ult Advantage : posséder son Ultimate quand l'adversaire ne l'a plus oblige à engager un combat. Il insiste sur le fait que rester passif avec un avantage revient à laisser l'ennemi revenir dans la partie. Enfin, il rappelle que certains héros comme Seven ou Mo & Krill ont peu de dégâts sur les structures en early game, ce qui autorise des rotations prolongées sans perdre sa tour.",
+    "resume": "Dans cet extrait, l'auteur explique comment réagir face à une lane perdue d'avance, notamment en 1v2. Il démontre par l'exemple qu'abandonner son coéquipier passif pour gank le milieu peut créer un avantage économique massif pour ce dernier (600 souls d'avance en solo farm) tout en débloquant la carte. La seconde partie se concentre sur la théorie de l'Ult Advantage : posséder son Ultimate quand l'adversaire ne l'a plus oblige à engager un combat. Il insiste sur le fait que rester passif avec un avantage revient à laisser l'ennemi revenir dans la partie. Enfin, il rappelle que certains héros comme Celeste ou Mina ont peu de dégâts sur les structures en early game, ce qui autorise des rotations prolongées sans perdre sa tour.",
     "deroule": [
      {
       "minute": "15:00",
@@ -232,7 +232,7 @@
      },
      {
       "minute": "15:15",
-      "quoi": "Analyse de la situation en 1v2 : le coéquipier (Bebop) est passif et les ennemis sont trop mobiles."
+      "quoi": "Analyse de la situation en 1v2 : le coéquipier (Billy) est passif et les ennemis sont trop mobiles."
      },
      {
       "minute": "15:30",
@@ -240,7 +240,7 @@
      },
      {
       "minute": "15:45",
-      "quoi": "Évaluation de la menace sur la tour : Seven et Mo & Krill ne sont pas dangereux pour les structures tôt dans la partie."
+      "quoi": "Évaluation de la menace sur la tour : Celeste et Mina ne sont pas dangereux pour les structures tôt dans la partie."
      },
      {
       "minute": "16:00",
@@ -248,7 +248,7 @@
      },
      {
       "minute": "16:15",
-      "quoi": "Analyse économique : Bebop a pris 600 souls d'avance en farmant seul sous sa tour."
+      "quoi": "Analyse économique : Billy a pris 600 souls d'avance en farmant seul sous sa tour."
      },
      {
       "minute": "16:30",
@@ -304,7 +304,7 @@
      },
      {
       "minute": "19:45",
-      "quoi": "Transition vers une nouvelle analyse de gameplay sur une partie avec Abrams."
+      "quoi": "Transition vers une nouvelle analyse de gameplay sur une partie avec Rat King."
      }
     ]
    },
@@ -312,7 +312,7 @@
     "debut": 1200,
     "fin": 1500,
     "modele": "gemini-3-flash-preview",
-    "resume": "L'extrait présente une analyse approfondie de la phase de lane dans Deadlock. L'auteur insiste sur le fait que la victoire commence dès le chargement de la partie par l'identification de la win condition spécifique au matchup. En prenant l'exemple d'un duo Paradox et Shiv, il montre comment adapter sa stratégie en fonction des adversaires et de leurs déplacements sur la carte. Il propose une répartition des rôles claire : un héros se concentre sur le poke tandis que l'autre gère la wave pour mettre la pression sur le Guardian. L'analyse spatiale est cruciale, notamment au milieu de la carte où les camions offrent des opportunités de combats au corps à corps. L'auteur explique comment utiliser ces éléments de décor pour forcer des échanges avantageux si le héros est plus fort en combat rapproché. Enfin, il mentionne l'importance de l'itemisation réactive pour contrer des héros spécifiques.",
+    "resume": "L'extrait présente une analyse approfondie de la phase de lane dans Deadlock. L'auteur insiste sur le fait que la victoire commence dès le chargement de la partie par l'identification de la win condition spécifique au matchup. En prenant l'exemple d'un duo Rat King et Drifter, il montre comment adapter sa stratégie en fonction des adversaires et de leurs déplacements sur la carte. Il propose une répartition des rôles claire : un héros se concentre sur le poke tandis que l'autre gère la wave pour mettre la pression sur le Guardian. L'analyse spatiale est cruciale, notamment au milieu de la carte où les camions offrent des opportunités de combats au corps à corps. L'auteur explique comment utiliser ces éléments de décor pour forcer des échanges avantageux si le héros est plus fort en combat rapproché. Enfin, il mentionne l'importance de l'itemisation réactive pour contrer des héros spécifiques.",
     "deroule": [
      {
       "minute": "20:00",
@@ -336,15 +336,15 @@
      },
      {
       "minute": "21:15",
-      "quoi": "Analyse de la lane spécifique : Paradox et Shiv contre Yamato et Bebop."
+      "quoi": "Analyse de la lane spécifique : Rat King et Drifter contre Billy et son allié."
      },
      {
       "minute": "21:30",
-      "quoi": "Observation d'un lane swap ennemi : Bebop (Billy) arrive sur la lane."
+      "quoi": "Observation d'un lane swap ennemi : Billy arrive sur la lane."
      },
      {
       "minute": "21:45",
-      "quoi": "Définition de la stratégie de duo : Paradox poke, Shiv clear la wave."
+      "quoi": "Définition de la stratégie de duo : Drifter poke, Rat King clear la wave."
      },
      {
       "minute": "22:00",
@@ -364,11 +364,11 @@
      },
      {
       "minute": "23:00",
-      "quoi": "Explication du contrôle d'espace via la Scrap Grenade de Shiv."
+      "quoi": "Explication du contrôle d'espace via la Scrap Grenade de Rat King."
      },
      {
       "minute": "23:15",
-      "quoi": "Analyse de l'impossibilité pour Bebop d'approcher la wave sans subir de dégâts."
+      "quoi": "Analyse de l'impossibilité pour Billy d'approcher la wave sans subir de dégâts."
      },
      {
       "minute": "23:30",
@@ -380,7 +380,7 @@
      },
      {
       "minute": "24:00",
-      "quoi": "Évaluation de la force de Shiv (Drifter) en combat rapproché par rapport aux ennemis."
+      "quoi": "Évaluation de la force de Drifter en combat rapproché par rapport aux ennemis."
      },
      {
       "minute": "24:15",
@@ -392,7 +392,7 @@
      },
      {
       "minute": "24:45",
-      "quoi": "Mention de l'objet Rebuttal comme contre direct aux capacités de Bebop."
+      "quoi": "Mention de l'objet Rebuttal comme contre direct aux capacités de Billy."
      }
     ]
    },
@@ -1226,7 +1226,7 @@
    "vu": null,
    "theme": "lane",
    "importance": 3,
-   "details": "Dans l'exemple, Paradox quitte Bebop car Seven et Mo & Krill sont trop 'slippery'. Rester ne ferait que te faire perdre lentement.",
+   "details": "Dans l'exemple, Drifter quitte Billy car Celeste et Mina sont trop 'slippery'. Rester ne ferait que te faire perdre lentement.",
    "pourquoi": "Rester sur une lane perdue sans pouvoir kill ne fait que gaspiller ton temps et tes ressources.",
    "phase": "lane",
    "etat": "derriere"
@@ -1237,12 +1237,12 @@
    "situation": "Tu hésites à quitter ta lane pour gank de peur de perdre ton Guardian.",
    "conseil": "Évalue la capacité de tes adversaires à détruire les structures tôt dans la partie avant de pivoter.",
    "erreur": "Croire que n'importe quel duo peut détruire une tour en 30 secondes à la minute 2.",
-   "passage": "Seven and Mo & Krill are not very lethal to the tower early game.",
+   "passage": "Celeste and Mina are not very lethal to the tower early game.",
    "seconde": 940,
    "vu": null,
    "theme": "matchup",
    "importance": 2,
-   "details": "Seven et Mo & Krill ne sont pas létaux contre les tours en early game. Tu peux donc t'absenter sans risque majeur.",
+   "details": "Celeste et Mina ne sont pas létaux contre les tours en early game. Tu peux donc t'absenter sans risque majeur.",
    "pourquoi": "Certains héros ont besoin d'objets ou de niveaux pour infliger de vrais dégâts aux structures.",
    "phase": "lane",
    "etat": "peu_importe"
@@ -1258,7 +1258,7 @@
    "vu": null,
    "theme": "economie",
    "importance": 3,
-   "details": "En laissant Bebop seul, il a pris 600 souls d'avance sur ses deux adversaires car il n'avait plus à partager le farm avec Paradox.",
+   "details": "En laissant Billy seul, il a pris 600 souls d'avance sur ses deux adversaires car il n'avait plus à partager le farm avec Drifter.",
    "pourquoi": "Le partage des souls en duo ralentit la progression individuelle ; un solo farm sous tour est très rentable.",
    "phase": "lane",
    "etat": "peu_importe"
@@ -1274,7 +1274,7 @@
    "vu": null,
    "theme": "macro",
    "importance": 2,
-   "details": "Paradox a tué le mid puis Abrams (Rat King), changeant totalement l'issue de la partie globale.",
+   "details": "Drifter a aidé à tuer au mid, puis tué un ennemi sur une autre lane, changeant totalement l'issue de la partie globale.",
    "pourquoi": "Une rotation réussie compense largement la perte potentielle de quelques points de vie sur ta tour d'origine.",
    "phase": "lane",
    "etat": "peu_importe"
@@ -1290,7 +1290,7 @@
    "vu": null,
    "theme": "etat_d_esprit",
    "importance": 1,
-   "details": "Bebop est mort en tentant un 1v2 alors qu'il aurait dû juste farm sous tour. C'est un risque à accepter lors d'un gank.",
+   "details": "Billy est mort en tentant un 1v2 alors qu'il aurait dû juste farm sous tour. C'est un risque à accepter lors d'un gank.",
    "pourquoi": "Tu ne peux pas contrôler les actions de tes alliés, seulement l'impact global que tu apportes.",
    "phase": "toute_la_partie",
    "etat": "derriere"
@@ -1427,7 +1427,7 @@
    "heros": "general",
    "type": "mecanique",
    "situation": "Tu cherches quoi faire sur la carte.",
-   "conseil": "Suis la hiérarchie des objectifs : camps à 2min, caisses à 3min, buffs/super boxes à 7min, urne à 10min.",
+   "conseil": "Suis la hiérarchie des objectifs : camp à 2 min, caisses à 3 min, buff, camps et super boxes à 5 min, sinners à 8 min, buff et urne à 10 min, rift vers 12 min.",
    "erreur": "Errer sans but sur la carte sans respecter les timings d'apparition des ressources.",
    "passage": "Objectives in Deadlock: 2:00 camps, 3:00 boxes...",
    "seconde": 1175,
@@ -1450,7 +1450,7 @@
    "vu": null,
    "theme": "lane",
    "importance": 1,
-   "details": "L'auteur s'apprête à analyser une lane avec Abrams (Rat King).",
+   "details": "L'auteur s'apprête à analyser une lane avec Rat King.",
    "pourquoi": "Le matchup dicte si tu dois push la wave ou simplement la tenir.",
    "phase": "lane",
    "etat": "peu_importe"
@@ -1498,7 +1498,7 @@
    "vu": null,
    "theme": "lane",
    "importance": 2,
-   "details": "Dans l'exemple, Paradox et Shiv analysent leur avantage contre Yamato et Bebop.",
+   "details": "Dans l'exemple, Rat King et Drifter analysent leur avantage contre Billy et son allié.",
    "pourquoi": "Cela permet de décider si tu dois jouer agressif ou défensif avant même le premier tir.",
    "phase": "lane",
    "etat": "peu_importe"
@@ -1514,13 +1514,13 @@
    "vu": null,
    "theme": "lane",
    "importance": 2,
-   "details": "L'auteur remarque que Bebop (Billy) a échangé sa place avec Yamato pour venir au mid.",
+   "details": "L'auteur remarque que Billy a échangé sa place avec Yamato pour venir au mid.",
    "pourquoi": "Un changement d'adversaire change radicalement la win condition de la lane.",
    "phase": "lane",
    "etat": "peu_importe"
   },
   {
-   "heros": "Paradox",
+   "heros": "general",
    "type": "principe",
    "situation": "Tu es en duo sur une lane avec un héros qui a un bon clear de wave.",
    "conseil": "Répartis les rôles : laisse ton partenaire vider les waves rapidement pendant que tu te concentres sur le poke des héros ennemis.",
@@ -1530,7 +1530,7 @@
    "vu": null,
    "theme": "lane",
    "importance": 3,
-   "details": "Paradox doit infliger des dégâts aux héros pendant que Shiv utilise ses grenades sur les sbires.",
+   "details": "Drifter doit infliger des dégâts aux héros pendant que Rat King utilise ses grenades sur les sbires.",
    "pourquoi": "Cela maximise la pression sur les adversaires tout en assurant que la wave avance vers leur tour.",
    "phase": "lane",
    "etat": "peu_importe"
@@ -1538,7 +1538,7 @@
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Tu joues Shiv (Drifter) et tu veux vider la wave rapidement.",
+   "situation": "Tu joues Rat King et tu veux vider la wave rapidement.",
    "conseil": "Utilise ta Scrap Grenade sur chaque wave de sbires pour maintenir une pression constante.",
    "erreur": "Garder ses capacités uniquement pour les héros et galérer à tuer les sbires à l'arme.",
    "passage": "I'll scrap grenade the wave every wave",
@@ -1594,7 +1594,7 @@
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Contre des cibles larges comme Bebop, le tir à distance est plus facile, mais le CQ peut être risqué.",
+   "details": "Contre des cibles larges comme Billy, le tir à distance est plus facile, mais le CQ peut être risqué.",
    "pourquoi": "Certains héros excellent à une distance précise ; forcer cette distance est la clé du duel.",
    "phase": "lane",
    "etat": "peu_importe"
@@ -1610,7 +1610,7 @@
    "vu": null,
    "theme": "lane",
    "importance": 2,
-   "details": "La Scrap Grenade de Shiv crée une zone de danger que Bebop ne peut pas traverser sans prendre cher.",
+   "details": "La Scrap Grenade de Rat King crée une zone de danger que Billy ne peut pas traverser sans prendre cher.",
    "pourquoi": "Le contrôle d'espace empêche l'ennemi de last hit et de deny tes orbes.",
    "phase": "lane",
    "etat": "peu_importe"
@@ -1650,7 +1650,7 @@
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Tu joues un héros fort en combat rapproché comme Shiv.",
+   "situation": "Tu joues un héros fort en combat rapproché comme Drifter.",
    "conseil": "Identifie les moments où tu es intrinsèquement plus fort que tes deux adversaires réunis en combat rapproché.",
    "erreur": "Avoir peur d'engager alors qu'on a l'avantage statistique au corps à corps.",
    "passage": "Drifter is stronger than both of these characters in close quarters",
@@ -1658,7 +1658,7 @@
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Shiv (Drifter) est décrit comme plus fort que Yamato et Bebop en CQ dans cette phase.",
+   "details": "Drifter est décrit comme plus fort que Billy et son allié en CQ dans cette phase.",
    "pourquoi": "Connaître son pic de puissance permet de jouer avec une agressivité calculée.",
    "phase": "lane",
    "etat": "peu_importe"
@@ -1698,8 +1698,8 @@
   {
    "heros": "general",
    "type": "build",
-   "situation": "Tu affrontes un Bebop (Billy) et tu veux contrer ses capacités.",
-   "conseil": "Achète l'objet Rebuttal pour contrer efficacement les sorts de Bebop.",
+   "situation": "Tu affrontes Billy et tu veux contrer ses capacités.",
+   "conseil": "Achète l'objet Rebuttal pour contrer efficacement les sorts de Billy.",
    "erreur": "Suivre un build prédéfini sans regarder les héros en face.",
    "passage": "rebuttal counters Billy",
    "seconde": 1485,
@@ -1730,7 +1730,7 @@
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Tu as une compétence de zone comme la Scrap Grenade de Bebop.",
+   "situation": "Tu as une compétence de zone comme la Scrap Grenade de Rat King.",
    "conseil": "Lance ta grenade de manière à ce qu'elle explose au centre du pack de sbires dès qu'ils s'arrêtent.",
    "erreur": "",
    "passage": "Your grenade will effectively be hitting like two or three or even four minions at a time.",

@@ -892,7 +892,7 @@
    "id": "WXtUARTbHW8",
    "titre": "VIOLET movement tech explained in 10 minutes",
    "chaine": "pinnkpawz",
-   "publiee": "",
+   "publiee": "2026-10-17",
    "duree": null,
    "vues": null,
    "statut": "vue",
@@ -1108,7 +1108,7 @@
    "id": "cvj2B44dt10",
    "titre": "How to Win Your Lane in Deadlock (Even From Behind)",
    "chaine": "Metro Deadlock",
-   "publiee": "",
+   "publiee": "2026-11-24",
    "duree": null,
    "vues": null,
    "statut": "a_voir",
@@ -1253,7 +1253,7 @@
    "id": "gqufCrjMaOY",
    "titre": "Rank #1 Player Teaches How To Win Lane!",
    "chaine": "AVG",
-   "publiee": "",
+   "publiee": "2026-10-12",
    "duree": null,
    "vues": null,
    "statut": "a_voir",
@@ -1284,13 +1284,13 @@
      "debut": 900,
      "fin": 1200,
      "modele": "gemini-3-flash-preview",
-     "resume": "Dans cet extrait, l'auteur explique comment réagir face à une lane perdue d'avance, notamment en 1v2. Il démontre par l'exemple qu'abandonner son coéquipier passif pour gank le milieu peut créer un avantage économique massif pour ce dernier (600 souls d'avance en solo farm) tout en débloquant la carte. La seconde partie se concentre sur la théorie de l'Ult Advantage : posséder son Ultimate quand l'adversaire ne l'a plus oblige à engager un combat. Il insiste sur le fait que rester passif avec un avantage revient à laisser l'ennemi revenir dans la partie. Enfin, il rappelle que certains héros comme Seven ou Mo & Krill ont peu de dégâts sur les structures en early game, ce qui autorise des rotations prolongées sans perdre sa tour."
+     "resume": "Dans cet extrait, l'auteur explique comment réagir face à une lane perdue d'avance, notamment en 1v2. Il démontre par l'exemple qu'abandonner son coéquipier passif pour gank le milieu peut créer un avantage économique massif pour ce dernier (600 souls d'avance en solo farm) tout en débloquant la carte. La seconde partie se concentre sur la théorie de l'Ult Advantage : posséder son Ultimate quand l'adversaire ne l'a plus oblige à engager un combat. Il insiste sur le fait que rester passif avec un avantage revient à laisser l'ennemi revenir dans la partie. Enfin, il rappelle que certains héros comme Celeste ou Mina ont peu de dégâts sur les structures en early game, ce qui autorise des rotations prolongées sans perdre sa tour."
     },
     {
      "debut": 1200,
      "fin": 1500,
      "modele": "gemini-3-flash-preview",
-     "resume": "L'extrait présente une analyse approfondie de la phase de lane dans Deadlock. L'auteur insiste sur le fait que la victoire commence dès le chargement de la partie par l'identification de la win condition spécifique au matchup. En prenant l'exemple d'un duo Paradox et Shiv, il montre comment adapter sa stratégie en fonction des adversaires et de leurs déplacements sur la carte. Il propose une répartition des rôles claire : un héros se concentre sur le poke tandis que l'autre gère la wave pour mettre la pression sur le Guardian. L'analyse spatiale est cruciale, notamment au milieu de la carte où les camions offrent des opportunités de combats au corps à corps. L'auteur explique comment utiliser ces éléments de décor pour forcer des échanges avantageux si le héros est plus fort en combat rapproché. Enfin, il mentionne l'importance de l'itemisation réactive pour contrer des héros spécifiques."
+     "resume": "L'extrait présente une analyse approfondie de la phase de lane dans Deadlock. L'auteur insiste sur le fait que la victoire commence dès le chargement de la partie par l'identification de la win condition spécifique au matchup. En prenant l'exemple d'un duo Rat King et Drifter, il montre comment adapter sa stratégie en fonction des adversaires et de leurs déplacements sur la carte. Il propose une répartition des rôles claire : un héros se concentre sur le poke tandis que l'autre gère la wave pour mettre la pression sur le Guardian. L'analyse spatiale est cruciale, notamment au milieu de la carte où les camions offrent des opportunités de combats au corps à corps. L'auteur explique comment utiliser ces éléments de décor pour forcer des échanges avantageux si le héros est plus fort en combat rapproché. Enfin, il mentionne l'importance de l'itemisation réactive pour contrer des héros spécifiques."
     },
     {
      "debut": 1500,
@@ -1866,7 +1866,7 @@
    "id": "z_qu1o2SxIc",
    "titre": "All About Healing Snacks In 3 Minutes",
    "chaine": "Rejuv",
-   "publiee": "",
+   "publiee": "2026-10-08",
    "duree": null,
    "vues": null,
    "statut": "vue",

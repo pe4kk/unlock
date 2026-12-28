@@ -127,7 +127,7 @@ Additionne tes souls et celles de ton allié, puis compare avec leurs deux joueu
 
 Au chargement, regarde les quatre héros de ta lane. Demande-toi qui gagne de près et qui gagne de loin. Puis reste à la distance qui t'arrange.
 
-**Détails :** Paradox tire de loin : garde tes distances, surtout contre un gros héros comme Bebop, facile à toucher. Violet se bat de plus près, d'après Shotty.
+**Détails :** Paradox tire de loin : garde tes distances, surtout contre un gros héros comme Billy, facile à toucher. Violet se bat de plus près, d'après Shotty.
 
 **Erreur fréquente :** T'approcher avec un héros qui tire loin : tu perds ton avantage et tu lui offres son combat préféré.
 
@@ -145,7 +145,7 @@ Au chargement, regarde les quatre héros de ta lane. Demande-toi qui gagne de pr
 
 Dès le départ, regarde la carte et vois qui va sur quelle lane. Dis-le à ton allié : votre plan dépend d'eux.
 
-**Détails :** Dans l'exemple, Bebop part au mid. AVG comprend tout de suite que leur Guardian peut tomber vite.
+**Détails :** Dans l'exemple, Billy part au mid. AVG comprend tout de suite que leur Guardian peut tomber vite.
 
 **Erreur fréquente :** Découvrir ton adversaire au moment où il te tire dessus.
 
@@ -614,7 +614,7 @@ Celui qui tue le plus vite les sbires s'occupe de la wave. L'autre tire sur les 
 
 **Corrige :** sbires tués à 9 min, souls à 9 min
 
-▶ [Rank #1 Player Teaches Lane (AVG), 22:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1335s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 21:38](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1298s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 25:41](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1541s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 25:00](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1500s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 26:30](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1590s)  
@@ -907,7 +907,7 @@ Demande-toi ce que tu veux faire sur cette lane, puis achète l'objet qui t'y ai
 
 ▶ [Rank #1 Player Teaches Lane (AVG), 28:59](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1739s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 30:55](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1855s)  
-▶ [Rank #1 Player Teaches Lane (AVG), 23:35](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1415s)  
+▶ [Rank #1 Player Teaches Lane (AVG), 23:19](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1399s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 6:01](https://www.youtube.com/watch?v=cvj2B44dt10&t=361s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 6:11](https://www.youtube.com/watch?v=cvj2B44dt10&t=371s)  
 

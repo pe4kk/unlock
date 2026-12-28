@@ -204,7 +204,7 @@
   "titre": "Avant d'aller aider, choisis la bonne cible",
   "quoi_faire": "Va vers un ennemi trop avancé ou fragile. S'il est au fond, collé à son Guardian, choisis une autre lane.",
   "erreur": "Attaquer quelqu'un bien protégé chez lui : tu perds ton temps, et ta lane en souffre.",
-  "details": "Dans l'exemple d'AVG, Paradox tue un ennemi au mid, puis un autre sur la lane d'après : deux lanes vont mieux d'un coup.",
+  "details": "Dans l'exemple d'AVG, Drifter aide à tuer au mid, puis tue un ennemi sur la lane d'après : deux lanes vont mieux d'un coup.",
   "pour": ["participation", "souls9"],
   "sources": [{"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 983, "quoi": "deux kills, deux lanes"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 622, "quoi": "trop loin sous son Guardian"}],
   "groupe": "Aller aider",
