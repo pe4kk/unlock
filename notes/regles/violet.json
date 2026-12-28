@@ -114,7 +114,7 @@
   "titre": "Contre les capacités, prends Spirit Resilience",
   "quoi_faire": "Garde ton build, mais regarde ce qui te tue. Si ce sont surtout des capacités, prends Spirit Resilience vers 20 à 25 min.",
   "erreur": "Finir la partie sans aucun objet de défense adapté à l'équipe d'en face.",
-  "details": "Violet de rang Phantom et plus, en décembre 2026 : ceux qui achètent Spirit Resilience entre 20 et 30 min gagnent 54 % de leurs parties (2 588 achats), contre 51 % avec les autres objets du même prix achetés au même moment. Dispel Magic contre Infernus ou Shiv et Counterspell contre Lash ne gagnent ni plus ni moins que les autres : prends-les si leurs effets sont ton vrai problème. Contre Haze, évite Metal Skin : 36 % (229 achats), contre 51 %. C'est un indice, pas une preuve.",
+  "details": "Violet de rang Phantom et plus, en décembre 2026 : ceux qui achètent Spirit Resilience entre 20 et 30 min gagnent 54 % de leurs parties (2 588 achats), contre 51 % avec les autres objets du même prix achetés au même moment. Dispel Magic contre Infernus ou Shiv et Counterspell contre Lash ne gagnent ni plus ni moins que les autres : prends-les si leurs effets sont ton vrai problème. Contre Haze, pas de Metal Skin par réflexe : 36 % (229 achats), contre 51 %, peut-être parce qu'on l'achète quand on perd déjà. C'est un indice, pas une preuve.",
   "pour": ["morts"],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2015, "quoi": "lire d'où viennent les dégâts"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 93, "quoi": "contre les contrôles"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 2015, "quoi": "enlever les effets"}],
   "groupe": "Objets",

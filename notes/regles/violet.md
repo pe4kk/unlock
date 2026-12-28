@@ -152,7 +152,7 @@ Garde le pinceau vers le bas, sous tes pieds ou derrière toi, et saute dessus d
 
 Garde ton build, mais regarde ce qui te tue. Si ce sont surtout des capacités, prends Spirit Resilience vers 20 à 25 min.
 
-**Détails :** Violet de rang Phantom et plus, en décembre 2026 : ceux qui achètent Spirit Resilience entre 20 et 30 min gagnent 54 % de leurs parties (2 588 achats), contre 51 % avec les autres objets du même prix achetés au même moment. Dispel Magic contre Infernus ou Shiv et Counterspell contre Lash ne gagnent ni plus ni moins que les autres : prends-les si leurs effets sont ton vrai problème. Contre Haze, évite Metal Skin : 36 % (229 achats), contre 51 %. C'est un indice, pas une preuve.
+**Détails :** Violet de rang Phantom et plus, en décembre 2026 : ceux qui achètent Spirit Resilience entre 20 et 30 min gagnent 54 % de leurs parties (2 588 achats), contre 51 % avec les autres objets du même prix achetés au même moment. Dispel Magic contre Infernus ou Shiv et Counterspell contre Lash ne gagnent ni plus ni moins que les autres : prends-les si leurs effets sont ton vrai problème. Contre Haze, pas de Metal Skin par réflexe : 36 % (229 achats), contre 51 %, peut-être parce qu'on l'achète quand on perd déjà. C'est un indice, pas une preuve.
 
 **Erreur fréquente :** Finir la partie sans aucun objet de défense adapté à l'équipe d'en face.
 
