@@ -53,7 +53,7 @@ function essayerDeTraduire(s, fond = 0) {
       const parties = m.slice(1).map(x => { const [t, ok] = traduireLeMorceau(x, fond + 1); sur &&= ok; return t; });
       const r = [avecCasse(s, en.replace(/\{(\d)\}/g, (_, n) => parties[n - 1] ?? "")), sur];
       if (sur) return garder(r);
-      if (fixe >= 12) mieux ??= r;  // trop peu de mots sûrs : mieux vaut tout le français qu'un mélange
+      if (fixe >= 12 || fixe >= 4 && !m.slice(1).some(x => FRANCAIS.test(x))) mieux ??= r;  // trop peu de mots sûrs : mieux vaut tout le français qu'un mélange
     }
     const phrases = s.split(PHRASES);
     if (phrases.length > 1) {

@@ -33,7 +33,7 @@ def avec_casse(modele, s):
 
 class Dictionnaire:
     def __init__(self, dico):
-        self.exacts, self.motifs, self.faits = {}, [], {}
+        self.dico, self.exacts, self.motifs, self.faits = dico, {}, [], {}
         self.mots = {m for en in dico.values() for m in MINUSCULES.findall(en)}
         for fr, en in dico.items():
             cle = propre(fr).strip()
@@ -72,7 +72,7 @@ class Dictionnaire:
                 r = avec_casse(s, re.sub(r"\{(\d)\}", lambda n: parties[int(n[1]) - 1][0] if int(n[1]) <= len(parties) else "", en)), all(ok for _, ok in parties)
                 if r[1]:
                     return r
-                mieux = mieux or (r if fixe <= -12 else None)  # trop peu de mots sûrs : mieux vaut tout le français qu'un mélange
+                mieux = mieux or (r if fixe <= -12 or fixe <= -4 and not any(map(FRANCAIS.search, m.groups())) else None)  # trop peu de mots sûrs : mieux vaut tout le français qu'un mélange
             phrases = PHRASES.split(s)
             if len(phrases) > 1:
                 l = [self.morceau(p, fond + 1) for p in phrases]

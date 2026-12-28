@@ -1,0 +1,101 @@
+"""L'anglais : tout ce que le joueur lit a sa traduction, et la page traduit comme la pop-up."""
+import json
+import re
+import shutil
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+
+import coach
+import langue
+import traduction
+
+ICI = Path(__file__).resolve().parent
+
+
+class Textes(unittest.TestCase):
+    def test_tout_est_traduit(self):
+        """En échec ? « python3 traduction.py » donne la liste, prête à remplir dans interface/anglais/."""
+        self.assertEqual(traduction.manquants(), {})
+
+    def test_les_parties_changeantes_se_retrouvent(self):
+        for fr, en in langue.lire().items():
+            places = set(re.findall(r"\{(\d)\}", en))
+            self.assertLessEqual({int(p) for p in places}, set(range(1, fr.count("{}") + 1)), fr)
+            self.assertNotIn("{}", en, fr)
+
+    def test_un_texte_oublie_se_voit(self):
+        d = langue.Dictionnaire({"Bonjour": "Hello"})
+        self.assertIn("Achète avant de repartir te battre.", traduction.manquants(d)["page.json"])
+
+
+class Dictionnaire(unittest.TestCase):
+    d = langue.livre()
+
+    def verifier(self, cas):
+        for fr, en in cas.items():
+            self.assertEqual(self.d.traduire(fr), en)
+
+    def test_phrases_composees(self):
+        self.verifier({
+            "12:34, tué par Haze": "12:34, killed by Haze",
+            "Sur la lane jaune, côté ennemi": "In the yellow lane, on the enemy side",
+            "Seul contre 2 chez eux": "Alone against 2 on their side",
+            "1\u202f600 souls non dépensées": "1,600 unspent souls",
+            "À lire après : Une structure vaut plus qu'un kill": "Read later: A structure is worth more than a kill",
+            "À 3 contre 5. Vous aviez 13 % de chances de le gagner : vous étiez moins nombreux. 3 morts chez vous, 0 chez eux.":
+                "3 against 5. You had a 13% chance of winning it: you were outnumbered. 3 deaths on your side, 0 on theirs.",
+            "de 25:00 à 30:00, vos 3\u202f200 souls de retard deviennent 3\u202f900 d'avance.": "from 25:00 to 30:00, your 3,200 soul deficit turns into a 3,900 soul lead."})
+
+    def test_ce_qui_n_est_pas_connu_reste_en_francais(self):
+        self.verifier({"Un texte jamais écrit nulle part.": "Un texte jamais écrit nulle part.", "Haze": "Haze", "": "", "12:34": "12:34"})
+
+    def test_dictionnaire_abime(self):
+        for brut in (b"[]", b'{"a": 1}', b'{"a": ""}', b"pas du json"):
+            with self.assertRaises(ValueError):
+                langue.valide(brut)
+
+    @unittest.skipUnless(shutil.which("node"), "Node n'est pas installé")
+    def test_la_page_traduit_comme_la_pop_up(self):
+        textes = [x for f in ("partie-exemple", "exemple", "exemple-resume", "public", "journal")
+                  for x in traduction.textes_des_donnees(json.loads((ICI / f"telephone/{f}.json").read_text("utf-8")))]
+        script = """Object.defineProperty(globalThis, "navigator", {value: {language: "en"}, configurable: true});
+            const L = require(process.argv[1]), fs = require("fs"), {dico, textes} = JSON.parse(fs.readFileSync(0));
+            L.ajouterTraductions(dico); process.stdout.write(JSON.stringify(textes.map(L.traduire)));"""
+        r = subprocess.run(["node", "-e", script, str(ICI / "interface/langue.js")], input=json.dumps({"dico": langue.lire(), "textes": textes}).encode(), capture_output=True, check=True)
+        self.assertGreater(len(textes), 500)
+        self.assertEqual(json.loads(r.stdout), [self.d.traduire(x) for x in textes])
+
+
+class Carnet(unittest.TestCase):
+    def test_seulement_les_nouveaux_textes(self):
+        demandes = []
+
+        class Faux:
+            def json(self, parties, schema):
+                lot = json.loads(parties[1]["text"])
+                demandes.append([x["fr"] for x in lot])
+                if any("panne" in x["fr"] for x in lot):
+                    raise coach.Indisponible("quota")
+                return {"textes": [{"n": x["n"], "en": x["fr"].upper()} for x in lot if "saute" not in x["fr"]] + [{"n": 99, "en": "?"}]}
+        with tempfile.TemporaryDirectory() as d:
+            notes = Path(d)
+            (notes / "videos").mkdir()
+
+            def video(*conseils):
+                (notes / "videos/aaaaaaaaaaa.json").write_text(json.dumps({"video": {"id": "aaaaaaaaaaa"}, "fiches": [{"conseil": c, "seconde": 1} for c in conseils]}), "utf-8")
+            lire = lambda: json.loads((notes / "anglais/aaaaaaaaaaa.json").read_text("utf-8"))
+            video("un", "saute")
+            self.assertEqual(traduction.traduire_carnet(Faux(), notes), (1, 1))
+            self.assertEqual(lire(), {"un": "UN"})
+            video("un", "deux")
+            self.assertEqual(traduction.traduire_carnet(Faux(), notes), (1, 0))
+            self.assertEqual((demandes[-1], lire()), (["deux"], {"un": "UN", "deux": "DEUX"}))
+            video("deux", "en panne")
+            self.assertEqual(traduction.traduire_carnet(Faux(), notes), (0, 1))
+            self.assertEqual(lire(), {"deux": "DEUX"})
+
+
+if __name__ == "__main__":
+    unittest.main()
