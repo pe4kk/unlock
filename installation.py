@@ -19,6 +19,7 @@ from pathlib import Path
 
 import coach
 import compagnon
+import reglages
 
 NOM, ANCIEN_NOM = "Unlock", "Coach Deadlock"
 RACINE = coach.DONNEES.parent  # garde son nom d'origine : la clé et l'historique y sont déjà
@@ -58,32 +59,6 @@ def arreter():
         time.sleep(1)
 
 
-def demander_cle(config):
-    """Demande la clé une seule fois et la teste vraiment avant de l'enregistrer."""
-    cles = coach.lire_cles(coach.DONNEES)
-    while True:
-        if cles.get("gemini"):
-            gemini = coach.Gemini(cles["gemini"], config["ia"]["modeles_commentaire"], 2, 60)
-            try:
-                gemini.json([{"text": "Réponds ok = true."}], coach.objet(ok={"type": "boolean"}))
-                print("Clé Gemini : OK")
-            except coach.CleRefusee as e:
-                print(e)
-                cles = {}
-                continue
-            except coach.Erreur as e:  # quota ou panne : la clé n'est pas en cause
-                print(f"Clé Gemini enregistrée, mais pas encore vérifiée ({e})")
-            coach.enregistrer_cles(cles)
-            return
-        print("\nIl me faut ta clé Gemini, gratuite. J'ouvre la page de Google : crée ou copie ta clé.")
-        webbrowser.open("https://aistudio.google.com/apikey")
-        cle = input("Colle ta clé ici (clic droit), puis Entrée. Entrée seule pour continuer sans : ").strip().strip('"')
-        if not cle:
-            print("Sans clé, tes statistiques marchent, mais pas les vidéos.")
-            return
-        cles = {"gemini": cle}
-
-
 def ps(texte):
     return "'" + str(texte).replace("'", "''") + "'"
 
@@ -97,13 +72,40 @@ def retirer_raccourcis(*noms):
             "-ErrorAction SilentlyContinue } }\n")
 
 
+def console():
+    """Python avec sa fenêtre : Unlock tourne avec pythonw, qui n'en a pas."""
+    avec = Path(sys.executable).with_name("python.exe")
+    return avec if avec.exists() else Path(sys.executable)
+
+
+def garder_les_choix():
+    """Avant de remplacer config.toml, garde ce que le joueur y avait changé. Une seule fois."""
+    if reglages.FICHIER.exists():
+        return
+    try:
+        ancien = coach.lire_toml(PROGRAMME / "config.toml")
+    except (OSError, coach.Erreur):
+        ancien = {}
+    reglages.ecrire(reglages.depuis_config(ancien))
+
+
+def attendre(secondes=40):
+    """Vrai dès que la page répond."""
+    limite = time.time() + secondes
+    while not occupe():
+        if time.time() > limite:
+            return False
+        time.sleep(0.5)
+    return True
+
+
 def raccourcis(python):
     """Bureau, menu Démarrer et démarrage avec Windows."""
     liens = [("Desktop", NOM, python, "compagnon.py"),
              ("Startup", NOM, python, "compagnon.py --discret"),
              ("Programs", NOM, python, "compagnon.py"),
-             ("Programs", NOM + " - mettre à jour", PROGRAMME / "mettre-a-jour.bat", ""),
-             ("Programs", NOM + " - désinstaller", PROGRAMME / "desinstaller.bat", "")]
+             ("Programs", NOM + " - mettre à jour", console(), "installation.py maj --pause"),
+             ("Programs", NOM + " - désinstaller", console(), "installation.py retirer --pause")]
     script = "$ErrorActionPreference = 'Stop'; $w = New-Object -ComObject WScript.Shell\n"
     for dossier, nom, cible, options in liens:
         script += (f"$l = $w.CreateShortcut((Join-Path ([Environment]::GetFolderPath({ps(dossier)})) {ps(nom + '.lnk')}))\n"
@@ -124,6 +126,7 @@ def installer():
     print(f"Installation de {NOM}\n")
     arreter()
     coach.recuperer_ancienne_version(anciens_dossiers())
+    garder_les_choix()
     if coach.ICI != PROGRAMME.resolve():
         PROGRAMME.mkdir(parents=True, exist_ok=True)
         for motif in FICHIERS:
@@ -134,8 +137,6 @@ def installer():
         (PROGRAMME / "notes").mkdir(exist_ok=True)
         for nom in ("meilleurs.json", "reperes.json", "etude.json"):  # les repères des très bons joueurs
             shutil.copy2(coach.ICI / "notes" / nom, PROGRAMME / "notes" / nom)
-    config, _ = coach.lire_config()
-    demander_cle(config)
     # L'ancienne version passait par une tâche planifiée : elle ferait double emploi.
     subprocess.run(["schtasks", "/Delete", "/TN", "DeadlockCoach", "/F"], capture_output=True)
     sans_fenetre = Path(sys.executable).with_name("pythonw.exe")
@@ -143,8 +144,11 @@ def installer():
     if powershell(raccourcis(python)):
         print("Les raccourcis n'ont pas pu être créés. Tu peux lancer le coach avec lancer.bat.")
     subprocess.Popen([str(python), str(PROGRAMME / "compagnon.py")], cwd=PROGRAMME)
+    if not attendre():
+        raise coach.Erreur(f"Unlock est installé mais ne démarre pas. Ce qui cloche est écrit dans {coach.DONNEES / 'journal.txt'}")
     print("\nC'est installé. La page s'ouvre dans ton navigateur.\n"
-          "Le coach se lancera tout seul avec Windows : tu n'as plus rien à faire, à part jouer.\n"
+          "Ouvre les Paramètres, en haut à droite : « Tout est prêt ? » te dit s'il reste quelque chose à régler.\n"
+          "Unlock se lance ensuite tout seul avec Windows.\n"
           f"Pour revoir la page : icône « {NOM} » sur ton bureau.")
 
 
@@ -157,15 +161,15 @@ def mettre_a_jour():
         nouveau = next(Path(d).glob("*/installation.py")).parent
         print("Vérification...")
         # Une version cassée ne remplace jamais celle qui marche.
-        if subprocess.run([sys.executable, "-m", "unittest", "-q"], cwd=nouveau).returncode:
+        if subprocess.run([str(console()), "-m", "unittest", "-q"], cwd=nouveau).returncode:
             raise coach.Erreur("La nouvelle version ne passe pas ses tests. Rien n'a été changé.")
-        subprocess.run([sys.executable, "installation.py"], cwd=nouveau, check=True)
+        subprocess.run([str(console()), "installation.py"], cwd=nouveau, check=True)
 
 
 def desinstaller():
     arreter()
     powershell(retirer_raccourcis(NOM, ANCIEN_NOM))
-    print(f"Le coach ne se lancera plus. Pour tout effacer, y compris ta clé et ton historique,\n"
+    print(f"Le coach ne se lancera plus. Pour tout effacer, y compris ton historique,\n"
           f"supprime le dossier {RACINE}")
 
 
@@ -173,7 +177,13 @@ if __name__ == "__main__":
     coach.sorties_utf8()
     if os.name != "nt":
         sys.exit("L'installation automatique est prévue pour Windows. Ailleurs : python compagnon.py")
+    args = [a for a in sys.argv[1:] if a != "--pause"]
+    code = 0
     try:
-        {"": installer, "maj": mettre_a_jour, "retirer": desinstaller}[sys.argv[1] if sys.argv[1:] else ""]()
+        {"": installer, "maj": mettre_a_jour, "retirer": desinstaller}[args[0] if args else ""]()
     except (coach.Erreur, OSError, subprocess.SubprocessError, zipfile.BadZipFile) as e:
-        sys.exit(f"Erreur : {e}")
+        print(f"Erreur : {e}")
+        code = 1
+    if "--pause" in sys.argv:
+        input("\nAppuie sur Entrée pour fermer cette fenêtre. ")
+    sys.exit(code)

@@ -18,6 +18,7 @@ import carnet
 import coach
 import compagnon as c
 import installation
+import reglages
 import recit
 
 NOMS = {1: "Haze", 10: "Paradox"}
@@ -406,11 +407,6 @@ class Boucle(unittest.TestCase):
         with self.assertRaises(urllib.error.HTTPError):
             urllib.request.urlopen(racine + "999.json")
 
-    def test_sans_cle_la_page_le_dit(self):
-        self.comp.cles = {}
-        self.comp.lancer_ia()
-        self.assertIn("Clé Gemini absente", self.comp.ia)
-
     def test_page(self):
         self.comp.publier()
         ailleurs = mock.patch.object(coach, "DONNEES", self.dossier)
@@ -479,14 +475,12 @@ class ReglesEnLigne(unittest.TestCase):
             self.reponses = {"paradox.json": r}
             self.actualiser()
             self.assertEqual(self.en_place(), attendu)
-        self.assertTrue(self.memoire.lire("regles_en_ligne"))
 
     def test_nouvel_essai_rapide_sans_reseau(self):
         self.reponses = {"lane.json": urllib.error.URLError("x")}
         self.actualiser()
         self.assertEqual(self.demandes, ["lane.json"])
         self.assertLess(self.comp.prochaines_regles, time.time() + 600)
-        self.assertIsNone(self.memoire.lire("regles_en_ligne"))
 
     def test_forme_stricte(self):
         source = REGLE["sources"][0]
@@ -501,20 +495,6 @@ class ReglesEnLigne(unittest.TestCase):
                 c.regles_valides(json.dumps(m).encode())
         with self.assertRaises(ValueError):
             c.regles_valides(json.dumps([REGLE]).encode() + b" " * c.TAILLE_REGLES)
-
-    def test_le_pc_ne_regarde_plus_de_videos(self):
-        self.comp.cles = {"gemini": "k"}
-        for en_ligne, videos in ((False, 1), (True, 0)):
-            if en_ligne:
-                self.reponses = {"general.json": [REGLE]}
-            self.actualiser()
-            with mock.patch.object(self.comp, "nourrir", return_value=0) as nourrir, \
-                    mock.patch.object(c, "Memoire", return_value=self.memoire), \
-                    mock.patch.object(c.time, "sleep", side_effect=SystemExit):
-                self.memoire.ecrire("videos", 0)
-                with self.assertRaises(SystemExit):
-                    self.comp.tourner_ia()
-            self.assertEqual(nourrir.call_count, videos)
 
 
 class Carnet(unittest.TestCase):
@@ -630,14 +610,97 @@ class Installation(unittest.TestCase):
         coach.recuperer_ancienne_version([self.ancien("a", 36, "VIEILLE")])
         self.assertEqual(coach.lire_cles(coach.DONNEES), {"gemini": "ACTUELLE"})
 
-    def test_cle_demandee_jusqu_a_ce_qu_elle_marche(self):
-        reponses = [coach.CleRefusee("non"), {"ok": True}]
-        with mock.patch.object(coach.Gemini, "json", side_effect=reponses), \
-                mock.patch("builtins.input", side_effect=["MAUVAISE", ' "BONNE" ']), \
-                mock.patch.object(installation.webbrowser, "open"):
-            installation.demander_cle({"ia": {"modeles_commentaire": ["m"]}})
-        self.assertEqual(coach.lire_cles(coach.DONNEES), {"gemini": "BONNE"})
+    def test_garde_les_choix_de_l_ancien_config(self):
+        programme, fichier = self.racine / "programme", self.racine / "neuf" / "reglages.json"
+        programme.mkdir()
+        (programme / "config.toml").write_text('heros = ["Haze"]\n[compagnon]\ncompte = 0\n[direct]\npopup = false\nduree = 20\ncote = "gauche"\n', "utf-8")
+        with mock.patch.object(installation, "PROGRAMME", programme), mock.patch.object(reglages, "FICHIER", fichier):
+            installation.garder_les_choix()
+            attendu = {"heros": ["Haze"], "popup": False, "duree": 20, "cote": "gauche"}
+            self.assertEqual(reglages.lire(fichier), attendu)
+            (programme / "config.toml").write_text('heros = ["Lash"]\n', "utf-8")
+            installation.garder_les_choix()  # la mise à jour suivante ne change plus rien
+            self.assertEqual(reglages.lire(fichier), attendu)
 
+    def test_premiere_installation_sans_heros_impose(self):
+        fichier = self.racine / "neuf" / "reglages.json"
+        with mock.patch.object(installation, "PROGRAMME", self.racine / "absent"), mock.patch.object(reglages, "FICHIER", fichier):
+            installation.garder_les_choix()
+        self.assertEqual((fichier.exists(), reglages.lire(fichier)), (True, {}))
+
+
+class Reglages(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.dossier = Path(tmp.name)
+        self.fichier = self.dossier / "reglages.json"
+        self.config = {"heros": ["Paradox", "Violet"], "ia": {}, "direct": {"popup": True, "cote": "droite"}}
+        self.comp = c.Compagnon(self.config, {}, None, self.dossier, self.fichier)
+
+    def test_seuls_les_choix_connus_passent(self):
+        for brut in (None, [], {"popup": "non", "cote": "haut", "duree": 900, "heros": [], "compte": -1, "x": 1}, {"heros": "Haze"}, {"heros": [3]}):
+            self.assertEqual(reglages.valides(brut), {})
+        self.assertEqual(reglages.valides({"heros": ["A", "A", "B", "C", "D"]}), {"heros": ["A", "B", "C"]})
+
+    def test_un_choix_s_applique_et_reste(self):
+        self.comp.changer({"popup": False})
+        self.comp.changer({"heros": ["Haze"]})
+        self.assertFalse(self.comp.direct.reglages["popup"])  # le direct lit le même dictionnaire
+        self.assertEqual(self.config["heros"], ["Haze"])
+        self.assertEqual(reglages.lire(self.fichier), {"popup": False, "heros": ["Haze"]})
+
+    def test_les_heros_les_plus_joues_sans_choix(self):
+        parties = [{"heros": h} for h in ("Haze", "Lash", "Haze", "Seven", "Lash", "Haze")]
+        self.comp.choisir_heros(parties[:4])
+        self.assertEqual(self.config["heros"], ["Paradox", "Violet"])  # trop tôt
+        self.comp.choisir_heros(parties)
+        self.assertEqual(self.config["heros"], ["Haze", "Lash"])
+        self.comp.changer({"heros": ["Violet"]})
+        self.comp.choisir_heros(parties)
+        self.assertEqual(self.config["heros"], ["Violet"])
+
+    def test_options_de_lancement(self):
+        vdf = '"x" { "apps" { "570" { "LaunchOptions" "-novid" } "1422450" { "cloud" { "a" "{" } "LaunchOptions" "-high -condebug" } "730" { "LaunchOptions" "-x" } } }'
+        self.assertEqual(reglages.options_de_lancement(vdf), "-high -condebug")
+        self.assertIsNone(reglages.options_de_lancement(vdf.replace('"LaunchOptions" "-high -condebug"', "")))
+        self.assertIsNone(reglages.options_de_lancement(""))
+
+    def test_tout_est_pret(self):
+        def etats(compte=5):
+            return [l["etat"] for l in reglages.controles(self.dossier, compte, 3)]
+        self.assertEqual([l["etat"] for l in reglages.controles(None, None, 0)], ["faire"])
+        self.assertEqual(etats(None), ["ok", "faire", "faire"])
+        jeu, compte = self.dossier / "steamapps/common/Deadlock/game/citadel", self.dossier / "userdata/5/config"
+        (jeu / "cfg").mkdir(parents=True)
+        compte.mkdir(parents=True)
+        self.assertEqual(etats(), ["ok", "ok", "ok", "faire", "voir"])
+        (compte / "localconfig.vdf").write_text('"1422450" { "LaunchOptions" "-condebug" }', "utf-8")
+        for plein, attendu in (("1", "faire"), ("0", "ok")):
+            (jeu / "cfg/video.txt").write_text(f'"VideoConfig" {{ "setting.fullscreen" "{plein}" }}', "utf-8")
+            self.assertEqual(etats(), ["ok", "ok", "ok", "ok", attendu])
+
+    def test_seule_la_page_peut_appuyer(self):
+        serveur = c.servir(self.comp, 0)
+        self.addCleanup(serveur.server_close)
+        self.addCleanup(serveur.shutdown)
+        racine = f"http://127.0.0.1:{serveur.server_port}"
+
+        def appuyer(demande, **entetes):
+            entetes = {"Origin": racine, "Content-Type": "application/json", **entetes}
+            return json.load(urllib.request.urlopen(urllib.request.Request(racine + "/action", json.dumps(demande).encode(), entetes)))
+        self.assertEqual(appuyer({"action": "regler", "choix": {"cote": "gauche"}}), {"ok": True})
+        self.assertEqual(self.config["direct"]["cote"], "gauche")
+        with mock.patch.object(self.comp, "arreter") as arreter:
+            for demande, entetes in (({"action": "arreter"}, {"Origin": "https://site-malveillant.com"}), ({"action": "arreter"}, {"Origin": "null"}),
+                                     ({"action": "arreter"}, {"Content-Type": "text/plain"}), ({"action": "inconnue"}, {}), ([1], {}),
+                                     ({"action": "arreter"}, {"Host": "site-malveillant.com", "Origin": "http://site-malveillant.com"})):
+                with self.assertRaises(urllib.error.HTTPError, msg=(demande, entetes)):
+                    appuyer(demande, **entetes)
+            arreter.assert_not_called()
+            appuyer({"action": "arreter"})
+            time.sleep(.2)
+            arreter.assert_called_once()
 
 
 class Images3D(unittest.TestCase):

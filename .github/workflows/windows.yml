@@ -1,18 +1,36 @@
-# Essaie Unlock sur un vrai Windows : les tests, l'installation, la page et la pop-up. Aucune partie, aucun compte, aucune clé.
+# Essaie Unlock sur un vrai Windows, comme un joueur : tests, installation, page, pop-up, mise à jour, désinstallation.
+# Steam et le jeu sont factices : aucune partie, aucun compte, aucune clé.
 name: Essai Windows
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["*.py", "*.bat", "*.toml", "page.html", ".github/workflows/windows.yml"]
+    paths: ["*.py", "*.bat", "*.toml", "page.html", "interface/pc.js", ".github/**"]
 permissions:
   contents: read
 jobs:
-  essai:
+  parcours:
     runs-on: windows-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Tests
-        run: py -3 -m unittest -q
-        env: {PYTHONUTF8: "0"}
+      - run: py -3 -m unittest -q
+      - run: npm install --no-save --silent playwright
+        env: {PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"}
+      - run: py -3 .github/essai.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: captures, path: captures}
+  sans-python:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Un PC sans Python
+        shell: cmd
+        run: |
+          ren C:\Windows\py.exe py.absent
+          set "PATH=C:\Windows\System32;C:\Windows;C:\Windows\System32\WindowsPowerShell\v1.0;%LocalAppData%\Microsoft\WindowsApps"
+          where winget
+          (echo O& echo.& echo.) | call installer.bat
+          if not exist "%USERPROFILE%\DeadlockCoach\programme\compagnon.py" exit /b 1

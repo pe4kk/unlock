@@ -26,6 +26,7 @@ def page():
     t = t.replace('"/interface/apparence.', '"apparence.')
     t = t.replace('<script src="/interface/schemas.js"></script>\n<script src="/interface/page.js"></script>',
                   "\n".join(f'<script src="{f}"></script>' for f in ("avant.js", "schemas.js", "page.js", "nouveautes.js")))
+    t = t.replace('<script src="/interface/pc.js"></script>\n', "")  # les réglages du PC n'ont rien à faire ici
     assert "/interface/" not in t, "page.html a changé : adapter construire.py"
     return t
 

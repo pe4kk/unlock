@@ -1251,7 +1251,6 @@ async function actualiser() {
   $("message").textContent = d.direct?.partie ? "Partie suivie en direct" : /\d \/ \d/.test(d.message) ? d.message : d.message;
   $("message").title = d.maj ? `Vérifié à ${d.maj}` : "";
   $("message").className = d.direct?.partie ? "direct" : "";
-  $("ia").textContent = [d.ia, d.videos].filter(Boolean).join(". ");
   if (!d.parties) return;
   const contenu = JSON.stringify([d.objectif, d.profils, d.progres, d.dernier, d.suivi, d.profil, d.farm, d.pas, d.parties, d.toutes, d.onglets, d.images, d.direct, d.parties.length ? 0 : d.message]);
   if (contenu === vu) return;

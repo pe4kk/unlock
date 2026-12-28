@@ -11,6 +11,7 @@ import http.client
 import json
 import os
 import re
+import subprocess
 import sys
 import threading
 import time
@@ -28,6 +29,7 @@ import carnet
 import coach
 import direct
 import moteur
+import reglages
 import relecture
 from communs import Erreur
 from relecture import a_analyser
@@ -308,10 +310,12 @@ class Memoire:
 # ---------------------------------------------------------------- compagnon
 
 class Compagnon:
-    def __init__(self, config, cles, memoire, regles):
+    def __init__(self, config, cles, memoire, regles, choix=None):
+        """choix : le fichier où garder les réglages du joueur. Sans lui, rien n'est retenu."""
+        self.choix = choix
         self.config, self.cles, self.memoire, self.dossier_regles = config, cles, memoire, regles
         self.compte = None
-        self.noms, self.message, self.ia, self.videos = {}, "Démarrage", "", ""
+        self.noms, self.message = {}, "Démarrage"
         self.echecs, self.sels_envoyes, self.erreur_historique = {}, set(), False
         self.etat, self.prochaines_regles = {}, 0
         self.bilans, self.vus, self.regles = {}, {}, []
@@ -319,7 +323,7 @@ class Compagnon:
         self.direct = direct.Direct(config.get("direct", {}), lambda: registre(r"Software\Valve\Steam", "SteamPath"),
                                     lambda: self.compte, self.prevenir)
         self.deja, self._memoire_directe = [], None
-        self.reveil = threading.Event()  # l'IA a du nouveau à afficher
+        self.reveil = threading.Event()  # un réglage vient de changer
 
     # -- parties
 
@@ -401,6 +405,7 @@ class Compagnon:
         cle = f"objectif-{self.compte}"
         objectif, dernier = self.memoire.lire(cle) or (None, None)
         if not provisoire:
+            self.choisir_heros(comptees)
             nouveau = analyse.mettre_a_jour(comptees, objectif, dernier, self.config["heros"])
             if nouveau != (objectif, dernier):
                 objectif, dernier = nouveau
@@ -410,7 +415,7 @@ class Compagnon:
         self.vus = {b["id"]: self.memoire.lire(f"direct-{b['id']}") or [] for b in bilans}
         self.bilans, self.regles = {b["id"]: b for b in bilans}, regles
         self.etat = {
-            "message": self.message, "ia": self.ia, "videos": self.videos,
+            "message": self.message,
             "maj": datetime.now().strftime("%H:%M"),
             "onglets": regles,
             "images": {k: self.images.get(k, {}) for k in ("heros", "fonds", "cartes", "competences")},
@@ -420,13 +425,11 @@ class Compagnon:
     # -- règles du cloud
 
     def actualiser_regles(self):
-        """Quelques fois par jour, avec ou sans clé Gemini."""
+        """Quelques fois par jour."""
         if time.time() < self.prochaines_regles:
             return
-        recues, joignable = telecharger_regles(self.config["heros"], self.dossier_regles)
+        _, joignable = telecharger_regles(self.config["heros"], self.dossier_regles)
         self.prochaines_regles = time.time() + (6 * 3600 if joignable else 300)
-        if recues:
-            self.memoire.ecrire("regles_en_ligne", True)
 
     def actualiser_images(self):
         """Une fois par jour : de nouveaux héros et objets sortent régulièrement."""
@@ -519,7 +522,7 @@ class Compagnon:
         steam, debut, n = None, time.time(), 0
         while not (ARRET.exists() and ARRET.stat().st_mtime > debut):
             try:
-                self.actualiser_regles()  # avant l'IA, qui a besoin de savoir si elles existent
+                self.actualiser_regles()
                 try:
                     self.actualiser_images()
                 except (OSError, ValueError, KeyError, http.client.HTTPException) as e:
@@ -537,61 +540,70 @@ class Compagnon:
                     steam = steam or registre(r"Software\Valve\Steam", "SteamPath")
                     cache = Path(steam) / "appcache" / "httpcache" if steam else None
                     self.tour(cache, debut - 24 * 3600, historique=n % (420 // PAUSE) == 0)
-                    if n == 0 or not self.ia:
-                        self.lancer_ia()
             except Exception:  # quoi qu'il arrive, la boucle continue
                 traceback.print_exc(file=sys.stdout)
             if self.compte:
                 n += 1
             if self.reveil.wait(PAUSE):
                 self.reveil.clear()
+                self.actualiser_regles()
                 if self.compte:
                     self.publier()
 
-    # -- IA : les vidéos
+    # -- réglages, depuis la page
 
-    def lancer_ia(self):
-        if not self.cles.get("gemini"):
-            self.ia = "Clé Gemini absente : relance installer.bat pour l'ajouter. Tes statistiques marchent sans elle."
-            return self.reveil.set()
-        self.ia = ""
-        threading.Thread(target=self.tourner_ia, daemon=True).start()
-
-    def dire(self, ia=None, videos=None):
-        self.ia, self.videos = ia if ia is not None else self.ia, videos if videos is not None else self.videos
+    def changer(self, choix):
+        """Enregistre les choix du joueur et les applique tout de suite."""
+        choix = reglages.valides(choix)
+        if self.choix:
+            reglages.ecrire({**reglages.lire(self.choix), **choix}, self.choix)
+        heros = self.config["heros"]
+        reglages.appliquer(self.config, choix)
+        if self.config["heros"] != heros:
+            self.prochaines_regles = 0
         self.reveil.set()
 
-    def tourner_ia(self):
-        memoire = Memoire(coach.DONNEES / "coach.db")
-        echecs = 0
-        while True:
-            pause = 60
-            try:
-                # Règles venues du cloud : regarder aussi ici gaspillerait le quota partagé.
-                if not memoire.lire("regles_en_ligne") and time.time() >= (memoire.lire("videos") or 0):
-                    self.dire(videos="Je regarde de nouvelles vidéos")
-                    vues = self.nourrir(memoire)
-                    echecs = 0
-                    # Rien vu : quota ou panne, on retente plus tôt.
-                    memoire.ecrire("videos", time.time() + (20 if vues else 4) * 3600)
-                    self.dire(ia="", videos="")
-            except coach.CleRefusee:
-                self.dire(ia="Clé Gemini refusée : relance installer.bat pour la remplacer.")
-                return
-            except coach.Indisponible as e:
-                echecs += 1
-                pause = min(600 * 2 ** echecs, 4 * 3600)
-                reprise = datetime.fromtimestamp(time.time() + pause).strftime("%H:%M")
-                print(f"IA indisponible : {e}")
-                self.dire(ia=f"Quota gratuit de Gemini atteint : nouvel essai vers {reprise}.", videos="")
-            except Exception:
-                traceback.print_exc(file=sys.stdout)
-                pause = 600
-            time.sleep(pause)
+    def choisir_heros(self, comptees):
+        """Sans choix du joueur, ses deux héros les plus joués, dès cinq parties."""
+        if not self.choix or len(comptees) < 5 or reglages.lire(self.choix).get("heros"):
+            return
+        nombre = {}
+        for b in comptees[:30]:
+            nombre[b["heros"]] = nombre.get(b["heros"], 0) + 1
+        self.changer({"heros": sorted(nombre, key=lambda h: -nombre[h])[:2]})
 
-    def nourrir(self, memoire):
-        gemini = coach.Gemini(self.cles["gemini"], self.config["ia"]["modeles"])
-        return coach.nourrir(memoire.base, gemini, self.config, self.cles, self.dossier_regles)
+    def pc(self):
+        """Ce que montrent les Paramètres sur le PC."""
+        steam = registre(r"Software\Valve\Steam", "SteamPath")
+        return {"reglages": reglages.depuis_config(self.config), "connus": sorted(self.noms.values()),
+                "controles": reglages.controles(steam, self.compte, len(self.bilans))}
+
+    def tester(self):
+        """Une pop-up d'exemple. Renvoie faux si elle n'a pas pu s'afficher."""
+        try:
+            p = direct.montrer({
+                "titre": "12:34, tué par Haze", "sous_titre": "Exemple : ta vraie pop-up ressemblera à ça", "duree": 10,
+                "cote": self.config.get("direct", {}).get("cote", "droite"), "carte": [.5, .4], "sud": True,
+                "fond": self.fichier("carte", CARTE), "image": self.portrait("Haze"),
+                "points": [{"titre": "Seul contre 2", "texte": "Aucun allié assez près pour t'aider."}]})
+        except OSError as e:
+            print(f"Pop-up impossible : {e}")
+            return False
+        try:
+            return p.wait(3) == 0
+        except subprocess.TimeoutExpired:  # toujours à l'écran : tout va bien
+            return True
+
+    def arreter(self):
+        ARRET.parent.mkdir(parents=True, exist_ok=True)
+        ARRET.write_text("")
+        self.reveil.set()
+
+    def mettre_a_jour(self):
+        """Dans sa propre fenêtre : la mise à jour arrête Unlock, puis le relance."""
+        python = Path(sys.executable).with_name("python.exe")
+        subprocess.Popen([str(python if python.exists() else sys.executable), str(coach.ICI / "installation.py"), "maj", "--pause"],
+                         cwd=coach.ICI, creationflags=getattr(subprocess, "CREATE_NEW_CONSOLE", 0))
 
 
 # ---------------------------------------------------------------- page locale
@@ -626,6 +638,8 @@ def servir(compagnon, port=PORT):
                 if partie is None:
                     return self.send_error(404)
                 corps, genre = json.dumps(partie).encode(), "application/json"
+            elif self.path == "/pc.json":
+                corps, genre = json.dumps(compagnon.pc()).encode(), "application/json"
             elif self.path in pages:
                 corps, genre = pages[self.path]
             else:
@@ -635,6 +649,38 @@ def servir(compagnon, port=PORT):
             self.send_header("Content-Length", str(len(corps)))
             self.end_headers()
             self.wfile.write(corps)
+
+        def do_POST(self):
+            """Les boutons des Paramètres. Seule la page d'Unlock a le droit d'appuyer dessus, jamais un autre site."""
+            origine, hote = self.headers.get("Origin"), self.headers.get("Host")
+            if (origine != f"http://{hote}" or (hote or "").split(":")[0] not in ("127.0.0.1", "localhost")
+                    or self.headers.get("Content-Type") != "application/json"):
+                return self.send_error(403)
+            try:
+                taille = int(self.headers.get("Content-Length") or 0)
+                demande = json.loads(self.rfile.read(taille)) if 0 < taille <= 4096 else None
+            except ValueError:
+                demande = None
+            if not isinstance(demande, dict):
+                return self.send_error(400)
+            ok, action = True, demande.get("action")
+            if action == "regler":
+                compagnon.changer(demande.get("choix"))
+            elif action == "tester":
+                ok = compagnon.tester()
+            elif action == "maj":
+                compagnon.mettre_a_jour()
+            elif action != "arreter":
+                return self.send_error(400)
+            corps = json.dumps({"ok": ok}).encode()
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(corps)))
+            self.end_headers()
+            self.wfile.write(corps)
+            if action == "arreter":  # après la réponse, sinon la page croit à une panne
+                self.wfile.flush()
+                compagnon.arreter()
 
         def log_message(self, *a):
             pass
@@ -654,7 +700,8 @@ def principal(args):
     coach.sorties_utf8()
     try:
         config, cles = coach.lire_config()
-        compagnon = Compagnon(config, cles, Memoire(coach.DONNEES / "coach.db"), coach.DONNEES / "regles")
+        reglages.appliquer(config, reglages.lire())
+        compagnon = Compagnon(config, cles, Memoire(coach.DONNEES / "coach.db"), coach.DONNEES / "regles", reglages.FICHIER)
         compagnon.etat = {"message": "Démarrage", "maj": datetime.now().strftime("%H:%M")}
         try:
             servir(compagnon)
