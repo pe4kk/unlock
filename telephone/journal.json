@@ -10,13 +10,18 @@
   "jours": [
     {
       "jour": "2026-12-28",
-      "resume": "Tes choix sur la mini-map, et pourquoi certains gagnent plus que les autres, mesuré sur plus de 800 joueurs.",
+      "resume": "Tes choix sur la mini-map, et pourquoi certains gagnent plus que les autres, mesuré sur plus de 800 joueurs. Et de nouveaux conseils, surtout pour se déplacer et pour Violet.",
       "points": [
         ["Une mini-map pour chaque choix", "sous « Tes choix » : qui était où, combien contre combien, ton trajet ensuite et qui meurt"],
         ["Rejoue la scène", "un curseur sous la mini-map : les joueurs bougent, perdent de la vie et meurent. Aussi pour le tournant de la partie et pour chacune de tes morts"],
         ["Un jugement plus juste", "« Carte ouverte, rien de pris » se compte quand tu sors de ta base, plus à la seconde où tu reviens en jeu"],
         ["Ce qui sépare les gros gagnants des autres", "dans le carnet : le combat d'abord, surtout à un contre un, puis la jungle. À rang moyen, le mouvement et le placement changent peu"],
-        ["70 % de victoires, un chiffre trompeur", "479 joueurs à 70 % ou plus en novembre sont tombés à 56 % en décembre : bonne série, et adversaires plus forts"]
+        ["70 % de victoires, un chiffre trompeur", "479 joueurs à 70 % ou plus en novembre sont tombés à 56 % en décembre : bonne série, et adversaires plus forts"],
+        ["25 conseils de plus", "162 minutes de vidéo regardées : 8 conseils de macro et de déplacement, 7 pour Violet, 4 de lane, 3 de combat, 3 pour Paradox"],
+        ["Violet : ta peinture arrête les ults", "un mur de Living Ink bloque la vue : Haze, Bebop et Lash ne peuvent plus te toucher avec leur ult"],
+        ["Violet : arrêter sa propre wave", "peins devant tes sbires et ils s'arrêtent. En avance, tu forces l'ennemi à venir vers toi"],
+        ["Caisses : quand y aller, quand rester", "une seule fiche pour les trois cas : devant, à égalité, derrière"],
+        ["Le mouvement, sans figures", "quel déplacement choisir selon la distance, et 15 minutes d'entraînement par jour, hors partie"]
       ]
     },
     {

@@ -57,7 +57,9 @@
    "theme": "lane",
    "importance": 3,
    "details": "Plutôt que de regarder ta santé de manière isolée, additionne tes PV et ceux de ton coéquipier d'un côté, et les PV des deux adversaires de l'autre. Le vainqueur de la lane est celui qui maintient l'avantage net en ressources (PV globaux et souls).",
-   "pourquoi": "En début de partie, il y a très peu d'objets et pas de combats à 6v6 ; l'avantage découle uniquement des écarts relatifs de santé et de souls."
+   "pourquoi": "En début de partie, il y a très peu d'objets et pas de combats à 6v6 ; l'avantage découle uniquement des écarts relatifs de santé et de souls.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -71,7 +73,9 @@
    "theme": "combat",
    "importance": 3,
    "details": "Exemple donné avec Vindicta : il convient de jouer passif et de farmer jusqu'à débloquer son ultime et y investir 2 points. À ce stade, un seul tir de sniper inflige environ 400 dégâts, ce qui permet de remporter immédiatement la lane.",
-   "pourquoi": "Chaque personnage possède un moment précis (niveau de compétence, objet clé) où sa capacité d'agression devient disproportionnée par rapport à l'adversaire."
+   "pourquoi": "Chaque personnage possède un moment précis (niveau de compétence, objet clé) où sa capacité d'agression devient disproportionnée par rapport à l'adversaire.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -85,7 +89,9 @@
    "theme": "mecanique",
    "importance": 2,
    "details": "Les zones d'affrontement étant plus larges et espacées sur la nouvelle carte, l'efficacité des tirs primaires (gunfights) prend une place prépondérante par rapport aux affrontements rapprochés au corps à corps.",
-   "pourquoi": "L'espacement des espaces de combat empêche de se reposer uniquement sur des compétences à courte portée."
+   "pourquoi": "L'espacement des espaces de combat empêche de se reposer uniquement sur des compétences à courte portée.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -99,7 +105,9 @@
    "theme": "lane",
    "importance": 3,
    "details": "Durant la fenêtre 0-2 min, la priorité absolue est de maintenir la boucle d'actions simples : asséner du poke, débloquer les last hits sur la vague, valider ou dénier les orbes de souls, sans tenter d'engager à mort.",
-   "pourquoi": "C'est la phase où les statistiques et les PV des héros sont au plus bas ; la moindre erreur coûte cher en ressources."
+   "pourquoi": "C'est la phase où les statistiques et les PV des héros sont au plus bas ; la moindre erreur coûte cher en ressources.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -113,7 +121,9 @@
    "theme": "positionnement",
    "importance": 3,
    "details": "En début de partie, les tirs des creeps infligent d'importants dégâts relatifs à la santé des héros. Si tu t'avances trop pour harceler l'ennemi, les minions vont te détruire ta barre de PV et annuler ton avantage.",
-   "pourquoi": "Les dégâts des creeps compensent voire dépassent souvent les dégâts que tu infliges à l'ennemi si tu attaques au milieu de leur vague."
+   "pourquoi": "Les dégâts des creeps compensent voire dépassent souvent les dégâts que tu infliges à l'ennemi si tu attaques au milieu de leur vague.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -127,7 +137,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Les héros axés sur le tir (gun characters) peuvent rester à distance de sécurité pour grignoter la moitié des PV ennemis dans les premières minutes, tirant parti du mauvais positionnement adverse.",
-   "pourquoi": "Attaquer à longue distance permet de préserver sa propre barre de santé tout en forçant l'adversaire à consommer ses consommables ou à reculer."
+   "pourquoi": "Attaquer à longue distance permet de préserver sa propre barre de santé tout en forçant l'adversaire à consommer ses consommables ou à reculer.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -141,7 +153,9 @@
    "theme": "positionnement",
    "importance": 3,
    "details": "Chaque lane possède des structures dominantes près de la tour (ex: le gazebo sur les lanes latérales, les deux bâtiments adjacents en mid lane). Contrôler ces zones permet d'avoir une ligne de vue dégagée sur l'ennemi tout en restant à couvert.",
-   "pourquoi": "Tenir une position haute ou couverte offre un poke gratuit, une visibilité supérieure et contraint l'équipe adverse à jouer sous pression."
+   "pourquoi": "Tenir une position haute ou couverte offre un poke gratuit, une visibilité supérieure et contraint l'équipe adverse à jouer sous pression.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -155,7 +169,9 @@
    "theme": "positionnement",
    "importance": 3,
    "details": "L'exemple cité est le pont en 'middle lane'. Contrôler ce point permet de tirer sur l'ennemi, de le poker et de tuer les vagues de sbires sans subir de répercussions directes.",
-   "pourquoi": "Ceux qui gagnent leur lane sont généralement ceux qui s'approprient ces zones avantageuses en premier."
+   "pourquoi": "Ceux qui gagnent leur lane sont généralement ceux qui s'approprient ces zones avantageuses en premier.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -169,7 +185,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "Ces camps contiennent trois petits sbires faibles. Ils apparaissent précisément à la marque des 2 minutes.",
-   "pourquoi": "C'est une source de revenus supplémentaire indispensable pour prendre l'avantage en âmes."
+   "pourquoi": "C'est une source de revenus supplémentaire indispensable pour prendre l'avantage en âmes.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -183,7 +201,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "Des héros comme Mo & Krill peuvent 'one-shot' un camp. D'autres héros plus lents doivent utiliser des capacités ou des coups de poing lourds (heavy punch).",
-   "pourquoi": "Si vous nettoyez vite, vous pouvez voler le camp ennemi. Si vous êtes lent, vous risquez de vous faire surprendre."
+   "pourquoi": "Si vous nettoyez vite, vous pouvez voler le camp ennemi. Si vous êtes lent, vous risquez de vous faire surprendre.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -197,7 +217,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Au lieu de frapper les monstres, attendez que l'ennemi s'en approche pour lui infliger des dégâts pendant qu'il est distrait.",
-   "pourquoi": "Cela transforme une faiblesse de farm en une opportunité de combat."
+   "pourquoi": "Cela transforme une faiblesse de farm en une opportunité de combat.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -211,7 +233,9 @@
    "theme": "matchup",
    "importance": 2,
    "details": "Ces héros sont très forts en combat rapproché. Contester leur camp peut vous coûter 50% de vos PV pour seulement 100 âmes.",
-   "pourquoi": "Le ratio PV perdus contre âmes gagnées n'est pas rentable. Perdre trop de PV vous fera perdre la lane entière."
+   "pourquoi": "Le ratio PV perdus contre âmes gagnées n'est pas rentable. Perdre trop de PV vous fera perdre la lane entière.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -225,7 +249,9 @@
    "theme": "build",
    "importance": 2,
    "details": "Objets suggérés : Monster Rounds, High Velocity ou Mystic Burst.",
-   "pourquoi": "Ces objets stabilisent votre capacité à farmer et à échanger des coups."
+   "pourquoi": "Ces objets stabilisent votre capacité à farmer et à échanger des coups.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -239,7 +265,9 @@
    "theme": "build",
    "importance": 3,
    "details": "Options recommandées : Extra Health, Extra Regen ou Healing Rite.",
-   "pourquoi": "Ces objets permettent de gagner les 'HP trades'. En ayant plus de vie ou en régénérant plus vite, vous restez plus longtemps sur la lane et gagnez plus d'âmes."
+   "pourquoi": "Ces objets permettent de gagner les 'HP trades'. En ayant plus de vie ou en régénérant plus vite, vous restez plus longtemps sur la lane et gagnez plus d'âmes.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -253,7 +281,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "Elles apparaissent à 3:00. Elles contiennent des âmes et parfois des bonus.",
-   "pourquoi": "C'est à ce moment précis que les écarts de farm se creusent entre les joueurs."
+   "pourquoi": "C'est à ce moment précis que les écarts de farm se creusent entre les joueurs.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -267,7 +297,9 @@
    "theme": "macro",
    "importance": 3,
    "details": "Utilisez le temps de trajet vers les caisses pour laisser vos objets de soin agir.",
-   "pourquoi": "Vous revenez sur la lane avec toute votre vie ET un bonus d'âmes conséquent, au lieu de simplement perdre du temps en revenant de la base."
+   "pourquoi": "Vous revenez sur la lane avec toute votre vie ET un bonus d'âmes conséquent, au lieu de simplement perdre du temps en revenant de la base.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -281,7 +313,9 @@
    "theme": "macro",
    "importance": 3,
    "details": "Pendant ce temps, l'autre joueur doit jouer prudemment et maintenir la vague de sbires (solo wave).",
-   "pourquoi": "Cela permet de maximiser le gain d'âmes global de l'équipe. Les caisses lourdes (heavy boxes) sont prioritaires car elles garantissent des âmes."
+   "pourquoi": "Cela permet de maximiser le gain d'âmes global de l'équipe. Les caisses lourdes (heavy boxes) sont prioritaires car elles garantissent des âmes.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -295,7 +329,9 @@
    "theme": "macro",
    "importance": 2,
    "details": "Trajet : Base Guardians -> Zipline vers Mid Base Guardian -> Retour vers votre Tower Guardian. Cassez toutes les caisses sur le chemin.",
-   "pourquoi": "Cet itinéraire permet de ramasser un maximum de ressources tout en revenant vers la lane au moment opportun."
+   "pourquoi": "Cet itinéraire permet de ramasser un maximum de ressources tout en revenant vers la lane au moment opportun.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -309,7 +345,9 @@
    "theme": "objectifs",
    "importance": 2,
    "details": "Le bonus du pont apparaît exactement à 5:00.",
-   "pourquoi": "C'est un objectif mineur qui peut aider à maintenir la pression sur la lane."
+   "pourquoi": "C'est un objectif mineur qui peut aider à maintenir la pression sur la lane.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -323,7 +361,9 @@
    "theme": "economie",
    "importance": 3,
    "details": "Le joueur contrôle Paradox et se dirige vers le distributeur Sinner's Sacrifice.",
-   "pourquoi": "Pour ne plus avoir de sac d'âmes non sécurisées qui pourraient tomber en cas de mort."
+   "pourquoi": "Pour ne plus avoir de sac d'âmes non sécurisées qui pourraient tomber en cas de mort.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -337,7 +377,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "Ces âmes sont représentées par un indicateur spécifique et tombent au sol si le personnage meurt.",
-   "pourquoi": "C'est une mécanique de risque liée au farm hors-lane."
+   "pourquoi": "C'est une mécanique de risque liée au farm hors-lane.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -351,7 +393,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Le narrateur explique qu'il est facile de perdre 400 âmes ou plus bêtement.",
-   "pourquoi": "Mourir donne alors un avantage financier massif à l'équipe adverse."
+   "pourquoi": "Mourir donne alors un avantage financier massif à l'équipe adverse.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -365,7 +409,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Cela nécessite une précision correcte mais empêche toute contestation immédiate du buff.",
-   "pourquoi": "Cela vous garantit un bridge buff gratuit en neutralisant l'approche adverse."
+   "pourquoi": "Cela vous garantit un bridge buff gratuit en neutralisant l'approche adverse.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -379,7 +425,9 @@
    "theme": "macro",
    "importance": 3,
    "details": "Le buff offre des statistiques de puissance et de points de capacité.",
-   "pourquoi": "Cet avantage de puissance permet de gagner les échanges et de mettre la pression sur le Guardian."
+   "pourquoi": "Cet avantage de puissance permet de gagner les échanges et de mettre la pression sur le Guardian.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -393,7 +441,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Il ne faut pas chercher l'affrontement direct pendant cette fenêtre de temps.",
-   "pourquoi": "L'adversaire possède un avantage de statistiques temporaire trop important."
+   "pourquoi": "L'adversaire possède un avantage de statistiques temporaire trop important.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -407,7 +457,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Le freeze consiste à laisser les sbires mourir près de sa propre tour sans les pousser.",
-   "pourquoi": "Si vous avancez seul pour farm, vous êtes vulnérable au gank ou au dive."
+   "pourquoi": "Si vous avancez seul pour farm, vous êtes vulnérable au gank ou au dive.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -421,7 +473,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Restez à couvert derrière le Guardian tout en éliminant les sbires un par un.",
-   "pourquoi": "Le heal minion prolonge la survie de la vague et facilite le siège ennemi."
+   "pourquoi": "Le heal minion prolonge la survie de la vague et facilite le siège ennemi.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -435,7 +489,9 @@
    "theme": "positionnement",
    "importance": 3,
    "details": "Toutes les lanes sauf la mid lane possèdent un toit à proximité immédiate du Guardian.",
-   "pourquoi": "L'ennemi prendra énormément de dégâts du Guardian en essayant de vous suivre en hauteur."
+   "pourquoi": "L'ennemi prendra énormément de dégâts du Guardian en essayant de vous suivre en hauteur.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -449,7 +505,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Il ne faut pas prendre le risque d'être étourdi ou coincé au sol.",
-   "pourquoi": "Être en hauteur permet de continuer à tirer sur les sbires en toute sécurité."
+   "pourquoi": "Être en hauteur permet de continuer à tirer sur les sbires en toute sécurité.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -463,7 +521,9 @@
    "theme": "macro",
    "importance": 3,
    "details": "Utilisez ensuite le bounce pad ou l'échelle pour être en position avant l'ennemi.",
-   "pourquoi": "Cela permet de sécuriser le buff à la seconde exacte de son apparition."
+   "pourquoi": "Cela permet de sécuriser le buff à la seconde exacte de son apparition.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -477,7 +537,9 @@
    "theme": "macro",
    "importance": 3,
    "details": "Perdre un Guardian donne des buffs permanents à l'équipe adverse (Sinners/Walkers). Mourir en essayant de le sauver aggrave la situation en donnant encore plus d'avantage.",
-   "pourquoi": "Jouer pour sa vie est plus important que protéger une structure qui, une fois tombée, renforce l'ennemi de toute façon."
+   "pourquoi": "Jouer pour sa vie est plus important que protéger une structure qui, une fois tombée, renforce l'ennemi de toute façon.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -491,7 +553,9 @@
    "theme": "macro",
    "importance": 2,
    "details": "Les bonus de puissance et de points de capacité profitent davantage aux héros de dégâts qu'aux supports.",
-   "pourquoi": "Les supports n'ont pas autant besoin de scaling que les carries pour être efficaces."
+   "pourquoi": "Les supports n'ont pas autant besoin de scaling que les carries pour être efficaces.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -505,7 +569,9 @@
    "theme": "etat_d_esprit",
    "importance": 2,
    "details": "En Solo Queue, vous ne pouvez pas garantir la compétence de vos alliés aléatoires.",
-   "pourquoi": "Il vaut mieux compter sur son propre scaling que sur celui d'un inconnu potentiellement mauvais."
+   "pourquoi": "Il vaut mieux compter sur son propre scaling que sur celui d'un inconnu potentiellement mauvais.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Violet",
@@ -519,7 +585,9 @@
    "theme": "macro",
    "importance": 3,
    "details": "Utilisez votre avance pour aider les autres lanes à gagner et créer un effet boule de neige.",
-   "pourquoi": "Étant plus fort que votre vis-à-vis, vous l'êtes probablement aussi par rapport aux ennemis des autres lanes."
+   "pourquoi": "Étant plus fort que votre vis-à-vis, vous l'êtes probablement aussi par rapport aux ennemis des autres lanes.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Violet",
@@ -533,7 +601,9 @@
    "theme": "macro",
    "importance": 2,
    "details": "Gardez toujours assez d'énergie pour pouvoir vous échapper si l'ennemi vient contester son territoire.",
-   "pourquoi": "Mourir dans la jungle adverse annule tout l'avantage gagné en volant les ressources."
+   "pourquoi": "Mourir dans la jungle adverse annule tout l'avantage gagné en volant les ressources.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -547,7 +617,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Les dives y sont plus faciles et les zones de repli (comme les toits) sont quasi inexistantes.",
-   "pourquoi": "La configuration de la mid lane offre moins d'options de fuite sécurisées que les lanes latérales."
+   "pourquoi": "La configuration de la mid lane offre moins d'options de fuite sécurisées que les lanes latérales.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -561,7 +633,9 @@
    "theme": "positionnement",
    "importance": 3,
    "details": "Cela permet de mettre une pression constante sur la lane, le shop et les troupes adverses.",
-   "pourquoi": "La hauteur offre un avantage de vision et de pression sur les objectifs au sol."
+   "pourquoi": "La hauteur offre un avantage de vision et de pression sur les objectifs au sol.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Violet",
@@ -575,7 +649,9 @@
    "theme": "positionnement",
    "importance": 3,
    "details": "Si l'ennemi fuit les tirs venant du haut du pont, il sera forcé de descendre là où le tank l'attend.",
-   "pourquoi": "Cette stratégie de 'pince' ne laisse aucune position sûre à l'adversaire."
+   "pourquoi": "Cette stratégie de 'pince' ne laisse aucune position sûre à l'adversaire.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -589,7 +665,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Les joueurs expérimentés s'y attendent et préparent une parade (parry) immédiate.",
-   "pourquoi": "Le quick melee est trop prévisible dans cette situation précise."
+   "pourquoi": "Le quick melee est trop prévisible dans cette situation précise.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -603,7 +681,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Beaucoup de joueurs vont tenter un quick melee par habitude, vous offrant une parade gratuite.",
-   "pourquoi": "C'est un contre direct à l'habitude commune des joueurs de frapper au corps à corps les cibles qui montent."
+   "pourquoi": "C'est un contre direct à l'habitude commune des joueurs de frapper au corps à corps les cibles qui montent.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -617,7 +697,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Un ennemi aux abois n'a rien à perdre et va souvent tenter une parade désespérée.",
-   "pourquoi": "Tirer deux balles de plus est plus sûr que de risquer d'être étourdi par une parade."
+   "pourquoi": "Tirer deux balles de plus est plus sûr que de risquer d'être étourdi par une parade.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -631,7 +713,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "La plupart des échanges de dégâts se font à longue distance à cause de la structure de la carte.",
-   "pourquoi": "Sans une bonne visée, il est impossible de mettre la pression nécessaire pour gagner la mid lane."
+   "pourquoi": "Sans une bonne visée, il est impossible de mettre la pression nécessaire pour gagner la mid lane.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -645,7 +729,9 @@
    "theme": "matchup",
    "importance": 2,
    "details": "Sous le pont, vous êtes vulnérable aux stuns (Bebop, Viscous) et aux dégâts de zone sans pouvoir fuir.",
-   "pourquoi": "Les héros fragiles meurent instantanément s'ils sont immobilisés dans un espace restreint."
+   "pourquoi": "Les héros fragiles meurent instantanément s'ils sont immobilisés dans un espace restreint.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -659,7 +745,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Suite aux changements de carte, les combats ne se font plus à 20m mais souvent entre 25m et 30m+. Paradox est vu tirant depuis un pont vers le Guardian adverse.",
-   "pourquoi": "La structure de la carte a augmenté l'espace entre les points de couverture habituels."
+   "pourquoi": "La structure de la carte a augmenté l'espace entre les points de couverture habituels.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -673,7 +761,9 @@
    "theme": "build",
    "importance": 2,
    "details": "Le joueur ouvre le shop et sélectionne ces objets spécifiquement pour Paradox.",
-   "pourquoi": "Ces objets offrent un mélange de dégâts de balles et d'amélioration de portée de sorts."
+   "pourquoi": "Ces objets offrent un mélange de dégâts de balles et d'amélioration de portée de sorts.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -687,7 +777,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "La Mid Lane a une densité de caisses très élevée, il n'est donc pas nécessaire de s'éloigner.",
-   "pourquoi": "S'éloigner trop longtemps fait perdre de l'expérience et des souls sur la lane."
+   "pourquoi": "S'éloigner trop longtemps fait perdre de l'expérience et des souls sur la lane.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -701,7 +793,9 @@
    "theme": "lane",
    "importance": 3,
    "details": "Les troopers apparaissent toutes les 30 secondes. Si vous tuez une vague, vous avez environ 15-20 secondes pour farmer des caisses avant de devoir revenir.",
-   "pourquoi": "C'est le rythme fondamental du jeu pour maximiser le gain de souls sans rien rater."
+   "pourquoi": "C'est le rythme fondamental du jeu pour maximiser le gain de souls sans rien rater.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -715,7 +809,9 @@
    "theme": "positionnement",
    "importance": 2,
    "details": "Utilisez le grappin (grapple) pour passer sous le bâtiment et atteindre le shop. Cela permet de voir tout le shop ennemi.",
-   "pourquoi": "C'est une position de pression immense d'où il est très facile de s'échapper si on est attaqué."
+   "pourquoi": "C'est une position de pression immense d'où il est très facile de s'échapper si on est attaqué.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -729,7 +825,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "Il y a un escalier juste derrière le Guardian qui mène à une zone dense en caisses. C'est une route très courte pour quelques centaines de souls.",
-   "pourquoi": "C'est un pic de ressources facile d'accès et sécurisé."
+   "pourquoi": "C'est un pic de ressources facile d'accès et sécurisé.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -743,7 +841,9 @@
    "theme": "macro",
    "importance": 2,
    "details": "En haut niveau, si vous partez trop longtemps, l'ennemi plongera (dive) sur votre coéquipier resté seul.",
-   "pourquoi": "La punition pour l'absence d'un joueur est immédiate et fatale à haut MMR."
+   "pourquoi": "La punition pour l'absence d'un joueur est immédiate et fatale à haut MMR.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -757,7 +857,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "C'est la petite pièce avec deux creeps et un Sinner. L'instructeur l'appelle la 'trap room' (salle piège).",
-   "pourquoi": "Le Sinner inflige énormément de dégâts et les creeps vous tirent dessus simultanément."
+   "pourquoi": "Le Sinner inflige énormément de dégâts et les creeps vous tirent dessus simultanément.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -771,7 +873,9 @@
    "theme": "combat",
    "importance": 1,
    "details": "Un combo complet inflige environ 320 dégâts (80, 160, 240, 320). À 8 minutes, c'est une part énorme de votre barre de vie.",
-   "pourquoi": "Comprendre les chiffres permet de savoir si on peut 'tanker' le monstre ou non."
+   "pourquoi": "Comprendre les chiffres permet de savoir si on peut 'tanker' le monstre ou non.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -785,7 +889,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "Il y a des camps doubles dans la jungle profonde des deux côtés de la carte.",
-   "pourquoi": "C'est plus rentable et moins risqué d'être surpris par un ennemi venant de la lane."
+   "pourquoi": "C'est plus rentable et moins risqué d'être surpris par un ennemi venant de la lane.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -799,7 +905,9 @@
    "theme": "macro",
    "importance": 2,
    "details": "Un joueur prend le camp, l'autre reste à proximité pour prévenir des invasions ennemies.",
-   "pourquoi": "Cela évite de se faire tuer pendant qu'on est occupé à attaquer les monstres."
+   "pourquoi": "Cela évite de se faire tuer pendant qu'on est occupé à attaquer les monstres.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -813,7 +921,9 @@
    "theme": "macro",
    "importance": 1,
    "details": "Le jeu bascule d'une phase de lane rigide à une phase de mouvement sur la carte.",
-   "pourquoi": "C'est à ce moment que les erreurs de placement coûtent le plus cher."
+   "pourquoi": "C'est à ce moment que les erreurs de placement coûtent le plus cher.",
+   "phase": null,
+   "etat": null
   }
  ]
 }

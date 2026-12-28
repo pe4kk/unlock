@@ -64,6 +64,17 @@
   "schema": {"type": "choix", "lignes": [["signe balle", "Dégâts d’arme", "Metal Skin", "Metal Skin"], ["signe eclair", "Beaucoup de contrôles", "Counterspell", "Counterspell"], ["signe flamme", "Saignement ou brûlure", "Dispel Magic", "Dispel Magic"], ["signe vitesse", "Héros très mobile", "Slowing Hex", "Slowing Hex"]]}
  },
  {
+  "titre": "Un ennemi domine la partie ? Protégez-vous tous",
+  "quoi_faire": "Achète un objet contre ses dégâts, et demande à ton équipe d'en faire autant.",
+  "erreur": "Acheter seulement des dégâts pour essayer de le tuer avant.",
+  "details": "Vu contre une Haze très en avance. Si leur équipe pose beaucoup d'effets (silence, saignement, ralentissement), Dispel Magic les enlève.",
+  "pour": ["morts"],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 870, "quoi": "toute l'équipe en armure"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 2015, "quoi": "enlever les effets"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 890, "quoi": "ce que ça leur coûte"}],
+  "groupe": "Achats",
+  "niveau": "intermediaire",
+  "schema": {"type": "choix", "lignes": [["Haze", "Ses balles te tuent", "Plated Armor", "Dévie une partie de ses balles"], ["Bullet Dance", "Son ult te tue", "Metal Skin", "Ses balles ne te font plus rien"], ["signe eclair", "Beaucoup d'effets sur toi", "Dispel Magic", "Enlève tout, sauf les ults"]]}
+ },
+ {
   "titre": "Tu entends l'ult d'Ivy : rentre dans un bâtiment",
   "quoi_faire": "Mets-toi à couvert dès le son.",
   "erreur": "Rester dehors, là où elle peut lâcher quelqu'un sur toi.",
@@ -103,9 +114,32 @@
   "erreur": "Courir tout droit dans la rue : tu restes facile à toucher.",
   "details": "La vidéo le montre contre Infernus. Une zipline passe à côté ? Prends-la : tu iras plus vite que ceux qui te poursuivent.",
   "pour": ["morts"],
-  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1830, "quoi": "monter pour semer Infernus"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 720, "quoi": "tourner sur le toit"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1960, "quoi": "fuir par la zipline"}],
+  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1830, "quoi": "monter pour semer Infernus"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 720, "quoi": "tourner sur le toit"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1960, "quoi": "fuir par la zipline"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 2550, "quoi": "fuir par le décor"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 205, "quoi": "ne pas faire demi-tour"}],
   "groupe": "Pendant le combat",
   "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu cours dans la rue : il te suit et te touche.", "decor": "facade", "pions": [["toi", 72, 56], ["ennemi", 30, 56, "Infernus"]], "fleches": [["toi", 79, 56, 92, 56], ["tir ennemi", 37, 56, 64, 56]], "murs": [[0, 63, 100, 7, ""]]}, {"ton": "bien", "legende": "Tu montes sur le toit : il ne te touche plus.", "decor": "facade", "pions": [["toi", 78, 22], ["ennemi", 28, 56, "Infernus"]], "fleches": [["toi", 53, 56, 53, 22, 69, 22]], "murs": [[0, 63, 100, 7, ""], [60, 30, 40, 33, ""]]}]}
+ },
+ {
+  "titre": "Seul contre plusieurs : pars au premier signe",
+  "quoi_faire": "Ils sont deux ou plus et tu es seul ? Utilise tes dashs tout de suite, vers ton équipe ou derrière un mur.",
+  "erreur": "Rendre les coups d'abord, et garder ta stamina pour trop tard.",
+  "details": "Plus aucune sortie ? Mets tout sur l'ennemi le plus blessé : mourir en échange vaut mieux que mourir pour rien.",
+  "pour": ["inferiorite", "isolee"],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1265, "quoi": "partir plus tôt"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1215, "quoi": "sauter seul sur un groupe"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 595, "quoi": "fuir par le passage"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1940, "quoi": "échanger ta mort"}],
+  "groupe": "Pendant le combat",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Seul contre deux, tu restes et tu tires.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 52, 62, null, null, 60], ["ennemi", 60, 42, "Haze"], ["ennemi", 70, 52, "Seven"]], "fleches": [["tir toi", 54, 57, 58.5, 47.5], ["tir ennemi", 66, 53.5, 56, 60.5]]}, {"ton": "bien", "legende": "Tu pars dès que tu les vois, vers ton allié.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 47, 68, null, null, 90], ["allie", 36, 76, "Dynamo"], ["ennemi", 60, 42, "Haze"], ["ennemi", 70, 52, "Seven"]], "fleches": [["toi", 44, 70, 39.5, 73.5]]}]},
+  "quand": [{"allies": [0, 0], "ennemis": [2, null]}]
+ },
+ {
+  "titre": "Vise les fragiles, pas celui qui encaisse",
+  "quoi_faire": "Dans un combat à plusieurs, tire d'abord sur l'ennemi qui a le moins de vie et de protections.",
+  "erreur": "Vider ton chargeur sur leur tank pendant que les autres te tuent.",
+  "details": "Haze est l'un des héros les plus fragiles : si elle est à découvert, c'est elle d'abord.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1635, "quoi": "laisser le tank"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 450, "quoi": "Haze d'abord"}],
+  "groupe": "Pendant le combat",
+  "niveau": "intermediaire",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu tires sur Abrams, et Haze te tue.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 70, null, null, 40], ["ennemi", 56, 50, "Abrams", null, 85], ["ennemi", 69, 38, "Haze", null, 90]], "fleches": [["tir toi", 51.5, 64, 54.5, 56], ["tir ennemi", 66, 42, 53, 66]]}, {"ton": "bien", "legende": "Haze d'abord : elle tombe en quelques balles.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 70, null, null, 75], ["ennemi", 56, 50, "Abrams", null, 90], ["ennemi", 69, 38, "Haze", null, 25]], "fleches": [["tir toi", 54, 65.5, 66, 42.5]]}]}
  }
 ]

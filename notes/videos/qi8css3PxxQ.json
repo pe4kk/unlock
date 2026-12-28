@@ -1,0 +1,2407 @@
+{
+ "video": {
+  "id": "qi8css3PxxQ",
+  "titre": "How To Move Like A Pro In Deadlock!",
+  "chaine": "AVG",
+  "publiee": "2026-10-29",
+  "duree": null,
+  "vues": 55696,
+  "statut": "vue",
+  "essais": 0,
+  "erreur": null,
+  "imposee": 1,
+  "vu_jusqua": 3000,
+  "resumes": [
+   {
+    "debut": 0,
+    "fin": 300,
+    "modele": "gemini-3.6-flash",
+    "resume": "Ce clip introduit un guide avancé sur le mouvement dans Deadlock. L'auteur compare le déplacement dans le jeu à la maîtrise du drible au basket-ball : il s'agit d'une compétence fondamentale d'exécution qui s'adapte à la situation plutôt que d'une suite de mouvements appris par cœur. Il présente le plan de sa vidéo découpé en trois piliers : la technique et l'entraînement, l'application concrète en situation, et la mentalité d'un joueur mobile. Il réfute l'intérêt des guides de « rollouts » ou de chemins prédéfinis, montrant à titre d'exemple un saut de toit complexe qu'il n'a jamais l'occasion d'utiliser en match réel. Selon lui, le mouvement vise à aller d'un point A à un point B le plus rapidement et le plus efficacement possible, en maintenant une ligne directe lors des chasses ou des fuites. Enfin, il précise que ce guide s'adresse aux joueurs maîtrisant déjà les bases mécaniques comme le dash jump et le dash slide.",
+    "deroule": [
+     {
+      "minute": "0:00",
+      "quoi": "Présentation de l'objectif du guide de mouvement dans Deadlock et comparaison du mouvement au drible au basket-ball."
+     },
+     {
+      "minute": "0:20",
+      "quoi": "Explication de l'analogie du drible : maîtriser le mouvement permet de manipuler les situations de jeu de manière fluide."
+     },
+     {
+      "minute": "0:40",
+      "quoi": "Ouverture de l'outil Excalidraw pour poser le plan du guide sur le mouvement."
+     },
+     {
+      "minute": "1:00",
+      "quoi": "Structuration du cours en trois parties : techniques de mouvement, application des techniques, et mentalité de déplacement."
+     },
+     {
+      "minute": "1:20",
+      "quoi": "Définition de la première partie : les techniques précises et la méthode d'entraînement efficace."
+     },
+     {
+      "minute": "1:40",
+      "quoi": "Définition des parties 2 et 3 : l'application concrète en situation et la mentalité nécessaire."
+     },
+     {
+      "minute": "2:00",
+      "quoi": "Réfutation de l'utilité des guides de « pathing » ou de « rollouts » fixes prédéfinis."
+     },
+     {
+      "minute": "2:20",
+      "quoi": "Démonstration d'un rollout spécifique (appris d'Ilaria) pour aller chercher un powerup sur un toit."
+     },
+     {
+      "minute": "2:40",
+      "quoi": "Explication de l'inutilité pratique des rollouts fixes dans les vraies parties de Deadlock."
+     },
+     {
+      "minute": "3:00",
+      "quoi": "Définition du mouvement comme la trajectoire la plus rapide et efficace d'un point A à un point B."
+     },
+     {
+      "minute": "3:20",
+      "quoi": "Illustration d'une fuite ou d'une chasse : ne pas changer brusquement de direction sans raison au risque de perdre du temps."
+     },
+     {
+      "minute": "3:40",
+      "quoi": "Explication : le mouvement consiste à s'adapter immédiatement à l'environnement pour rattraper un ennemi ou s'échapper."
+     },
+     {
+      "minute": "4:00",
+      "quoi": "Différenciation entre ce guide avancé et les mécaniques de base comme le dash jump ou le dash slide."
+     },
+     {
+      "minute": "4:20",
+      "quoi": "Démonstration rapide du dash jump et du dash slide à l'écran dans le Sandbox."
+     },
+     {
+      "minute": "4:40",
+      "quoi": "Recommandation d'aller revoir les bases (dash jump, slide) ailleurs si elles ne sont pas encore assimilées avant de suivre ce cours."
+     }
+    ]
+   },
+   {
+    "debut": 300,
+    "fin": 600,
+    "modele": "gemini-3.6-flash",
+    "resume": "Dans cet extrait de guide de déplacement pour Deadlock, l'auteur présente le Wallbouncing et l'Edgeboosting comme les mécaniques de mouvement les plus utiles et fréquentes du jeu. Il démontre comment sauter vers une arête ou un mur, orienter le personnage vers l'obstacle puis relâcher la touche directionnelle au moment précis de l'impact pour se propulser dans la direction souhaitée. Il prouve que cette mécanique s'applique à tous les rebords de la carte et fonctionne exactement de la même manière quel que soit le héros joué (même avec un personnage imposant comme Mo & Krill). Il insiste sur le fait de comprendre la logique physique du rebond plutôt que de simplement mémoriser des touches.",
+    "deroule": [
+     {
+      "minute": "5:00",
+      "quoi": "Discussion sur le b-hopping et le slide, puis test de wall mount et corner boost dans le mode entrainement."
+     },
+     {
+      "minute": "5:14",
+      "quoi": "Présentation du plan du guide de mouvement sur tableau blanc, avec focus sur l'edgeboost et le wallbounce."
+     },
+     {
+      "minute": "6:01",
+      "quoi": "Démonstration d'edgeboost sur un coin de mur et explication de l'utilité de cette mécanique au quotidien."
+     },
+     {
+      "minute": "6:33",
+      "quoi": "Explication du mouvement d'ensemble pour réussir l'edgeboost : sauter dans la surface et ajuster la direction."
+     },
+     {
+      "minute": "6:53",
+      "quoi": "Réglage du volume du jeu dans le menu et démonstrations répétées d'edgeboosts."
+     },
+     {
+      "minute": "7:20",
+      "quoi": "Explication de la généralisation de l'edgeboost à tous les rebords, angles et couloirs de la carte."
+     },
+     {
+      "minute": "7:40",
+      "quoi": "Rappel qu'il faut assimiler l'idée logique du saut/rebond plutôt que de mémoriser bêtement des combinaisons de touches."
+     },
+     {
+      "minute": "8:10",
+      "quoi": "Changement de héros pour Mo & Krill afin de montrer que la corpulence du personnage n'altère pas les mécaniques."
+     },
+     {
+      "minute": "8:28",
+      "quoi": "Explication de la fenêtre de timing exacte pour basculer de la direction vers le mur à la direction opposée."
+     },
+     {
+      "minute": "8:45",
+      "quoi": "Détail de la gestion de la touche d'avancement (W/Z) lors de la préparation d'un wallbounce."
+     },
+     {
+      "minute": "9:24",
+      "quoi": "Démonstration du wallbounce basique et découpage étape par étape de sa réalisation."
+     }
+    ]
+   },
+   {
+    "debut": 600,
+    "fin": 900,
+    "modele": "gemini-3.6-flash",
+    "resume": "Dans cet extrait, le créateur présente un guide pratique dédié aux mécaniques de déplacement dans Deadlock. Après avoir insisté sur l'importance de s'entraîner régulièrement dans le mode Sandbox pour développer une mémoire musculaire réflexe, il détaille plusieurs techniques fondamentales. Il commence par l'edgeboost et le wallbounce, qui permettent de conserver ou d'amplifier son momentum le long des rebords et des murs sans consommer de barre de stamina. Il poursuit avec le mantle slide, une technique consistant à maintenir la glissade dès qu'on escalade un obstacle, applicable dans quasiment toutes les situations. Enfin, il aborde des combinaisons plus poussées comme le mantle glide boost et explique le concept de buffering de mantle en maintenant la touche de saut ou en utilisant un coup de mêlée léger pour préserver sa vitesse lors du franchissement d'obstacles.",
+    "deroule": [
+     {
+      "minute": "10:00",
+      "quoi": "Explication sur le fait de devoir toucher correctement le mur pour exécuter un wall bounce."
+     },
+     {
+      "minute": "10:15",
+      "quoi": "Changement de héros dans la Sandbox pour choisir Apollo et poursuivre la démonstration du mouvement."
+     },
+     {
+      "minute": "10:30",
+      "quoi": "Conseil d'entraînement : les mécaniques de déplacement s'acquièrent par la répétition dans le mode de test."
+     },
+     {
+      "minute": "10:52",
+      "quoi": "Affichage du tableau blanc résumant la structure du guide de mouvement (techniques, application, mentalité)."
+     },
+     {
+      "minute": "11:10",
+      "quoi": "Explication de l'application de l'edgeboost : générer du momentum le long d'un rebord sans dépenser de stamina."
+     },
+     {
+      "minute": "11:35",
+      "quoi": "Démonstration de l'edgeboost dans un couloir pour fuir un ennemi à vitesse maximale."
+     },
+     {
+      "minute": "12:10",
+      "quoi": "Analogie avec le basket-ball : enchaîner les différentes techniques selon la situation plutôt que répéter le même mouvement."
+     },
+     {
+      "minute": "12:35",
+      "quoi": "Prise de notes sur le tableau blanc au sujet du wallbouncing et de l'edgeboosting."
+     },
+     {
+      "minute": "12:55",
+      "quoi": "Présentation du mantle sliding et démonstration en jeu du slide immédiat après avoir escaladé un rebord."
+     },
+     {
+      "minute": "13:20",
+      "quoi": "Prise de notes sur le tableau blanc indiquant que le mantle slide s'applique à chaque escalade."
+     },
+     {
+      "minute": "13:45",
+      "quoi": "Démonstration du mantle glide boost, qui combine escalade, wall bounce et glissade."
+     },
+     {
+      "minute": "14:15",
+      "quoi": "Explication du concept de buffering d'escalade (mantle buffering) en maintenant la touche espace."
+     },
+     {
+      "minute": "14:45",
+      "quoi": "Présentation des manières d'activer le buffer de mantle : par le saut ou par une attaque mêlée légère."
+     }
+    ]
+   },
+   {
+    "debut": 900,
+    "fin": 1200,
+    "modele": "gemini-3.6-flash",
+    "resume": "Dans cet extrait, le joueur détaille les mécaniques d'escalade avancées sur Deadlock. Il commence par expliquer le buffering de l'action d'escalade (mantle) combiné au dash jump, ainsi que les réglages d'auto-mantle. Il introduit ensuite le Mantle Glide Boost, une technique permettant de conserver l'impulsion en enchaînant mantle, slide et saut sur des angles de mur à 90 degrés (formes en L). Il insiste sur le fait que la réussite dépend davantage de l'angle de caméra et du placement initial que de la vitesse de frappe des touches. Après avoir montré ses limites en combat réel — où se prendre un coup au corps à corps annule le momentum —, il présente une alternative plus simple avec la stamina, puis introduit le Coyote Boost pour franchir de grandes distances depuis un rebord sans utiliser les ventilations.",
+    "deroule": [
+     {
+      "minute": "15:00",
+      "quoi": "Démonstration du buffering d'escalade (mantle) avec un dash jump et explication de la fenêtre d'action."
+     },
+     {
+      "minute": "15:20",
+      "quoi": "Discussion sur les options de jeu concernant l'auto-mantle en marche arrière et dans les airs."
+     },
+     {
+      "minute": "15:40",
+      "quoi": "Présentation de la séquence de touches pour exécuter un Mantle Glide Boost sur un rebord."
+     },
+     {
+      "minute": "16:00",
+      "quoi": "Explication de l'importance capitale de l'angle de caméra et de la position par rapport aux coins en L à 90 degrés."
+     },
+     {
+      "minute": "16:20",
+      "quoi": "Démonstration des erreurs de positionnement entraînant l'échec du boost d'escalade."
+     },
+     {
+      "minute": "16:40",
+      "quoi": "Essais pratiques sur divers éléments du décor comme les véhicules et rambardes."
+     },
+     {
+      "minute": "17:00",
+      "quoi": "Test de la technique sur des angles plus complexes en rue et analyse de la répétabilité."
+     },
+     {
+      "minute": "17:25",
+      "quoi": "Explication sur l'application de la technique d'escalade sur les coins de Guardians et structures de carte."
+     },
+     {
+      "minute": "17:50",
+      "quoi": "Annotation du tableau blanc récapitulant les cas d'usage du Mantle Glide Boost en situation d'évacuation."
+     },
+     {
+      "minute": "18:20",
+      "quoi": "Analyse critique des limites de cette technique pendant une poursuite réelle sur une lane."
+     },
+     {
+      "minute": "18:50",
+      "quoi": "Démonstration de mouvements alternatifs consommant de la stamina mais plus fiables pour fuir vite."
+     },
+     {
+      "minute": "19:10",
+      "quoi": "Présentation de la mécanique suivante sur le tableau blanc : le Coyote Boost."
+     },
+     {
+      "minute": "19:30",
+      "quoi": "Démonstration de l'utilisation du Coyote Boost depuis un rebord pour atteindre le PowerUp du pont sans ventilaion."
+     },
+     {
+      "minute": "19:50",
+      "quoi": "Explication de l'impulsion et du timing pour dasher après avoir quitté le sol lors d'un Coyote Boost."
+     }
+    ]
+   },
+   {
+    "debut": 1200,
+    "fin": 1500,
+    "modele": "gemini-3.6-flash",
+    "resume": "Dans cet extrait d'un guide de mouvement sur Deadlock, l'auteur explique plusieurs techniques avancées pour se déplacer rapidement sur la carte tout en économisant sa stamina. Il aborde d'abord le Coyote Boost, qui combine un dash en bord de rebord annulé par un crouch avec un wall bounce vers l'avant. Cette technique permet par exemple de rejoindre le toit du pont sans emprunter le vent vulnérable. Il insiste sur l'importance d'aligner le corps du personnage et l'angle de la caméra avec la paroi murale. Il introduit ensuite le Short Hop, un mini dash-jump qui donne l'impulsion verticale minimale nécessaire pour déclencher un edge boost avec seulement une barre d'endurance. Enfin, il souligne que la maîtrise du mouvement repose sur la gestion de la distance par rapport aux surfaces environnantes.",
+    "deroule": [
+     {
+      "minute": "20:00",
+      "quoi": "Explication du comportement du dash au bord d'un rebord et démonstration du crouch-tap à la fin de l'animation de dash."
+     },
+     {
+      "minute": "20:25",
+      "quoi": "Démonstration du combo dash au bord du rebord, crouch tap et wall bounce vers l'avant pour conserver le momentum."
+     },
+     {
+      "minute": "20:50",
+      "quoi": "Explication sur la nécessité d'aligner le personnage le long du mur pour réussir ses wall bounces et mantle glide boosts."
+     },
+     {
+      "minute": "21:20",
+      "quoi": "Traversée de l'espace au-dessus de la rue en alignant le dash et la caméra le long de la façade murale."
+     },
+     {
+      "minute": "21:50",
+      "quoi": "L'auteur insiste sur le fait que la réussite des déplacements vient de l'angle et du positionnement plutôt que du rythme de frappe."
+     },
+     {
+      "minute": "22:20",
+      "quoi": "Écriture sur le tableau de la note d'application du Coyote Boost pour contester le pont sans passer par le vent."
+     },
+     {
+      "minute": "22:45",
+      "quoi": "Détail de la dépense d'endurance pour le Coyote Boost (une stamina pour l'élan du rebord, une stamina pour le saut final)."
+     },
+     {
+      "minute": "23:10",
+      "quoi": "Présentation de la 6e technique de mouvement : le Short Hop (petit saut après dash)."
+     },
+     {
+      "minute": "23:35",
+      "quoi": "Comparaison entre le dash-jump classique et le short hop à l'écran."
+     },
+     {
+      "minute": "24:05",
+      "quoi": "Démonstration du short hop combiné à un edge boost pour accélérer fortement avec une seule barre de stamina."
+     },
+     {
+      "minute": "24:35",
+      "quoi": "Explication du concept de distance management (gestion de la distance) pour choisir la technique appropriée selon la proximité du mur."
+     }
+    ]
+   },
+   {
+    "debut": 1500,
+    "fin": 1800,
+    "modele": "gemini-3.6-flash",
+    "resume": "Dans cet extrait d'un guide de mouvement sur Deadlock, l'auteur explique deux techniques avancées : le Short Hop et l'Instant Air Dash (IAD). Pour exécuter un Short Hop fluide, il est recommandé de lier le Crouching/Slide sur la molette de la souris afin d'effectuer un 1-tick crouch qui stoppe l'animation du dash sans vous bloquer au sol. La chaîne d'actions s'effectue dans l'ordre : Dash, molette, puis Saut. Cette technique prend tout son sens lorsque vous la combinez avec un Edge Boost pour parcourir de très longues distances à haute vitesse avec une seule barre de stamina. L'auteur introduit ensuite l'Instant Air Dash (IAD), une technique nécessitant d'appuyer sur le dash et le saut à la même frame, idéalement via un raccourci clavier dans votre fichier autoexec. Le IAD offre la plus forte accélération horizontale initiale pour vous déplacer rapidement sur la carte.",
+    "deroule": [
+     {
+      "minute": "25:00",
+      "quoi": "Démonstration du contrôle de distance nécessaire avant de lancer un short hop près d'une porte."
+     },
+     {
+      "minute": "25:20",
+      "quoi": "Explication de la configuration des touches : assigner la commande Crouch/Slide sur la molette de la souris."
+     },
+     {
+      "minute": "25:40",
+      "quoi": "Explication du fonctionnement du 1-tick crouch avec la molette pour annuler l'animation de dash."
+     },
+     {
+      "minute": "26:00",
+      "quoi": "Comparaison visuelle entre un crouch classique qui bloque le personnage au sol et un crouch molette."
+     },
+     {
+      "minute": "26:20",
+      "quoi": "Décomposition étape par étape de la séquence du short hop : Dash -> Molette -> Saut."
+     },
+     {
+      "minute": "26:40",
+      "quoi": "Mise en garde sur l'importance cruciale du timing entre le coup de molette et le saut."
+     },
+     {
+      "minute": "27:00",
+      "quoi": "Explication sur le timing d'annulation du dash (très tôt ou en fin de dash) selon la situation."
+     },
+     {
+      "minute": "27:30",
+      "quoi": "Démonstration de l'application principale du short hop : le combiner avec un edge boost."
+     },
+     {
+      "minute": "27:50",
+      "quoi": "Explication du gain immense de vitesse obtenu avec une seule barre de stamina."
+     },
+     {
+      "minute": "28:10",
+      "quoi": "Prise de note sur le tableau blanc récapitulant l'application du short hop (mini dash-jump)."
+     },
+     {
+      "minute": "28:35",
+      "quoi": "Présentation du point n°6 : IAD (Instant Air Dash)."
+     },
+     {
+      "minute": "28:50",
+      "quoi": "Démonstration visuelle du IAD et explication du principe (dash et saut simultanés)."
+     },
+     {
+      "minute": "29:15",
+      "quoi": "Explication de la création d'un bind personnalisé via autoexec pour garantir la reproductibilité du IAD."
+     },
+     {
+      "minute": "29:40",
+      "quoi": "Explication de l'intérêt principal du IAD : générer la vitesse horizontale la plus rapide du jeu."
+     }
+    ]
+   },
+   {
+    "debut": 1800,
+    "fin": 2100,
+    "modele": "gemini-3.6-flash",
+    "resume": "Dans cet extrait, l'intervenant analyse l'utilisation concrète des techniques de déplacement dans Deadlock, en insistant sur l'Instant Air Dash (IAD) et le Cornerboost. Le choix d'un déplacement dépend avant tout du contrôle de la distance et de la topographie de la carte : si l'IAD offre l'accélération la plus rapide du jeu, il devient inefficace sur les pentes montantes ou descendantes. Après avoir illustré ces concepts avec Mina (héros à fort regain de stamina) et Abrams (héros plus lent exécutant un IAD vers un wall bounce), il rappelle que le déplacement doit rester un outil fonctionnel pour engager ou s'échapper, et non une démonstration stylistique inutile. Enfin, il détaille l'impossibilité d'annuler la trajectoire d'un IAD une fois lancé et explique le fonctionnement du Cornerboost pour prendre de la hauteur à l'angle des structures.",
+    "deroule": [
+     {
+      "minute": "30:00",
+      "quoi": "Explication du principe de contrôle de distance pour choisir entre IAD, dash-slide et dash short hop."
+     },
+     {
+      "minute": "30:15",
+      "quoi": "Présentation des caractéristiques de l'IAD : vélocité maximale mais distance totale inférieure au dash-slide."
+     },
+     {
+      "minute": "30:45",
+      "quoi": "Changement de héros vers Mina pour montrer l'impact des héros Bucket 1 et de l'objet Stamina Mastery avec l'IAD."
+     },
+     {
+      "minute": "31:10",
+      "quoi": "Explication du désavantage de l'IAD sur les pentes montantes ou descendantes."
+     },
+     {
+      "minute": "31:35",
+      "quoi": "Passage sur Abrams pour démontrer la gestion de la distance sur un héros lent et le combo IAD dans un slide jump/wall bounce."
+     },
+     {
+      "minute": "32:00",
+      "quoi": "Sélection de la technique appropriée selon la situation et nécessité de pratiquer en jeu pour développer l'intuition."
+     },
+     {
+      "minute": "32:25",
+      "quoi": "Mise en garde contre la 'tunnel vision' des mouvements complexes au détriment de l'efficacité tactique."
+     },
+     {
+      "minute": "33:10",
+      "quoi": "Explication théorique sur Excalidraw : l'IAD engage totalement la trajectoire, contrairement au dash classique qui s'annule."
+     },
+     {
+      "minute": "33:55",
+      "quoi": "Ajout du point 7 sur le tableau : Cornerboost (application pour gagner de la hauteur)."
+     },
+     {
+      "minute": "34:20",
+      "quoi": "Démonstration pratique du Cornerboost avec Abrams sur un rebord de bâtiment."
+     }
+    ]
+   },
+   {
+    "debut": 2100,
+    "fin": 2400,
+    "modele": "gemini-3.6-flash",
+    "resume": "Dans cet extrait, le joueur détaille la technique du bunny hop et la manière d'enchaîner plusieurs mécaniques de déplacement dans Deadlock. Il montre comment conserver sa vitesse en sautant exactement au moment d'aborder le sol sans consommer de stamina, même lorsqu'il ne reste aucune charge de stamina disponible. Il souligne l'importance de relâcher la touche d'avancement (Z/W) pendant les bunny hops et lors des virages aériens afin d'avoir un contrôle total sur sa direction. Enfin, il aborde l'air strafing en expliquant comment adapter la combinaison des touches directionnelles selon l'objectif visé, insistant sur le fait que le déplacement repose avant tout sur l'intuition et la répétition.",
+    "deroule": [
+     {
+      "minute": "35:00",
+      "quoi": "Démonstration du saut et du franchissement de rebord aligné le long d'une grille avec Abrams."
+     },
+     {
+      "minute": "35:16",
+      "quoi": "Passage sur la feuille de notes Excalidraw pour noter le point 8 : Bunny hopping (se déplacer rapidement sans stamina ni rebords)."
+     },
+     {
+      "minute": "35:36",
+      "quoi": "Démonstration du bunny hop en jeu avec Pocket, en expliquant le rôle de la vitesse initiale dans le transfert de momentum."
+     },
+     {
+      "minute": "35:50",
+      "quoi": "Explication du timing de saut avec la barre d'espace ou la molette au moment de toucher le sol."
+     },
+     {
+      "minute": "36:04",
+      "quoi": "Conseil sur la gestion des touches : ne pas maintenir la touche d'avancement pour contrôler sa direction pendant le bunny hop."
+     },
+     {
+      "minute": "36:18",
+      "quoi": "Exemple d'enchaînement fluide : short hop, bunny hop, edge boost puis IAD (Instant Air Dash)."
+     },
+     {
+      "minute": "36:42",
+      "quoi": "Explication sur l'importance de développer une intuition pour combiner les mouvements au lieu de répéter une séquence rigide."
+     },
+     {
+      "minute": "37:00",
+      "quoi": "Démonstration du maintien de momentum lors des retouchés de sol sans dépenser de stamina."
+     },
+     {
+      "minute": "37:15",
+      "quoi": "Technique d'enchaînement de saut à 0 de stamina en spammant la touche de saut pour conserver de la vitesse."
+     },
+     {
+      "minute": "37:30",
+      "quoi": "Réponse à une question du chat sur le raccourci crouch sur la molette."
+     },
+     {
+      "minute": "37:45",
+      "quoi": "Retour sur le document pour résumer les techniques de mouvement et aborder l'état d'esprit et l'air strafe."
+     },
+     {
+      "minute": "38:05",
+      "quoi": "Explication sur l'air strafe : insiste sur le fait que c'est une question de ressenti et de répétition."
+     },
+     {
+      "minute": "38:30",
+      "quoi": "Discussion sur les idées reçues concernant le déplacement aérien et la nécessité d'expérimenter soi-même."
+     },
+     {
+      "minute": "39:00",
+      "quoi": "Analyse de la trajectoire en l'air après un saut de propulseur/vent et choix du point d'atterrissage."
+     },
+     {
+      "minute": "39:30",
+      "quoi": "Démonstration d'atterrissage sur un pont en combinant touche avant et touche directionnelle."
+     },
+     {
+      "minute": "39:50",
+      "quoi": "Explication sur le contournement d'un obstacle en l'air : relâcher la touche avant pour laisser la priorité à la touche directionnelle."
+     }
+    ]
+   },
+   {
+    "debut": 2400,
+    "fin": 2700,
+    "modele": "gemini-3.6-flash",
+    "resume": "Dans cet extrait de fin de guide sur Deadlock, l'auteur insiste sur la mentalité et la méthodologie nécessaires pour devenir performant en déplacement. Il explique d'abord qu'il ne faut pas chercher de routines rigides ou de séquences de touches pré-enregistrées, car chaque situation et chaque point de départ sur la carte exigent une réponse différente. Il conseille de considérer le mouvement comme un moyen fluide de traverser la carte et préconise l'improvisation constante lors des déplacements et des fuites. En s'appuyant sur un tableau blanc, il résume les principes clés : évaluer les distances, expérimenter par essais et erreurs, et maîtriser l'ensemble des techniques fondamentales (IAD, b-hop, edge boost, glide). Enfin, il donne sa recommandation principale pour progresser : s'entraîner quotidiennement 15 à 30 minutes dans le mode Sandbox de New York.",
+    "deroule": [
+     {
+      "minute": "40:00",
+      "quoi": "Démonstration des inputs de direction : appuyer sur plusieurs directions en même temps (ex. Avancer + Gauche) peut stopper la vitesse au lieu d'accélérer."
+     },
+     {
+      "minute": "40:20",
+      "quoi": "Explication de la philosophie du guide : développer l'intuition du joueur plutôt que lui enseigner des routines fixes de touches."
+     },
+     {
+      "minute": "40:50",
+      "quoi": "Présentation du tableau blanc sur la mentalité du joueur : évaluer la distance et tester chaque technique par essais et erreurs."
+     },
+     {
+      "minute": "41:30",
+      "quoi": "Démonstration en jeu que la position exacte sur la carte modifie les touches nécessaires : il n'y a pas de séquence unique universelle."
+     },
+     {
+      "minute": "42:00",
+      "quoi": "Ajout sur le tableau blanc : envisager le mouvement comme un simple moyen de traverser la carte sans surcomplexifier."
+     },
+     {
+      "minute": "42:30",
+      "quoi": "Démonstration d'improvisation en jeu lors d'une fuite simulée : réaction aux obstacles, edge boost, b-hop, IAD et glide."
+     },
+     {
+      "minute": "43:30",
+      "quoi": "Explication sur la liberté de mouvement : éviter les schémas préconçus qui bloquent l'adaptation au décor."
+     },
+     {
+      "minute": "44:00",
+      "quoi": "Ajout du conseil clé sur le tableau blanc : s'entraîner au mouvement 15 à 30 minutes par jour dans le sandbox de New York."
+     },
+     {
+      "minute": "44:20",
+      "quoi": "Conclusion et remerciements : réitération que la pratique quotidienne garantit une nette amélioration de la vitesse et du contrôle."
+     }
+    ]
+   },
+   {
+    "debut": 2700,
+    "fin": 3000,
+    "modele": "gemini-3-flash-preview",
+    "resume": "Cet extrait conclut un guide avancé sur le mouvement dans Deadlock en insistant sur la discipline de l'entraînement. L'auteur présente une liste de huit techniques essentielles, dont le Wallbounce, l'Edgeboost et le Short hop, tout en prévenant que leur maîtrise est frustrante et chronophage. Il recommande de consacrer 15 à 30 minutes quotidiennes au mode Sandbox, suggérant même de sacrifier une partie de matchmaking pour s'exercer. À travers l'exemple de Paradox, la vidéo montre comment ces mécaniques permettent des rotations ultra-rapides et une verticalité accrue. Le message clé est que la fluidité du mouvement ne s'acquiert pas par hasard, mais par une répétition méthodique des timings et des angles de rebond sur le décor.",
+    "deroule": [
+     {
+      "minute": "45:00",
+      "quoi": "L'auteur garantit une amélioration drastique du mouvement si les techniques présentées sont appliquées rigoureusement."
+     },
+     {
+      "minute": "45:15",
+      "quoi": "Affichage d'un récapitulatif sur tableau blanc listant 8 techniques : Wallbounce, Mantle glide, Coyote boost, Short hop, IAD, Cornerboost et Bunny hopping."
+     },
+     {
+      "minute": "45:30",
+      "quoi": "Explication sur la frustration inévitable de l'apprentissage ; il est impossible de réussir parfaitement dès le début."
+     },
+     {
+      "minute": "45:45",
+      "quoi": "Conseil de passer du temps en Sandbox pour répéter les mouvements jusqu'à ce qu'ils deviennent instinctifs."
+     },
+     {
+      "minute": "46:00",
+      "quoi": "Démonstration rapide de l'Edgeboost : foncer vers un rebord, frapper le mur et rebondir vers l'avant."
+     },
+     {
+      "minute": "46:15",
+      "quoi": "Anecdote personnelle sur le Short hop : il a fallu 1h30 à l'auteur pour le réussir une seule fois au début."
+     },
+     {
+      "minute": "46:30",
+      "quoi": "Recommandation de pratiquer 15 à 30 minutes par jour en Sandbox, en remplaçant une partie de matchmaking par cet entraînement."
+     },
+     {
+      "minute": "46:45",
+      "quoi": "Paradox effectue des rotations rapides sur la carte en utilisant des enchaînements de dash et de sauts sur les toits."
+     },
+     {
+      "minute": "47:00",
+      "quoi": "Visualisation de l'utilisation de l'endurance lors des sauts et importance de la gestion des barres blanches."
+     },
+     {
+      "minute": "47:15",
+      "quoi": "Démonstration de la verticalité : utiliser les rebords de fenêtres pour monter plus vite sans utiliser de capacités."
+     },
+     {
+      "minute": "47:30",
+      "quoi": "Enchaînement de glissades et de sauts pour maintenir l'élan après une descente de toit."
+     },
+     {
+      "minute": "47:45",
+      "quoi": "Utilisation du dash aérien pour franchir des espaces entre deux bâtiments sans tomber dans la rue."
+     },
+     {
+      "minute": "48:00",
+      "quoi": "Observation du placement de la caméra lors des wallbounces pour maximiser l'angle de rebond."
+     },
+     {
+      "minute": "48:15",
+      "quoi": "Répétition de mouvements de base combinés à des attaques de mêlée pour annuler certaines animations."
+     },
+     {
+      "minute": "48:30",
+      "quoi": "Focus sur la fluidité des transitions entre le sol et les structures en hauteur."
+     },
+     {
+      "minute": "48:45",
+      "quoi": "Démonstration de l'esquive latérale combinée au saut pour rester une cible difficile."
+     },
+     {
+      "minute": "49:00",
+      "quoi": "Utilisation des éléments du décor (caisses, poteaux) pour déclencher des petits boosts de vitesse."
+     },
+     {
+      "minute": "49:15",
+      "quoi": "Analyse visuelle de la trajectoire de Paradox lors d'un saut complexe depuis un pont."
+     },
+     {
+      "minute": "49:30",
+      "quoi": "Importance de regarder vers le haut lors de certains mantles pour accélérer l'animation."
+     },
+     {
+      "minute": "49:45",
+      "quoi": "Conclusion sur l'aspect cumulatif de l'entraînement : chaque minute passée en Sandbox paie en partie réelle."
+     }
+    ]
+   }
+  ]
+ },
+ "fiches": [
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "En début d'apprentissage du jeu, lorsque tu cherches à améliorer tes déplacements globaux.",
+   "conseil": "Considère le mouvement dans Deadlock comme le drible au basket-ball : concentre-toi sur la maîtrise fluide de ton personnage plutôt que sur la mémorisation de parcours rigides.",
+   "erreur": "Chercher à apprendre des routes toutes faites au lieu de développer son agilité générale.",
+   "passage": "equate it to like dribbling in basketball... handling your ability to handle the ball",
+   "seconde": 25,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Le joueur explique que le mouvement est une compétence de maniabilité de base qui s'adapte dynamiquement à chaque situation.",
+   "pourquoi": "Apprendre à contrôler parfaitement ton héros dans n'importe quel espace est plus utile que de connaître des itinéraires fixes.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Lorsque tu structures ton entraînement au déplacement pour progresser de façon méthodique.",
+   "conseil": "Décompose ton apprentissage du mouvement en trois étapes : maîtrise d'abord la technique pure, puis travaille son application concrète en situation, et développe la mentalité d'un joueur mobile.",
+   "erreur": "Pratiquer des combos de saut dans le vide sans réfléchir à leur utilité tactique en jeu.",
+   "passage": "1. Movement techniques + how to practice, 2. Application, 3. Mentality",
+   "seconde": 75,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "Plan affiché sur Excalidraw à 01:25 : 1. Techniques de mouvement + entraînement, 2. Application des techniques, 3. Mentalité du joueur mobile.",
+   "pourquoi": "Une bonne technique sans la bonne mentalité ou sans savoir quand l'appliquer ne te sauvera pas en partie.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Quand tu cherches des guides de déplacement pour améliorer tes rotations et déplacements.",
+   "conseil": "Ne perds pas ton temps à apprendre des guides de pathing ou des itinéraires pré-enregistrés, concentre-toi plutôt sur l'adaptation en temps réel.",
+   "erreur": "Tenter d'exécuter un chemin prédéfini en plein combat au lieu de réagir à la position ennemie.",
+   "passage": "There is no such thing as a pathing guide... rollouts and shit nobody actually uses that",
+   "seconde": 120,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Le coach précise qu'aucun joueur de haut niveau n'utilise réellement des rollouts rigides de manière répétée en partie.",
+   "pourquoi": "L'environnement et la position des ennemis changent à chaque seconde, rendant les chemins prévisibles inefficaces.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Sur la carte, lorsque tu vois un spawner de buff ou powerup situé en hauteur sur un toit.",
+   "conseil": "Évite de compter sur des sauts complexes d'escalade sur les décors pour choper un buff si une voie plus directe ou plus sûre existe.",
+   "erreur": "Manquer un saut acrobatique en essayant d'attraper un bonus sous le feu ennemi.",
+   "passage": "I learned this rollout from Ilaria the other day... it is actually hella just not useful",
+   "seconde": 140,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 1,
+   "details": "Démonstration à 02:20 d'un rollout complexe avec saut sur un rebord de bâtiment pour atteindre le spawner de PowerUp.",
+   "pourquoi": "Les rollouts complexes sont difficiles à réussir sous pression et n'apportent aucun gain de temps réel en situation de combat.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Lors d'un déplacement d'un point A à un point B, que ce soit pour fuir un ennemi ou chasser une cible.",
+   "conseil": "Emprunte la ligne la plus directe et la plus rapide possible vers ta destination sans faire de détours inutilement complexes.",
+   "erreur": "Tenter d'effectuer une cabriole sur un rebord alors qu'une ligne droite t'amène plus vite à destination.",
+   "passage": "Movement is basically point A to point B fastest way possible",
+   "seconde": 190,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Le mouvement efficace consiste à relier le point A au point B par le chemin le plus court et rapide à l'instant T.",
+   "pourquoi": "Chaque changement d'angle ou fioriture inutile te fait perdre du terrain par rapport à ta cible ou à tes poursuivants.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Pendant une course-poursuite ou une fuite le long d'une rue ou d'un pont.",
+   "conseil": "Garde ton élan dans la direction choisie et ne fais pas demi-tour brusquement au milieu de ta trajectoire sans une opportunité évidente.",
+   "erreur": "Hésiter et faire un demi-tour soudain en plein milieu d'une fuite sous les tirs.",
+   "passage": "you can't randomly change your path and decide to come back and go this way",
+   "seconde": 205,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Exemple montré à 03:25 sous le pont : si tu dashes vers l'avant, poursuis vers un abri sûr plutôt que de pivoter à 180° au milieu de la rue.",
+   "pourquoi": "Changer brusquement de direction casse ton inertie et te laisse vulnérable au milieu de la zone.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "En plein duel ou escarmouche quand tu dois décider de ton déplacement immédiat.",
+   "conseil": "Adapte tes mouvements à l'objectif immédiat : finir sur la tête de l'ennemi ou rejoindre une zone complètement sécurisée.",
+   "erreur": "Se déplacer sans but précis en s'arrêtant dans un endroit exposé sans abri.",
+   "passage": "figure out how to end up somewhere safe or how to end up on the guy's head",
+   "seconde": 220,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "L'objectif d'un bon déplacement est de finir soit exactement au contact de l'ennemi, soit hors d'atteinte dans un endroit sûr.",
+   "pourquoi": "Le mouvement est un outil d'adaptation tactique, pas une démonstration de style.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Quand tu dois te déplacer au sol et que tu cherches à maximiser ta vitesse de déplacement de base.",
+   "conseil": "Maîtrise les mécaniques élémentaires comme le dash jump (dash puis saut) et le dash slide (dash puis glissade) jusqu'à ce qu'elles deviennent un réflexe instinctif.",
+   "erreur": "Ignorer le dash slide et se contenter de courir normalement.",
+   "passage": "if you don't know how to dash jump or if you don't know how to dash and slide",
+   "seconde": 265,
+   "vu": "Le joueur démontre et explique les mécaniques élémentaires de déplacement, notamment le dash jump et le dash slide, pour maximiser la vitesse.",
+   "theme": "mecanique",
+   "importance": 3,
+   "details": "Démonstration visuelle à 04:25 du raccourci clavier et du timing pour enchaîner dash (Maj/Shift) et saut (Espace) ou slide (Accroupi).",
+   "pourquoi": "Ce sont les briques de base indispensables du mouvement avant de pouvoir aborder la mobilité avancée.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Avant d'aborder des concepts avancés de positionnement et de fluidité dans Deadlock.",
+   "conseil": "Entraîne-toi d'abord dans le mode Sandbox à exécuter le dash jump et la glissade sans hésitation avant d'étudier la mobilité tactique.",
+   "erreur": "Vouloir apprendre des mécaniques de mouvement avancées sans savoir enchaîner correctement dash et saut.",
+   "passage": "I would recommend just watching like a full movement guide... this is like an advanced kind of guide",
+   "seconde": 285,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 1,
+   "details": "Le coach conseille de regarder un guide débutant si les contrôles de base du personnage ne sont pas encore maîtrisés.",
+   "pourquoi": "Essayer d'appliquer une mobilité tactique sans maîtriser les entrées de touches de base entraîne des erreurs de manipulation sous pression.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu cherches à te déplacer plus rapidement à travers la carte en utilisant le décor.",
+   "conseil": "Priorise l'apprentissage de l'edgeboost et du wallbouncing, car ce sont les mécaniques de déplacement les plus fréquentes et utiles du jeu.",
+   "erreur": "Courir en ligne droite sans utiliser les angles et les murs du décor pour prendre de la vitesse.",
+   "passage": "This is the most important one probably that you will use most frequently in your games.",
+   "seconde": 361,
+   "vu": "La vidéo montre un menu de guide de mouvement listant le wallbouncing et l'edgeboost en deuxième position, confirmant l'importance de ces techniques.",
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "L'edgeboost consiste à sauter contre le rebord supérieur ou l'angle d'un mur/obstacle pour déclencher un rebond mural qui conserve et amplifie ton impulsion.",
+   "pourquoi": "C'est la mécanique la plus polyvalente et applicable à quasiment chaque déplacement et rotation.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu te diriges vers une arête de mur pour effectuer un edgeboost.",
+   "conseil": "Saute en tenant la touche de direction vers le mur, puis oriente-toi vers l'avant ou à l'opposé dès que tu rebondis sur l'arête.",
+   "erreur": "Continuer d'appuyer sur la touche d'avancement tout le long sans séparer l'orientation vers le mur et la sortie du saut.",
+   "passage": "You need to basically jump into a wall and directionally move towards that wall and then away from that wall after you bounce.",
+   "seconde": 393,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Maintiens la direction vers la surface au moment de l'approche, puis bascule ta trajectoire vers la destination voulue au contact de l'angle.",
+   "pourquoi": "L'angle de l'arête redonne une impulsion si le contact est initié en s'orientant vers la surface avant de projeter le personnage.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu te déplaces dans des zones exigües, des couloirs ou autour de structures incurvées.",
+   "conseil": "Essaie d'edgebooster sur n'importe quel rebord visible dans la carte, même s'il paraît courbé ou peu conventionnel.",
+   "erreur": "Penser que l'edgeboost ne fonctionne que sur les murs parfaitement plats ou dans certaines zones spécifiques.",
+   "passage": "You can apply this to every edge in the game.",
+   "seconde": 441,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Tous les éléments de la carte ayant une arête nette (rampes, balustrades, coins de bâtiments, couloirs) permettent d'exécuter un edgeboost.",
+   "pourquoi": "Le moteur physique traite de la même manière toutes les arêtes de la carte dès qu'un saut mural est amorcé dessus.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu essaies d'apprendre des techniques de mouvement complexes dans Deadlock.",
+   "conseil": "Concentre-toi sur l'idée du mouvement et la logique de rebond plutôt que d'essayer de mémoriser une séquence exacte de touches.",
+   "erreur": "Chercher une combinaison de touches rigide sans comprendre la trajectoire du personnage.",
+   "passage": "Focus on the actual idea that I'm giving you... if you understand that, you will be able to reproduce it.",
+   "seconde": 461,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "Comprendre qu'il faut sauter dans un rebord et s'en éjecter permet de reproduire le geste sur n'importe quel périphérique et dans n'importe quelle configuration de touches.",
+   "pourquoi": "Si tu comprends le concept fondamental, tu pourras l'adapter instinctivement à toutes les situations de jeu.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu joues un héros très volumineux ou imposant comme Mo & Krill.",
+   "conseil": "Applique les mêmes techniques de wallbounce et d'edgeboost sans modifier tes timings de base.",
+   "erreur": "Penser que les gros héros ne peuvent pas edgebooster ou nécessitent des fenêtres de frappe différentes.",
+   "passage": "The fatter characters obviously are a little bit more misleading, but if you play them it doesn't change anything.",
+   "seconde": 491,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "Bien que la représentation visuelle du héros puisse être trompeuse à cause d'un modèle plus large, les propriétés de collision et d'edgeboost restent strictement identiques.",
+   "pourquoi": "Le moteur de jeu gère les interactions de rebond mural de manière uniforme entre tous les héros.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu cherches à obtenir la poussée maximale lors d'un edgeboost.",
+   "conseil": "Inverse ta touche de direction au moment précis où ton personnage entre en contact avec le mur.",
+   "erreur": "Changer de direction trop tôt avant le contact ou trop tard après avoir glissé sur le mur.",
+   "passage": "It's right when you're hitting the wall. You want to go into the wall, the moment you're about to hit the wall you want to go in the direction.",
+   "seconde": 511,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Oriente ton personnage vers le mur pendant la montée du saut, puis relâche la direction du mur et presse la direction de sortie pile à l'instant du contact.",
+   "pourquoi": "Changer de direction au moment de l'impact transfère immédiatement la vitesse accumulée vers la nouvelle trajectoire.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu sautes vers un mur latéral pour effectuer un wallbounce.",
+   "conseil": "Ne maintiens pas la touche d'avancement pendant que tu te diriges latéralement vers le mur.",
+   "erreur": "Garder la touche W/Z enfoncée en permanence pendant le saut latéral contre le mur.",
+   "passage": "You don't hold forward here while you're doing this because it will stop you... the directional won't take priority.",
+   "seconde": 525,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Lâche la touche d'avancement pour laisser la touche de direction latérale primer lors de l'approche du mur.",
+   "pourquoi": "Maintenir la touche d'avancement empêche la touche directionnelle latérale de prendre la priorité et gâche l'angle de rebond.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu effectues un wallbounce le long d'un mur parallèle à ta course.",
+   "conseil": "Saute vers l'avant, lâche la touche d'avancement, oriente-toi vers le mur avec la touche de côté, puis relâche-la à l'impact pour réappuyer vers l'avant.",
+   "erreur": "Rester appuyé sur la touche latérale après le rebond, ce qui dévie la trajectoire au lieu de propulser le héros vers l'avant.",
+   "passage": "Jump forward, let go of your forward key and steer in the direction of the wall... let go of the steering key right when you're about to wall bounce.",
+   "seconde": 571,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Décomposition : 1. Saut vers l'avant. 2. Relâcher avant. 3. Enfoncer droite/gauche vers le mur. 4. À l'impact, relâcher droite/gauche et réenfoncer avant.",
+   "pourquoi": "Cette séquence garantit un rebond mural parfait tout en conservant l'inertie vers l'avant.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu essaies de réaliser un wall bounce contre un mur mais ton personnage ne rebondit pas.",
+   "conseil": "Oriente ton personnage plus franchement vers le mur pour entrer en contact direct avec la surface avant d'appuyer sur la touche de saut.",
+   "erreur": "Froler le mur en diagonale sans toucher la géométrie exacte du décor.",
+   "passage": "the reason that you can't wall bounce is because you're not hitting the wall",
+   "seconde": 600,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Si tu ne percuter pas l'angle du mur avec assez d'engagement, le jeu ne valide pas le contact mural et le wall bounce échoue.",
+   "pourquoi": "Le jeu exige une collision physique nette avec le mur pour autoriser l'impulsion du wall bounce.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu éprouves des difficultés à enchaîner les déplacements fluides pendant tes parties.",
+   "conseil": "Passe du temps dans la Sandbox d'entraînement à répéter les mouvements jusqu'à ce qu'ils deviennent des réflexes automatiques.",
+   "erreur": "Essayer d'apprendre des mouvements complexes directement en match compétitif sous pression.",
+   "passage": "if you really spend the time doing this stuff like you will just get it",
+   "seconde": 630,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "Entraîne-toi à faire le tour de la carte de test en utilisant uniquement l'edgeboost, le wallbounce et le mantle slide sans utiliser de stamina.",
+   "pourquoi": "En combat réel, tu ne dois pas réfléchir aux touches de déplacement mais te concentrer sur la visée et la carte.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu te déplaces dans un couloir ou le long d'un rebord de toit tout en cherchant à accélérer.",
+   "conseil": "Effectue un edgeboost sur l'arête du rebord pour gagner une impulsion de vitesse équivalente à un dash sans dépenser de stamina.",
+   "erreur": "Courir simplement à pied ou dépenser ses barres de stamina en dashant sur du plat.",
+   "passage": "it's going to give you momentum when you hit the edge it's going to make you way faster than if you were to just walk",
+   "seconde": 670,
+   "vu": "La vidéo montre le joueur effectuant un edgeboost sur un rebord pour gagner en vitesse et se déplacer rapidement dans un couloir.",
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Laisse glisser ton personnage sur l'arête extérieure de la structure et saute juste au moment où le pied quitte le bord.",
+   "pourquoi": "L'edgeboost convertit la hauteur et l'angle du rebord en vitesse horizontale gratuite.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Un ennemi te chasse dans des couloirs ou près de petits ponts et tu n'as plus de barre de stamina.",
+   "conseil": "Emprunte des trajectoires frôlant les dénivelés et réponds avec des edgeboosts répétés sur les rebords pour distancer l'adversaire.",
+   "erreur": "S'enfuir en ligne droite au milieu d'une rue dégagée sans utiliser le relief du décor.",
+   "passage": "that's basically the equivalent of a stamina bar and I have not used a stamina bar",
+   "seconde": 695,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 3,
+   "details": "Passe par les chemins intérieurs comportant des petites marches, des garde-fous ou des rebords d'escaliers.",
+   "pourquoi": "L'edgeboost te permet d'atteindre la vitesse maximale d'un dash tout en gardant ta stamina intacte pour parer ou fuir plus loin.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu cherches à optimiser ton style de jeu pour devenir imprévisible et rapide lors des rotations.",
+   "conseil": "Varie et enchaîne différentes techniques de déplacement (edgeboost, wallbounce, slide) en fonction de l'environnement plutôt que d'en spammer une seule.",
+   "erreur": "Répéter machinalement la même glissade au sol en ignorant les éléments verticaux aux alentours.",
+   "passage": "a basketball player doesn't just repeat the same between the legs move over and over... he is going to combine them",
+   "seconde": 730,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Adapte ton mouvement à la géométrie exacte qui se présente devant toi (un mur = wall bounce, une corniche = edgeboost, une balustrade = mantle slide).",
+   "pourquoi": "Spammer le même mouvement rend ta trajectoire prévisible pour les tireurs ennemis et t'empêche de profiter du décor.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu franchis un obstacle, un garde-fou ou un petit mur en escaladant (mantle).",
+   "conseil": "Maintiens la touche de glissade (Ctrl / Slide) pendant toute l'animation d'escalade pour déclencher un mantle slide instantané.",
+   "erreur": "Relâcher les commandes pendant l'escalade, ce qui stoppe l'inertie du personnage au sommet du rebord.",
+   "passage": "whenever you mantle just hold your slide key and you will just mantle and then slide",
+   "seconde": 775,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Dès que les mains du personnage touchent l'obstacle, garde la touche crouch/slide enfoncée jusqu'à ce qu'il touche le sol ou franchisse le rebord.",
+   "pourquoi": "Le mantle slide annule le ralentissement de fin d'escalade et transforme le franchissement en une accélération fluide.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu dois franchir un rebord surélevé adjacent à un mur vertical.",
+   "conseil": "Combine un mantle, un wall bounce et une glissade en un seul mouvement fluide (Mantle Glide Boost).",
+   "erreur": "Séparer chaque mouvement par un temps d'arrêt ou courir normalement entre l'escalade et le saut.",
+   "passage": "it allows you to mantle something and then wall bounce and slide at the same time",
+   "seconde": 825,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Escalade l'obstacle, prends appui contre le mur perpendiculaire avec un wall bounce dès la sortie de l'escalade, puis enchaîne directement avec une glissade.",
+   "pourquoi": "Cette combinaison projette ton personnage à très haute vitesse dans un angle inattendu pour les adversaires.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu approches d'un mur ou d'un rebord que tu souhaites escalader dès que tu seras à portée.",
+   "conseil": "Maintiens la touche de saut (Space) à l'avance pendant ta course pour mettre l'action d'escalade en mémoire tampon (buffering).",
+   "erreur": "Essayer de spammer la touche de saut au dernier moment au risque d'effectuer un saut inutile au lieu de grimper.",
+   "passage": "if you hold spacebar you will be able to walk up to a ledge and your character will auto mantle because you're buffering the mantle",
+   "seconde": 855,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "En restant appuyé sur Space avant d'arriver au contact du rebord, le personnage déclenchera l'escalade à la première frame valide.",
+   "pourquoi": "Le buffering évite les ratés de timing et garantit que l'escalade s'exécute le plus tôt possible sans perte de temps.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu veux préparer un mantle buffering tout en conservant ta vitesse maximale sans sauter inutilement.",
+   "conseil": "Déclenche un coup de mêlée léger juste avant le rebord tout en maintenant la touche de saut.",
+   "erreur": "Sauter en l'air juste devant un rebord alors qu'un ennemi te tire dessus.",
+   "passage": "you light melee that kills your momentum as well but not as much",
+   "seconde": 885,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Le light melee permet d'engager le buffer de mantle avec une pénalité d'inertie plus faible qu'un saut classique.",
+   "pourquoi": "Sauter sur place avant d'atteindre un obstacle brise la vitesse horizontale, alors que la mêlée légère préserve mieux l'élan.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu veux escalader un rebord immédiatement après un dash jump.",
+   "conseil": "Maintiens la touche d'escalade (Space) légèrement avant d'atteindre le rebord pour enregistrer l'action à l'avance.",
+   "erreur": "Attendre le contact exact avec la surface avant d'appuyer sur la touche de saut.",
+   "passage": "15:03 - DASH-JUMP TOO EARLY indicator shown while buffering mantle",
+   "seconde": 903,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "En maintenant la touche Space prématurément lors d'un dash jump vers un rebord, le jeu affiche l'indicateur 'DASH-JUMP: TOO EARLY' mais pré-charge le mantle (buffering), ce qui déclenche l'escalade automatiquement dès que tu touches le rebord.",
+   "pourquoi": "Le buffering garantit le déclenchement immédiat de l'escalade dès la première frame de contact avec le rebord.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu nies tes options de configuration pour l'escalade automatique dans les paramètres de jeu.",
+   "conseil": "Active l'auto-mantle en marche arrière et en l'air si tu souhaites fluidifier tes déplacements sans appuyer constamment sur la touche de saut.",
+   "erreur": "Laisser l'auto-mantle désactivé si tu as du mal à gérer l'escalade manuelle en reculant.",
+   "passage": "15:21 - Is auto mantle backwards in air setting bad?",
+   "seconde": 921,
+   "vu": null,
+   "theme": "reglages",
+   "importance": 1,
+   "details": "L'option 'Auto-mantle backwards in air' permet à ton personnage d'attraper les rebords derrière lui sans avoir à se retourner ou à réappuyer sur la touche d'escalade.",
+   "pourquoi": "Cela évite de rater une escalade d'urgence quand tu recules pendant un combat.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu approches du coin d'une rambarde ou d'un mur pour effectuer un Mantle Glide Boost.",
+   "conseil": "Relâche la touche de saut au début du mantle, lance une glissade (Ctrl/Crouch), puis réappuie rapidement sur la touche de saut pour bondir.",
+   "erreur": "Maintenir la touche de saut enfoncée pendant toute l'animation d'escalade.",
+   "passage": "15:40 - Mantle, slide, wall bounce sequence",
+   "seconde": 940,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Séquence exacte des touches : engage le mantle sur le rebord, lâche Space au début du franchissement, appuie sur Crouch pour initier la glissade, puis réappuie immédiatement sur Space pour exécuter le wall bounce / edge boost.",
+   "pourquoi": "L'enchaînement transforme la fin de l'animation d'escalade en une glissade propulsée qui conserve l'impulsion.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu essaies de réaliser un Mantle Glide Boost mais la propulsion ne se déclenche pas.",
+   "conseil": "Ajuste ton angle de vue et ta position d'approche plutôt que de modifier ton rythme de frappe sur le clavier.",
+   "erreur": "Spammer les touches plus vite en croyant que le problème vient du timing des doigts.",
+   "passage": "16:01 - This technique in particular has a lot to do with where you're standing and looking",
+   "seconde": 961,
+   "vu": "La vidéo montre un joueur effectuant un parcours avec des sauts, slides et dashs, tout en ajustant ses angles pour réussir ses propulsions. Cela confirme le conseil sur l'importance de l'ajustement de la position et de l'angle.",
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "La réussite du Mantle Glide Boost dépend à 90 % de l'alignement de ta caméra et du point d'impact sur le coin du décor. La séquence de touches en elle-même est très simple, le problème vient quasi systématiquement d'un mauvais angle d'attaque.",
+   "pourquoi": "Le moteur de jeu exige un point d'escalade spécifique sur l'intersection géométrique pour autoriser la transition vers la glissade.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu cherches les structures du décor idéales pour utiliser le Mantle Glide Boost.",
+   "conseil": "Cible en priorité les éléments géométriques formant un angle droit à 90 degrés (formes en L).",
+   "erreur": "Tenter la mécanique sur des murs plats ou des courbes trop arrondies.",
+   "passage": "16:32 - It usually is applicable to 90 degree angles, L-shapes essentially",
+   "seconde": 992,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Vise l'intersection exacte du coin en L avec ton regard dirigé vers la direction de sortie souhaitée. L'escalade doit se faire précisément sur la pointe de l'angle pour déclencher la propulsion fluide.",
+   "pourquoi": "Les coins à 90 degrés offrent la géométrie parfaite pour raccorder le mantle avec le slide du rebord.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu te déplaces autour d'un Guardian ennemi ou d'une structure de lane avec des rebords en coin.",
+   "conseil": "Applique le Mantle Glide Boost sur les rebords de l'enclos du Guardian pour franchir les hauteurs sans utiliser de stamina.",
+   "erreur": "Consommer un dash complet pour sauter par-dessus les rebords du Guardian.",
+   "passage": "17:25 - Can you do the ones to Guardians? Yes, it's the exact same thing",
+   "seconde": 1045,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Les rebords entourant la zone des Guardians comportent les mêmes géométries en L. En utilisant le bon angle d'escalade, tu peux franchir ces obstacles et projeter ton personnage tout en conservant ta barre d'endurance intacte.",
+   "pourquoi": "Économiser ta stamina pendant tes déplacements tactiques te laisse des options défensives si un duel s'engage.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu cherches une option pour t'échapper quand tu es coincé près d'un coin de bâtiment à 90 degrés.",
+   "conseil": "Utilise le Mantle Glide Boost en secours si tu n'as plus de stamina et qu'une géométrie en L se trouve juste à côté de toi.",
+   "erreur": "Forcer cette technique dans tous tes déplacements quotidiens alors que des options plus simples existent.",
+   "passage": "17:58 - Mantle glide boost application: not super common, but can be used to escape",
+   "seconde": 1078,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Le Mantle Glide Boost est une technique de niche dont l'utilité principale est d'offrir une prise de vitesse gratuite sans consommer de barres de stamina, idéale en situation de fuite désespérée près d'un coin de rue.",
+   "pourquoi": "Elle offre une alternative de mobilité lorsque tes ressources principales de déplacement sont rechargées.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Un ennemi te chasse de très près sur la lane et te tire dessus ou tente un coup au corps à corps.",
+   "conseil": "Ne tente pas de Mantle Glide Boost pour t'enfuir si l'adversaire est collé à toi.",
+   "erreur": "Vouloir faire des mécaniques complexes d'escalade alors qu'un ennemi te frappe au corps à corps dans le dos.",
+   "passage": "18:26 - If you get meleed in the back of the head, you can't even mantle slide anymore",
+   "seconde": 1106,
+   "vu": null,
+   "theme": "combat",
+   "importance": 3,
+   "details": "Si un ennemi te touche ou te porte une attaque mêlée dans le dos pendant que tu approches du rebord, ton animation d'escalade est perturbée ou interrompue, ce qui stoppe net tout ton momentum et te rend extrêmement vulnérable.",
+   "pourquoi": "Prendre des dégâts ou des coups interrompt la mécanique de glissade sur l'escalade et ruine la fuite.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu dois distancer rapidement un adversaire qui te poursuit le long de la rue centrale.",
+   "conseil": "Privilégie un enchaînement classique Dash-Jump + Slide en dépensant une barre de stamina au lieu de tenter un mantle incertain.",
+   "erreur": "Hésiter à utiliser sa stamina pour économiser une barre alors que sa vie est en danger immédiat.",
+   "passage": "18:55 - I use the stamina bar, but I'm way faster, so that's basically it",
+   "seconde": 1135,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Consommer 1 barre de stamina pour faire un dash-jump immédiatement suivi d'une glissade au sol te donne un boost de vitesse garanti et bien plus rapide que de chercher un rebord pour gratter de l'impulsion sans stamina.",
+   "pourquoi": "La vitesse brute et la fiabilité du dash-jump avec stamina l'emportent largement sur le risque de rater un mantle sous pression.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu te trouves sur un toit haut ou une passerelle disposant d'un rebord surplombant le vide.",
+   "conseil": "Apprends le Coyote Boost pour sauter des rebords élevés sans perdre d'impulsion horizontale.",
+   "erreur": "Sauter trop tôt avant le rebord, ce qui réduit la portée maximale du saut.",
+   "passage": "19:10 - Coyote boost definition and presentation",
+   "seconde": 1150,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Le Coyote Boost consiste à utiliser le petit délai de grâce (coyote time) après avoir dépassé le bord d'une plate-forme pour déclencher un dash jump dans le vide comme si tu étais encore sur le sol.",
+   "pourquoi": "Permet de franchir des précipices géants ou d'atteindre des zones surélevées en ligne directe.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu veux récupérer le Bridge Powerup (buff du pont) depuis le toit supérieur sans utiliser le conduit de ventilation.",
+   "conseil": "Effectue un Coyote Boost depuis le rebord du toit pour atteindre directement la passerelle du Powerup.",
+   "erreur": "Prendre le conduit de ventilation systématique qui révèle votre position avec un effet sonore très fort.",
+   "passage": "19:30 - You can use this to get onto the bridge buff without using the vent",
+   "seconde": 1170,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 3,
+   "details": "Au lieu de vous laisser tomber dans la ventilation pour vous faire projeter, courez vers le rebord du toit au-dessus du pont, laissez votre personnage quitter le sol et déclenchez votre dash jump au tout dernier moment pour atterrir directement sur la plateforme du buff.",
+   "pourquoi": "Accéder au Powerup sans passer par le vent est plus discret et empêche les ennemis de prédire votre trajectoire de projection.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu exécutes le Coyote Boost du haut d'un bâtiment.",
+   "conseil": "Laisse ton personnage dépasser légèrement le bord du toit en marchant ou dashent avant de presser le saut.",
+   "erreur": "Appuyer sur la touche de saut avant d'avoir atteint l'extrémité physique du rebord.",
+   "passage": "19:48 - You're going to dash off of the ledge or walk off the ledge to gain most momentum",
+   "seconde": 1188,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Ne saute pas avant le rebord. Avance franchement dans le vide et presse la touche de saut/dash durant la fraction de seconde où ton personnage commence à chuter. L'impulsion accumulée projettera ton héros très loin horizontalement.",
+   "pourquoi": "Profiter de l'inertie de la marche/dash hors du rebord maximise la distance franchie au lieu de vous envoyer inutilement en hauteur.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu te trouves au bord d'un rebord de toit ou d'un balcon et tu veux traverser sans perdre ton momentum.",
+   "conseil": "Termine ton dash juste au bord du rebord en tapotant la touche d'accroupissement (crouch) puis enchaîne immédiatement avec un wall bounce.",
+   "erreur": "Effectuer un dash-jump classique au bout du rebord, ce qui dépense plus d'endurance et altère ta trajectoire.",
+   "passage": "End your dash with crouch and combine that with a wall bounce.",
+   "seconde": 1225,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Au lieu de faire un saut complet qui consomme de l'endurance au bout de ton dash, tapoter crouch casse l'animation tout en te gardant en mouvement vers le vide pour rebondir contre le mur adjacent.",
+   "pourquoi": "Cela te permet de conserver toute ta vitesse sans consommer inutilement de la stamina.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu prépares un wall bounce ou un mantle glide boost le long d'une paroi.",
+   "conseil": "Aligne le corps de ton personnage parallèlement au mur avant de déclencher ton dash et ton rebond.",
+   "erreur": "Faire un dash avec un angle trop perpendiculaire au mur, ce qui stoppe ta course ou rate le wall bounce.",
+   "passage": "It's very important that your character is basically aligned with the wall itself.",
+   "seconde": 1255,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "La réussite du rebond et la distance parcourue dépendent de l'orientation relative de ton modèle de héros par rapport à l'angle du mur.",
+   "pourquoi": "Un mauvais angle annule la prise d'impulsion ou te projette dans la mauvaise direction.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu travailles tes techniques de mouvement avancées dans le mode d'entraînement ou en partie.",
+   "conseil": "Concentre-toi sur l'angle de ta caméra et ton placement plutôt que sur la vitesse à laquelle tu presses les touches.",
+   "erreur": "Spammer furieusement les touches sans ajuster ton viseur ni ton alignement avec les surfaces.",
+   "passage": "It's very rarely about the button presses, it's more so about your angle and where you're looking.",
+   "seconde": 1325,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 1,
+   "details": "Les mécaniques de wall bounce et d'edge boost ne demandent pas un spam ultra-rapide de touches, mais une précision d'orientation de ton regard et de ton corps par rapport aux éléments du décor.",
+   "pourquoi": "C'est la géométrie du positionnement qui détermine le gain de vélocité dans le moteur du jeu.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu souhaites atteindre le toit du pont ou contester le bridge buff sans être vulnérable.",
+   "conseil": "Utilise le Coyote Boost depuis le rebord au lieu d'emprunter le vent pour rejoindre le toit du pont.",
+   "erreur": "Sauter dans le vent alors que des ennemis surveillent le pont, t'exposant à leurs tirs aériens.",
+   "passage": "Application: Not getting shot off the vent as you go to the bridge buff.",
+   "seconde": 1355,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Utilise 1 barre de stamina pour prendre de l'élan sur le rebord, puis 1 seconde barre pour sauter directement sur la passerelle sans passer par l'animation prévisible du vent.",
+   "pourquoi": "Prendre le vent te rend facilement ciblable par les ennemis positionnés sur le pont.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu veux initier un mouvement rapide sans dépenser la stamina d'un grand dash-jump.",
+   "conseil": "Exécute un Short Hop en appuyant très brièvement sur saut juste après avoir initié ton dash.",
+   "erreur": "Maintenir la touche de saut ou tarder à sauter, ce qui transforme l'action en dash-jump complet et consomme trop de ressources.",
+   "passage": "A short hop effectively is a mini dash-jump.",
+   "seconde": 1415,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Le Short Hop est un mini dash-jump : tu donnes un coup de dash puis une impulsion de saut minimale, offrant la verticale nécessaire pour interagir avec les éléments sans la portée maximale d'un vrai dash-jump.",
+   "pourquoi": "Il te procure la composante verticale requise pour chainer un edge boost tout en économisant ton endurance.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu n'as plus qu'une seule barre de stamina et tu dois fuir un ennemi en utilisant le décor.",
+   "conseil": "Enchaîne un Short Hop vers un obstacle bas ou une rambarde pour déclencher un edge boost gratuit.",
+   "erreur": "Utiliser un simple dash au sol qui te laisse lent et vulnérable en fin d'animation.",
+   "passage": "Allows you to gain the jump part of the dash jump which allows you to edge boost... using one stamina's worth of movement.",
+   "seconde": 1455,
+   "vu": "Le joueur utilise une barre de stamina pour s'appuyer sur un muret et déclencher un edge boost (saut surélevé) lors de sa fuite.",
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Utilise ta dernière barre de stamina pour un short hop qui te propulse sur le rebord d'une caisse ou d'un petit mur, déclenchant l'edge boost pour gagner une vitesse énorme avec 1 seule stamina.",
+   "pourquoi": "Tu obtiens une accélération équivalente à une consommation de 2 barres de stamina alors que tu n'en dépenses qu'une.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu te déplaces sur la carte et tu dois choisir quelle technique de mouvement utiliser.",
+   "conseil": "Évalue la distance qui te sépare du prochain mur ou rebord avant de lancer ton saut ou ton dash.",
+   "erreur": "Lancer un short hop en étant déjà collé à l'obstacle, ce qui stoppe net ta prise de vitesse.",
+   "passage": "A lot of good movement is about distance management.",
+   "seconde": 1485,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Si tu es trop près du mur, un short hop ou un dash-jump sera inefficace car tu heurteras la paroi trop tôt. Ajuste ta technique en fonction de ton éloignement.",
+   "pourquoi": "La qualité du déplacement dans Deadlock repose sur la gestion de la distance (distance management) et la décision du bon timing.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu veux effectuer un short hop pour traverser une ouverture ou franchir un rebord.",
+   "conseil": "Rapproche-toi de un ou deux pas du rebord avant de tenter le short hop si tu es trop loin.",
+   "erreur": "Lancer le saut de trop loin et butter contre la structure.",
+   "passage": "you're going to want to try to step one or two steps closer before you attempt the short hop",
+   "seconde": 1505,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Faire un short hop depuis une distance mal ajustée provoque un mouvement lourd et manqué.",
+   "pourquoi": "Le contrôle de la distance de départ est essentiel pour que la parabole du saut passe l'obstacle.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu configure tes touches dans les paramètres pour optimiser tes mécaniques de mouvement.",
+   "conseil": "Assigne une touche secondaire pour Crouch/Slide sur la molette de la souris (Scroll Up ou Scroll Down).",
+   "erreur": "Garder uniquement la touche Ctrl pour s'accroupir lors des annulations de dash.",
+   "passage": "bind crouch / slide... set a secondary bind to scroll wheel upper down",
+   "seconde": 1525,
+   "vu": null,
+   "theme": "reglages",
+   "importance": 3,
+   "details": "Va dans Paramètres -> Keybinds -> Movement -> Crouch/Slide et ajoute Scroll Wheel en bind secondaire.",
+   "pourquoi": "La molette envoie un signal très court qui permet de déclencher un crouch d'une seule frame (1-tick crouch).",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu dashes et tu souhaites en finir l'animation instantanément.",
+   "conseil": "Utilise le coup de molette configuré sur crouch pour interrompre ton dash sans vous baisser complètement.",
+   "erreur": "Laisser l'animation entière du dash se dérouler.",
+   "passage": "it allows you to do a one tick crouch... end your dash faster without actually crouching",
+   "seconde": 1545,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Le 1-tick crouch annule l'inertie de fin de dash sans plaquer ton personnage au sol.",
+   "pourquoi": "Cela permet de réenchaîner immédiatement sur une autre action comme un saut.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu observes la différence visuelle entre un crouch touche normale et un crouch molette.",
+   "conseil": "Observe l'animation de ton héros : il ne doit pas s'accroupir ni toucher le sol avec ses genoux.",
+   "erreur": "Maintenir la touche d'accroupissement trop longtemps.",
+   "passage": "if I normally crouch it will look like that... I cannot control the speed",
+   "seconde": 1565,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "Un accroupissement normal ralentit le personnage, tandis que le 1-tick crouch reste fluide.",
+   "pourquoi": "L'accroupissement classique consomme de la vitesse et modifie la trajectoire du corps.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu souhaites réaliser un short hop complet pendant un déplacement.",
+   "conseil": "Effectue dans l'ordre rapide : un Dash, puis un coup de molette (crouch), puis appuie sur Saut.",
+   "erreur": "Inverser l'ordre des touches ou sauter avant le coup de molette.",
+   "passage": "you're going to want to dash, scroll wheel down or up, and then jump",
+   "seconde": 1580,
+   "vu": "La vidéo montre le personnage effectuer un dash suivi d'un accroupissement (roulette) et d'un saut, confirmant la technique du mouvement.",
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "L'enchaînement exact est Dash -> Molette -> Space (Jump).",
+   "pourquoi": "Le coup de molette coupe le dash au bon moment et le saut convertit l'impulsion en saut rasant.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu manques tes short hops et ton personnage s'arrête net.",
+   "conseil": "Ajuste le délai (timing) précis entre ton coup de molette et la touche de saut.",
+   "erreur": "Croire que l'erreur vient du timing entre le dash et la molette.",
+   "passage": "If you're fucking this up, it is 100% because of the timing between your scroll wheel and your jump",
+   "seconde": 1600,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Si le mouvement échoue à 100%, cela vient de l'écart de temps entre la molette et le saut.",
+   "pourquoi": "Le saut doit être déclenché juste à la frame où le 1-tick crouch annule le dash.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu veux adapter la distance parcourue par ton dash avant de le couper.",
+   "conseil": "Varie le moment où tu donnes le coup de molette : très tôt dans le dash ou en toute fin de dash.",
+   "erreur": "Penser qu'il faut toujours annuler le dash au même endroit.",
+   "passage": "I can end that dash very early... or you can end it right at the end of the dash",
+   "seconde": 1620,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "Couper le dash tôt produit un saut court, le couper tard produit un saut plus long.",
+   "pourquoi": "La vitesse de sortie reste la même, seule la distance couverte par le dash change.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu n'arrives pas à maîtriser la mécanique du short hop immédiatement.",
+   "conseil": "Passe du temps dans le mode Sandbox / Testing Tools pour enregistrer la mémoire musculaire.",
+   "erreur": "Abandonner après seulement deux ou trois essais ratés en partie réelle.",
+   "passage": "I had to sit in the range for like an hour and 30 minutes before I started being able to do it properly",
+   "seconde": 1635,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 1,
+   "details": "Le créateur a dû s'entraîner pendant 1h30 en mode test avant d'exécuter la mécanique proprement.",
+   "pourquoi": "Le timing requis est extrêmement serré et exige de la répétition sans pression d'ennemis.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es près d'un rebord ou d'une corniche et tu veux parcourir une très grande distance.",
+   "conseil": "Combine un Short Hop avec un Edge Boost au moment d'atteindre le bord d'une surface élancée.",
+   "erreur": "Faire un simple saut au-dessus d'un rebord sans utiliser le short hop.",
+   "passage": "the primary use of this technique is to combine it with an edge boost",
+   "seconde": 1650,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Effleure le rebord pendant ton Short Hop pour être propulsé à haute vitesse.",
+   "pourquoi": "C'est la méthode qui offre la plus longue distance possible pour une seule dépense de stamina.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu as peu de stamina disponible mais tu dois te déplacer loin rapidement.",
+   "conseil": "Utilise 1 seule barre de stamina pour initier le Short Hop + Edge Boost, puis laisse filer le momentum.",
+   "erreur": "Spammer tous ses dabs et vider toute sa barre de stamina.",
+   "passage": "This is all with one stamina... right there, that is one stamina",
+   "seconde": 1670,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "L'impulsion initiale suffit à traverser de grandes sections de carte si le transfert d'inertie est réussi.",
+   "pourquoi": "Le Edge Boost préserve et amplifie la vitesse acquise sans consommer de barres supplémentaires.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu atterris après avoir réussi un Short Hop combiné à un Edge Boost.",
+   "conseil": "Enchaîne à l'atterrissage avec une glissade (slide) puis un bunny hop pour conserver ta vitesse.",
+   "erreur": "Courir normalement dès l'atterrissage.",
+   "passage": "I can chain it using like a b-hop into another one later... carrying the momentum forward",
+   "seconde": 1680,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Glisse dès que tes pieds touchent le sol puis saute à nouveau pour prolonger le mouvement sans perdre d'inertie.",
+   "pourquoi": "La glissade évite la friction du sol qui annulerait la vitesse accumulée par l'Edge Boost.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu souhaites exécuter un Instant Air Dash (IAD).",
+   "conseil": "Déclenche un Dash et un Saut sur la toute même frame.",
+   "erreur": "Sauter puis dasher un instant plus tard.",
+   "passage": "IAD which is Instant Air Dash... you're basically dashing and jumping at the exact same frame",
+   "seconde": 1715,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Le IAD projette le personnage immédiatement dans les airs en mouvement horizontal rapide.",
+   "pourquoi": "En effectuant les deux actions simultanément, tu supprimes la phase d'élévation classique du saut.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu souhaites rendre la réalisation du IAD 100% constante et reproductible.",
+   "conseil": "Crée un bind dédié pour le IAD dans ta configuration plutôt que de tenter l'enchaînement manuellement.",
+   "erreur": "Compter uniquement sur la synchronisation manuelle de ses deux doigts.",
+   "passage": "I would recommend getting a bind because it's not punished... it's able to do it more reproducibly",
+   "seconde": 1735,
+   "vu": null,
+   "theme": "reglages",
+   "importance": 2,
+   "details": "Un bind clavier permet d'envoyer l'ordre de saut et de dash simultanément avec une pression de touche unique.",
+   "pourquoi": "L'exécution manuelle frame-perfect est difficile à réussir à 100% sous pression en jeu.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu cherches comment installer le bind IAD dans les fichiers du jeu.",
+   "conseil": "Consulte un tutoriel dédié sur YouTube avec les termes « Deadlock how to IAD » ou « Deadlock Instant Air Dash ».",
+   "erreur": "Chercher l'option IAD directement dans le menu de configuration classique en jeu.",
+   "passage": "you need to put like an autoexec file... look up a YouTube video on Deadlock how to IAD",
+   "seconde": 1755,
+   "vu": null,
+   "theme": "reglages",
+   "importance": 1,
+   "details": "Il faut ajouter des lignes spécifiques dans un fichier autoexec.cfg du dossier Deadlock.",
+   "pourquoi": "La configuration des fichiers autoexec demande un script précis propre au moteur Source 2.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu dois choisir le moyen le plus rapide de vous projeter en avant depuis une position fixe.",
+   "conseil": "Utilise le IAD pour obtenir l'accélération horizontale initiale la plus élevée du jeu.",
+   "erreur": "Faire un simple dash au sol sans saut instantané.",
+   "passage": "the concept of an IAD is basically it is the fastest way you can dash forward. It is the fastest velocity you can gain",
+   "seconde": 1765,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "C'est la méthode de dash au sol/air qui génère le plus haut pic de vélocité immédiat.",
+   "pourquoi": "Le IAD combine l'impulsion du dash et du saut instantanément.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu cherches à optimiser tes déplacements sur la carte.",
+   "conseil": "Base le choix de ta technique de mouvement (IAD, dash-slide ou dash short hop) sur le contrôle de la distance séparant ton héros de son objectif.",
+   "erreur": "Utiliser systématiquement la même mécanique sans prendre en compte la distance à parcourir.",
+   "passage": "it is entirely about distance control",
+   "seconde": 1810,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "Évalue l'espace avant un obstacle ou un mur : choisis l'IAD pour les très courtes accélérations explosives, ou un dash-slide suivi d'un saut pour couvrir une plus grande distance globale.",
+   "pourquoi": "Chaque technique offre un compromis différent entre vélocité initiale et distance maximale franchissable.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu as besoin d'une accélération maximale instantanée sur sol plat.",
+   "conseil": "Utilise l'Instant Air Dash (IAD) pour gagner de la vitesse plus rapidement qu'avec n'importe quel autre dash.",
+   "erreur": "Penser que l'IAD est la technique qui permet d'aller le plus loin en distance totale.",
+   "passage": "it is the fastest dash speed you can gain... it doesn't give you the most distance",
+   "seconde": 1822,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "L'IAD vous propulse à la vélocité de dash la plus élevée du jeu immédiatement, bien qu'il ne vous emmène pas aussi loin en distance pure qu'un dash-slide.",
+   "pourquoi": "L'IAD concentre toute son énergie dans une impulsion de vitesse initiale au lieu de prolonger la longueur de la trajectoire.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu joues un héros de type 'Bucket 1' comme Mina qui possède une excellente vitesse de régen de stamina.",
+   "conseil": "Utilise l'IAD très fréquemment sur les héros à fort regain de stamina pour réaliser des chaînes de déplacements ultra-rapides.",
+   "erreur": "",
+   "passage": "it is very good on specific heroes like bucket one heroes like Mina",
+   "seconde": 1848,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "Les héros avec un regain de stamina rapide (Bucket 1) retombent au sol plus vite après un IAD, ce qui réduit le temps mort d'attente dans les airs.",
+   "pourquoi": "La physique et le délai de récupération de stamina de ces héros optimisent le timing de réatterrissage de l'IAD.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "build",
+   "situation": "Tu souhaites maximiser l'allonge et l'efficacité de tes IAD en cours de partie.",
+   "conseil": "Achete l'objet Stamina Mastery pour booster la portée de tes saut d'air et prolonger l'impact de tes IAD.",
+   "erreur": "",
+   "passage": "It is very good with Stamina Mastery as well cause it takes you really far",
+   "seconde": 1854,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "Stamina Mastery offre de la stamina et des sauts aériens supplémentaires, ce qui te permet d'IAD sur une plus grande distance tout en conservant un atterrissage rapide.",
+   "pourquoi": "L'objet compense la faiblesse naturelle de l'IAD en termes de distance parcourue.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu franchis un relief incliné comme une rampe, des escaliers ou la descente d'un pont.",
+   "conseil": "N'utilise pas l'IAD dans les pentes montantes ou descendantes.",
+   "erreur": "Spammer l'IAD lors des traversées de zones inclinées ou de ponts.",
+   "passage": "Where it is a detriment is when you're going up a slope or down a slope",
+   "seconde": 1872,
+   "vu": "Le joueur utilise une capacité de glissade sur la pente du pont sans déclencher d'IAD, confirmant ainsi le conseil.",
+   "theme": "mecanique",
+   "importance": 3,
+   "details": "En montée, l'IAD te fait frapper le sol incliné trop tôt. En descente, tu restes suspendu en l'air trop longtemps et ton saut/slide est retardé.",
+   "pourquoi": "L'inclinaison du sol casse la trajectoire rectiligne de l'IAD et dérègle le timing d'atterrissage nécessaire au slide.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu te déplaces sur des routes ou des rues parfaitement plates de la carte.",
+   "conseil": "Utilise l'IAD en continu pour traverser le terrain plat si tu possèdes le bind ou la maîtrise manuelle.",
+   "erreur": "",
+   "passage": "traversing the map generally on the ground you can IAD pretty much every single time",
+   "seconde": 1888,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "Sur terrain horizontal sans dénivelé, l'IAD est systématiquement supérieur au dash-slide en vitesse pure pour se déplacer d'un point A à un point B.",
+   "pourquoi": "Le sol plat permet d'enchaîner parfaitement la phase aérienne et la glissade au sol sans collision prématurée.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu joues un héros lourd et lent (ex: Abrams) et tu te trouves à distance d'un mur.",
+   "conseil": "Initie ton mouvement avec un IAD, enchaîne par une glissade (slide) puis un saut pour atteindre le mur et exécuter un wall bounce.",
+   "erreur": "",
+   "passage": "I can use an IAD into a slide jump to get the wall bounce",
+   "seconde": 1908,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "Même avec la vitesse réduite d'Abrams, l'IAD apporte la vélocité nécessaire pour combler l'écart jusqu au mur et déclencher le rebond mural.",
+   "pourquoi": "L'IAD génère l'impulsion de vitesse initiale qu'un héros lent ne peut pas obtenir en courrant.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu négocies un contournement de couloir ou un virage serré.",
+   "conseil": "Sélectionne la technique adaptée à l'angle : utilise un short hop si l'espace est réduit, ou un dash-slide-jump pour garder de la maniabilité.",
+   "erreur": "",
+   "passage": "here you can use a short hop... dash and slide into a jump... IAD into a slide into a jump",
+   "seconde": 1923,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "L'intervenant montre qu'on peut franchir la même porte en short hop, en dash-slide-jump ou en IAD-slide-jump selon la marge de manœuvre.",
+   "pourquoi": "Certaines techniques offrent plus de liberté de virage en l'air que d'autres.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu cherches à savoir exactement quelle mécanique utiliser dans chaque recoin de la carte.",
+   "conseil": "Passe du temps en partie à bouger et à pratiquer sur la carte pour développer une évaluation instinctive des distances.",
+   "erreur": "Chercher des guides théoriques pour chaque centimètre de la carte au lieu de jouer.",
+   "passage": "you just need to spend the time playing the game and moving in the game",
+   "seconde": 1937,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "La vitesse et le choix des mouvements ne s'apprennent pas par des règles rigides mais par l'expérience visuelle et la mémoire musculaire en jeu.",
+   "pourquoi": "L'estimation de la distance au millimètre près s'acquiert par la pratique directe.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu travailles tes mécaniques de déplacement et tes parcours dans Deadlock.",
+   "conseil": "Ne tombe pas dans le piège de la 'tunnel vision' sur les parcours stylés : le déplacement est un outil fonctionnel, pas une fin en soi.",
+   "erreur": "Forcer des enchaînements complexes quand un simple dash ou IAD suffit.",
+   "passage": "movement is just a tool... it is not a lifestyle",
+   "seconde": 1952,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 3,
+   "details": "Les joueurs obsédés par les mécaniques de mouvement mémorisent des parcours complexes mais oublient d'utiliser la mécanique la plus simple et efficace en situation réelle.",
+   "pourquoi": "Dans Deadlock, le mouvement sert à se positionner, s'échapper ou engager, pas à faire du spectacle.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu dois engager un combat, chasser une cible ou fuir un gank.",
+   "conseil": "Traite le mouvement comme une arme à ton disposition : sors la bonne technique au bon moment pour survivre ou achever un ennemi.",
+   "erreur": "Séparer la réflexion tactique du jeu de la maîtrise des mouvements.",
+   "passage": "Movement is very critical in this game so you need to learn all the techniques so you can get away or chase",
+   "seconde": 1977,
+   "vu": null,
+   "theme": "combat",
+   "importance": 3,
+   "details": "Tout comme tu décides de tirer avec le fusil d'Abrams, tu dois décider quelle technique de déplacement utiliser pour fuir ou poursuivre efficacement.",
+   "pourquoi": "La maîtrise des déplacements conditionne directement la réussite des engagements et des fuites.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu étudies les propriétés théoriques de l'IAD.",
+   "conseil": "Considère l'IAD comme une variante du Short Hop : plus rapide en vitesse pure, mais offrant moins de contrôle de direction.",
+   "erreur": "",
+   "passage": "application similar to short hopping, but faster in speed, just less control",
+   "seconde": 1998,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "Sur le tableau Excalidraw : l'IAD est similaire au short hop mais plus rapide, avec moins de contrôle car on peut heurter des obstacles et qu'on ne peut pas s'arrêter.",
+   "pourquoi": "L'impulsion de l'IAD impose une vitesse fixe et une trajectoire linéaire non modifiable.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu hésites à utiliser un IAD ou un dash classique pour éviter une attaque ou faire un virage.",
+   "conseil": "N'utilise pas l'IAD si tu dois pouvoir changer de direction en cours de route ; opte plutôt pour un dash classique.",
+   "erreur": "Lancer un IAD vers un obstacle ou un ennemi sans pouvoir corriger sa trajectoire.",
+   "passage": "when you IAD you cannot stop this motion... whereas if you dash you can always just end your dash and change directions",
+   "seconde": 2017,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 3,
+   "details": "Une fois l'IAD lancé, tu t'engages irrévocablement dans cette direction à cette vitesse. Un dash normal peut être interrompu ou réorienté à tout moment.",
+   "pourquoi": "L'IAD verrouille les commandes de déplacement jusqu'à la fin de l'animation d'impulsion.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu dois atteindre un toit ou un rebord élevé rapidement sans faire le tour.",
+   "conseil": "Exécute un Cornerboost pour convertir ton élan horizontal en gain de hauteur vertical le long d'un angle de structure.",
+   "erreur": "",
+   "passage": "Cornerboost -> application to gain height majority of time",
+   "seconde": 2066,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "Note du tableau : '7. Cornerboost -> application to gain height majority of time'.",
+   "pourquoi": "Cette technique utilise la collision d'angle des bâtiments pour catapulter le joueur vers le haut.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu veux effectuer un Cornerboost sur le coin d'un bâtiment ou d'une caisse.",
+   "conseil": "Combine le tampon du mantling (buffer mantle), le mantling lui-même et le glissement contre l'angle du mur tout en effectuant un saut.",
+   "erreur": "Rater le timing d'éjection au niveau de l'angle du rebord.",
+   "passage": "combining buffering a mantle into mantling into hitting the corner of the wall",
+   "seconde": 2084,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "Avance vers l'angle du rebord, déclenche le mantling, laisse le héros glisser vers l'extérieur du coin et saute pour obtenir la propulsion verticale.",
+   "pourquoi": "L'enchaînement exact du mantling et de la physique du coin d'obstacle redirige la vélocité vers le haut.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu dois te déplacer rapidement sur la carte en terrain plat, sans rebord, mur ou vent à proximité.",
+   "conseil": "Utilise le bunny hop pour maintenir ta vitesse de déplacement sans dépenser de stamina.",
+   "erreur": "Courir normalement sans utiliser le momentum acquis lors des déplacements.",
+   "passage": "Bunny hopping application: fastest way to move with no stamina/edges or walls near you.",
+   "seconde": 2123,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Le bunny hop consiste à sauter au moment exact où ton personnage touche le sol pour prolonger ton momentum initial.",
+   "pourquoi": "C'est le moyen le plus rapide de te déplacer quand tu n'as pas de stamina ou d'éléments du décor pour utiliser un edge boost ou un slide.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu effectues des bunny hops après avoir pris de la vitesse.",
+   "conseil": "Appuie sur ta touche de saut (espace ou molette de la souris) au moment exact où tes pieds touchent le sol.",
+   "erreur": "Appuyer trop tôt ou trop tard, ce qui casse l'inertie et stoppe la course.",
+   "passage": "You just wait till you're about to hit the ground and then hop.",
+   "seconde": 2150,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "La molette de la souris peut aider à choper le timing sur un tick précis si tu as du mal avec la barre d'espace.",
+   "pourquoi": "Un timing parfait permet de rebondir sans perdre ta vitesse horizontale ni consommer de barre de stamina.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es en train d'enchaîner plusieurs bunny hops pour changer de direction.",
+   "conseil": "Ne maintiens pas la touche pour avancer (Z/W) pendant tes sauts afin de garder le contrôle de ta direction.",
+   "erreur": "Garder la touche Z enfoncée en permanence, ce qui empêche d'orienter le saut avec précision.",
+   "passage": "You probably shouldn't hold the forward key so that you can actually control your directionals.",
+   "seconde": 2164,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Utilise uniquement les touches latérales (Q/D ou A/D) et la caméra pour guider ton personnage vers l'endroit souhaité.",
+   "pourquoi": "Maintenir la touche d'avancement verrouille ou perturbe la trajectoire latérale en l'air.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu dois parcourir une grande distance en traversant divers reliefs (couloirs, rebords, pentes).",
+   "conseil": "Enchaîne de façon fluide différentes techniques de mouvement selon le terrain plutôt que de suivre un ordre fixe.",
+   "erreur": "Vouloir répéter une séquence rigide apprise par cœur sans tenir compte de la configuration du décor.",
+   "passage": "That is the way that you chain that movement... you need to use these techniques in tandem.",
+   "seconde": 2178,
+   "vu": "L'action montre le joueur enchaîner courbettes, sauts et glissades de manière fluide pour traverser rapidement les rues et les obstacles.",
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Exemple d'enchaînement montré à l'écran : Short Hop vers un Bunny Hop, suivi d'un Edge Boost sur le rebord d'une porte, puis d'un Instant Air Dash (IAD) pour revenir.",
+   "pourquoi": "Le déplacement dans Deadlock demande d'adapter ses mouvements à l'environnement de façon intuitive.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu te trouves à 0 barre de stamina et tu dois continuer à avancer rapidement.",
+   "conseil": "Spamme la touche de saut liée à ta molette dès que tu touches le sol pour préserver ton élan.",
+   "erreur": "S'arrêter de sauter dès que la barre de stamina est vide.",
+   "passage": "There's ways you can use it on zero stamina where if you just spam the button you can just keep spamming it and go really fast.",
+   "seconde": 2235,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Même sans barre de stamina, le rebond immédiat empêche le jeu d'appliquer la friction complète du sol.",
+   "pourquoi": "Le saut au sol conserve une partie de ton momentum sans demander de ressource.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu cherches à améliorer la précision et la fluidité de tes déplacements en l'air.",
+   "conseil": "Pratique régulièrement en jeu pour développer ton feeling au lieu de chercher des guides théoriques complexes.",
+   "erreur": "Penser qu'il existe une recette miracle sans passer du temps à pratiquer les répétitions.",
+   "passage": "The reps are very important on this stuff... if you just do it 10 times, I'm sure you will understand how to do it.",
+   "seconde": 2323,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "Fais 10 à 20 essais d'un mouvement dans la salle de test pour ressentir le comportement de ton personnage.",
+   "pourquoi": "Le contrôle de trajectoire aérienne repose sur la mémoire musculaire et l'expérimentation personnelle.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es propulsé en l'air par un vent ou une compétence et tu veux atterrir sur une plateforme située devant toi.",
+   "conseil": "Maintiens la touche avant (Z/W) en combinaison avec la touche directionnelle appropriée pour allonger ta portée.",
+   "erreur": "N'utiliser qu'une seule touche directionnelle et rater la plateforme cible.",
+   "passage": "If I want to go exactly on the bridge, I'm going to hold forward AND a directional key because it can land me exactly right here.",
+   "seconde": 2376,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "Pour atteindre une passerelle distante en ligne droite depuis un jet d'air, combine l'input avant et latéral.",
+   "pourquoi": "La combinaison des deux touches ajuste l'angle de chute tout en maintenant la poussée vers l'avant.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es en l'air et tu dois contourner l'angle d'un bâtiment ou d'un mur.",
+   "conseil": "Relâche la touche avant (Z/W) et presse uniquement la touche directionnelle latérale du côté où tu veux tourner.",
+   "erreur": "Continuer d'appuyer sur la touche avant tout en essayant de tourner, ce qui fait percuter le mur.",
+   "passage": "If I want to go around this wall, I'm not going to hold forward because forward is going to fuck with the left side input.",
+   "seconde": 2388,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Si tu veux tourner à gauche autour d'un mur haut en sortant d'une propulsion, enfonce uniquement la touche gauche.",
+   "pourquoi": "L'input de la touche avant prend la priorité sur l'input latéral et t'empêcherait de virer court.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es en l'air ou en déplacement et tu cherches à maintenir ton inertie vers une direction.",
+   "conseil": "Appuie uniquement sur la touche de direction correspondant à ta destination au lieu de combiner plusieurs touches inutiles.",
+   "erreur": "Maintenir Z et Q (W et A) en même temps en croyant aller plus vite en diagonale.",
+   "passage": "Wherever you're trying to go, that's the input you want to be using.",
+   "seconde": 2405,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Maintenir simultanément Avancer et Gauche (W et A) peut annuler ton momentum et te stopper net si les priorités de touches se neutralisent.",
+   "pourquoi": "Les touches de direction ont des priorités entre elles ; appuyer sur des directions contradictoires casse la vitesse.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu cherches à améliorer tes déplacements globaux dans Deadlock.",
+   "conseil": "Développe ton intuition et ta capacité à ressentir le terrain plutôt que d'apprendre par cœur des enchaînements de touches rigides.",
+   "erreur": "Chercher des recettes magiques de touches sans comprendre la physique du jeu.",
+   "passage": "I'm trying to hone your intuition... your actual ability to think and feel for yourself.",
+   "seconde": 2442,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "Deadlock exige une adaptation constante au relief et aux imprévus de chaque zone de la carte.",
+   "pourquoi": "Une routine fixe échoue dès que ta position initiale ou le décor change légèrement.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu planifies un déplacement entre deux points de la carte.",
+   "conseil": "Évalue systématiquement la distance entre ta position actuelle et ta destination avant de choisir ta technique de mouvement.",
+   "erreur": "Utiliser la même technique de déplacement quelle que soit la distance à parcourir.",
+   "passage": "Think about distance from where you are and where you are going.",
+   "seconde": 2465,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Selon la distance et la verticalité, le choix entre un IAD (Instant Air Dash), un b-hop, un edge boost ou un mantle glide varie.",
+   "pourquoi": "Chaque technique de mouvement a une portée et une conservation de vitesse optimale différente.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu veux savoir quelle technique de mouvement est la plus efficace dans une situation donnée.",
+   "conseil": "Pratique et utilise toutes les techniques de déplacement du jeu par essais et erreurs pour comprendre leurs forces respectives.",
+   "erreur": "Se limiter à une seule mécanique de mouvement sans essayer les alternatives.",
+   "passage": "Learn and use every technique in order to grasp which ones are better (a lot of trial and error).",
+   "seconde": 2482,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Teste chaque technique (wallbounce, mantle slide, coyote boost, short hop, IAD, cornerboost, b-hop) dans le mode entraînement.",
+   "pourquoi": "Seule l'expérimentation pratique permet de mesurer quelle mécanique donne la meilleure vitesse ou le meilleur contrôle.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu te trouves à un endroit précis du décor et tu dois fuir ou te déplacer.",
+   "conseil": "Adapte immédiatement tes touches à l'endroit exact où tes pieds touchent le sol plutôt que de suivre un schéma préconçu.",
+   "erreur": "Croire qu'une même séquence de touches fonctionne de manière identique depuis n'importe quelle position.",
+   "passage": "Every question has a different answer because you're standing in a different part...",
+   "seconde": 2495,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Démarrer un mouvement depuis le centre d'une pièce ou depuis l'encadrement d'une porte exige des combinaisons différentes.",
+   "pourquoi": "Un décalage de quelques mètres modifie les reliefs (marches, rebords, murs) utilisables pour gagner du momentum.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu réfléchis à la manière de conceptualiser le système de mouvement du jeu.",
+   "conseil": "Considère le mouvement simplement comme un moyen de traverser la carte sans surcomplexifier la théorie.",
+   "erreur": "Surcomplexifier la théorie du mouvement au point de bloquer en pleine partie.",
+   "passage": "Think of movement as a way to traverse the map... Do not overcomplicate it.",
+   "seconde": 2528,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "L'objectif principal reste de vous déplacer d'un point A à un point B de façon fluide et rapide.",
+   "pourquoi": "Trop intellectualiser les combinaisons de touches bloque l'exécution réflexe en combat.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es pris en chasse par un ennemi sur ton flanc gauche ou devant toi dans une zone urbaine.",
+   "conseil": "Improvise ton itinéraire de fuite en enchaînant les éléments de décor proches (rebords pour edge boost, pentes, intérieurs).",
+   "erreur": "Fuir en ligne droite dans une grande rue ouverte sans exploiter les obstacles.",
+   "passage": "Look, I'm running away. Okay, there's a guy on my left now, there's a guy in front of me now...",
+   "seconde": 2550,
+   "vu": "Le joueur utilise des dashs et monte sur les rebords d'un bâtiment pour fuir rapidement l'affrontement.",
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Le joueur s'échappe en traversant un bâtiment pour couper la ligne de vue de l'adversaire puis réévalue son cap.",
+   "pourquoi": "Changer de direction en exploitant le décor empêche l'ennemi d'anticiper ta trajectoire.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu rates un saut ou tu perds ton momentum contre un obstacle du décor.",
+   "conseil": "Rebondis immédiatement en utilisant une autre technique disponible (glide, b-hop, IAD) sans t'arrêter.",
+   "erreur": "S'arrêter complètement après avoir manqué un boost sur le décor.",
+   "passage": "I hit this edge boost here, look I fucked it up cause I hit the railing on the stairs...",
+   "seconde": 2590,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Après avoir heurté la rambarde d'un escalier, le joueur descend, déclenche un edge boost puis un glide pour rattraper la trajectoire.",
+   "pourquoi": "L'improvisation permet de corriger une erreur d'exécution sans perdre toute sa vitesse.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu dois monter rapidement des escaliers pour prendre de la hauteur.",
+   "conseil": "Enchaîne des bunny hops (b-hop) pendant la montée de l'escalier pour conserver ta vitesse.",
+   "erreur": "Monter les escaliers en courant normalement sans sauter.",
+   "passage": "Then I b-hop to get up the stairs...",
+   "seconde": 2615,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Réalise des saut-rebonds successifs au sommet des marches pour préserver le momentum accumulé.",
+   "pourquoi": "Le b-hop évite le ralentissement naturel lié aux changements d'élévation sur les marches.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu te retrouves dans une ruelle dégagée et tu veux creuser l'écart avec un poursuivant.",
+   "conseil": "Utilise un Instant Air Dash (IAD) suivi d'un edge boost sur le coin d'un bâtiment pour gagner de la distance.",
+   "erreur": "Attendre de retomber au sol pour effectuer un dash ordinaire.",
+   "passage": "Then I IAD here to gain distance, edge boost again, go here...",
+   "seconde": 2622,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Combine l'accélération aérienne de l'IAD avec la projection offerte par les angles du décor.",
+   "pourquoi": "L'IAD donne une impulsion instantanée qui s'ajoute à l'accélération de l'edge boost.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu te sens prévisible ou limité dans tes déplacements en partie.",
+   "conseil": "Maîtrise le panel complet des techniques fondamentales de déplacement pour pouvoir improviser selon n'importe quel décor.",
+   "erreur": "Répéter toujours le même enchaînement prédéfini quelle que soit la carte.",
+   "passage": "Unless you know how to do them all and unless you actually practice doing it, you're just going to be confused.",
+   "seconde": 2628,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Sans la maîtrise de l'ensemble des mécaniques (wallbounce, mantle slide, coyote boost, short hop, IAD, cornerboost, b-hop), tu resteras bloqué dans des schémas rigides.",
+   "pourquoi": "Le système de déplacement offre une grande liberté à condition de savoir combiner toutes les briques techniques.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu veux progresser rapidement et de manière constante sur ta mobilité dans Deadlock.",
+   "conseil": "Entraîne-toi au mouvement pendant 15 à 30 minutes par jour dans la carte Sandbox (NYC Sandbox).",
+   "erreur": "Espérer améliorer sa mobilité uniquement en jouant des parties réelles sans entraînement dédié.",
+   "passage": "Practice your movement for 15-30 minutes a day in the NYC sandbox.",
+   "seconde": 2640,
+   "vu": null,
+   "theme": "reglages",
+   "importance": 3,
+   "details": "Consacre une session quotidienne dédiée uniquement au déplacement dans le mode entraînement avant de lancer tes parties.",
+   "pourquoi": "La mémoire musculaire et la précision des timings s'acquièrent par la répétition quotidienne sans la pression du combat.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu cherches une méthode garantie pour élever ton niveau de jeu.",
+   "conseil": "Applique rigoureusement les concepts mentaux et la pratique quotidienne sans chercher de raccourcis.",
+   "erreur": "Regarder des guides de mouvement sans mettre en pratique les exercices dans le sandbox.",
+   "passage": "It is mathematically impossible for your movement not to get better if you listen to what I'm saying.",
+   "seconde": 2675,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "L'assimilation des mécaniques couplée à 15-30 minutes d'entraînement quotidien produit des résultats mathématiquement inévitables.",
+   "pourquoi": "La théorie associée à l'entraînement régulier automatise les mouvements réflexes.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu veux optimiser tes déplacements sans consommer toute ton endurance.",
+   "conseil": "Apprends et combine le Wallbounce et l'Edgeboosting pour gagner de l'élan gratuitement en utilisant les murs.",
+   "erreur": "Courir en ligne droite au sol sans utiliser le décor vertical.",
+   "passage": "Wallbounce + edgeboosting : application gain momentum without using stamina",
+   "seconde": 2715,
+   "vu": "La vidéo montre le personnage en train d'utiliser le décor et les murs pour prendre de l'élan et se déplacer rapidement dans la rue, illustrant l'application du Wallbounce et de l'Edgeboosting.",
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "L'Edgeboosting permet de maintenir ou d'augmenter le momentum sans utiliser de stamina en exploitant les rebords.",
+   "pourquoi": "Cela permet de se déplacer plus vite que la course normale tout en gardant ses ressources pour le combat.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu dois franchir un obstacle ou un rebord de toit.",
+   "conseil": "Utilise le Mantle glide en déclenchant une glissade immédiatement après avoir grimpé un rebord.",
+   "erreur": "S'arrêter un court instant après avoir fini de grimper un mur.",
+   "passage": "Mantle gliding : application any time you mantle anything ever",
+   "seconde": 2715,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "L'application est possible sur n'importe quel objet que tu peux escalader (mantle).",
+   "pourquoi": "Cela annule la perte de vitesse liée à l'animation de fin d'escalade.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu arrives au bout d'une plateforme ou d'un toit.",
+   "conseil": "Effectue un Coyote boost en sautant juste après avoir quitté le bord de la surface.",
+   "erreur": "Sauter trop tôt avant le bord, ce qui réduit la portée du saut.",
+   "passage": "Coyote boost : application not getting shot off the vent as you go to the bridge buff",
+   "seconde": 2715,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Le timing permet de sauter 'dans le vide' pendant une fraction de seconde pour gagner de la distance.",
+   "pourquoi": "Cela permet d'atteindre des plateformes plus éloignées sans utiliser de dash.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu te déplaces sur une surface plane et tu veux aller plus vite que le sprint.",
+   "conseil": "Maîtrise le Short hop en enchaînant des sauts très bas et rapides.",
+   "erreur": "Faire des grands sauts lents qui te rendent vulnérable en l'air.",
+   "passage": "Short hop : application mini dash-jump, allows you to combo with an edgeboost",
+   "seconde": 2715,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "C'est un mini dash-jump qui permet de gagner beaucoup de vélocité s'il est bien timé.",
+   "pourquoi": "C'est l'une des méthodes les plus efficaces pour augmenter sa vitesse de base au sol.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es en l'air et tu dois changer de direction ou accélérer brutalement.",
+   "conseil": "Utilise l'IAD (Instant Air Dash) pour une accélération horizontale immédiate après un saut.",
+   "erreur": "Attendre d'être au sommet du saut pour dasher.",
+   "passage": "IAD (Instant Air Dash) : application similar to short hopping, but faster in speed",
+   "seconde": 2715,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "C'est plus rapide qu'un dash-jump classique mais offre moins de contrôle directionnel.",
+   "pourquoi": "Idéal pour esquiver des tirs ou franchir des fossés rapidement.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu essaies d'apprendre une nouvelle technique de mouvement et tu échoues.",
+   "conseil": "Accepte la frustration et ne t'attends pas à réussir parfaitement dès le début.",
+   "erreur": "Abandonner une technique après 5 minutes car on ne la réussit pas.",
+   "passage": "It's going to feel frustrating. You're not going to be able to fast track like any of this shit.",
+   "seconde": 2730,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "L'auteur précise qu'il est impossible de 'fast-track' cet apprentissage sans passer par l'échec.",
+   "pourquoi": "Le mouvement dans Deadlock repose sur la mémoire musculaire et le timing précis.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu veux progresser sérieusement sur tes mécaniques de jeu.",
+   "conseil": "Passe du temps quotidiennement dans le mode Sandbox pour pratiquer tes mouvements.",
+   "erreur": "Essayer d'apprendre des techniques complexes directement en partie classée.",
+   "passage": "Just sit there and practice the movement over and over and over until you get it right.",
+   "seconde": 2745,
+   "vu": null,
+   "theme": "reglages",
+   "importance": 3,
+   "details": "Répète le même mouvement encore et encore jusqu'à ce que le timing soit parfait.",
+   "pourquoi": "C'est le seul endroit où tu peux isoler une mécanique sans la pression des ennemis.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es face à un angle de mur ou un rebord en hauteur.",
+   "conseil": "Pour un Edgeboost réussi, fonce vers l'angle, frappe le mur et utilise le rebond pour te propulser vers l'avant.",
+   "erreur": "Arriver trop parallèlement au mur, ce qui annule le rebond.",
+   "passage": "You go into the edge and hit the wall and bounce forward.",
+   "seconde": 2760,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "L'angle d'approche idéal est souvent proche de 90 degrés par rapport au mur.",
+   "pourquoi": "Cela transforme ton élan contre le mur en une accélération horizontale puissante.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as l'impression d'être lent à apprendre le Short hop.",
+   "conseil": "Persévère même si cela te prend plus d'une heure pour réussir ton premier saut correct.",
+   "erreur": "Se croire incapable alors que c'est juste une question de temps de pratique.",
+   "passage": "It literally took me one hour and 30 minutes to even be able to reproduce it one time.",
+   "seconde": 2775,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 1,
+   "details": "L'auteur a mis 1h30 juste pour reproduire le Short hop une seule fois au début.",
+   "pourquoi": "Certains timings sont extrêmement serrés et demandent une synchronisation parfaite.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as une session de jeu de quelques heures devant toi.",
+   "conseil": "Sacrifie une partie de matchmaking pour consacrer 15 à 30 minutes à l'entraînement au mouvement.",
+   "erreur": "Enchaîner les parties sans jamais travailler ses points faibles techniques.",
+   "passage": "15 to 30 minutes is where it's at. You just cut out one of the matchmaking games.",
+   "seconde": 2790,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "C'est un investissement en temps qui sera rentabilisé dans toutes tes futures parties.",
+   "pourquoi": "La régularité (un peu chaque jour) est plus efficace qu'une grosse session mensuelle.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu te déplaces sur les toits avec Paradox.",
+   "conseil": "Utilise les rebords des bâtiments pour enchaîner des dash-jumps et rester en hauteur.",
+   "erreur": "Redescendre au niveau de la rue pour traverser la carte.",
+   "passage": "Visualisation de Paradox sur les toits.",
+   "seconde": 2805,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "On voit Paradox sauter de toit en toit en utilisant les angles pour maintenir sa vitesse.",
+   "pourquoi": "Rester en hauteur offre une meilleure vision de jeu et plus d'options de gank.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu veux monter sur un bâtiment sans utiliser d'escalier ni de capacité.",
+   "conseil": "Cherche les petits rebords (fenêtres, climatiseurs) pour effectuer des mantles successifs.",
+   "erreur": "Penser que seuls les murs lisses sont escaladables.",
+   "passage": "Utilisation des rebords de fenêtres pour monter.",
+   "seconde": 2835,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Chaque petit élément du décor peut servir de point d'appui pour grimper plus haut.",
+   "pourquoi": "Cela permet d'économiser de l'endurance et de surprendre l'adversaire par un angle inattendu.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu effectues un wallbounce.",
+   "conseil": "Oriente ta caméra vers la direction où tu souhaites rebondir juste avant l'impact.",
+   "erreur": "Garder la caméra fixe pendant le rebond.",
+   "passage": "Mouvement de caméra lors des wallbounces.",
+   "seconde": 2880,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "La direction du regard influence l'angle de sortie du rebond sur le mur.",
+   "pourquoi": "Un mauvais angle de caméra peut annuler ton élan ou t'envoyer dans la mauvaise direction.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es sous le feu ennemi en terrain découvert.",
+   "conseil": "Combine des esquives latérales (dash) avec des sauts immédiats pour briser ta trajectoire.",
+   "erreur": "Dasher uniquement en ligne droite vers l'arrière.",
+   "passage": "Démonstration d'esquive latérale combinée au saut.",
+   "seconde": 2925,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Le dash-jump latéral est beaucoup plus difficile à suivre pour un tireur adverse.",
+   "pourquoi": "Cela rend tes mouvements imprévisibles et augmente tes chances de survie.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es en train de grimper un rebord (mantle).",
+   "conseil": "Regarde vers le haut pendant l'animation pour faciliter l'enchaînement avec un saut ou un glide.",
+   "erreur": "Regarder le mur pendant qu'on le grimpe.",
+   "passage": "Orientation du regard lors du mantle.",
+   "seconde": 2970,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "L'orientation du regard aide à sortir plus proprement de l'animation d'escalade.",
+   "pourquoi": "Cela permet de gagner quelques frames précieuses pour la suite du mouvement.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  }
+ ]
+}

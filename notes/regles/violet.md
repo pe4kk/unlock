@@ -24,7 +24,22 @@ Achève les sbires avec ton arme, et garde tes tirs renforcés (« Empower ») p
 
 ▶ [Violet Guide in 3 Minutes (3 Minute Deadlock), 2:10](https://www.youtube.com/watch?v=lz40rN-cGrY&t=130s)  
 
-## 3. Cherche les combats, surtout lane gagnée
+## 3. Arrête ta wave avec ta peinture
+
+*Avancé*
+
+Tu as de l'avance en lane ? Peins juste devant tes sbires, près de ton Guardian : ils s'arrêtent. Place-toi devant la wave.
+
+**Détails :** On appelle ça un freeze. Pour casser ta peinture ou prendre ses sbires, il doit venir vers toi. À l'inverse, si tu veux frapper le Guardian, pousse.
+
+**Erreur fréquente :** Pousser ta wave quand tu gagnes : il farme à l'abri sous son Guardian.
+
+**Corrige :** souls à 9 min, sbires tués à 9 min
+
+▶ [VIOLET movement tech (pinnkpawz), 7:55](https://www.youtube.com/watch?v=WXtUARTbHW8&t=475s)  
+▶ [VIOLET movement tech (pinnkpawz), 8:15](https://www.youtube.com/watch?v=WXtUARTbHW8&t=495s)  
+
+## 4. Cherche les combats, surtout lane gagnée
 
 *Intermédiaire*
 
@@ -37,3 +52,96 @@ Pousse ta wave, puis va te battre avec ton équipe. Combat gagné ? Prenez tout 
 **Corrige :** participation aux kills, dégâts aux structures
 
 ▶ [The Only Lane Guide (Shotty), 15:51](https://www.youtube.com/watch?v=SNmByf4pHHs&t=951s)  
+
+## 5. Cache-toi de leur ult derrière ta peinture
+
+*Général*
+
+Haze, Bebop ou Lash lance son ult ? Peins un mur entre lui et toi avec Living Ink.
+
+**Détails :** Ces ults ont besoin de te voir. Contre Lash, qui est en l'air, peins au-dessus de ta tête.
+
+**Erreur fréquente :** Courir tout droit : ils te gardent en vue et tu prends tout.
+
+**Corrige :** morts
+
+▶ [VIOLET movement tech (pinnkpawz), 7:30](https://www.youtube.com/watch?v=WXtUARTbHW8&t=450s)  
+▶ [VIOLET movement tech (pinnkpawz), 7:40](https://www.youtube.com/watch?v=WXtUARTbHW8&t=460s)  
+▶ [VIOLET movement tech (pinnkpawz), 7:45](https://www.youtube.com/watch?v=WXtUARTbHW8&t=465s)  
+
+## 6. Ferme la porte derrière toi avec ta peinture
+
+*Général*
+
+On te poursuit ? Passe la porte, puis peins en travers. Il doit s'arrêter pour la casser d'un coup de mêlée.
+
+**Détails :** Ça marche aussi en haut d'une corde. Face à une autre Violet, un seul coup de mêlée suffit pour passer.
+
+**Erreur fréquente :** Continuer tout droit sans rien poser derrière toi.
+
+**Corrige :** morts
+
+▶ [VIOLET movement tech (pinnkpawz), 7:10](https://www.youtube.com/watch?v=WXtUARTbHW8&t=430s)  
+▶ [VIOLET movement tech (pinnkpawz), 7:20](https://www.youtube.com/watch?v=WXtUARTbHW8&t=440s)  
+▶ [VIOLET movement tech (pinnkpawz), 8:40](https://www.youtube.com/watch?v=WXtUARTbHW8&t=520s)  
+
+## 7. Flow State : dash, slide, puis lance-la devant toi
+
+*Général*
+
+Pars d'un dash, glisse, puis lance Flow State. Reste sur la peinture verte : tu glisses plus vite et plus loin.
+
+**Détails :** Le pinceau suit ta caméra. Il part trop loin ? Un demi-tour très rapide le ramène vers toi. La peinture accélère aussi tes alliés.
+
+**Erreur fréquente :** La lancer à l'arrêt, puis courir derrière.
+
+**Corrige :** participation aux kills
+
+▶ [VIOLET movement tech (pinnkpawz), 0:33](https://www.youtube.com/watch?v=WXtUARTbHW8&t=33s)  
+▶ [VIOLET movement tech (pinnkpawz), 0:26](https://www.youtube.com/watch?v=WXtUARTbHW8&t=26s)  
+▶ [VIOLET movement tech (pinnkpawz), 1:04](https://www.youtube.com/watch?v=WXtUARTbHW8&t=64s)  
+
+## 8. Tu descends d'une zipline ? Enchaîne avec Flow State
+
+*Intermédiaire*
+
+Quitte la zipline d'un dash vers le bas, et lance Flow State en même temps.
+
+**Détails :** La vitesse de la chute te garde collé au pinceau dès le départ.
+
+**Erreur fréquente :** Te laisser tomber, puis repartir de zéro.
+
+▶ [VIOLET movement tech (pinnkpawz), 1:22](https://www.youtube.com/watch?v=WXtUARTbHW8&t=82s)  
+
+## 9. Rebondis sur ta propre peinture
+
+*Avancé*
+
+Dash, saute, et peins en arc devant toi puis au-dessus de ta tête. Saute au moment où tu touches la peinture.
+
+**Détails :** On l'appelle Pawboost. Commence à peindre au moment du saut : la peinture met un instant à devenir solide. Un bruit de saut contre un mur veut dire que c'est réussi.
+
+**Erreur fréquente :** Peindre trop loin ou trop bas : tu passes à travers, ou tu ne la touches jamais.
+
+▶ [VIOLET movement tech (pinnkpawz), 2:25](https://www.youtube.com/watch?v=WXtUARTbHW8&t=145s)  
+▶ [VIOLET movement tech (pinnkpawz), 2:43](https://www.youtube.com/watch?v=WXtUARTbHW8&t=163s)  
+▶ [VIOLET movement tech (pinnkpawz), 4:10](https://www.youtube.com/watch?v=WXtUARTbHW8&t=250s)  
+▶ [VIOLET movement tech (pinnkpawz), 3:38](https://www.youtube.com/watch?v=WXtUARTbHW8&t=218s)  
+▶ [VIOLET movement tech (pinnkpawz), 3:10](https://www.youtube.com/watch?v=WXtUARTbHW8&t=190s)  
+
+## 10. Plus de stamina ? Saute sur ta peinture
+
+*Avancé*
+
+Garde le pinceau vers le bas, sous tes pieds ou derrière toi, et saute dessus dès qu'il est solide.
+
+**Détails :** Pour monter très haut avec Warp Stone : regarde le sol, peins, regarde en haut, puis utilise-la sans lâcher la peinture.
+
+**Erreur fréquente :** Peindre devant toi : tu passes à travers.
+
+**Corrige :** morts
+
+▶ [VIOLET movement tech (pinnkpawz), 5:30](https://www.youtube.com/watch?v=WXtUARTbHW8&t=330s)  
+▶ [VIOLET movement tech (pinnkpawz), 5:45](https://www.youtube.com/watch?v=WXtUARTbHW8&t=345s)  
+▶ [VIOLET movement tech (pinnkpawz), 5:00](https://www.youtube.com/watch?v=WXtUARTbHW8&t=300s)  
+▶ [VIOLET movement tech (pinnkpawz), 6:45](https://www.youtube.com/watch?v=WXtUARTbHW8&t=405s)  

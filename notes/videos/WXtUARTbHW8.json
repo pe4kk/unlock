@@ -1,0 +1,607 @@
+{
+ "video": {
+  "id": "WXtUARTbHW8",
+  "titre": "VIOLET movement tech explained in 10 minutes",
+  "chaine": "pinnkpawz",
+  "publiee": "",
+  "duree": null,
+  "vues": null,
+  "statut": "vue",
+  "essais": 0,
+  "erreur": null,
+  "imposee": 1,
+  "vu_jusqua": 600,
+  "resumes": [
+   {
+    "debut": 0,
+    "fin": 300,
+    "modele": "gemini-3-flash-preview",
+    "resume": "Cette vidéo présente les techniques de mouvement avancées pour le héros Violet dans Deadlock. L'auteur explique d'abord comment optimiser la compétence Flow State en utilisant des glissades et des repositionnements rapides comme le demi-tour à 180 degrés. Le cœur du guide porte sur le Living Ink et la technique du Pawboost, qui permet de gagner une vitesse et une hauteur considérables. On y apprend à créer des structures physiques avec la peinture pour rebondir dessus en plein vol. La vidéo détaille les timings précis du dash jump et de la peinture pour réussir ces manœuvres de manière consistante. Enfin, des concepts plus complexes comme le double pawboost et le blocking sont introduits pour enchaîner les déplacements. Ces mécaniques transforment Violet en un héros extrêmement mobile et difficile à attraper.",
+    "deroule": [
+     {
+      "minute": "0:00",
+      "quoi": "Violet se présente et montre des clips de ses techniques de mouvement avancées."
+     },
+     {
+      "minute": "0:26",
+      "quoi": "Explication de Flow State (compétence 2) qui crée un chemin boostant la glissade."
+     },
+     {
+      "minute": "0:53",
+      "quoi": "Astuces pour rester proche du pinceau : faire un 180 rapide ou dasher depuis une zipline."
+     },
+     {
+      "minute": "1:38",
+      "quoi": "Présentation de Living Ink (compétence 3) qui crée des structures physiques interactives."
+     },
+     {
+      "minute": "1:58",
+      "quoi": "Introduction du Pawboost avec stamina via un dash jump et de la peinture."
+     },
+     {
+      "minute": "2:25",
+      "quoi": "Technique de peinture en arc de cercle au-dessus de la tête pour préparer le rebond."
+     },
+     {
+      "minute": "2:43",
+      "quoi": "Exécution du saut final sur la structure de peinture pour obtenir l'impulsion."
+     },
+     {
+      "minute": "3:10",
+      "quoi": "Distinction entre le head boost et le wall jump sonore pour valider la réussite."
+     },
+     {
+      "minute": "3:33",
+      "quoi": "Conseils sur la distance de peinture pour éviter de passer à travers ou d'atterrir trop tôt."
+     },
+     {
+      "minute": "3:58",
+      "quoi": "Précision sur le timing de lancement de la peinture au moment du saut."
+     },
+     {
+      "minute": "4:17",
+      "quoi": "Démonstration du double pawboost en maintenant le bouton de peinture enfoncé."
+     },
+     {
+      "minute": "4:30",
+      "quoi": "Concepts d'Entry et de Blocking pour structurer les déplacements aériens complexes."
+     },
+     {
+      "minute": "4:48",
+      "quoi": "Exemples de chaînage de plusieurs boosts grâce au blocking sans toucher le sol."
+     }
+    ]
+   },
+   {
+    "debut": 300,
+    "fin": 600,
+    "modele": "gemini-3-flash-preview",
+    "resume": "Cet extrait se concentre sur les mécaniques avancées de Violet, particulièrement l'utilisation créative de sa compétence Living Ink pour le mouvement et l'utilité. L'auteur explique comment transformer la peinture en structures physiques pour bloquer des accès, sauter sans consommer de stamina (Pawboost) ou créer des tours de kiting avec une Warp Stone. Des astuces stratégiques sont présentées, comme le blocage de la ligne de vue contre les ultimes de Haze ou Lash, et le gel des vagues de minions (wave freeze) pour contrôler la lane. Ces techniques exploitent la physique du jeu pour offrir un avantage tactique majeur en combat et en gestion de carte.",
+    "deroule": [
+     {
+      "minute": "5:00",
+      "quoi": "Introduction au concept de blocking avec Violet en utilisant Living Ink pour créer des structures physiques."
+     },
+     {
+      "minute": "5:15",
+      "quoi": "Démonstration des deux formes de blocking : créer un cercle derrière soi ou peindre directement sous ses pieds."
+     },
+     {
+      "minute": "5:30",
+      "quoi": "Explication du Pawboosting sans stamina en utilisant Living Ink pour gagner de la distance sans dash-jump."
+     },
+     {
+      "minute": "5:45",
+      "quoi": "Importance cruciale de la position du pinceau (en bas ou derrière) pour pouvoir interagir avec la peinture."
+     },
+     {
+      "minute": "6:15",
+      "quoi": "Démonstration de l'enchaînement des sauts sur la peinture en maintenant le pinceau sous le personnage."
+     },
+     {
+      "minute": "6:45",
+      "quoi": "Technique avancée avec la Warp Stone : regarder le sol, peindre, regarder en haut et se téléporter pour créer une tour."
+     },
+     {
+      "minute": "7:10",
+      "quoi": "Astuce pour bloquer les portes avec la peinture, forçant les ennemis à utiliser une attaque melee pour passer."
+     },
+     {
+      "minute": "7:20",
+      "quoi": "Utilisation de la peinture au-dessus des cordes (ropes) pour empêcher les ennemis de les emprunter."
+     },
+     {
+      "minute": "7:30",
+      "quoi": "Blocage de la Line of Sight (LOS) contre les capacités et ultimes comme ceux de Haze ou Bebop."
+     },
+     {
+      "minute": "7:45",
+      "quoi": "Application du blocage de vue contre l'ultime de Lash lorsqu'il est en l'air."
+     },
+     {
+      "minute": "7:55",
+      "quoi": "Technique de minion wave freezing en plaçant de la peinture devant sa propre vague de sbires."
+     },
+     {
+      "minute": "8:15",
+      "quoi": "Stratégie de freeze sous sa tour pour forcer l'ennemi à s'exposer ou pour maintenir une avance."
+     },
+     {
+      "minute": "8:45",
+      "quoi": "Conclusion sur le potentiel de Violet et l'évolution future des techniques de mouvement."
+     },
+     {
+      "minute": "9:15",
+      "quoi": "Appel à l'abonnement et promotion des réseaux sociaux de l'auteur."
+     }
+    ]
+   }
+  ]
+ },
+ "fiches": [
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu veux utiliser ta compétence 2 pour te déplacer plus vite sur la carte.",
+   "conseil": "Lance ton Flow State et suis la trace laissée au sol pour bénéficier du bonus de vitesse de glissade.",
+   "erreur": "",
+   "passage": "Drag a brush that continues to travel forward, leaving a trail that grants bonus slide distance",
+   "seconde": 26,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "La compétence crée un chemin vert qui booste la distance de glissade pour toi et tes alliés. Le bonus s'applique tant que tu restes sur la peinture.",
+   "pourquoi": "Le Flow State est conçu pour augmenter la mobilité de groupe.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu es en mouvement et tu veux maximiser ta vitesse avec le 2.",
+   "conseil": "Dash, glisse, puis relance immédiatement ton 2 pour envoyer le pinceau devant toi.",
+   "erreur": "",
+   "passage": "dash and slide, and as you're dashing and sliding, you want to recast the two",
+   "seconde": 33,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "En faisant cela, tu restes dans le sillage du pinceau pour profiter du bonus de glissade en continu sans interruption.",
+   "pourquoi": "Le bonus de slide distance est crucial pour maintenir une vitesse élevée.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Le pinceau de ton Flow State s'éloigne trop de toi.",
+   "conseil": "Fais un demi-tour à 180 degrés très rapide pour que le pinceau revienne vers toi.",
+   "erreur": "",
+   "passage": "do a 180 really quickly, that way the brush moves backwards",
+   "seconde": 64,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Cela réduit instantanément la distance entre toi et la structure de peinture car le pinceau suit tes mouvements de caméra.",
+   "pourquoi": "Le pinceau est lié à l'orientation de ton regard.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu descends d'une zipline et tu veux engager un Flow State immédiatement.",
+   "conseil": "Dash vers le bas depuis la zipline et lance ton 2 simultanément.",
+   "erreur": "",
+   "passage": "take a zip and dash down from the zip and cast your two with it",
+   "seconde": 82,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Cette méthode permet de coller au pinceau dès le départ sans perdre de distance grâce à la vitesse de chute initiale.",
+   "pourquoi": "Le dash vers le bas donne une impulsion qui te place directement sur le sillage.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu utilises ta compétence 3 (Living Ink) pour naviguer dans l'environnement.",
+   "conseil": "Sers-toi de la peinture comme d'une structure solide pour faire des wall bounces ou des mantles.",
+   "erreur": "",
+   "passage": "Painting allows you to draw a physical structure which you can interact with",
+   "seconde": 101,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "La peinture crée un mur physique temporaire avec lequel tu peux interagir comme n'importe quel élément du décor.",
+   "pourquoi": "Living Ink permet de créer ses propres points d'appui n'importe où.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu es en l'air après ton dash jump pour préparer un Pawboost.",
+   "conseil": "Peins devant toi et fais glisser le trait au-dessus de ta tête en arc de cercle.",
+   "erreur": "",
+   "passage": "start painting ahead of you and dragging it above your head",
+   "seconde": 145,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Ce mouvement place la structure physique exactement sur ta trajectoire pour que tu puisses rebondir dessus.",
+   "pourquoi": "L'arc de cercle assure que la peinture passe sous ou derrière toi au bon moment.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu arrives au contact de ton trait de peinture en plein vol.",
+   "conseil": "Saute précisément au moment où tu touches la structure de peinture pour déclencher le boost.",
+   "erreur": "",
+   "passage": "jumping at the very end... you should result in a boost",
+   "seconde": 163,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Si le timing est bon, tu seras propulsé vers l'avant. C'est une interaction de type wall jump sur ta propre peinture.",
+   "pourquoi": "Le saut final convertit l'appui sur la peinture en vitesse horizontale.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu tentes un Pawboost et tu veux vérifier la qualité de ton exécution.",
+   "conseil": "Écoute le bruit du wall jump pour confirmer que tu as pris un appui solide sur la peinture.",
+   "erreur": "",
+   "passage": "sometimes you will get a physical jump from the wall which you can hear",
+   "seconde": 190,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "Il existe deux types de boosts : le head boost (silencieux) et le wall jump (avec un son distinct). Le wall jump est plus puissant.",
+   "pourquoi": "Le retour sonore permet de valider le timing du saut.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu rates tes Pawboosts car tu passes à travers la peinture.",
+   "conseil": "Évite de peindre trop loin devant toi pour ne pas atteindre la zone avant qu'elle ne devienne solide.",
+   "erreur": "",
+   "passage": "You don't want to be painting so far that you land on the paint after it has become a physical structure",
+   "seconde": 218,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "La peinture met un court instant à se transformer en structure physique. Si tu arrives trop vite, elle n'est pas encore solide.",
+   "pourquoi": "La structure physique a un délai d'activation après le tracé.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu rates tes Pawboosts car tu ne touches pas la peinture.",
+   "conseil": "Ne peins pas trop bas sous tes pieds, sinon tu ne pourras pas interagir avec la structure pour rebondir.",
+   "erreur": "",
+   "passage": "you don't want to be painting so far below yourself",
+   "seconde": 226,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "La peinture doit être assez proche de ton modèle pour que le jeu détecte une collision et autorise le saut.",
+   "pourquoi": "Une structure trop éloignée ne permet pas le wall jump.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu cherches le moment exact pour commencer à tracer ton Living Ink.",
+   "conseil": "Commence à peindre exactement au moment où tu déclenches le saut de ton dash jump.",
+   "erreur": "",
+   "passage": "start painting as you jump from your dash jump",
+   "seconde": 250,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "C'est le timing optimal pour que la structure se forme parfaitement sur ta trajectoire aérienne.",
+   "pourquoi": "Ce timing synchronise la formation de la structure avec ton apogée de saut.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu as réussi ton premier saut de Pawboost et tu veux aller encore plus loin.",
+   "conseil": "Maintiens le bouton de peinture enfoncé après le premier saut pour enchaîner un second boost.",
+   "erreur": "",
+   "passage": "You don't actually have to stop holding your paint after you hit the first jump",
+   "seconde": 258,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Tu peux utiliser un seul trait de peinture continu pour obtenir plusieurs impulsions successives sans toucher le sol.",
+   "pourquoi": "Maintenir le trait permet de créer de nouveaux points d'appui en plein vol.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu analyses tes déplacements complexes pour les améliorer.",
+   "conseil": "Distingue l'Entry (peinture initiale pour décoller) du Blocking (peinture en l'air pour rebondir).",
+   "erreur": "",
+   "passage": "I've sectioned it into two different parts: an entry... and a blocking",
+   "seconde": 270,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "L'Entry donne la vitesse de base, tandis que le Blocking sert à maintenir ou rediriger ton élan une fois en l'air.",
+   "pourquoi": "Comprendre ces deux phases permet de mieux structurer ses trajectoires.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu veux traverser une grande partie de la carte sans jamais toucher le sol.",
+   "conseil": "Crée des structures de type 'blocking' en l'air pour continuer à rebondir sur ton propre trait.",
+   "erreur": "",
+   "passage": "Creating blockings are hard and necessary if you want to chain more than one pawboost",
+   "seconde": 288,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "C'est la technique la plus avancée. Elle demande de peindre de nouvelles surfaces d'appui pendant que tu es déjà propulsé à haute vitesse.",
+   "pourquoi": "Le blocking permet de réinitialiser le boost de vitesse indéfiniment.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu utilises Living Ink pour te déplacer ou créer un obstacle.",
+   "conseil": "Positionne toujours ton pinceau en dessous ou derrière ton personnage pour que la peinture forme une structure physique.",
+   "erreur": "Peindre devant soi, ce qui empêche la création d'une structure solide sur laquelle grimper.",
+   "passage": "position your brush below and behind you, allowing your paint to form a physical structure",
+   "seconde": 300,
+   "vu": "Le joueur positionne correctement son personnage pour placer l'encre vivante en dessous et derrière lui, créant ainsi une structure physique tel que conseillé.",
+   "theme": "positionnement",
+   "importance": 3,
+   "details": "La peinture n'interagit plus avec le modèle du personnage si elle est placée ainsi, ce qui permet de s'appuyer dessus.",
+   "pourquoi": "Cela permet de créer des plateformes sur lesquelles tu peux sauter ou qui bloquent le passage.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu veux créer un point d'appui rapide derrière toi.",
+   "conseil": "Effectue un mouvement circulaire avec ton pinceau derrière toi pendant que tu lances Living Ink.",
+   "erreur": "",
+   "passage": "creating a circle behind you",
+   "seconde": 315,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "L'auteur appelle cela le 'Behind blocking'. On voit Violet créer une boucle de peinture rose qui s'élève du sol.",
+   "pourquoi": "Cela crée une barrière immédiate ou une plateforme de saut sans ralentir ta course vers l'avant.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu n'as plus de stamina mais tu dois gagner de la distance rapidement.",
+   "conseil": "Utilise le Pawboost en sautant sur ta propre peinture Living Ink sans utiliser de dash.",
+   "erreur": "Vouloir dash-jump alors que tu es à court de stamina, ce qui te laisse vulnérable.",
+   "passage": "Pawboosting without stamina, which is ideal because you don't have to use a dash jump",
+   "seconde": 330,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Il s'agit d'une entrée dans ton propre blocage de peinture qui te propulse vers l'avant.",
+   "pourquoi": "C'est idéal car cela ne consomme aucune barre de stamina contrairement au dash-jump classique.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu es en l'air et tu veux rebondir sur ta peinture.",
+   "conseil": "Maintiens ton pinceau dirigé vers le bas pendant que tu es en l'air pour préparer le prochain saut.",
+   "erreur": "Garder le pinceau à l'horizontale, ce qui fait rater le saut sur la peinture.",
+   "passage": "it's really important when you're in the air to get your brush below yourself that way you can jump from it",
+   "seconde": 345,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 3,
+   "details": "Si le pinceau n'est pas sous toi, tu ne pourras pas interagir avec la peinture pour sauter à nouveau.",
+   "pourquoi": "La position du pinceau détermine où la structure physique se crée par rapport à tes pieds.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu essaies de grimper sur un mur ou un rebord avec Living Ink.",
+   "conseil": "Assure-toi que la peinture est bien derrière tes pieds au moment du saut.",
+   "erreur": "",
+   "passage": "if it is not behind you you will not be able to jump off of it",
+   "seconde": 350,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Si la peinture est trop en avant, ton personnage passera à travers au lieu de s'élever.",
+   "pourquoi": "La collision physique ne s'active que si le pinceau est orienté vers le bas ou l'arrière par rapport au centre du modèle.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu veux enchaîner plusieurs sauts sur ta peinture pour traverser une zone.",
+   "conseil": "Saute, peins sous toi, saute à nouveau dès que tu touches la peinture, et répète l'opération.",
+   "erreur": "",
+   "passage": "get your brush below yourself that way you can jump from it",
+   "seconde": 390,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Le timing doit être précis pour rebondir sur la structure physique avant qu'elle ne disparaisse ou que tu ne tombes à côté.",
+   "pourquoi": "Cela permet de rester en hauteur et de se déplacer de manière imprévisible pour l'ennemi.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "build",
+   "situation": "Tu possèdes une Warp Stone et tu veux prendre de la hauteur instantanément.",
+   "conseil": "Regarde le sol, active Living Ink, regarde vers le haut et utilise ta Warp Stone pour monter au sommet d'une tour de peinture.",
+   "erreur": "Relâcher la peinture avant la fin du Warp, ce qui fait échouer la création de la tour.",
+   "passage": "look directly at the ground, look upwards while holding paint and Warp Stone up",
+   "seconde": 405,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Tu dois maintenir le bouton de peinture enfoncé pendant toute la durée de la téléportation.",
+   "pourquoi": "Cela crée une colonne verticale qui te permet de kiter des ennemis ou de prendre un high ground imprévu.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu es poursuivi par un ennemi et tu passes par une porte.",
+   "conseil": "Peins directement en travers de l'ouverture de la porte pour bloquer le passage.",
+   "erreur": "",
+   "passage": "you can paint over doors if you're getting chased and people have to melee the paint to get to you",
+   "seconde": 430,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "L'ennemi est obligé de donner un coup de melee pour détruire la peinture et continuer la poursuite.",
+   "pourquoi": "Cela ralentit considérablement l'adversaire et peut te sauver la vie lors d'une fuite.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Un ennemi tente de s'échapper ou de monter par une corde (rope).",
+   "conseil": "Applique de la peinture juste au-dessus de la corde pour empêcher quiconque de l'utiliser.",
+   "erreur": "",
+   "passage": "if you paint above a rope, people can't take it up",
+   "seconde": 440,
+   "vu": null,
+   "theme": "macro",
+   "importance": 1,
+   "details": "La peinture agit comme un bouchon physique en haut de la tyrolienne verticale.",
+   "pourquoi": "L'interaction avec la corde est bloquée par la structure physique de Living Ink.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Une Haze ennemie active son ultime (Bullet Dance) près de toi.",
+   "conseil": "Peins une structure entre toi et Haze pour briser la ligne de vue (Line of Sight).",
+   "erreur": "Essayer de fuir en ligne droite sans utiliser de couverture.",
+   "passage": "you can simply paint over yourself and Haze can no longer shoot you",
+   "seconde": 450,
+   "vu": null,
+   "theme": "combat",
+   "importance": 3,
+   "details": "L'ultime de Haze nécessite de voir la cible pour infliger des dégâts. La peinture bloque les tirs.",
+   "pourquoi": "La peinture est considérée comme un obstacle opaque pour les capacités basées sur la LOS.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Un Bebop utilise son ultime (laser) sur toi.",
+   "conseil": "Place un mur de peinture devant toi pour bloquer le laser.",
+   "erreur": "",
+   "passage": "if a Bebop was ulting you, the Bebop would no longer be able to hit you",
+   "seconde": 460,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Comme pour Haze, le laser de Bebop s'arrête sur la structure physique de la peinture.",
+   "pourquoi": "Cela annule les dégâts massifs de l'ultime tant que la peinture tient.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Un Lash ennemi est en l'air et s'apprête à utiliser son ultime pour te saisir.",
+   "conseil": "Peins une plateforme au-dessus de ta tête pour te cacher de la vue de Lash.",
+   "erreur": "",
+   "passage": "if a Lash was ulting in the sky, you could simply paint over the Lash ult and if he doesn't see you, he can't actually grab you",
+   "seconde": 465,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Lash doit voir sa cible pour pouvoir la grab avec son ultime.",
+   "pourquoi": "En brisant la LOS, tu rends le grab impossible même s'il survole ta position.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu veux contrôler la position de la wave de minions sur ta lane.",
+   "conseil": "Place de la peinture Living Ink directement devant tes propres minions pour les stopper net.",
+   "erreur": "Laisser la wave s'écraser sous la tour ennemie alors que tu veux farmer en sécurité.",
+   "passage": "you can freeze your own wave with your paint",
+   "seconde": 475,
+   "vu": null,
+   "theme": "lane",
+   "importance": 3,
+   "details": "Les minions alliés vont buter contre la peinture et rester sur place jusqu'à ce qu'elle disparaisse.",
+   "pourquoi": "Cela permet de 'freeze' la wave exactement où tu le souhaites, par exemple juste devant ta tour.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "principe",
+   "situation": "Tu as l'avantage sur ton adversaire de lane (lead de souls).",
+   "conseil": "Freeze tes minions près de ta tour avec la peinture, puis place-toi au-delà de la wave pour zoner l'ennemi.",
+   "erreur": "Pousser la wave inutilement quand tu as déjà l'avantage, ce qui permet à l'ennemi de farmer sous sa tour.",
+   "passage": "if you have a lead and you freeze your own minions and then you just play past the wave and pressure the enemies",
+   "seconde": 495,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "L'ennemi ne peut pas détruire la peinture sans s'approcher et s'exposer à tes attaques.",
+   "pourquoi": "Cela prive l'adversaire de farm et d'expérience tout en te permettant de farmer en toute sécurité.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Tu affrontes une Violet qui bloque une porte avec sa peinture.",
+   "conseil": "Utilise une attaque de mêlée (touche par défaut 'Q' ou 'V') pour détruire instantanément l'obstacle de peinture.",
+   "erreur": "Essayer de tirer à travers la peinture ou attendre qu'elle disparaisse.",
+   "passage": "unless you walk up to the paint and melee it as the enemy",
+   "seconde": 520,
+   "vu": null,
+   "theme": "combat",
+   "importance": 1,
+   "details": "Un seul coup suffit généralement à dégager le passage.",
+   "pourquoi": "C'est le seul moyen rapide de passer à travers les structures de Living Ink sans attendre leur dissipation naturelle.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  }
+ ]
+}

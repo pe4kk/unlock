@@ -16,7 +16,7 @@
   "quoi_faire": "Dès que Paradoxical Swap est disponible, bouge : jungle ennemie, lane fragile, ennemi isolé. Appelle un allié avec toi.",
   "erreur": "Farmer en attendant la bonne occasion. Dans la partie analysée, le joueur a utilisé son Swap 12 fois en 43 minutes : trop peu.",
   "pour": ["participation"],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 780, "quoi": "chercher des kills"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1500, "quoi": "l'utiliser plus souvent"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1355, "quoi": "y aller à deux"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 780, "quoi": "chercher des kills"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1500, "quoi": "l'utiliser plus souvent"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1355, "quoi": "y aller à deux"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1350, "quoi": "créer l'occasion"}],
   "details": "Si tu te demandes si tu peux tuer sans l'ult, utilise-le. Avec certains builds, il revient en une dizaine de secondes en late game.",
   "groupe": "Placement",
   "niveau": "intermediaire",
@@ -52,7 +52,7 @@
   "quoi_faire": "Lance Pulse Grenade à tes pieds, fais Paradoxical Swap pour amener l'ennemi dedans, pose Time Wall tout de suite, puis finis avec Kinetic Carbine.",
   "erreur": "Attendre trop longtemps après la bombe, ou oublier le mur.",
   "pour": ["degats"],
-  "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 139, "quoi": "le combo entier"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2123, "quoi": "Swap puis mur"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1435, "quoi": "l'amener dans la bombe"}],
+  "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 139, "quoi": "le combo entier"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2123, "quoi": "Swap puis mur"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1435, "quoi": "l'amener dans la bombe"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1447, "quoi": "l'envoyer dans ta bombe"}],
   "details": "Pose le mur pendant que l'animation du Swap commence : ça ne ralentit rien. Place-le là où l'ennemi doit passer pour revenir.",
   "groupe": "Combo",
   "niveau": "general",
@@ -97,10 +97,21 @@
   "quoi_faire": "Quand tu ne te bats pas, passe hors de la vue des ennemis. Tant qu'ils ne savent pas où tu es, ils doivent jouer prudemment partout.",
   "erreur": "Nettoyer longtemps une wave à la vue de tous : l'ennemi sait que les autres lanes sont tranquilles.",
   "pour": [],
-  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2185, "quoi": "pourquoi se cacher"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1385, "quoi": "faire peur sans se montrer"}],
+  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2185, "quoi": "pourquoi se cacher"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1385, "quoi": "faire peur sans se montrer"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1380, "quoi": "leur faire peur sans te montrer"}],
   "groupe": "Placement",
   "niveau": "avance",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes visible sur la lane : ils savent où tu es.", "vue": [0.5, 0.5, 0.95], "pions": [["toi", 0.15, 0.53], ["ennemi", 0.8, 0.4], ["ennemi", 0.53, 0.44], ["allie", 0.5, 0.6]], "zones": [["ennemi", 0.15, 0.53, 0.07]]}, {"ton": "bien", "legende": "Tu es dans la jungle, ils te cherchent : prudence sur les trois lanes.", "vue": [0.5, 0.5, 0.95], "pions": [["toi", 0.33, 0.55], ["ennemi", 0.16, 0.42], ["ennemi", 0.8, 0.4], ["ennemi", 0.53, 0.41], ["allie", 0.5, 0.62]], "textes": [[0.16, 0.36, "Où est-il ?", "mal"], [0.8, 0.34, "Où est-il ?", "mal"], [0.53, 0.33, "Où est-il ?", "mal"]]}]}
+ },
+ {
+  "titre": "Charge ta Carbine cachée, sors pour tirer",
+  "quoi_faire": "Commence à charger derrière un mur, puis décale-toi juste pour tirer.",
+  "erreur": "Charger debout au milieu de la rue : tout le monde te tire dessus.",
+  "details": "Profite du temps de charge pour regarder la carte ou changer de place. Et ne tire pas trop vite : en fin de partie, une Carbine ratée laisse l'ennemi s'enfuir.",
+  "pour": ["morts", "degats"],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 355, "quoi": "charger derrière un mur"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1245, "quoi": "bouger en chargeant"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1672, "quoi": "une Carbine ratée"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1730, "quoi": "finir les kills"}],
+  "groupe": "Placement",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu charges en pleine route : il te voit et te tire dessus.", "lane": "bleue", "petit": true, "zoom": 1.7, "autour": [48, 56], "pions": [["toi", 53, 66], ["ennemi", 49, 42, "Haze"]], "fleches": [["tir ennemi", 49.8, 47.5, 52, 59.5]]}, {"ton": "bien", "legende": "Tu charges derrière le camion, puis tu sors et tu tires.", "lane": "bleue", "petit": true, "zoom": 1.7, "autour": [48, 56], "pions": [["toi", 45.7, 64.5], ["ennemi", 56, 43, "Haze"]], "fleches": [["toi", 48.5, 64.5, 52, 62], ["tir toi", 53, 59, 55.3, 49]], "textes": [[36, 57, "Camion", "bien"]]}]}
  },
  {
   "titre": "Recule quand tes compétences sont en cooldown",
@@ -134,6 +145,30 @@
   "niveau": "avance",
   "schema": {"type": "jauge", "scenes": [{"ton": "mal", "total": 3, "plein": 3, "legende": "Tu attaques alors que ses dashs sont prêts : il sort de ta bombe.", "qui": "Lash"}, {"ton": "bien", "total": 3, "plein": 0, "legende": "Il a tout dépensé : tu lances ton combo.", "qui": "Lash"}]},
   "quand": [{"tueur": ["Lash"], "minute": [5, null]}]
+ },
+ {
+  "titre": "Tu hésites à swapper ? Swappe",
+  "quoi_faire": "Une occasion se présente et tu ne sais pas si tu peux le tuer sans ton Swap ? Lance-le.",
+  "erreur": "Garder ton Swap pour le moment parfait, qui n'arrive jamais.",
+  "details": "Dans la partie commentée, 12 Swaps en 43 minutes : beaucoup trop peu, pour un cooldown d'environ 78 secondes. C'est en essayant que tu apprends quand il marche.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1225, "quoi": "le lancer dans le doute"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1501, "quoi": "12 fois en 43 minutes"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 2090, "quoi": "ne pas avoir peur de rater"}],
+  "groupe": "Combo",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Haze s'enfuit blessée, et ton Swap reste prêt.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 48, 70], ["allie", 40, 76, "Dynamo"], ["ennemi", 62, 42, "Haze", null, 40]], "fleches": [["ennemi", 63.5, 37, 66, 30]]}, {"ton": "bien", "legende": "Tu swappes sans attendre : elle revient près de ton allié.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 48, 70], ["allie", 40, 76, "Dynamo"], ["ennemi", 62, 42, "Haze", null, 40]], "fleches": [["tir toi", 50.5, 64.5, 60, 47.5]]}]},
+  "quand": [{"ultime": true, "minute": [9, null]}]
+ },
+ {
+  "titre": "En défense de base, swappe-le dans ton spawn",
+  "quoi_faire": "Un ennemi entre dans ta base pendant que tes alliés reviennent ? Mets-toi dans ton spawn et swappe-le.",
+  "erreur": "Aller le combattre dehors, seul, avant que ton équipe soit revenue.",
+  "details": "Il arrive au milieu de tes alliés, et ta base le blesse aussi.",
+  "pour": [],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 2010, "quoi": "l'envoyer dans le spawn"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1990, "quoi": "attendre d'être groupés"}],
+  "groupe": "Combo",
+  "niveau": "avance",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu sors seul l'affronter devant la base.", "vue": [0.44, 0.84, 0.4], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.45, 0.76], ["ennemi", 0.47, 0.68, "Haze"], ["ennemi", 0.41, 0.69, "Seven"]], "fleches": [["toi", 0.455, 0.735, 0.463, 0.71]]}, {"ton": "bien", "legende": "Depuis ton spawn, le Swap l'amène au milieu des tiens.", "vue": [0.44, 0.84, 0.4], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.42, 0.94], ["allie", 0.37, 0.93, "Dynamo"], ["allie", 0.47, 0.945, "Abrams"], ["ennemi", 0.45, 0.8, "Haze"]], "fleches": [["tir toi", 0.43, 0.91, 0.445, 0.835]]}]},
+  "quand": [{"lieu": ["base"], "ultime": true}]
  },
  {
   "titre": "Les paliers de ton build",

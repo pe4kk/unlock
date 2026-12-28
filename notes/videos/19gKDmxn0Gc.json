@@ -16,43 +16,537 @@
     "debut": 0,
     "fin": 300,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cette session de coaching pour Paradox se concentre sur la phase de lane et la gestion des ressources. Le coach insiste sur l'importance de combiner les capacités Kinetic Carbine et Pulse Grenade pour maximiser le burst. Un point majeur concerne le matchup contre Mo & Krill, souvent perçu comme trop résistant alors qu'il est vulnérable au poke en début de partie. L'erreur principale identifiée est l'excès d'attaques de mêlée sur les troopers, causant des pertes de PV inutiles. Pour compenser, le coach montre des routes de 'heal snacks' optimisées intégrant le ramassage de caisses. Enfin, l'importance de vider les buffs neutres pour activer leurs chronomètres de réapparition est soulignée pour améliorer la macro-économie."
+    "resume": "Cette session de coaching pour Paradox se concentre sur la phase de lane et la gestion des ressources. Le coach insiste sur l'importance de combiner les capacités Kinetic Carbine et Pulse Grenade pour maximiser le burst. Un point majeur concerne le matchup contre Mo & Krill, souvent perçu comme trop résistant alors qu'il est vulnérable au poke en début de partie. L'erreur principale identifiée est l'excès d'attaques de mêlée sur les troopers, causant des pertes de PV inutiles. Pour compenser, le coach montre des routes de 'heal snacks' optimisées intégrant le ramassage de caisses. Enfin, l'importance de vider les buffs neutres pour activer leurs chronomètres de réapparition est soulignée pour améliorer la macro-économie.",
+    "deroule": [
+     {
+      "minute": "0:00",
+      "quoi": "Introduction du coach et présentation de la session sur Paradox : focus sur l'activité, le side-laning et le jeu de pick."
+     },
+     {
+      "minute": "0:20",
+      "quoi": "Paradox subit beaucoup de poke en lane. Premier usage de la Kinetic Carbine."
+     },
+     {
+      "minute": "0:40",
+      "quoi": "Analyse des dégâts subis : Paradox a perdu 200 HP uniquement à cause des troopers."
+     },
+     {
+      "minute": "1:00",
+      "quoi": "Conseil sur le matchup Mo & Krill : c'est un tank mais il est faible en lane, il faut le bully."
+     },
+     {
+      "minute": "1:20",
+      "quoi": "Paradox touche Holliday avec sa Carbine. Elle recule, mais Paradox a trop peur de Mo & Krill en 2v1."
+     },
+     {
+      "minute": "1:40",
+      "quoi": "Mo & Krill a utilisé ses cooldowns. Paradox a l'avantage de la wave et de son mur mais ne trade pas."
+     },
+     {
+      "minute": "2:00",
+      "quoi": "Discussion sur l'itemisation : critique des objets on-hit (Mystic Burst, QSR) qui s'appliquent au lifesteal des sorts."
+     },
+     {
+      "minute": "2:20",
+      "quoi": "Mo & Krill est forcé d'acheter QSR et Mystic Burst à chaque partie pour être équilibré."
+     },
+     {
+      "minute": "2:40",
+      "quoi": "Paradox continue de poke Holliday pendant qu'elle est en retrait."
+     },
+     {
+      "minute": "3:00",
+      "quoi": "Erreur de micro-gestion : Paradox tente trop de mêlées sur les minions et perd 100 HP à chaque fois."
+     },
+     {
+      "minute": "3:20",
+      "quoi": "Paradox est très bas en vie sous son Guardian. Risque de dive imminent par l'ennemi."
+     },
+     {
+      "minute": "3:40",
+      "quoi": "Haro revient et prend le soin (Healing Snack) à la place de Paradox."
+     },
+     {
+      "minute": "4:00",
+      "quoi": "Paradox se dirige vers les Healing Snacks (pommes vertes). Conseil : casser les caisses en même temps."
+     },
+     {
+      "minute": "4:20",
+      "quoi": "Démonstration du chemin optimal pour les Healing Snacks : monter à l'étage pour en prendre deux de plus."
+     },
+     {
+      "minute": "4:40",
+      "quoi": "Comparaison des lanes : certaines lanes ont quatre Healing Snacks accessibles rapidement, d'autres seulement deux."
+     }
+    ]
    },
    {
     "debut": 300,
+    "fin": 450,
+    "modele": "gemini-3-flash-preview",
+    "resume": "Cet extrait se concentre sur l'optimisation de Paradox, tant au niveau de la connaissance de la carte que de son build. Le coach insiste sur l'apprentissage rigoureux des emplacements de 'Heal Snacks' pour maintenir une présence constante. Concernant l'équipement, le choix entre un build Spirit ou Weapon doit dépendre des besoins de l'équipe, bien que Paradox subisse un certain power creep face aux nouveaux héros dans la zone du Mid Boss. En combat, la mobilité via Kinetic Dash et le sustain via Healing Booster sont recommandés. Enfin, l'analyse des matchups montre que Paradox excelle contre des cibles comme Haze ou Solomon, mais peine contre la mobilité de Pocket (Racket) qui rend son Kinetic Carbine difficile à rentabiliser.",
+    "deroule": [
+     {
+      "minute": "5:00",
+      "quoi": "Discussion sur l'importance d'apprendre l'emplacement des 'Heal Snacks' (pots et caisses de soin) sur la carte."
+     },
+     {
+      "minute": "5:15",
+      "quoi": "Mention d'outils externes comme la carte 3D interactive de Deadshaps pour mémoriser les emplacements."
+     },
+     {
+      "minute": "5:30",
+      "quoi": "Paradox en phase de farm. Débat sur l'itemisation : build Spirit (compétences) contre build Weapon (arme)."
+     },
+     {
+      "minute": "5:45",
+      "quoi": "Paradox détruit des caisses et statues entre les vagues de creeps pour optimiser ses souls."
+     },
+     {
+      "minute": "6:00",
+      "quoi": "Utilisation du Kinetic Carbine en combat. Discussion sur le choix entre Healing Booster et Kinetic Dash."
+     },
+     {
+      "minute": "6:15",
+      "quoi": "Analyse de la flexibilité de Paradox selon la composition d'équipe (nuke vs pick contest)."
+     },
+     {
+      "minute": "6:30",
+      "quoi": "Évocation de la valeur de Paradox dans le 'pit' (zone du Mid Boss) et de son évolution avec les nouveaux héros."
+     },
+     {
+      "minute": "6:45",
+      "quoi": "Constat sur le power creep : Paradox est passée d'excellente à moyenne pour contester le milieu de carte."
+     },
+     {
+      "minute": "7:00",
+      "quoi": "Critique de l'itemisation actuelle jugée parfois monotone ou manquant de diversité."
+     },
+     {
+      "minute": "7:15",
+      "quoi": "Analyse du matchup Paradox contre Pocket (Racket) : difficulté à placer le Carbine."
+     },
+     {
+      "minute": "7:30",
+      "quoi": "Matchups favorables pour Paradox : Solomon, Haze, Drifter et Holiday sont de bonnes cibles pour son arme."
+     }
+    ]
+   },
+   {
+    "debut": 450,
     "fin": 600,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cet extrait se concentre sur l'optimisation de Paradox en milieu de partie, abordant l'itemisation, la connaissance de la carte et les matchups spécifiques. Le coach souligne l'importance cruciale de mémoriser l'emplacement des 'Heal Snags' pour maintenir une présence constante. Le choix entre un build Spirit ou Weapon (Carbine) doit s'adapter aux besoins de l'équipe, soit pour le burst, soit pour l'élimination de cibles isolées. Paradox a perdu de sa superbe dans la zone du Mid Boss à cause du 'power creep', mais reste redoutable contre des héros à faibles points de vie comme Holiday. Des conseils mécaniques précis sont donnés pour affronter Racking, notamment sur la gestion de l'endurance face à ses rats et le positionnement contre son ultime. Enfin, l'utilisation des Secret Shops est encouragée pour éviter les retours à la base inutiles."
+    "resume": "Cet extrait se concentre sur la gestion des combats d'équipe et des objectifs neutres comme l'Unstable Rift. Le coach souligne l'importance de connaître les statistiques de base des ennemis, comme les faibles PV de Haze, pour choisir ses cibles. Il insiste sur l'utilisation de la stamina pour nettoyer les invocations ennemies (rats) quand on est en sécurité sous une tour. La gestion du tempo est illustrée par l'utilisation du Secret Shop plutôt qu'un reset complet à la base. Enfin, la communication vocale est présentée comme essentielle pour sécuriser les Rifts, tout en évitant la gourmandise (greed) après un combat pour ne pas mourir inutilement.",
+    "deroule": [
+     {
+      "minute": "7:30",
+      "quoi": "Paradox combat Haze et Lash près d'un Guardian. Le coach note que Haze a l'un des plus faibles scalings de PV du jeu."
+     },
+     {
+      "minute": "7:45",
+      "quoi": "Paradox est sous sa tour. Le coach conseille d'utiliser le dash pour éliminer les rats de Ratnanya car elle a de la stamina en réserve."
+     },
+     {
+      "minute": "8:06",
+      "quoi": "Le jeu est mis en pause. Analyse de l'ultime de Ratnanya qui inflige 400 dégâts. Paradox aurait dû reculer pour éviter l'impact."
+     },
+     {
+      "minute": "8:18",
+      "quoi": "L'alliée Holiday (Ivy) utilise mal son ultime. Le coach explique que Paradox doit l'aider car l'ennemi va la contourner pour la tuer."
+     },
+     {
+      "minute": "8:30",
+      "quoi": "Discussion sur la compétence 3 de Paradox (Kinetic Carbine). Son effet visuel ressemble à l'objet Plated Armor, ce qui peut induire en erreur sur ses stats."
+     },
+     {
+      "minute": "8:43",
+      "quoi": "Paradox se rend au Secret Shop au lieu de retourner à la base. Le coach valide ce choix pour maintenir la pression."
+     },
+     {
+      "minute": "8:55",
+      "quoi": "Un Unstable Rift s'ouvre. Paradox tente de le prendre seule. Le coach insiste sur l'usage du micro pour appeler l'équipe en renfort."
+     },
+     {
+      "minute": "9:20",
+      "quoi": "Duel 1v1 au Rift contre un ennemi. Paradox utilise ses sorts mais se retrouve en difficulté après avoir consommé ses ressources."
+     },
+     {
+      "minute": "9:40",
+      "quoi": "Holiday (Ivy) se place devant Paradox, gênant ses tirs. Le coach qualifie cela de 'tragédie' pour le combat."
+     },
+     {
+      "minute": "9:55",
+      "quoi": "Paradox survit de justesse. Le coach conseille de fuir par le Subway (tunnel) immédiatement au lieu de rester par gourmandise."
+     }
+    ]
    },
    {
     "debut": 600,
     "fin": 900,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cet extrait se concentre sur l'optimisation du jeu de Paradox (Violet) en milieu de partie, en mettant l'accent sur la mobilité et la macro-stratégie. Le coach souligne l'importance capitale de l'objet Kinetic Dash (K-Dash), qu'il considère comme indispensable pour ce héros. Sur le plan stratégique, il est conseillé à Paradox de ne pas s'isoler sur les lignes latérales (side lanes), mais de rester au cœur de l'action pour créer des opportunités d'élimination grâce à sa compétence Swap. L'analyse de la carte pour identifier les zones de faiblesse adverses (Weak Side) et l'utilisation efficace du Secret Shop sont également abordées pour maximiser le temps de présence et l'impact sur la partie."
+    "resume": "Dans cet extrait, le coach se concentre sur la macro-gestion de Paradox en milieu de partie. Il souligne une erreur majeure : Paradox ne doit pas rester seule sur une side lane pour farmer, car son kit de sorts, notamment son Swap, est conçu pour créer des éliminations avec son équipe. Le coach introduit les concepts de 'Strong Side' (le côté de la carte où ton équipe est en supériorité) et 'Weak Side' pour guider les déplacements. Il recommande également d'utiliser le Secret Shop plutôt que de retourner à la base quand la santé le permet, afin de maintenir une pression constante. Enfin, des conseils sur l'itemisation contre Haze et l'importance de la communication pour répartir les rôles de push sont abordés.",
+    "deroule": [
+     {
+      "minute": "10:00",
+      "quoi": "Paradox se déplace dans les couloirs. Le coach observe que Haze évite la zipline car elle risquerait de mourir."
+     },
+     {
+      "minute": "10:20",
+      "quoi": "Engagement contre Haze. Paradox utilise ses capacités mais Haze parvient à s'enfuir grâce à sa mobilité."
+     },
+     {
+      "minute": "10:45",
+      "quoi": "Paradox continue de farmer. Discussion sur la disponibilité des replays limitée aux dernières 24 heures."
+     },
+     {
+      "minute": "11:00",
+      "quoi": "Le coach mentionne que Kinetic Dash est extrêmement puissant sur Haze pour le soin et la mobilité."
+     },
+     {
+      "minute": "11:30",
+      "quoi": "Paradox utilise des dash-jumps pour naviguer rapidement entre les bâtiments et optimiser son trajet."
+     },
+     {
+      "minute": "11:45",
+      "quoi": "Paradox pousse une side lane seule. Le coach intervient : Paradox ne devrait jamais side-laner."
+     },
+     {
+      "minute": "12:00",
+      "quoi": "Paradox retourne à la base. Le coach critique ce choix car le héros était en bonne santé et aurait dû utiliser le Secret Shop."
+     },
+     {
+      "minute": "12:15",
+      "quoi": "Analyse de qui doit side-laner. Violet est jugée meilleure pour ce rôle, surtout avec son objet Radiance."
+     },
+     {
+      "minute": "12:45",
+      "quoi": "Le coach insiste sur le fait que Paradox doit être active sur la carte et chercher des picks dans la jungle ennemie."
+     },
+     {
+      "minute": "13:00",
+      "quoi": "Introduction des concepts de Strong Side (côté allié fort) et Weak Side (côté vulnérable)."
+     },
+     {
+      "minute": "13:30",
+      "quoi": "Pause du jeu pour une explication macro. Il faut identifier où l'ennemi cherche des opportunités pour contre-attaquer."
+     },
+     {
+      "minute": "14:00",
+      "quoi": "Paradox élimine des troopers. Rappel sur l'importance de surveiller les dégâts infligés par les sbires de mêlée."
+     },
+     {
+      "minute": "14:30",
+      "quoi": "Discussion sur les objets de contre. Plated Armor et Metal Skin sont essentiels pour neutraliser une Haze adverse."
+     },
+     {
+      "minute": "14:50",
+      "quoi": "Le coach explique que Pocket est fort car il force l'adversaire à dépenser des souls dans des objets défensifs."
+     }
+    ]
    },
    {
     "debut": 900,
     "fin": 1200,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cet extrait analyse une session de jeu avec Paradox, mettant l'accent sur l'optimisation des ressources et la prise de décision stratégique. Le coach souligne l'importance de farmer les camps de la jungle pour augmenter les dégâts et les âmes. Une séquence clé concerne une tentative de Mid Boss : bien que l'appel initial soit jugé correct, l'échec vient du fait que l'équipe n'a pas cessé l'objectif pour combattre l'ennemi une fois repérée. Sur le plan technique, le coach conseille de privilégier le tir après une parade si le build manque de dégâts de mêlée. Enfin, une analyse fine du mouvement montre que le double saut est inefficace comparé aux dashs utilisant l'endurance, particulièrement en synergie avec la compétence Kinetic Carbine."
+    "resume": "Cet extrait analyse une session de jeu avec Paradox, mettant l'accent sur l'optimisation des ressources et la prise de décision stratégique. Le coach souligne l'importance de farmer les camps de la jungle pour augmenter les dégâts et les âmes. Une séquence clé concerne une tentative de Mid Boss : bien que l'appel initial soit jugé correct, l'échec vient du fait que l'équipe n'a pas cessé l'objectif pour combattre l'ennemi une fois repérée. Sur le plan technique, le coach conseille de privilégier le tir après une parade si le build manque de dégâts de mêlée. Enfin, une analyse fine du mouvement montre que le double saut est inefficace comparé aux dashs utilisant l'endurance, particulièrement en synergie avec la compétence Kinetic Carbine.",
+    "deroule": [
+     {
+      "minute": "15:00",
+      "quoi": "Paradox farme et discute des objets pour contrer Pocket, notamment le Debuff Reducer."
+     },
+     {
+      "minute": "15:15",
+      "quoi": "Conseil de farmer les camps de jungle entre les waves pour maximiser les souls et les dégâts."
+     },
+     {
+      "minute": "15:30",
+      "quoi": "Utilisation du mur de Paradox pour bloquer ses propres creeps et créer un gros pack avant de push."
+     },
+     {
+      "minute": "15:45",
+      "quoi": "Paradox meurt en side-lane après avoir marché vers un ennemi visible sur la carte."
+     },
+     {
+      "minute": "16:00",
+      "quoi": "Analyse de la composition d'équipe : le rôle de frontline est jugé très difficile en solo queue."
+     },
+     {
+      "minute": "16:30",
+      "quoi": "Discussion sur les héros forts pour monter en rang comme Abrams ou Billy."
+     },
+     {
+      "minute": "16:45",
+      "quoi": "L'équipe lance le Mid-boss après avoir poussé les waves et obtenu un kill."
+     },
+     {
+      "minute": "17:00",
+      "quoi": "L'ennemi repère la tentative de Mid-boss ; le coach conseille de lâcher l'objectif pour combattre."
+     },
+     {
+      "minute": "17:30",
+      "quoi": "Paradox rate un parry sur une attaque lourde ; analyse de l'efficacité du tir vs mêlée."
+     },
+     {
+      "minute": "18:00",
+      "quoi": "Débriefing du call Mid-boss : l'initiative était bonne mais la réaction à la détection a échoué."
+     },
+     {
+      "minute": "18:30",
+      "quoi": "Comparaison entre Armor Piercing et AP (Ability Power) sur Paradox."
+     },
+     {
+      "minute": "19:00",
+      "quoi": "Tentative de bait sur un ennemi ; importance d'attendre que l'adversaire n'ait plus de dashes."
+     },
+     {
+      "minute": "19:30",
+      "quoi": "Erreur de mouvement : Paradox utilise un double saut inefficace au lieu d'un dash-jump."
+     },
+     {
+      "minute": "19:50",
+      "quoi": "Paradox meurt suite à une mauvaise gestion de la stamina et un ulti raté."
+     }
+    ]
    },
    {
     "debut": 1200,
     "fin": 1500,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cet extrait se concentre sur le rôle de Paradox en tant que 'pick hero' et sur l'optimisation de ses capacités. Le coach insiste sur l'utilisation proactive de l'ultime Paradoxical Swap, soulignant qu'il vaut mieux l'utiliser pour sécuriser un kill ou sa propre survie plutôt que de le garder trop longtemps. Il explique le concept de 'pression passive' : en restant hors de la vue des ennemis, un héros capable d'initier comme Paradox force l'adversaire à jouer prudemment par peur d'une embuscade. L'extrait aborde également des aspects techniques comme le parry lors du farming des camps pour préserver ses points de vie, et des erreurs de prise de décision comme le 'greed' (la gourmandise) lors des duels, où vouloir finir un adversaire à tout prix mène souvent à la mort."
+    "resume": "Cet extrait se concentre sur l'optimisation du gameplay de Paradox en milieu de partie, avec un accent particulier sur son rôle de 'pick hero'. Le coach insiste sur l'utilisation proactive du Paradoxical Swap, conseillant de ne pas le garder trop longtemps et de l'utiliser pour sécuriser des kills, notamment en combinant l'échange de position avec la Pulse Grenade. Un concept stratégique majeur abordé est la 'pression passive' : en restant invisible sur la minimap, Paradox force l'ennemi à jouer défensivement par peur d'un gank. Côté économie, l'utilisation de la parade (parry) contre les monstres de jungle est recommandée pour préserver ses PV. Enfin, le coach met en garde contre l'excès d'agressivité (greed) qui mène à des morts inutiles lorsque l'avantage initial est déjà suffisant.",
+    "deroule": [
+     {
+      "minute": "20:00",
+      "quoi": "Paradox se déplace sur la carte ; le coach mentionne un bug d'affichage des âmes (souls) qui peut être perturbant."
+     },
+     {
+      "minute": "20:15",
+      "quoi": "Paradox saute agressivement vers les ennemis ; le coach déconseille de foncer ainsi sans préparation."
+     },
+     {
+      "minute": "20:25",
+      "quoi": "Pause pour analyser l'ultime Paradoxical Swap (78s de cooldown) ; conseil de l'utiliser plus librement."
+     },
+     {
+      "minute": "20:45",
+      "quoi": "Paradox utilise ses tirs à distance ; discussion sur l'importance de l'utilitaire pour rester en sécurité."
+     },
+     {
+      "minute": "21:05",
+      "quoi": "Engagement de combat ; le coach critique le manque de réactivité pour s'enfuir quand la situation tourne mal."
+     },
+     {
+      "minute": "21:25",
+      "quoi": "Paradox farme des camps de jungle ; conseil d'utiliser le parry pour gagner en efficacité et en santé."
+     },
+     {
+      "minute": "21:45",
+      "quoi": "Continuation du farm et observation du build ; mention de l'objet Siphon Bullets."
+     },
+     {
+      "minute": "22:05",
+      "quoi": "Paradox prend le camp du bell tower ; le coach valide cette gourmandise nécessaire en solo queue."
+     },
+     {
+      "minute": "22:30",
+      "quoi": "Explication du rôle de Paradox : créer des plays et de l'espace sur la carte avec son ultime."
+     },
+     {
+      "minute": "23:00",
+      "quoi": "Concept de pression passive : rester hors de vue (off-vision) pour stresser l'équipe adverse."
+     },
+     {
+      "minute": "23:30",
+      "quoi": "Paradox se positionne sur un toit ; comparaison avec d'autres pick heroes comme Holiday ou Haze."
+     },
+     {
+      "minute": "24:00",
+      "quoi": "Tentative de kill sur un ennemi ; le coach reproche une trop grande gourmandise et un mauvais timing de Swap."
+     },
+     {
+      "minute": "24:15",
+      "quoi": "Mort de Paradox ; analyse de l'erreur : ne pas avoir swappé l'ennemi dans sa propre bombe."
+     },
+     {
+      "minute": "24:40",
+      "quoi": "Retour au combat après réapparition ; utilisation de la Kinetic Carbine pour poke à distance."
+     }
+    ]
    },
    {
     "debut": 1500,
     "fin": 1800,
     "modele": "gemini-3-flash-preview",
-    "resume": "L'extrait se concentre sur l'optimisation de Paradox, notamment l'utilisation trop rare de son sort ultime, Paradoxical Swap. Le coach souligne que dans une partie de 43 minutes, le joueur ne l'a utilisé que 12 fois, manquant de nombreuses opportunités de combat. Une analyse stratégique est faite lors d'une pause concernant la défense d'un Walker : il vaut mieux échanger l'objectif contre les ressources ennemies plutôt que de mourir pour le défendre. Côté build, le coach discute de l'efficacité de Siphon par rapport à Lucky Shot et critique l'achat de shred de résistance contre des héros comme Abrams. La précision avec Kinetic Carbine est identifiée comme cruciale, car c'est la source principale de dégâts du héros. Enfin, des concepts de macro comme le proxying et le pivot vers le Rift sont abordés pour améliorer la gestion de la carte."
+    "resume": "L'extrait se concentre sur la phase de fin de partie avec Paradox. Le coach analyse l'utilisation sous-optimale du Paradoxical Swap et suggère un style de jeu plus agressif sur les side lanes, similaire à celui de Pocket. Un point crucial est abordé concernant la défense des Walkers : il vaut mieux laisser tomber la structure pour faire perdre du temps aux buffs ennemis (Rejuvenator) plutôt que de mourir inutilement. La discussion s'étend aux builds, critiquant le manque de dégâts de l'allié Viscous et soulignant l'importance de la précision avec le Kinetic Carbine. Enfin, le coach mentionne un bug persistant sur les ziplines et oriente le joueur vers des objectifs macro comme le Rift après des éliminations réussies.",
+    "deroule": [
+     {
+      "minute": "25:00",
+      "quoi": "Analyse de l'utilisation de Paradoxical Swap : seulement 12 fois en 43 minutes, ce qui est trop peu."
+     },
+     {
+      "minute": "25:15",
+      "quoi": "Comparaison du style de jeu de Paradox avec celui de Pocket : greedy sur les side lanes mais présent en teamfight."
+     },
+     {
+      "minute": "25:30",
+      "quoi": "Éloge de la mobilité du joueur. Suggestion de jouer plus agressivement sur les côtés."
+     },
+     {
+      "minute": "25:45",
+      "quoi": "Conseil sur la défense du Walker : priorité à la gestion des buffs ennemis (Rejuvenator) plutôt qu'à la survie du bâtiment."
+     },
+     {
+      "minute": "26:00",
+      "quoi": "Importance de savoir se déconnecter d'un combat pour ne pas mourir inutilement."
+     },
+     {
+      "minute": "26:15",
+      "quoi": "Discussion sur l'achat de Siphon et les alternatives de dégâts comme Lucky Shot."
+     },
+     {
+      "minute": "26:30",
+      "quoi": "Exploration des builds Paradox dans le menu, mention de Crippling Headshot."
+     },
+     {
+      "minute": "26:45",
+      "quoi": "Analyse de la composition ennemie : Shiv est tanky, mais le reste de l'équipe est squishy."
+     },
+     {
+      "minute": "27:00",
+      "quoi": "Le shred de Crippling Headshot est moins efficace contre Shiv à cause de ses résistances naturelles."
+     },
+     {
+      "minute": "27:15",
+      "quoi": "Paradox rate un tir de Kinetic Carbine. Le coach note qu'un Lucky Shot ennemi aurait pu le one-shot."
+     },
+     {
+      "minute": "27:30",
+      "quoi": "Paradox est à 4000 HP mais les dégâts burst en late game sont extrêmement élevés."
+     },
+     {
+      "minute": "27:45",
+      "quoi": "Critique du build de l'allié Viscous (Violet) qui manque cruellement de dégâts."
+     },
+     {
+      "minute": "28:00",
+      "quoi": "Le seul item de dégâts de Viscous est Surge of Power, ce qui est insuffisant."
+     },
+     {
+      "minute": "28:15",
+      "quoi": "Paradox rate encore son Carbine, ce qui empêche de finir les cibles."
+     },
+     {
+      "minute": "28:30",
+      "quoi": "Mention d'un bug : l'impossibilité de faire tomber les minions des ziplines en tirant dessus."
+     },
+     {
+      "minute": "28:45",
+      "quoi": "Le coach demande si quelqu'un sait comment corriger ce bug des ziplines."
+     },
+     {
+      "minute": "29:00",
+      "quoi": "Combat d'équipe intense. Paradox doit toucher ses compétences pour sécuriser les kills."
+     },
+     {
+      "minute": "29:15",
+      "quoi": "Dès que Paradox touche son Carbine, l'ennemi meurt instantanément."
+     },
+     {
+      "minute": "29:30",
+      "quoi": "Analyse du build de l'allié Violet : il n'a aucun item de dégâts sérieux."
+     },
+     {
+      "minute": "29:45",
+      "quoi": "Macro : après les éliminations, le coach suggère de bouger vers le Mid Walker ou le Rift."
+     }
+    ]
    },
    {
     "debut": 1800,
     "fin": 2100,
     "modele": "gemini-3-flash-preview",
-    "resume": "L'extrait montre la fin de partie d'un joueur de Paradox nommé Violet, coaché sur son build, son positionnement et sa macro. Le coach insiste sur l'ordre d'achat des objets (Siphon avant Transcendence) et sur la précision de l'ultime Paradoxical Swap, notamment pour sécuriser le Rejuvenator en swappant de plus loin. En défense finale, l'accent est mis sur la survie (ne pas mourir de façon échelonnée) et l'utilisation de Debuff Remover contre les debuffs de Shiv et Haze. Enfin, le coach conseille à Paradox de délaisser les lignes latérales pour chercher activement des éliminations dans la jungle adverse dès que son ultime est disponible."
+    "resume": "L'extrait analyse la fin de partie d'un joueur de Paradox, mettant en lumière des erreurs de macro-jeu et de gestion de combat. Le coach insiste sur la nécessité d'être présent au spawn du Rejuvenator pour éviter de donner l'objectif gratuitement. Concernant Paradox, il critique les Swaps effectués de trop près et l'utilisation inutile du Parry après l'Ult. Un point majeur est abordé sur la défense de base : le 'staggering' (morts décalées) est identifié comme la cause de la défaite. En termes de build, le Debuff Remover est jugé indispensable face à une équipe riche en CC. Enfin, le coach redéfinit le rôle de Paradox comme un chasseur de picks actif plutôt qu'un farmer de side lane, suggérant Pocket pour ce dernier rôle.",
+    "deroule": [
+     {
+      "minute": "30:00",
+      "quoi": "Paradox est à la boutique et achète Superior Cooldown ; discussion sur l'ordre avec Transcendence."
+     },
+     {
+      "minute": "30:15",
+      "quoi": "Le Rejuvenator apparaît au milieu, mais l'équipe de Paradox n'est pas positionnée au moment du spawn."
+     },
+     {
+      "minute": "30:30",
+      "quoi": "Début du combat au milieu, Paradox utilise Specter Rush et Kinetic Carbine pour poke."
+     },
+     {
+      "minute": "30:45",
+      "quoi": "Analyse de la durée de Specter Rush (6.4s) et vérification des objets comme Leech Therapy."
+     },
+     {
+      "minute": "31:00",
+      "quoi": "Paradox tente d'utiliser son Ult (Swap) pendant que le combat s'intensifie."
+     },
+     {
+      "minute": "31:15",
+      "quoi": "Paradox tire dans le dos des ennemis ; le coach s'interroge sur l'efficacité de l'angle de tir."
+     },
+     {
+      "minute": "31:30",
+      "quoi": "Paradox Swappe un ennemi vers le pit du Rejuvenator, mais le coach juge le placement trop proche."
+     },
+     {
+      "minute": "31:45",
+      "quoi": "Conseil sur le Parry : ne pas l'utiliser immédiatement après un Swap si l'ennemi est déjà hors de position."
+     },
+     {
+      "minute": "32:00",
+      "quoi": "Paradox rate un Swap car l'ennemi a utilisé son endurance pour se déplacer latéralement."
+     },
+     {
+      "minute": "32:15",
+      "quoi": "Paradox se retrouve seule et marquée ; le coach conseille de chercher un trade sur Holiday."
+     },
+     {
+      "minute": "32:30",
+      "quoi": "Tentative de fuite par les portes du bâtiment, mais la porte ne se ferme pas derrière elle."
+     },
+     {
+      "minute": "32:45",
+      "quoi": "Paradox utilise la zipline pour retourner défendre sa base (Hidden King)."
+     },
+     {
+      "minute": "33:00",
+      "quoi": "Défense du Patron ; Paradox joue pour les dégâts à distance depuis les escaliers."
+     },
+     {
+      "minute": "33:15",
+      "quoi": "Avertissement sur le 'staggering' : mourir les uns après les autres garantit la défaite."
+     },
+     {
+      "minute": "33:30",
+      "quoi": "Paradox réussit un Swap pour ramener un ennemi directement dans sa zone de spawn."
+     },
+     {
+      "minute": "33:45",
+      "quoi": "Discussion sur l'utilité cruciale du Debuff Remover (Dispel) dans cette partie précise."
+     },
+     {
+      "minute": "34:00",
+      "quoi": "Énumération des debuffs ennemis : bleed de Shiv, silence de Drifter, ult de Haze."
+     },
+     {
+      "minute": "34:15",
+      "quoi": "Fin de la partie sur une défaite. Début du débriefing sur le rôle de Paradox."
+     },
+     {
+      "minute": "34:30",
+      "quoi": "Comparaison de playstyle : Paradox ne doit pas side lane, Pocket est meilleur pour ça."
+     },
+     {
+      "minute": "34:45",
+      "quoi": "Conseil final sur l'utilisation agressive du Swap pour apprendre les limites du héros."
+     }
+    ]
    },
    {
     "debut": 2100,
@@ -75,7 +569,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "À 0:37, le coach note que lancer la grenade seule est un gaspillage. Les combiner permet d'infliger beaucoup plus de dégâts d'un coup.",
-   "pourquoi": "Pour maximiser le burst de dégâts sur l'adversaire."
+   "pourquoi": "Pour maximiser le burst de dégâts sur l'adversaire.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -89,7 +585,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Le joueur a perdu 200 HP uniquement à cause des tirs des troopers en restant trop exposé.",
-   "pourquoi": "Les dégâts cumulés des troopers sont significatifs en début de partie."
+   "pourquoi": "Les dégâts cumulés des troopers sont significatifs en début de partie.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -103,7 +601,9 @@
    "theme": "combat",
    "importance": 1,
    "details": "Le coach valide le fait de recharger au moment où la capacité est active pour optimiser le temps.",
-   "pourquoi": "Améliore l'efficacité du DPS et la gestion des munitions."
+   "pourquoi": "Améliore l'efficacité du DPS et la gestion des munitions.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -117,7 +617,9 @@
    "theme": "matchup",
    "importance": 2,
    "details": "Bien qu'il soit considéré comme un tank, il est vulnérable en début de partie. On peut facilement réduire ses points de vie à distance.",
-   "pourquoi": "Il est faible en lane malgré son statut de tank."
+   "pourquoi": "Il est faible en lane malgré son statut de tank.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -131,7 +633,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Une fois que Holliday a été touchée par la Carbine, elle est vulnérable ; il faut continuer à la focus.",
-   "pourquoi": "Empêcher l'adversaire de se stabiliser ou de régénérer."
+   "pourquoi": "Empêcher l'adversaire de se stabiliser ou de régénérer.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -145,7 +649,9 @@
    "theme": "combat",
    "importance": 3,
    "details": "Le combo est montré sur Holliday, permettant de sécuriser une élimination rapide grâce au burst.",
-   "pourquoi": "C'est le combo de base pour infliger un maximum de dégâts en un temps réduit."
+   "pourquoi": "C'est le combo de base pour infliger un maximum de dégâts en un temps réduit.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -159,7 +665,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Même si votre partenaire est bas en PV, elle peut apporter du soutien depuis l'arrière.",
-   "pourquoi": "Les sbires infligent beaucoup de dégâts à l'ennemi s'il vous attaque à l'intérieur de la vague."
+   "pourquoi": "Les sbires infligent beaucoup de dégâts à l'ennemi s'il vous attaque à l'intérieur de la vague.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -173,7 +681,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Mo & Krill a utilisé tous ses sorts sur les troopers ; Paradox a ses propres sbires et son Time Wall, c'est le moment idéal pour trade.",
-   "pourquoi": "L'adversaire est sans défense et ne peut pas répliquer efficacement."
+   "pourquoi": "L'adversaire est sans défense et ne peut pas répliquer efficacement.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -187,7 +697,9 @@
    "theme": "build",
    "importance": 1,
    "details": "Le coach mentionne que Mo & Krill est souvent équilibré autour de Mystic Burst et Quicksilver Reload pour son Siphon Life.",
-   "pourquoi": "Ces objets sont actuellement indispensables pour certains builds de sustain."
+   "pourquoi": "Ces objets sont actuellement indispensables pour certains builds de sustain.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -201,7 +713,9 @@
    "theme": "lane",
    "importance": 3,
    "details": "Le joueur de Paradox perd énormément de PV (environ 100 HP par tentative) car il s'expose pour frapper au corps à corps.",
-   "pourquoi": "Cela expose le joueur au poke adverse et aux dégâts des troopers."
+   "pourquoi": "Cela expose le joueur au poke adverse et aux dégâts des troopers.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -215,7 +729,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Confirmer l'orbe à distance est beaucoup plus sûr que de s'approcher pour un coup de mêlée qui expose aux punitions.",
-   "pourquoi": "Sécuriser l'économie sans sacrifier sa barre de vie."
+   "pourquoi": "Sécuriser l'économie sans sacrifier sa barre de vie.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -229,7 +745,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "En tant que Paradox, il est temps de sécuriser les buffs pour lancer les chronomètres de réapparition.",
-   "pourquoi": "Maximiser le gain de souls et de puissance sur la durée."
+   "pourquoi": "Maximiser le gain de souls et de puissance sur la durée.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -243,7 +761,9 @@
    "theme": "macro",
    "importance": 1,
    "details": "Ce n'est pas difficile à apprendre, mais cela demande une attention particulière pendant plusieurs matchs pour devenir automatique.",
-   "pourquoi": "Une meilleure gestion des timers donne un avantage macro-économique majeur."
+   "pourquoi": "Une meilleure gestion des timers donne un avantage macro-économique majeur.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -257,7 +777,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Rester avec peu de PV sous la tour invite l'ennemi à vous tuer facilement.",
-   "pourquoi": "Éviter de donner une mort gratuite à l'adversaire."
+   "pourquoi": "Éviter de donner une mort gratuite à l'adversaire.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -271,7 +793,9 @@
    "theme": "mouvement",
    "importance": 2,
    "details": "Optimisez votre temps en récupérant des ressources tout en vous soignant via les heal snacks.",
-   "pourquoi": "Améliore l'économie globale et le sustain sans perdre de temps."
+   "pourquoi": "Améliore l'économie globale et le sustain sans perdre de temps.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -285,287 +809,537 @@
    "theme": "mouvement",
    "importance": 2,
    "details": "Le coach montre un chemin spécifique : ramasser les caisses, monter sur un rebord pour deux bonus de soin supplémentaires, puis redescendre.",
-   "pourquoi": "Pour remonter ses PV rapidement tout en restant actif sur la carte."
+   "pourquoi": "Pour remonter ses PV rapidement tout en restant actif sur la carte.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Apprentissage de la carte et survie en ligne.",
-   "conseil": "Apprenez par cœur tous les emplacements des 'Heal Snags' (bonus de soin) sur la carte.",
-   "erreur": "",
+   "situation": "Tu es en rotation entre deux lanes ou tu as besoin de te soigner sans rentrer à la base.",
+   "conseil": "Apprends par cœur l'emplacement de tous les 'Heal Snacks' (caisses et pots) de la carte.",
+   "erreur": "Négliger les objets destructibles et perdre du temps à retourner à la base pour se soigner.",
    "passage": "learning all the locations would probably take you an hour and it's a huge boost to know them",
-   "seconde": 315,
+   "seconde": 300,
    "vu": null,
-   "theme": "lane",
-   "importance": 2,
-   "details": "Le coach mentionne qu'il a fallu plusieurs heures pour tous les trouver, mais que cela offre un boost énorme. Il recommande d'utiliser la carte 3D interactive de 'Deadshaps' pour faciliter cet apprentissage.",
-   "pourquoi": "Connaître ces points de soin permet de rester en lane plus longtemps sans devoir retourner à la base."
+   "theme": "economie",
+   "importance": 3,
+   "details": "Utilise des ressources comme la carte 3D de Deadshaps ou les vidéos de Boxer. Cela prend quelques heures à mémoriser mais change radicalement ta gestion de lane.",
+   "pourquoi": "Connaître ces emplacements est un boost énorme pour ton économie de souls et ta régénération de vie en mouvement.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "Paradox",
    "type": "build",
-   "situation": "Choix de l'orientation du build en début/milieu de partie.",
-   "conseil": "Adaptez votre build (Spirit ou Weapon) en fonction des besoins de votre composition d'équipe.",
-   "erreur": "",
-   "passage": "if your comp needs spirit nuking or if your comp needs kind of pick contest",
-   "seconde": 345,
+   "situation": "Tu dois décider de ton orientation d'objets après les premiers paliers.",
+   "conseil": "Choisis entre un build Spirit ou Weapon en fonction de ce que ta composition d'équipe requiert.",
+   "erreur": "Suivre un build prédéfini sans regarder si ton équipe manque de dégâts de zone ou de contrôle de cible unique.",
+   "passage": "you could honestly play it by ear based on what your comp needs",
+   "seconde": 330,
    "vu": null,
    "theme": "build",
    "importance": 2,
-   "details": "Le build Spirit est privilégié pour le 'nuking' (gros dégâts de zone/compétences), tandis que le build Weapon (Kinetic Carbine) est meilleur pour les 'pick contests' (duels et éliminations cibles).",
-   "pourquoi": "Paradox est polyvalente et peut remplir deux rôles distincts selon les objets achetés."
+   "details": "Le build Spirit est meilleur pour le 'nuking' (dégâts de zone/burst), tandis que le build Weapon (Carbine) est supérieur pour les duels et isoler des cibles.",
+   "pourquoi": "Paradox est polyvalente et doit s'adapter pour combler les manques de son équipe.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu te déplaces dans les zones de transition entre les lanes.",
+   "conseil": "Détruis systématiquement les caisses et les statues dorées sur ton passage.",
+   "erreur": "Passer à côté des objets destructibles sans s'arrêter pour les briser.",
+   "passage": "Paradox détruisant les caisses en chemin",
+   "seconde": 340,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "On voit Paradox tirer sur chaque objet destructible à 05:40 tout en se déplaçant vers le combat.",
+   "pourquoi": "Ces objets fournissent des souls bonus et des buffs temporaires qui s'accumulent pour créer une avance économique.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Un combat s'engage et tu as ton Kinetic Carbine prêt.",
+   "conseil": "Charge ton tir derrière un mur ou un couvert avant de te montrer pour tirer.",
+   "erreur": "Rester immobile en plein milieu de la lane pendant la charge du Carbine.",
+   "passage": "Utilisation du Carbine à l'écran",
+   "seconde": 355,
+   "vu": "Le joueur charge bien son Kinetic Carbine à l'abri d'un mur avant de se découvrir pour tirer sur l'adversaire lors du combat.",
+   "theme": "combat",
+   "importance": 2,
+   "details": "On voit le joueur charger la compétence tout en restant à l'abri, puis décaler rapidement pour libérer le projectile.",
+   "pourquoi": "Cela réduit le temps d'exposition aux tirs ennemis pendant que tu prépares tes dégâts.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "Paradox",
    "type": "build",
-   "situation": "Optimisation de la régénération de PV.",
-   "conseil": "Privilégiez Healing Booster plutôt qu'Extra Regen dans certaines configurations de combat.",
-   "erreur": "",
-   "passage": "healing booster with K-Dash would feel a lot better",
+   "situation": "Tu cherches à améliorer ta mobilité et ta régénération en milieu de partie.",
+   "conseil": "Achète Kinetic Dash (K-Dash) et Healing Booster pour stabiliser ton gameplay.",
+   "erreur": "Négliger les objets de régénération active au profit de dégâts purs quand tu subis trop de pression.",
+   "passage": "healing booster with K-dash did feel a lot better",
    "seconde": 375,
    "vu": null,
    "theme": "build",
-   "importance": 1,
-   "details": "Le coach note que Healing Booster combiné à certaines mécaniques de mouvement (K-Dash) offre un meilleur ressenti et une meilleure survie en combat actif.",
-   "pourquoi": "Healing Booster augmente l'efficacité de tous les soins reçus, ce qui est souvent plus impactant en combat que la régénération passive."
+   "importance": 2,
+   "details": "L'ajout d'Extra Regen en complément permet de rester plus longtemps sur la carte sans être forcé de reculer.",
+   "pourquoi": "Ces objets offrent le meilleur ratio survie/utilité pour Paradox dans les escarmouches.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "Paradox",
    "type": "principe",
-   "situation": "Combats autour du Mid Boss (The Pit).",
-   "conseil": "Soyez conscient que Paradox a été 'power-crept' (dépassée par les nouveaux héros) dans la zone du Pit.",
-   "erreur": "Penser que Paradox est toujours le meilleur choix pour dominer la zone du Mid Boss.",
-   "passage": "one of the biggest strengths of spirit paradox was her insane value in pit and now... she's just like average mid contest",
+   "situation": "Ton équipe se regroupe pour contester le Mid Boss dans le 'pit'.",
+   "conseil": "Ne surestime pas ta capacité à contester seule le pit face aux nouveaux héros du jeu.",
+   "erreur": "Vouloir forcer un duel dans le pit comme si Paradox était encore le héros le plus fort dans cet exercice.",
+   "passage": "she has 100% been power crept out of being like insane mid contest",
    "seconde": 405,
    "vu": null,
    "theme": "objectifs",
    "importance": 2,
-   "details": "Auparavant, elle y avait une valeur incroyable, mais elle est maintenant considérée comme 'moyenne' pour contester cet objectif par rapport aux ajouts récents au roster.",
-   "pourquoi": "L'évolution du jeu et l'équilibrage ont réduit son avantage compétitif spécifique dans cet espace clos."
+   "details": "Paradox a subi un power creep ; elle est passée d'un statut d'incontournable dans cette zone à une efficacité moyenne.",
+   "pourquoi": "Les nouveaux héros ont des outils plus performants pour le contrôle de zone fermée dans le pit.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "Paradox",
    "type": "principe",
-   "situation": "Matchup contre Racking (Rat King).",
-   "conseil": "Évitez d'utiliser votre Kinetic Carbine directement sur Racking si cela n'est pas nécessaire.",
-   "erreur": "S'acharner à vouloir Carbine Racking au lieu de viser des cibles plus fragiles.",
-   "passage": "that's a huge detriment to carbine paradox",
+   "situation": "Tu joues contre un Pocket (Racket).",
+   "conseil": "N'essaie pas de baser ton jeu sur le Kinetic Carbine contre lui, il est trop difficile à toucher.",
+   "erreur": "Gaspiller le temps de charge du Carbine sur un Pocket au lieu de viser des cibles plus statiques.",
+   "passage": "you pretty much can never carbine the Racket",
    "seconde": 435,
    "vu": null,
    "theme": "matchup",
    "importance": 2,
-   "details": "Jouer une Paradox basée sur la Carbine contre Racking est décrit comme un 'énorme détriment' car le kit de Racking contrecarre l'efficacité de cette compétence.",
-   "pourquoi": "La structure de Racking et ses invocations rendent les tirs de précision de la Carbine moins rentables."
-  },
-  {
-   "heros": "general",
-   "type": "mecanique",
-   "situation": "Face aux rats de Racking.",
-   "conseil": "Utilisez votre dash pour vous débarrasser des rats qui vous collent.",
-   "erreur": "Économiser son endurance et subir les dégâts des rats inutilement.",
-   "passage": "dashing off the rats will also help you a bit... people are afraid to dash off his rats",
-   "seconde": 465,
-   "vu": "Le joueur utilise son dash pour se dégager des ennemis et esquiver leurs attaques dans la zone.",
-   "theme": "combat",
-   "importance": 2,
-   "details": "N'ayez pas peur de consommer de l'endurance (stamina) pour dasher loin des rats, surtout si vous êtes à proximité de votre tour où vous êtes en sécurité.",
-   "pourquoi": "Les rats infligent des dégâts constants et gênent les mouvements ; s'en débarrasser rapidement est prioritaire."
-  },
-  {
-   "heros": "general",
-   "type": "mecanique",
-   "situation": "Racking active son ultime.",
-   "conseil": "Reculez immédiatement pour créer de l'espace lorsque vous voyez Racking préparer son ultime.",
-   "erreur": "Rester trop proche de Racking pendant l'animation de son ultime.",
-   "passage": "you knew he was going to plant it like that you could have spaced back a little",
-   "seconde": 495,
-   "vu": null,
-   "theme": "positionnement",
-   "importance": 2,
-   "details": "L'ultime inflige environ 400 points de dégâts à l'impact. En anticipant le moment où il va le 'planter', vous pouvez éviter l'explosion initiale.",
-   "pourquoi": "Le burst de dégâts au déclenchement est évitable avec un bon espacement (spacing)."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Besoin d'acheter des objets sans perdre de temps.",
-   "conseil": "Utilisez les Secret Shops (boutiques secrètes) au lieu de retourner systématiquement à la base.",
-   "erreur": "Retourner à la base (reset) pour acheter des objets alors qu'un Secret Shop est accessible.",
-   "passage": "good example of using secret shop instead of full resetting",
-   "seconde": 525,
-   "vu": null,
-   "theme": "economie",
-   "importance": 3,
-   "details": "L'extrait montre le joueur utilisant le Secret Shop pour acheter des objets tout en restant proche de l'action, ce qui est une bien meilleure gestion du temps qu'un 'full reset'.",
-   "pourquoi": "Cela permet de maintenir la pression sur la carte et de ne pas perdre d'expérience ou de souls en étant absent trop longtemps."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Ouverture d'une Unstable Rift.",
-   "conseil": "Utilisez votre micro pour demander à votre équipe de pivoter (rotate) vers la Rift.",
-   "erreur": "Essayer de prendre la Rift seul sans prévenir ses coéquipiers.",
-   "passage": "you need to be yelling at your team on mic to come help you in rifts",
-   "seconde": 555,
-   "vu": null,
-   "theme": "macro",
-   "importance": 2,
-   "details": "Paradox peut avoir du mal en 1v1 sur cet objectif contre certains héros. La communication vocale est essentielle pour obtenir du soutien immédiat.",
-   "pourquoi": "Les objectifs comme la Rift nécessitent une coordination d'équipe pour être sécurisés sans risque."
+   "details": "La mobilité et les capacités d'esquive de Pocket rendent le tir chargé de Paradox très peu fiable.",
+   "pourquoi": "Le Carbine demande une ligne de vue claire et un temps de charge que Pocket peut facilement punir ou éviter.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "Paradox",
    "type": "principe",
-   "situation": "Matchup contre Holiday ou Solomon.",
-   "conseil": "Exploitez la faible progression de PV (HP scaling) de Holiday pour l'éliminer rapidement avec la Carbine.",
-   "erreur": "",
-   "passage": "you fucking fry Solomon in the air... and Haze obviously... she's one of the lowest HP scaling in the game",
-   "seconde": 570,
+   "situation": "L'équipe adverse possède Solomon, Haze, Drifter ou Holiday.",
+   "conseil": "Priorise le build Kinetic Carbine pour punir ces héros.",
+   "erreur": "Ignorer ces cibles prioritaires pour tirer sur des tanks plus résistants.",
+   "passage": "you're into Solomon, Haze, Drifter, Holiday who are all great for Carbine",
+   "seconde": 445,
    "vu": null,
    "theme": "matchup",
    "importance": 2,
-   "details": "Holiday est l'un des héros ayant le moins de PV du jeu, ce qui en fait une cible idéale pour le burst de Paradox.",
-   "pourquoi": "Paradox excelle à punir les héros fragiles ('squishy') grâce à ses dégâts de précision élevés."
-  },
-  {
-   "heros": "Paradox",
-   "type": "build",
-   "situation": "Choix des objets en milieu de partie.",
-   "conseil": "Suivre l'itemisation standard pour Paradox.",
-   "erreur": "S'écarter des builds optimisés sans raison stratégique précise.",
-   "passage": "This itemization is pretty standard for Paradox.",
-   "seconde": 615,
-   "vu": null,
-   "theme": "build",
-   "importance": 2,
-   "details": "L'équipement actuel du joueur est jugé correct et conforme aux standards habituels pour Paradox à ce stade du jeu.",
-   "pourquoi": "Cela garantit une base solide de statistiques et d'utilité sans prendre de risques inutiles."
-  },
-  {
-   "heros": "Paradox",
-   "type": "build",
-   "situation": "Achat d'objets de mobilité.",
-   "conseil": "Acheter K-Dash (Kinetic Dash) très tôt dans la partie.",
-   "erreur": "Retarder l'achat de K-Dash au profit d'objets moins impactants.",
-   "passage": "K-Dash is so fucking broken on Paradox, you just need to be buying it early.",
-   "seconde": 655,
-   "vu": null,
-   "theme": "build",
-   "importance": 3,
-   "details": "L'objet peut être acheté juste après Titanic. Le coach le décrit comme étant 'complètement cassé' sur Paradox.",
-   "pourquoi": "Il offre une mobilité et une capacité de survie indispensables pour compenser les faiblesses du héros."
+   "details": "Ces personnages sont des cibles idéales pour les tirs de précision de Paradox car ils ont souvent des fenêtres de vulnérabilité exploitables.",
+   "pourquoi": "Paradox excelle à 'pick' (attraper) ces héros fragiles ou prévisibles avec son arme chargée.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Avant d'effectuer une rotation vers une autre zone de la carte.",
-   "conseil": "Toujours pousser la vague de sbires neutres avant de pivoter.",
-   "erreur": "Partir en rotation alors que la vague de sbires est proche de votre propre tour.",
-   "passage": "You should always push the neutral wave before you rotate back.",
+   "situation": "Tu affrontes une Haze en combat ou sur la lane.",
+   "conseil": "Priorise Haze comme cible de burst car elle possède l'un des plus faibles scalings de points de vie du jeu.",
+   "erreur": "Ignorer Haze pour focus un tank alors qu'elle peut être éliminée très rapidement.",
+   "passage": "Haze is one of the lowest HP scaling in the game.",
+   "seconde": 450,
+   "vu": null,
+   "theme": "matchup",
+   "importance": 2,
+   "details": "Le coach mentionne qu'elle est extrêmement fragile, ce qui en fait une cible facile à 'frire' si elle est exposée.",
+   "pourquoi": "Sa faible réserve de PV la rend vulnérable aux combos rapides.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es sous ton Guardian et des rats de Ratnanya t'attaquent alors que tu as de la stamina.",
+   "conseil": "Utilise ton dash pour éliminer rapidement les rats et nettoyer la zone.",
+   "erreur": "Garder sa stamina par peur alors qu'on est en sécurité sous structure.",
+   "passage": "Dashing off the rats will also help you a bit, you had stamina to burn.",
+   "seconde": 465,
+   "vu": null,
+   "theme": "lane",
+   "importance": 1,
+   "details": "Sous ta tour, ta stamina est moins précieuse car tu es protégé. Paradox a ici de la stamina à 'brûler'.",
+   "pourquoi": "Cela évite de prendre des dégâts inutiles et nettoie la lane plus vite.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Ratnanya (Viscous) active son ultime à proximité de toi.",
+   "conseil": "Recule immédiatement pour sortir de la zone d'effet et éviter les 400 dégâts de l'explosion.",
+   "erreur": "Rester au corps à corps pendant l'animation de l'ultime ennemi.",
+   "passage": "His ult does 400 damage... you could have spaced back a little.",
+   "seconde": 486,
+   "vu": "L'image montre le détail de la compétence Rule, Ratannia! qui inflige 400 dégâts et un effet de zone, confirmant le danger de rester à proximité.",
+   "theme": "combat",
+   "importance": 2,
+   "details": "L'ultime inflige des dégâts de zone importants à l'impact. Paradox aurait pu 'space back' pour ne pas être touchée.",
+   "pourquoi": "Prendre 400 dégâts gratuitement peut faire basculer l'issue du combat.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Un allié utilise mal son ultime et se retrouve vulnérable.",
+   "conseil": "Positionne-toi pour couvrir ses arrières, car les ennemis vont chercher à le contourner pour le punir.",
+   "erreur": "Laisser l'allié seul sans protection après son erreur.",
+   "passage": "She ulted poorly, you need to help her.",
+   "seconde": 498,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Dans l'exemple, Holiday (Ivy) ulte mal et le coach dit que Paradox doit l'aider car l'ennemi va passer derrière elle.",
+   "pourquoi": "Un allié qui rate son ultime devient souvent une cible prioritaire et facile.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu utilises ta compétence 3 (Kinetic Carbine).",
+   "conseil": "Ne te fie pas à l'effet visuel 'plaqué' sur ton personnage pour juger de ta résistance réelle.",
+   "erreur": "Croire qu'on a un bonus d'armure alors que c'est juste l'animation du sort.",
+   "passage": "I don't like that his 3 gives the plated effect, it makes me think they have plated.",
+   "seconde": 510,
+   "vu": null,
+   "theme": "reglages",
+   "importance": 1,
+   "details": "L'effet visuel de la compétence ressemble à celui de l'objet Plated Armor, ce qui peut porter à confusion lors de l'analyse des stats.",
+   "pourquoi": "C'est un indicateur visuel de la compétence, pas un buff d'armure passif.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as assez de souls pour un objet et tu es proche d'un Secret Shop.",
+   "conseil": "Achète tes objets au Secret Shop au lieu de retourner à la base (reset) pour garder ton tempo sur la carte.",
+   "erreur": "Reset systématiquement à la base pour acheter alors qu'un Secret Shop est accessible.",
+   "passage": "Good example of how you use secret shop instead of resetting.",
+   "seconde": 523,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "Paradox achète ici un Reactive Locket. Cela permet de rester proche des objectifs comme le Rift qui va s'ouvrir.",
+   "pourquoi": "Le temps de trajet jusqu'à la base est une perte d'économie et de présence macro.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Un Unstable Rift s'ouvre et tu veux le sécuriser.",
+   "conseil": "Utilise impérativement ton micro pour demander à ton équipe de venir t'aider au lieu d'y aller seul.",
+   "erreur": "Tenter de sécuriser un Rift sans prévenir ses alliés.",
+   "passage": "You need to be yelling at your team on mic to come help you in rifts.",
+   "seconde": 535,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Le coach dit qu'il faut 'hurler' au micro. Paradox se retrouve seule et finit par perdre le duel pour le Rift.",
+   "pourquoi": "Le Rift est un objectif d'équipe ; seul, tu es une proie facile pour un gank ou un 1v1 défavorable.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu es en duel 1v1 pour un objectif et tu as utilisé toutes tes compétences.",
+   "conseil": "Si tes sorts sont en cooldown et que l'ennemi est encore debout, bats en retraite immédiatement.",
+   "erreur": "Rester au contact après avoir raté ou épuisé son cycle de sorts.",
+   "passage": "Now that you burned all your shit... this guy definitely 1v1s you.",
+   "seconde": 560,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Paradox 'brûle tout' (burns all her shit) et se retrouve sans options face à l'adversaire qui finit par gagner le duel.",
+   "pourquoi": "Paradox dépend énormément de ses combos de sorts pour gagner ses duels.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en plein combat de tir et un allié se place devant toi.",
+   "conseil": "Décale-toi latéralement pour retrouver une ligne de vue claire et éviter que ton allié ne bloque tes projectiles.",
+   "erreur": "Continuer à tirer dans le dos de son allié.",
+   "passage": "It's a tragedy that Holiday jumped in front.",
+   "seconde": 580,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 1,
+   "details": "Holiday (Ivy) saute devant Paradox, ce qui gâche ses tirs. C'est un manque de coordination spatiale.",
+   "pourquoi": "Les alliés ont des collisions qui bloquent les tirs alliés dans Deadlock.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de survivre à un combat difficile et ta vie est basse.",
+   "conseil": "Prends immédiatement le Subway (tunnel/téléporteur) pour t'enfuir au lieu de rester dans la zone par gourmandise.",
+   "erreur": "Chercher un dernier kill ou du farm alors qu'on est à portée de mort.",
+   "passage": "Should just go to the subway and not be greedy.",
+   "seconde": 595,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Le coach conseille de ne pas 'greed' et d'utiliser les passages souterrains pour un repositionnement sûr.",
+   "pourquoi": "Rester visible avec peu de PV invite l'ennemi à te finir gratuitement.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "build",
+   "situation": "Tu joues un héros dépendant de la mobilité ou du sustain comme Haze en milieu de partie.",
+   "conseil": "Achète Kinetic Dash (K-Dash) le plus tôt possible.",
+   "erreur": "Négliger cet objet au profit de dégâts purs alors que la survie est prioritaire.",
+   "passage": "K-dash is so fucking broken on Haze, you just need to be buying it.",
+   "seconde": 660,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "L'objet est considéré comme 'broken' sur certains héros car il offre à la fois une mobilité accrue et une régénération de santé indispensable.",
+   "pourquoi": "Cela permet de s'échapper ou d'engager plus efficacement tout en restant en vie.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu te déplaces sur la carte hors combat.",
+   "conseil": "Enchaîne un dash suivi immédiatement d'un saut (dash-jump) pour gagner de la distance.",
+   "erreur": "Se déplacer uniquement en courant ou en utilisant des dashs simples au sol.",
+   "passage": "Nice dash-jumps to get around.",
+   "seconde": 690,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Le dash-jump consomme de la stamina mais permet de franchir des espaces plus rapidement et d'atteindre des rebords.",
+   "pourquoi": "L'optimisation du mouvement réduit le temps de trajet entre les points de farm et les objectifs.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu es en milieu de partie et tu te retrouves seul à pousser une side lane.",
+   "conseil": "Arrête de side-laner et rejoins ton équipe pour chercher des picks.",
+   "erreur": "Rester isolé sur un côté de la carte alors que tu devrais créer des opportunités de combat.",
+   "passage": "You as Paradox really do not want to be side-laning.",
    "seconde": 705,
    "vu": null,
    "theme": "macro",
    "importance": 3,
-   "details": "Assurez-vous que la ligne est avancée pour maintenir la pression pendant votre absence.",
-   "pourquoi": "Cela empêche l'ennemi de prendre des tours gratuitement et maximise l'efficacité de votre déplacement."
+   "details": "Paradox n'est pas un héros de split-push. Son utilité réside dans sa capacité à isoler un ennemi pour que ses alliés le tuent.",
+   "pourquoi": "Ton kit est gâché si tu es seul ; tu ne peux pas capitaliser sur un Swap réussi.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Besoin d'acheter des objets alors que vos points de vie sont élevés.",
-   "conseil": "Utiliser le Secret Shop au lieu de retourner à la base.",
-   "erreur": "Retourner à la base systématiquement pour acheter des objets.",
-   "passage": "No real reason to go to your base, you are healthy, you could have played for Secret Shop.",
+   "situation": "Tu décides de quitter ta lane pour effectuer une rotation ou rentrer à la base.",
+   "conseil": "Pousse toujours ta wave jusqu'au point neutre avant de partir.",
+   "erreur": "Rotate sans avoir 'fixé' la wave, ce qui donne de l'espace gratuit à l'adversaire.",
+   "passage": "You should always push to neutral wave before you rotate back.",
    "seconde": 710,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "Ne laisse pas la wave ennemie s'approcher de ta tour sans résistance avant de bouger.",
+   "pourquoi": "Cela évite de perdre trop de structures et force l'ennemi à gérer la wave avant de te suivre.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as beaucoup de souls à dépenser mais ta barre de vie est encore haute.",
+   "conseil": "N'utilise pas la zipline pour rentrer à la base, va plutôt au Secret Shop.",
+   "erreur": "Retourner à la base par réflexe dès qu'on a assez d'argent pour un objet.",
+   "passage": "No real reason to go to your base, you are healthy, you could have played for Secret Shop.",
+   "seconde": 720,
    "vu": null,
    "theme": "economie",
    "importance": 2,
-   "details": "Si vous n'avez pas besoin de vous soigner, le retour à la base est une perte de temps.",
-   "pourquoi": "Cela permet de rester proche de l'action et de ne pas perdre de temps de farm ou de présence."
-  },
-  {
-   "heros": "Paradox",
-   "type": "principe",
-   "situation": "Gestion des lignes latérales (side lanes) en milieu de partie.",
-   "conseil": "Paradox ne doit pas s'occuper des side lanes ; demandez à un coéquipier de le faire.",
-   "erreur": "Rester seul sur une ligne latérale pendant de longues minutes.",
-   "passage": "You as Paradox really do not want to be side-laning.",
-   "seconde": 715,
-   "vu": null,
-   "theme": "lane",
-   "importance": 3,
-   "details": "Utilisez le chat vocal pour demander à un héros plus adapté de prendre votre place sur le côté.",
-   "pourquoi": "Paradox est un héros de 'pick' qui doit être au centre ou avec le groupe pour créer des opportunités avec son Swap."
+   "details": "Le Secret Shop permet d'acheter tes objets sans perdre le contrôle de la carte ou du temps de trajet.",
+   "pourquoi": "Rentrer à la base quand on est en bonne santé est une perte de temps et de pression macro.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Répartition des rôles sur les lignes latérales.",
-   "conseil": "Identifiez les héros comme Seven, Violet ou Danny pour tenir les side lanes.",
-   "erreur": "Laisser un héros sans capacité de push rapide seul sur une ligne latérale.",
-   "passage": "Your side-laners are Seven and Violet... it might be Danny.",
+   "situation": "Tu es sur une side lane alors qu'un allié plus adapté au push est disponible.",
+   "conseil": "Utilise ton micro pour demander à un allié (comme Violet ou Seven) de prendre ta place sur la side lane.",
+   "erreur": "Subir sa position sur la carte sans communiquer avec son équipe pour optimiser le placement.",
+   "passage": "You should really be on your mic being like: hey can someone take this side lane for me.",
    "seconde": 735,
    "vu": null,
    "theme": "macro",
    "importance": 2,
-   "details": "Le choix dépend de qui possède des objets de farm comme Radiance ou qui a le meilleur scaling.",
-   "pourquoi": "Certains héros sont plus efficaces pour repousser les vagues et survivre seuls."
+   "details": "Certains héros comme Violet avec Radiance sont bien plus efficaces pour tenir les côtés de la carte.",
+   "pourquoi": "Une meilleure répartition des rôles permet à l'équipe d'être plus menaçante globalement.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
-   "heros": "Paradox",
+   "heros": "Violet",
    "type": "principe",
-   "situation": "Une fois que la compétence ultime Swap est disponible.",
-   "conseil": "Soyez proactif sur la carte pour chercher des éliminations (picks).",
-   "erreur": "Jouer de manière trop passive en attendant que l'ennemi engage.",
-   "passage": "As a Paradox with Swap online, you really need to be on your strong side looking for plays, looking for picks.",
-   "seconde": 780,
-   "vu": "Le joueur utilise sa mobilité pour se déplacer activement sur la carte et engager les combats afin de chercher des éliminations avec ses coéquipiers.",
-   "theme": "macro",
-   "importance": 3,
-   "details": "Ne restez pas passif. Cherchez des opportunités dans la jungle ennemie ou sur les lignes vulnérables.",
-   "pourquoi": "Le kit de Paradox est conçu pour isoler un ennemi et forcer un combat avantageux."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Analyse de la carte pour décider du prochain mouvement.",
-   "conseil": "Identifiez le 'Strong Side' ennemi pour attaquer leur 'Weak Side'.",
-   "erreur": "S'obstiner à attaquer là où l'ennemi est le plus nombreux et préparé.",
-   "passage": "Identify if the enemies are looking for a pick on left side... which means the weak side is probably right side where you can make a play.",
-   "seconde": 815,
+   "situation": "Violet a déjà acheté son objet Radiance.",
+   "conseil": "Laisse Violet s'occuper du side-laning.",
+   "erreur": "Ignorer les pics de puissance des objets de tes alliés pour décider de la stratégie de lane.",
+   "passage": "Violet is a better side-laner... because Violet has already bought her Radiance.",
+   "seconde": 740,
    "vu": null,
    "theme": "macro",
-   "importance": 3,
-   "details": "Si les ennemis sont regroupés d'un côté pour chercher un pick, l'autre côté de la carte est leur point faible où vous pouvez agir.",
-   "pourquoi": "Cela permet de prendre des objectifs ou des éliminations avec un risque réduit."
+   "importance": 2,
+   "details": "Radiance permet de nettoyer les waves très rapidement, ce qui en fait un excellent outil de pression latérale.",
+   "pourquoi": "Elle scale mieux sur le farm isolé et peut push plus vite que Paradox.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Phase de farm en ligne.",
-   "conseil": "Ne pas négliger les sbires de mêlée (melee minions).",
-   "erreur": "Manquer des last hits sur les sbires de mêlée par inattention.",
-   "passage": "And melee minions, yeah thank you.",
-   "seconde": 855,
+   "situation": "Tu compares l'efficacité de deux héros en late game.",
+   "conseil": "Prends en compte que les dégâts des armes (Gun Damage) scalent généralement mieux que les dégâts de sorts (Spirit Damage).",
+   "erreur": "Ignorer la différence de puissance brute entre les builds Gun et Spirit en fin de partie.",
+   "passage": "Gun damage inherently scales better than Spirit.",
+   "seconde": 755,
    "vu": null,
-   "theme": "lane",
-   "importance": 1,
-   "details": "Assurez-vous de porter le coup de grâce sur ces sbires pour optimiser vos revenus.",
-   "pourquoi": "Chaque âme compte pour accélérer l'achat des objets clés."
+   "theme": "combat",
+   "importance": 2,
+   "details": "En fin de partie, les héros basés sur les tirs ont souvent un avantage de DPS constant sur ceux basés sur les cooldowns.",
+   "pourquoi": "Comprendre le scaling aide à prioriser les cibles à abattre en priorité avant qu'elles ne deviennent trop fortes.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu joues un héros capable de faire des 'picks' (attraper un ennemi isolé).",
+   "conseil": "Sois plus actif sur la carte et cherche des opportunités dans la jungle ennemie.",
+   "erreur": "Attendre passivement que quelque chose se passe au lieu de forcer le jeu.",
+   "passage": "You need to be creating plays on the map. You haven't done much, you're just kind of getting run at.",
+   "seconde": 765,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Ne te contente pas de réagir aux mouvements adverses, provoque-les en cherchant des cibles fragiles.",
+   "pourquoi": "En tant que Paradox, ton rôle est de créer du chaos et des avantages numériques.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Analyse de l'impact psychologique et économique sur l'adversaire.",
-   "conseil": "Forcer l'ennemi à acheter des objets défensifs coûteux est une victoire en soi.",
-   "erreur": "Penser qu'on n'a pas d'impact si on ne fait pas d'éliminations directes.",
-   "passage": "One thing that makes Pocket strong is the fact that Pocket forces the enemies to buy DRs (Debuff Reducers).",
-   "seconde": 895,
+   "situation": "Tu dois décider vers quel côté de la carte te diriger.",
+   "conseil": "Identifie ta 'Strong Side' (le côté avec le plus d'alliés) et joue de ce côté pour chercher des picks.",
+   "erreur": "S'isoler du côté faible (Weak Side) sans vision, ce qui facilite le travail des gankers ennemis.",
+   "passage": "You really need to be on your strong side looking for plays, looking for picks.",
+   "seconde": 780,
+   "vu": "Le joueur identifie ses alliés groupés et se dirige vers eux pour participer aux combats en équipe.",
+   "theme": "positionnement",
+   "importance": 3,
+   "details": "La Strong Side est la zone où ton équipe a l'avantage numérique ou de position.",
+   "pourquoi": "Jouer sur ton côté fort minimise les risques de te faire punir et maximise tes chances de réussite lors d'un engagement.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es du côté 'Weak Side' de la carte (peu d'alliés, pas de vision).",
+   "conseil": "Joue de manière extrêmement prudente ou rejoins immédiatement ta Strong Side.",
+   "erreur": "Pousser trop loin sans support sur le côté opposé à ton équipe.",
+   "passage": "The weak side is probably right side where you can make a play... or get picked.",
+   "seconde": 785,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "La Weak Side est l'endroit où tu as le plus de chances de te faire gank par 3 ou 4 personnes.",
+   "pourquoi": "Éviter de mourir inutilement sur un côté faible permet de maintenir la pression ailleurs sur la carte.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu manques d'informations sur la position des ennemis.",
+   "conseil": "Cherche activement des informations sur la carte pour identifier où l'ennemi prépare un gank.",
+   "erreur": "Jouer 'à l'aveugle' sans essayer de prédire les rotations adverses.",
+   "passage": "You look for map info so you can identify: okay the enemies are looking for a pick on left side.",
+   "seconde": 810,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Regarde la minimap et déduis la position des ennemis invisibles en fonction de là où ils ont été vus pour la dernière fois.",
+   "pourquoi": "Savoir où l'ennemi veut frapper te permet de contre-attaquer sur le côté opposé (Weak Side).",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es en train de farmer une wave de troopers.",
+   "conseil": "Fais attention aux dégâts des troopers, en particulier ceux de mêlée.",
+   "erreur": "Sous-estimer les dégâts de l'IA en milieu de partie.",
+   "passage": "Take less trooper damage... and melee minions.",
+   "seconde": 840,
+   "vu": null,
+   "theme": "lane",
+   "importance": 1,
+   "details": "Les troopers de mêlée infligent des dégâts non négligeables si tu restes statique au milieu d'eux.",
+   "pourquoi": "Accumuler des petits dégâts évitables peut te mettre à portée d'un burst ennemi inattendu.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "build",
+   "situation": "Une Haze ennemie est très en avance et domine la partie.",
+   "conseil": "Toute ton équipe doit acheter Plated Armor et Metal Skin.",
+   "erreur": "Essayer de construire uniquement des objets offensifs pour 'out-damage' une Haze déjà fed.",
+   "passage": "The whole enemy team took Plated and Metal Skin. Most miserable Haze game of my life.",
+   "seconde": 870,
+   "vu": null,
+   "theme": "build",
+   "importance": 3,
+   "details": "Ces objets réduisent massivement l'efficacité des balles et de l'ultime de Haze.",
+   "pourquoi": "Haze repose entièrement sur ses dégâts physiques ; si tu les bloques, elle devient inutile.",
+   "phase": "milieu",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues un héros comme Pocket qui inflige beaucoup de debuffs ou de dégâts de zone.",
+   "conseil": "Utilise ta pression pour forcer les ennemis à acheter des objets de défense spécifiques (Debuff Reducer, Armor).",
+   "erreur": "Ne pas réaliser l'impact psychologique et économique que tu as sur l'équipement adverse.",
+   "passage": "One thing that makes Pocket strong is the fact that Pocket forces the enemies to buy debuff reducers.",
+   "seconde": 890,
    "vu": null,
    "theme": "economie",
    "importance": 2,
-   "details": "Si l'équipe adverse dépense des milliers d'âmes en 'Debuff Reducers' à cause de votre présence, vous réduisez leur potentiel offensif.",
-   "pourquoi": "Cela ralentit leur progression vers des objets de dégâts purs."
+   "details": "Forcer l'ennemi à dépenser 9000 souls dans des objets de survie ralentit énormément son build offensif.",
+   "pourquoi": "C'est une victoire économique : chaque soul dépensée pour ne pas mourir est une soul qui n'est pas utilisée pour gagner.",
+   "phase": "milieu",
+   "etat": "devant"
   },
   {
    "heros": "general",
@@ -579,7 +1353,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "Le coach mentionne que les objets de debuff sont un contre direct à Pocket, justifiant l'investissement important en âmes.",
-   "pourquoi": "Pocket dépend énormément de sa régénération et de sa survie par les capacités."
+   "pourquoi": "Pocket dépend énormément de sa régénération et de sa survie par les capacités.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -593,7 +1369,9 @@
    "theme": "macro",
    "importance": 3,
    "details": "Paradox doit accumuler des dégâts supplémentaires et des âmes en vidant les camps sur son passage.",
-   "pourquoi": "Cela permet d'accélérer le scaling du héros et son potentiel de burst en fin de partie."
+   "pourquoi": "Cela permet d'accélérer le scaling du héros et son potentiel de burst en fin de partie.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -607,7 +1385,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Le joueur utilise un angle de mur pour bloquer la progression des creeps et les packser.",
-   "pourquoi": "Un regroupement de creeps permet de les éliminer tous d'un coup avec une seule capacité de zone."
+   "pourquoi": "Un regroupement de creeps permet de les éliminer tous d'un coup avec une seule capacité de zone.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -621,7 +1401,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Une fois que les creeps sont bloqués contre le mur, il faut utiliser le burst immédiatement.",
-   "pourquoi": "Pour maximiser l'efficacité du farm et ne pas perdre de temps en lane."
+   "pourquoi": "Pour maximiser l'efficacité du farm et ne pas perdre de temps en lane.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -635,7 +1417,9 @@
    "theme": "etat_d_esprit",
    "importance": 2,
    "details": "Le joueur avance vers Wrack alors qu'il a l'information de sa présence.",
-   "pourquoi": "Cela évite de se faire surprendre ou de subir un burst inutile."
+   "pourquoi": "Cela évite de se faire surprendre ou de subir un burst inutile.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -649,7 +1433,9 @@
    "theme": "macro",
    "importance": 2,
    "details": "Le rôle de frontline est ingrat en solo car il nécessite que les alliés exploitent l'espace créé.",
-   "pourquoi": "Sans suivi des alliés, le joueur de frontline meurt inutilement sans que son équipe n'en tire profit."
+   "pourquoi": "Sans suivi des alliés, le joueur de frontline meurt inutilement sans que son équipe n'en tire profit.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -663,7 +1449,9 @@
    "theme": "objectifs",
    "importance": 3,
    "details": "L'avantage numérique et la pression sur les lanes créent une fenêtre d'opportunité idéale.",
-   "pourquoi": "C'est le moment où l'ennemi a le moins de ressources pour contester l'objectif central."
+   "pourquoi": "C'est le moment où l'ennemi a le moins de ressources pour contester l'objectif central.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -677,7 +1465,9 @@
    "theme": "objectifs",
    "importance": 3,
    "details": "Dès que l'ennemi sait que vous êtes sur le Mid Boss, l'objectif devient un piège.",
-   "pourquoi": "Le Mid Boss inflige des dégâts et des debuffs qui vous rendent vulnérables face à une équipe fraîche."
+   "pourquoi": "Le Mid Boss inflige des dégâts et des debuffs qui vous rendent vulnérables face à une équipe fraîche.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -691,7 +1481,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Le joueur a 200 de DPS à l'arme mais peu de bonus de mêlée. Le tir dans la tête est plus efficace.",
-   "pourquoi": "Le temps d'animation d'un coup de mêlée lourd est moins rentable que plusieurs balles durant l'étourdissement."
+   "pourquoi": "Le temps d'animation d'un coup de mêlée lourd est moins rentable que plusieurs balles durant l'étourdissement.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -705,7 +1497,9 @@
    "theme": "etat_d_esprit",
    "importance": 2,
    "details": "L'appel du Mid Boss était correct, mais l'équipe a échoué car elle n'a pas arrêté de frapper le boss pour se défendre.",
-   "pourquoi": "Confondre une erreur de micro-gestion avec une erreur de macro-stratégie empêche de progresser."
+   "pourquoi": "Confondre une erreur de micro-gestion avec une erreur de macro-stratégie empêche de progresser.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -719,7 +1513,9 @@
    "theme": "build",
    "importance": 2,
    "details": "L'Armor Piercing est jugé moins efficace sur ce héros, et est actuellement buggé sur certains autres personnages.",
-   "pourquoi": "Le kit de Paradox scale mieux avec la puissance des capacités."
+   "pourquoi": "Le kit de Paradox scale mieux avec la puissance des capacités.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -733,7 +1529,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Il faut appâter l'ennemi pour qu'il utilise sa mobilité de manière défensive ou agressive avant de le punir.",
-   "pourquoi": "Cela garantit que l'ennemi ne pourra pas esquiver votre capacité clé (comme le Swap)."
+   "pourquoi": "Cela garantit que l'ennemi ne pourra pas esquiver votre capacité clé (comme le Swap).",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -747,7 +1545,9 @@
    "theme": "mouvement",
    "importance": 2,
    "details": "Le double saut est inefficace pour gagner de la distance horizontale par rapport à son coût.",
-   "pourquoi": "Les dashs offrent une meilleure accélération et une trajectoire plus difficile à suivre pour l'ennemi."
+   "pourquoi": "Les dashs offrent une meilleure accélération et une trajectoire plus difficile à suivre pour l'ennemi.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -761,455 +1561,729 @@
    "theme": "mouvement",
    "importance": 3,
    "details": "Il faut synchroniser son dash avec l'activation de la Carbine pour bénéficier du bonus de vitesse massif.",
-   "pourquoi": "Le super dash permet de franchir de grandes distances instantanément, contrairement au saut classique."
-  },
-  {
-   "heros": "Paradox",
-   "type": "principe",
-   "situation": "Lors d'un engagement d'équipe près du Delicatessen",
-   "conseil": "Ne sautez pas aveuglément au milieu de l'équipe ennemie.",
-   "erreur": "Sauter dans la mêlée sans plan de sortie ou sans avoir isolé une cible.",
-   "passage": "I would not just jump into the enemies like that.",
-   "seconde": 1212,
-   "vu": null,
-   "theme": "combat",
-   "importance": 2,
-   "details": "Le joueur utilise son mouvement pour atterrir directement au centre du groupe adverse, ce qui l'expose à tous les tirs simultanément.",
-   "pourquoi": "C'est extrêmement risqué et cela permet à l'ennemi de vous cibler facilement sans effort de repositionnement."
-  },
-  {
-   "heros": "Paradox",
-   "type": "mecanique",
-   "situation": "En combat, si vous hésitez à utiliser votre ultime pour achever une cible",
-   "conseil": "Utilisez Paradoxical Swap dès que vous avez un doute sur la possibilité de tuer sans lui.",
-   "erreur": "Vouloir économiser son ultime et rater un kill ou mourir inutilement.",
-   "passage": "If you're not sure if you can kill someone without using your swap, just use it to be safe.",
-   "seconde": 1222,
-   "vu": null,
-   "theme": "combat",
-   "importance": 3,
-   "details": "L'ultime a un temps de recharge d'environ 78 secondes à ce stade du jeu. Le coach conseille de le 'lancer' (toss that shit) pour être en sécurité.",
-   "pourquoi": "Il vaut mieux utiliser l'utilité du héros pour garantir un résultat que de mourir en conservant sa compétence."
-  },
-  {
-   "heros": "Paradox",
-   "type": "principe",
-   "situation": "Face à un ennemi agressif comme Shiv qui utilise des attaques lourdes",
-   "conseil": "Privilégiez la fuite immédiate plutôt que d'essayer de réaliser des mouvements complexes sous pression.",
-   "erreur": "Rester à portée de mêlée d'un adversaire plus fort au lieu de s'enfuir.",
-   "passage": "You're cooking your movement and also you should have just ran away.",
-   "seconde": 1260,
-   "vu": "Le joueur tente de riposter et d'esquiver de manière complexe face à Shiv mais se fait finalement éliminer, confirmant qu'il valait mieux fuir.",
-   "theme": "mouvement",
-   "importance": 2,
-   "details": "Le joueur meurt après avoir tenté de manœuvrer autour de Shiv alors que celui-ci utilisait son clic droit (attaque lourde).",
-   "pourquoi": "Tenter de 'cook' son mouvement (le rendre imprévisible) est moins efficace qu'une retraite pure et simple quand on est en désavantage."
+   "pourquoi": "Le super dash permet de franchir de grandes distances instantanément, contrairement au saut classique.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Lors du nettoyage des camps de monstres neutres",
-   "conseil": "Utilisez la parade (parry) contre les attaques de mêlée des monstres.",
-   "erreur": "Prendre des dégâts de mêlée inutiles contre les monstres neutres.",
-   "passage": "You definitely should be parrying these camps for more efficient damage and HP.",
-   "seconde": 1284,
-   "vu": null,
-   "theme": "economie",
-   "importance": 2,
-   "details": "Cela permet de tuer les camps plus rapidement tout en conservant ses points de vie.",
-   "pourquoi": "C'est une méthode plus efficace pour gérer ses ressources (HP et temps) pendant le farming."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Quand un objectif secondaire comme la Bell Tower est ignoré par l'équipe",
-   "conseil": "Prenez l'objectif vous-même si personne ne s'en occupe depuis plusieurs minutes.",
-   "erreur": "Attendre que quelqu'un d'autre prenne un objectif évident.",
-   "passage": "If your center is up for five minutes and no one is farming it, you just gotta take that.",
-   "seconde": 1320,
-   "vu": null,
-   "theme": "macro",
-   "importance": 1,
-   "details": "Le coach mentionne que si la Bell Tower est disponible depuis 5 minutes, n'importe quel héros, même Paradox, devrait la prendre.",
-   "pourquoi": "Il ne faut pas laisser de ressources ou d'objectifs inutilisés sur la carte."
-  },
-  {
-   "heros": "Paradox",
-   "type": "principe",
-   "situation": "En milieu de partie (mid-game) en tant que pick hero",
-   "conseil": "Créez activement des actions sur la carte en coordonnant des invasions avec vos alliés.",
-   "erreur": "Jouer de manière trop passive ou rester uniquement sur sa ligne.",
-   "passage": "The reason you play a hero like Paradox... is you need to create plays with your ult.",
-   "seconde": 1355,
-   "vu": null,
-   "theme": "macro",
-   "importance": 3,
-   "details": "Paradox doit utiliser son ultime pour créer de l'espace. Le coach suggère d'appeler des héros comme Seven ou Dynamo pour envahir le côté gauche adverse.",
-   "pourquoi": "Le rôle d'un pick hero est de forcer des opportunités et de réduire l'espace de l'ennemi."
-  },
-  {
-   "heros": "Paradox",
-   "type": "principe",
-   "situation": "Lorsque vous vous déplacez sur la carte sans être en combat",
-   "conseil": "Restez hors de la vision ennemie pour générer de la pression passive.",
-   "erreur": "Se montrer constamment sur les lignes latérales, ce qui réduit la pression sur l'adversaire.",
-   "passage": "Every time a Paradox with ult is off-vision, it creates passive pressure.",
-   "seconde": 1385,
-   "vu": null,
-   "theme": "positionnement",
-   "importance": 3,
-   "details": "C'est particulièrement vrai pour Paradox, Lash ou Haze. Tant qu'ils ne sont pas visibles sur la mini-carte, l'ennemi doit craindre une attaque.",
-   "pourquoi": "Le simple fait d'être invisible force les adversaires à jouer prudemment dans leur propre jungle."
-  },
-  {
-   "heros": "Paradox",
-   "type": "mecanique",
-   "situation": "Lors d'un duel contre un ennemi proche de votre bombe",
-   "conseil": "Utilisez le Swap pour téléporter l'ennemi directement dans l'explosion de votre bombe.",
-   "erreur": "Hésiter à engager le combo Swap + Bombe.",
-   "passage": "If you just swapped him into your bomb, it guarantees the kill.",
-   "seconde": 1435,
-   "vu": null,
-   "theme": "combat",
-   "importance": 2,
-   "details": "Dans l'exemple, le joueur attend trop longtemps. Le coach explique que swapper l'ennemi (Shiv) dans la bombe garantit le kill.",
-   "pourquoi": "Cela maximise les dégâts instantanés et assure souvent votre propre survie en vous éloignant du danger."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Après avoir infligé de lourds dégâts à un adversaire",
-   "conseil": "Sachez quand vous arrêter et ne soyez pas trop gourmand pour le kill.",
-   "erreur": "Le 'greed' : vouloir finir un kill à tout prix au risque de donner une mort à l'adversaire.",
-   "passage": "You're greeding this kill way too hard... you did half of his HP, that's enough.",
-   "seconde": 1455,
-   "vu": null,
-   "theme": "etat_d_esprit",
-   "importance": 2,
-   "details": "Le joueur a réduit la vie de Shiv de moitié mais a continué à forcer le duel jusqu'à mourir.",
-   "pourquoi": "Mettre un ennemi à 50% de PV est déjà une victoire car cela le force à reculer ou à jouer prudemment."
-  },
-  {
-   "heros": "Violet",
-   "type": "mecanique",
-   "situation": "En combat ou pour initier une action offensive.",
-   "conseil": "Utilisez votre Paradoxical Swap beaucoup plus souvent pour créer des opportunités.",
-   "erreur": "Conserver son ultime trop longtemps en attendant le moment parfait.",
-   "passage": "Use your swap. That's becoming a big one.",
-   "seconde": 1500,
-   "vu": null,
-   "theme": "combat",
-   "importance": 3,
-   "details": "Dans cette partie de 43 minutes, le joueur n'a utilisé le swap que 12 fois, soit une moyenne d'une fois toutes les 3 minutes. C'est trop peu pour une compétence aussi impactante.",
-   "pourquoi": "C'est une compétence clé qui permet de punir le mauvais positionnement adverse."
-  },
-  {
-   "heros": "Violet",
-   "type": "principe",
-   "situation": "Choix du style de jeu et du héros.",
-   "conseil": "Si vous aimez jouer de manière agressive sur les side lanes tout en étant présent en teamfight avec une bonne mobilité, considérez le héros Pocket.",
-   "erreur": "Jouer Paradox comme un pur duelliste de side lane sans exploiter ses outils de contrôle.",
-   "passage": "Your playstyle wants to play Pocket. The greedy side lane but also be in teamfights.",
-   "seconde": 1540,
-   "vu": null,
-   "theme": "etat_d_esprit",
-   "importance": 2,
-   "details": "Le coach remarque que le style de mouvement et d'agressivité du joueur correspondrait mieux au kit de Pocket qu'à celui de Paradox.",
-   "pourquoi": "Pocket est conçu pour ce style de jeu hybride greedy et mobile."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Défense d'un Walker face à une équipe sous buffs.",
-   "conseil": "Ne jouez pas pour défendre le Walker à tout prix, mais pour forcer l'ennemi à consommer ses buffs (Rejuvenator) en échange de l'objectif.",
-   "erreur": "S'engager trop profondément dans une défense désespérée.",
-   "passage": "You're not playing to defend the Walker, you're playing to get their rejuvs off for the cost of the Walker.",
-   "seconde": 1570,
-   "vu": "La carte montre l'équipe qui cède le terrain et se replie, confirmant qu'elle ne cherche pas à défendre le Walker à tout prix.",
-   "theme": "objectifs",
-   "importance": 3,
-   "details": "Il faut savoir quand l'objectif est perdu et se préparer à se déconnecter du combat pour ne pas donner de kills supplémentaires.",
-   "pourquoi": "Le Walker est une ressource sacrifiable pour épuiser le temps des buffs ennemis."
-  },
-  {
-   "heros": "Paradox",
-   "type": "build",
-   "situation": "Choix d'objets de fin de partie pour augmenter les dégâts.",
-   "conseil": "Privilégiez des objets de dégâts purs comme Lucky Shot plutôt que Siphon sur Paradox.",
-   "erreur": "Prendre des objets utilitaires ou de sustain au détriment du burst offensif.",
-   "passage": "I don't dislike Siphon, I just think there's more Paradox damage items.",
-   "seconde": 1590,
-   "vu": null,
-   "theme": "build",
-   "importance": 2,
-   "details": "Le coach suggère que Paradox bénéficie davantage de burst immédiat pour sécuriser les kills après un swap ou un stun.",
-   "pourquoi": "Paradox a besoin de finir ses cibles rapidement."
-  },
-  {
-   "heros": "general",
-   "type": "build",
-   "situation": "Face à un tank comme Abrams.",
-   "conseil": "L'objet Crippling (shred de résistance) est peu efficace contre Abrams car sa réduction de dégâts (compétence 3) n'est pas basée sur les résistances.",
-   "erreur": "Acheter du shred de résistance en pensant contrer tous les types de tanks.",
-   "passage": "Abrams is their tank, so shred doesn't matter that much into him because his 3 isn't affected by shred.",
-   "seconde": 1635,
-   "vu": null,
-   "theme": "matchup",
-   "importance": 2,
-   "details": "Le coach explique que le shred de résistance ne réduit pas l'efficacité de la compétence passive de tanking d'Abrams.",
-   "pourquoi": "Certaines mécaniques de défense ignorent les réductions de statistiques classiques."
-  },
-  {
-   "heros": "Paradox",
-   "type": "mecanique",
-   "situation": "Utilisation de la compétence Kinetic Carbine en combat.",
-   "conseil": "Assurez-vous de toucher vos tirs de Kinetic Carbine, car c'est votre principale source de dégâts.",
-   "erreur": "Tirer trop vite ou manquer de précision sous pression.",
-   "passage": "You missed your Carbine, which obviously on Carbine Paradox is a lot of your damage.",
-   "seconde": 1695,
-   "vu": null,
-   "theme": "combat",
-   "importance": 3,
-   "details": "On voit Paradox rater plusieurs tirs chargés sur une cible isolée, ce qui permet à l'ennemi de s'échapper.",
-   "pourquoi": "Le kit de Paradox repose sur le burst de son arme chargée."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Analyse de l'efficacité de l'équipe en combat.",
-   "conseil": "Vérifiez les builds de vos alliés pour comprendre la répartition des dégâts dans l'équipe.",
-   "erreur": "S'attendre à ce qu'un allié finisse une cible alors qu'il n'en a pas la capacité offensive.",
-   "passage": "Look at your Viscous build... your Viscous doesn't do damage, that's why he's living.",
-   "seconde": 1710,
-   "vu": null,
-   "theme": "macro",
-   "importance": 2,
-   "details": "Le coach note que le Viscous allié n'a aucun objet de dégâts (seulement Surge of Power), ce qui explique pourquoi les ennemis ne meurent pas malgré les opportunités créées.",
-   "pourquoi": "Cela permet d'ajuster son propre style de jeu (plus ou moins agressif) selon le soutien disponible."
-  },
-  {
-   "heros": "general",
-   "type": "mecanique",
-   "situation": "Tentative de faire tomber des sbires des tyroliennes.",
-   "conseil": "Soyez conscient du bug actuel qui empêche parfois de faire tomber les sbires des tyroliennes en leur tirant dessus.",
-   "erreur": "S'acharner sur une cible buggée au lieu de se repositionner.",
-   "passage": "The glitch where you can't shoot minions off zip... I've been getting it multiple times a game.",
-   "seconde": 1750,
+   "situation": "Tu vois un message 'slot locked' alors que tu as assez d'âmes.",
+   "conseil": "Ignore ce bug visuel s'il apparaît, c'est un glitch connu qui n'empêche pas réellement l'achat.",
+   "erreur": "S'arrêter de jouer ou paniquer à cause d'une interface qui ne se met pas à jour correctement.",
+   "passage": "Fix this fucking glitch where it says slot locked if you don't have the souls.",
+   "seconde": 1205,
    "vu": null,
    "theme": "reglages",
    "importance": 1,
-   "details": "Le coach mentionne qu'il n'y a pas de solution (no fix) et que c'est un problème récurrent dans le patch actuel.",
-   "pourquoi": "Connaître les bugs évite de gaspiller des ressources inutilement."
+   "details": "Le coach exprime sa frustration face à ce bug qui indique que les slots sont verrouillés sans raison.",
+   "pourquoi": "Pour ne pas perdre de temps en boutique à essayer de comprendre un problème qui n'existe pas.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Gestion des vagues de sbires lors d'une poussée d'objectif.",
-   "conseil": "Utilisez la technique du Proxying : nettoyez la vague de sbires derrière l'objectif pour couper les renforts.",
-   "erreur": "Se contenter de pousser la vague actuelle sans anticiper la suivante.",
-   "passage": "Proxy: clearing the wave off the objective and killing it behind them.",
-   "seconde": 1785,
+   "situation": "Tu vois un groupe d'ennemis regroupés et tu as toutes tes capacités.",
+   "conseil": "Ne saute pas aveuglément au milieu des ennemis sans un plan de sortie ou un soutien immédiat.",
+   "erreur": "Engager un combat en étant en infériorité numérique ou sans vision sur les renforts adverses.",
+   "passage": "I would not just jump into the enemies like that.",
+   "seconde": 1215,
    "vu": null,
-   "theme": "macro",
+   "theme": "combat",
    "importance": 2,
-   "details": "Le proxying consiste à intercepter les vagues ennemies entre leurs bâtiments pour maintenir une pression constante.",
-   "pourquoi": "Cela empêche l'ennemi de stabiliser la ligne de front."
+   "details": "Paradox saute dans le tas à 20:15 et se retrouve vulnérable. Le coach précise qu'il ne faut pas juste 'jump into the enemies like that'.",
+   "pourquoi": "Cela te rend facile à cibler et à burst avant que tu puisses utiliser ton utilitaire.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Ton ultime Paradoxical Swap est disponible et tu as une opportunité de kill incertaine.",
+   "conseil": "Utilise ton ultime sans hésiter si tu n'es pas sûr de pouvoir tuer la cible sans lui.",
+   "erreur": "Attendre le moment 'parfait' pour utiliser le Swap et finir par ne jamais l'utiliser du combat.",
+   "passage": "If you're not sure if you can kill someone without using your swap, just use it to be safe.",
+   "seconde": 1225,
+   "vu": null,
+   "theme": "combat",
+   "importance": 3,
+   "details": "L'ultime a environ 78 secondes de cooldown à ce stade. Il vaut mieux l'utiliser pour sécuriser un avantage que de le garder indéfiniment.",
+   "pourquoi": "Il est préférable d'être safe et d'utiliser l'utilitaire plutôt que de rater un kill ou de mourir en essayant d'économiser un sort.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu es à distance et tu charges ta Kinetic Carbine.",
+   "conseil": "Utilise le temps de charge pour te repositionner ou vérifier la minimap plutôt que de rester immobile.",
+   "erreur": "Rester statique pendant la visée, ce qui facilite les headshots adverses.",
+   "passage": "Always better to be safe and use the utility.",
+   "seconde": 1245,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "La Kinetic Carbine permet de poke de loin, mais Paradox doit rester mobile pour ne pas être une cible facile.",
+   "pourquoi": "L'immobilité est la cause principale de mort contre des héros comme Grey Talon ou Vindicta.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
-   "type": "principe",
-   "situation": "Après avoir pris un avantage sur une lane.",
-   "conseil": "Pivotez immédiatement vers le Rift pour sécuriser cet objectif neutre.",
-   "erreur": "Rester trop longtemps sur une lane déjà gagnée.",
-   "passage": "Team should be moving towards the Rift.",
-   "seconde": 1795,
+   "type": "mecanique",
+   "situation": "Tu es pris dans un combat qui tourne à ton désavantage.",
+   "conseil": "Utilise tes dashs et ta stamina immédiatement pour mettre de la distance au lieu d'essayer de rendre les coups.",
+   "erreur": "Hésiter à utiliser sa stamina pour fuir, espérant gagner un duel déjà perdu.",
+   "passage": "You should have just ran away.",
+   "seconde": 1265,
    "vu": null,
-   "theme": "objectifs",
+   "theme": "mouvement",
    "importance": 2,
-   "details": "L'équipe doit se regrouper vers le centre de la carte dès qu'une ouverture se présente.",
-   "pourquoi": "Le Rift est un objectif majeur pour creuser l'écart économique."
+   "details": "Le coach note que Paradox aurait dû 'just ran away' plus tôt au lieu de rester dans la zone de danger.",
+   "pourquoi": "Préserver sa vie est plus important que d'infliger quelques dégâts supplémentaires avant de mourir.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es en train de vider un camp de jungle avec des monstres attaquant au corps à corps.",
+   "conseil": "Utilise la parade (parry) contre les attaques des monstres pour réduire les dégâts subis.",
+   "erreur": "Subir passivement les dégâts des monstres de jungle en se contentant de tirer ou de frapper.",
+   "passage": "You definitely should be parrying these camps for more efficient damage and HP.",
+   "seconde": 1285,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Le parry étourdit les monstres et permet de les tuer plus vite tout en économisant tes points de vie.",
+   "pourquoi": "Cela rend ton farm beaucoup plus efficace et te permet de rester sur la carte plus longtemps sans retourner à la base.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "Paradox",
    "type": "build",
-   "situation": "Achat d'objets de fin de partie à la base.",
-   "conseil": "Privilégier l'achat de Siphon avant celui de Transcendence.",
-   "erreur": "Acheter Transcendence avant Siphon.",
-   "passage": "Siphon into Transcendence would feel a lot better than the other way around.",
-   "seconde": 1805,
+   "situation": "Tu cherches à augmenter ton sustain et tes dégâts de tir en milieu de partie.",
+   "conseil": "Achète Siphon Bullets pour voler des PV aux ennemis à chaque tir réussi.",
+   "erreur": "Négliger les objets de vol de vie (lifesteal) sur un héros qui doit souvent s'exposer.",
+   "passage": "Siphon Bullets... I guess Siphon's fundamentally OP.",
+   "seconde": 1320,
    "vu": null,
    "theme": "build",
    "importance": 2,
-   "details": "Le joueur achète Superior Cooldown et Transcendence. Le coach suggère que l'ordre inverse est plus fluide pour la progression du héros.",
-   "pourquoi": "Cela offre un meilleur ressenti en jeu et une montée en puissance plus cohérente."
+   "details": "Cet objet est excellent sur Paradox pour rester en vie lors des échanges prolongés après un Swap.",
+   "pourquoi": "Cela améliore ta capacité de duel et ta survie en combat d'équipe.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Apparition du bonus Rift sur la carte.",
-   "conseil": "L'équipe doit être regroupée et prête sur le point d'apparition du Rift dès qu'il spawn.",
-   "erreur": "Ne pas anticiper le timing de spawn du Rift.",
+   "situation": "Tu es en solo queue et tu vois des ressources comme le bell tower ou des camps neutres ignorés par ton équipe.",
+   "conseil": "Prends ces ressources pour toi-même afin d'accélérer ton économie personnelle.",
+   "erreur": "Laisser des camps de jungle pleins alors que tu pourrais les vider rapidement entre deux vagues.",
+   "passage": "In solo queue being greedy is never bad... if no one on your team is farming your bell tower, just put the bell tower in the bag.",
+   "seconde": 1325,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Si personne ne farme une zone spécifique de la carte pendant plusieurs minutes, c'est de l'or perdu pour l'équipe.",
+   "pourquoi": "En solo queue, maximiser ton propre farm est souvent la clé pour porter la partie (carry).",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Tu veux maximiser l'impact de tes sorts de zone ou de ton ultime.",
+   "conseil": "Considère l'achat de Mystic Reverb pour ajouter des effets supplémentaires à tes capacités.",
+   "erreur": "Se concentrer uniquement sur les dégâts d'arme et oublier la puissance des sorts sur Paradox.",
+   "passage": "Mystic Reverb... that seems smart.",
+   "seconde": 1328,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "L'objet est montré dans la boutique à ce moment précis comme un choix viable pour le build.",
+   "pourquoi": "Il augmente la puissance spirituelle et l'utilité de tes compétences en combat.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu es en milieu de partie et ton équipe cherche à prendre l'avantage.",
+   "conseil": "Crée activement des opportunités (plays) sur la carte en utilisant ton ultime pour isoler des cibles.",
+   "erreur": "Rester passif et se contenter de répondre aux mouvements ennemis au lieu d'initier.",
+   "passage": "The reason you play a hero like Paradox... is you need to create plays with your ult.",
+   "seconde": 1350,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Paradox est un 'pick hero'. Tu dois appeler tes alliés (comme Seven ou Lash) pour aller chercher des kills dans la jungle adverse.",
+   "pourquoi": "Ton rôle n'est pas juste de farmer, mais de forcer des combats avantageux grâce à ton kit de sorts.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues un héros capable de burst ou d'isoler une cible (Paradox, Haze, Holiday).",
+   "conseil": "Reste hors de la vision ennemie (off-vision) pour créer une pression psychologique sur toute la carte.",
+   "erreur": "Se montrer inutilement sur une lane pour tuer deux troopers, révélant ainsi ta position à toute l'équipe adverse.",
+   "passage": "Every time a Paradox with ult is off vision, it creates passive pressure.",
+   "seconde": 1380,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 3,
+   "details": "Chaque fois qu'un héros dangereux n'est pas visible sur la minimap, l'ennemi doit jouer avec prudence de peur d'un gank.",
+   "pourquoi": "Cela réduit la pression sur tes alliés et force les adversaires à abandonner des positions agressives.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues un héros avec un sort de contrôle puissant (Lasso, Swap, Sleep).",
+   "conseil": "Coordonne tes mouvements avec un allié qui possède de gros dégâts de zone (AoE).",
+   "erreur": "Tenter des 'picks' en solo dans la jungle adverse sans aucune assistance à proximité.",
+   "passage": "Hey Seven come with me, Danny come with me, let's go look for an invade.",
+   "seconde": 1395,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Le coach suggère de demander à un Seven ou une Lash de venir avec toi pour un invade.",
+   "pourquoi": "Isoler une cible ne sert à rien si tu n'as pas les dégâts pour la tuer instantanément.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as infligé de gros dégâts à un ennemi mais il s'enfuit vers une zone dangereuse.",
+   "conseil": "Sache t'arrêter et reculer si poursuivre le kill t'expose à trop de risques.",
+   "erreur": "Être trop gourmand (greedy) pour finir un adversaire low HP au mépris de sa propre sécurité.",
+   "passage": "You're greedy for this kill way too hard. You did half of his HP, that's enough.",
+   "seconde": 1440,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "À 24:00, Paradox poursuit trop loin et finit par mourir. Avoir enlevé 50% des PV d'un ennemi est déjà une petite victoire.",
+   "pourquoi": "Mourir pour un kill incertain donne souvent plus d'avantage à l'ennemi (souls de mort + temps de respawn).",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu es en duel et tu as lancé ta Pulse Grenade (bombe).",
+   "conseil": "Utilise ton Swap pour échanger ta position avec l'ennemi et le forcer à atterrir directement dans ta bombe.",
+   "erreur": "Utiliser le Swap uniquement pour s'enfuir ou sans avoir préparé de dégâts à l'arrivée.",
+   "passage": "If you just swapped him into your bomb, it guarantees the kill and you might not die.",
+   "seconde": 1447,
+   "vu": "Le joueur utilise d'abord sa bombe, puis utilise le swap pour échanger sa position avec l'ennemi, l'amenant directement dans la zone d'effet de la bombe pour le tuer.",
+   "theme": "combat",
+   "importance": 3,
+   "details": "C'est le combo fondamental de Paradox pour garantir un burst massif. Paradox meurt ici car il attend trop longtemps avant de lancer son ultime.",
+   "pourquoi": "Cela garantit que les dégâts de zone de la bombe touchent la cible tout en la désorientant.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Tu as besoin de plus de dégâts sur la durée pour achever tes cibles.",
+   "conseil": "Prends Spirit Burn pour ajouter des dégâts de brûlure spirituelle à tes compétences.",
+   "erreur": "Manquer de dégâts de finition sur des cibles qui s'échappent avec très peu de vie.",
+   "passage": "Spirit Burn purchased.",
+   "seconde": 1460,
+   "vu": null,
+   "theme": "build",
+   "importance": 1,
+   "details": "L'objet est acheté juste après la réapparition pour renforcer le burst spirituel.",
+   "pourquoi": "Cela aide à compenser le manque de dégâts bruts si l'ennemi survit au combo initial.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu es à 43 minutes de jeu et tu n'as utilisé ton Paradoxical Swap que 12 fois.",
+   "conseil": "Utilise ton Paradoxical Swap beaucoup plus souvent pour créer des opportunités.",
+   "erreur": "Garder son ultime trop longtemps en attendant le moment parfait.",
+   "passage": "you used swap 12 times which is an average of one swap every 3 minutes",
+   "seconde": 1501,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Le coach note une moyenne d'une utilisation toutes les 3 minutes, ce qui laisse de trop longs moments d'inactivité pour cette compétence clé.",
+   "pourquoi": "C'est l'un des outils de pick les plus puissants du jeu.",
+   "phase": "fin",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu as une excellente mobilité et tu aimes push les side lanes.",
+   "conseil": "Adopte un style de jeu proche de Pocket : sois 'greedy' sur les side lanes pour attirer l'attention, mais rejoins vite ton équipe pour les teamfights.",
+   "erreur": "",
+   "passage": "I think your playstyle wants to play Pocket. The greedy side lane but also be in teamfights.",
+   "seconde": 1542,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 3,
+   "details": "Paradox possède la mobilité nécessaire pour farmer loin et revenir rapidement grâce à ses sorts et sa vitesse.",
+   "pourquoi": "Cela maximise ton économie tout en maintenant une pression constante sur la carte.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'ennemi a le buff du Rejuvenator et attaque ton Walker.",
+   "conseil": "Ne joue pas pour défendre le Walker à tout prix ; joue pour faire expirer leurs buffs au prix de la structure.",
+   "erreur": "Mourir en essayant de sauver une structure condamnée.",
+   "passage": "you're not playing to defend the walker you're playing to get their rejubs off for the cost of the walker",
+   "seconde": 1570,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 3,
+   "details": "À 26:10, le joueur défend un Walker alors que l'ennemi est sous buff. Le coach explique qu'il faut être prêt à abandonner le bâtiment.",
+   "pourquoi": "Défendre contre un Rejuvenator est extrêmement risqué et peut mener à un wipe complet de l'équipe.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu défends une structure contre plusieurs ennemis.",
+   "conseil": "Positionne-toi de manière à pouvoir te déconnecter du combat instantanément si la situation dégénère.",
+   "erreur": "",
+   "passage": "you need to play so you can disconnect from the fight and you don't have to be afraid to back off",
+   "seconde": 1584,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Ne reste pas bloqué dans une zone sans issue. Garde toujours une ligne de retraite vers ta base ou une zipline.",
+   "pourquoi": "La survie est plus importante que quelques secondes de défense supplémentaires.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Tu as besoin de sustain en fin de partie.",
+   "conseil": "Achète Siphon, mais n'oublie pas de prioriser des items de dégâts plus spécifiques à Paradox ensuite.",
+   "erreur": "",
+   "passage": "I don't dislike Siphon, I just think there's more Paradox damage items.",
+   "seconde": 1595,
+   "vu": null,
+   "theme": "build",
+   "importance": 1,
+   "details": "Le joueur achète Siphon à 26:30. Le coach valide mais cherche des alternatives plus offensives.",
+   "pourquoi": "Siphon donne de la survie, mais Paradox a besoin de burst pour être efficace.",
+   "phase": "fin",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Tu cherches à augmenter ton burst en late game.",
+   "conseil": "Envisage l'achat de Lucky Shot pour Paradox.",
+   "erreur": "",
+   "passage": "Lucky Shot and shit no? I think I'm getting the Shiv build conflated.",
+   "seconde": 1600,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "Lucky Shot permet de proc des dégâts massifs sur les tirs de Kinetic Carbine.",
+   "pourquoi": "Cela peut transformer un tir de poke en un one-shot potentiel.",
+   "phase": "fin",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'équipe ennemie comporte un tank (Shiv) et plusieurs héros fragiles.",
+   "conseil": "Identifie les cibles prioritaires. Si un ennemi a trop de résistances, concentre tes efforts sur le reste de la composition qui est 'squishy'.",
+   "erreur": "S'acharner sur le tank ennemi pendant que les carrys adverses font des dégâts.",
+   "passage": "Shiv does have some decent resistances to be fair but the rest of their comp is pretty squishy.",
+   "seconde": 1635,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Le coach note que le shred de Crippling Headshot n'affecte pas le 3 de Shiv, rendant ce dernier difficile à tuer.",
+   "pourquoi": "Optimiser tes dégâts sur les cibles que tu peux réellement tuer rapidement.",
+   "phase": "fin",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu engages un combat avec ton Kinetic Carbine.",
+   "conseil": "Ne rate pas ton tir de Kinetic Carbine ; c'est ta source principale de dégâts et de contrôle.",
+   "erreur": "Tirer trop vite sans assurer la visée.",
+   "passage": "that right click was a lucky shot if he headshots you there he genuinely might one shot you",
+   "seconde": 1672,
+   "vu": "L'action montre le joueur utiliser le Kinetic Carbine à plusieurs reprises pour infliger des dégâts et du contrôle lors des combats, confirmant son importance en tant que source principale.",
+   "theme": "combat",
+   "importance": 3,
+   "details": "À 27:52, Paradox rate un tir crucial sur un ennemi. Le coach souligne que c'est une perte de DPS immense.",
+   "pourquoi": "Le build de Paradox repose entièrement sur la réussite de cette compétence chargée.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu affrontes un ennemi qui possède Lucky Shot alors que tu es à mi-vie.",
+   "conseil": "Méfie-toi des échanges de tirs directs ; un proc chanceux de Lucky Shot peut te tuer instantanément même avec 3000 HP.",
+   "erreur": "Sous-estimer le burst adverse en restant exposé avec moins de 100% de vie.",
+   "passage": "I'm not joking when I say that right click might have one shot you with it proccing lucky.",
+   "seconde": 1680,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Le coach explique qu'un tir de sniper avec Lucky Shot peut infliger entre 2000 et 3000 de dégâts d'un coup.",
+   "pourquoi": "Le facteur aléatoire des critiques en late game rend les duels très dangereux.",
+   "phase": "fin",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu analyses les performances de ton équipe en combat.",
+   "conseil": "Vérifie régulièrement les builds de tes alliés pour savoir si tu dois compenser un manque de dégâts ou de tankiness.",
+   "erreur": "Compter sur un allié pour faire des dégâts qu'il n'a pas dans son build.",
+   "passage": "look at your Violet's build... your Violet doesn't do damage that's why he's living through here.",
+   "seconde": 1710,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "Le coach remarque que l'allié Viscous (Violet) n'a aucun item de dégâts à part Surge of Power à 28:30.",
+   "pourquoi": "Si ton allié ne peut pas finir les cibles, tu dois adapter ton focus et ton build.",
+   "phase": "fin",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu es en plein teamfight et tes cibles s'échappent avec peu de vie.",
+   "conseil": "Assure tes tirs de Kinetic Carbine ; c'est la seule façon pour Paradox de sécuriser des éliminations en late game.",
+   "erreur": "Paniquer et rater ses skillshots dans le chaos du combat.",
+   "passage": "the second you hit your shit he dies that was just as simple as that honestly.",
+   "seconde": 1730,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Le coach observe que dès que Paradox touche son Carbine, l'ennemi meurt, mais les ratés prolongent inutilement les combats.",
+   "pourquoi": "Le scaling de Paradox en fin de partie dépend de la précision chirurgicale.",
+   "phase": "fin",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "build",
+   "situation": "Tu joues Viscous (Violet) en fin de partie.",
+   "conseil": "Ne te contente pas de Surge of Power comme unique item offensif ; tu as besoin de plus de puissance pour rester pertinent.",
+   "erreur": "Négliger les items de dégâts sur un héros qui a pourtant du potentiel de kill.",
+   "passage": "her only damage item is surge of power like that that does not feel good.",
+   "seconde": 1742,
+   "vu": null,
+   "theme": "build",
+   "importance": 1,
+   "details": "Le coach critique le build de l'allié à l'écran qui ne fait aucun dégât.",
+   "pourquoi": "En late game, les ennemis ont trop de vie pour être inquiétés par un build purement utilitaire.",
+   "phase": "fin",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu essaies de faire tomber des minions ennemis qui utilisent la zipline.",
+   "conseil": "Sois conscient qu'il existe un bug empêchant parfois de déloger les minions des ziplines en tirant dessus.",
+   "erreur": "",
+   "passage": "does anyone know what causes or how to fix the glitch where you can't shoot minions off zip?",
+   "seconde": 1752,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "Le coach mentionne ce bug frustrant qui arrive plusieurs fois par partie.",
+   "pourquoi": "Éviter de gaspiller tes munitions ou de te mettre en danger pour un résultat impossible à cause du glitch.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton équipe vient de réaliser plusieurs éliminations (picks).",
+   "conseil": "Dirige-toi immédiatement vers un objectif majeur comme le Mid Walker ou le Rift pour capitaliser sur l'avantage numérique.",
+   "erreur": "Retourner farmer sa jungle après avoir gagné un combat.",
+   "passage": "you should be moving towards the mid walker off the picks... team should be moving towards the rift.",
+   "seconde": 1782,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "À 29:45, après des kills, le coach suggère de bouger vers le centre de la carte.",
+   "pourquoi": "Transformer des kills en avantages structurels ou en buffs permanents est la clé pour finir la partie.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu veux optimiser tes gains de souls et ta pression.",
+   "conseil": "Pratique le 'Proxy' : dépasse la vague de minions alliés pour tuer la vague ennemie derrière leur Guardian ou Walker.",
+   "erreur": "",
+   "passage": "I'm a person who likes to proxy, who likes to cut waves and it constantly fucks me.",
+   "seconde": 1790,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "Le coach se définit comme quelqu'un qui aime 'proxy' et couper les vagues pour accélérer le jeu.",
+   "pourquoi": "Cela empêche l'ennemi de push et te donne la priorité pour tourner sur la carte.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Tu as accumulé assez de souls pour acheter tes gros objets de réduction de cooldown.",
+   "conseil": "Achète Siphon avant de prendre Transcendence.",
+   "erreur": "Acheter Transcendence en premier.",
+   "passage": "I prefer Siphon here. Siphon into Transcendence would feel a lot better.",
+   "seconde": 1805,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "L'ordre Siphon vers Transcendence est plus fluide et efficace pour le kit de Paradox en fin de partie.",
+   "pourquoi": "Cela permet une meilleure gestion des cycles de sorts.",
+   "phase": "fin",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Le Rejuvenator (Mid Boss) est sur le point d'apparaître au centre de la carte.",
+   "conseil": "Sois présent avec toute ton équipe exactement au moment où l'objectif spawn.",
+   "erreur": "Ne pas être sur le point de spawn du Rift à l'apparition.",
    "passage": "Your team not being on this Rift on spawn feels really bad.",
    "seconde": 1815,
    "vu": null,
    "theme": "objectifs",
-   "importance": 2,
-   "details": "Le coach remarque que l'équipe de Paradox n'est pas positionnée sur le Rift au moment de son apparition à 30:15.",
-   "pourquoi": "C'est un objectif neutre important pour l'économie et l'avantage en combat."
+   "importance": 3,
+   "details": "Arriver en retard permet à l'ennemi de sécuriser la zone ou de commencer l'objectif sans contestation.",
+   "pourquoi": "C'est l'objectif le plus important du late game.",
+   "phase": "fin",
+   "etat": "peu_importe"
   },
   {
    "heros": "Paradox",
    "type": "mecanique",
-   "situation": "Utilisation de Paradoxical Swap près du puits du Rejuvenator.",
-   "conseil": "Effectuer le swap depuis une position plus reculée pour isoler davantage la cible.",
-   "erreur": "Swapper trop près de la cible ou de l'objectif.",
+   "situation": "Tu utilises Specter Rush (3) pour engager ou te déplacer.",
+   "conseil": "Augmente la durée de ton Specter Rush en utilisant tes autres compétences pendant l'effet.",
+   "erreur": "",
+   "passage": "She could increase the duration of that Specter Rush... 6.4s.",
+   "seconde": 1845,
+   "vu": null,
+   "theme": "combat",
+   "importance": 1,
+   "details": "La durée peut être étendue jusqu'à 6.4 secondes si tu gères bien tes casts.",
+   "pourquoi": "Cela maximise ta mobilité et tes opportunités de dégâts.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu veux utiliser ton Ult (Swap) pour isoler un ennemi dans un endroit dangereux comme le pit du Rejuvenator.",
+   "conseil": "Positionne-toi plus loin en arrière avant de lancer le Swap.",
+   "erreur": "Swapper en étant trop proche de la cible ou de l'objectif.",
    "passage": "You're swapping too close. You need to play further back.",
    "seconde": 1900,
-   "vu": "L'action montre Paradox utilisant le swap près du Rejuvenator pour échanger sa position avec un adversaire.",
-   "theme": "combat",
+   "vu": "Le joueur utilise son ultime Swap alors qu'il est positionné trop près de l'action, ce qui nuit à l'efficacité du placement de l'ennemi.",
+   "theme": "positionnement",
    "importance": 3,
-   "details": "Paradox swap un ennemi alors qu'elle est très proche du bord du puits, ce qui ne crée pas assez de distance.",
-   "pourquoi": "Un swap plus lointain garantit presque à coup sûr la récupération du Rejuvenator par l'équipe."
+   "details": "Si tu es trop proche de la zone où tu veux envoyer l'ennemi, l'échange de position est moins punitif pour lui.",
+   "pourquoi": "Un Swap lointain garantit que l'ennemi est totalement hors de position et incapable de s'échapper rapidement.",
+   "phase": "fin",
+   "etat": "peu_importe"
   },
   {
    "heros": "Paradox",
    "type": "mecanique",
-   "situation": "Immédiatement après avoir swappé un ennemi hors du puits.",
-   "conseil": "Ne pas utiliser la parade (parry) si l'ennemi a été déplacé loin de vous.",
-   "erreur": "Parer par réflexe sans menace réelle.",
+   "situation": "Tu viens de réussir un Swap et l'ennemi est maintenant dans une position désavantageuse.",
+   "conseil": "Ne fais pas de Parry immédiatement après avoir swappé l'ennemi.",
+   "erreur": "Appuyer sur Parry par réflexe après l'Ult.",
    "passage": "No reason to parry here, you swapped him out of pit.",
    "seconde": 1907,
    "vu": null,
    "theme": "combat",
-   "importance": 1,
-   "details": "Le joueur tente une parade juste après son ultime alors que l'ennemi n'est plus une menace immédiate.",
-   "pourquoi": "Le swap a déjà rempli son rôle de mise à distance ; la parade est une ressource gâchée ici."
+   "importance": 2,
+   "details": "L'ennemi est souvent trop désorienté ou loin pour te frapper au corps à corps tout de suite.",
+   "pourquoi": "Le Parry te bloque dans une animation inutile alors que tu devrais tirer ou te repositionner.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Coincé seul face à plusieurs ennemis sans issue de secours.",
-   "conseil": "Chercher à échanger sa mort inévitable contre celle d'un héros adverse clé.",
-   "erreur": "Tenter de fuir sans espoir au lieu de chercher un trade.",
-   "passage": "I like that you're just trying to trade with the Holiday, that's honestly your best option.",
-   "seconde": 1945,
+   "situation": "Tu es seul, marqué par un sort ennemi et tu sais que tu vas mourir car l'équipe adverse te fonce dessus.",
+   "conseil": "Cherche immédiatement à échanger ta vie contre celle d'un ennemi (trade).",
+   "erreur": "Essayer de fuir sans espoir au lieu de combattre.",
+   "passage": "You're alone, I think you might be dead. I like that you're just trying to trade with the Holiday.",
+   "seconde": 1940,
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Paradox est isolée dans un couloir. Le coach valide la décision de se concentrer sur Haze (Holiday) pour essayer de l'emporter avec elle.",
-   "pourquoi": "C'est la meilleure façon de minimiser l'impact négatif d'une mort en fin de partie."
+   "details": "Paradox tente de tuer Holiday avant de tomber. C'est la meilleure décision pour réduire l'avantage numérique adverse après ta mort.",
+   "pourquoi": "Mourir gratuitement est pire que de mourir en emportant quelqu'un.",
+   "phase": "fin",
+   "etat": "derriere"
   },
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Fuite désespérée après un combat perdu.",
-   "conseil": "Utiliser la Hyperline pour s'échapper si elle est à portée.",
-   "erreur": "Oublier les options de mobilité environnementales lors d'une fuite.",
-   "passage": "You could have gotten Hyperline there.",
-   "seconde": 1960,
+   "situation": "Tu tentes de semer un poursuivant en passant par une porte de bâtiment.",
+   "conseil": "Assure-toi que la porte se ferme bien derrière toi pour bloquer la ligne de vue et le passage.",
+   "erreur": "Négliger la fermeture des portes lors d'une fuite.",
+   "passage": "Why does he not close the door? Oh, you could have gotten hyperline there.",
+   "seconde": 1950,
    "vu": null,
    "theme": "mouvement",
-   "importance": 2,
-   "details": "Le joueur passe à côté d'une ligne de transport en fuyant vers sa base.",
-   "pourquoi": "La Hyperline offre une vitesse de déplacement supérieure pour distancer les poursuivants."
+   "importance": 1,
+   "details": "Dans la vidéo, la porte reste ouverte, ce qui permet à l'ennemi de continuer la poursuite sans encombre.",
+   "pourquoi": "Les portes sont des éléments de décor interactifs qui peuvent sauver ta vie.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Défense finale du Patron dans la base.",
-   "conseil": "Éviter absolument de mourir de manière échelonnée (staggering).",
-   "erreur": "Mourir les uns après les autres (staggering).",
-   "passage": "You cannot stagger here or you lose the game.",
-   "seconde": 1985,
-   "vu": null,
-   "theme": "macro",
-   "importance": 3,
-   "details": "L'équipe défend contre le push final. Le coach insiste sur le fait que mourir un par un garantit la défaite.",
-   "pourquoi": "Une défense coordonnée est la seule chance de repousser l'adversaire quand le Patron est attaqué."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "PV bas lors d'une défense de base.",
-   "conseil": "Se replier immédiatement vers la zone de spawn pour se soigner.",
-   "erreur": "Rester en combat avec peu de vie au lieu de se soigner au spawn proche.",
-   "passage": "Half HP... I would be running to my spawn right now.",
-   "seconde": 1992,
+   "situation": "Tu défends ton Patron contre une équipe entière.",
+   "conseil": "Privilégie les dégâts constants à distance (poke) plutôt que de chercher des actions risquées au corps à corps.",
+   "erreur": "Plonger dans la mêlée et mourir prématurément.",
+   "passage": "I like that you're playing for damage.",
+   "seconde": 1980,
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Paradox a environ 50% de PV et reste exposée. Le coach conseille de reculer jusqu'au soin du spawn.",
-   "pourquoi": "Rester en vie est plus important que de mettre quelques dégâts supplémentaires si cela risque d'entraîner une mort définitive."
+   "details": "Paradox utilise les hauteurs et les escaliers pour rester en sécurité tout en punissant les ennemis qui s'approchent du Patron.",
+   "pourquoi": "Ta survie est la priorité absolue pour maintenir la défense.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'ennemi attaque ton Patron (Hidden King) et ton équipe est en train de réapparaître.",
+   "conseil": "Ne sors pas affronter l'ennemi un par un ; attends d'être groupé pour défendre.",
+   "erreur": "Le 'staggering' : mourir les uns après les autres au lieu de se regrouper.",
+   "passage": "If one or two of you die, you lose the game. You cannot stagger here.",
+   "seconde": 1990,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Mourir de façon décalée (staggering) empêche toute défense coordonnée et donne la victoire à l'adversaire.",
+   "pourquoi": "Une défense à 2 contre 6 est impossible, il faut attendre le groupe.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Un ennemi s'approche dangereusement de l'entrée de ta base alors que tes alliés réapparaissent.",
+   "conseil": "Swappe l'ennemi directement à l'intérieur de ta zone de spawn.",
+   "erreur": "",
+   "passage": "You just set up all your shit on his spawn... and then you swap him back in.",
+   "seconde": 2010,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Cela force l'ennemi à subir les dégâts de la zone de spawn et permet à tes alliés tout juste réapparus de le fondre instantanément.",
+   "pourquoi": "C'est une utilisation défensive extrêmement puissante du Swap.",
+   "phase": "fin",
+   "etat": "derriere"
   },
   {
    "heros": "general",
    "type": "build",
-   "situation": "Face à une équipe avec beaucoup de debuffs (Shiv, Haze, Drifter, Wraith).",
-   "conseil": "Acheter l'objet Debuff Remover (Dispel).",
-   "erreur": "Négliger les objets de purge contre des compositions à debuffs.",
-   "passage": "Debuff Remover is kind of insane this game.",
+   "situation": "L'équipe ennemie possède des héros avec beaucoup de debuffs (Shiv, Haze, Drifter).",
+   "conseil": "Achète un Debuff Remover (Dispel) pour annuler les effets négatifs.",
+   "erreur": "Ne pas avoir de purge face à une équipe orientée debuffs.",
+   "passage": "Debuff is kind of insane this game. Solomon Ru, Shiv bleed, Drifter silence, Haze 3 and Rat.",
    "seconde": 2015,
    "vu": null,
-   "theme": "matchup",
+   "theme": "combat",
    "importance": 3,
-   "details": "Le coach liste les menaces : saignement de Shiv, silence de Drifter, passif de Haze.",
-   "pourquoi": "Cet objet permet de purger les effets négatifs qui sont la principale cause de mort dans ce matchup."
-  },
-  {
-   "heros": "Violet",
-   "type": "principe",
-   "situation": "Phase de jeu générale en fin de partie.",
-   "conseil": "Être plus proactif sur la carte et chercher des éliminations dans la jungle adverse.",
-   "erreur": "Attendre l'action au lieu de la provoquer.",
-   "passage": "You need to be more active, looking for plays on the map, creating plays.",
-   "seconde": 2052,
-   "vu": null,
-   "theme": "macro",
-   "importance": 3,
-   "details": "Le coach reproche au joueur d'être trop passif et de ne pas assez utiliser son ultime pour créer des opportunités.",
-   "pourquoi": "Paradox doit dicter le rythme du jeu en isolant des cibles grâce à son kit."
+   "details": "C'est vital contre le saignement de Shiv, le silence de Drifter ou l'ultime de Haze.",
+   "pourquoi": "En fin de partie, un seul debuff non purgé peut mener à une mort instantanée.",
+   "phase": "fin",
+   "etat": "peu_importe"
   },
   {
    "heros": "Paradox",
    "type": "principe",
-   "situation": "Gestion des vagues de sbires sur les côtés.",
-   "conseil": "Ne pas s'occuper des lignes latérales (side lanes) en tant que Paradox.",
-   "erreur": "Passer trop de temps sur les side lanes.",
-   "passage": "Don't side lane as Paradox. It's just really in-ideal, it doesn't fit your kit at all.",
-   "seconde": 2062,
+   "situation": "Tu es en milieu ou fin de partie et ton Swap est disponible.",
+   "conseil": "Sois plus actif sur la carte et cherche des opportunités de 'picks' dans la jungle ennemie.",
+   "erreur": "Ne pas chercher activement des combats quand l'ultime est disponible.",
+   "passage": "You need to be more active, looking for plays in the map, creating plays.",
+   "seconde": 2055,
    "vu": null,
    "theme": "macro",
    "importance": 2,
-   "details": "Le coach explique que Paradox n'est pas faite pour le split-push ou la gestion des lignes isolées.",
-   "pourquoi": "Son kit est optimisé pour le combat d'équipe et les picks, pas pour le push en solo."
+   "details": "Paradox doit créer du chaos et isoler des cibles dès que son ultime est prêt.",
+   "pourquoi": "Rester passif gâche le potentiel de pression du héros.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
-   "heros": "Violet",
-   "type": "mecanique",
-   "situation": "Nettoyage de sbires (minions).",
-   "conseil": "Ne pas abuser des attaques au corps à corps contre les sbires si cela coûte des PV.",
-   "erreur": "Over-meleeing minions (trop de corps à corps sur les sbires).",
-   "passage": "You were over-meleeing minions, which kept costing you HP.",
-   "seconde": 2085,
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu te retrouves souvent seul sur une side lane pour pousser la wave.",
+   "conseil": "Arrête de side lane avec Paradox en fin de partie.",
+   "erreur": "Side lane en tant que Paradox.",
+   "passage": "Don't side lane as Paradox, it's just really inideal. It doesn't fit your kit at all.",
+   "seconde": 2065,
    "vu": null,
-   "theme": "lane",
+   "theme": "macro",
+   "importance": 2,
+   "details": "Paradox n'est pas conçue pour le split-push solitaire ; elle est bien plus utile avec son équipe.",
+   "pourquoi": "Son kit est optimisé pour le combat d'équipe et l'isolation de cibles, pas pour le push de ligne.",
+   "phase": "fin",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu apprécies le style de jeu qui consiste à push les lignes et à infliger des dégâts de burst.",
+   "conseil": "Essaie de jouer Pocket plutôt que Paradox.",
+   "erreur": "",
+   "passage": "If you like this playstyle, it perfectly fits Pocket.",
+   "seconde": 2070,
+   "vu": null,
+   "theme": "matchup",
    "importance": 1,
-   "details": "Le joueur perd de la vie inutilement en frappant les sbires au lieu de les achever à distance.",
-   "pourquoi": "Conserver ses PV est crucial pour être prêt à réagir à un engagement ennemi."
+   "details": "Le style de jeu montré par le joueur dans cet extrait correspond exactement aux forces de Pocket.",
+   "pourquoi": "Pocket a une meilleure capacité de survie et de dégâts de zone pour ce playstyle précis.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "Paradox",
    "type": "mecanique",
-   "situation": "Engagement d'un combat pour sécuriser un kill.",
-   "conseil": "Utiliser systématiquement le Paradoxical Swap pour garantir une élimination si un doute subsiste.",
-   "erreur": "Hésiter à utiliser l'ultime pour finir une cible.",
-   "passage": "If you don't know if you need your swap to kill someone, just use it to kill them 100%.",
+   "situation": "Tu hésites à utiliser ton Swap car tu n'es pas certain que cela mènera à un kill.",
+   "conseil": "Utilise ton Swap systématiquement pour tenter des combos, même si tu as un doute.",
+   "erreur": "Avoir peur de 'gâcher' son Swap.",
+   "passage": "Don't be afraid to use your swap... just use it to kill them 100% and then figure out if you needed to after.",
    "seconde": 2090,
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Le coach conseille de ne pas économiser l'ultime si cela permet d'assurer un kill à 100%.",
-   "pourquoi": "Il vaut mieux utiliser une ressource longue que de laisser un ennemi s'échapper avec peu de vie."
+   "details": "C'est en testant les limites de ton ultime que tu apprendras quand il est réellement efficace.",
+   "pourquoi": "L'expérience directe est le meilleur moyen de maîtriser le timing et la portée du Swap.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
@@ -1223,7 +2297,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Le coach cite Wraith, Seven et Infernus comme des exemples de héros dont l'impact principal provient des dégâts de leur arme de base.",
-   "pourquoi": "Cela détermine si le joueur peut se permettre de se concentrer sur le farm ou s'il doit chercher l'engagement immédiat."
+   "pourquoi": "Cela détermine si le joueur peut se permettre de se concentrer sur le farm ou s'il doit chercher l'engagement immédiat.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -1237,7 +2313,9 @@
    "theme": "macro",
    "importance": 3,
    "details": "Le coach souligne que pour un héros avec le rôle de Paradox, l'activité est primordiale par rapport au farm isolé.",
-   "pourquoi": "Le rôle de Paradox nécessite une présence et une pression constante que le farm passif ne permet pas d'exercer."
+   "pourquoi": "Le rôle de Paradox nécessite une présence et une pression constante que le farm passif ne permet pas d'exercer.",
+   "phase": null,
+   "etat": null
   }
  ]
 }

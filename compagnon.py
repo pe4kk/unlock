@@ -149,7 +149,7 @@ def regles_valides(brut):
              **({"niveau": r["niveau"]} if r.get("niveau") in NIVEAUX else {}),
              **({"schema": schema(r)} if r.get("schema") else {}),
              **({"quand": r["quand"]} if compris(r.get("quand")) else {}),
-             "sources": [source(s) for s in liste(r.get("sources"), 20)]} for r in liste(json.loads(brut), 60)]
+             "sources": [source(s) for s in liste(r.get("sources"), 20)]} for r in liste(json.loads(brut), 90)]
 
 
 def telecharger_regles(heros, dossier):

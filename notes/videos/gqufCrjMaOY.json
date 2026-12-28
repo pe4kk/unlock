@@ -15,50 +15,594 @@
    {
     "debut": 0,
     "fin": 300,
-    "modele": "gemini-3.6-flash",
-    "resume": "Dans cet extrait, le créateur Eternus (joueur du haut du classement Eternus) introduit un guide dédié aux méthodes avancées pour remporter sa lane dans Deadlock. Avant d'aborder les conseils tactiques, il présente ses statistiques personnelles sur Statlocker.gg pour établir sa crédibilité, affichant environ 60 % de victoires en lane en solo et duo queue avec un faible taux de défaite. Il bascule ensuite sur un tableau blanc virtuel pour poser la définition exacte d'une lane gagnée. Selon lui, gagner sa voie s'articule autour de deux critères principaux : accumuler une différence nette de souls par rapport à ses adversaires et détruire la tour ennemie dans un temps raisonnable. Il précise que perdre sa propre tour en premier n'empêche pas de gagner la lane si l'on possède l'avantage économique. Enfin, il énumère les différents types d'avantages (ultime, objets, vie, boost de tyrolienne) permettant de forcer l'objectif adverse."
+    "modele": "gemini-3-flash-preview",
+    "resume": "Eternus présente un guide avancé sur la phase de lane dans Deadlock, s'appuyant sur ses statistiques de haut niveau pour valider ses conseils. Il définit la victoire en lane par deux piliers : une économie de souls supérieure et la destruction de la tour adverse. Il insiste sur le fait que perdre sa propre tour en premier n'est pas synonyme de défaite si l'on possède une avance significative en souls. Cette avance permet de forcer la tour ennemie plus tard grâce à divers avantages comme les ultimes, les objets ou les points de vie. Le joueur doit apprendre à identifier et exploiter ces fenêtres d'opportunité (Ult, HP, Zip boost) pour dicter le rythme. Le guide se veut une analyse tactique pour transformer une supériorité de ressources en avantage structurel.",
+    "deroule": [
+     {
+      "minute": "0:00",
+      "quoi": "Eternus introduit un tutoriel avancé sur la phase de lane avec Paradox."
+     },
+     {
+      "minute": "0:15",
+      "quoi": "Il explique qu'il ne s'agit pas d'un guide pour débutants mais de tactiques avancées."
+     },
+     {
+      "minute": "0:30",
+      "quoi": "Il prépare son bloc-notes numérique et va montrer ses statistiques de jeu."
+     },
+     {
+      "minute": "0:45",
+      "quoi": "Il ouvre Statlocker.gg pour prouver sa légitimité en tant que joueur de haut niveau."
+     },
+     {
+      "minute": "1:00",
+      "quoi": "Affichage de son taux de victoire en lane (60%) sur son compte secondaire."
+     },
+     {
+      "minute": "1:15",
+      "quoi": "Détail des parties : 200 en solo et 40 en duo, montrant sa polyvalence."
+     },
+     {
+      "minute": "1:30",
+      "quoi": "Comparaison de ses statistiques avec le classement mondial des joueurs d'Eternus."
+     },
+     {
+      "minute": "1:45",
+      "quoi": "Analyse des statistiques de joueurs comme ABL et comparaison des régions EU vs NA."
+     },
+     {
+      "minute": "2:00",
+      "quoi": "Il note que les joueurs EU sont généralement meilleurs en phase de lane."
+     },
+     {
+      "minute": "2:15",
+      "quoi": "Comparaison avec Goober : Eternus a un taux de défaite deux fois plus faible."
+     },
+     {
+      "minute": "2:30",
+      "quoi": "Comparaison avec Ido et Stroodl, confirmant sa domination statistique en lane."
+     },
+     {
+      "minute": "2:45",
+      "quoi": "Retour sur le tableau blanc pour commencer l'enseignement théorique."
+     },
+     {
+      "minute": "3:00",
+      "quoi": "Définition de la victoire en lane : économie et prise de tour."
+     },
+     {
+      "minute": "3:15",
+      "quoi": "Premier point : avoir un \"net worth\" (économie) supérieur à l'adversaire."
+     },
+     {
+      "minute": "3:30",
+      "quoi": "Deuxième point : prendre la tour ennemie à un moment raisonnable."
+     },
+     {
+      "minute": "3:45",
+      "quoi": "Explication : on peut perdre sa tour en premier mais gagner la lane si on a plus de souls."
+     },
+     {
+      "minute": "4:00",
+      "quoi": "Utilisation de l'avantage de souls pour forcer la tour ennemie après avoir perdu la sienne."
+     },
+     {
+      "minute": "4:15",
+      "quoi": "Liste des avantages à surveiller : Ult, Souls, Items, HP, et Zip boost."
+     },
+     {
+      "minute": "4:30",
+      "quoi": "Importance de la gestion des ressources globales durant la phase de lane."
+     },
+     {
+      "minute": "4:45",
+      "quoi": "Transition vers l'explication détaillée de chaque type d'avantage."
+     }
+    ]
    },
    {
     "debut": 300,
     "fin": 600,
-    "modele": "gemini-3.6-flash",
-    "resume": "Dans cet extrait, le coach aborde la philosophie générale de la phase de lane et la prise de décision en situation défavorable. Il explique d'abord l'importance de l'avantage de zip boost lorsqu'un ennemi éliminé revient rapidement sur la lane avec peu de points de vie. Il détaille ensuite l'interdépendance entre défense et développement économique : défendre une lane sans faire de caisses ou de camps de jungle revient à perdre la partie. Pour remporter une lane, il est impératif de conserver un avantage dans au moins un domaine comme les HP, l'économie ou la pression. Lorsque la lane est inéluctablement perdue, le joueur doit évaluer si la tour tombera sous deux minutes. Si la perte est inévitable, il vaut mieux abandonner la tour, demander à son coéquipier de farmer en sécurité et décaler pour ganker une autre lane."
+    "modele": "gemini-3-flash-preview",
+    "resume": "Cet extrait détaille la philosophie à adopter pour gagner sa lane ou réagir quand elle est perdue. L'auteur identifie quatre avantages clés : les souls, les items, les HP et le zip boost. Il explique que si l'ennemi a déjà utilisé son zip boost et se retrouve bas en HP, il est vulnérable car il ne peut plus reset rapidement. La stratégie défensive n'a de sens que si elle s'accompagne d'une construction d'économie via les caisses et les camps de jungle. Si une lane est totalement dominée par l'adversaire, il est préférable de l'abandonner stratégiquement pour aller gank une autre lane, créant ainsi un avantage numérique ailleurs tout en permettant à l'allié restant de récupérer l'intégralité des souls de la wave. Enfin, l'auteur introduit la règle des 2 minutes : si une structure va tomber quoi qu'il arrive, il vaut mieux cesser de la défendre inutilement et investir ce temps ailleurs sur la carte.",
+    "deroule": [
+     {
+      "minute": "5:00",
+      "quoi": "Explication des avantages pour gagner une lane : économie (souls), items, HP, et l'avantage du zip boost."
+     },
+     {
+      "minute": "5:15",
+      "quoi": "Détail sur le zip boost : si l'ennemi l'a utilisé pour revenir et qu'il est bas en HP, il ne peut plus reset. Il faut maintenir la pression."
+     },
+     {
+      "minute": "5:30",
+      "quoi": "Philosophie de lane : savoir quand mettre la pression versus quand se concentrer sur la défense et l'économie."
+     },
+     {
+      "minute": "6:00",
+      "quoi": "Lien entre défense et économie : être sur la défensive n'est rentable que si tu gagnes un avantage ailleurs (souvent les caisses/camps)."
+     },
+     {
+      "minute": "6:30",
+      "quoi": "Le fait que l'ennemi tape ton Guardian te donne mécaniquement plus de temps pour faire les caisses aux alentours."
+     },
+     {
+      "minute": "7:15",
+      "quoi": "Loi fondamentale : tu dois gagner sur au moins un aspect (souls, items, HP). Perdre sur tous les fronts signifie perdre la lane."
+     },
+     {
+      "minute": "7:45",
+      "quoi": "Technique en lane perdante : échanger tes HP pour empêcher l'ennemi de faire les caisses et garder un pied dans le match."
+     },
+     {
+      "minute": "8:15",
+      "quoi": "Le gank comme solution à une lane perdante : cela crée de la pression ailleurs et permet à ton allié resté seul de gagner 100% des souls."
+     },
+     {
+      "minute": "8:45",
+      "quoi": "Analyse de la sécurité de l'allié avant de gank : peut-il tenir le Guardian seul ou va-t-il se faire dive en 1v2 ?"
+     },
+     {
+      "minute": "9:15",
+      "quoi": "Règle des 2 minutes : si la perte du Guardian est inévitable sous 2 minutes, abandonne-le maintenant pour faire autre chose d'utile."
+     },
+     {
+      "minute": "9:45",
+      "quoi": "Conclusion sur la lane perdante : va gank en 3v2 ailleurs et dis à ton allié de laisser la tour pour farmer en sécurité."
+     }
+    ]
    },
    {
     "debut": 600,
     "fin": 900,
-    "modele": "gemini-3.6-flash",
-    "resume": "Dans cet extrait, le coach aborde les règles fondamentales de la phase de lane applicables à tous les héros du jeu. Il rédige des conseils clés pour les débutants, insistant sur le fait de casser les caisses à 3 minutes et de ne jamais céder gratuitement le camp neutre des 2 minutes. Il explique ensuite le concept stratégique reposant sur deux ressources centrales : la puissance du personnage et le temps. Lorsqu'un joueur perd lourdement sa lane et ne peut plus compenser son retard par le farm, son temps doit être réinvesti ailleurs, notamment en allant ganker une autre voie. Il définit la position perdante par un déficit cumulé d'avantages (âmes, objets, PV, ultime, boost de zip). Enfin, il illustre son propos par un exemple concret sur Shiv où il choisit de couper l'hémorragie dès 2 minutes en abandonnant la lane pour préserver son économie."
+    "modele": "gemini-3-flash-preview",
+    "resume": "Cet extrait détaille la philosophie de la phase de lane et la gestion des situations de retard. L'auteur insiste sur le fait que gagner une lane ne se limite pas aux kills, mais à l'économie nette et à la prise de tour. Il propose trois conseils cruciaux pour les débutants : faire les caisses à 3 minutes, sécuriser son camp de jungle de 2 minutes, et ganker ailleurs si la lane est irrécupérable. Une analyse profonde des ressources révèle que le temps est aussi important que la force du héros (items, souls, cooldowns). Même en difficulté, un joueur doit utiliser son temps pour créer de la valeur ailleurs sur la carte plutôt que de subir passivement. Enfin, l'auteur définit précisément le retard par les déficits d'avantages (HP, Ult, Souls) et montre l'exemple d'une rotation précoce pour sauver une partie mal engagée.",
+    "deroule": [
+     {
+      "minute": "10:00",
+      "quoi": "Introduction à la philosophie de lane : quand mettre la pression et quand se concentrer sur l'économie."
+     },
+     {
+      "minute": "10:15",
+      "quoi": "Explication sur la possibilité de gank avec n'importe quel héros (Wraith, Yamato, Drifter, Rat King) même en étant derrière."
+     },
+     {
+      "minute": "10:30",
+      "quoi": "Début de la section 'Tips for noobs' sur le tableau blanc pour ceux qui ne savent pas gérer leur lane."
+     },
+     {
+      "minute": "10:42",
+      "quoi": "Premier conseil : faire les caisses (boxes) dès la minute 3."
+     },
+     {
+      "minute": "10:45",
+      "quoi": "Deuxième conseil : ne jamais céder son camp de jungle de 2 minutes sauf impossibilité absolue."
+     },
+     {
+      "minute": "11:05",
+      "quoi": "Troisième conseil : si tu perds lourdement et ne peux pas remonter, va gank au lieu de rester passif."
+     },
+     {
+      "minute": "11:20",
+      "quoi": "Analyse des deux ressources réelles dans Deadlock : la force du personnage et le temps."
+     },
+     {
+      "minute": "11:50",
+      "quoi": "Le temps est une ressource même si tu es en train de 'feed' car tu restes une entité sur la carte."
+     },
+     {
+      "minute": "12:20",
+      "quoi": "Rappel que tout le monde, même les meilleurs, se retrouve parfois dans des positions perdantes."
+     },
+     {
+      "minute": "12:35",
+      "quoi": "Passage sur le stream pour illustrer une situation de déficit en jeu."
+     },
+     {
+      "minute": "13:00",
+      "quoi": "Recherche d'un exemple avec Shiv pour montrer une lane difficile où il faut s'adapter."
+     },
+     {
+      "minute": "13:30",
+      "quoi": "Définition d'être 'derrière' : déficit d'Ult, de Souls, d'Items, de HP ou de Zip boost."
+     },
+     {
+      "minute": "14:00",
+      "quoi": "Explication sur comment l'accumulation d'avantages permet de détruire la tour adverse."
+     },
+     {
+      "minute": "14:30",
+      "quoi": "Analyse d'une vidéo YouTube sur Shiv/Drifter où l'early game se passe mal."
+     },
+     {
+      "minute": "14:50",
+      "quoi": "Décision de 'stopper l'hémorragie' en quittant la lane après avoir pris le camp de 2 minutes."
+     }
+    ]
    },
    {
     "debut": 900,
     "fin": 1200,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cet extrait se concentre sur la prise de décision stratégique en phase de lane et l'exploitation des avantages. L'auteur explique qu'en situation de lane 1v2 difficile avec un coéquipier passif, il est préférable d'abandonner la lane pour gank ailleurs. Cette rotation permet de créer un avantage numérique sur d'autres lanes tout en offrant un bonus économique au coéquipier resté seul, qui récupère alors toutes les souls en solo sous sa tour. L'auteur souligne que certains héros comme Seven ou Mo & Krill ne sont pas assez menaçants pour détruire une tour rapidement en début de partie, ce qui justifie ce départ. Enfin, il insiste sur l'obligation d'attaquer dès que l'on possède un avantage d'Ultimate, car ne pas agir permet simplement à l'adversaire de revenir à une situation neutre."
+    "resume": "Dans cet extrait, l'auteur explique comment réagir face à une lane perdue d'avance, notamment en 1v2. Il démontre par l'exemple qu'abandonner son coéquipier passif pour gank le milieu peut créer un avantage économique massif pour ce dernier (600 souls d'avance en solo farm) tout en débloquant la carte. La seconde partie se concentre sur la théorie de l'Ult Advantage : posséder son Ultimate quand l'adversaire ne l'a plus oblige à engager un combat. Il insiste sur le fait que rester passif avec un avantage revient à laisser l'ennemi revenir dans la partie. Enfin, il rappelle que certains héros comme Seven ou Mo & Krill ont peu de dégâts sur les structures en early game, ce qui autorise des rotations prolongées sans perdre sa tour.",
+    "deroule": [
+     {
+      "minute": "15:00",
+      "quoi": "Explication du concept de quitter sa lane quand elle est ingagnable."
+     },
+     {
+      "minute": "15:15",
+      "quoi": "Analyse de la situation en 1v2 : le coéquipier (Bebop) est passif et les ennemis sont trop mobiles."
+     },
+     {
+      "minute": "15:30",
+      "quoi": "Décision de partir en gank au milieu plutôt que de rester et perdre lentement."
+     },
+     {
+      "minute": "15:45",
+      "quoi": "Évaluation de la menace sur la tour : Seven et Mo & Krill ne sont pas dangereux pour les structures tôt dans la partie."
+     },
+     {
+      "minute": "16:00",
+      "quoi": "Résultat du gank : éliminations au milieu et création d'un avantage global."
+     },
+     {
+      "minute": "16:15",
+      "quoi": "Analyse économique : Bebop a pris 600 souls d'avance en farmant seul sous sa tour."
+     },
+     {
+      "minute": "16:30",
+      "quoi": "Conséquence du départ : l'issue de la carte change car toutes les autres lanes gagnent."
+     },
+     {
+      "minute": "16:45",
+      "quoi": "Retour sur le tableau blanc pour théoriser les conseils aux débutants."
+     },
+     {
+      "minute": "17:00",
+      "quoi": "Écriture du conseil sur l'avantage d'Ultimate (Ult Advantage)."
+     },
+     {
+      "minute": "17:15",
+      "quoi": "Distinction entre les Ults de combat (Paradox) et les Ults d'utilité (Mirage)."
+     },
+     {
+      "minute": "17:30",
+      "quoi": "Importance de transformer un avantage d'Ult en action concrète (snowball)."
+     },
+     {
+      "minute": "17:45",
+      "quoi": "Principe fondamental : faire un move n'est pas une option quand on a l'avantage."
+     },
+     {
+      "minute": "18:00",
+      "quoi": "Risque de ne rien faire : laisser l'ennemi revenir à un état neutre gratuitement."
+     },
+     {
+      "minute": "18:15",
+      "quoi": "Pourquoi l'Ult Advantage est l'indicateur le plus simple à suivre pour progresser."
+     },
+     {
+      "minute": "18:30",
+      "quoi": "Conseil : si l'ennemi utilise son Ult et rate, tu dois l'agresser immédiatement."
+     },
+     {
+      "minute": "18:45",
+      "quoi": "Manipulation du tableau blanc et correction des notes en direct."
+     },
+     {
+      "minute": "19:00",
+      "quoi": "Réitération sur la pression constante à mettre sur l'adversaire."
+     },
+     {
+      "minute": "19:15",
+      "quoi": "Synthèse des conseils de lane pour les nouveaux joueurs."
+     },
+     {
+      "minute": "19:30",
+      "quoi": "Passage en revue de la liste des objectifs (camps, caisses, urne)."
+     },
+     {
+      "minute": "19:45",
+      "quoi": "Transition vers une nouvelle analyse de gameplay sur une partie avec Abrams."
+     }
+    ]
    },
    {
     "debut": 1200,
     "fin": 1500,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cet extrait se concentre sur l'analyse pratique de la phase de lane dès le chargement de la partie. Le commentateur explique l'importance de déterminer la 'win condition' de sa lane en fonction des héros présents et de leurs forces respectives. Il prend l'exemple d'un duo Paradox et Warden contre Bebop et Yamato, soulignant comment un changement de lane adverse (Bebop passant au milieu) modifie la stratégie. La tactique recommandée consiste à utiliser la portée de Paradox et ses grenades pour contrôler l'espace et forcer le push de la tour. L'utilisation des éléments du décor, comme les camions en mid-lane, est présentée comme essentielle pour dicter les échanges à courte portée. Enfin, l'anticipation des objets de contre, comme Rebuttal face à Bebop, est illustrée comme un facteur clé de victoire."
+    "resume": "L'extrait présente une analyse approfondie de la phase de lane dans Deadlock. L'auteur insiste sur le fait que la victoire commence dès le chargement de la partie par l'identification de la win condition spécifique au matchup. En prenant l'exemple d'un duo Paradox et Shiv, il montre comment adapter sa stratégie en fonction des adversaires et de leurs déplacements sur la carte. Il propose une répartition des rôles claire : un héros se concentre sur le poke tandis que l'autre gère la wave pour mettre la pression sur le Guardian. L'analyse spatiale est cruciale, notamment au milieu de la carte où les camions offrent des opportunités de combats au corps à corps. L'auteur explique comment utiliser ces éléments de décor pour forcer des échanges avantageux si le héros est plus fort en combat rapproché. Enfin, il mentionne l'importance de l'itemisation réactive pour contrer des héros spécifiques.",
+    "deroule": [
+     {
+      "minute": "20:00",
+      "quoi": "Introduction aux exemples en jeu pour appliquer les concepts théoriques."
+     },
+     {
+      "minute": "20:15",
+      "quoi": "Transition de l'explication sur tableau blanc vers le gameplay réel."
+     },
+     {
+      "minute": "20:30",
+      "quoi": "Explication de l'importance de comprendre la win condition de sa lane dès le départ."
+     },
+     {
+      "minute": "20:45",
+      "quoi": "Comparaison de la connaissance des matchups à l'apprentissage d'un manuel scolaire."
+     },
+     {
+      "minute": "21:00",
+      "quoi": "Nécessité de construire une base de connaissances sur chaque interaction entre héros."
+     },
+     {
+      "minute": "21:15",
+      "quoi": "Analyse de la lane spécifique : Paradox et Shiv contre Yamato et Bebop."
+     },
+     {
+      "minute": "21:30",
+      "quoi": "Observation d'un lane swap ennemi : Bebop (Billy) arrive sur la lane."
+     },
+     {
+      "minute": "21:45",
+      "quoi": "Définition de la stratégie de duo : Paradox poke, Shiv clear la wave."
+     },
+     {
+      "minute": "22:00",
+      "quoi": "Fixation de l'objectif principal : prendre le Guardian adverse rapidement."
+     },
+     {
+      "minute": "22:15",
+      "quoi": "Capture d'écran de la configuration de la lane pour analyse détaillée."
+     },
+     {
+      "minute": "22:30",
+      "quoi": "Concept de la Frame 1 : déterminer où l'on gagne et où l'on perd."
+     },
+     {
+      "minute": "22:45",
+      "quoi": "Analyse de la portée contre le combat rapproché (CQ) pour ce matchup."
+     },
+     {
+      "minute": "23:00",
+      "quoi": "Explication du contrôle d'espace via la Scrap Grenade de Shiv."
+     },
+     {
+      "minute": "23:15",
+      "quoi": "Analyse de l'impossibilité pour Bebop d'approcher la wave sans subir de dégâts."
+     },
+     {
+      "minute": "23:30",
+      "quoi": "Utilisation des camions sur la mid lane pour créer des avantages tactiques."
+     },
+     {
+      "minute": "23:45",
+      "quoi": "Positionnement stratégique derrière les obstacles pour forcer le combat rapproché."
+     },
+     {
+      "minute": "24:00",
+      "quoi": "Évaluation de la force de Shiv (Drifter) en combat rapproché par rapport aux ennemis."
+     },
+     {
+      "minute": "24:15",
+      "quoi": "Utilisation du décor comme couverture contre les attaques à distance."
+     },
+     {
+      "minute": "24:30",
+      "quoi": "Démonstration du combo dash et compétence 1 pour punir l'avancée ennemie."
+     },
+     {
+      "minute": "24:45",
+      "quoi": "Mention de l'objet Rebuttal comme contre direct aux capacités de Bebop."
+     }
+    ]
    },
    {
     "debut": 1500,
     "fin": 1800,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cet extrait se concentre sur la psychologie et la stratégie de la phase de lane, particulièrement au milieu. L'intervenant explique que les sbires y sont plus regroupés, facilitant le nettoyage de vague (wave clear) avec des capacités de zone comme les grenades. Il souligne l'importance d'identifier la condition de victoire de la lane, qui est souvent de détruire la tour adverse plutôt que de simplement échanger des coups. Un point clé est l'utilisation de l'avantage de régénération d'Infernus pour forcer des échanges, pendant que le partenaire s'occupe de la vague. Enfin, il conseille d'adapter ses achats d'objets, comme Monster Rounds, pour soutenir directement cet objectif de pression sur la tour."
+    "resume": "Cet extrait se concentre sur la psychologie et la stratégie de la phase de lane, particulièrement au milieu. L'auteur explique que les sbires au mid sont plus regroupés, ce qui rend les sorts de zone comme la grenade de Bebop extrêmement rentables pour obtenir la priorité. Il souligne l'importance de connaître les statistiques de son héros, prenant l'exemple d'Infernus dont la régénération de PV naturelle permet de gagner des échanges même en perdant plus de vie que l'adversaire. La mentalité recommandée est d'identifier immédiatement sa 'win condition' (souvent la tour au mid) et de presser chaque avantage mineur sans relâche. Il déconseille le poke inefficace qui permet à l'ennemi de se soigner, préférant un focus sur les structures. Enfin, il lie le choix des premiers objets, comme Monster Rounds, à l'objectif stratégique choisi pour dominer la lane.",
+    "deroule": [
+     {
+      "minute": "25:00",
+      "quoi": "Explication sur la disposition des sbires au mid : ils sont plus regroupés que sur les side lanes."
+     },
+     {
+      "minute": "25:15",
+      "quoi": "Démonstration de la Scrap Grenade de Bebop qui touche 3 à 4 sbires d'un coup au milieu."
+     },
+     {
+      "minute": "25:30",
+      "quoi": "Comparaison avec la Pulse Grenade de Paradox, jugée moins efficace pour le push rapide."
+     },
+     {
+      "minute": "25:45",
+      "quoi": "Pause du streamer pour gérer des publicités et préparer la suite de l'analyse."
+     },
+     {
+      "minute": "26:00",
+      "quoi": "Analyse des statistiques d'Infernus : il possède la plus haute régénération de PV de base du jeu (3.5)."
+     },
+     {
+      "minute": "26:15",
+      "quoi": "Conseil sur les trades avec Infernus : perdre un échange de PV est souvent gagnant grâce à sa régénération."
+     },
+     {
+      "minute": "26:30",
+      "quoi": "Stratégie de duo : Infernus agresse et encaisse pendant que son allié push la wave."
+     },
+     {
+      "minute": "26:45",
+      "quoi": "Critique du niveau de jeu adverse (Bebop et Paradox) qui ne réagissent pas correctement à la pression."
+     },
+     {
+      "minute": "27:00",
+      "quoi": "Philosophie de jeu : entrer en lane avec l'idée qu'on est meilleur et presser chaque petit avantage."
+     },
+     {
+      "minute": "27:15",
+      "quoi": "Définition de l'avantage mineur par le 'wave prio' (priorité sur la vague de sbires)."
+     },
+     {
+      "minute": "27:30",
+      "quoi": "Nuance sur le jeu à haut niveau : les pros savent mitiger les petits avantages adverses."
+     },
+     {
+      "minute": "27:45",
+      "quoi": "Observation : en bas rang, les joueurs s'effondrent dès qu'on applique une pression constante."
+     },
+     {
+      "minute": "28:00",
+      "quoi": "Action concrète : utiliser une compétence de zone sur la première wave pour la faire s'écraser sous la tour."
+     },
+     {
+      "minute": "28:15",
+      "quoi": "Priorisation des cibles : tirer sur le Guardian plutôt que sur les héros si la win condition est la tour."
+     },
+     {
+      "minute": "28:30",
+      "quoi": "Analyse de la win condition au mid : c'est presque toujours la destruction de la tour."
+     },
+     {
+      "minute": "28:45",
+      "quoi": "Critique du poke inutile : mettre 5 points de dégâts par balle ne sert à rien si l'ennemi peut reset."
+     },
+     {
+      "minute": "29:00",
+      "quoi": "Lien entre achats d'objets et win condition : Monster Rounds vs High Velocity."
+     },
+     {
+      "minute": "29:15",
+      "quoi": "Avantage des Monster Rounds pour le push et les dégâts aux structures."
+     },
+     {
+      "minute": "29:30",
+      "quoi": "Les deux raisons de perdre une lane : mauvaise lecture de la win condition ou erreur technique (parry)."
+     },
+     {
+      "minute": "29:45",
+      "quoi": "Conclusion : comprendre sa win condition garantit la victoire en lane dans la majorité des rangs."
+     }
+    ]
    },
    {
     "debut": 1800,
     "fin": 2100,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cette séquence de jeu Deadlock se concentre sur les stratégies avancées de phase de lane. L'auteur explique qu'un joueur de haut niveau peut dominer une lane même en infériorité numérique (1v2) contre des adversaires moins expérimentés. Un point clé abordé est l'alignement des achats d'objets, comme les Monster Rounds, avec des objectifs précis comme la destruction des tours. La vidéo illustre également la notion de 'knowledge check' et de gestion du tempo : en anticipant l'apparition des camps de jungle à 2 minutes, le joueur peut optimiser son économie et ses points de vie. Enfin, l'extrait souligne que l'avantage de PV (HP advantage) est le facteur le plus crucial en lane, surpassant même une légère avance en âmes."
+    "resume": "Dans cet extrait, le joueur explique comment dominer sa lane en synchronisant ses achats d'objets avec ses objectifs, comme l'utilisation de Monster Rounds pour détruire rapidement la tour. Il détaille un cycle de jeu efficace consistant à pousser la wave avec des capacités pour obtenir la priorité et attaquer la structure adverse. L'analyse porte ensuite sur la gestion des imprévus, comme l'engagement soudain d'un allié, et l'importance de ne pas tunnel vision sur la tour. Le joueur démontre comment créer un avantage de PV (HP advantage) en acceptant des trades calculés contre des héros à faible pression de kill. Enfin, il illustre la notion de tempo en profitant d'un trajet vers le shop pour farmer la jungle et reset ses PV, tout en laissant la wave à son allié pour maximiser l'économie globale de l'équipe.",
+    "deroule": [
+     {
+      "minute": "30:00",
+      "quoi": "Discussion sur le contrôle de lane : un excellent joueur peut 1v2 contre des joueurs moins gradés."
+     },
+     {
+      "minute": "30:20",
+      "quoi": "L'importance de la synergie entre les achats d'objets et les intentions de jeu."
+     },
+     {
+      "minute": "30:40",
+      "quoi": "Exemple concret : achat de Monster Rounds pour mettre la pression sur la tour et gagner la priorité de wave."
+     },
+     {
+      "minute": "31:00",
+      "quoi": "Cycle répétitif : pousser la wave avec une grenade, obtenir la priorité, tirer sur la tour."
+     },
+     {
+      "minute": "31:25",
+      "quoi": "Apparition d'une variable aléatoire : l'allié Drifter se téléporte pour attaquer Paradox."
+     },
+     {
+      "minute": "31:45",
+      "quoi": "Analyse d'une erreur : recharger pour tirer sur la tour au lieu d'aider l'allié ou de fuir."
+     },
+     {
+      "minute": "32:10",
+      "quoi": "Concept de 'knowledge check' : dash loin de Billy pour éviter les tirs dans le dos."
+     },
+     {
+      "minute": "32:35",
+      "quoi": "Décision de trade avec Billy car il n'a pas de potentiel de kill immédiat sur Paradox."
+     },
+     {
+      "minute": "33:00",
+      "quoi": "Retraite complète dès que l'ennemi Paradox apparaît à l'écran."
+     },
+     {
+      "minute": "33:20",
+      "quoi": "Gestion du tempo : la wave est au milieu, les camps de jungle vont apparaître à 2:00."
+     },
+     {
+      "minute": "33:40",
+      "quoi": "Optimisation du trajet : vider un camp de jungle sur le chemin du retour au shop."
+     },
+     {
+      "minute": "34:00",
+      "quoi": "Reset complet des PV pendant que l'allié Drifter récupère la wave de lane."
+     },
+     {
+      "minute": "34:25",
+      "quoi": "Résultat de la manœuvre : Paradox est full PV face à un Billy entamé."
+     },
+     {
+      "minute": "34:45",
+      "quoi": "Conclusion sur l'avantage de PV, qualifié d'avantage doré en lane."
+     }
+    ]
    },
    {
     "debut": 2100,
     "fin": 2400,
     "modele": "gemini-3-flash-preview",
-    "resume": "Dans cet extrait, le narrateur explique comment exploiter un avantage de points de vie (PV) durant la phase de lane. Il souligne que contrairement aux héros qui peuvent se régénérer, les dégâts infligés aux tours sont permanents. Lorsqu'un joueur domine en PV, il doit maintenir une pression constante pour soit tuer l'adversaire (lethal), soit détruire la tour, plutôt que de farmer passivement la jungle. L'exemple montre comment la peur de perdre une tour prématurément pousse l'ennemi à commettre des erreurs de placement fatales. Enfin, il conseille de ne pas mourir pour achever une tour déjà condamnée, car sa destruction est inévitable si l'avantage est conservé."
+    "resume": "Cet extrait détaille comment exploiter un avantage de PV en phase de lane pour détruire les structures. Le concept clé, nommé 'Golden Tip', souligne que contrairement aux héros, les Guardians ne régénèrent pas leur santé. Le joueur doit donc utiliser son poke damage pour soit tuer l'adversaire, soit entamer la tour. L'auteur déconseille de farmer la jungle ou les caisses lorsqu'on a l'avantage, préférant maintenir une pression constante qui brise le mental de l'ennemi et le force à l'erreur. Enfin, il rappelle qu'il est inutile de mourir pour porter le dernier coup à une tour déjà très basse, car sa destruction est inévitable à court terme.",
+    "deroule": [
+     {
+      "minute": "35:00",
+      "quoi": "Explication de la psychologie de l'avantage de PV en lane : l'ennemi a peur ou donne des souls."
+     },
+     {
+      "minute": "35:15",
+      "quoi": "Démonstration d'un avantage de PV massif contre deux adversaires."
+     },
+     {
+      "minute": "35:30",
+      "quoi": "Utilisation de l'avantage pour frapper le Guardian adverse sans que l'ennemi puisse riposter."
+     },
+     {
+      "minute": "35:45",
+      "quoi": "Passage au tableau blanc pour introduire le 'Golden Tip' de la phase de lane."
+     },
+     {
+      "minute": "36:15",
+      "quoi": "Écriture du principe fondamental : les ennemis régénèrent leur vie, mais pas les tours."
+     },
+     {
+      "minute": "36:45",
+      "quoi": "Analyse de l'utilité du poke damage : préparer un kill ou détruire la tour."
+     },
+     {
+      "minute": "37:15",
+      "quoi": "Conseil sur l'économie : ne pas farmer les caisses ou les camps quand on a l'avantage de PV."
+     },
+     {
+      "minute": "37:45",
+      "quoi": "Distinction entre les héros de dive (Yamato, Apollo) et les autres (Bebop)."
+     },
+     {
+      "minute": "38:15",
+      "quoi": "Retour au gameplay : la pression sur la tour force l'adversaire à s'exposer à découvert."
+     },
+     {
+      "minute": "38:45",
+      "quoi": "Le Guardian ennemi est réduit à 1 PV grâce à la pression constante."
+     },
+     {
+      "minute": "39:15",
+      "quoi": "Nouveau conseil au tableau : ne jamais mourir pour achever une tour déjà condamnée."
+     },
+     {
+      "minute": "39:45",
+      "quoi": "Explication sur l'inéluctabilité de la mort d'une tour basse en PV."
+     }
+    ]
    }
   ]
  },
@@ -66,828 +610,1746 @@
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Au cours de la phase de lane pour évaluer l'état de sa voie.",
-   "conseil": "Considérez que vous gagnez votre lane si vous créez un écart économique net (souls) en votre faveur et que vous détruisez la tour adverse dans un délai raisonnable.",
-   "erreur": "Se concentrer uniquement sur la prise de tour sans prêter attention au retard économique en souls.",
-   "passage": "What does it mean to win lane? Have a greater economy net than the enemy players",
-   "seconde": 210,
+   "situation": "Tu cherches à t'améliorer au-delà des bases du jeu.",
+   "conseil": "Apprends des tactiques avancées qui ne sont pas expliquées dans les guides basiques pour garantir tes victoires contre des joueurs moins expérimentés.",
+   "erreur": "Se contenter de suivre les guides de base pour débutants.",
+   "passage": "Advanced tactics and tips that you can use to guarantee win your lanes",
+   "seconde": 15,
    "vu": null,
-   "theme": "lane",
-   "importance": 3,
-   "details": "L'auteur définit le gain de lane sur son tableau blanc avec deux critères : 'Have a greater economy net than the enemy players (2v2)' et 'Take the enemy tower at a reasonable time'. La victoire en lane combine la domination économique et la conversion en prise de structure.",
-   "pourquoi": "Une meilleure économie permet d'acheter des objets clés pour maintenir la pression et détruire les structures ennemies."
+   "theme": "etat_d_esprit",
+   "importance": 1,
+   "details": "Le but est de maîtriser des concepts que les autres ignorent pour créer un écart de niveau.",
+   "pourquoi": "La connaissance des mécaniques cachées ou avancées donne un avantage psychologique et technique.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Lorsque votre propre tour tombe en premier mais que vous possédez une avance en souls.",
-   "conseil": "Utilisez vos avantages de ressources (ultime, objets, vie, boost de tyrolienne) pour forcer la tour ennemie même si votre tour a été détruite en premier.",
-   "erreur": "Rendu passif ou abandonner la pression sur la tour adverse dès que sa propre tour est détruite.",
-   "passage": "Even if your tower dies first, if you are ahead in souls you can force the enemy tower with some kind of advantage",
-   "seconde": 241,
+   "situation": "Tu souhaites suivre tes progrès et analyser tes performances réelles.",
+   "conseil": "Utilise des outils de statistiques comme Statlocker.gg pour vérifier ton taux de victoire en lane et ton efficacité en souls.",
+   "erreur": "Se fier uniquement au résultat final de la partie (victoire/défaite) pour juger sa phase de lane.",
+   "passage": "I'm going to show you guys my lane win rates",
+   "seconde": 60,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "Eternus montre ses propres stats (60% win lane) pour prouver l'efficacité de sa méthode.",
+   "pourquoi": "Les données objectives sont plus fiables que le ressenti pour identifier ses faiblesses.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues contre des joueurs de différentes régions ou de haut niveau.",
+   "conseil": "Observe attentivement le style de jeu en lane, notamment la rigueur des joueurs européens qui sont réputés plus forts sur cet aspect.",
+   "erreur": "Sous-estimer l'importance de la phase de lane par rapport au mid-game.",
+   "passage": "EU players are generally better at laning",
+   "seconde": 120,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 1,
+   "details": "Eternus mentionne que la compétition en EU est plus rude en phase de lane qu'en NA.",
+   "pourquoi": "Comprendre le niveau de jeu global aide à ajuster son propre niveau d'exigence en lane.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu débutes ta partie et tu veux définir tes objectifs.",
+   "conseil": "Garde en tête les deux critères de réussite : finir avec plus d'argent que l'adversaire et avoir fait tomber sa tour.",
+   "erreur": "Ne pas avoir d'objectif précis en lane et se contenter de réagir aux actions de l'ennemi.",
+   "passage": "What does it mean to win lane?",
+   "seconde": 180,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "C'est la définition stricte de \"gagner sa lane\" selon les meilleurs joueurs.",
+   "pourquoi": "Avoir une vision claire des objectifs évite de s'éparpiller dans des actions inutiles.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en phase de lane et tu cherches à évaluer ta performance par rapport à l'adversaire.",
+   "conseil": "Priorise l'accumulation d'une valeur nette en souls supérieure à celle de tes adversaires directs. Ne te fie pas uniquement au score de kills.",
+   "erreur": "Penser que tu perds la lane juste parce que tu n'as pas fait de kill alors que tu as plus de souls.",
+   "passage": "Have a greater economy net than the enemy players",
+   "seconde": 210,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "Dans un format 2v2, compare la somme des souls de ton duo à celle du duo adverse. C'est l'indicateur principal de domination selon Eternus.",
+   "pourquoi": "Une meilleure économie permet d'acheter des objets plus puissants plus tôt, créant un effet boule de neige.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues sur une lane en duo (2v2).",
+   "conseil": "Coordonne ton économie avec ton partenaire pour vous assurer que votre cumul de souls dépasse celui du duo adverse.",
+   "erreur": "Ignorer les souls de son partenaire et ne regarder que son propre score.",
+   "passage": "Greater economy net than the enemy players (2v2)",
+   "seconde": 220,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "La victoire en 2v2 se calcule sur l'économie globale du duo, pas seulement sur un joueur.",
+   "pourquoi": "Un duo avec une économie répartie ou un carry très en avance peut dominer la lane plus facilement.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "La phase de lane progresse et les structures commencent à subir des dégâts.",
+   "conseil": "Détruis le Guardian ennemi à un moment raisonnable pour valider ta victoire sur la lane. Ne te contente pas de farmer indéfiniment.",
+   "erreur": "Ignorer la tour ennemie alors que tu as l'avantage, ce qui permet à l'adversaire de revenir dans la partie.",
+   "passage": "Take the enemy tower at a reasonable time",
+   "seconde": 237,
    "vu": null,
    "theme": "objectifs",
    "importance": 3,
-   "details": "L'auteur énumère les fenêtres d'avantage exploitables : avantage d'ultime (ult advantage), avantage de souls, avantage d'objets (item advantage), avantage de points de vie (HP advantage) et avantage de boost de tyrolienne (zip boost advantage). Ces facteurs permettent d'imposer un combat sous la tour adverse.",
-   "pourquoi": "L'avance économique ou de compétences permet de gagner un affrontement sous la tour ennemie et de compenser la perte de sa propre structure."
+   "details": "La prise de la tour est le deuxième pilier d'une lane gagnée, car elle libère de l'espace sur la carte.",
+   "pourquoi": "Prendre la tour donne un avantage stratégique et financier immédiat à toute l'équipe.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Pendant tous les affrontements directs en phase de lane.",
-   "conseil": "Identifiez en permanence quelle ressource (vie, ultime, objets, tyrolienne) vous donne un avantage temporaire pour initier une action favorable.",
-   "erreur": "Ne prendre en compte que le total de souls sans surveiller les temps de recharge des ultimes ou les barres de vie.",
-   "passage": "if you are ahead of the enemy in any of these resources at a time, it can be an advantage for you even if you're behind on some other ones",
+   "situation": "Ton Guardian vient de tomber avant celui de l'adversaire.",
+   "conseil": "Garde ton calme et vérifie ton avance en souls. Si tu es devant en économie, tu peux toujours gagner la lane en forçant leur tour juste après.",
+   "erreur": "Abandonner la lane ou paniquer dès que ton Guardian est détruit.",
+   "passage": "Even if your tower dies first, if you are ahead in souls you can force the enemy tower",
+   "seconde": 245,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "La perte de la tour n'est pas une défaite définitive si tes ressources (souls) sont supérieures.",
+   "pourquoi": "L'avantage en souls compense la perte structurelle et permet de contre-attaquer efficacement.",
+   "phase": "lane",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu possèdes un avantage (souls, ult ou items) et la wave est proche de la tour ennemie.",
+   "conseil": "Force la destruction du Guardian ennemi en utilisant ton avantage spécifique. Ne laisse pas la lane stagner.",
+   "erreur": "Jouer de manière trop passive alors que tu as les ressources pour conclure l'objectif.",
+   "passage": "You can force the enemy tower with some kind of advantage",
+   "seconde": 247,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "Eternus explique qu'avec un avantage, on peut \"forcer\" la tour même dans des conditions a priori défavorables.",
+   "pourquoi": "Prendre la tour termine la phase de lane à ton avantage et te permet de décaler ailleurs.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as une avance en souls mais tu hésites à push.",
+   "conseil": "Transforme ton avance économique en pression structurelle immédiate. Ne laisse pas l'adversaire farmer pour rattraper son retard.",
+   "erreur": "Farmer la jungle alors que tu pourrais détruire le Guardian adverse avec ton avantage actuel.",
+   "passage": "If you are ahead in souls you can force the enemy tower",
+   "seconde": 250,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "L'avance en souls est le moteur qui permet de forcer les objectifs.",
+   "pourquoi": "Plus tu attends, plus l'adversaire a de chances de réduire l'écart grâce au farm passif.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as débloqué ton ultime avant tes adversaires directs.",
+   "conseil": "Utilise immédiatement ton avantage d'ultime pour forcer un combat ou mettre la pression sur le Guardian ennemi.",
+   "erreur": "Attendre trop longtemps pour utiliser son ultime alors que l'adversaire va bientôt débloquer le sien.",
+   "passage": "Ult advantage",
+   "seconde": 255,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "L'avantage d'ultime est l'un des leviers cités pour compenser une perte de tour ou accélérer une victoire.",
+   "pourquoi": "L'ultime offre un pic de puissance temporaire que l'adversaire ne peut pas contrer s'il ne l'a pas encore.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as accumulé assez de souls pour acheter un objet clé avant ton opposant.",
+   "conseil": "Identifie le moment où tu as un avantage d'objet significatif et sers-t'en pour dicter les échanges (trades) sur la lane.",
+   "erreur": "Avoir beaucoup de souls non dépensées alors que tu pourrais avoir un avantage d'objet immédiat.",
+   "passage": "Item advantage",
+   "seconde": 258,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "L'avantage d'objet est un facteur déterminant pour forcer la tour ennemie.",
+   "pourquoi": "Un objet supplémentaire peut changer radicalement l'issue d'un duel ou d'un poke.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as réussi à poke l'adversaire et il lui reste peu de points de vie.",
+   "conseil": "Exploite ton avantage de points de vie (HP) pour zoner l'ennemi et l'empêcher de farmer les orbes.",
+   "erreur": "Laisser un ennemi bas en vie farmer gratuitement sous sa tour sans lui mettre de pression.",
+   "passage": "HP advantage",
+   "seconde": 260,
+   "vu": null,
+   "theme": "combat",
+   "importance": 1,
+   "details": "L'avantage de HP permet de prendre des risques calculés pour détruire le Guardian.",
+   "pourquoi": "Un ennemi bas en vie doit jouer défensivement, te laissant le contrôle total de la wave.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu as utilisé ton boost de zipline et il est disponible alors que celui de l'ennemi est en cooldown.",
+   "conseil": "Utilise ton avantage de Zip boost pour revenir plus vite sur la lane ou pour effectuer une rotation agressive.",
+   "erreur": "Gaspiller son Zip boost sans raison tactique valable.",
+   "passage": "Zip boost advantage",
+   "seconde": 262,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "Le Zip boost est listé comme une ressource tactique à surveiller pour gagner sa lane.",
+   "pourquoi": "Arriver plus vite sur une wave permet de maintenir la pression et d'éviter de perdre des souls sous tour.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en plein milieu de la phase de lane.",
+   "conseil": "Gère activement tes ressources (vie, stamina, cooldowns) pour maintenir une pression constante sans devoir back inutilement.",
+   "erreur": "Négliger la gestion de ses ressources et se retrouver sans stamina ou vie au moment d'un push.",
+   "passage": "Resources that play into the laning phase",
    "seconde": 280,
    "vu": null,
-   "theme": "economie",
+   "theme": "lane",
    "importance": 2,
-   "details": "L'auteur explique que la phase de lane se découpe en plusieurs ressources distinctes. Être en retard sur un aspect (comme le nombre de souls) peut être compensé si l'on possède un autre avantage immédiat (par exemple avoir son ultime disponible quand l'adversaire l'a consommé).",
-   "pourquoi": "Chaque ressource offre une fenêtre d'opportunité spécifique pour prendre un échange victorieux ou forcer un objectif."
+   "details": "Le cumul de petits avantages de ressources mène à la victoire de la lane.",
+   "pourquoi": "Chaque ressource économisée ou mieux utilisée que l'adversaire crée une opportunité de trade gagnant.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Quand vous avez tué l'adversaire en lane et qu'il réutilise son zip boost pour revenir immédiatement.",
-   "conseil": "Maintenez une pression maximale sur l'ennemi. Comme il a déjà consommé son zip boost et qu'il est potentiellement encore bas en vie, il ne peut plus retourner à la base sans perdre énormément de temps.",
-   "erreur": "Laisser l'adversaire respirer ou farmer tranquillement après qu'il a réutilisé son zip boost.",
-   "passage": "Zip boost advantage is something a lot of people don't pay attention to",
+   "situation": "Tu cherches à savoir si tu as gagné ta phase de lane.",
+   "conseil": "Vérifie si tu as un avantage net dans l'un de ces domaines : économie de souls, items, HP, ou disponibilité du zip boost.",
+   "erreur": "Croire que la lane est gagnée juste parce que la tour ennemie est tombée, sans regarder l'écart de souls.",
+   "passage": "Have a greater economy net than the enemy players",
    "seconde": 300,
    "vu": null,
    "theme": "lane",
    "importance": 3,
-   "details": "L'avantage de zip boost est un élément très sous-estimé en lane. Si l'ennemi meurt et claque son zip pour revenir vite, sa barre de vie n'est souvent pas entièrement remontée et il n'a plus d'option de reset rapide.",
-   "pourquoi": "Sans zip boost disponible, l'ennemi ne peut plus effectuer de retour gratuit à la base pour se régénérer sans abandonner la lane."
+   "details": "L'avantage en souls permet de forcer le Guardian ennemi même si ton propre Guardian tombe en premier.",
+   "pourquoi": "Gagner une lane ne se résume pas à détruire la tour, mais à accumuler des ressources supérieures à l'adversaire.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu viens de tuer l'ennemi, il revient avec son zip boost mais il est encore bas en HP.",
+   "conseil": "Maintiens une pression constante et ne le laisse pas reset ses points de vie.",
+   "erreur": "Laisser l'ennemi farmer tranquillement sous sa tour alors qu'il est vulnérable.",
+   "passage": "If you kill the enemy they zip boost back and now they're low HP, they can't reset anymore",
+   "seconde": 310,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "S'il a déjà utilisé son zip boost, il ne peut plus faire l'aller-retour rapidement vers sa base.",
+   "pourquoi": "L'ennemi est coincé sur la lane avec peu de vie et sans moyen de transport rapide.",
+   "phase": "lane",
+   "etat": "devant"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Quand vous êtes contraint de jouer défensivement sur votre lane.",
-   "conseil": "Associez toujours la défense de lane au développement de votre économie en faisant des caisses ou des camps de jungle. Défendre sans accumuler de ressources revient simplement à perdre du temps et la partie.",
-   "erreur": "Subir sous sa tour sans casser de caisses ni prendre de camps neutres à proximité.",
-   "passage": "When you are defending, you have to be building economy at the same time",
+   "situation": "Tu es forcé de jouer défensivement sous ton Guardian.",
+   "conseil": "Utilise ce temps pour farmer les caisses (boxes) et les camps de jungle proches systématiquement.",
+   "erreur": "Se contenter de regarder la wave s'écraser sur la tour sans chercher d'autres sources de revenus.",
+   "passage": "When you are defending you have to be building economy at the same time",
    "seconde": 345,
    "vu": null,
    "theme": "economie",
-   "importance": 3,
-   "details": "Quand l'ennemi met la pression sur votre tour, cela vous donne un léger surplus de temps pour casser des caisses (boxes) ou faire des camps neutres par rapport à l'équipe adverse.",
-   "pourquoi": "Être sur la défensive n'a d'intérêt que si vous gagnez un avantage économique parallèle (souls/objets). Sinon, la défaite sur la lane est inévitable."
+   "importance": 2,
+   "details": "La défense n'est utile que si elle sert à construire ton économie en parallèle.",
+   "pourquoi": "Rester passif sous la tour sans farmer de ressources supplémentaires te fera perdre l'avantage sur le long terme.",
+   "phase": "lane",
+   "etat": "derriere"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Pour évaluer votre situation globale durant la phase de laning.",
-   "conseil": "Assurez-vous d'avoir l'avantage dans au moins un domaine (économie, HP, ultis, objets, pression) à tout moment. Il est impossible de gagner la lane si vous êtes dominé sur tous les aspects simultanément.",
-   "erreur": "Continuer à jouer passivement une lane où l'on perd sur tous les tableaux en espérant un miracle.",
-   "passage": "You need to be winning in some way always. You can never lose at every aspect of the lane",
+   "situation": "L'ennemi met une grosse pression sur ton Guardian.",
+   "conseil": "Profite du fait que l'ennemi est occupé à taper ta structure pour aller voler les caisses aux alentours.",
+   "erreur": "Rester collé à la tour en attendant que l'ennemi finisse de la frapper.",
+   "passage": "They're pressuring your tower giving you slightly more time to do boxes",
+   "seconde": 375,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "L'ennemi perd du temps sur la structure, ce qui t'ouvre des fenêtres de farm sécurisées.",
+   "pourquoi": "Cela compense la perte de contrôle de la lane par un gain économique.",
+   "phase": "lane",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu analyses ton état actuel dans la lane.",
+   "conseil": "Identifie au moins un domaine où tu bats l'adversaire ; tu ne peux pas gagner si tu perds sur tous les aspects du jeu.",
+   "erreur": "Continuer à jouer de la même manière alors que l'ennemi a l'avantage en souls, items et HP.",
+   "passage": "You can never lose at every aspect of the lane and then try to win the lane",
    "seconde": 435,
    "vu": null,
    "theme": "lane",
    "importance": 3,
-   "details": "Loi fondamentale de la lane : pour l'emporter, il faut impérativement battre l'ennemi sur au moins un axe stratégique. Espérer que l'ennemi se trompe ou feed sous tour sans créer d'avantage actif ne fonctionne pas.",
-   "pourquoi": "Si vous perdez sur tous les plans (souls, HP, objets, ultis, zip), vous n'avez aucun moyen de renverser la lane depuis cette position."
+   "details": "Les domaines sont : souls, items, HP, cooldowns d'ultimes.",
+   "pourquoi": "Si tu es derrière partout, tu ne fais qu'espérer une erreur grossière de l'adversaire (feed).",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Quand vous êtes dans une lane difficile où vous perdez le farm.",
-   "conseil": "Forcez des échanges agressifs ou des agressions directes pour affaiblir les adversaires ou les empêcher de prendre des caisses, afin de créer un avantage relatif d'HP ou de perturbation d'économie.",
-   "erreur": "Rester passif et laisser l'ennemi accumuler de l'économie et des caisses sans opposition.",
-   "passage": "I will just run it down to get them low or stop them from doing boxes",
+   "situation": "Tu perds ta lane et l'ennemi essaie de prendre les caisses ou les camps.",
+   "conseil": "N'hésite pas à échanger tes HP (trade) ou même à mourir stratégiquement pour infliger des dégâts et les empêcher de farmer les bonus.",
+   "erreur": "Laisser l'ennemi prendre tous les camps de jungle sans aucune contestation.",
+   "passage": "I will just like run it down and feed to get them low or to stop them from doing boxes",
    "seconde": 465,
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "En agressant l'ennemi pour lui infliger des dégâts ou l'empêcher de farmer les caisses, vous créez une menace active qui compense la perte pure de creeps.",
-   "pourquoi": "Cela permet d'établir au moins un axe d'avantage au lieu de subir sur l'ensemble des métriques de la lane."
+   "details": "Le but est de réduire leur avantage en les forçant à reculer ou en les mettant low HP.",
+   "pourquoi": "Cela crée un petit avantage ou stoppe l'hémorragie au lieu de subir passivement.",
+   "phase": "lane",
+   "etat": "derriere"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Quand votre lane est définitivement perdue.",
-   "conseil": "Décalez (gank) sur une autre lane pour créer du surnombre et récupérer des éliminations, tout en laissant votre coéquipier de lane en solo farm d'âmes.",
-   "erreur": "Rester bloqué à deux sur une lane perdue d'avance au lieu d'impacter le reste de la carte.",
+   "situation": "Ta lane est devenue impossible à tenir.",
+   "conseil": "Quitte ta lane pour aller gank une autre lane et te remettre dans le jeu via des kills.",
+   "erreur": "S'obstiner à rester sur une lane où tu te fais dominer sans espoir de retour.",
    "passage": "You can gank from losing lanes and get yourself back in the game",
    "seconde": 480,
    "vu": null,
    "theme": "macro",
    "importance": 3,
-   "details": "Le gank depuis une lane perdue apporte de l'or d'élimination à vous-même et à la lane visitée, tout en permettant à votre coéquipier restant de toucher l'intégralité des souls des creeps sur votre lane d'origine.",
-   "pourquoi": "C'est l'un des meilleurs moyens de se remettre dans le jeu après avoir concédé le premier sang ou pris du retard."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Avant de décider de quitter sa lane pour aller ganker ailleurs.",
-   "conseil": "Analysez si le coéquipier laissé seul sera capable de tenir la tour sans mourir sous un plongeon (dive) adverse en 1v2.",
-   "erreur": "Partir en gank sans prévenir ou sans vérifier si son coéquipier peut survivre solo.",
-   "passage": "Will he get 1v2 dived and die, or will he be able to hold the tower down by himself?",
-   "seconde": 515,
-   "vu": null,
-   "theme": "macro",
-   "importance": 2,
-   "details": "Posez-vous la question : le coéquipier a-t-il la santé et les ressources nécessaires pour rester en sécurité sous tour, ou va-t-il se faire éliminer immédiatement sans vous ?",
-   "pourquoi": "Un gank n'est pas rentable si votre coéquipier meurt et concède une élimination facile ainsi que la tour immédiatement sans contrepartie."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Quand vous défendez une tour sur une lane largement dominée par l'ennemi.",
-   "conseil": "Évaluez si la tour est condamnée à tomber dans les 2 minutes à venir malgré votre présence. Si la perte de la tour est inévitable, abandonnez-la immédiatement pour impacter la carte ailleurs.",
-   "erreur": "S'obstiner à défendre une tour inéluctablement perdue au lieu d'aller créer de la valeur ailleurs.",
-   "passage": "If the loss is inevitable, then you might as well just lose now to do something else",
-   "seconde": 545,
-   "vu": null,
-   "theme": "macro",
-   "importance": 3,
-   "details": "Si l'adversaire a trop d'avantages (souls, ultis, objets, HP, zip boost), rester en défense ne fait que retarder l'échéance tout en vous faisant perdre votre temps. Dites à votre coéquipier d'abandonner la tour et de farmer prudemment en retrait.",
-   "pourquoi": "Rester sur une lane qu'on ne peut pas sauver est du temps perdu où vous ne gagnez rien et continuez de vous faire distancer."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "En début de partie, quelle que soit la classe ou le rôle du héros (carry, support, etc.).",
-   "conseil": "Appliquer les principes de philosophie de lane à l'ensemble des héros sans exception.",
-   "erreur": "Penser que la philosophie de gestion de lane ou les ganks ne concernent que les supports ou certains types de héros.",
-   "passage": "It applies to every character in the game... From a losing position I'll gank on any champ.",
-   "seconde": 600,
-   "vu": null,
-   "theme": "lane",
-   "importance": 2,
-   "details": "Le streamer précise que la philosophie de lane et les règles de décision de gank s'appliquent à tous les personnages du jeu (Wraith, Yamato, Drifter, Rat King, etc.), quel que soit leur rôle.",
-   "pourquoi": "Même depuis une position défavorable, n'importe quel héros a intérêt à effectuer un gank s'il ne peut plus rien tirer de sa lane."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "À partir de 3 minutes de jeu sur la lane.",
-   "conseil": "Faire les caisses dès qu'elles deviennent disponibles à 3 minutes.",
-   "erreur": "Ignorer les caisses qui apparaissent à 3 minutes de jeu.",
-   "passage": "Do boxes at 3 minutes",
-   "seconde": 642,
-   "vu": null,
-   "theme": "economie",
-   "importance": 3,
-   "details": "Noté dans la liste 'Tips for noobs' sur le tableau blanc : 'Do boxes at 3 minutes'.",
-   "pourquoi": "Maximiser l'économie et accumuler des ressources bonus rapidement en début de partie."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Dès que le camp de monstres neutres de 2 minutes réapparaît sur votre lane.",
-   "conseil": "Ne jamais céder votre camp de 2 minutes à l'adversaire, sauf s'il est totalement impossible d'inverser le rapport de force.",
-   "erreur": "Laisser l'ennemi prendre gratuitement votre camp de 2 minutes alors qu'on pourrait le contester ou le sécuriser.",
-   "passage": "Don't concede your 2 minute camp ever unless you have to",
-   "seconde": 648,
-   "vu": null,
-   "theme": "economie",
-   "importance": 3,
-   "details": "Sur le tableau blanc : 'Don't concede your 2 minute camp ever unless you have to (i.e. you can never win)'.",
-   "pourquoi": "Donner les camps neutres proches à l'ennemi accroît son avantage économique et détruit le vôtre."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Lorsque vous perdez lourdement votre lane et ne pouvez plus récupérer par le farm classique.",
-   "conseil": "Déplacez-vous pour ganker une autre lane plutôt que d'attendre passivement sous tour en perdant lentement.",
-   "erreur": "Rester figé sur sa lane perdante et subir les vagues sans rien tenter d'autre.",
-   "passage": "If you are losing badly and cannot recover, just gank instead of standing there and slowly losing",
-   "seconde": 665,
-   "vu": null,
-   "theme": "macro",
-   "importance": 3,
-   "details": "Règle notée sur le tableau blanc : 'If you are losing badly and cannot recover, just gank instead of standing there and slowly losing'.",
-   "pourquoi": "Rester immobile en lane défavorable sans pouvoir farm vous fait perdre de la valeur à chaque seconde sans aucune contrepartie."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Dans toute phase de jeu de Deadlock pour évaluer vos options stratégiques.",
-   "conseil": "Gérer vos deux ressources fondamentales : la puissance de votre personnage (capacités, souls, items) et votre TEMPS.",
-   "erreur": "Oublier que le temps est une ressource et gaspiller des minutes de jeu à ne rien faire en lane.",
-   "passage": "There's two real resources in the grand scheme of a Deadlock game: A. Your character strength, B. Time.",
-   "seconde": 695,
-   "vu": null,
-   "theme": "macro",
-   "importance": 3,
-   "details": "Le streamer détaille les 2 ressources fondamentales : A. Your character strength (compétences, cooldowns, âmes, objets), B. Time. Même avec un personnage en retard, le TEMPS reste une ressource active car le héros est physiquement sur la carte.",
-   "pourquoi": "Le temps permet de créer de l'action ailleurs si la puissance du personnage ne permet plus de tenir en 1v1 ou 2v2 sur la lane."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Pour évaluer précisément si l'on est dans une situation de lane perdante ('losing position').",
-   "conseil": "Identifier le déficit parmi les différents avantages clés : Ult, Souls, Items, HP, Zip Boost ou Tour.",
-   "erreur": "Évaluer si une lane est perdue uniquement en regardant si la tour est tombée ou non.",
-   "passage": "Losing in general is the position when you're at a deficit of any of these things... ult, soul, item, HP advantage.",
-   "seconde": 815,
-   "vu": null,
-   "theme": "lane",
-   "importance": 2,
-   "details": "Être en 'losing position' signifie cumuler un retard sur plusieurs de ces indicateurs clés (Ult advantage, Soul advantage, Item advantage, HP advantage, Zip boost advantage, Tower). Si le cumul de déficits vous empêche de défendre votre tour ou de contester les sbires, la lane est considérée comme perdue.",
-   "pourquoi": "Comprendre où se situe le déficit permet de décider immédiatement s'il faut pivoter (ganker, farm la jungle) plutôt que de s'entêter."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Lors d'un début de lane difficile où l'ennemi a un net avantage.",
-   "conseil": "Stopper l'hémorragie très tôt (cut the bleeding) en sécurisant le camp neutre puis en zippant ailleurs pour réinvestir son temps.",
-   "erreur": "Continuer à s'exposer sur la lane alors que le rapport de force est déjà rompu.",
-   "passage": "I choose to cut the bleeding very, very early... after we took this camp at the 2 minute mark you see me zipping away.",
-   "seconde": 885,
-   "vu": "Le joueur bat en retraite vers un camp neutre pour se réapprovisionner et utilise ensuite la ligne de zip pour se déplacer rapidement vers une autre zone plus sûre.",
-   "theme": "lane",
-   "importance": 3,
-   "details": "Exemple montré en VOD avec Shiv à 2 minutes de jeu : après avoir nettoyé le camp de 2 minutes, le joueur prend directement le zipline pour s'éloigner et éviter d'alimenter l'avantage ennemi par des morts répétées.",
-   "pourquoi": "Rester sous la pression directe en subissant du harcèlement mène à la mort ('feed') et à la perte totale d'économie."
-  },
-  {
-   "heros": "Paradox",
-   "type": "principe",
-   "situation": "Dans une lane en 1v2 où vous réalisez que vous ne pouvez pas gagner car votre coéquipier est passif.",
-   "conseil": "Acceptez que la lane est perdue et partez faire un gank sur une autre ligne.",
-   "erreur": "Rester sur sa ligne par principe et perdre lentement.",
-   "passage": "I realize I can never win this lane... so I had to go gank.",
-   "seconde": 909,
-   "vu": null,
-   "theme": "lane",
-   "importance": 3,
-   "details": "Paradox quitte sa lane car son allié (surnommé Billy) ne fait rien. Il part aider le milieu pour transformer une situation perdante en impact ailleurs sur la carte.",
-   "pourquoi": "Rester sur une lane où l'on ne peut pas tuer et où l'on subit la pression est une perte de ressources."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "En début de partie face à des héros comme Seven ou Mo & Krill.",
-   "conseil": "Ne craignez pas excessivement pour la survie immédiate de votre tour si vous devez vous absenter.",
-   "erreur": "Avoir peur de quitter sa ligne de peur que la tour tombe en 30 secondes.",
-   "passage": "Seven and Mo are not very lethal characters early game... to the tower.",
-   "seconde": 938,
-   "vu": null,
-   "theme": "objectifs",
-   "importance": 2,
-   "details": "Ces héros ne sont pas très létaux contre les structures en early game. Une absence courte pour un gank ne signifie pas la perte automatique de la tour.",
-   "pourquoi": "Leur kit de sorts et leurs dégâts de base ne permettent pas de faire tomber une tour rapidement avant d'avoir des objets."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Après avoir quitté une lane en duo pour laisser son partenaire seul.",
-   "conseil": "Observez l'avantage économique que cela procure à votre allié resté en solo.",
-   "erreur": "Penser que laisser son allié seul va forcément le mettre en retard.",
-   "passage": "My Billy is up 600 gold on both of them with a wave under his tower.",
-   "seconde": 965,
-   "vu": null,
-   "theme": "economie",
-   "importance": 2,
-   "details": "Dans l'exemple, l'allié (Billy) se retrouve avec 600 souls d'avance sur ses deux adversaires car il récupère tout le farm en solo sous sa tour pendant que Paradox gank.",
-   "pourquoi": "Le partage des souls est supprimé, et le farm sous tour est sécurisé si l'ennemi ne peut pas dive."
+   "details": "En partant, tu crées un surnombre (ex: 3v2) sur une autre partie de la carte.",
+   "pourquoi": "Le gank apporte de l'or et de l'espace pour ton équipe.",
+   "phase": "lane",
+   "etat": "derriere"
   },
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Lors d'une rotation agressive (gank).",
-   "conseil": "Ciblez les héros fragiles ou avancés pour créer un effet boule de neige.",
-   "erreur": "Se focaliser uniquement sur sa propre lane.",
-   "passage": "I just killed this Rat King as well, I've built a small lead for these guys too.",
-   "seconde": 983,
-   "vu": "Le joueur effectue une rotation agressive et élimine les héros ennemis isolés ou fragiles dans les couloirs, créant un avantage pour son équipe.",
-   "theme": "combat",
+   "situation": "Tu es en duo lane et tu décides de partir gank.",
+   "conseil": "Laisse ton allié seul sur la lane pour qu'il récupère 100% des souls au lieu de les partager à 50/50.",
+   "erreur": "Rester à deux sur une lane perdante, ce qui divise les ressources par deux pour les deux joueurs.",
+   "passage": "Your teammate is going to be gaining solo gold",
+   "seconde": 495,
+   "vu": null,
+   "theme": "economie",
    "importance": 2,
-   "details": "Paradox élimine Shiv (surnommé Rat King) après avoir tué le joueur au milieu, créant un avantage sur deux positions différentes en peu de temps.",
-   "pourquoi": "Cela change l'issue globale de la carte au lieu de rester bloqué sur une seule ligne."
+   "details": "C'est ce qu'on appelle l'avantage de solo gold/souls.",
+   "pourquoi": "Cela permet à ton coéquipier de rattraper son retard économique plus rapidement.",
+   "phase": "lane",
+   "etat": "derriere"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Dès que vous avez votre capacité ultime prête et que l'ennemi ne l'a pas.",
-   "conseil": "Mettez immédiatement la pression sur l'ennemi pour forcer un combat ou un retrait.",
-   "erreur": "Attendre passivement alors qu'on a un avantage de capacité majeure.",
+   "situation": "Tu t'apprêtes à quitter ta lane pour gank.",
+   "conseil": "Évalue si ton allié peut survivre seul ou s'il va se faire dive en 1v2 immédiatement.",
+   "erreur": "Partir gank alors que son allié est à 10% de HP sous sa tour.",
+   "passage": "Will he get 1v2 dived and just die or will he be able to hold the tower?",
+   "seconde": 525,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Regarde la vie de ton allié et la position des ennemis avant de partir.",
+   "pourquoi": "Si ton allié meurt juste après ton départ, le bénéfice du gank est annulé.",
+   "phase": "lane",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton Guardian est très bas et l'ennemi a un avantage massif.",
+   "conseil": "Si la perte de la tour est inévitable dans les 2 prochaines minutes, abandonne-la tout de suite pour faire autre chose d'utile ailleurs.",
+   "erreur": "Mourir en essayant de défendre une tour qui allait tomber de toute façon.",
+   "passage": "If the loss is inevitable then you might as well just lose now to do something else",
+   "seconde": 555,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 3,
+   "details": "Utilise le seuil de 2 minutes comme métrique de décision.",
+   "pourquoi": "Défendre une cause perdue te fait perdre du temps et de l'expérience que tu pourrais gagner ailleurs.",
+   "phase": "lane",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu abandonnes ta tour car la lane est trop difficile.",
+   "conseil": "Dis explicitement à ton allié de ne pas feed, de donner la tour et de se contenter de farmer les waves en sécurité une fois qu'elles ont dépassé la position de l'ancienne tour.",
+   "erreur": "Vouloir sauver la tour à tout prix au lieu de sécuriser le farm futur.",
+   "passage": "Tell your teammate to not feed while you do that, tell him to give up the tower and take the farm",
+   "seconde": 585,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "Le farm devient plus sûr une fois que la ligne de front a reculé vers ta base.",
+   "pourquoi": "Cela stabilise l'économie sans donner de kills supplémentaires à l'adversaire.",
+   "phase": "lane",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en début de partie et tu te demandes quel est ton objectif principal sur ta lane.",
+   "conseil": "Vise une économie nette supérieure à tes adversaires et cherche à détruire leur tour dans un délai raisonnable.",
+   "erreur": "Se concentrer uniquement sur les kills sans regarder l'écart de souls ou l'état de la tour.",
+   "passage": "Have a greater economy net than the enemy players.",
+   "seconde": 600,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "Gagner la lane signifie avoir plus de souls et forcer la tour si tu as un avantage d'Ult, de souls, d'items ou de HP.",
+   "pourquoi": "L'économie et la pression sur les structures sont les vrais indicateurs de victoire en lane.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues un héros comme Wraith ou Yamato et tu es en difficulté sur ta lane.",
+   "conseil": "N'hésite pas à quitter ta lane pour aller gank ailleurs, même si tu es dans une position perdante.",
+   "erreur": "Croire que certains héros ne peuvent pas gank s'ils n'ont pas l'avantage.",
+   "passage": "From a losing position I'll gank on any champ.",
+   "seconde": 615,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "L'auteur mentionne qu'il gank avec n'importe quel héros (Wraith, Yamato, Drifter, Rat King) même quand il perd sa lane.",
+   "pourquoi": "Rester sur une lane perdue te fait perdre du temps, alors qu'un gank peut débloquer une autre lane.",
+   "phase": "lane",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu passes ton temps à défendre ta tour sans rien faire d'autre.",
+   "conseil": "Ne te contente pas de défendre ; si tu ne construis pas ton économie en faisant des caisses ou des camps, tu es en train de perdre.",
+   "erreur": "Rester passif sous sa tour en attendant que les waves arrivent sans chercher de ressources neutres.",
+   "passage": "If you are defending but not building economy... you are just losing.",
+   "seconde": 620,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "Défendre sans farmer est équivalent à perdre lentement car l'adversaire prend de l'avance ailleurs.",
+   "pourquoi": "L'économie est le moteur de ta puissance future.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Le chronomètre de la partie atteint les 3 minutes.",
+   "conseil": "Va casser les caisses (boxes) et les statues dès la 3ème minute pour booster tes souls.",
+   "erreur": "Ignorer les caisses environnantes pendant la phase de lane.",
+   "passage": "Do boxes at 3 minutes.",
+   "seconde": 642,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "C'est le moment où les objets destructibles commencent à donner des bonus significatifs.",
+   "pourquoi": "C'est une source de souls facile et rapide qui complète le farm des waves.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton camp de jungle proche de la lane apparaît à 2 minutes de jeu.",
+   "conseil": "Ne cède jamais ton camp de 2 minutes à l'adversaire, sauf s'il est absolument impossible de contester sans mourir.",
+   "erreur": "Laisser l'adversaire prendre ton camp de jungle sans essayer de le sécuriser.",
+   "passage": "Don't concede your 2 minute camp ever unless you have to.",
+   "seconde": 645,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "Ce camp est une ressource clé pour maintenir ton rythme de souls en early game.",
+   "pourquoi": "Donner ce camp gratuitement offre un double avantage à l'ennemi : il gagne des souls et tu en perds.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu perds ta lane de manière catastrophique et tu ne vois aucun moyen de revenir au score.",
+   "conseil": "Arrête de rester sur ta lane à perdre lentement et va gank une autre lane immédiatement.",
+   "erreur": "S'obstiner à mourir en boucle sur une lane perdue en espérant un miracle.",
+   "passage": "If you are losing badly and cannot recover, just gank instead of standing there.",
+   "seconde": 665,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "C'est une décision radicale pour briser la dynamique négative de ta partie.",
+   "pourquoi": "Rester sur place garantit ta défaite, alors que bouger crée de l'incertitude et des opportunités ailleurs.",
+   "phase": "lane",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu dois prendre une décision sur ton prochain mouvement sur la carte.",
+   "conseil": "Prends en compte tes deux ressources majeures : la force de ton personnage (items/souls) et ton temps.",
+   "erreur": "Ne pas valoriser son temps de présence sur la carte.",
+   "passage": "There's two resources... your character strength and time.",
+   "seconde": 695,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "La force du personnage (A) et le temps (B) sont les variables qui déterminent ce que tu peux accomplir.",
+   "pourquoi": "Beaucoup de joueurs oublient que le temps passé à ne rien faire est une ressource gaspillée.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as l'impression d'être inutile car tu as beaucoup de morts (feeding).",
+   "conseil": "Rappelle-toi que ton temps a toujours de la valeur car tu es une entité physique sur la carte qui peut agir.",
+   "erreur": "Abandonner mentalement parce qu'on a un mauvais score.",
+   "passage": "Even if you are a complete feeding schmuck, your time is still worth something.",
+   "seconde": 715,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 1,
+   "details": "Même un joueur derrière peut occuper l'attention de l'ennemi ou farmer des zones délaissées.",
+   "pourquoi": "Tant que tu es en vie et actif, tu peux influencer le cours du jeu par ton placement.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu essaies d'évaluer si tu es réellement en train de perdre la partie.",
+   "conseil": "Vérifie si tu as un déficit dans ces cinq domaines : Ult, Souls, Items, HP, et Zip boost.",
+   "erreur": "Ignorer l'avantage de Zip boost ou d'items lors d'un engagement.",
+   "passage": "Losing in general is the position... when you're at a deficit of any of these things.",
+   "seconde": 820,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "L'auteur liste ces avantages spécifiques comme les piliers de la position dans le jeu.",
+   "pourquoi": "Ces indicateurs permettent une analyse objective de la situation au-delà du simple ressenti.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu possèdes l'avantage sur plusieurs indicateurs (souls, HP, ult).",
+   "conseil": "Utilise immédiatement ces avantages cumulés pour forcer la destruction de la tour ennemie.",
+   "erreur": "Avoir une grosse avance mais ne pas mettre de pression sur les structures.",
+   "passage": "If you have the advantage on multiple of these things, you will be able to kill the tower.",
+   "seconde": 845,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "L'avantage doit être converti en objectif concret pour gagner la partie.",
+   "pourquoi": "Avoir l'avantage ne sert à rien s'il n'est pas utilisé pour réduire l'espace de l'adversaire.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton début de partie est catastrophique et tu subis trop de pression.",
+   "conseil": "Identifie le moment critique où tu dois 'stopper l'hémorragie' (cut the bleeding) en changeant radicalement de stratégie.",
+   "erreur": "Subir passivement une lane qui s'effondre sans rien changer.",
+   "passage": "I choose to cut the bleeding very, very early.",
+   "seconde": 885,
+   "vu": "Le joueur change de rythme et de position pour réduire la pression subie en début de partie, illustrant parfaitement la stratégie de temporisation conseillée.",
+   "theme": "lane",
+   "importance": 2,
+   "details": "L'exemple montré est un passage de Shiv à Drifter où l'early game se passe mal.",
+   "pourquoi": "Continuer sur la même lancée ne fera qu'aggraver ton retard.",
+   "phase": "lane",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu viens de sécuriser ton camp de jungle de 2 minutes alors que ta lane est perdue.",
+   "conseil": "Utilise la zipline pour t'enfuir immédiatement vers une autre zone de la carte après avoir pris les ressources.",
+   "erreur": "Prendre le camp puis retourner sur la lane pour mourir.",
+   "passage": "You see me zipping away... after we took this camp basically at the 2 minute mark.",
+   "seconde": 895,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "On voit le joueur prendre le camp et s'éloigner instantanément avec la zipline.",
+   "pourquoi": "Cela permet de sécuriser des ressources minimales avant de quitter une zone devenue trop dangereuse.",
+   "phase": "lane",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en lane 1v2, ton allié est passif et les ennemis sont trop mobiles pour être tués.",
+   "conseil": "Identifie que la lane est ingagnable et pars ganker les autres lanes immédiatement.",
+   "erreur": "Rester sur place à regarder les ennemis farm en espérant que la situation s'améliore.",
+   "passage": "I realize I can never win this lane... so I had to go gank.",
+   "seconde": 910,
+   "vu": null,
+   "theme": "lane",
+   "importance": 3,
+   "details": "Dans l'exemple, Paradox quitte Bebop car Seven et Mo & Krill sont trop 'slippery'. Rester ne ferait que te faire perdre lentement.",
+   "pourquoi": "Rester sur une lane perdue sans pouvoir kill ne fait que gaspiller ton temps et tes ressources.",
+   "phase": "lane",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu hésites à quitter ta lane pour gank de peur de perdre ton Guardian.",
+   "conseil": "Évalue la capacité de tes adversaires à détruire les structures tôt dans la partie avant de pivoter.",
+   "erreur": "Croire que n'importe quel duo peut détruire une tour en 30 secondes à la minute 2.",
+   "passage": "Seven and Mo & Krill are not very lethal to the tower early game.",
+   "seconde": 940,
+   "vu": null,
+   "theme": "matchup",
+   "importance": 2,
+   "details": "Seven et Mo & Krill ne sont pas létaux contre les tours en early game. Tu peux donc t'absenter sans risque majeur.",
+   "pourquoi": "Certains héros ont besoin d'objets ou de niveaux pour infliger de vrais dégâts aux structures.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu laisses ton allié seul en lane pour faire une rotation.",
+   "conseil": "Laisse ton allié farm les vagues sous sa tour pour qu'il récupère 100% des souls au lieu de les partager.",
+   "erreur": "Vouloir rester à deux pour 'protéger' alors que le farm solo est plus efficace économiquement.",
+   "passage": "My Billy is up 600 gold on both of them with a wave under his tower.",
+   "seconde": 970,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "En laissant Bebop seul, il a pris 600 souls d'avance sur ses deux adversaires car il n'avait plus à partager le farm avec Paradox.",
+   "pourquoi": "Le partage des souls en duo ralentit la progression individuelle ; un solo farm sous tour est très rentable.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as réussi un gank sur une autre lane.",
+   "conseil": "Utilise l'avantage numérique créé pour sécuriser des kills et mettre la pression sur tout le reste de la carte.",
+   "erreur": "Se contenter d'un kill sans chercher à influencer les objectifs ou les autres lanes proches.",
+   "passage": "I actually changed the entire outcome of the map simply by accepting my lane is going to be losing.",
+   "seconde": 990,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Paradox a tué le mid puis Abrams (Rat King), changeant totalement l'issue de la partie globale.",
+   "pourquoi": "Une rotation réussie compense largement la perte potentielle de quelques points de vie sur ta tour d'origine.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton allié meurt après que tu as quitté la lane.",
+   "conseil": "Accepte que tes coéquipiers fassent des erreurs ou meurent quand tu n'es pas là, cela fait partie du jeu.",
+   "erreur": "S'en vouloir ou arrêter de ganker parce qu'un allié ne sait pas jouer safe seul.",
+   "passage": "Your teammate will just feed sometimes when you gank and that's just nothing you can do about that.",
+   "seconde": 1005,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 1,
+   "details": "Bebop est mort en tentant un 1v2 alors qu'il aurait dû juste farm sous tour. C'est un risque à accepter lors d'un gank.",
+   "pourquoi": "Tu ne peux pas contrôler les actions de tes alliés, seulement l'impact global que tu apportes.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as ton Ultimate disponible et ton adversaire direct ne l'a pas.",
+   "conseil": "Mets une pression maximale sur l'ennemi dès que tu as l'avantage d'Ultimate.",
+   "erreur": "Garder son Ultimate 'pour plus tard' alors que l'ennemi est vulnérable maintenant.",
    "passage": "Pressure the enemy if you have ult advantage and your ult is good.",
    "seconde": 1030,
    "vu": null,
    "theme": "combat",
    "importance": 3,
-   "details": "Cela s'applique à tous les héros sauf si l'ultime est jugé faible (comme celui de Mirage selon l'auteur).",
-   "pourquoi": "L'avantage d'ultime est une fenêtre de puissance temporaire qu'il faut exploiter avant que l'ennemi ne récupère le sien."
+   "details": "C'est l'un des avantages les plus visibles et les plus faciles à exploiter pour un débutant.",
+   "pourquoi": "Un Ultimate est souvent le facteur décisif qui permet de gagner un trade ou de sécuriser un kill.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
-   "type": "principe",
-   "situation": "Lorsque vous possédez n'importe quel avantage (vie, souls, cooldowns).",
-   "conseil": "Considérez qu'attaquer est une obligation, pas une option.",
-   "erreur": "Laisser l'ennemi 'reset' gratuitement.",
-   "passage": "I'm not giving you the option... you have to make a move.",
-   "seconde": 1090,
-   "vu": null,
-   "theme": "macro",
-   "importance": 3,
-   "details": "Si vous ne faites rien avec votre avantage, vous permettez à l'ennemi de revenir à une situation d'égalité (neutral).",
-   "pourquoi": "Le jeu se gagne en forçant l'adversaire à sortir de sa zone de confort quand il est en position de faiblesse."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Pour les joueurs débutants cherchant à s'améliorer.",
-   "conseil": "Focalisez-vous prioritairement sur le suivi des ultimes adverses.",
-   "erreur": "Ignorer si l'adversaire a déjà utilisé son sort le plus puissant ou non.",
-   "passage": "Focus on the ult advantage because it's the easiest and most visible one.",
-   "seconde": 1150,
+   "type": "mecanique",
+   "situation": "Tu compares ton Ultimate à celui de l'adversaire.",
+   "conseil": "Distingue les Ults de combat pur (comme le swap de Paradox) des Ults utilitaires (comme Mirage) pour évaluer ta force réelle.",
+   "erreur": "Croire qu'on a l'avantage simplement parce qu'on a un Ult, sans vérifier son utilité en combat.",
+   "passage": "Basically if your ult isn't Mirage ult.",
+   "seconde": 1045,
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "C'est l'avantage le plus facile à identifier visuellement. Si l'ennemi utilise son ultime et rate, vous avez une fenêtre d'attaque garantie.",
-   "pourquoi": "C'est plus simple que de suivre l'économie exacte ou les petits cooldowns en plein combat."
+   "details": "L'Ult de Mirage n'apporte pas de puissance de combat directe en duel, contrairement à beaucoup d'autres.",
+   "pourquoi": "Tous les Ultimates n'ont pas la même valeur dans un affrontement direct.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Au moment du chargement de la partie et de l'arrivée sur la lane.",
-   "conseil": "Identifiez immédiatement la 'win condition' de votre lane en analysant les héros en présence.",
-   "erreur": "Ne pas réfléchir aux forces et faiblesses des héros avant que le combat ne commence.",
-   "passage": "You need to understand the win condition of the lane for yourself.",
-   "seconde": 1235,
-   "vu": null,
-   "theme": "lane",
-   "importance": 3,
-   "details": "Il faut comprendre quels personnages vous jouez et quels personnages sont en face. Cette connaissance s'acquiert par l'expérience de jeu, comme l'apprentissage d'un manuel scolaire.",
-   "pourquoi": "Chaque matchup dicte une manière différente de gagner ou de perdre la lane."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Dès le début de la partie, en observant la mini-carte et les positions adverses.",
-   "conseil": "Communiquez avec votre partenaire de lane sur les changements de position adverses pour adapter votre agressivité.",
-   "erreur": "",
-   "passage": "They put their Bebop in mid, we can probably take this tower.",
-   "seconde": 1285,
+   "situation": "Tu possèdes un avantage (Ult, items, ou souls).",
+   "conseil": "Tu DOIS faire un move. Ce n'est pas une option, c'est une obligation pour maintenir ton avance.",
+   "erreur": "Attendre passivement que l'ennemi fasse une erreur alors qu'on a les outils pour forcer l'action.",
+   "passage": "I'm not giving you the option... I'm telling you you have to.",
+   "seconde": 1065,
    "vu": null,
    "theme": "macro",
-   "importance": 2,
-   "details": "Dans l'exemple, le joueur remarque que Bebop est passé sur la lane du milieu (mid). Il en déduit immédiatement qu'ils peuvent probablement prendre la tour rapidement.",
-   "pourquoi": "Un changement de lane adverse peut créer une opportunité de push ou un déséquilibre favorable."
+   "importance": 3,
+   "details": "Si tu ne fais rien, tu laisses l'opportunité à l'ennemi de revenir à un état neutre gratuitement.",
+   "pourquoi": "L'avantage s'estompe avec le temps si on ne l'utilise pas pour créer un écart encore plus grand.",
+   "phase": "toute_la_partie",
+   "etat": "devant"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "En duo lane, pour mettre la pression sur la tour adverse.",
-   "conseil": "Répartissez les rôles : un joueur se concentre sur le nettoyage de la vague (clear wave) tandis que l'autre poke les adversaires.",
-   "erreur": "",
-   "passage": "You can play mostly damage because I'll grenade the wave every wave.",
-   "seconde": 1335,
+   "situation": "L'ennemi essaie de stabiliser la partie.",
+   "conseil": "Ne laisse jamais l'ennemi revenir au 'neutre' si tu as le moindre avantage.",
+   "erreur": "Jouer trop prudemment quand on mène, ce qui redonne confiance à l'adversaire.",
+   "passage": "You're basically letting the enemy go back to neutral, which is trash.",
+   "seconde": 1090,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "Revenir au neutre est une victoire pour l'équipe qui est derrière.",
+   "pourquoi": "Le but est de snowball l'avantage pour étouffer l'adversaire.",
+   "phase": "toute_la_partie",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "L'ennemi vient d'utiliser son Ultimate dans le vide ou sans succès.",
+   "conseil": "Engage le combat immédiatement car tu sais qu'il n'a plus sa capacité la plus puissante pendant son cooldown.",
+   "erreur": "Ne pas suivre les cooldowns d'Ultimates adverses.",
+   "passage": "If the enemy uses their ult... you need to build an advantage.",
+   "seconde": 1115,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "C'est le moment le plus vulnérable pour n'importe quel héros.",
+   "pourquoi": "L'absence d'Ult réduit drastiquement les options de défense ou de contre-attaque de l'adversaire.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu perds ta lane et tu ne peux pas récupérer.",
+   "conseil": "Arrête de rester planté là à perdre lentement ; va ganker ailleurs.",
+   "erreur": "S'obstiner sur une lane où l'on meurt en boucle.",
+   "passage": "If you are losing badly and cannot recover, just gank instead of standing there and slowly losing.",
+   "seconde": 1150,
    "vu": null,
    "theme": "lane",
    "importance": 2,
-   "details": "Le joueur de Paradox annonce qu'il va utiliser sa grenade (Pulse Grenade) sur chaque vague pour push, permettant à son coéquipier Warden de se concentrer sur les dégâts aux héros.",
-   "pourquoi": "Cela permet de maintenir une pression constante sous la tour adverse tout en affaiblissant les défenseurs."
+   "details": "C'est le conseil n°3 de la liste pour les débutants (noobs).",
+   "pourquoi": "Mieux vaut être utile ailleurs que d'être un poids mort sur une lane perdue.",
+   "phase": "lane",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu es en phase de lane avant la minute 3.",
+   "conseil": "Priorise les caisses (boxes) dès la minute 3 pour booster ton économie.",
+   "erreur": "Oublier de frapper les caisses aux alentours de la lane.",
+   "passage": "Do boxes at 3 minutes.",
+   "seconde": 1160,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "C'est une habitude simple à prendre pour optimiser son gain de souls early game.",
+   "pourquoi": "Les caisses sont des ressources gratuites souvent ignorées par les débutants.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Le camp de jungle de 2 minutes est disponible.",
+   "conseil": "Ne concède jamais le camp de 2 minutes à l'ennemi, sauf si tu y es absolument forcé.",
+   "erreur": "Laisser l'adversaire prendre les camps neutres sans contester.",
+   "passage": "Don't concede your 2 minute camp ever unless you have to.",
+   "seconde": 1165,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "C'est un point de contestation important pour l'économie de début de partie.",
+   "pourquoi": "C'est un avantage de souls facile qui peut faire pencher la balance de la lane.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu cherches quoi faire sur la carte.",
+   "conseil": "Suis la hiérarchie des objectifs : camps à 2min, caisses à 3min, buffs/super boxes à 7min, urne à 10min.",
+   "erreur": "Errer sans but sur la carte sans respecter les timings d'apparition des ressources.",
+   "passage": "Objectives in Deadlock: 2:00 camps, 3:00 boxes...",
+   "seconde": 1175,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "La liste est écrite en haut à gauche du tableau blanc.",
+   "pourquoi": "Deadlock est un jeu d'objectifs minutés ; les rater, c'est prendre du retard.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Analyse 'Frame 1' du matchup.",
-   "conseil": "Déterminez précisément où vous gagnez et où vous perdez en fonction du temps et de l'espace sur la carte.",
-   "erreur": "",
-   "passage": "Frame 1: determine where you win and where you lose.",
-   "seconde": 1370,
-   "vu": "L'image montre l'annotation textuelle sur le tableau blanc virtuel détaillant l'analyse 'Frame 1' pour identifier les phases et conditions de victoire et de défaite selon les moments du match.",
+   "situation": "Tu commences une nouvelle partie.",
+   "conseil": "Analyse immédiatement la composition de la lane adverse pour décider de ton style de jeu (agressif ou défensif).",
+   "erreur": "Jouer de la même manière quel que soit l'adversaire en face.",
+   "passage": "Let's look at today's lane... let's use the Rat King game first.",
+   "seconde": 1190,
+   "vu": null,
+   "theme": "lane",
+   "importance": 1,
+   "details": "L'auteur s'apprête à analyser une lane avec Abrams (Rat King).",
+   "pourquoi": "Le matchup dicte si tu dois push la wave ou simplement la tenir.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de charger dans la partie et tu arrives sur ta lane.",
+   "conseil": "Identifie immédiatement ta win condition sur la lane en fonction de ton héros et de tes adversaires.",
+   "erreur": "Jouer de la même manière quel que soit le héros en face.",
+   "passage": "you need to understand the win condition of the lane for yourself",
+   "seconde": 1230,
+   "vu": null,
+   "theme": "lane",
+   "importance": 3,
+   "details": "Tu dois savoir si tu gagnes en restant à distance, en forçant le corps à corps, ou en poussant simplement la wave.",
+   "pourquoi": "Chaque matchup a une condition de victoire différente qu'il faut exploiter dès la première seconde.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu ne connais pas bien les forces et faiblesses des héros adverses.",
+   "conseil": "Apprends chaque interaction entre héros comme si tu étudiais un manuel scolaire pour construire ta connaissance du jeu.",
+   "erreur": "Compter uniquement sur ses réflexes sans comprendre les mécaniques adverses.",
+   "passage": "it's just knowledge... you need to just build this knowledge like reading a textbook",
+   "seconde": 1250,
+   "vu": null,
    "theme": "matchup",
    "importance": 3,
-   "details": "Analysez les avantages : dégâts d'arme, puissance des sorts, portée, ou capacité de trading de points de vie. Notez si vous gagnez en combat rapproché (CQ) ou à distance.",
-   "pourquoi": "Savoir si l'on doit forcer le combat ou rester à distance est crucial pour ne pas mourir inutilement."
+   "details": "L'auteur explique qu'il ne peut pas tout enseigner en une vidéo car il y a des dizaines d'heures d'interactions à connaître.",
+   "pourquoi": "La connaissance pure des matchups est ce qui sépare les débutants des joueurs pro.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "La partie commence et tu vois les icônes des héros ennemis sur la minimap.",
+   "conseil": "Analyse la composition de la lane ennemie par rapport à la tienne dès le début pour ajuster ton placement.",
+   "erreur": "Ignorer qui est sur ta lane jusqu'au premier échange de coups.",
+   "passage": "when you load up into this lane instantaneously I know what my advantage is",
+   "seconde": 1275,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "Dans l'exemple, Paradox et Shiv analysent leur avantage contre Yamato et Bebop.",
+   "pourquoi": "Cela permet de décider si tu dois jouer agressif ou défensif avant même le premier tir.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Un héros ennemi qui était censé être sur une autre lane apparaît sur la tienne.",
+   "conseil": "Surveille les lane swaps ennemis dès le début et communique-les à ton partenaire pour adapter votre stratégie.",
+   "erreur": "Ne pas remarquer que l'adversaire a changé et continuer le plan initial.",
+   "passage": "they put their Billy in mid... Billy and the Yam swapped lanes",
+   "seconde": 1290,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "L'auteur remarque que Bebop (Billy) a échangé sa place avec Yamato pour venir au mid.",
+   "pourquoi": "Un changement d'adversaire change radicalement la win condition de la lane.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "Paradox",
-   "type": "mecanique",
-   "situation": "Paradox contre des cibles larges comme Bebop.",
-   "conseil": "Exploitez votre avantage de portée et la taille imposante de l'adversaire pour placer vos tirs facilement.",
-   "erreur": "",
-   "passage": "They're fat, I can shoot them, I would probably build long range if I was Paradox.",
-   "seconde": 1390,
+   "type": "principe",
+   "situation": "Tu es en duo sur une lane avec un héros qui a un bon clear de wave.",
+   "conseil": "Répartis les rôles : laisse ton partenaire vider les waves rapidement pendant que tu te concentres sur le poke des héros ennemis.",
+   "erreur": "Essayer de faire les deux en même temps, ce qui dilue l'efficacité du poke et du clear.",
+   "passage": "you can play mostly damage because I'll scrap grenade the wave every wave",
+   "seconde": 1300,
    "vu": null,
-   "theme": "matchup",
+   "theme": "lane",
+   "importance": 3,
+   "details": "Paradox doit infliger des dégâts aux héros pendant que Shiv utilise ses grenades sur les sbires.",
+   "pourquoi": "Cela maximise la pression sur les adversaires tout en assurant que la wave avance vers leur tour.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu joues Shiv (Drifter) et tu veux vider la wave rapidement.",
+   "conseil": "Utilise ta Scrap Grenade sur chaque wave de sbires pour maintenir une pression constante.",
+   "erreur": "Garder ses capacités uniquement pour les héros et galérer à tuer les sbires à l'arme.",
+   "passage": "I'll scrap grenade the wave every wave",
+   "seconde": 1305,
+   "vu": null,
+   "theme": "lane",
    "importance": 2,
-   "details": "Bebop est décrit comme 'fat' (gros), ce qui en fait une cible facile à toucher de loin pour Paradox.",
-   "pourquoi": "La hitbox plus large de certains héros compense leur puissance brute s'ils ne peuvent pas s'approcher."
+   "details": "L'utilisation systématique de la grenade permet de libérer du temps pour agresser les héros.",
+   "pourquoi": "Le clear rapide force l'ennemi à farmer sous sa tour, ce qui le rend vulnérable au poke.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as un avantage de clear et de poke sur ta lane.",
+   "conseil": "Fixe-toi comme objectif prioritaire de détruire le Guardian adverse le plus tôt possible.",
+   "erreur": "Gagner ses duels mais ne jamais tirer sur la structure.",
+   "passage": "we can probably take their tower",
+   "seconde": 1320,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "Prendre la tour tôt libère la lane et permet de décaler sur les autres lanes.",
+   "pourquoi": "La destruction du Guardian est la validation concrète d'une lane gagnée.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "La première wave de sbires arrive.",
+   "conseil": "Applique l'analyse Frame 1 : détermine précisément à quel moment et à quel endroit de la carte tu as l'avantage.",
+   "erreur": "Se battre n'importe où sans réfléchir aux avantages géographiques.",
+   "passage": "Frame 1 determine where you win and where you lose",
+   "seconde": 1350,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Il faut évaluer si l'avantage est en début de partie (early), en fonction de l'or, ou de l'espace sur la map.",
+   "pourquoi": "Savoir où tu gagnes permet de forcer les combats dans tes zones de confort.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu affrontes des héros massifs ou lents.",
+   "conseil": "Détermine si tu gagnes les échanges à longue distance ou au corps à corps (CQ) en fonction de la taille et de la mobilité des ennemis.",
+   "erreur": "S'approcher d'un héros de corps à corps quand on a l'avantage de portée.",
+   "passage": "Do you win in CQ or do you win from range?",
+   "seconde": 1365,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Contre des cibles larges comme Bebop, le tir à distance est plus facile, mais le CQ peut être risqué.",
+   "pourquoi": "Certains héros excellent à une distance précise ; forcer cette distance est la clé du duel.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu veux empêcher l'ennemi de s'approcher de tes sbires.",
+   "conseil": "Utilise tes capacités de zone pour contrôler l'espace et interdire l'accès à la wave aux héros adverses.",
+   "erreur": "Laisser l'ennemi marcher librement jusqu'à tes sbires.",
+   "passage": "Billy cannot walk up to me on the wave generally I can control the space with my grenade",
+   "seconde": 1380,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "La Scrap Grenade de Shiv crée une zone de danger que Bebop ne peut pas traverser sans prendre cher.",
+   "pourquoi": "Le contrôle d'espace empêche l'ennemi de last hit et de deny tes orbes.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu te bats sur la mid lane (la lane centrale).",
+   "conseil": "Utilise les camions présents au milieu de la route comme couverture pour forcer des combats à courte distance.",
+   "erreur": "Rester à découvert au milieu de la route sans utiliser le décor.",
+   "passage": "mid lane is predominantly a close quarters lane because you can use the trucks in the middle",
+   "seconde": 1410,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "La mid lane est naturellement une lane de combat rapproché à cause de ces obstacles massifs.",
+   "pourquoi": "Les camions bloquent les lignes de vue et permettent de surprendre l'adversaire.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu attends que l'ennemi avance vers la wave.",
+   "conseil": "Reste caché juste derrière un camion et attends que l'ennemi s'approche pour engager le combat.",
+   "erreur": "Courir vers l'ennemi de loin, ce qui lui laisse le temps de te poke.",
+   "passage": "you can stand right behind this truck and if they ever walk up you just dash",
+   "seconde": 1425,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Cela réduit la distance instantanément et empêche l'ennemi de fuir facilement.",
+   "pourquoi": "Le positionnement passif-agressif derrière un obstacle force l'ennemi à prendre des risques pour farmer.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues un héros fort en combat rapproché comme Shiv.",
+   "conseil": "Identifie les moments où tu es intrinsèquement plus fort que tes deux adversaires réunis en combat rapproché.",
+   "erreur": "Avoir peur d'engager alors qu'on a l'avantage statistique au corps à corps.",
+   "passage": "Drifter is stronger than both of these characters in close quarters",
+   "seconde": 1440,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Shiv (Drifter) est décrit comme plus fort que Yamato et Bebop en CQ dans cette phase.",
+   "pourquoi": "Connaître son pic de puissance permet de jouer avec une agressivité calculée.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'ennemi essaie de te tirer dessus de loin.",
+   "conseil": "Utilise les camions pour casser la ligne de vue et annuler l'avantage de portée des adversaires.",
+   "erreur": "Essayer de répondre à un duel de tir à distance quand on n'a pas l'arme pour.",
+   "passage": "use the trucks in the middle to control the lane",
+   "seconde": 1455,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "En restant derrière le camion, tu obliges l'ennemi à s'approcher s'il veut te toucher.",
+   "pourquoi": "Le décor est ton meilleur allié contre les héros de type sniper ou longue portée.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "L'ennemi s'approche trop près de ton obstacle.",
+   "conseil": "Effectue un dash rapide suivi de ta compétence 1 pour infliger des dégâts instantanés et punir son placement.",
+   "erreur": "Lancer sa compétence de trop loin sans utiliser le dash pour garantir l'impact.",
+   "passage": "you just dash hit them with the one and just fuck them up",
+   "seconde": 1470,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "C'est une méthode efficace pour transformer une position défensive en une attaque éclair.",
+   "pourquoi": "Le dash réduit la distance de réaction de l'ennemi, rendant la compétence presque impossible à esquiver.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "build",
-   "situation": "Face à un Bebop qui utilise son grappin ou son uppercut.",
-   "conseil": "Achetez l'objet Rebuttal pour contrer directement les capacités de contrôle de Bebop.",
-   "erreur": "",
-   "passage": "Rebuttal counters Bebop.",
-   "seconde": 1415,
+   "situation": "Tu affrontes un Bebop (Billy) et tu veux contrer ses capacités.",
+   "conseil": "Achète l'objet Rebuttal pour contrer efficacement les sorts de Bebop.",
+   "erreur": "Suivre un build prédéfini sans regarder les héros en face.",
+   "passage": "rebuttal counters Billy",
+   "seconde": 1485,
    "vu": null,
-   "theme": "matchup",
+   "theme": "build",
    "importance": 2,
-   "details": "Rebuttal est cité comme le contre direct aux outils de Bebop.",
-   "pourquoi": "Certains objets sont conçus pour annuler spécifiquement les mécaniques clés de certains héros."
+   "details": "L'itemisation réactive est cruciale pour neutraliser les menaces spécifiques de la lane.",
+   "pourquoi": "Certains objets sont des contres directs (hard counters) à des mécaniques de héros.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
-   "type": "mecanique",
-   "situation": "Combat en mid-lane autour des camions.",
-   "conseil": "Utilisez les camions au centre de la lane pour contrôler l'espace et dicter les engagements à courte portée.",
-   "erreur": "Rester à découvert au milieu de la route sans utiliser les obstacles.",
-   "passage": "Mid-lane is predominantly a close quarters lane because you can use the trucks in the middle to control the lane.",
-   "seconde": 1470,
-   "vu": null,
-   "theme": "positionnement",
-   "importance": 2,
-   "details": "En restant derrière le camion, vous pouvez attendre que l'ennemi s'approche, puis utiliser un dash et une compétence (comme le Kinetic Carbine de Paradox) pour infliger des dégâts soudains.",
-   "pourquoi": "Le décor bloque la ligne de vue et offre une protection contre les tirs à distance tout en favorisant les héros forts au corps à corps."
-  },
-  {
-   "heros": "general",
-   "type": "mecanique",
-   "situation": "En phase de lane au milieu (mid-lane).",
-   "conseil": "Utilisez vos capacités de zone pour nettoyer les vagues plus rapidement qu'ailleurs.",
-   "erreur": "Vouloir séparer ses tirs comme sur les autres lanes.",
-   "passage": "In mid-lane the minions stand closer to each other and they don't separate.",
+   "type": "principe",
+   "situation": "Tu joues sur la lane du milieu (mid lane) au début de la partie.",
+   "conseil": "Utilise tes compétences de zone sur les sbires car ils sont plus regroupés qu'ailleurs.",
+   "erreur": "Utiliser ses sorts de zone sur un seul sbire ou rater le regroupement.",
+   "passage": "In midlane the minions stand closer to each other and they don't like separate.",
    "seconde": 1500,
    "vu": null,
    "theme": "lane",
    "importance": 2,
-   "details": "Au milieu, les sbires (minions) restent plus proches les uns des autres car l'espace est ouvert, contrairement aux lanes latérales où ils se séparent autour des piliers. Une seule grenade peut ainsi toucher 3 ou 4 sbires simultanément.",
-   "pourquoi": "Cela permet d'obtenir une priorité de vague (wave priority) quasi instantanée."
+   "details": "Au mid, les sbires ne se séparent pas entre les piliers car l'espace est ouvert. Tu peux toucher 3 ou 4 sbires avec un seul sort.",
+   "pourquoi": "Cela permet un wave clear beaucoup plus rapide et efficace que sur les side lanes.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu as une compétence de zone comme la Scrap Grenade de Bebop.",
+   "conseil": "Lance ta grenade de manière à ce qu'elle explose au centre du pack de sbires dès qu'ils s'arrêtent.",
+   "erreur": "",
+   "passage": "Your grenade will effectively be hitting like two or three or even four minions at a time.",
+   "seconde": 1515,
+   "vu": "Le joueur utilise la grenade de zone sur un groupe de sbires arrêtés, ce qui élimine efficacement plusieurs cibles.",
+   "theme": "lane",
+   "importance": 2,
+   "details": "L'explosion doit toucher au moins 3 sbires pour garantir une pression immédiate.",
+   "pourquoi": "L'ennemi ne peut pas rester dans la zone d'effet, ce qui te donne un 'instant wave prio'.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "Paradox",
    "type": "mecanique",
-   "situation": "Lorsqu'on cherche à obtenir la priorité de vague avec Paradox.",
-   "conseil": "Utilisez la Pulse Grenade pour le wave clear, même si elle est moins efficace que la Scrap Grenade d'Infernus.",
-   "erreur": "",
-   "passage": "Paradox has something similar which is the Pulse Grenade.",
-   "seconde": 1532,
+   "situation": "Tu joues Paradox et tu veux push ta lane.",
+   "conseil": "Utilise ta Pulse Grenade pour vider la wave, même si elle est moins puissante que d'autres sorts de zone.",
+   "erreur": "Garder la grenade uniquement pour le poke des héros.",
+   "passage": "Paradox has something similar which is the pulse grenade but it's like kind of trash in comparison.",
+   "seconde": 1530,
    "vu": null,
    "theme": "lane",
-   "importance": 2,
-   "details": "L'exemple montre que Paradox peut utiliser sa grenade pour aider à pousser la vague rapidement au milieu grâce au regroupement des sbires.",
-   "pourquoi": "Pour forcer l'ennemi sous sa tour et l'empêcher d'avancer."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "En lane à deux (duo lane).",
-   "conseil": "Répartissez les rôles : un joueur agresse les adversaires pendant que l'autre nettoie la vague.",
-   "erreur": "Que les deux joueurs fassent la même chose (soit que du farm, soit que du combat).",
-   "passage": "I tell my Drifter to fight into them because he's stronger... I will be clearing the wave.",
-   "seconde": 1541,
-   "vu": null,
-   "theme": "lane",
-   "importance": 3,
-   "details": "Dans l'exemple, Infernus (appelé Drifter ici) doit combattre car il est plus fort statistiquement, tandis que son partenaire utilise ses grenades pour push.",
-   "pourquoi": "Cela crée une pression double : les ennemis perdent des PV et voient leur tour menacée simultanément."
+   "importance": 1,
+   "details": "Elle reste un outil correct pour obtenir la priorité de vague au milieu.",
+   "pourquoi": "Le wave clear est essentiel pour forcer l'adversaire sous sa tour.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "En jouant Infernus (Drifter) en début de partie.",
-   "conseil": "N'ayez pas peur de prendre des échanges de coups (trades) même s'ils semblent équilibrés ou légèrement en votre défaveur.",
-   "erreur": "Jouer de manière trop défensive et ne pas exploiter cet avantage de sustain.",
-   "passage": "Drifter has the highest base regen in the game... losing trades for Drifter are winning trades.",
-   "seconde": 1563,
-   "vu": "L'action montre les statistiques du personnage Infernus, notamment sa régénération de vie élevée, ce qui confirme qu'il peut se permettre de prendre des échanges de coups (trades) favorables.",
+   "situation": "Tu joues Infernus (Drifter) en phase de lane.",
+   "conseil": "Provoque des échanges de tirs fréquents car ta régénération de PV est la plus haute du jeu.",
+   "erreur": "Jouer trop défensif et ne pas exploiter cet avantage passif massif.",
+   "passage": "Drifter has the highest base regen in the game... 3.5 health regen.",
+   "seconde": 1560,
+   "vu": null,
    "theme": "matchup",
    "importance": 3,
-   "details": "Infernus possède la régénération de PV de base la plus élevée du jeu (3.5). Un échange où les deux perdent 100 PV est une victoire pour Infernus car il les récupérera plus vite.",
-   "pourquoi": "Sa capacité à régénérer surpasse celle de tous les autres héros sans objets spécifiques."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Au tout début de la phase de lane.",
-   "conseil": "Abordez la lane avec l'état d'esprit que vous êtes meilleur que l'adversaire pour imposer votre rythme.",
-   "erreur": "Jouer avec trop de respect pour l'adversaire sans tester ses limites.",
-   "passage": "You should pull up into the lane every game assuming that you're better than the enemy.",
-   "seconde": 1600,
-   "vu": null,
-   "theme": "etat_d_esprit",
-   "importance": 2,
-   "details": "Si vous avez le moindre avantage (comme la priorité de vague), poussez-le au maximum pour forcer l'adversaire à faire des erreurs ou à reculer.",
-   "pourquoi": "À bas et moyen niveau, les joueurs s'effondrent souvent face à une agression constante et bien gérée."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Face à des joueurs de haut niveau (pro).",
-   "conseil": "Soyez plus prudent et anticipez les contre-attaques (counter-play) plutôt que de simplement presser vos avantages.",
-   "erreur": "Appliquer la même agressivité aveugle contre un pro que contre un joueur moyen.",
-   "passage": "If I'm playing against Dimov, I would not treat it the same way.",
-   "seconde": 1639,
-   "vu": null,
-   "theme": "lane",
-   "importance": 3,
-   "details": "L'intervenant mentionne que contre un joueur comme Dimov, un petit avantage de vague ne suffit pas car l'adversaire sait comment le mitiger.",
-   "pourquoi": "Les bons joueurs connaissent les réponses mécaniques à chaque situation de pression."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "En phase de lane au milieu.",
-   "conseil": "Identifiez votre condition de victoire : au milieu, c'est presque toujours la destruction de la tour.",
-   "erreur": "S'acharner à tirer sur les ennemis pour faire peu de dégâts alors que la tour est vulnérable.",
-   "passage": "The win condition of the lane is to break the tower.",
-   "seconde": 1681,
-   "vu": null,
-   "theme": "objectifs",
-   "importance": 3,
-   "details": "Dès la première vague, si vous avez l'avantage, tirez sur la tour plutôt que sur les héros si ces derniers ne peuvent pas vous punir.",
-   "pourquoi": "Tuer un héros est temporaire, détruire la tour est un avantage définitif pour la macro-économie."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Lorsqu'on hésite entre attaquer les héros ou la tour.",
-   "conseil": "Ne perdez pas de temps à infliger des petits dégâts de harcèlement (poke) si l'ennemi peut simplement se soigner ou revenir vite.",
-   "erreur": "Vouloir absolument le kill au détriment de l'objectif.",
-   "passage": "What does damaging them even do? It does nothing.",
-   "seconde": 1721,
-   "vu": null,
-   "theme": "lane",
-   "importance": 2,
-   "details": "Infliger 5 points de dégâts par balle à un héros qui va juste reculer et revenir à 100% PV ne sert à rien si cela vous empêche de descendre la tour.",
-   "pourquoi": "Les dégâts sur la tour sont permanents et forcent l'ennemi à rester en défense."
+   "details": "Infernus possède 3.5 de Health Regen de base.",
+   "pourquoi": "Même si tu perds l'échange mathématiquement, tu récupéreras tes PV bien plus vite que ton adversaire.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "build",
-   "situation": "Premier achat en lane quand on a la priorité.",
-   "conseil": "Achetez Monster Rounds en premier si votre objectif est de détruire la tour rapidement.",
-   "erreur": "Suivre un build figé sans l'adapter à l'objectif immédiat de la lane.",
-   "passage": "Here I buy Monster Rounds first because I can get wave priority easily and shoot the tower easily.",
-   "seconde": 1739,
+   "situation": "Tu build Infernus pour dominer les duels en lane.",
+   "conseil": "Achète l'objet Melee Lifesteal pour compléter ta régénération naturelle.",
+   "erreur": "",
+   "passage": "His item build with like melee lifesteal is also designed for that as well.",
+   "seconde": 1585,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "Cela renforce ta capacité à rester agressif sans devoir retourner à la base.",
+   "pourquoi": "Le kit d'Infernus est conçu pour prendre et rendre des dégâts en continu.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en lane duo avec un héros qui a une grosse régénération ou résistance.",
+   "conseil": "Laisse ton allié 'tanky' agresser les ennemis pendant que tu te concentres sur le push rapide de la wave.",
+   "erreur": "Les deux joueurs font la même chose (soit trop de poke, soit trop de farm) sans coordination.",
+   "passage": "Drifter will be fighting them, I will be clearing the wave and that's exactly that was the plan.",
+   "seconde": 1590,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "C'est une répartition des rôles efficace : un qui occupe, un qui avance.",
+   "pourquoi": "Cela force les adversaires à choisir entre se défendre ou perdre leur tour.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu commences une partie, quel que soit ton rang.",
+   "conseil": "Adopte une mentalité agressive en supposant que tu es meilleur que ton adversaire direct.",
+   "erreur": "Respecter trop l'adversaire et le laisser dicter le déroulement de la lane.",
+   "passage": "You should pull up into the game every game in the laning phase assuming that you're better than the enemy.",
+   "seconde": 1620,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 3,
+   "details": "Ne sois pas passif ; cherche activement à imposer ton rythme dès la première seconde.",
+   "pourquoi": "La confiance permet de saisir des opportunités que la peur fait ignorer.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as un léger avantage, comme une wave qui avance vers l'ennemi.",
+   "conseil": "Presse cet avantage sans relâche pour ne laisser aucun contre-jeu à l'adversaire.",
+   "erreur": "Avoir un avantage et ne pas l'utiliser, laissant l'adversaire revenir dans la partie.",
+   "passage": "I'm going to shove this lane prio advantage down this kid's throat so bad that he has no counterplay.",
+   "seconde": 1635,
+   "vu": null,
+   "theme": "lane",
+   "importance": 3,
+   "details": "Utilise le 'wave prio' pour étouffer l'ennemi sous sa tour.",
+   "pourquoi": "En bas et moyen Elo, les joueurs ne savent pas gérer une pression constante et finissent par faire des erreurs fatales.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "C'est la toute première wave de la partie (Wave 1).",
+   "conseil": "Utilise immédiatement ta compétence de zone sur les sbires pour les envoyer sous le Guardian adverse.",
+   "erreur": "Attendre trop longtemps avant d'utiliser ses sorts sur la wave.",
+   "passage": "I threw the grenade on them wave one, you see the waves under their tower.",
+   "seconde": 1680,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "Ne garde pas tes sorts ; le but est de créer une pression immédiate sur la structure.",
+   "pourquoi": "Cela force l'ennemi à farmer dans une position inconfortable dès le début.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ta wave est écrasée sous le Guardian ennemi.",
+   "conseil": "Ignore les héros adverses et tire directement sur la tour si ton but est de la détruire.",
+   "erreur": "S'acharner à tirer sur les héros alors que la tour pourrait tomber.",
+   "passage": "I'm literally ignoring them by the way... don't stand there shooting them if the win condition is to break the tower.",
+   "seconde": 1695,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "Ne perds pas de temps à chercher un kill incertain si la structure est vulnérable.",
+   "pourquoi": "Détruire la tour est une victoire stratégique bien plus importante qu'un simple poke.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en train de jouer ta lane au milieu.",
+   "conseil": "Identifie ta 'win condition' dès le début : au mid, c'est presque toujours de casser la tour.",
+   "erreur": "Jouer sans but précis, en réagissant juste aux actions de l'ennemi.",
+   "passage": "When you're in the midlane inherently your win condition is to break the tower.",
+   "seconde": 1710,
+   "vu": null,
+   "theme": "lane",
+   "importance": 3,
+   "details": "Sauf si l'ennemi fait une erreur de placement majeure, concentre-toi sur le push.",
+   "pourquoi": "Comprendre l'objectif final de ta lane dicte toutes tes décisions de jeu.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as peu de dégâts par balle et l'ennemi est sous sa tour.",
+   "conseil": "Arrête de poke l'adversaire pour des dégâts insignifiants.",
+   "erreur": "Vouloir absolument toucher l'adversaire alors que ça n'aura aucun impact réel.",
+   "passage": "Why the fuck would I stand here shooting these guys for five damage a bullet when even if they tank my entire magazine they're going to be half HP.",
+   "seconde": 1725,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Si tu fais 5 dégâts par balle, tu ne tueras personne avant qu'il ne puisse reset.",
+   "pourquoi": "C'est une perte de temps et de munitions qui pourraient servir à farm ou à push.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "build",
+   "situation": "Tu dois choisir ton premier objet à 500 souls.",
+   "conseil": "Adapte ton achat à ta win condition : prends Monster Rounds si tu veux push et détruire la tour.",
+   "erreur": "Acheter toujours le même objet sans réfléchir à l'objectif de la lane.",
+   "passage": "My buys are always in tandem with what I believe is the win condition of the lane.",
+   "seconde": 1740,
    "vu": null,
    "theme": "economie",
    "importance": 2,
-   "details": "L'intervenant explique qu'il choisit parfois Monster Rounds avant High Velocity pour augmenter ses dégâts contre les sbires et la tour (considérée comme un NPC/objectif).",
-   "pourquoi": "Pour accélérer l'exécution de la condition de victoire identifiée (la tour)."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Analyse d'une défaite en lane.",
-   "conseil": "Vérifiez si vous avez mal identifié la condition de victoire ou si vous avez simplement échoué à l'exécuter mécaniquement.",
-   "erreur": "Blâmer la malchance sans analyser sa stratégie de départ.",
-   "passage": "There's one of two things at play when you lose the lane.",
-   "seconde": 1761,
-   "vu": null,
-   "theme": "lane",
-   "importance": 2,
-   "details": "Les deux causes majeures d'échec sont : 1. Croire qu'on peut prendre la tour alors qu'il fallait jouer le kill. 2. Savoir qu'il faut gagner le 2v2 mais rater ses parades (parry) ou ses tirs.",
-   "pourquoi": "Comprendre la cause de l'échec permet de ne pas répéter l'erreur au match suivant."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Contre des joueurs de rang inférieur (sous Ascendant 5)",
-   "conseil": "Prends le contrôle total de la lane, même si tu es seul contre deux.",
-   "erreur": "Trop compter sur son partenaire de duo quand on a l'avantage mécanique.",
-   "passage": "I would literally I mean to be honest... I would 1v2 the lane",
-   "seconde": 1800,
-   "vu": null,
-   "theme": "lane",
-   "importance": 2,
-   "details": "Un joueur de haut niveau possède assez de contrôle mécanique pour 1v2 une lane si les adversaires ne font pas partie de l'élite (top 5-6 Eternus).",
-   "pourquoi": "Le contrôle individuel sur la lane est immense dans Deadlock."
+   "details": "Monster Rounds augmente les dégâts contre les sbires et les structures.",
+   "pourquoi": "Tes objets doivent soutenir ton plan de jeu immédiat en lane.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "build",
-   "situation": "Vouloir détruire la tour et avoir la priorité sur la vague",
-   "conseil": "Achète Monster Rounds pour aligner tes objets avec tes intentions de jeu.",
+   "situation": "Tu hésites entre High Velocity et Monster Rounds.",
+   "conseil": "Prends High Velocity si tu as besoin de gagner les duels de last hit/deny, sinon privilégie Monster Rounds pour le push.",
    "erreur": "",
-   "passage": "I want to shoot the tower, I want to get wave prio, I buy monster rounds",
-   "seconde": 1855,
+   "passage": "Sometimes I buy High Velocity first, here I buy Monster Rounds first because I can get wave prio easily.",
+   "seconde": 1755,
    "vu": null,
-   "theme": "lane",
-   "importance": 3,
-   "details": "Tes achats d'objets et tes actions doivent être en tandem. Si l'objectif est de pousser la tour, Monster Rounds est l'achat prioritaire.",
-   "pourquoi": "Pour maximiser l'efficacité des actions entreprises sur la lane."
+   "theme": "build",
+   "importance": 1,
+   "details": "High Velocity aide à sécuriser les orbes contre un adversaire vif.",
+   "pourquoi": "Chaque objet répond à une pression spécifique de la lane.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "En phase de lane standard",
-   "conseil": "Applique une boucle répétitive : pousse la vague, prends la priorité, tire sur la tour.",
-   "erreur": "",
-   "passage": "shoving the wave, getting the wave prio with my grenade and then shooting the tower",
-   "seconde": 1875,
+   "situation": "Tu viens de perdre ta lane.",
+   "conseil": "Analyse si l'échec vient d'une mauvaise lecture de l'objectif (win condition) ou d'une erreur d'exécution technique.",
+   "erreur": "Blâmer le héros adverse ou la malchance sans analyser son propre plan de jeu.",
+   "passage": "There's one of two things at play when you lose the lane... you don't know what the actual win condition is... or you know the win condition and it's hard to execute.",
+   "seconde": 1770,
    "vu": null,
    "theme": "lane",
    "importance": 2,
-   "details": "Utilise tes capacités (comme les grenades) pour nettoyer la vague (shove), ce qui te donne la priorité pour attaquer la structure adverse.",
-   "pourquoi": "Pour maintenir une pression constante et forcer l'adversaire à défendre sous sa tour."
+   "details": "Exemple d'erreur technique : se faire parry lors d'un combat décisif.",
+   "pourquoi": "Identifier la source de l'échec permet de ne pas reproduire la même erreur stratégique.",
+   "phase": "lane",
+   "etat": "derriere"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Passer d'une position perdante à une position gagnante",
-   "conseil": "Effectue un 'knowledge check' sur l'ennemi pour déterminer ton prochain mouvement.",
-   "erreur": "",
-   "passage": "is whether you do your next move correctly... is to knowledge check the enemy",
-   "seconde": 1935,
+   "situation": "Tu prépares tes prochains achats au shop en début de partie.",
+   "conseil": "Accorde toujours tes achats d'objets avec tes intentions d'action immédiates sur la lane.",
+   "erreur": "Acheter des objets de combat pur alors que tu veux juste push et farm.",
+   "passage": "You want your item purchases and your actions, your intentions, all to be in tandem.",
+   "seconde": 1830,
    "vu": null,
-   "theme": "combat",
-   "importance": 3,
-   "details": "Il s'agit d'évaluer si l'adversaire connaît tes limites et tes capacités de survie pour retourner la situation à ton avantage.",
-   "pourquoi": "C'est ce qui détermine si tu peux transformer un désavantage en victoire."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Contre un Abrams (Billy)",
-   "conseil": "Accepte les échanges de coups (trades) si tu sais qu'il n'a pas le potentiel de te tuer.",
-   "erreur": "",
-   "passage": "I know he can never kill me because he's playing Billy",
-   "seconde": 1985,
-   "vu": null,
-   "theme": "matchup",
+   "theme": "build",
    "importance": 2,
-   "details": "Le joueur échange des coups avec Abrams car il sait que ce héros n'est pas létal seul dans cette configuration.",
-   "pourquoi": "Pour maintenir la pression sans risquer la mort."
+   "details": "Si ton but est de détruire la tour adverse rapidement, achète des Monster Rounds pour augmenter tes dégâts contre les structures et les creeps.",
+   "pourquoi": "Avoir des objets qui ne servent pas ton plan de jeu actuel ralentit ta progression et ton efficacité.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "Paradox",
-   "type": "principe",
-   "situation": "Dès que Paradox apparaît et attaque",
-   "conseil": "Bat en retraite immédiatement et totalement.",
-   "erreur": "",
-   "passage": "the moment the Paradox shows on my screen and attacks me, that's when I full retreat",
-   "seconde": 1995,
-   "vu": null,
-   "theme": "combat",
+   "type": "mecanique",
+   "situation": "Tu veux mettre la pression sur la tour adverse en début de partie.",
+   "conseil": "Utilise ta grenade pour clean la wave instantanément, obtiens la priorité, puis avance pour tirer sur la tour.",
+   "erreur": "Tirer sur la tour alors que la wave ennemie est encore présente, ce qui te rend vulnérable.",
+   "passage": "I'm going to be shoving the wave, getting the wave prio with my grenade and then shooting the tower.",
+   "seconde": 1855,
+   "vu": "L'action montre le joueur utiliser sa compétence de zone pour nettoyer rapidement la vague de monstres, ce qui lui permet de prendre l'avantage et d'avancer pour attaquer la tour.",
+   "theme": "lane",
    "importance": 2,
-   "details": "Le combat passe d'un 1v1 gérable à un 1v2 dangereux dès l'arrivée de Paradox.",
-   "pourquoi": "Pour éviter de mourir face à un surnombre soudain."
+   "details": "C'est une séquence répétitive : shove la wave, gagner la priorité, poke la tour. Répète l'opération à chaque nouvelle wave.",
+   "pourquoi": "Cela force l'adversaire à choisir entre défendre sa tour ou farmer sous pression.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton allié engage un combat imprévu à côté de toi alors que tu tapes la tour.",
+   "conseil": "Arrête immédiatement de taper la tour pour aider ton allié ou te repositionner si le combat est perdu.",
+   "erreur": "Continuer à focus la tour ou les creeps pendant qu'un combat d'équipe éclate à proximité.",
+   "passage": "I didn't expect him to do that, I was not ready for that play. So now my reaction is not appropriate.",
+   "seconde": 1905,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Dans la vidéo, le joueur admet avoir fait l'erreur de recharger pour continuer à tirer sur la tour au lieu de réagir au TP de son Drifter.",
+   "pourquoi": "Le tunnel vision sur un objectif statique peut coûter la vie à ton coéquipier ou la tienne lors d'une rotation ennemie.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "À l'approche des 2 minutes de jeu",
-   "conseil": "Anticipe l'apparition des camps de jungle pour gagner en tempo.",
-   "erreur": "",
-   "passage": "the camps are about to spawn because it's two minutes... I'm a few seconds ahead on hitting this camp",
-   "seconde": 2005,
+   "situation": "Tu dois battre en retraite alors qu'un ennemi te poursuit de près.",
+   "conseil": "Utilise ton dash pour t'éloigner latéralement ou derrière un obstacle afin d'éviter que l'ennemi ne te tire dans le dos.",
+   "erreur": "Courir en ligne droite sans utiliser de stamina pour briser la ligne de vue.",
+   "passage": "I should dash this way to help him get out and minimize the damage that I take from the Billy.",
+   "seconde": 1930,
    "vu": null,
-   "theme": "macro",
-   "importance": 3,
-   "details": "Les camps apparaissent à 02:00. En étant déjà sur le chemin du retour vers ta base, tu peux les vider quelques secondes avant l'adversaire qui avance encore.",
-   "pourquoi": "Pour obtenir un avantage de tempo et d'économie."
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Le joueur dash pour sortir de la ligne de mire de Billy et minimiser les dégâts subis pendant sa fuite.",
+   "pourquoi": "Rester en ligne droite pendant une retraite permet à l'ennemi de placer des headshots faciles.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Après avoir vidé un camp et être bas en PV",
-   "conseil": "Fais un reset complet (soin/base) pendant que ton partenaire récupère la vague.",
-   "erreur": "",
-   "passage": "I'm going to hit this camp... and I'm going to reset",
-   "seconde": 2050,
+   "situation": "Tu es en 1v1 contre un héros qui n'a pas de burst ou de capacité de kill immédiate.",
+   "conseil": "Accepte le trade de PV pour forcer l'ennemi à reculer, même si tu n'es pas en position de le tuer.",
+   "erreur": "Fuir systématiquement devant un ennemi alors que tu as l'avantage du matchup ou des PV.",
+   "passage": "I'm going to trade with this guy and I know he can never kill me because he's playing Billy.",
+   "seconde": 1955,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Paradox trade avec Billy car elle sait qu'il ne peut pas la tuer instantanément. Cela prépare un avantage de PV pour la suite.",
+   "pourquoi": "Créer un différentiel de PV oblige l'adversaire à jouer passivement ou à reset, te laissant le contrôle de la lane.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Un deuxième ennemi apparaît sur ta lane pendant que tu trades avec le premier.",
+   "conseil": "Interromps immédiatement tout engagement et bats en retraite dès que tu vois le deuxième adversaire sur ton écran.",
+   "erreur": "Essayer de finir un trade alors qu'un renfort ennemi vient d'areriver.",
+   "passage": "The moment the Paradox shows on my screen and attacks me, that's when I full retreat.",
+   "seconde": 1995,
+   "vu": null,
+   "theme": "combat",
+   "importance": 3,
+   "details": "Dès que Paradox ennemie apparaît, le joueur utilise ses dashs pour s'enfuir totalement.",
+   "pourquoi": "Le risque de se faire burst ou CC en 1v2 est trop élevé, même si tu avais l'avantage sur le premier duel.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "La wave est au milieu de la lane et les camps de jungle viennent d'apparaître (minute 2:00).",
+   "conseil": "Si tu dois retourner au shop ou reset, vide le camp de jungle le plus proche sur ton chemin.",
+   "erreur": "Rentrer au shop en ignorant les camps de jungle disponibles sur le chemin.",
+   "passage": "The camps are about to spawn because it's two minutes. I'm a few seconds ahead on hitting this camp right now.",
+   "seconde": 2010,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Le joueur profite de son trajet de retour pour tuer le camp de jungle car il est déjà sur la route, optimisant son gain de souls.",
+   "pourquoi": "Cela maximise ton efficacité économique en utilisant le temps de trajet pour farmer.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as besoin de PV et ton allié est présent sur la lane.",
+   "conseil": "Laisse la wave de creeps à ton allié et va reset tes PV au shop ou à la statue.",
+   "erreur": "Rester sur la lane avec peu de PV juste pour ne pas 'perdre' de souls au profit d'un allié.",
+   "passage": "By resetting and conceding the wave to my Drifter... I now have the most important advantage of all: HP advantage.",
+   "seconde": 2040,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "Le joueur concède 300 souls de wave à son Drifter pour revenir full PV. Les souls ne sont pas perdues car elles vont à l'équipe.",
+   "pourquoi": "Revenir full PV sur la lane te donne un avantage massif (Golden Advantage) pour le prochain combat, alors que ton adversaire sera encore blessé.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu reviens sur lane après un reset et l'ennemi est resté sans se soigner.",
+   "conseil": "Identifie immédiatement ton avantage de PV et utilise-le pour jouer de manière agressive.",
+   "erreur": "Jouer passivement alors que tu as beaucoup plus de PV que ton opposant direct.",
+   "passage": "Think about how dumb it would have been if I just sat there with half HP... but by resetting, I have the golden advantage.",
+   "seconde": 2070,
    "vu": null,
    "theme": "lane",
    "importance": 2,
-   "details": "Vider le camp puis reset permet de revenir avec tous ses PV. Le partenaire (Drifter) récupère l'or de la vague pour ne rien perdre.",
-   "pourquoi": "Pour revenir sur la lane dans une condition optimale."
+   "details": "Le joueur compare son état (full PV) à celui de Billy (PV entamés). C'est le moment idéal pour forcer un combat.",
+   "pourquoi": "L'avantage de PV est souvent plus déterminant que l'avantage de souls en début de partie pour gagner un duel.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Choix entre rester sur la lane avec peu de PV ou reset",
-   "conseil": "Priorise l'avantage de PV (HP advantage) sur l'avantage d'âmes.",
-   "erreur": "Rester sur la lane avec 50% de PV et risquer de perdre tout son avantage.",
-   "passage": "this is the golden advantage of the lane... HP advantage",
-   "seconde": 2085,
+   "situation": "Tu calcules ton avance par rapport à ton coéquipier de lane.",
+   "conseil": "Ne t'inquiète pas d'avoir un retard de souls individuel si cela signifie que ton équipe a un avantage global et que tu es en meilleure santé.",
+   "erreur": "Se battre avec son allié pour les last hits au détriment de la stratégie de lane.",
+   "passage": "I have a soul disadvantage, but my teammate has a soul advantage and I have the most important advantage: HP.",
+   "seconde": 2090,
    "vu": null,
-   "theme": "lane",
-   "importance": 3,
-   "details": "L'avantage de PV est considéré comme 'l'avantage doré' (Golden Advantage). Il est plus important de revenir full HP que de risquer de mourir pour quelques âmes.",
-   "pourquoi": "C'est l'avantage le plus déterminant pour gagner sa lane."
+   "theme": "economie",
+   "importance": 1,
+   "details": "Le joueur accepte d'être derrière son Drifter de 300 souls car cela a permis un reset stratégique et une meilleure répartition des ressources.",
+   "pourquoi": "Deadlock est un jeu d'équipe ; la survie et la présence sur lane sont plus importantes qu'un score individuel parfait.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "En phase de lane, lorsque vous avez plus de PV que l'adversaire.",
-   "conseil": "Utilisez votre avantage de PV pour instaurer la peur ou forcer l'adversaire à commettre des erreurs.",
-   "erreur": "Rester passif et laisser l'adversaire se régénérer sans pression.",
+   "situation": "Tu as beaucoup plus de PV que tes adversaires directs en lane.",
+   "conseil": "Utilise cet avantage psychologique pour intimider tes ennemis et les forcer à reculer ou à commettre des erreurs de placement.",
+   "erreur": "Jouer passivement alors que l'adversaire est 'low HP'.",
    "passage": "When enemies are low, they don't want to die, they're scared.",
    "seconde": 2100,
    "vu": null,
    "theme": "lane",
    "importance": 3,
-   "details": "Les ennemis bas en PV craignent de mourir et de donner de l'or. S'ils ne reculent pas, ils s'exposent à une mort certaine qui vous donnera un avantage financier immédiat.",
-   "pourquoi": "L'avantage de PV dicte qui possède l'initiative et le contrôle de l'espace sur la lane."
+   "details": "Les joueurs bas en PV ont peur de mourir. Soit ils abandonnent le farm, soit ils paniquent et te donnent des souls en restant trop longtemps.",
+   "pourquoi": "L'avantage de PV crée une pression qui dicte le comportement de l'adversaire.",
+   "phase": "lane",
+   "etat": "devant"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Vous avez un net avantage de PV et l'ennemi est acculé sous sa tour.",
-   "conseil": "Attaquez la tour continuellement au lieu de simplement attendre la prochaine vague.",
-   "erreur": "Reculer ou aller farmer des caisses alors que la tour est vulnérable.",
-   "passage": "I'm just going to stand here and batter their tower and there's nothing they can do.",
-   "seconde": 2128,
+   "situation": "L'ennemi est bas en PV mais refuse de quitter la lane.",
+   "conseil": "Prépare-toi à ce qu'il te 'donne' des souls en mourant bêtement par peur de perdre du farm.",
+   "erreur": "Ne pas anticiper le 'feed' d'un adversaire désespéré.",
+   "passage": "Either they're terrified... or they're just going to give it [gold] to you.",
+   "seconde": 2105,
+   "vu": null,
+   "theme": "lane",
+   "importance": 1,
+   "details": "C'est l'un des deux comportements types : soit ils fuient par terreur, soit ils feedent par cupidité.",
+   "pourquoi": "La gestion du risque devient irrationnelle pour un joueur sous pression et bas en PV.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as établi un net avantage de PV en début de partie.",
+   "conseil": "Positionne-toi de manière agressive pour zoner l'ennemi et l'empêcher de s'approcher de la wave.",
+   "erreur": "Laisser l'ennemi farm tranquillement alors qu'il n'a plus assez de vie pour se battre.",
+   "passage": "He can no longer do that because I now have the HP advantage.",
+   "seconde": 2115,
+   "vu": null,
+   "theme": "lane",
+   "importance": 1,
+   "details": "Une fois l'avantage acquis, l'ennemi ne peut plus te contester sans risquer de mourir.",
+   "pourquoi": "L'avantage de PV te permet de dicter le rythme et le placement sur la lane.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tes adversaires sont bas en PV sous leur Guardian et tu as l'avantage.",
+   "conseil": "Sacrifie une partie de tes propres PV pour infliger des dégâts directs au Guardian adverse.",
+   "erreur": "Attendre que la wave fasse tout le travail sans aider à frapper la tour.",
+   "passage": "I can sacrifice some percentage of my HP for the tower's HP.",
+   "seconde": 2130,
    "vu": null,
    "theme": "objectifs",
    "importance": 2,
-   "details": "Le narrateur montre qu'il peut rester immobile et tirer sur la tour car les ennemis sont trop affaiblis pour sortir et contester sans mourir.",
-   "pourquoi": "Cela transforme un avantage temporaire (PV) en un avantage permanent (destruction de structure)."
+   "details": "Tant que tu ne te mets pas en danger de mort, échanger tes PV contre ceux de la structure est rentable.",
+   "pourquoi": "Tes PV se régénèrent avec le temps ou des objets, mais les dégâts sur le Guardian sont permanents.",
+   "phase": "lane",
+   "etat": "devant"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Gestion des ressources et des priorités en lane.",
-   "conseil": "Priorisez les dégâts sur la tour car ils sont définitifs, contrairement aux dégâts sur les héros.",
-   "erreur": "Se focaliser uniquement sur le poke des héros sans jamais toucher la structure.",
+   "situation": "Tu as l'opportunité de poke soit un héros, soit une tour.",
+   "conseil": "Priorise les dégâts sur le Guardian car il ne régénère jamais sa vie, contrairement aux héros.",
+   "erreur": "S'acharner à poke un héros qui a beaucoup de sustain au lieu de gratter la tour.",
    "passage": "The enemies regenerate, the tower does not.",
    "seconde": 2175,
    "vu": null,
-   "theme": "lane",
+   "theme": "objectifs",
    "importance": 3,
-   "details": "C'est le 'Golden Tip' : les héros régénèrent leurs PV au fil du temps, mais la tour ne récupère jamais sa santé.",
-   "pourquoi": "Chaque coup porté à la tour est un pas irréversible vers sa chute."
+   "details": "C'est le 'Golden Tip' : chaque point de dégât sur une structure est un pas définitif vers sa destruction.",
+   "pourquoi": "Le poke sur un héros peut être annulé par du soin, le poke sur une tour est définitif.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Lorsque vous dominez largement en PV.",
-   "conseil": "Choisissez entre chercher le kill (lethal) par un dive ou détruire la tour.",
-   "erreur": "Hésiter entre les deux et ne rien accomplir de concret.",
-   "passage": "Either lethal them by diving them... or lethal their tower.",
-   "seconde": 2210,
+   "situation": "Tu es en train de poke l'adversaire à distance.",
+   "conseil": "Demande-toi si tes dégâts servent à préparer un kill imminent ou à forcer l'ennemi à laisser sa tour sans défense.",
+   "erreur": "Poke sans intention de dive ou de push derrière.",
+   "passage": "Think about what your damage is doing... the purpose of poke damage.",
+   "seconde": 2205,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Le poke doit avoir un but : soit le 'lethal' sur le héros, soit le 'lethal' sur la tour.",
+   "pourquoi": "Sans objectif clair, le poke damage est souvent gaspillé.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as le choix entre push ton avantage ou sécuriser des objectifs secondaires (caisses).",
+   "conseil": "Priorise toujours l'agression sur les héros et les tours si tu possèdes l'avantage de PV.",
+   "erreur": "Casser des caisses au lieu de punir un adversaire en difficulté.",
+   "passage": "Don't just stand there doing boxes... push the HP advantage into their mouths.",
+   "seconde": 2220,
    "vu": null,
    "theme": "macro",
    "importance": 2,
-   "details": "Si l'ennemi est assez bas pour être achevé sous sa tour, tentez le dive. Sinon, concentrez toute votre puissance de feu sur la tour pour la faire tomber.",
-   "pourquoi": "Il faut capitaliser sur l'avantage avant que l'ennemi ne puisse se soigner ou recevoir de l'aide."
+   "details": "Ne laisse pas respirer l'adversaire en allant taper des caisses de souls.",
+   "pourquoi": "Maintenir la pression est plus rentable sur le long terme que de petits gains immédiats en jungle.",
+   "phase": "lane",
+   "etat": "devant"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "En début de partie (early game) avec un avantage de PV.",
-   "conseil": "Ne perdez pas de temps à farmer des caisses ou des camps de jungle si vous pouvez maintenir une pression directe.",
-   "erreur": "S'éloigner de la lane pour faire des camps neutres alors qu'on peut punir l'adversaire.",
-   "passage": "Don't just stand there doing boxes... push the HP advantage into their mouths.",
-   "seconde": 2230,
+   "situation": "Tu as l'avantage de PV et la wave est poussée vers l'ennemi.",
+   "conseil": "Ne va pas farmer des caisses ou des camps de jungle ; reste sur la lane pour presser ton avantage contre le Guardian.",
+   "erreur": "Partir faire des 'boxes' ou des camps alors qu'on peut punir l'ennemi sous sa tour.",
+   "passage": "Don't just stand there doing boxes... push the HP advantage.",
+   "seconde": 2235,
    "vu": null,
    "theme": "economie",
    "importance": 2,
-   "details": "Poussez votre avantage agressivement. Farmer passivement laisse le temps à l'adversaire de récupérer ses PV et annule votre domination.",
-   "pourquoi": "La pression sur la lane rapporte souvent plus sur le long terme (tour, kills, déni de farm) que quelques caisses."
+   "details": "Maintiens la pression 'dans leur gorge' au lieu de perdre du tempo pour quelques souls secondaires.",
+   "pourquoi": "La destruction précoce d'une tour rapporte plus en termes de contrôle de carte et de souls d'équipe.",
+   "phase": "lane",
+   "etat": "devant"
   },
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Décision de plonger sous tour (dive) pour un kill.",
-   "conseil": "Identifiez si votre héros possède les outils nécessaires pour survivre à un dive.",
-   "erreur": "Tenter un dive risqué avec un héros sans mobilité.",
+   "situation": "Tu envisages de dive un ennemi sous son Guardian.",
+   "conseil": "Identifie si ton héros possède un kit adapté au dive (Yamato, Apollo) ou s'il doit rester prudent (Bebop).",
+   "erreur": "Dive avec un héros lent et imposant sans certitude de kill immédiat.",
    "passage": "Diving characters are like Yamato... non-diving characters like the fat rat.",
-   "seconde": 2240,
+   "seconde": 2265,
    "vu": null,
    "theme": "matchup",
    "importance": 2,
-   "details": "Yamato et Apollo sont cités comme des héros capables de dive efficacement. Les héros plus lents ou massifs (comme McGinnis, surnommée ici 'the fat rat') ne doivent dive que si l'ennemi est à 1 PV.",
-   "pourquoi": "La mobilité et les capacités de survie (invulnérabilité, boucliers) sont cruciales pour tanker les tirs de la tour."
+   "details": "Yamato et Apollo peuvent tanker ou esquiver les tirs de tour. Un héros comme Bebop ne doit dive que si l'ennemi est à 1 PV.",
+   "pourquoi": "La mobilité et les capacités de survie varient énormément d'un héros à l'autre face aux structures.",
+   "phase": "lane",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Une grosse vague de sbires s'écrase sur la tour ennemie.",
-   "conseil": "Exploitez la panique de l'adversaire qui craint de perdre sa tour trop tôt.",
-   "erreur": "Sortir de sa position sécurisée par pure panique face à une vague de sbires.",
-   "passage": "He's feeding because he's scared to lose his tower... the unrelenting pressure is breaking his mind.",
+   "situation": "Une wave de 4 creeps s'écrase sur le Guardian ennemi vers 3 minutes de jeu.",
+   "conseil": "Maintiens une agression maximale et punis l'ennemi s'il tente de clear la wave sans rester à l'abri.",
+   "erreur": "Reculer et laisser l'ennemi clear la wave gratuitement sous sa tour.",
+   "passage": "There's a four wave at his tower... he should be behind cover.",
    "seconde": 2280,
-   "vu": "L'image montre une importante vague de sbires atteignant la tour ennemie, créant une pression visible que l'équipe adverse tente de gérer.",
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "À ce stade du jeu, perdre un Guardian est catastrophique, ce qui pousse l'adversaire à prendre des risques démesurés.",
+   "pourquoi": "L'urgence de sauver la structure force l'ennemi à faire des erreurs de positionnement.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu exerces une pression constante sur le Guardian adverse.",
+   "conseil": "Surveille le placement de l'adversaire ; le stress de perdre sa tour va le pousser à s'exposer hors de ses abris.",
+   "erreur": "Ne pas punir un adversaire qui reste à découvert pour sauver sa tour.",
+   "passage": "The unrelenting pressure is breaking his mind.",
+   "seconde": 2295,
+   "vu": "Le joueur exerce une forte pression sur la tour ennemie, ce qui pousse l'adversaire à se positionner trop découvert en tentant d'intervenir.",
    "theme": "etat_d_esprit",
    "importance": 2,
-   "details": "L'ennemi (Billy) s'expose à découvert pour nettoyer la vague par peur de perdre sa tour à seulement 3 minutes de jeu. Cette pression psychologique le pousse à l'erreur.",
-   "pourquoi": "La peur de perdre un objectif majeur altère le jugement et le placement des joueurs."
+   "details": "L'ennemi finit par rester à découvert pour essayer de clear la wave par désespoir.",
+   "pourquoi": "La pression ininterrompue finit par briser la discipline de placement de l'adversaire.",
+   "phase": "lane",
+   "etat": "devant"
   },
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Lors d'un échange de tirs où l'ennemi tente une action désespérée.",
-   "conseil": "Utilisez vos capacités défensives au moment précis où l'ennemi s'expose.",
-   "erreur": "Dasher trop tard ou ne pas utiliser ses outils de protection durant l'échange.",
-   "passage": "He dashed one second too late and I used that opportunity to pop my shield and win the trade.",
-   "seconde": 2305,
+   "situation": "L'ennemi rate un dash ou l'utilise trop tard pendant un échange.",
+   "conseil": "Active immédiatement ton shield ou tes capacités offensives pour gagner l'échange de PV.",
+   "erreur": "Laisser l'ennemi se repositionner après un dash raté sans réagir.",
+   "passage": "He dashed one second too late and I used that opportunity to pop my shield.",
+   "seconde": 2310,
    "vu": null,
    "theme": "combat",
    "importance": 1,
-   "details": "Le joueur active son bouclier pile quand l'ennemi dash avec un temps de retard, ce qui lui permet de gagner l'échange de 100 PV sans en perdre lui-même.",
-   "pourquoi": "La réactivité permet de transformer une tentative d'agression ennemie en un avantage supplémentaire."
+   "details": "Dans l'exemple, l'adversaire dash avec une seconde de retard, ce qui permet de lui infliger 100 dégâts gratuitement.",
+   "pourquoi": "Les erreurs de stamina sous pression sont les meilleures opportunités de punition.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Le Guardian adverse est à 1 PV et des renforts ennemis arrivent.",
+   "conseil": "Recule immédiatement et laisse les creeps ou un tir à longue distance sécurisé finir le travail.",
+   "erreur": "Prendre des dégâts inutiles ou mourir pour 'finir' une tour à 1 PV.",
+   "passage": "The tower is 1 HP... we back up from the tower.",
+   "seconde": 2325,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 1,
+   "details": "Ne reste pas exposé inutilement sous la tour pour un dernier coup de feu si la situation devient dangereuse.",
+   "pourquoi": "La tour est déjà virtuellement détruite, ta survie est plus importante que le timing exact de sa chute.",
+   "phase": "lane",
+   "etat": "devant"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "La tour ennemie est presque détruite (très bas PV).",
-   "conseil": "Ne prenez aucun risque mortel pour porter le dernier coup à la tour.",
-   "erreur": "Mourir (feed) juste pour finir une tour qui allait de toute façon tomber.",
-   "passage": "Don't die for this tower... the death of this tower is inevitably going to happen.",
-   "seconde": 2370,
+   "situation": "Un Guardian ennemi est extrêmement bas en PV mais l'achever présente un risque de mort.",
+   "conseil": "Ne meurs pas pour donner le dernier coup à une tour si sa destruction est inévitable dans les deux prochaines minutes.",
+   "erreur": "Feed pour obtenir le 'last hit' sur un objectif déjà perdu pour l'ennemi.",
+   "passage": "Do not die for this tower, as you will shortly kill it anyway.",
+   "seconde": 2355,
    "vu": null,
    "theme": "macro",
    "importance": 3,
-   "details": "Si la tour est condamnée à tomber dans les minutes qui suivent grâce à votre pression, mourir pour l'achever est une erreur car cela donne de l'or et du temps à l'ennemi.",
-   "pourquoi": "La destruction de la tour est inévitable ; donner un kill réduit l'impact de votre victoire sur cet objectif."
+   "details": "Si la tour est condamnée, elle tombera de toute façon. Mourir pour elle offre un 'comeback' inutile à l'ennemi.",
+   "pourquoi": "La mort de la tour est certaine, mais ta mort donne des souls et du temps à l'adversaire.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu forces la destruction d'une structure.",
+   "conseil": "Rappelle-toi qu'une tour ne donne aucun avantage immédiat que tu ne pourrais obtenir un peu plus tard sans prendre de risques.",
+   "erreur": "Prendre des risques inconsidérés pour accélérer la chute d'une tour déjà à l'agonie.",
+   "passage": "This tower doesn't give you anything that you wouldn't be able to get in a second from now anyway.",
+   "seconde": 2385,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Le gain de souls sera identique que la tour tombe maintenant ou dans deux minutes.",
+   "pourquoi": "La patience en macro-jeu évite de transformer une victoire d'objectif en un échange de kills défavorable.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
   }
  ]
 }

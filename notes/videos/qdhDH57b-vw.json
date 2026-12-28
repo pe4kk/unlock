@@ -39,7 +39,9 @@
    "theme": "economie",
    "importance": 3,
    "details": "Les Healing Bats apparaissent toutes les 120s sur 36 emplacements. Portée de ramassage : 3,5m. Soin : 14% des PV max en 4 secondes.",
-   "pourquoi": "Les stats des Healing Bats ont été augmentées (soin de 10% à 14%, portée de 3m à 3.5m), rendant les objets de soin moins indispensables si on connaît les emplacements proches."
+   "pourquoi": "Les stats des Healing Bats ont été augmentées (soin de 10% à 14%, portée de 3m à 3.5m), rendant les objets de soin moins indispensables si on connaît les emplacements proches.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -53,7 +55,9 @@
    "theme": "positionnement",
    "importance": 2,
    "details": "Avancez jusqu'au pilier près de la structure, grimpez dessus. La Healing Bat est située juste au-dessus sans nécessiter de sauter au fond.",
-   "pourquoi": "Permet de revenir en lane très rapidement sans perdre de temps ni de vagues de sbires."
+   "pourquoi": "Permet de revenir en lane très rapidement sans perdre de temps ni de vagues de sbires.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -67,7 +71,9 @@
    "theme": "positionnement",
    "importance": 2,
    "details": "Montez la corde, dépassez les monstres neutres (haunts), repérez le lustre avec la bat, effectuez un wall jump, puis redescendez par les portes principales jusqu'à la tyrolienne.",
-   "pourquoi": "Accès rapide à la seconde bat tout en offrant une trajectoire de retour fluide en lane."
+   "pourquoi": "Accès rapide à la seconde bat tout en offrant une trajectoire de retour fluide en lane.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -81,7 +87,9 @@
    "theme": "positionnement",
    "importance": 2,
    "details": "Sautez de la tyrolienne, sautez par-dessus le tuyau pour attraper la 1ère bat, puis dashez pour choper la 2ème et 3ème bat si nécessaire.",
-   "pourquoi": "Crée une boucle efficace permettant de combiner plusieurs soins ou de choisir la bat disponible."
+   "pourquoi": "Crée une boucle efficace permettant de combiner plusieurs soins ou de choisir la bat disponible.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -95,7 +103,9 @@
    "theme": "positionnement",
    "importance": 2,
    "details": "Allez sur le vent, visez la bat sur la façade du bâtiment, dashez/sautez vers elle, puis faites un wall jump pour revenir immédiatement sur la lane.",
-   "pourquoi": "C'est la Healing Bat la plus proche et la plus rapide à sécuriser sur ce côté de lane."
+   "pourquoi": "C'est la Healing Bat la plus proche et la plus rapide à sécuriser sur ce côté de lane.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -109,7 +119,9 @@
    "theme": "positionnement",
    "importance": 2,
    "details": "Sautez de la tyrolienne en direction du mur extérieur, faites un saut mural pour atteindre la bat sur le rebord.",
-   "pourquoi": "Trajet direct depuis la tyrolienne principale de lane."
+   "pourquoi": "Trajet direct depuis la tyrolienne principale de lane.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -123,7 +135,9 @@
    "theme": "mouvement",
    "importance": 2,
    "details": "Face au mur près du bâtiment vert, faites wall jump -> dash -> wall jump pour atteindre la bat en hauteur.",
-   "pourquoi": "Permet de prendre de la hauteur sans compétences de mobilité spécifiques."
+   "pourquoi": "Permet de prendre de la hauteur sans compétences de mobilité spécifiques.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -137,7 +151,9 @@
    "theme": "positionnement",
    "importance": 2,
    "details": "Montez sur la tyrolienne, sautez au bon moment vers le mur et effectuez un wall jump pour attraper la bat au-dessus de la ruelle.",
-   "pourquoi": "Accès sécurisé et très rapide avant de retourner fermer la vague de sbires suivante."
+   "pourquoi": "Accès sécurisé et très rapide avant de retourner fermer la vague de sbires suivante.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -151,7 +167,9 @@
    "theme": "positionnement",
    "importance": 2,
    "details": "Depuis le pont, sautez sur le premier morceau de bois sur la muraille, puis sur le second, et faites un dash-jump vers le rebord où se trouve la bat.",
-   "pourquoi": "Évite d'utiliser le vent qui vous exposerait à l'ennemi en lane."
+   "pourquoi": "Évite d'utiliser le vent qui vous exposerait à l'ennemi en lane.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -165,7 +183,9 @@
    "theme": "positionnement",
    "importance": 2,
    "details": "Passez à côté du shop, courez le long de la balustrade, sautez et faites un wall jump sur le bâtiment pour prendre la bat.",
-   "pourquoi": "Trajet rapide sans s'éloigner trop longtemps de la lane."
+   "pourquoi": "Trajet rapide sans s'éloigner trop longtemps de la lane.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -179,7 +199,9 @@
    "theme": "positionnement",
    "importance": 2,
    "details": "Utilisez le vent près du pont, orientez votre saut vers le toit en face, laissez-vous tomber sur la bat, ramassez des caisses et revenez en lane.",
-   "pourquoi": "Prive l'adversaire de sa source de soin tout en se régénérant."
+   "pourquoi": "Prive l'adversaire de sa source de soin tout en se régénérant.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -193,7 +215,9 @@
    "theme": "positionnement",
    "importance": 2,
    "details": "Passez à côté du shop, collez-vous au mur près de la statue/sphère, faites un wall jump puis un second saut pour ramasser la bat.",
-   "pourquoi": "C'est l'accès le plus direct et sûr pour le côté Archmother sur Broadway."
+   "pourquoi": "C'est l'accès le plus direct et sûr pour le côté Archmother sur Broadway.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -207,7 +231,9 @@
    "theme": "mouvement",
    "importance": 2,
    "details": "Passez les haunts, montez sur la poubelle verte. Visez l'ombre du cadre de porte au-dessus, faites un wall jump pour vous agripper, puis un deuxième wall jump pour toucher la bat en hauteur.",
-   "pourquoi": "Permet de grimper rapidement à l'étage sans détour."
+   "pourquoi": "Permet de grimper rapidement à l'étage sans détour.",
+   "phase": null,
+   "etat": null
   }
  ]
 }

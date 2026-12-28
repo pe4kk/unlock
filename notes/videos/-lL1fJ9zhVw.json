@@ -16,19 +16,165 @@
     "debut": 0,
     "fin": 300,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cet extrait se concentre sur la stratégie du 'slow siege' (siège lent) des Walkers dans Deadlock. Le joueur explique qu'il ne s'agit pas de détruire l'objectif le plus vite possible, mais de le grignoter tout en mettant la pression sur les défenseurs ennemis. Cette tactique permet de transformer une avance en âmes en un avantage décisif (snowball). L'auteur identifie des héros clés pour cet exercice, comme Lash pour le déplacement, ou Geist et Apollo pour leurs dégâts de zone capables de toucher simultanément le Walker et les joueurs adverses. Enfin, il souligne l'importance du timing, notamment lors d'événements comme le Rift qui divisent l'attention de l'équipe ennemie."
+    "resume": "Cet extrait se concentre sur la stratégie du 'slow siege' (siège lent) des Walkers dans Deadlock. Le joueur explique qu'il ne s'agit pas de détruire l'objectif le plus vite possible, mais de le grignoter tout en mettant la pression sur les défenseurs ennemis. Cette tactique permet de transformer une avance en âmes en un avantage décisif (snowball). L'auteur identifie des héros clés pour cet exercice, comme Lash pour le déplacement, ou Geist et Apollo pour leurs dégâts de zone capables de toucher simultanément le Walker et les joueurs adverses. Enfin, il souligne l'importance du timing, notamment lors d'événements comme le Rift qui divisent l'attention de l'équipe ennemie.",
+    "deroule": [
+     {
+      "minute": "0:00",
+      "quoi": "Le streamer répond à une question du chat sur la viabilité d'attaquer un Walker contesté et publie son build nuke 2."
+     },
+     {
+      "minute": "0:25",
+      "quoi": "Présentation du thème de la leçon : comment effectuer un slow siege sur un Walker."
+     },
+     {
+      "minute": "0:50",
+      "quoi": "Ouverture du tableau blanc et recherche d'exemples dans de précédentes VODs."
+     },
+     {
+      "minute": "1:15",
+      "quoi": "Mise en pause d'une VOD montrant une action litigieuse sous un Walker adverse."
+     },
+     {
+      "minute": "1:45",
+      "quoi": "Définition écrite du slow siege : prendre un Walker contesté par l'ennemi de manière progressive."
+     },
+     {
+      "minute": "2:15",
+      "quoi": "Explication du principe : grignoter la structure tout en maintenant la pression sur le défenseur."
+     },
+     {
+      "minute": "2:45",
+      "quoi": "Pose de la seconde question sur le tableau blanc : quel est le but ultime du slow siege ?"
+     },
+     {
+      "minute": "3:15",
+      "quoi": "Illustration du snowball à partir d'une avance économique de 16k souls à 12 minutes."
+     },
+     {
+      "minute": "3:45",
+      "quoi": "Revue des héros performants pour cette stratégie comme Lash ou Geist."
+     },
+     {
+      "minute": "4:15",
+      "quoi": "Explication des compétences de zone touchant simultanément le Walker et l'ennemi."
+     },
+     {
+      "minute": "4:45",
+      "quoi": "Analyse de la séparation de la carte pendant la prise d'objectifs secondaires."
+     }
+    ]
    },
    {
     "debut": 300,
     "fin": 600,
     "modele": "gemini-3-flash-preview",
-    "resume": "L'extrait traite de la stratégie de \"slow siege\" des Walkers dans Deadlock. L'auteur explique que gagner ses duels en isolation permet de dicter le rythme et de snowball. L'avantage ne se mesure pas qu'en âmes, mais aussi en PV et en disponibilité des ultimes. Détruire un Walker offre des ressources, réduit le contrôle de carte ennemi et facilite le counter-jungling. Bien que combattre sous un Walker soit statistiquement désavantageux à cause des résistances ennemies, l'attaquant possède l'avantage de l'initiative et de la prévisibilité de la position adverse. Cette manœuvre est décrite comme un test de compétence mécanique (\"skill check\") essentiel pour transformer une avance individuelle en victoire d'équipe."
+    "resume": "Cet extrait détaille la stratégie du slow siege sur les Walkers, une technique de snowball avancée. L'idée est de prendre un Walker lentement tout en étant contesté par l'ennemi pour forcer un combat avantageux. L'avantage ne vient pas des statistiques (l'ennemi a +15% de résistance sous son Walker), mais de l'initiative tactique : en poussant la wave, tu sais exactement où l'adversaire doit se trouver pour défendre. Cela te donne une fenêtre de 5 à 10 secondes pour agir avant lui, tout en créant de l'incertitude sur tes intentions réelles (dive, jungle ou rotation). Réussir un slow siege permet de débloquer l'accès au counter-jungle adverse et de réduire drastiquement l'espace de jeu de l'équipe ennemie. C'est un test de compétence mécanique qui transforme un avantage individuel en un gain macro-économique majeur pour toute l'équipe.",
+    "deroule": [
+     {
+      "minute": "5:00",
+      "quoi": "Introduction au concept de slow siege sur les Walkers pour snowball la partie."
+     },
+     {
+      "minute": "5:15",
+      "quoi": "Explication sur l'importance de gagner en isolation et de ne pas farmer les back camps quand on a la pression."
+     },
+     {
+      "minute": "5:35",
+      "quoi": "Le slow siege est un outil de snowball individuel : pas besoin que l'équipe soit devant."
+     },
+     {
+      "minute": "5:55",
+      "quoi": "Exemple de l'avantage de PV : Abrams est bas en vie, c'est le moment de slow siege le Walker."
+     },
+     {
+      "minute": "6:15",
+      "quoi": "Bénéfices de tuer le Walker : souls, zone de confort réduite pour l'ennemi et accès au counter-jungle."
+     },
+     {
+      "minute": "6:40",
+      "quoi": "Le slow siege en équipe force une réponse adverse car il n'y a qu'un Walker au milieu de la carte."
+     },
+     {
+      "minute": "7:05",
+      "quoi": "Analyse de l'avantage tactique : l'initiative et la connaissance de la position ennemie priment sur les stats."
+     },
+     {
+      "minute": "7:35",
+      "quoi": "L'ennemi est forcé d'être sous son Walker si tu push la wave, ce qui le rend prévisible."
+     },
+     {
+      "minute": "8:05",
+      "quoi": "Détail sur l'incertitude ennemie : il ne sait pas si tu vas TP, counter-jungle ou dive."
+     },
+     {
+      "minute": "8:35",
+      "quoi": "Géométrie du jeu : anticiper l'ennemi aux jambes du Walker ou sur le high ground à gauche."
+     },
+     {
+      "minute": "9:05",
+      "quoi": "L'avantage d'initiative de 5 à 10 secondes permet de toucher ses sorts plus facilement."
+     },
+     {
+      "minute": "9:30",
+      "quoi": "Le slow siege est un skill check mécanique qui demande de surpasser l'adversaire malgré ses bonus de défense."
+     },
+     {
+      "minute": "9:50",
+      "quoi": "Annonce de l'exemple concret en 1v1 isolation pour illustrer la théorie."
+     }
+    ]
    },
    {
     "debut": 600,
     "fin": 900,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cet extrait traite de la macro-stratégie et de la prise d'initiative après avoir poussé une lane. L'auteur explique qu'une fois la vague de sbires écrasée, le joueur a le choix entre se téléporter pour rejoindre son équipe sur un objectif comme le Rift ou isoler un adversaire pour un duel. Il introduit le concept de 'slow siege' comme un facteur de chaos qui exploite le manque de connaissances des joueurs, particulièrement efficace dans les rangs intermédiaires. À haut niveau, ces mouvements sont anticipés, transformant souvent l'avantage macro en un combat d'équipe 6v6. L'extrait souligne l'importance de maîtriser le 1v1 sous un Walker et d'utiliser les distractions sur la carte (combats ailleurs, Rift) pour lancer des offensives imprévisibles."
+    "resume": "Dans cet extrait, le coach explique comment transformer une phase de push en avantage stratégique majeur en utilisant le 'facteur chaos'. Après avoir poussé sa wave, le joueur a le choix entre rejoindre son équipe pour un objectif global (le Rift) ou isoler un adversaire sous son propre Walker. L'isolation est souvent plus rentable car elle surprend l'ennemi et exploite son incapacité à défendre ses structures. Le coach souligne qu'en matchmaking, compter sur un 6v6 coordonné est risqué car les alliés tournent mal ; il vaut mieux punir les erreurs de placement individuelles. Le timing idéal pour ces agressions est lié aux événements de carte qui forcent les rotations adverses, laissant des cibles vulnérables. Enfin, il insiste sur l'importance de connaître ses power spikes (objets achetés) pour oser des dives, même en 1v2, si l'avance en souls est suffisante.",
+    "deroule": [
+     {
+      "minute": "10:00",
+      "quoi": "Explication sur comment ralentir le siège des Walkers et l'avantage d'initiative."
+     },
+     {
+      "minute": "10:20",
+      "quoi": "Analyse des deux options après avoir poussé une wave : TP vers l'équipe ou jouer l'isolation."
+     },
+     {
+      "minute": "10:45",
+      "quoi": "Le facteur chaos : pourquoi faire quelque chose d'inattendu démantèle l'équipe adverse."
+     },
+     {
+      "minute": "11:15",
+      "quoi": "Différence de niveau : les joueurs de rang moyen ne savent pas défendre contre un slow siege."
+     },
+     {
+      "minute": "11:45",
+      "quoi": "Limites de la macro pure contre les meilleurs joueurs mondiaux qui anticipent les rotations."
+     },
+     {
+      "minute": "12:15",
+      "quoi": "Exploiter le manque de connaissances de l'ennemi sur la défense des Walkers."
+     },
+     {
+      "minute": "12:45",
+      "quoi": "Problématique du 6v6 en matchmaking (MM) et manque de rotation des alliés."
+     },
+     {
+      "minute": "13:15",
+      "quoi": "L'importance de jouer de manière coordonnée même si le matchmaking est chaotique."
+     },
+     {
+      "minute": "13:45",
+      "quoi": "Exploiter le manque de coordination adverse comme pilier du teamplay."
+     },
+     {
+      "minute": "14:15",
+      "quoi": "Focus sur le 1v1 sous un Walker ennemi et les timings idéaux."
+     },
+     {
+      "minute": "14:45",
+      "quoi": "Utilisation des événements de carte (Rift) pour masquer une agression isolée."
+     }
+    ]
    }
   ]
  },
@@ -45,7 +191,9 @@
    "theme": "objectifs",
    "importance": 3,
    "details": "Le slow siege consiste à prendre un Walker alors qu'il est défendu par l'ennemi, mais de manière lente et contrôlée. L'idée n'est pas de tuer le Walker instantanément, mais de réduire sa vie petit à petit tout en maintenant une pression constante sur les défenseurs.",
-   "pourquoi": "Cela permet de grignoter l'objectif sans s'exposer à une contre-attaque fatale tout en occupant l'ennemi."
+   "pourquoi": "Cela permet de grignoter l'objectif sans s'exposer à une contre-attaque fatale tout en occupant l'ennemi.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -59,7 +207,9 @@
    "theme": "macro",
    "importance": 3,
    "details": "Le Walker est l'un des moyens les plus simples de creuser l'écart car ce n'est pas un objectif ultra-contesté en permanence par toute l'équipe adverse, contrairement à d'autres.",
-   "pourquoi": "C'est un objectif statique qui rapporte beaucoup et force l'ennemi à réagir de manière prévisible."
+   "pourquoi": "C'est un objectif statique qui rapporte beaucoup et force l'ennemi à réagir de manière prévisible.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -73,7 +223,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "Dans l'exemple, le joueur a 16 000 âmes à 12 minutes de jeu. Il précise qu'une avance de 8 000 âmes sur l'équipe adverse est suffisante pour rendre cette stratégie efficace.",
-   "pourquoi": "L'avance en âmes garantit que vous avez assez de statistiques pour survivre aux échanges sous la tour."
+   "pourquoi": "L'avance en âmes garantit que vous avez assez de statistiques pour survivre aux échanges sous la tour.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -87,7 +239,9 @@
    "theme": "matchup",
    "importance": 2,
    "details": "Lash est excellent car il peut arriver tardivement dans le combat et déplacer (displace) toute l'équipe ennemie s'ils ne font pas attention.",
-   "pourquoi": "Sa capacité à briser la formation ennemie empêche une défense coordonnée sous le Walker."
+   "pourquoi": "Sa capacité à briser la formation ennemie empêche une défense coordonnée sous le Walker.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -101,7 +255,9 @@
    "theme": "matchup",
    "importance": 2,
    "details": "Geist est citée en exemple car elle peut lancer des bombes sous le Walker. Cela inflige des dégâts à l'objectif et aux joueurs qui tentent de le défendre en même temps.",
-   "pourquoi": "Le splash damage maximise l'efficacité de chaque compétence en touchant plusieurs cibles prioritaires."
+   "pourquoi": "Le splash damage maximise l'efficacité de chaque compétence en touchant plusieurs cibles prioritaires.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -115,7 +271,9 @@
    "theme": "matchup",
    "importance": 2,
    "details": "Cette compétence permet de toucher l'ennemi et le Walker en même temps, renforçant la pression du slow siege.",
-   "pourquoi": "Cela force l'ennemi à reculer tout en faisant progresser la destruction de l'objectif."
+   "pourquoi": "Cela force l'ennemi à reculer tout en faisant progresser la destruction de l'objectif.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -129,273 +287,473 @@
    "theme": "macro",
    "importance": 2,
    "details": "L'exemple montre un Infernus prenant un duel 1v1 sur un Walker jaune car le reste des joueurs est occupé par l'événement du Rift. La carte est alors virtuellement coupée en deux.",
-   "pourquoi": "Les événements globaux créent des opportunités de duels isolés où votre avance individuelle pèse plus lourd."
+   "pourquoi": "Les événements globaux créent des opportunités de duels isolés où votre avance individuelle pèse plus lourd.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "En début ou milieu de partie lorsque vous avez pris l'avantage sur votre vis-à-vis.",
-   "conseil": "Cherchez à gagner en isolation pour snowball ou dirigez-vous vers le Rift.",
-   "erreur": "Continuer à farmer passivement ses propres camps de jungle au lieu de forcer des objectifs.",
-   "passage": "You need to win in isolation in order to snowball your game",
-   "seconde": 300,
+   "situation": "Tu as un avantage individuel et tu approches du Walker ennemi.",
+   "conseil": "Pratique le slow siege : prends le Walker lentement tout en restant prêt à combattre l'ennemi qui vient défendre.",
+   "erreur": "Vouloir détruire le Walker trop vite sans gérer la menace ennemie ou, à l'inverse, trop attendre.",
+   "passage": "Slow sieging a walker is a snowballing tool.",
+   "seconde": 305,
    "vu": null,
    "theme": "macro",
    "importance": 3,
-   "details": "L'auteur explique qu'il ne faut pas se contenter de farmer les camps de jungle arrières (back camps) si l'on peut forcer un avantage au Rift ou sur une tour. Il faut forcer sa position sur l'adversaire quand on est plus fort.",
-   "pourquoi": "Pour transformer un avantage individuel en une pression globale sur la carte."
+   "details": "Le slow siege consiste à attaquer la structure alors qu'elle est contestée, plutôt que d'attendre qu'elle soit libre.",
+   "pourquoi": "C'est un outil de snowball puissant qui transforme ton avance en contrôle de carte définitif.",
+   "phase": "milieu",
+   "etat": "devant"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Lorsque vous dominez votre lane et que le Walker ennemi est toujours debout.",
-   "conseil": "Utilisez le \"slow siege\" du Walker comme un outil de snowball.",
-   "erreur": "",
-   "passage": "The slow siege of a Walker is a snowballing tool",
-   "seconde": 320,
+   "situation": "Tu as poussé ta wave et tu es proche du Rift ou d'une structure ennemie.",
+   "conseil": "Ne retourne pas farmer tes back camps (les camps de jungle proches de ta base) si tu peux maintenir la pression sur l'objectif.",
+   "erreur": "Retourner dans sa propre jungle par réflexe de farm alors qu'on domine la lane.",
+   "passage": "You cannot farm back camps while you are also not at the Rift.",
+   "seconde": 318,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Farmer tes propres camps alors que tu pourrais mettre la pression au Rift ou sur un Walker te fait perdre ta position de force.",
+   "pourquoi": "Garder ta position haute sur la carte empêche l'ennemi de respirer et prépare le snowball.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton équipe est derrière aux points mais tu es personnellement en avance sur ton vis-à-vis.",
+   "conseil": "N'attends pas que toute ton équipe soit devant pour tenter un slow siege ; ton avantage individuel suffit.",
+   "erreur": "Croire qu'il faut un avantage global d'équipe pour attaquer un Walker contesté.",
+   "passage": "You don't necessarily need to be ahead as a team to do it, you just need to be ahead in and of yourself.",
+   "seconde": 335,
    "vu": null,
    "theme": "macro",
    "importance": 2,
-   "details": "Le slow siege consiste à maintenir une pression constante sur le Walker tout en étant prêt à punir l'ennemi qui tente de le défendre. Cela ne nécessite pas forcément une avance d'équipe, mais une avance individuelle suffit.",
-   "pourquoi": "Cela force l'ennemi à rester dans une position défensive et prévisible."
+   "details": "L'avantage peut être en souls, mais aussi en ayant ton ulti disponible ou plus de PV que l'adversaire.",
+   "pourquoi": "Le slow siege est une décision individuelle qui peut débloquer la situation globale de l'équipe.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Lors de l'évaluation de votre puissance par rapport à l'adversaire avant un engagement.",
-   "conseil": "Ne regardez pas uniquement le compteur d'âmes pour déterminer si vous êtes en avance.",
-   "erreur": "Penser qu'on ne peut pas attaquer car on a le même nombre d'âmes que l'adversaire.",
-   "passage": "Being ahead... is not just souls... it can be in ult advantage, it can be in health advantage",
-   "seconde": 330,
+   "situation": "Tu vois que l'adversaire sur ta lane (ex: Abrams) a peu de PV.",
+   "conseil": "Force le slow siege du Walker immédiatement pour capitaliser sur ton avantage de santé.",
+   "erreur": "Laisser l'ennemi low HP regen ou farm sous sa tour sans le mettre sous pression.",
+   "passage": "I wanted to slow siege this walker because Abrams is low.",
+   "seconde": 355,
    "vu": null,
-   "theme": "etat_d_esprit",
+   "theme": "matchup",
    "importance": 2,
-   "details": "L'avantage peut résider dans la disponibilité d'un ultime (ult advantage) ou dans une différence de points de vie (health advantage). Par exemple, si un Abrams est bas en PV, c'est une opportunité de siège.",
-   "pourquoi": "Ces facteurs créent des fenêtres d'opportunité tactiques que le simple score d'âmes ne reflète pas."
+   "details": "Dans l'exemple, l'Abrams adverse est low HP, ce qui constitue un 'health advantage' suffisant pour initier la pression.",
+   "pourquoi": "Un ennemi blessé ne peut pas contester efficacement le siège sans risquer de mourir sous sa propre structure.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Après avoir réussi à isoler et dominer un adversaire sur une lane.",
-   "conseil": "Détruisez le Walker pour gagner des ressources et restreindre l'espace de jeu adverse.",
-   "erreur": "",
-   "passage": "Killing the Walker gives you the souls... it disables the enemy team from playing on that side of the map",
-   "seconde": 350,
+   "situation": "Tu hésites à investir du temps pour détruire un Walker.",
+   "conseil": "Détruis le Walker pour gagner les souls, mais surtout pour supprimer la zone de confort de l'ennemi sur ce côté de la carte.",
+   "erreur": "Se focaliser uniquement sur les souls du Walker en oubliant l'avantage territorial.",
+   "passage": "It disables the enemy team from playing on that side of the map as comfortably.",
+   "seconde": 375,
    "vu": null,
    "theme": "objectifs",
    "importance": 3,
-   "details": "La destruction du Walker rapporte des âmes, mais surtout, elle empêche l'équipe ennemie de jouer confortablement de ce côté de la carte, facilitant ainsi le counter-jungle des camps ennemis.",
-   "pourquoi": "Cela réduit les options de farm sécurisé pour l'adversaire et ouvre la carte pour votre équipe."
+   "details": "La destruction désactive la capacité de l'équipe adverse à jouer confortablement dans cette zone.",
+   "pourquoi": "Cela libère de l'espace pour ton équipe et réduit celui de l'adversaire.",
+   "phase": "milieu",
+   "etat": "devant"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Lors d'une tentative de siège sur le Walker central de la carte.",
-   "conseil": "Anticipez une réponse groupée de toute l'équipe ennemie.",
-   "erreur": "Attaquer le Walker central seul sans s'attendre à voir débarquer plusieurs ennemis.",
-   "passage": "It's going to incite an entire team response",
+   "situation": "Le Walker ennemi vient de tomber.",
+   "conseil": "Dirige-toi immédiatement vers les camps de jungle ennemis (counter-jungle) pour voler leurs ressources.",
+   "erreur": "Revenir farmer sa propre jungle après avoir pris un Walker au lieu d'envahir celle de l'ennemi.",
+   "passage": "It allows you to counter-jungle camps like this and camps like this.",
+   "seconde": 385,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Les camps situés derrière l'ancien Walker deviennent beaucoup plus faciles à voler une fois la structure détruite.",
+   "pourquoi": "L'ennemi a moins d'espace pour travailler et tu augmentes l'écart de souls.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Le Walker du milieu est le seul encore debout sur la carte.",
+   "conseil": "Regroupe ton équipe pour le slow siege ; cela va forcer une réponse de toute l'équipe adverse au même endroit.",
+   "erreur": "Laisser le Walker du milieu debout trop longtemps, ce qui laisse trop de liberté de mouvement à l'ennemi.",
+   "passage": "It's likely going to incite an entire team response... because there's only one walker on the map.",
    "seconde": 405,
    "vu": null,
    "theme": "macro",
-   "importance": 2,
-   "details": "Comme le Walker du milieu est un point stratégique crucial, son attaque provoquera presque toujours un regroupement massif des défenseurs.",
-   "pourquoi": "C'est l'objectif le plus exposé et le plus important pour le contrôle du milieu de terrain."
+   "importance": 3,
+   "details": "Comme c'est le seul objectif majeur restant à ce stade, l'ennemi est obligé de venir le contester en groupe.",
+   "pourquoi": "Cela te permet de forcer un teamfight décisif dans une zone que tu as choisie et préparée.",
+   "phase": "milieu",
+   "etat": "devant"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Au moment d'initier un combat autour d'un objectif contesté.",
-   "conseil": "Exploitez l'avantage psychologique et tactique d'être l'attaquant.",
-   "erreur": "",
-   "passage": "The knowledge you have that you're the one attacking, that is the advantage",
-   "seconde": 420,
-   "vu": null,
-   "theme": "positionnement",
-   "importance": 2,
-   "details": "L'avantage réside dans la connaissance du terrain et le fait que vous choisissez le moment de la convergence sur l'ennemi avant qu'il ne puisse réagir.",
-   "pourquoi": "L'attaquant dicte le rythme et force l'adversaire à réagir dans l'urgence."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Lors d'un combat engagé sous un Walker ennemi.",
-   "conseil": "Compensez le désavantage statistique par l'avantage de l'information.",
-   "erreur": "Se laisser intimider par les bonus de résistance du Walker au point de ne pas oser attaquer.",
-   "passage": "You're at a disadvantage in terms of stats... but you're at an advantage because you know exactly where they're going to be",
-   "seconde": 470,
+   "situation": "Tu attaques un Walker et l'ennemi bénéficie de ses 15% de résistance bonus.",
+   "conseil": "Ne recule pas à cause des bonus défensifs de l'ennemi ; ton avantage vient de l'initiative et de la connaissance de sa position.",
+   "erreur": "Avoir peur de combattre sous le Walker ennemi à cause de ses buffs de défense.",
+   "passage": "The advantage is the map knowledge, it's the space, it's the idea that you're going to converge on the enemy.",
+   "seconde": 435,
    "vu": null,
    "theme": "combat",
-   "importance": 2,
-   "details": "Le Walker offre 15% de résistance aux défenseurs et vous attaque. Cependant, vous avez l'avantage car vous savez exactement où l'ennemi doit se tenir pour défendre.",
-   "pourquoi": "La prévisibilité de l'adversaire permet de placer ses compétences plus facilement malgré ses bonus défensifs."
+   "importance": 3,
+   "details": "L'avantage tactique (savoir où est l'ennemi) compense largement le désavantage statistique des résistances.",
+   "pourquoi": "L'initiative te permet de frapper en premier et de dicter le rythme du combat.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
-   "type": "mecanique",
-   "situation": "Lorsque vous poussez votre vague de sbires jusque sous le Walker adverse.",
-   "conseil": "Préparez vos capacités en anticipant que l'ennemi sera forcément sous sa structure.",
-   "erreur": "",
-   "passage": "There's nowhere for him to be other than under the Walker",
-   "seconde": 495,
+   "type": "principe",
+   "situation": "Tu veux forcer un combat avantageux.",
+   "conseil": "Pousse ta wave (wave priority) jusqu'au Walker pour fixer l'ennemi sur place.",
+   "erreur": "Essayer de slow siege sans avoir une wave de creeps pour t'épauler.",
+   "passage": "You also obviously have the wave priority.",
+   "seconde": 450,
    "vu": null,
    "theme": "lane",
    "importance": 2,
-   "details": "Si la lane est poussée, l'adversaire (comme une Haze) n'a d'autre choix que de rester sous le Walker pour nettoyer la vague, ce qui le rend extrêmement vulnérable aux sorts de zone.",
-   "pourquoi": "Le défenseur est piégé par la nécessité de protéger sa structure et de récolter les âmes des sbires."
+   "details": "Avoir la priorité de wave signifie que tes creeps absorbent les tirs du Walker et forcent l'ennemi à s'exposer pour clean.",
+   "pourquoi": "Sans priorité de wave, tu ne peux pas slow siege car le Walker te ciblera directement.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
-   "type": "mecanique",
-   "situation": "Pendant le siège d'un Walker.",
-   "conseil": "Visez prioritairement les zones de repli habituelles : les jambes du Walker ou les hauteurs latérales.",
-   "erreur": "",
-   "passage": "You know exactly they're going to be like at the legs or on the little high ground",
-   "seconde": 530,
-   "vu": "Le joueur montre et explique comment viser les points stratégiques du Walker, tels que ses jambes ou les hauteurs environnantes pour ralentir sa progression.",
+   "type": "principe",
+   "situation": "Tu as poussé ta wave de creeps sous le Walker adverse.",
+   "conseil": "Anticipe la position de l'ennemi : il est obligatoirement sous son Walker pour défendre.",
+   "erreur": "Chercher l'ennemi partout sur la carte alors que ta wave est sous sa tour.",
+   "passage": "There's nowhere for him to be other than under the walker.",
+   "seconde": 460,
+   "vu": null,
    "theme": "positionnement",
-   "importance": 1,
-   "details": "Les défenseurs se cachent presque toujours soit au niveau des jambes de la structure, soit sur le petit rebord surélevé (high ground) situé sur le côté gauche.",
-   "pourquoi": "Ce sont les seules positions offrant un semblant de couverture ou d'avantage de hauteur sous le Walker."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "En phase de siège avec une vague de sbires alliés.",
-   "conseil": "Utilisez la priorité de vague pour bénéficier d'un avantage d'initiative.",
-   "erreur": "",
-   "passage": "5 to 10 second advantage, initiative advantage",
-   "seconde": 550,
-   "vu": null,
-   "theme": "macro",
    "importance": 2,
-   "details": "Avoir sa vague sous le Walker ennemi donne une fenêtre de 5 à 10 secondes d'avance pour agir ou lancer un combo avant que l'ennemi ne puisse répondre.",
-   "pourquoi": "L'ennemi est occupé par la gestion de la vague de sbires, ce qui retarde sa capacité de réaction."
+   "details": "S'il n'est pas là, il perd sa tour ; s'il est là, il est dans une zone très restreinte et prévisible.",
+   "pourquoi": "Cette prévisibilité te permet de préparer tes combos et tes capacités avant même de le voir.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Lors de l'exécution technique d'un slow siege.",
-   "conseil": "Préparez-vous à un test de compétence mécanique (skill check).",
-   "erreur": "Sous-estimer la difficulté technique de combattre sous une tour ennemie.",
-   "passage": "It requires you to mechanically outmaneuver the enemy... it's a skill check",
-   "seconde": 565,
-   "vu": null,
-   "theme": "combat",
-   "importance": 2,
-   "details": "Réussir un slow siege demande de surpasser mécaniquement l'adversaire car vous combattez dans sa zone de confort. Cela exige une précision accrue dans les déplacements et l'utilisation des sorts.",
-   "pourquoi": "C'est une manœuvre intrinsèquement difficile qui nécessite de mieux jouer que l'adversaire pour compenser ses avantages structurels."
-  },
-  {
-   "heros": "Paradox",
-   "type": "principe",
-   "situation": "Après avoir poussé une vague de sbires (shove) jusqu'à la tour ou le Walker adverse.",
-   "conseil": "Choisis entre deux options majeures : te téléporter à l'autre bout de la carte pour un objectif d'équipe ou jouer l'isolation contre le défenseur présent.",
-   "erreur": "Rester sur la lane sans but après avoir poussé la vague, perdant ainsi l'initiative.",
-   "passage": "After I shove this wave in, I have two options before me.",
-   "seconde": 627,
-   "vu": null,
-   "theme": "macro",
-   "importance": 3,
-   "details": "À l'écran, Paradox finit de nettoyer une vague près d'un bâtiment. L'auteur explique que pousser la vague donne l'avantage du premier mouvement (initiative). On voit Paradox utiliser ses capacités de mouvement pour se repositionner rapidement après le push.",
-   "pourquoi": "Cela force l'adversaire à réagir à ton mouvement au lieu de t'imposer le sien."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Lors d'une phase de siège ou de duel isolé.",
-   "conseil": "Utilise le 'chaos factor' en faisant quelque chose d'inattendu dans un environnement normalement ordonné pour démanteler l'équipe adverse.",
-   "erreur": "",
-   "passage": "It's a chaos factor... doing something chaotic in an otherwise orderly world.",
-   "seconde": 645,
-   "vu": null,
-   "theme": "macro",
-   "importance": 2,
-   "details": "L'auteur parle de gagner une isolation ou un 'slow siege'. Cela crée une situation que l'ennemi ne sait pas gérer car elle sort des schémas de jeu classiques.",
-   "pourquoi": "L'imprévisibilité empêche l'adversaire de comprendre ce qui se passe et de réagir correctement."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "En match-making standard (MM), hors très haut niveau.",
-   "conseil": "Exploite le manque de connaissances des adversaires sur la défense contre un 'slow siege'.",
-   "erreur": "Penser que l'adversaire sait forcément comment contrer une stratégie avancée.",
-   "passage": "They don't even know how to defend a slow siege.",
-   "seconde": 675,
+   "situation": "Tu es en train de push une lane vers un Walker.",
+   "conseil": "Utilise l'incertitude de l'adversaire à ton avantage : il ne sait pas si tu vas dive, décaler ou farmer.",
+   "erreur": "Être trop prévisible dans ses mouvements d'approche.",
+   "passage": "He has no idea where I am... he doesn't know if I'm going to try to kill him.",
+   "seconde": 495,
    "vu": null,
    "theme": "etat_d_esprit",
    "importance": 2,
-   "details": "L'auteur affirme que la majorité des joueurs ne savent pas comment défendre contre cette stratégie. Si tu l'exécutes correctement avec un léger avantage, tu gagneras presque à chaque fois.",
-   "pourquoi": "C'est une exploitation d'une vulnérabilité liée au manque de savoir technique de l'adversaire."
+   "details": "Pendant que tu sais où il est (sous sa tour), lui ignore tes intentions (TP, counter-jungle, AFK ou attaque).",
+   "pourquoi": "L'asymétrie d'information est un avantage majeur pour l'attaquant.",
+   "phase": "milieu",
+   "etat": "devant"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Contre des joueurs de très haut niveau.",
-   "conseil": "Attends-toi à ce que l'adversaire anticipe ta téléportation (TP) après un push.",
-   "erreur": "Croire qu'un push garantit un avantage numérique ailleurs contre des pros.",
-   "passage": "The best players know what's going to happen. If I shove this wave... the guy is going to expect me to TP.",
-   "seconde": 700,
+   "situation": "Tu as fini de push ta lane et l'ennemi est bloqué sous son Walker.",
+   "conseil": "Utilise ce temps mort pour regarder la minimap et décider si tu dois dive ou faire une rotation rapide.",
+   "erreur": "Rester bêtement à regarder ses creeps mourir sans utiliser l'information de la minimap.",
+   "passage": "He has no idea if I'm going to be TPing to the other side of the map.",
+   "seconde": 505,
    "vu": null,
    "theme": "macro",
    "importance": 2,
-   "details": "À haut niveau, si tu pousses une vague, l'adversaire s'attend à ce que tu TP. Il va nettoyer sa vague et te rejoindre, transformant la situation en un 6v6 au lieu d'un avantage macro pur.",
-   "pourquoi": "Les meilleurs joueurs lisent la carte et prévoient les rotations logiques."
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "En match-making (solo queue) par rapport au jeu compétitif coordonné.",
-   "conseil": "Sois prudent avec les 'skill checks' en 6v6 car la coordination des alliés est souvent défaillante.",
-   "erreur": "S'attendre à une coordination parfaite de ses alliés aléatoires.",
-   "passage": "In matchmaking game, people are bound to fuck it up.",
-   "seconde": 760,
-   "vu": null,
-   "theme": "macro",
-   "importance": 2,
-   "details": "L'auteur explique que même si une action devrait être gagnante sur le papier, elle échoue souvent en MM car les coéquipiers ne tournent pas (rotate) correctement.",
-   "pourquoi": "Le manque de communication et de synchronisation rend les manœuvres complexes risquées."
+   "details": "L'ennemi est 'occupé' par la wave, ce qui te donne un moment de liberté totale pour observer le reste de la partie.",
+   "pourquoi": "C'est là que tu prends les meilleures décisions macro (gank une autre lane, prendre un boss).",
+   "phase": "milieu",
+   "etat": "devant"
   },
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Lorsqu'on se retrouve en duel sous un Walker adverse.",
-   "conseil": "Apprends spécifiquement à gérer le 1v1 sous un Walker, c'est l'une des compétences les plus cruciales.",
-   "erreur": "Avoir peur de combattre sous la structure adverse alors qu'on a l'avantage.",
-   "passage": "How do you actually play a 1v1 under a walker?",
-   "seconde": 830,
-   "vu": "L'image illustre une situation de jeu complexe avec des combats et des éléments d'interface liés à Deadlock, validant le contexte des duels et des mécaniques abordées dans le conseil.",
-   "theme": "combat",
-   "importance": 3,
-   "details": "L'auteur mentionne qu'il fait cela à chaque partie s'il joue un héros capable de le faire. Il s'agit d'isoler l'adversaire dans sa propre zone de confort supposée.",
-   "pourquoi": "C'est le test de compétence ultime qui permet de briser la défense adverse."
+   "situation": "Tu t'apprêtes à lancer des sorts sur un ennemi qui défend son Walker.",
+   "conseil": "Vise les zones de 'géométrie' classiques : au niveau des jambes du Walker ou sur le petit high ground à gauche.",
+   "erreur": "Lancer ses sorts au hasard sans tenir compte des points d'ancrage naturels des défenseurs.",
+   "passage": "I know exactly they're going to be like at the legs or on the little high ground on the left side.",
+   "seconde": 525,
+   "vu": "Le joueur montre et explique les zones de géométrie classiques pour placer ses sorts près du Walker, ce que l'action illustre bien.",
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Ce sont les endroits où les défenseurs se tiennent presque toujours pour avoir de la vision ou se protéger.",
+   "pourquoi": "Connaître ces points fixes rend tes capacités (AoE, skillshots) beaucoup plus faciles à placer.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Pour choisir le moment idéal d'une agression isolée.",
-   "conseil": "Attaque quand un événement inhabituel se produit sur la carte, comme l'apparition d'un Rift ou un combat dans la jungle.",
-   "erreur": "Lancer un siège ou un duel quand toute l'équipe ennemie est libre de réagir.",
-   "passage": "The best time to do it is when something weird is happening on the map, like a rift.",
-   "seconde": 855,
+   "situation": "Le combat s'engage sous le Walker.",
+   "conseil": "Capitalise sur ta fenêtre d'initiative de 5 à 10 secondes pour vider tes capacités avant que l'ennemi ne réagisse.",
+   "erreur": "Hésiter trop longtemps une fois sous le Walker, perdant ainsi l'avantage de la surprise.",
+   "passage": "It's like a 5 to 10 second advantage, initiative advantage.",
+   "seconde": 545,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "C'est le temps qu'il faut à l'adversaire pour réaliser qu'il est attaqué et ajuster sa position.",
+   "pourquoi": "Frapper en premier dans Deadlock permet souvent de gagner le trade malgré les défenses adverses.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu tentes un slow siege difficile.",
+   "conseil": "Accepte que c'est un 'skill check' : tu dois mécaniquement surpasser l'adversaire pour compenser son avantage de terrain.",
+   "erreur": "Abandonner un siège dès que l'ennemi montre une résistance, sans tenter de l'outplay.",
+   "passage": "Understand that slow sieging a walker is inherently difficult... it's a skill check.",
+   "seconde": 565,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "Le slow siege est intrinsèquement difficile car tu te bats en 'désavantage' théorique.",
+   "pourquoi": "C'est la maîtrise mécanique qui permet de transformer une situation risquée en victoire.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de finir de push ta wave et l'ennemi doit la gérer.",
+   "conseil": "Utilise ton avantage d'initiative pour faire le premier mouvement sur la carte.",
+   "erreur": "Rester sur la lane à attendre la prochaine wave sans rien faire.",
+   "passage": "you would just gain an initiative advantage either way",
+   "seconde": 605,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "En forçant l'ennemi à répondre à une wave, tu gagnes quelques secondes d'avance pour te repositionner ou attaquer ailleurs avant lui.",
+   "pourquoi": "Cela te donne l'avantage du premier coup (first move advantage).",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu veux optimiser tes déplacements après un push.",
+   "conseil": "Identifie toujours tes deux options de sortie : la rotation vers l'équipe ou la pression continue en isolation.",
+   "erreur": "Pousser la wave et rester immobile à attendre la suivante.",
+   "passage": "after I shove this wave in I have two options before me",
+   "seconde": 615,
+   "vu": null,
+   "theme": "macro",
+   "importance": 1,
+   "details": "Ne reste jamais sans plan après avoir 'shove' une wave.",
+   "pourquoi": "L'indécision fait perdre l'avantage d'initiative gagné par le push.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ta wave est push et un objectif comme le Rift est actif à l'opposé.",
+   "conseil": "Choisis entre TP pour aider ton équipe au Rift ou rester pour tuer l'adversaire resté seul sur sa lane.",
+   "erreur": "Hésiter entre les deux et perdre le timing des deux opportunités.",
+   "passage": "one teleport to the other side of the map [...] two play the isolation",
+   "seconde": 630,
    "vu": null,
    "theme": "macro",
    "importance": 3,
-   "details": "On voit sur la mini-carte des icônes indiquant des mouvements vers le Rift. L'auteur explique que c'est le moment où la majorité des joueurs sont distraits par la rotation.",
-   "pourquoi": "L'attention de l'ennemi est focalisée ailleurs, réduisant les chances de renforts pour ta cible."
+   "details": "L'option 1 est la macro classique, l'option 2 est le 'skill check' d'isolation qui peut détruire le mental adverse.",
+   "pourquoi": "L'isolation crée un facteur chaos inattendu qui démantèle l'organisation ennemie.",
+   "phase": "milieu",
+   "etat": "peu_importe"
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Avant de s'engager dans une action sans vision (blind).",
-   "conseil": "Ne joue pas à l'aveugle sauf si tu as un pic de puissance (power spike) massif ou un inventaire complet.",
-   "erreur": "Jouer de manière trop agressive sans vision alors qu'on n'a pas d'avance significative.",
-   "passage": "You don't want to do it blind... In this position I can do it blind because I just power spiked really hard.",
+   "situation": "Le jeu semble trop ordonné et prévisible pour les deux équipes.",
+   "conseil": "Introduis du chaos en faisant une action illogique mais agressive que l'ennemi ne peut pas anticiper.",
+   "erreur": "Toujours jouer de la manière la plus 'optimale' et donc prévisible.",
+   "passage": "it's doing something chaotic in an otherwise orderly world",
+   "seconde": 655,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "C'est le fait de faire quelque chose de chaotique dans un monde ordonné qui sème la confusion.",
+   "pourquoi": "Les gens ne comprennent pas ce qui se passe et perdent leurs moyens.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as une avance en souls et tu tentes un slow siege sur un Walker.",
+   "conseil": "Apprends à exécuter correctement un slow siege, car la majorité des joueurs ne savent pas comment le défendre.",
+   "erreur": "Ne pas profiter de son avance pour mettre la pression sur les structures.",
+   "passage": "they don't even know how to defend a slow siege",
+   "seconde": 680,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Si tu as un léger avantage et que tu le fais proprement, tu gagneras presque à chaque fois contre des joueurs qui n'ont pas le niveau top mondial.",
+   "pourquoi": "La défense de structure sous pression est une compétence rare en matchmaking.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues en matchmaking et tes alliés ne communiquent pas.",
+   "conseil": "Adapte ton style de jeu à la réalité du chaos du matchmaking plutôt que d'essayer de jouer comme une équipe pro parfaitement coordonnée.",
+   "erreur": "S'énerver parce que les alliés ne font pas la rotation 'théoriquement correcte'.",
+   "passage": "my teammates don't rotate properly [...] in a matchmaking game people are bound to fuck it up",
+   "seconde": 695,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "Accepte que les rotations alliées soient imparfaites et joue sur les erreurs adverses.",
+   "pourquoi": "Vouloir jouer 'pro' avec des inconnus mène souvent à la frustration et à la défaite.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues contre des joueurs de très haut niveau.",
+   "conseil": "Ne compte pas uniquement sur la macro de rotation (shove et TP), car ils l'anticipent parfaitement.",
+   "erreur": "Croire qu'un simple TP après un shove va surprendre des joueurs pros.",
+   "passage": "the best players know what's going to happen",
+   "seconde": 710,
+   "vu": null,
+   "theme": "macro",
+   "importance": 1,
+   "details": "Contre les meilleurs, ton shove sera répondu par un clear rapide et une rotation miroir, menant souvent à un 6v6 neutre.",
+   "pourquoi": "À haut niveau, la macro devient prévisible.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'ennemi a un Walker encore debout mais semble passif.",
+   "conseil": "Exploite leur manque de connaissances sur la portée et les mécaniques de défense du Walker.",
+   "erreur": "Avoir trop peur des dégâts du Walker quand on a l'avantage.",
+   "passage": "exploiting a vulnerability [...] their inability to defend the walker",
+   "seconde": 740,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Beaucoup de joueurs se sentent en sécurité sous leur Walker alors qu'ils sont vulnérables à un dive bien timé.",
+   "pourquoi": "C'est une vulnérabilité basée sur l'ignorance des mécaniques de jeu.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu hésites à forcer un regroupement 6v6 en matchmaking.",
+   "conseil": "Privilégie les actions individuelles ou en petit comité car la probabilité de réussite d'un 6v6 coordonné est faible en MM.",
+   "erreur": "Forcer un combat d'équipe en pensant que tout le monde va suivre parfaitement.",
+   "passage": "6v6 skill check is definitely lower probability especially in MM",
+   "seconde": 770,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Tes coéquipiers ne tourneront souvent pas correctement, transformant un avantage théorique en défaite.",
+   "pourquoi": "Le manque de coordination naturelle des alliés aléatoires.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu cherches à gagner plus de parties en équipe.",
+   "conseil": "Fais de l'exploitation du manque de coordination adverse ta priorité stratégique.",
+   "erreur": "Ignorer les joueurs adverses isolés ou perdus sur la carte.",
+   "passage": "exploiting lack of coordination is one of the most important things",
+   "seconde": 820,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Le teamplay consiste autant à se coordonner qu'à punir ceux qui ne le sont pas.",
+   "pourquoi": "C'est l'un des aspects les plus importants du jeu en équipe.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Un événement majeur (comme le Rift) apparaît sur la minimap.",
+   "conseil": "Profite de ce moment de distraction pour tenter une action risquée ou un dive sur une lane opposée.",
+   "erreur": "Toujours suivre le mouvement de groupe vers l'objectif sans regarder les opportunités d'isolation.",
+   "passage": "the best time to do it is when something weird is happening on the map like a rift",
+   "seconde": 865,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Quand le Rift pop, la majorité des joueurs tournent vers lui, laissant des cibles isolées ou des structures sans défense.",
+   "pourquoi": "L'attention de l'ennemi est divisée par l'objectif global.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as de la vision sur la jungle ennemie.",
+   "conseil": "Si tu vois plusieurs ennemis se battre dans la jungle, c'est le signal vert pour dive ton vis-à-vis sur la lane.",
+   "erreur": "Ne pas regarder la minimap avant de s'engager profondément sous une tour.",
+   "passage": "if you see a bunch of people fighting in the jungle",
    "seconde": 875,
    "vu": null,
    "theme": "macro",
    "importance": 2,
-   "details": "L'auteur montre son inventaire très avancé (souls élevées, objets de tiers supérieurs). Il précise que dans cette position de force, il peut se permettre d'ignorer certaines règles de prudence car il peut potentiellement gagner un 1v2 sous structure.",
-   "pourquoi": "La supériorité statistique compense le risque tactique de l'absence d'information."
+   "details": "La vision te confirme que personne ne peut venir aider ta cible rapidement.",
+   "pourquoi": "Sécurité garantie contre les contre-ganks.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de dépenser tes souls et tu as un inventaire plein.",
+   "conseil": "Utilise ton pic de puissance (power spike) immédiat pour forcer un combat, même si tu n'as pas d'informations sur tous les ennemis.",
+   "erreur": "Attendre trop longtemps après un achat avant d'utiliser sa nouvelle puissance.",
+   "passage": "I just power spiked really hard, I'm literally full inventory",
+   "seconde": 885,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Si tu es très en avance, tu peux parfois gagner un 1v2 sous un Walker grâce à tes nouveaux objets.",
+   "pourquoi": "Ton avantage statistique compense le risque tactique.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "build",
+   "situation": "Tu es très en avance et ton inventaire est plein.",
+   "conseil": "Cherche activement un kill pour débloquer ton prochain 'flex slot' (emplacement d'objet bonus).",
+   "erreur": "Farmer passivement alors qu'on a besoin de slots pour progresser.",
+   "passage": "I need a flex slot soon",
+   "seconde": 895,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "Le flex slot s'obtient en détruisant des structures ou en atteignant des paliers de souls, souvent accélérés par les kills.",
+   "pourquoi": "Pour continuer à monter en puissance sans être bloqué par la limite d'objets.",
+   "phase": "milieu",
+   "etat": "devant"
   }
  ]
 }

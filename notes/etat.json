@@ -7,6 +7,10 @@
   {
    "jour": "2026-12-27",
    "secondes": 5608
+  },
+  {
+   "jour": "2026-12-28",
+   "secondes": 9748
   }
  ],
  "videos": [
@@ -17,6 +21,20 @@
    "publiee": "2026-12-08",
    "duree": null,
    "vues": 60912,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "-Vh2JhH3ggs",
+   "titre": "No easy games on Silver...",
+   "chaine": "MikaelS",
+   "publiee": "2026-12-22",
+   "duree": null,
+   "vues": 50677,
    "statut": "a_voir",
    "essais": 0,
    "erreur": null,
@@ -47,13 +65,13 @@
      "debut": 300,
      "fin": 600,
      "modele": "gemini-3-flash-preview",
-     "resume": "L'extrait traite de la stratégie de \"slow siege\" des Walkers dans Deadlock. L'auteur explique que gagner ses duels en isolation permet de dicter le rythme et de snowball. L'avantage ne se mesure pas qu'en âmes, mais aussi en PV et en disponibilité des ultimes. Détruire un Walker offre des ressources, réduit le contrôle de carte ennemi et facilite le counter-jungling. Bien que combattre sous un Walker soit statistiquement désavantageux à cause des résistances ennemies, l'attaquant possède l'avantage de l'initiative et de la prévisibilité de la position adverse. Cette manœuvre est décrite comme un test de compétence mécanique (\"skill check\") essentiel pour transformer une avance individuelle en victoire d'équipe."
+     "resume": "Cet extrait détaille la stratégie du slow siege sur les Walkers, une technique de snowball avancée. L'idée est de prendre un Walker lentement tout en étant contesté par l'ennemi pour forcer un combat avantageux. L'avantage ne vient pas des statistiques (l'ennemi a +15% de résistance sous son Walker), mais de l'initiative tactique : en poussant la wave, tu sais exactement où l'adversaire doit se trouver pour défendre. Cela te donne une fenêtre de 5 à 10 secondes pour agir avant lui, tout en créant de l'incertitude sur tes intentions réelles (dive, jungle ou rotation). Réussir un slow siege permet de débloquer l'accès au counter-jungle adverse et de réduire drastiquement l'espace de jeu de l'équipe ennemie. C'est un test de compétence mécanique qui transforme un avantage individuel en un gain macro-économique majeur pour toute l'équipe."
     },
     {
      "debut": 600,
      "fin": 900,
      "modele": "gemini-3-flash-preview",
-     "resume": "Cet extrait traite de la macro-stratégie et de la prise d'initiative après avoir poussé une lane. L'auteur explique qu'une fois la vague de sbires écrasée, le joueur a le choix entre se téléporter pour rejoindre son équipe sur un objectif comme le Rift ou isoler un adversaire pour un duel. Il introduit le concept de 'slow siege' comme un facteur de chaos qui exploite le manque de connaissances des joueurs, particulièrement efficace dans les rangs intermédiaires. À haut niveau, ces mouvements sont anticipés, transformant souvent l'avantage macro en un combat d'équipe 6v6. L'extrait souligne l'importance de maîtriser le 1v1 sous un Walker et d'utiliser les distractions sur la carte (combats ailleurs, Rift) pour lancer des offensives imprévisibles."
+     "resume": "Dans cet extrait, le coach explique comment transformer une phase de push en avantage stratégique majeur en utilisant le 'facteur chaos'. Après avoir poussé sa wave, le joueur a le choix entre rejoindre son équipe pour un objectif global (le Rift) ou isoler un adversaire sous son propre Walker. L'isolation est souvent plus rentable car elle surprend l'ennemi et exploite son incapacité à défendre ses structures. Le coach souligne qu'en matchmaking, compter sur un 6v6 coordonné est risqué car les alliés tournent mal ; il vaut mieux punir les erreurs de placement individuelles. Le timing idéal pour ces agressions est lié aux événements de carte qui forcent les rotations adverses, laissant des cibles vulnérables. Enfin, il insiste sur l'importance de connaître ses power spikes (objets achetés) pour oser des dives, même en 1v2, si l'avance en souls est suffisante."
     }
    ]
   },
@@ -78,15 +96,21 @@
     },
     {
      "debut": 300,
+     "fin": 450,
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cet extrait se concentre sur l'optimisation de Paradox, tant au niveau de la connaissance de la carte que de son build. Le coach insiste sur l'apprentissage rigoureux des emplacements de 'Heal Snacks' pour maintenir une présence constante. Concernant l'équipement, le choix entre un build Spirit ou Weapon doit dépendre des besoins de l'équipe, bien que Paradox subisse un certain power creep face aux nouveaux héros dans la zone du Mid Boss. En combat, la mobilité via Kinetic Dash et le sustain via Healing Booster sont recommandés. Enfin, l'analyse des matchups montre que Paradox excelle contre des cibles comme Haze ou Solomon, mais peine contre la mobilité de Pocket (Racket) qui rend son Kinetic Carbine difficile à rentabiliser."
+    },
+    {
+     "debut": 450,
      "fin": 600,
      "modele": "gemini-3-flash-preview",
-     "resume": "Cet extrait se concentre sur l'optimisation de Paradox en milieu de partie, abordant l'itemisation, la connaissance de la carte et les matchups spécifiques. Le coach souligne l'importance cruciale de mémoriser l'emplacement des 'Heal Snags' pour maintenir une présence constante. Le choix entre un build Spirit ou Weapon (Carbine) doit s'adapter aux besoins de l'équipe, soit pour le burst, soit pour l'élimination de cibles isolées. Paradox a perdu de sa superbe dans la zone du Mid Boss à cause du 'power creep', mais reste redoutable contre des héros à faibles points de vie comme Holiday. Des conseils mécaniques précis sont donnés pour affronter Racking, notamment sur la gestion de l'endurance face à ses rats et le positionnement contre son ultime. Enfin, l'utilisation des Secret Shops est encouragée pour éviter les retours à la base inutiles."
+     "resume": "Cet extrait se concentre sur la gestion des combats d'équipe et des objectifs neutres comme l'Unstable Rift. Le coach souligne l'importance de connaître les statistiques de base des ennemis, comme les faibles PV de Haze, pour choisir ses cibles. Il insiste sur l'utilisation de la stamina pour nettoyer les invocations ennemies (rats) quand on est en sécurité sous une tour. La gestion du tempo est illustrée par l'utilisation du Secret Shop plutôt qu'un reset complet à la base. Enfin, la communication vocale est présentée comme essentielle pour sécuriser les Rifts, tout en évitant la gourmandise (greed) après un combat pour ne pas mourir inutilement."
     },
     {
      "debut": 600,
      "fin": 900,
      "modele": "gemini-3-flash-preview",
-     "resume": "Cet extrait se concentre sur l'optimisation du jeu de Paradox (Violet) en milieu de partie, en mettant l'accent sur la mobilité et la macro-stratégie. Le coach souligne l'importance capitale de l'objet Kinetic Dash (K-Dash), qu'il considère comme indispensable pour ce héros. Sur le plan stratégique, il est conseillé à Paradox de ne pas s'isoler sur les lignes latérales (side lanes), mais de rester au cœur de l'action pour créer des opportunités d'élimination grâce à sa compétence Swap. L'analyse de la carte pour identifier les zones de faiblesse adverses (Weak Side) et l'utilisation efficace du Secret Shop sont également abordées pour maximiser le temps de présence et l'impact sur la partie."
+     "resume": "Dans cet extrait, le coach se concentre sur la macro-gestion de Paradox en milieu de partie. Il souligne une erreur majeure : Paradox ne doit pas rester seule sur une side lane pour farmer, car son kit de sorts, notamment son Swap, est conçu pour créer des éliminations avec son équipe. Le coach introduit les concepts de 'Strong Side' (le côté de la carte où ton équipe est en supériorité) et 'Weak Side' pour guider les déplacements. Il recommande également d'utiliser le Secret Shop plutôt que de retourner à la base quand la santé le permet, afin de maintenir une pression constante. Enfin, des conseils sur l'itemisation contre Haze et l'importance de la communication pour répartir les rôles de push sont abordés."
     },
     {
      "debut": 900,
@@ -98,19 +122,19 @@
      "debut": 1200,
      "fin": 1500,
      "modele": "gemini-3-flash-preview",
-     "resume": "Cet extrait se concentre sur le rôle de Paradox en tant que 'pick hero' et sur l'optimisation de ses capacités. Le coach insiste sur l'utilisation proactive de l'ultime Paradoxical Swap, soulignant qu'il vaut mieux l'utiliser pour sécuriser un kill ou sa propre survie plutôt que de le garder trop longtemps. Il explique le concept de 'pression passive' : en restant hors de la vue des ennemis, un héros capable d'initier comme Paradox force l'adversaire à jouer prudemment par peur d'une embuscade. L'extrait aborde également des aspects techniques comme le parry lors du farming des camps pour préserver ses points de vie, et des erreurs de prise de décision comme le 'greed' (la gourmandise) lors des duels, où vouloir finir un adversaire à tout prix mène souvent à la mort."
+     "resume": "Cet extrait se concentre sur l'optimisation du gameplay de Paradox en milieu de partie, avec un accent particulier sur son rôle de 'pick hero'. Le coach insiste sur l'utilisation proactive du Paradoxical Swap, conseillant de ne pas le garder trop longtemps et de l'utiliser pour sécuriser des kills, notamment en combinant l'échange de position avec la Pulse Grenade. Un concept stratégique majeur abordé est la 'pression passive' : en restant invisible sur la minimap, Paradox force l'ennemi à jouer défensivement par peur d'un gank. Côté économie, l'utilisation de la parade (parry) contre les monstres de jungle est recommandée pour préserver ses PV. Enfin, le coach met en garde contre l'excès d'agressivité (greed) qui mène à des morts inutiles lorsque l'avantage initial est déjà suffisant."
     },
     {
      "debut": 1500,
      "fin": 1800,
      "modele": "gemini-3-flash-preview",
-     "resume": "L'extrait se concentre sur l'optimisation de Paradox, notamment l'utilisation trop rare de son sort ultime, Paradoxical Swap. Le coach souligne que dans une partie de 43 minutes, le joueur ne l'a utilisé que 12 fois, manquant de nombreuses opportunités de combat. Une analyse stratégique est faite lors d'une pause concernant la défense d'un Walker : il vaut mieux échanger l'objectif contre les ressources ennemies plutôt que de mourir pour le défendre. Côté build, le coach discute de l'efficacité de Siphon par rapport à Lucky Shot et critique l'achat de shred de résistance contre des héros comme Abrams. La précision avec Kinetic Carbine est identifiée comme cruciale, car c'est la source principale de dégâts du héros. Enfin, des concepts de macro comme le proxying et le pivot vers le Rift sont abordés pour améliorer la gestion de la carte."
+     "resume": "L'extrait se concentre sur la phase de fin de partie avec Paradox. Le coach analyse l'utilisation sous-optimale du Paradoxical Swap et suggère un style de jeu plus agressif sur les side lanes, similaire à celui de Pocket. Un point crucial est abordé concernant la défense des Walkers : il vaut mieux laisser tomber la structure pour faire perdre du temps aux buffs ennemis (Rejuvenator) plutôt que de mourir inutilement. La discussion s'étend aux builds, critiquant le manque de dégâts de l'allié Viscous et soulignant l'importance de la précision avec le Kinetic Carbine. Enfin, le coach mentionne un bug persistant sur les ziplines et oriente le joueur vers des objectifs macro comme le Rift après des éliminations réussies."
     },
     {
      "debut": 1800,
      "fin": 2100,
      "modele": "gemini-3-flash-preview",
-     "resume": "L'extrait montre la fin de partie d'un joueur de Paradox nommé Violet, coaché sur son build, son positionnement et sa macro. Le coach insiste sur l'ordre d'achat des objets (Siphon avant Transcendence) et sur la précision de l'ultime Paradoxical Swap, notamment pour sécuriser le Rejuvenator en swappant de plus loin. En défense finale, l'accent est mis sur la survie (ne pas mourir de façon échelonnée) et l'utilisation de Debuff Remover contre les debuffs de Shiv et Haze. Enfin, le coach conseille à Paradox de délaisser les lignes latérales pour chercher activement des éliminations dans la jungle adverse dès que son ultime est disponible."
+     "resume": "L'extrait analyse la fin de partie d'un joueur de Paradox, mettant en lumière des erreurs de macro-jeu et de gestion de combat. Le coach insiste sur la nécessité d'être présent au spawn du Rejuvenator pour éviter de donner l'objectif gratuitement. Concernant Paradox, il critique les Swaps effectués de trop près et l'utilisation inutile du Parry après l'Ult. Un point majeur est abordé sur la défense de base : le 'staggering' (morts décalées) est identifié comme la cause de la défaite. En termes de build, le Debuff Remover est jugé indispensable face à une équipe riche en CC. Enfin, le coach redéfinit le rôle de Paradox comme un chasseur de picks actif plutôt qu'un farmer de side lane, suggérant Pocket pour ce dernier rôle."
     },
     {
      "debut": 2100,
@@ -197,6 +221,20 @@
    "publiee": "2026-12-02",
    "duree": null,
    "vues": 22187,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "4a-UWRXpDuk",
+   "titre": "Playing like a maniac because of Trophy Collector",
+   "chaine": "MikaelS",
+   "publiee": "2026-12-23",
+   "duree": null,
+   "vues": 58437,
    "statut": "a_voir",
    "essais": 0,
    "erreur": null,
@@ -429,6 +467,20 @@
    "resumes": []
   },
   {
+   "id": "Hc_7Hm-mDMo",
+   "titre": "Yoshi made Deadlock insane",
+   "chaine": "MikaelS",
+   "publiee": "2026-12-24",
+   "duree": null,
+   "vues": 56568,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "HeSZq_pWYKw",
    "titre": "The \"NEW\" Meta in Deadlock",
    "chaine": "DuckFilms",
@@ -471,12 +523,40 @@
    "resumes": []
   },
   {
+   "id": "Jad3le25w-o",
+   "titre": "This Paradox Build Is PURE EVIL | Deadlock",
+   "chaine": "Ando's Hardstuck ",
+   "publiee": "2026-12-27",
+   "duree": null,
+   "vues": 522,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "KOWYYXMAlhw",
    "titre": "Understanding This Puts you Ahead of 99% of Players",
    "chaine": "Shotty",
    "publiee": "2026-11-04",
    "duree": null,
    "vues": 42210,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "KmfC4D9xjqs",
+   "titre": "No gimmicks, pure Talon",
+   "chaine": "MikaelS",
+   "publiee": "2026-12-27",
+   "duree": null,
+   "vues": 32885,
    "statut": "a_voir",
    "essais": 0,
    "erreur": null,
@@ -495,6 +575,20 @@
    "essais": 0,
    "erreur": null,
    "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "NiUwJmUzDEI",
+   "titre": "These guys are fans frfr",
+   "chaine": "MikaelS",
+   "publiee": "2026-12-20",
+   "duree": null,
+   "vues": 44494,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
    "vu_jusqua": 0,
    "resumes": []
   },
@@ -683,6 +777,20 @@
    "resumes": []
   },
   {
+   "id": "T9y1YKc-jtQ",
+   "titre": "Is Carbine Paradox really dead?",
+   "chaine": "MikaelS",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "TBwXF9lRmY0",
    "titre": "The “NEW” DeathBall Meta? in Deadlock",
    "chaine": "DuckFilms",
@@ -739,6 +847,20 @@
    "resumes": []
   },
   {
+   "id": "TVcozx4t8NI",
+   "titre": "Carrydox vs. tilt & sanya_sniper",
+   "chaine": "MikaelS",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "UoQebnQBRCA",
    "titre": "How Line of Sight Works in Deadlock",
    "chaine": "Midknight",
@@ -753,18 +875,45 @@
    "resumes": []
   },
   {
+   "id": "V30Q76YaYEc",
+   "titre": "The Broker? More like The Broken (what is this patch)",
+   "chaine": "MikaelS",
+   "publiee": "2026-12-26",
+   "duree": null,
+   "vues": 43767,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "WXtUARTbHW8",
    "titre": "VIOLET movement tech explained in 10 minutes",
    "chaine": "pinnkpawz",
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 600,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cette vidéo présente les techniques de mouvement avancées pour le héros Violet dans Deadlock. L'auteur explique d'abord comment optimiser la compétence Flow State en utilisant des glissades et des repositionnements rapides comme le demi-tour à 180 degrés. Le cœur du guide porte sur le Living Ink et la technique du Pawboost, qui permet de gagner une vitesse et une hauteur considérables. On y apprend à créer des structures physiques avec la peinture pour rebondir dessus en plein vol. La vidéo détaille les timings précis du dash jump et de la peinture pour réussir ces manœuvres de manière consistante. Enfin, des concepts plus complexes comme le double pawboost et le blocking sont introduits pour enchaîner les déplacements. Ces mécaniques transforment Violet en un héros extrêmement mobile et difficile à attraper."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cet extrait se concentre sur les mécaniques avancées de Violet, particulièrement l'utilisation créative de sa compétence Living Ink pour le mouvement et l'utilité. L'auteur explique comment transformer la peinture en structures physiques pour bloquer des accès, sauter sans consommer de stamina (Pawboost) ou créer des tours de kiting avec une Warp Stone. Des astuces stratégiques sont présentées, comme le blocage de la ligne de vue contre les ultimes de Haze ou Lash, et le gel des vagues de minions (wave freeze) pour contrôler la lane. Ces techniques exploitent la physique du jeu pour offrir un avantage tactique majeur en combat et en gestion de carte."
+    }
+   ]
   },
   {
    "id": "X5KmzW3tbYI",
@@ -1116,50 +1265,50 @@
     {
      "debut": 0,
      "fin": 300,
-     "modele": "gemini-3.6-flash",
-     "resume": "Dans cet extrait, le créateur Eternus (joueur du haut du classement Eternus) introduit un guide dédié aux méthodes avancées pour remporter sa lane dans Deadlock. Avant d'aborder les conseils tactiques, il présente ses statistiques personnelles sur Statlocker.gg pour établir sa crédibilité, affichant environ 60 % de victoires en lane en solo et duo queue avec un faible taux de défaite. Il bascule ensuite sur un tableau blanc virtuel pour poser la définition exacte d'une lane gagnée. Selon lui, gagner sa voie s'articule autour de deux critères principaux : accumuler une différence nette de souls par rapport à ses adversaires et détruire la tour ennemie dans un temps raisonnable. Il précise que perdre sa propre tour en premier n'empêche pas de gagner la lane si l'on possède l'avantage économique. Enfin, il énumère les différents types d'avantages (ultime, objets, vie, boost de tyrolienne) permettant de forcer l'objectif adverse."
+     "modele": "gemini-3-flash-preview",
+     "resume": "Eternus présente un guide avancé sur la phase de lane dans Deadlock, s'appuyant sur ses statistiques de haut niveau pour valider ses conseils. Il définit la victoire en lane par deux piliers : une économie de souls supérieure et la destruction de la tour adverse. Il insiste sur le fait que perdre sa propre tour en premier n'est pas synonyme de défaite si l'on possède une avance significative en souls. Cette avance permet de forcer la tour ennemie plus tard grâce à divers avantages comme les ultimes, les objets ou les points de vie. Le joueur doit apprendre à identifier et exploiter ces fenêtres d'opportunité (Ult, HP, Zip boost) pour dicter le rythme. Le guide se veut une analyse tactique pour transformer une supériorité de ressources en avantage structurel."
     },
     {
      "debut": 300,
      "fin": 600,
-     "modele": "gemini-3.6-flash",
-     "resume": "Dans cet extrait, le coach aborde la philosophie générale de la phase de lane et la prise de décision en situation défavorable. Il explique d'abord l'importance de l'avantage de zip boost lorsqu'un ennemi éliminé revient rapidement sur la lane avec peu de points de vie. Il détaille ensuite l'interdépendance entre défense et développement économique : défendre une lane sans faire de caisses ou de camps de jungle revient à perdre la partie. Pour remporter une lane, il est impératif de conserver un avantage dans au moins un domaine comme les HP, l'économie ou la pression. Lorsque la lane est inéluctablement perdue, le joueur doit évaluer si la tour tombera sous deux minutes. Si la perte est inévitable, il vaut mieux abandonner la tour, demander à son coéquipier de farmer en sécurité et décaler pour ganker une autre lane."
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cet extrait détaille la philosophie à adopter pour gagner sa lane ou réagir quand elle est perdue. L'auteur identifie quatre avantages clés : les souls, les items, les HP et le zip boost. Il explique que si l'ennemi a déjà utilisé son zip boost et se retrouve bas en HP, il est vulnérable car il ne peut plus reset rapidement. La stratégie défensive n'a de sens que si elle s'accompagne d'une construction d'économie via les caisses et les camps de jungle. Si une lane est totalement dominée par l'adversaire, il est préférable de l'abandonner stratégiquement pour aller gank une autre lane, créant ainsi un avantage numérique ailleurs tout en permettant à l'allié restant de récupérer l'intégralité des souls de la wave. Enfin, l'auteur introduit la règle des 2 minutes : si une structure va tomber quoi qu'il arrive, il vaut mieux cesser de la défendre inutilement et investir ce temps ailleurs sur la carte."
     },
     {
      "debut": 600,
      "fin": 900,
-     "modele": "gemini-3.6-flash",
-     "resume": "Dans cet extrait, le coach aborde les règles fondamentales de la phase de lane applicables à tous les héros du jeu. Il rédige des conseils clés pour les débutants, insistant sur le fait de casser les caisses à 3 minutes et de ne jamais céder gratuitement le camp neutre des 2 minutes. Il explique ensuite le concept stratégique reposant sur deux ressources centrales : la puissance du personnage et le temps. Lorsqu'un joueur perd lourdement sa lane et ne peut plus compenser son retard par le farm, son temps doit être réinvesti ailleurs, notamment en allant ganker une autre voie. Il définit la position perdante par un déficit cumulé d'avantages (âmes, objets, PV, ultime, boost de zip). Enfin, il illustre son propos par un exemple concret sur Shiv où il choisit de couper l'hémorragie dès 2 minutes en abandonnant la lane pour préserver son économie."
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cet extrait détaille la philosophie de la phase de lane et la gestion des situations de retard. L'auteur insiste sur le fait que gagner une lane ne se limite pas aux kills, mais à l'économie nette et à la prise de tour. Il propose trois conseils cruciaux pour les débutants : faire les caisses à 3 minutes, sécuriser son camp de jungle de 2 minutes, et ganker ailleurs si la lane est irrécupérable. Une analyse profonde des ressources révèle que le temps est aussi important que la force du héros (items, souls, cooldowns). Même en difficulté, un joueur doit utiliser son temps pour créer de la valeur ailleurs sur la carte plutôt que de subir passivement. Enfin, l'auteur définit précisément le retard par les déficits d'avantages (HP, Ult, Souls) et montre l'exemple d'une rotation précoce pour sauver une partie mal engagée."
     },
     {
      "debut": 900,
      "fin": 1200,
      "modele": "gemini-3-flash-preview",
-     "resume": "Cet extrait se concentre sur la prise de décision stratégique en phase de lane et l'exploitation des avantages. L'auteur explique qu'en situation de lane 1v2 difficile avec un coéquipier passif, il est préférable d'abandonner la lane pour gank ailleurs. Cette rotation permet de créer un avantage numérique sur d'autres lanes tout en offrant un bonus économique au coéquipier resté seul, qui récupère alors toutes les souls en solo sous sa tour. L'auteur souligne que certains héros comme Seven ou Mo & Krill ne sont pas assez menaçants pour détruire une tour rapidement en début de partie, ce qui justifie ce départ. Enfin, il insiste sur l'obligation d'attaquer dès que l'on possède un avantage d'Ultimate, car ne pas agir permet simplement à l'adversaire de revenir à une situation neutre."
+     "resume": "Dans cet extrait, l'auteur explique comment réagir face à une lane perdue d'avance, notamment en 1v2. Il démontre par l'exemple qu'abandonner son coéquipier passif pour gank le milieu peut créer un avantage économique massif pour ce dernier (600 souls d'avance en solo farm) tout en débloquant la carte. La seconde partie se concentre sur la théorie de l'Ult Advantage : posséder son Ultimate quand l'adversaire ne l'a plus oblige à engager un combat. Il insiste sur le fait que rester passif avec un avantage revient à laisser l'ennemi revenir dans la partie. Enfin, il rappelle que certains héros comme Seven ou Mo & Krill ont peu de dégâts sur les structures en early game, ce qui autorise des rotations prolongées sans perdre sa tour."
     },
     {
      "debut": 1200,
      "fin": 1500,
      "modele": "gemini-3-flash-preview",
-     "resume": "Cet extrait se concentre sur l'analyse pratique de la phase de lane dès le chargement de la partie. Le commentateur explique l'importance de déterminer la 'win condition' de sa lane en fonction des héros présents et de leurs forces respectives. Il prend l'exemple d'un duo Paradox et Warden contre Bebop et Yamato, soulignant comment un changement de lane adverse (Bebop passant au milieu) modifie la stratégie. La tactique recommandée consiste à utiliser la portée de Paradox et ses grenades pour contrôler l'espace et forcer le push de la tour. L'utilisation des éléments du décor, comme les camions en mid-lane, est présentée comme essentielle pour dicter les échanges à courte portée. Enfin, l'anticipation des objets de contre, comme Rebuttal face à Bebop, est illustrée comme un facteur clé de victoire."
+     "resume": "L'extrait présente une analyse approfondie de la phase de lane dans Deadlock. L'auteur insiste sur le fait que la victoire commence dès le chargement de la partie par l'identification de la win condition spécifique au matchup. En prenant l'exemple d'un duo Paradox et Shiv, il montre comment adapter sa stratégie en fonction des adversaires et de leurs déplacements sur la carte. Il propose une répartition des rôles claire : un héros se concentre sur le poke tandis que l'autre gère la wave pour mettre la pression sur le Guardian. L'analyse spatiale est cruciale, notamment au milieu de la carte où les camions offrent des opportunités de combats au corps à corps. L'auteur explique comment utiliser ces éléments de décor pour forcer des échanges avantageux si le héros est plus fort en combat rapproché. Enfin, il mentionne l'importance de l'itemisation réactive pour contrer des héros spécifiques."
     },
     {
      "debut": 1500,
      "fin": 1800,
      "modele": "gemini-3-flash-preview",
-     "resume": "Cet extrait se concentre sur la psychologie et la stratégie de la phase de lane, particulièrement au milieu. L'intervenant explique que les sbires y sont plus regroupés, facilitant le nettoyage de vague (wave clear) avec des capacités de zone comme les grenades. Il souligne l'importance d'identifier la condition de victoire de la lane, qui est souvent de détruire la tour adverse plutôt que de simplement échanger des coups. Un point clé est l'utilisation de l'avantage de régénération d'Infernus pour forcer des échanges, pendant que le partenaire s'occupe de la vague. Enfin, il conseille d'adapter ses achats d'objets, comme Monster Rounds, pour soutenir directement cet objectif de pression sur la tour."
+     "resume": "Cet extrait se concentre sur la psychologie et la stratégie de la phase de lane, particulièrement au milieu. L'auteur explique que les sbires au mid sont plus regroupés, ce qui rend les sorts de zone comme la grenade de Bebop extrêmement rentables pour obtenir la priorité. Il souligne l'importance de connaître les statistiques de son héros, prenant l'exemple d'Infernus dont la régénération de PV naturelle permet de gagner des échanges même en perdant plus de vie que l'adversaire. La mentalité recommandée est d'identifier immédiatement sa 'win condition' (souvent la tour au mid) et de presser chaque avantage mineur sans relâche. Il déconseille le poke inefficace qui permet à l'ennemi de se soigner, préférant un focus sur les structures. Enfin, il lie le choix des premiers objets, comme Monster Rounds, à l'objectif stratégique choisi pour dominer la lane."
     },
     {
      "debut": 1800,
      "fin": 2100,
      "modele": "gemini-3-flash-preview",
-     "resume": "Cette séquence de jeu Deadlock se concentre sur les stratégies avancées de phase de lane. L'auteur explique qu'un joueur de haut niveau peut dominer une lane même en infériorité numérique (1v2) contre des adversaires moins expérimentés. Un point clé abordé est l'alignement des achats d'objets, comme les Monster Rounds, avec des objectifs précis comme la destruction des tours. La vidéo illustre également la notion de 'knowledge check' et de gestion du tempo : en anticipant l'apparition des camps de jungle à 2 minutes, le joueur peut optimiser son économie et ses points de vie. Enfin, l'extrait souligne que l'avantage de PV (HP advantage) est le facteur le plus crucial en lane, surpassant même une légère avance en âmes."
+     "resume": "Dans cet extrait, le joueur explique comment dominer sa lane en synchronisant ses achats d'objets avec ses objectifs, comme l'utilisation de Monster Rounds pour détruire rapidement la tour. Il détaille un cycle de jeu efficace consistant à pousser la wave avec des capacités pour obtenir la priorité et attaquer la structure adverse. L'analyse porte ensuite sur la gestion des imprévus, comme l'engagement soudain d'un allié, et l'importance de ne pas tunnel vision sur la tour. Le joueur démontre comment créer un avantage de PV (HP advantage) en acceptant des trades calculés contre des héros à faible pression de kill. Enfin, il illustre la notion de tempo en profitant d'un trajet vers le shop pour farmer la jungle et reset ses PV, tout en laissant la wave à son allié pour maximiser l'économie globale de l'équipe."
     },
     {
      "debut": 2100,
      "fin": 2400,
      "modele": "gemini-3-flash-preview",
-     "resume": "Dans cet extrait, le narrateur explique comment exploiter un avantage de points de vie (PV) durant la phase de lane. Il souligne que contrairement aux héros qui peuvent se régénérer, les dégâts infligés aux tours sont permanents. Lorsqu'un joueur domine en PV, il doit maintenir une pression constante pour soit tuer l'adversaire (lethal), soit détruire la tour, plutôt que de farmer passivement la jungle. L'exemple montre comment la peur de perdre une tour prématurément pousse l'ennemi à commettre des erreurs de placement fatales. Enfin, il conseille de ne pas mourir pour achever une tour déjà condamnée, car sa destruction est inévitable si l'avantage est conservé."
+     "resume": "Cet extrait détaille comment exploiter un avantage de PV en phase de lane pour détruire les structures. Le concept clé, nommé 'Golden Tip', souligne que contrairement aux héros, les Guardians ne régénèrent pas leur santé. Le joueur doit donc utiliser son poke damage pour soit tuer l'adversaire, soit entamer la tour. L'auteur déconseille de farmer la jungle ou les caisses lorsqu'on a l'avantage, préférant maintenir une pression constante qui brise le mental de l'ennemi et le force à l'erreur. Enfin, il rappelle qu'il est inutile de mourir pour porter le dernier coup à une tour déjà très basse, car sa destruction est inévitable à court terme."
     }
    ]
   },
@@ -1181,6 +1330,20 @@
    "id": "i4pphysucu0",
    "titre": "Lane Winners vs Lane Losers in Deadlock",
    "chaine": "DuckFilms",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "iS4OcsMWOZ0",
+   "titre": "Lomein Gets 15 Kills In 15 Minutes Against Pro Team!",
+   "chaine": "Lomein",
    "publiee": "",
    "duree": null,
    "vues": null,
@@ -1220,6 +1383,20 @@
    "resumes": []
   },
   {
+   "id": "kjBOEnXk4fk",
+   "titre": "Did the gun buffs make Paradox better or worse?",
+   "chaine": "MikaelS",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "kntQWV24SHw",
    "titre": "This Hero Teaches You 99% of Deadlock",
    "chaine": "Shotty",
@@ -1244,6 +1421,20 @@
    "essais": 0,
    "erreur": null,
    "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "lxMAHWoHfp0",
+   "titre": "Am I washed on Paradox?",
+   "chaine": "MikaelS",
+   "publiee": "",
+   "duree": null,
+   "vues": null,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
    "vu_jusqua": 0,
    "resumes": []
   },
@@ -1296,6 +1487,20 @@
    "publiee": "2026-11-24",
    "duree": null,
    "vues": 11455,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "n9Cjz5WdHE4",
+   "titre": "Screw Carbine, I'm Bombmaxxing now",
+   "chaine": "MikaelS",
+   "publiee": "2026-12-21",
+   "duree": null,
+   "vues": 91526,
    "statut": "a_voir",
    "essais": 0,
    "erreur": null,
@@ -1407,12 +1612,73 @@
    "publiee": "2026-10-29",
    "duree": null,
    "vues": 55696,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 3000,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-3.6-flash",
+     "resume": "Ce clip introduit un guide avancé sur le mouvement dans Deadlock. L'auteur compare le déplacement dans le jeu à la maîtrise du drible au basket-ball : il s'agit d'une compétence fondamentale d'exécution qui s'adapte à la situation plutôt que d'une suite de mouvements appris par cœur. Il présente le plan de sa vidéo découpé en trois piliers : la technique et l'entraînement, l'application concrète en situation, et la mentalité d'un joueur mobile. Il réfute l'intérêt des guides de « rollouts » ou de chemins prédéfinis, montrant à titre d'exemple un saut de toit complexe qu'il n'a jamais l'occasion d'utiliser en match réel. Selon lui, le mouvement vise à aller d'un point A à un point B le plus rapidement et le plus efficacement possible, en maintenant une ligne directe lors des chasses ou des fuites. Enfin, il précise que ce guide s'adresse aux joueurs maîtrisant déjà les bases mécaniques comme le dash jump et le dash slide."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait de guide de déplacement pour Deadlock, l'auteur présente le Wallbouncing et l'Edgeboosting comme les mécaniques de mouvement les plus utiles et fréquentes du jeu. Il démontre comment sauter vers une arête ou un mur, orienter le personnage vers l'obstacle puis relâcher la touche directionnelle au moment précis de l'impact pour se propulser dans la direction souhaitée. Il prouve que cette mécanique s'applique à tous les rebords de la carte et fonctionne exactement de la même manière quel que soit le héros joué (même avec un personnage imposant comme Mo & Krill). Il insiste sur le fait de comprendre la logique physique du rebond plutôt que de simplement mémoriser des touches."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait, le créateur présente un guide pratique dédié aux mécaniques de déplacement dans Deadlock. Après avoir insisté sur l'importance de s'entraîner régulièrement dans le mode Sandbox pour développer une mémoire musculaire réflexe, il détaille plusieurs techniques fondamentales. Il commence par l'edgeboost et le wallbounce, qui permettent de conserver ou d'amplifier son momentum le long des rebords et des murs sans consommer de barre de stamina. Il poursuit avec le mantle slide, une technique consistant à maintenir la glissade dès qu'on escalade un obstacle, applicable dans quasiment toutes les situations. Enfin, il aborde des combinaisons plus poussées comme le mantle glide boost et explique le concept de buffering de mantle en maintenant la touche de saut ou en utilisant un coup de mêlée léger pour préserver sa vitesse lors du franchissement d'obstacles."
+    },
+    {
+     "debut": 900,
+     "fin": 1200,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait, le joueur détaille les mécaniques d'escalade avancées sur Deadlock. Il commence par expliquer le buffering de l'action d'escalade (mantle) combiné au dash jump, ainsi que les réglages d'auto-mantle. Il introduit ensuite le Mantle Glide Boost, une technique permettant de conserver l'impulsion en enchaînant mantle, slide et saut sur des angles de mur à 90 degrés (formes en L). Il insiste sur le fait que la réussite dépend davantage de l'angle de caméra et du placement initial que de la vitesse de frappe des touches. Après avoir montré ses limites en combat réel — où se prendre un coup au corps à corps annule le momentum —, il présente une alternative plus simple avec la stamina, puis introduit le Coyote Boost pour franchir de grandes distances depuis un rebord sans utiliser les ventilations."
+    },
+    {
+     "debut": 1200,
+     "fin": 1500,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait d'un guide de mouvement sur Deadlock, l'auteur explique plusieurs techniques avancées pour se déplacer rapidement sur la carte tout en économisant sa stamina. Il aborde d'abord le Coyote Boost, qui combine un dash en bord de rebord annulé par un crouch avec un wall bounce vers l'avant. Cette technique permet par exemple de rejoindre le toit du pont sans emprunter le vent vulnérable. Il insiste sur l'importance d'aligner le corps du personnage et l'angle de la caméra avec la paroi murale. Il introduit ensuite le Short Hop, un mini dash-jump qui donne l'impulsion verticale minimale nécessaire pour déclencher un edge boost avec seulement une barre d'endurance. Enfin, il souligne que la maîtrise du mouvement repose sur la gestion de la distance par rapport aux surfaces environnantes."
+    },
+    {
+     "debut": 1500,
+     "fin": 1800,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait d'un guide de mouvement sur Deadlock, l'auteur explique deux techniques avancées : le Short Hop et l'Instant Air Dash (IAD). Pour exécuter un Short Hop fluide, il est recommandé de lier le Crouching/Slide sur la molette de la souris afin d'effectuer un 1-tick crouch qui stoppe l'animation du dash sans vous bloquer au sol. La chaîne d'actions s'effectue dans l'ordre : Dash, molette, puis Saut. Cette technique prend tout son sens lorsque vous la combinez avec un Edge Boost pour parcourir de très longues distances à haute vitesse avec une seule barre de stamina. L'auteur introduit ensuite l'Instant Air Dash (IAD), une technique nécessitant d'appuyer sur le dash et le saut à la même frame, idéalement via un raccourci clavier dans votre fichier autoexec. Le IAD offre la plus forte accélération horizontale initiale pour vous déplacer rapidement sur la carte."
+    },
+    {
+     "debut": 1800,
+     "fin": 2100,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait, l'intervenant analyse l'utilisation concrète des techniques de déplacement dans Deadlock, en insistant sur l'Instant Air Dash (IAD) et le Cornerboost. Le choix d'un déplacement dépend avant tout du contrôle de la distance et de la topographie de la carte : si l'IAD offre l'accélération la plus rapide du jeu, il devient inefficace sur les pentes montantes ou descendantes. Après avoir illustré ces concepts avec Mina (héros à fort regain de stamina) et Abrams (héros plus lent exécutant un IAD vers un wall bounce), il rappelle que le déplacement doit rester un outil fonctionnel pour engager ou s'échapper, et non une démonstration stylistique inutile. Enfin, il détaille l'impossibilité d'annuler la trajectoire d'un IAD une fois lancé et explique le fonctionnement du Cornerboost pour prendre de la hauteur à l'angle des structures."
+    },
+    {
+     "debut": 2100,
+     "fin": 2400,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait, le joueur détaille la technique du bunny hop et la manière d'enchaîner plusieurs mécaniques de déplacement dans Deadlock. Il montre comment conserver sa vitesse en sautant exactement au moment d'aborder le sol sans consommer de stamina, même lorsqu'il ne reste aucune charge de stamina disponible. Il souligne l'importance de relâcher la touche d'avancement (Z/W) pendant les bunny hops et lors des virages aériens afin d'avoir un contrôle total sur sa direction. Enfin, il aborde l'air strafing en expliquant comment adapter la combinaison des touches directionnelles selon l'objectif visé, insistant sur le fait que le déplacement repose avant tout sur l'intuition et la répétition."
+    },
+    {
+     "debut": 2400,
+     "fin": 2700,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait de fin de guide sur Deadlock, l'auteur insiste sur la mentalité et la méthodologie nécessaires pour devenir performant en déplacement. Il explique d'abord qu'il ne faut pas chercher de routines rigides ou de séquences de touches pré-enregistrées, car chaque situation et chaque point de départ sur la carte exigent une réponse différente. Il conseille de considérer le mouvement comme un moyen fluide de traverser la carte et préconise l'improvisation constante lors des déplacements et des fuites. En s'appuyant sur un tableau blanc, il résume les principes clés : évaluer les distances, expérimenter par essais et erreurs, et maîtriser l'ensemble des techniques fondamentales (IAD, b-hop, edge boost, glide). Enfin, il donne sa recommandation principale pour progresser : s'entraîner quotidiennement 15 à 30 minutes dans le mode Sandbox de New York."
+    },
+    {
+     "debut": 2700,
+     "fin": 3000,
+     "modele": "gemini-3-flash-preview",
+     "resume": "Cet extrait conclut un guide avancé sur le mouvement dans Deadlock en insistant sur la discipline de l'entraînement. L'auteur présente une liste de huit techniques essentielles, dont le Wallbounce, l'Edgeboost et le Short hop, tout en prévenant que leur maîtrise est frustrante et chronophage. Il recommande de consacrer 15 à 30 minutes quotidiennes au mode Sandbox, suggérant même de sacrifier une partie de matchmaking pour s'exercer. À travers l'exemple de Paradox, la vidéo montre comment ces mécaniques permettent des rotations ultra-rapides et une verticalité accrue. Le message clé est que la fluidité du mouvement ne s'acquiert pas par hasard, mais par une répétition méthodique des timings et des angles de rebond sur le décor."
+    }
+   ]
   },
   {
    "id": "rKuS8P-YZcs",
@@ -1463,6 +1729,20 @@
    "publiee": "2026-12-08",
    "duree": null,
    "vues": 5390,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "t-XVGUn09GM",
+   "titre": "Merry Christmas",
+   "chaine": "MikaelS",
+   "publiee": "2026-12-25",
+   "duree": null,
+   "vues": 41113,
    "statut": "a_voir",
    "essais": 0,
    "erreur": null,

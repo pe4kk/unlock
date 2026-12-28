@@ -45,7 +45,9 @@
    "theme": "lane",
    "importance": 3,
    "details": "Deadlock est un MOBA, pas un shooter de héros ; les creeps dictent le rythme du jeu. On voit Paradox tirer sur les creeps bleus dès leur arrivée pour prendre l'ascendant.",
-   "pourquoi": "Les creeps infligent beaucoup de dégâts en début de partie et peuvent faire gagner ou perdre un échange contre le héros adverse."
+   "pourquoi": "Les creeps infligent beaucoup de dégâts en début de partie et peuvent faire gagner ou perdre un échange contre le héros adverse.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -59,7 +61,9 @@
    "theme": "combat",
    "importance": 3,
    "details": "Même si vous touchez vos capacités ou avez un bon placement, les tirs des creeps feront pencher la balance en votre défaveur.",
-   "pourquoi": "À bas niveau, les joueurs subissent souvent plus de dégâts des troopers que du héros adverse."
+   "pourquoi": "À bas niveau, les joueurs subissent souvent plus de dégâts des troopers que du héros adverse.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -73,7 +77,9 @@
    "theme": "positionnement",
    "importance": 2,
    "details": "L'ennemi doit choisir entre sécuriser ses âmes ou vous répondre. Vous pouvez tirer depuis la sécurité de vos escaliers ou de rebords surélevés.",
-   "pourquoi": "L'adversaire est sous pression et doit gérer les creeps qui attaquent sa structure."
+   "pourquoi": "L'adversaire est sous pression et doit gérer les creeps qui attaquent sa structure.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -87,7 +93,9 @@
    "theme": "macro",
    "importance": 2,
    "details": "Avoir le contrôle de la vague permet de faire d'autres actions sur la carte sans perdre d'expérience.",
-   "pourquoi": "Cela maximise votre gain d'âmes et votre influence sur la partie."
+   "pourquoi": "Cela maximise votre gain d'âmes et votre influence sur la partie.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -101,7 +109,9 @@
    "theme": "economie",
    "importance": 3,
    "details": "La moitié de la valeur de l'âme est contenue dans l'orbe flottant. Si l'ennemi le détruit avant vous (deny), vous perdez cette part.",
-   "pourquoi": "C'est la base de l'économie en lane ; rater ses orbes crée un retard d'équipement."
+   "pourquoi": "C'est la base de l'économie en lane ; rater ses orbes crée un retard d'équipement.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -115,7 +125,9 @@
    "theme": "economie",
    "importance": 3,
    "details": "Un 'deny' réussi représente un écart d'environ 100 âmes (50 gagnées par l'ennemi, 50 perdues par vous). En cas de tir simultané, le jeu favorise celui qui sécurise son propre creep.",
-   "pourquoi": "Sécuriser ses propres âmes est plus fiable et plus rentable statistiquement."
+   "pourquoi": "Sécuriser ses propres âmes est plus fiable et plus rentable statistiquement.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -129,7 +141,9 @@
    "theme": "mouvement",
    "importance": 2,
    "details": "En vous plaçant physiquement entre l'ennemi et l'orbe, vous l'empêchez de tirer dessus.",
-   "pourquoi": "Cela garantit le deny ou la sécurisation si vous êtes proche du creep."
+   "pourquoi": "Cela garantit le deny ou la sécurisation si vous êtes proche du creep.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -143,7 +157,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Les joueurs deviennent souvent 'paresseux' et ne sécurisent pas leurs orbes s'ils pensent être seuls.",
-   "pourquoi": "Cela permet d'obtenir des denies gratuits sans prendre de risques."
+   "pourquoi": "Cela permet d'obtenir des denies gratuits sans prendre de risques.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -157,7 +173,9 @@
    "theme": "lane",
    "importance": 3,
    "details": "Il lâche un orbe de soin vert qui soigne le joueur et les alliés proches. Si vous êtes full HP, le soin est gâché.",
-   "pourquoi": "Cela permet de considérer ses points de vie comme une ressource échangeable contre des dégâts sur l'ennemi avant de se soigner."
+   "pourquoi": "Cela permet de considérer ses points de vie comme une ressource échangeable contre des dégâts sur l'ennemi avant de se soigner.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -171,7 +189,9 @@
    "theme": "mecanique",
    "importance": 1,
    "details": "Normalement, le soin est divisé entre les joueurs à proximité. En s'écartant, le joueur blessé récupère la totalité de la valeur de l'orbe.",
-   "pourquoi": "Optimisation de la régénération pour rester sur la lane sans avoir à retourner à la base."
+   "pourquoi": "Optimisation de la régénération pour rester sur la lane sans avoir à retourner à la base.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -185,7 +205,9 @@
    "theme": "positionnement",
    "importance": 2,
    "details": "L'image montre un joueur s'écartant légèrement pour ne pas partager le rayon de soin ou bénéficier d'un bonus spécifique de distance.",
-   "pourquoi": "Permet d'obtenir un soin supplémentaire (\"extra heal\")."
+   "pourquoi": "Permet d'obtenir un soin supplémentaire (\"extra heal\").",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -199,7 +221,9 @@
    "theme": "economie",
    "importance": 3,
    "details": "L'auteur explique que plus on achète tôt, plus le bénéfice est grand sur la durée de la lane.",
-   "pourquoi": "Les premiers objets sont les plus importants pour établir un avantage."
+   "pourquoi": "Les premiers objets sont les plus importants pour établir un avantage.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -213,7 +237,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "Le timing idéal est juste après avoir \"shove\" (poussé) la vague pour ne pas perdre de farm.",
-   "pourquoi": "Assure un pic de puissance immédiat par rapport à l'adversaire."
+   "pourquoi": "Assure un pic de puissance immédiat par rapport à l'adversaire.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -227,7 +253,9 @@
    "theme": "lane",
    "importance": 3,
    "details": "Ces objets permettent de rester sur la lane plus longtemps malgré les dégâts subis.",
-   "pourquoi": "Rester en vie et sur la lane est la priorité absolue."
+   "pourquoi": "Rester en vie et sur la lane est la priorité absolue.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -241,7 +269,9 @@
    "theme": "lane",
    "importance": 3,
    "details": "C'est l'objet de base (\"bread and butter\") pour gagner en vitesse de nettoyage de vague.",
-   "pourquoi": "Permet de mettre la pression sur la tour adverse et de libérer du temps pour d'autres actions."
+   "pourquoi": "Permet de mettre la pression sur la tour adverse et de libérer du temps pour d'autres actions.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -255,7 +285,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Utile pour les héros qui veulent un pic de puissance spirituelle tôt.",
-   "pourquoi": "Permet de punir l'adversaire à chaque utilisation de compétence."
+   "pourquoi": "Permet de punir l'adversaire à chaque utilisation de compétence.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -269,7 +301,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Augmente significativement les dégâts si vous êtes précis.",
-   "pourquoi": "Maximise le gain de chaque échange de tirs réussi."
+   "pourquoi": "Maximise le gain de chaque échange de tirs réussi.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -283,7 +317,9 @@
    "theme": "lane",
    "importance": 3,
    "details": "Une lane gagnante se reconnaît si la vague s'écrase souvent sous la tour ennemie ou si l'ennemi a beaucoup moins de PV.",
-   "pourquoi": "Savoir si l'on domine permet d'ajuster son agressivité."
+   "pourquoi": "Savoir si l'on domine permet d'ajuster son agressivité.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -297,7 +333,9 @@
    "theme": "macro",
    "importance": 3,
    "details": "L'auteur insiste sur le fait que maintenir la pression sur le Guardian et les joueurs est plus rentable que les bonus mineurs des caisses.",
-   "pourquoi": "Frapper des caisses donne un répit à l'ennemi."
+   "pourquoi": "Frapper des caisses donne un répit à l'ennemi.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -311,7 +349,9 @@
    "theme": "macro",
    "importance": 3,
    "details": "Une fois le Guardian tombé, vous avez accès à la jungle ennemie et pouvez décaler (roam) sur les autres lanes.",
-   "pourquoi": "La valeur stratégique de la destruction du Guardian dépasse largement celle des caisses."
+   "pourquoi": "La valeur stratégique de la destruction du Guardian dépasse largement celle des caisses.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -325,7 +365,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "L'ordre est : Clean wave -> Move up -> Damage Guardian/Player.",
-   "pourquoi": "Force l'adversaire à faire un choix perdant entre défendre sa tour ou sa vie."
+   "pourquoi": "Force l'adversaire à faire un choix perdant entre défendre sa tour ou sa vie.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -339,7 +381,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "S'absenter pour des caisses permet à l'ennemi de profiter des \"healing troopers\" (vagues de soin) pour remonter ses PV.",
-   "pourquoi": "La régénération naturelle et les troopers de soin peuvent annuler votre avantage en une minute."
+   "pourquoi": "La régénération naturelle et les troopers de soin peuvent annuler votre avantage en une minute.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -353,7 +397,9 @@
    "theme": "macro",
    "importance": 2,
    "details": "C'est une solution de repli quand le \"Guardian damage\" n'est plus possible.",
-   "pourquoi": "Permet de compenser un manque de domination directe par un gain de ressources sécurisé."
+   "pourquoi": "Permet de compenser un manque de domination directe par un gain de ressources sécurisé.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -367,7 +413,9 @@
    "theme": "combat",
    "importance": 3,
    "details": "Mourir en tuant l'ennemi redonne des souls et du temps à l'adversaire, annulant votre avance.",
-   "pourquoi": "Un \"trade\" (1 pour 1) favorise souvent celui qui était derrière."
+   "pourquoi": "Un \"trade\" (1 pour 1) favorise souvent celui qui était derrière.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -381,7 +429,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Les troopers servent de bouclier contre le Guardian et forcent l'ennemi à diviser son attention.",
-   "pourquoi": "Assure une sécurité et une efficacité maximale lors de l'assaut."
+   "pourquoi": "Assure une sécurité et une efficacité maximale lors de l'assaut.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -395,7 +445,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Le joueur contrôle Paradox et met la pression sur le Guardian adverse. Il est conseillé de ne pas sacrifier sa position ou la pression sur la tour pour quelques caisses si l'ennemi est bas en PV.",
-   "pourquoi": "Pour éviter de se faire punir ou de perdre l'avantage de pression sur la tour."
+   "pourquoi": "Pour éviter de se faire punir ou de perdre l'avantage de pression sur la tour.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -409,7 +461,9 @@
    "theme": "macro",
    "importance": 2,
    "details": "Si l'équipe adverse joue de manière très prudente et que vous ne pouvez pas finir la tour, profitez de votre avance pour créer un avantage ailleurs sur la carte.",
-   "pourquoi": "Maximiser l'impact de votre avantage de lane sur le reste de la partie."
+   "pourquoi": "Maximiser l'impact de votre avantage de lane sur le reste de la partie.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Violet",
@@ -423,7 +477,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Les échanges de dégâts sont mutuels et le combat se situe principalement au milieu de la lane plutôt que sous un Guardian.",
-   "pourquoi": "Adapter sa stratégie de farm et de combat."
+   "pourquoi": "Adapter sa stratégie de farm et de combat.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Violet",
@@ -437,7 +493,9 @@
    "theme": "lane",
    "importance": 3,
    "details": "Il faut éviter de prendre trop de dégâts de harcèlement (poke) tout en assurant le farm de la vague.",
-   "pourquoi": "Maintenir l'équilibre sans donner d'avantage gratuit à l'adversaire."
+   "pourquoi": "Maintenir l'équilibre sans donner d'avantage gratuit à l'adversaire.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Violet",
@@ -451,7 +509,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "Après avoir vidé la vague, les deux joueurs de la lane doivent prendre des chemins différents pour ramasser les caisses et optimiser le farm supplémentaire.",
-   "pourquoi": "Augmenter son net worth sans perdre d'expérience sur la lane."
+   "pourquoi": "Augmenter son net worth sans perdre d'expérience sur la lane.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Violet",
@@ -465,7 +525,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Si vous remarquez que l'adversaire s'absente après chaque vague, poussez la vôtre plus tôt pour infliger des dégâts à la tour.",
-   "pourquoi": "Le cumul de ces petits dégâts (chip damage) peut finir par faire tomber la tour prématurément."
+   "pourquoi": "Le cumul de ces petits dégâts (chip damage) peut finir par faire tomber la tour prématurément.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Violet",
@@ -479,7 +541,9 @@
    "theme": "macro",
    "importance": 2,
    "details": "Dans les lanes équilibrées, il est très facile pour un adversaire de tenter un gank sur une autre lane s'il n'y a pas d'action au centre.",
-   "pourquoi": "Prévenir les morts évitables sur les autres lanes."
+   "pourquoi": "Prévenir les morts évitables sur les autres lanes.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Violet",
@@ -493,7 +557,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "La santé est une ressource. Si l'adversaire est affaibli, vous pouvez jouer de manière beaucoup plus agressive.",
-   "pourquoi": "Profiter d'un avantage de ressources pour forcer un kill ou la perte de la tour."
+   "pourquoi": "Profiter d'un avantage de ressources pour forcer un kill ou la perte de la tour.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Violet",
@@ -507,7 +573,9 @@
    "theme": "combat",
    "importance": 3,
    "details": "L'obtention de l'Ultimate change radicalement le potentiel de kill. Si vous l'avez avant l'ennemi, soyez agressif.",
-   "pourquoi": "L'Ultimate permet souvent de débloquer une situation d'égalité par un kill décisif."
+   "pourquoi": "L'Ultimate permet souvent de débloquer une situation d'égalité par un kill décisif.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Violet",
@@ -521,7 +589,9 @@
    "theme": "economie",
    "importance": 3,
    "details": "La plupart des héros débloquent leur compétence ultime à 3000 ou 4000 de net worth (le narrateur mentionne 4k ici). C'est un indicateur clé pour l'agression.",
-   "pourquoi": "Anticiper le pic de puissance adverse ou utiliser le sien."
+   "pourquoi": "Anticiper le pic de puissance adverse ou utiliser le sien.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -535,7 +605,9 @@
    "theme": "lane",
    "importance": 3,
    "details": "Puisque vous ne pouvez probablement pas tuer l'ennemi, concentrez-vous sur le farm pour ne pas accumuler trop de retard.",
-   "pourquoi": "Minimiser l'écart de puissance avec l'adversaire."
+   "pourquoi": "Minimiser l'écart de puissance avec l'adversaire.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -549,7 +621,9 @@
    "theme": "lane",
    "importance": 3,
    "details": "Il faut éviter que 4 creeps ou plus s'écrasent sur votre tour à chaque vague, sinon elle tombera très rapidement.",
-   "pourquoi": "Ralentir la progression ennemie et protéger l'objectif."
+   "pourquoi": "Ralentir la progression ennemie et protéger l'objectif.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -563,7 +637,9 @@
    "theme": "build",
    "importance": 2,
    "details": "Cet objet est essentiel car il permet de vider les vagues plus vite, offre de la régénération et permet de tenir la position (stall).",
-   "pourquoi": "Faciliter le nettoyage des vagues et améliorer la survivabilité sous pression."
+   "pourquoi": "Faciliter le nettoyage des vagues et améliorer la survivabilité sous pression.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -577,7 +653,9 @@
    "theme": "macro",
    "importance": 2,
    "details": "Idéalement, le joueur qui vide les vagues le plus rapidement doit rester sur la lane. L'autre compense le manque de farm en allant chercher les caisses sur la carte.",
-   "pourquoi": "Optimiser le gain d'argent total de l'équipe et rattraper le retard."
+   "pourquoi": "Optimiser le gain d'argent total de l'équipe et rattraper le retard.",
+   "phase": null,
+   "etat": null
   }
  ]
 }

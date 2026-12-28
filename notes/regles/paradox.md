@@ -31,6 +31,7 @@ Dès que Paradoxical Swap est disponible, bouge : jungle ennemie, lane fragile, 
 ▶ [You Can't Just Farm (Midknight), 13:00](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=780s)  
 ▶ [You Can't Just Farm (Midknight), 25:00](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1500s)  
 ▶ [You Can't Just Farm (Midknight), 22:35](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1355s)  
+▶ [You Can't Just Farm (Midknight), 22:30](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1350s)  
 
 ## 3. Fais fondre les structures avec deux bombes
 
@@ -78,6 +79,7 @@ Lance Pulse Grenade à tes pieds, fais Paradoxical Swap pour amener l'ennemi ded
 ▶ [10 Tips Paradox (Ando), 2:19](https://www.youtube.com/watch?v=OBudvZQlCpc&t=139s)  
 ▶ [How to Position (Midknight), 35:23](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2123s)  
 ▶ [You Can't Just Farm (Midknight), 23:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1435s)  
+▶ [You Can't Just Farm (Midknight), 24:07](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1447s)  
 
 ## 6. Garde ta bombe pour la wave
 
@@ -135,8 +137,26 @@ Quand tu ne te bats pas, passe hors de la vue des ennemis. Tant qu'ils ne savent
 
 ▶ [How to Position (Midknight), 36:25](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2185s)  
 ▶ [You Can't Just Farm (Midknight), 23:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1385s)  
+▶ [You Can't Just Farm (Midknight), 23:00](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1380s)  
 
-## 10. Recule quand tes compétences sont en cooldown
+## 10. Charge ta Carbine cachée, sors pour tirer
+
+*Général*
+
+Commence à charger derrière un mur, puis décale-toi juste pour tirer.
+
+**Détails :** Profite du temps de charge pour regarder la carte ou changer de place. Et ne tire pas trop vite : en fin de partie, une Carbine ratée laisse l'ennemi s'enfuir.
+
+**Erreur fréquente :** Charger debout au milieu de la rue : tout le monde te tire dessus.
+
+**Corrige :** morts, dégâts aux héros
+
+▶ [You Can't Just Farm (Midknight), 5:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=355s)  
+▶ [You Can't Just Farm (Midknight), 20:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1245s)  
+▶ [You Can't Just Farm (Midknight), 27:52](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1672s)  
+▶ [You Can't Just Farm (Midknight), 28:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1730s)  
+
+## 11. Recule quand tes compétences sont en cooldown
 
 *Général*
 
@@ -149,7 +169,7 @@ Une fois ton Swap et le reste utilisés, passe derrière ton équipe et tire de 
 ▶ [How to Position (Midknight), 31:25](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1885s)  
 ▶ [How to Position (Midknight), 34:20](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2060s)  
 
-## 11. Swappe l'ennemi qui passe un angle
+## 12. Swappe l'ennemi qui passe un angle
 
 *Avancé*
 
@@ -160,7 +180,7 @@ Lance le Swap juste avant qu'il disparaisse derrière le mur : il est obligé d'
 ▶ [How to Position (Midknight), 28:50](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1730s)  
 ▶ [How to Position (Midknight), 29:00](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1740s)  
 
-## 12. Attends que l'ennemi mobile ait utilisé ses dashs
+## 13. Attends que l'ennemi mobile ait utilisé ses dashs
 
 *Avancé*
 
@@ -173,7 +193,36 @@ Contre un héros comme Lash, laisse-le dépenser sa mobilité, puis lance ton co
 ▶ [You Can't Just Farm (Midknight), 19:01](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1141s)  
 ▶ [10 Tips Paradox (Ando), 5:21](https://www.youtube.com/watch?v=OBudvZQlCpc&t=321s)  
 
-## 13. Les paliers de ton build
+## 14. Tu hésites à swapper ? Swappe
+
+*Général*
+
+Une occasion se présente et tu ne sais pas si tu peux le tuer sans ton Swap ? Lance-le.
+
+**Détails :** Dans la partie commentée, 12 Swaps en 43 minutes : beaucoup trop peu, pour un cooldown d'environ 78 secondes. C'est en essayant que tu apprends quand il marche.
+
+**Erreur fréquente :** Garder ton Swap pour le moment parfait, qui n'arrive jamais.
+
+**Corrige :** participation aux kills, dégâts aux héros
+
+▶ [You Can't Just Farm (Midknight), 20:25](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1225s)  
+▶ [You Can't Just Farm (Midknight), 25:01](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1501s)  
+▶ [You Can't Just Farm (Midknight), 34:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=2090s)  
+
+## 15. En défense de base, swappe-le dans ton spawn
+
+*Avancé*
+
+Un ennemi entre dans ta base pendant que tes alliés reviennent ? Mets-toi dans ton spawn et swappe-le.
+
+**Détails :** Il arrive au milieu de tes alliés, et ta base le blesse aussi.
+
+**Erreur fréquente :** Aller le combattre dehors, seul, avant que ton équipe soit revenue.
+
+▶ [You Can't Just Farm (Midknight), 33:30](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=2010s)  
+▶ [You Can't Just Farm (Midknight), 33:10](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1990s)  
+
+## 16. Les paliers de ton build
 
 *Général*
 
@@ -188,7 +237,7 @@ Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en late g
 ▶ [10 Tips Paradox (Ando), 0:57](https://www.youtube.com/watch?v=OBudvZQlCpc&t=57s)  
 ▶ [10 Tips Paradox (Ando), 3:20](https://www.youtube.com/watch?v=OBudvZQlCpc&t=200s)  
 
-## 14. Prends de quoi te déplacer et survivre
+## 17. Prends de quoi te déplacer et survivre
 
 *Général*
 
@@ -204,7 +253,7 @@ Garde toujours une place pour un objet qui te sort d'affaire.
 ▶ [You Can't Just Farm (Midknight), 10:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=655s)  
 ▶ [How to Position (Midknight), 32:30](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1950s)  
 
-## 15. Au Mid Boss : mur sur le Rejuvenator, bombe dans la fosse
+## 18. Au Mid Boss : mur sur le Rejuvenator, bombe dans la fosse
 
 *Avancé*
 

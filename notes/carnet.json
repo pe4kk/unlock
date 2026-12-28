@@ -7,13 +7,13 @@
   "duree": null,
   "vu": 900,
   "statut": "a_voir",
-  "notes": 26,
+  "notes": 36,
   "themes": [
    "macro",
-   "combat",
+   "economie",
    "matchup"
   ],
-  "empreinte": "1876adb1f5e2"
+  "empreinte": "17ce52b5b0b5"
  },
  {
   "id": "19gKDmxn0Gc",
@@ -23,13 +23,13 @@
   "duree": null,
   "vu": 2400,
   "statut": "vue",
-  "notes": 84,
+  "notes": 110,
   "themes": [
    "combat",
    "macro",
-   "lane"
+   "build"
   ],
-  "empreinte": "292108335cc3"
+  "empreinte": "82ded3d0b062"
  },
  {
   "id": "OBudvZQlCpc",
@@ -45,7 +45,7 @@
    "combat",
    "macro"
   ],
-  "empreinte": "b0b0a3f9fa17"
+  "empreinte": "a5e8bcc42ad5"
  },
  {
   "id": "SNmByf4pHHs",
@@ -61,7 +61,23 @@
    "lane",
    "combat"
   ],
-  "empreinte": "4277f2d6cc17"
+  "empreinte": "4f459eedc79f"
+ },
+ {
+  "id": "WXtUARTbHW8",
+  "titre": "VIOLET movement tech explained in 10 minutes",
+  "chaine": "pinnkpawz",
+  "publiee": "",
+  "duree": null,
+  "vu": 600,
+  "statut": "vue",
+  "notes": 29,
+  "themes": [
+   "mouvement",
+   "combat",
+   "positionnement"
+  ],
+  "empreinte": "7180af0cab8b"
  },
  {
   "id": "c32x_V3a6qk",
@@ -77,7 +93,7 @@
    "macro",
    "objectifs"
   ],
-  "empreinte": "86522c72ddba"
+  "empreinte": "6daee8e1f9af"
  },
  {
   "id": "cvj2B44dt10",
@@ -93,7 +109,7 @@
    "macro",
    "economie"
   ],
-  "empreinte": "f3f33a2eb09a"
+  "empreinte": "664de711d7dd"
  },
  {
   "id": "gqufCrjMaOY",
@@ -103,13 +119,13 @@
   "duree": null,
   "vu": 2400,
   "statut": "a_voir",
-  "notes": 59,
+  "notes": 109,
   "themes": [
    "lane",
    "macro",
    "combat"
   ],
-  "empreinte": "74c35e272f54"
+  "empreinte": "0abba6567085"
  },
  {
   "id": "qdhDH57b-vw",
@@ -125,7 +141,23 @@
    "mouvement",
    "economie"
   ],
-  "empreinte": "163e76a18cbb"
+  "empreinte": "fa62fbaaa74f"
+ },
+ {
+  "id": "qi8css3PxxQ",
+  "titre": "How To Move Like A Pro In Deadlock!",
+  "chaine": "AVG",
+  "publiee": "2026-10-29",
+  "duree": null,
+  "vu": 3000,
+  "statut": "vue",
+  "notes": 111,
+  "themes": [
+   "mouvement",
+   "etat_d_esprit",
+   "mecanique"
+  ],
+  "empreinte": "c6210262ff48"
  },
  {
   "id": "z_qu1o2SxIc",
@@ -141,6 +173,6 @@
    "lane",
    "macro"
   ],
-  "empreinte": "a8fc4bc2b8e1"
+  "empreinte": "48ffe3d749b0"
  }
 ]

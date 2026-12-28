@@ -84,7 +84,23 @@ Regarde ce qui te tue le plus, puis achète l'objet qui y répond.
 ▶ [You Can't Just Farm (Midknight), 33:35](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=2015s)  
 ▶ [How to Position (Midknight), 33:35](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2015s)  
 
-## 7. Tu entends l'ult d'Ivy : rentre dans un bâtiment
+## 7. Un ennemi domine la partie ? Protégez-vous tous
+
+*Intermédiaire*
+
+Achète un objet contre ses dégâts, et demande à ton équipe d'en faire autant.
+
+**Détails :** Vu contre une Haze très en avance. Si leur équipe pose beaucoup d'effets (silence, saignement, ralentissement), Dispel Magic les enlève.
+
+**Erreur fréquente :** Acheter seulement des dégâts pour essayer de le tuer avant.
+
+**Corrige :** morts
+
+▶ [You Can't Just Farm (Midknight), 14:30](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=870s)  
+▶ [You Can't Just Farm (Midknight), 33:35](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=2015s)  
+▶ [You Can't Just Farm (Midknight), 14:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=890s)  
+
+## 8. Tu entends l'ult d'Ivy : rentre dans un bâtiment
 
 *Intermédiaire*
 
@@ -94,7 +110,7 @@ Mets-toi à couvert dès le son.
 
 ▶ [How to Position (Midknight), 24:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1455s)  
 
-## 8. Finis au tir, pas en mêlée
+## 9. Finis au tir, pas en mêlée
 
 *Intermédiaire*
 
@@ -110,7 +126,7 @@ Il lui reste très peu de vie ? Tire deux balles de plus.
 ▶ [The Only Lane Guide (Shotty), 18:20](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1100s)  
 ▶ [The Only Lane Guide (Shotty), 18:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1120s)  
 
-## 9. Un deuxième ennemi arrive ? Pars tout de suite
+## 10. Un deuxième ennemi arrive ? Pars tout de suite
 
 *Général*
 
@@ -125,7 +141,7 @@ Tu tenais ton duel, mais quelqu'un d'autre te tire dessus. Recule immédiatement
 ▶ [Rank #1 Player Teaches Lane (AVG), 33:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1995s)  
 ▶ [How to Position (Midknight), 28:05](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1685s)  
 
-## 10. Pour fuir, prends de la hauteur
+## 11. Pour fuir, prends de la hauteur
 
 *Intermédiaire*
 
@@ -140,3 +156,37 @@ Monte : une corde, un rebord, un toit. Beaucoup d'ennemis te suivent mal en haut
 ▶ [How to Position (Midknight), 30:30](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1830s)  
 ▶ [The Only Lane Guide (Shotty), 12:00](https://www.youtube.com/watch?v=SNmByf4pHHs&t=720s)  
 ▶ [You Can't Just Farm (Midknight), 32:40](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1960s)  
+▶ [How To Move Like A Pro In Deadlock! (AVG), 42:30](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2550s)  
+▶ [How To Move Like A Pro In Deadlock! (AVG), 3:25](https://www.youtube.com/watch?v=qi8css3PxxQ&t=205s)  
+
+## 12. Seul contre plusieurs : pars au premier signe
+
+*Général*
+
+Ils sont deux ou plus et tu es seul ? Utilise tes dashs tout de suite, vers ton équipe ou derrière un mur.
+
+**Détails :** Plus aucune sortie ? Mets tout sur l'ennemi le plus blessé : mourir en échange vaut mieux que mourir pour rien.
+
+**Erreur fréquente :** Rendre les coups d'abord, et garder ta stamina pour trop tard.
+
+**Corrige :** morts en infériorité, morts seul en zone ennemie
+
+▶ [You Can't Just Farm (Midknight), 21:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1265s)  
+▶ [You Can't Just Farm (Midknight), 20:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1215s)  
+▶ [You Can't Just Farm (Midknight), 9:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=595s)  
+▶ [You Can't Just Farm (Midknight), 32:20](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1940s)  
+
+## 13. Vise les fragiles, pas celui qui encaisse
+
+*Intermédiaire*
+
+Dans un combat à plusieurs, tire d'abord sur l'ennemi qui a le moins de vie et de protections.
+
+**Détails :** Haze est l'un des héros les plus fragiles : si elle est à découvert, c'est elle d'abord.
+
+**Erreur fréquente :** Vider ton chargeur sur leur tank pendant que les autres te tuent.
+
+**Corrige :** dégâts aux héros, participation aux kills
+
+▶ [You Can't Just Farm (Midknight), 27:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1635s)  
+▶ [You Can't Just Farm (Midknight), 7:30](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=450s)  

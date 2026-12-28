@@ -33,7 +33,9 @@
    "theme": "lane",
    "importance": 3,
    "details": "Les snacks apparaissent à 02:30 de jeu. Une fois ramassés, ils réapparaissent après un délai de 3 minutes. Chaque snack soigne 10% des points de vie maximum du héros.",
-   "pourquoi": "Cela permet de rester en lane pour farmer sans perdre de temps à retourner au spawn pour se soigner."
+   "pourquoi": "Cela permet de rester en lane pour farmer sans perdre de temps à retourner au spawn pour se soigner.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -47,7 +49,9 @@
    "theme": "mouvement",
    "importance": 2,
    "details": "La séquence exacte montrée est : coup de mêlée léger (light melee), glissade sur rebord (mantle slide), saut, puis wall jump contre le mur pour atteindre la sphère verte.",
-   "pourquoi": "Le snack est positionné de manière à ne pas être accessible par un simple saut."
+   "pourquoi": "Le snack est positionné de manière à ne pas être accessible par un simple saut.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -61,7 +65,9 @@
    "theme": "positionnement",
    "importance": 1,
    "details": "De ce côté, il suffit de grimper sur la structure et de sauter vers le snack, sans avoir besoin de la séquence complexe de melee/slide.",
-   "pourquoi": "La configuration du décor rend l'accès plus direct."
+   "pourquoi": "La configuration du décor rend l'accès plus direct.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -75,7 +81,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "Le snack se trouve en haut d'un petit escalier métallique. Il suffit de marcher dessus pour le ramasser.",
-   "pourquoi": "C'est le point de soin le plus sûr car il ne nécessite aucune mécanique de saut risquée."
+   "pourquoi": "C'est le point de soin le plus sûr car il ne nécessite aucune mécanique de saut risquée.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -89,7 +97,9 @@
    "theme": "mouvement",
    "importance": 2,
    "details": "Sauter vers le mur opposé puis déclencher un wall jump. Si c'est trop difficile, on peut faire un wall jump d'abord puis un saut simple pour ajuster la trajectoire.",
-   "pourquoi": "Ces snacks sont souvent placés pour récompenser les joueurs mobiles."
+   "pourquoi": "Ces snacks sont souvent placés pour récompenser les joueurs mobiles.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -103,7 +113,9 @@
    "theme": "mouvement",
    "importance": 2,
    "details": "Effectuer un dash sur le côté depuis le toit, puis sauter. Si l'accès habituel via le jump pad est bloqué par l'ennemi, utiliser la structure métallique adjacente pour sauter.",
-   "pourquoi": "La distance horizontale nécessite un boost de vitesse que seul le dash procure."
+   "pourquoi": "La distance horizontale nécessite un boost de vitesse que seul le dash procure.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -117,7 +129,9 @@
    "theme": "macro",
    "importance": 3,
    "details": "La route consiste à enchaîner 7 snacks en suivant un chemin précis passant par les toits, les caisses et l'intérieur des bâtiments (Fairfax, Delivery).",
-   "pourquoi": "Enchaîner les snacks est plus efficace que d'en chercher un seul, permettant de revenir au combat avec 100% de PV."
+   "pourquoi": "Enchaîner les snacks est plus efficace que d'en chercher un seul, permettant de revenir au combat avec 100% de PV.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -131,7 +145,9 @@
    "theme": "mouvement",
    "importance": 2,
    "details": "Il faut effectuer un dash sur le côté au moment où l'on passe à proximité du snack suspendu près des arbres.",
-   "pourquoi": "Permet de se soigner tout en se déplaçant vers un objectif sans s'arrêter."
+   "pourquoi": "Permet de se soigner tout en se déplaçant vers un objectif sans s'arrêter.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -145,7 +161,9 @@
    "theme": "mouvement",
    "importance": 1,
    "details": "Prendre le jump pad et déclencher immédiatement un dash, suivi d'un wall jump puis d'un saut final.",
-   "pourquoi": "C'est l'un des sauts les plus techniques car il demande une réaction très rapide après la propulsion du pad."
+   "pourquoi": "C'est l'un des sauts les plus techniques car il demande une réaction très rapide après la propulsion du pad.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -159,7 +177,9 @@
    "theme": "macro",
    "importance": 2,
    "details": "L'auteur montre un parcours rapide de 5 snacks situés sur les balcons et les toits rouges de Chinatown.",
-   "pourquoi": "La zone est très verticale ; savoir où sont les soins permet de gagner les duels d'usure."
+   "pourquoi": "La zone est très verticale ; savoir où sont les soins permet de gagner les duels d'usure.",
+   "phase": null,
+   "etat": null
   }
  ]
 }

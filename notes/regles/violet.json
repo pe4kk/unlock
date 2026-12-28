@@ -21,6 +21,17 @@
   "details": "Empower, c'est ta touche 1 (Living Ink) : tes 3 prochaines balles se guident et font plus mal. Chaque balle qui touche un héros recharge un peu toutes tes compétences."
  },
  {
+  "titre": "Arrête ta wave avec ta peinture",
+  "quoi_faire": "Tu as de l'avance en lane ? Peins juste devant tes sbires, près de ton Guardian : ils s'arrêtent. Place-toi devant la wave.",
+  "erreur": "Pousser ta wave quand tu gagnes : il farme à l'abri sous son Guardian.",
+  "details": "On appelle ça un freeze. Pour casser ta peinture ou prendre ses sbires, il doit venir vers toi. À l'inverse, si tu veux frapper le Guardian, pousse.",
+  "pour": ["souls9", "sbires9"],
+  "sources": [{"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 475, "quoi": "arrêter ses sbires"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 495, "quoi": "empêcher l'ennemi de farmer"}],
+  "groupe": "Lane",
+  "niveau": "avance",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ta wave est chez lui : il farme sous son Guardian.", "lane": "verte", "petit": true, "zoom": 1, "autour": [55, 50], "pions": [["toi", 58, 42], ["sbires", 64, 25], ["ennemi", 70, 15, "Haze"]], "fleches": []}, {"ton": "bien", "legende": "Ta wave est arrêtée chez toi : il doit venir la chercher.", "lane": "verte", "petit": true, "zoom": 1, "autour": [55, 50], "pions": [["sbires", 47, 79], ["toi", 52, 58], ["ennemi", 63, 33, "Haze"]], "fleches": [["tir toi", 54, 53, 60.5, 38.5]], "barres": [[41, 72, 55, 72, ""]], "textes": [[31, 71, "Living Ink", "bien"]]}]}
+ },
+ {
   "titre": "Cherche les combats, surtout lane gagnée",
   "quoi_faire": "Pousse ta wave, puis va te battre avec ton équipe. Combat gagné ? Prenez tout de suite une structure.",
   "erreur": "Rester seul à farmer la jungle quand tu es en avance.",
@@ -30,5 +41,73 @@
   "niveau": "intermediaire",
   "details": "Vérifié sur 164 parties de 23 des meilleures Violet, toutes avec une lane gagnée. De 9 à 20 min, elles sont dans 53 % des kills de leur équipe, contre 48 % pour les autres héros dans le même cas, et prennent moins de jungle que leurs coéquipiers. Celles qui restent le plus souvent seules gagnent 50 % de leurs parties, les autres 69 %.",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu farmes seul dans la jungle, ton équipe se bat sans toi.", "vue": [0.68, 0.45, 0.6], "calques": ["lanes", "structures", "camps"], "tombees": [[0.88, 0.41]], "pions": [["toi", 0.78, 0.36], ["allie", 0.5, 0.55, "Dynamo"], ["allie", 0.56, 0.58, "Paradox"], ["ennemi", 0.5, 0.43, "Haze"], ["ennemi", 0.56, 0.41, "Seven"]]}, {"ton": "bien", "legende": "Ta wave est poussée : tu arrives sur le combat par le côté.", "vue": [0.68, 0.45, 0.6], "calques": ["lanes", "structures", "camps"], "tombees": [[0.88, 0.41]], "pions": [["sbires", 0.865, 0.4], ["toi", 0.82, 0.48], ["allie", 0.5, 0.55, "Dynamo"], ["allie", 0.56, 0.58, "Paradox"], ["ennemi", 0.5, 0.43, "Haze"], ["ennemi", 0.56, 0.41, "Seven"]], "fleches": [["toi", 0.79, 0.48, 0.61, 0.45]]}]}
+ },
+ {
+  "titre": "Cache-toi de leur ult derrière ta peinture",
+  "quoi_faire": "Haze, Bebop ou Lash lance son ult ? Peins un mur entre lui et toi avec Living Ink.",
+  "erreur": "Courir tout droit : ils te gardent en vue et tu prends tout.",
+  "details": "Ces ults ont besoin de te voir. Contre Lash, qui est en l'air, peins au-dessus de ta tête.",
+  "pour": ["morts"],
+  "sources": [{"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 450, "quoi": "bloquer l'ult de Haze"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 460, "quoi": "bloquer le laser de Bebop"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 465, "quoi": "se cacher de Lash"}],
+  "groupe": "Survivre",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu cours : son ult te touche quand même.", "decor": "facade", "pions": [["toi", 72, 56, null, null, 30], ["ennemi", 28, 56, "Haze"]], "fleches": [["toi", 79, 56, 92, 56], ["tir ennemi", 35, 56, 64, 56]], "murs": [[0, 63, 100, 7, ""]]}, {"ton": "bien", "legende": "Un mur de peinture entre vous : elle ne te touche plus.", "decor": "facade", "pions": [["toi", 72, 56, null, null, 85], ["ennemi", 28, 56, "Haze"]], "fleches": [["tir ennemi", 35, 56, 49, 56]], "murs": [[0, 63, 100, 7, ""]], "barres": [[53, 30, 53, 63, "Living Ink"]]}]},
+  "quand": [{"tueur": ["Haze", "Bebop", "Lash"]}]
+ },
+ {
+  "titre": "Ferme la porte derrière toi avec ta peinture",
+  "quoi_faire": "On te poursuit ? Passe la porte, puis peins en travers. Il doit s'arrêter pour la casser d'un coup de mêlée.",
+  "erreur": "Continuer tout droit sans rien poser derrière toi.",
+  "details": "Ça marche aussi en haut d'une corde. Face à une autre Violet, un seul coup de mêlée suffit pour passer.",
+  "pour": ["morts"],
+  "sources": [{"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 430, "quoi": "bloquer une porte"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 440, "quoi": "bloquer une corde"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 520, "quoi": "casser la peinture"}],
+  "groupe": "Survivre",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Il passe la porte juste derrière toi.", "decor": "facade", "pions": [["toi", 78, 56, null, null, 30], ["ennemi", 44, 56, "Abrams"]], "fleches": [["toi", 84, 56, 95, 56], ["ennemi", 50, 56, 68, 56]], "murs": [[0, 63, 100, 7, ""], [54, 14, 8, 24, ""]]}, {"ton": "bien", "legende": "La peinture ferme la porte : il doit la casser.", "decor": "facade", "pions": [["toi", 80, 56, null, null, 30], ["ennemi", 40, 56, "Abrams"]], "fleches": [["toi", 86, 56, 96, 56], ["ennemi", 46, 56, 53, 56]], "murs": [[0, 63, 100, 7, ""], [54, 14, 8, 24, ""]], "barres": [[58, 38, 58, 63, "Living Ink"]]}]},
+  "quand": [{"vie": [0, 50], "duree": [15, null]}]
+ },
+ {
+  "titre": "Flow State : dash, slide, puis lance-la devant toi",
+  "quoi_faire": "Pars d'un dash, glisse, puis lance Flow State. Reste sur la peinture verte : tu glisses plus vite et plus loin.",
+  "erreur": "La lancer à l'arrêt, puis courir derrière.",
+  "details": "Le pinceau suit ta caméra. Il part trop loin ? Un demi-tour très rapide le ramène vers toi. La peinture accélère aussi tes alliés.",
+  "pour": ["participation"],
+  "sources": [{"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 33, "quoi": "l'enchaînement"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 26, "quoi": "rester sur la peinture"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 64, "quoi": "ramener le pinceau"}],
+  "groupe": "Te déplacer",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["signe dash", "Dash", "Vers là où tu vas"], ["signe slide", "Slide", "Accroupi avant le sol"], ["Flow State", "Lance Flow State", "Devant toi", "2"], ["signe vitesse", "Reste dessus", "Tu glisses plus vite"]]}
+ },
+ {
+  "titre": "Tu descends d'une zipline ? Enchaîne avec Flow State",
+  "quoi_faire": "Quitte la zipline d'un dash vers le bas, et lance Flow State en même temps.",
+  "erreur": "Te laisser tomber, puis repartir de zéro.",
+  "details": "La vitesse de la chute te garde collé au pinceau dès le départ.",
+  "pour": [],
+  "sources": [{"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 82, "quoi": "depuis la zipline"}],
+  "groupe": "Te déplacer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["zipline", "Tu arrives", "Encore sur la zipline"], ["signe dash", "Dash vers le bas", "Vers ta destination"], ["Flow State", "Lance Flow State", "En même temps", "2"]]}
+ },
+ {
+  "titre": "Rebondis sur ta propre peinture",
+  "quoi_faire": "Dash, saute, et peins en arc devant toi puis au-dessus de ta tête. Saute au moment où tu touches la peinture.",
+  "erreur": "Peindre trop loin ou trop bas : tu passes à travers, ou tu ne la touches jamais.",
+  "details": "On l'appelle Pawboost. Commence à peindre au moment du saut : la peinture met un instant à devenir solide. Un bruit de saut contre un mur veut dire que c'est réussi.",
+  "pour": [],
+  "sources": [{"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 145, "quoi": "le mouvement du pinceau"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 163, "quoi": "sauter au contact"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 250, "quoi": "quand commencer à peindre"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 218, "quoi": "pourquoi ça rate"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 190, "quoi": "le bruit à écouter"}],
+  "groupe": "Te déplacer",
+  "niveau": "avance",
+  "schema": {"type": "suite", "etapes": [["signe dash", "Dash et saute", "Commence à peindre"], ["Living Ink", "Peins en arc", "Devant, puis au-dessus de toi", "1"], ["signe saut", "Touche et saute", "Pile au contact"], ["signe vitesse", "Tu es propulsé", "Garde la touche pour recommencer"]]}
+ },
+ {
+  "titre": "Plus de stamina ? Saute sur ta peinture",
+  "quoi_faire": "Garde le pinceau vers le bas, sous tes pieds ou derrière toi, et saute dessus dès qu'il est solide.",
+  "erreur": "Peindre devant toi : tu passes à travers.",
+  "details": "Pour monter très haut avec Warp Stone : regarde le sol, peins, regarde en haut, puis utilise-la sans lâcher la peinture.",
+  "pour": ["morts"],
+  "sources": [{"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 330, "quoi": "sans utiliser de dash"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 345, "quoi": "pinceau vers le bas"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 300, "quoi": "sous toi ou derrière toi"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 405, "quoi": "monter avec Warp Stone"}],
+  "groupe": "Te déplacer",
+  "niveau": "avance",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Peinture devant toi : tu passes à travers.", "decor": "facade", "pions": [["toi", 40, 40]], "fleches": [["toi", 47, 41, 60, 56]], "murs": [[0, 63, 100, 7, ""]], "barres": [[56, 30, 56, 54, "Living Ink"]]}, {"ton": "bien", "legende": "Peinture sous tes pieds : tu prends appui et tu repars.", "decor": "facade", "pions": [["toi", 36, 40]], "fleches": [["toi", 43, 36, 70, 18]], "murs": [[0, 63, 100, 7, ""]], "barres": [[24, 52, 46, 52, "Living Ink"]]}]}
  }
 ]

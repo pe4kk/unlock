@@ -4,7 +4,7 @@
   "quoi_faire": "Après un combat gagné, prends un objectif. Et ne lâche pas deux Walkers pour deux kills.",
   "erreur": "Courir après un dernier ennemi pendant que les structures tombent.",
   "pour": ["structures"],
-  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1185, "quoi": "garder ses Walkers"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 798, "quoi": "garder ses Guardians"}],
+  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1185, "quoi": "garder ses Walkers"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 798, "quoi": "garder ses Guardians"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1782, "quoi": "des kills, puis un objectif"}],
   "groupe": "Attaquer",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu cours après le dernier ennemi.", "vue": [0.72, 0.33, 0.4], "pions": [["toi", 0.72, 0.345], ["ennemi", 0.62, 0.3, "Haze"]], "fleches": [["toi", 0.695, 0.335, 0.645, 0.31], ["ennemi", 0.6, 0.29, 0.56, 0.265]]}, {"ton": "bien", "legende": "Il s’enfuit ? Prends le Walker à côté.", "vue": [0.72, 0.33, 0.4], "pions": [["toi", 0.77, 0.37], ["allie", 0.81, 0.39, "Dynamo"], ["ennemi", 0.62, 0.3, "Haze"]], "fleches": [["tir toi", 0.777, 0.345, 0.793, 0.3], ["ennemi", 0.6, 0.29, 0.56, 0.265]]}]},
@@ -27,7 +27,7 @@
   "quoi_faire": "Quand les ennemis se regroupent d'un côté, prends quelque chose de l'autre : lane, jungle ou structure.",
   "erreur": "Foncer là où ils t'attendent.",
   "pour": ["structures", "inferiorite"],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 815, "quoi": "le côté fort, le côté faible"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 855, "quoi": "quand ils regardent ailleurs"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 285, "quoi": "un Walker pendant le Rift"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 815, "quoi": "le côté fort, le côté faible"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 855, "quoi": "quand ils regardent ailleurs"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 285, "quoi": "un Walker pendant le Rift"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 865, "quoi": "pendant un gros événement"}],
   "groupe": "Attaquer",
   "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous foncez là où ils sont cinq.", "vue": [0.5, 0.4, 1.05], "pions": [["toi", 0.3, 0.5], ["allie", 0.36, 0.52], ["ennemi", 0.15, 0.36], ["ennemi", 0.22, 0.4], ["ennemi", 0.29, 0.35], ["ennemi", 0.2, 0.28], ["ennemi", 0.32, 0.27]], "fleches": [["toi", 0.28, 0.47, 0.25, 0.44]]}, {"ton": "bien", "legende": "Ils sont à gauche : prends le Walker à droite.", "vue": [0.5, 0.4, 1.05], "pions": [["toi", 0.8, 0.44], ["allie", 0.87, 0.46], ["ennemi", 0.15, 0.36], ["ennemi", 0.22, 0.4], ["ennemi", 0.29, 0.35], ["ennemi", 0.2, 0.28], ["ennemi", 0.32, 0.27]], "fleches": [["toi", 0.8, 0.4, 0.8, 0.31]]}]},
@@ -38,7 +38,7 @@
   "quoi_faire": "Pas besoin de soin ? Achète au Secret Shop le plus proche et reste dans l'action.",
   "erreur": "Rentrer à la base avec toute ta vie juste pour un objet.",
   "pour": ["souls20"],
-  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1310, "quoi": "éviter le retour"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 525, "quoi": "ne pas rentrer à la base"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 710, "quoi": "rester près de l'action"}],
+  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1310, "quoi": "éviter le retour"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 525, "quoi": "ne pas rentrer à la base"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 710, "quoi": "rester près de l'action"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 720, "quoi": "pas de zipline pour acheter"}],
   "groupe": "Farmer et acheter",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu rentres à la base avec toute ta vie : tu quittes l’action.", "vue": [0.5, 0.72, 0.75], "calques": ["lanes", "structures", "boutiques"], "pions": [["toi", 0.6, 0.58]], "fleches": [["toi", 0.585, 0.61, 0.5, 0.72, 0.47, 0.88]]}, {"ton": "bien", "legende": "Le Secret Shop est à deux pas : tu restes dans l’action.", "vue": [0.655, 0.57, 0.3], "calques": ["lanes", "structures", "boutiques"], "pions": [["toi", 0.605, 0.62]], "fleches": [["toi", 0.628, 0.602, 0.665, 0.568]], "textes": [[0.6823, 0.522, "Secret Shop"]]}]},
@@ -71,7 +71,7 @@
   "quoi_faire": "Attends ton équipe et joue depuis les hauteurs. À moitié vie, va te soigner au spawn.",
   "erreur": "Revenir se battre seul dès que tu réapparais.",
   "pour": ["enchainee"],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1985, "quoi": "mourir un par un"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1992, "quoi": "se soigner au spawn"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2035, "quoi": "tenir la hauteur"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1985, "quoi": "mourir un par un"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1992, "quoi": "se soigner au spawn"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2035, "quoi": "tenir la hauteur"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1990, "quoi": "attendre ton équipe"}],
   "groupe": "Défendre",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu reviens seul, tu meurs seul. Et ainsi de suite.", "vue": [0.46, 0.8, 0.46], "pions": [["toi", 0.44, 0.8], ["ennemi", 0.38, 0.7], ["ennemi", 0.5, 0.7], ["ennemi", 0.5, 0.75]], "fleches": [["toi", 0.44, 0.77, 0.442, 0.725]]}, {"ton": "bien", "legende": "Attends ton équipe, puis défendez ensemble.", "vue": [0.46, 0.8, 0.46], "pions": [["toi", 0.44, 0.79], ["allie", 0.38, 0.81], ["allie", 0.5, 0.81], ["allie", 0.5, 0.88], ["ennemi", 0.4, 0.68], ["ennemi", 0.5, 0.68]]}]},
@@ -129,7 +129,7 @@
   "pour": ["structures"],
   "groupe": "Attaquer",
   "niveau": "avance",
-  "sources": [{"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 100, "quoi": "le siège lent expliqué"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 550, "quoi": "5 à 10 secondes d'avance"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 530, "quoi": "où ils se cachent"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 330, "quoi": "quel avantage il te faut"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 350, "quoi": "ce que rapporte un Walker"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 495, "quoi": "le défenseur doit rester dessous"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 405, "quoi": "au mid, toute l'équipe arrive"}],
+  "sources": [{"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 100, "quoi": "le siège lent expliqué"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 550, "quoi": "5 à 10 secondes d'avance"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 530, "quoi": "où ils se cachent"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 330, "quoi": "quel avantage il te faut"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 350, "quoi": "ce que rapporte un Walker"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 495, "quoi": "le défenseur doit rester dessous"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 405, "quoi": "au mid, toute l'équipe arrive"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 435, "quoi": "malgré leur résistance"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 545, "quoi": "5 à 10 secondes d'avance"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 525, "quoi": "où ils se cachent"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Sans wave, tu dives dessous : tout le monde te tire dessus.", "vue": [0.79, 0.31, 0.3], "tombees": [[0.878, 0.4137]], "pions": [["toi", 0.815, 0.315], ["ennemi", 0.76, 0.26, "Haze"], ["ennemi", 0.85, 0.262, "Seven"]], "fleches": [["tir ennemi", 0.773, 0.274, 0.797, 0.3], ["tir ennemi", 0.843, 0.277, 0.83, 0.296]]}, {"ton": "bien", "legende": "Ta wave est dessous : tu frappes de loin, puis tu recules.", "vue": [0.79, 0.31, 0.3], "tombees": [[0.878, 0.4137]], "pions": [["sbires", 0.803, 0.32], ["toi", 0.85, 0.365], ["ennemi", 0.755, 0.262, "Haze"]], "fleches": [["tir toi", 0.846, 0.343, 0.814, 0.284], ["toi", 0.866, 0.377, 0.885, 0.395]]}]}
  },
  {
@@ -155,12 +155,23 @@
   "schema": {"type": "scenes", "scenes": [{"legende": "1. Pars vers ton équipe. 2. Ou bats le défenseur, s'il est seul.", "vue": [0.68, 0.38, 0.6], "tombees": [[0.878, 0.4137]], "pions": [["toi", 0.85, 0.365], ["sbires", 0.822, 0.325], ["ennemi", 0.755, 0.235, "Haze"], ["allie", 0.54, 0.5, "Dynamo"], ["allie", 0.47, 0.52, "Ivy"]], "fleches": [["toi", 0.82, 0.39, 0.7, 0.47, 0.585, 0.49], ["toi", 0.845, 0.33, 0.845, 0.26, 0.795, 0.238]], "numeros": [[0.715, 0.425, "1"], [0.875, 0.265, "2"]]}]}
  },
  {
+  "titre": "Leur Walker est tombé ? Vide les camps derrière",
+  "quoi_faire": "Entre tout de suite dans leur jungle, du côté du Walker tombé, et prends leurs camps.",
+  "erreur": "Rentrer farmer ta propre jungle après avoir pris le Walker.",
+  "details": "Les souls du Walker comptent, mais le plus gros gain est la place : ils n'ont plus d'endroit sûr de ce côté. Regarde la carte avant d'entrer.",
+  "pour": ["structures", "souls20"],
+  "sources": [{"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 385, "quoi": "prendre leurs camps"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 375, "quoi": "gagner la place"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 318, "quoi": "laisser tes camps du fond"}],
+  "groupe": "Attaquer",
+  "niveau": "intermediaire",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Le Walker est tombé, et tu repars dans ta jungle.", "vue": [0.72, 0.42, 0.62], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.8, 0.4]], "fleches": [["toi", 0.79, 0.44, 0.74, 0.6]], "tombees": [[0.88, 0.41], [0.8, 0.28]]}, {"ton": "bien", "legende": "Tu passes derrière et tu vides leurs camps.", "vue": [0.72, 0.42, 0.62], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.8, 0.36], ["allie", 0.86, 0.36, "Dynamo"]], "fleches": [["toi", 0.79, 0.32, 0.74, 0.24]], "tombees": [[0.88, 0.41], [0.8, 0.28]]}]}
+ },
+ {
   "titre": "Rift : soyez tous là quand il s'ouvre",
   "quoi_faire": "Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gagner ta lane ? Vas-y directement.",
   "erreur": "Y aller seul, ou arriver quand le combat a déjà commencé.",
   "details": "Dans la partie analysée, un Rift s'ouvre à 30:15 et l'équipe n'est pas en place. Tu es trop loin pour venir ? C'est souvent le bon moment pour un Walker : presque tout le monde regarde ailleurs.",
   "pour": [],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1815, "quoi": "le Rift à 30:15"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 555, "quoi": "prévenir au micro"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1795, "quoi": "y aller dès la lane gagnée"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 285, "quoi": "un Walker pendant le Rift"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1815, "quoi": "le Rift à 30:15"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 555, "quoi": "prévenir au micro"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1795, "quoi": "y aller dès la lane gagnée"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 285, "quoi": "un Walker pendant le Rift"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 535, "quoi": "prévenir au micro"}],
   "groupe": "Objectifs",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["Dynamo", "Préviens ton équipe", "Au micro"], ["signe vitesse", "Pars avant l'ouverture", "Arrivez ensemble"], ["walker", "Trop loin ?", "Attaque un Walker mal gardé"]]}
@@ -221,6 +232,17 @@
   "schema": {"type": "scenes", "scenes": [{"legende": "Violet garde la side lane, Paradox reste près du centre.", "vue": [0.5, 0.5, 0.95], "pions": [["toi", 0.857, 0.49, "Violet"], ["allie", 0.57, 0.51, "Paradox"]], "zones": [["allie", 0.57, 0.51, 0.1]]}]}
  },
  {
+  "titre": "Joue du côté où sont tes alliés",
+  "quoi_faire": "Regarde où sont tes alliés sur la carte, et cherche les kills de ce côté-là.",
+  "erreur": "Avancer loin du côté où il n'y a personne pour t'aider.",
+  "details": "De l'autre côté, tu peux nettoyer une wave, mais sans dépasser le milieu si tu ne vois pas les ennemis : c'est là que trois ou quatre joueurs viennent te chercher.",
+  "pour": ["isolee", "inferiorite", "participation"],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 780, "quoi": "le côté avec tes alliés"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 785, "quoi": "prudence de l'autre côté"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 810, "quoi": "deviner où ils sont"}],
+  "groupe": "Aller aider",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu avances à droite, tout ton camp est à gauche.", "vue": [0.5, 0.45, 1.05], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.86, 0.36], ["allie", 0.2, 0.52], ["allie", 0.27, 0.5], ["allie", 0.24, 0.58], ["?", 0.76, 0.28], ["?", 0.8, 0.2]], "fleches": [["toi", 0.86, 0.32, 0.83, 0.25]]}, {"ton": "bien", "legende": "Tu rejoins tes trois alliés et vous attaquez ensemble.", "vue": [0.5, 0.45, 1.05], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.36, 0.52], ["allie", 0.2, 0.52], ["allie", 0.27, 0.5], ["allie", 0.24, 0.58], ["ennemi", 0.2, 0.34]], "fleches": [["toi", 0.33, 0.5, 0.25, 0.42]]}]}
+ },
+ {
   "titre": "Traverse la carte en slide, pas en courant",
   "groupe": "Te déplacer",
   "niveau": "general",
@@ -228,7 +250,7 @@
   "erreur": "Faire un dash, puis finir le trajet en courant.",
   "details": "Mesuré sur leurs parties : après 7 min, hors combat, les meilleures Violet passent 18 % de leur temps en slide, average 12 %. En slide, ils vont à 14 m/s, contre 7 m/s en courant. Les pentes et les escaliers font aussi glisser. Garde quand même un dash si un ennemi peut être tout près.",
   "pour": [],
-  "sources": [{"titre": "How To Move Like A Pro In Deadlock! (average)", "video": "qi8css3PxxQ", "seconde": 0, "quoi": "la vidéo entière sur les déplacements"}],
+  "sources": [{"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 0, "quoi": "la vidéo entière sur les déplacements"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 265, "quoi": "les bases"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 2123, "quoi": "garder la vitesse"}],
   "schema": {"type": "suite", "etapes": [["signe dash", "Dash", "Vers là où tu vas"], ["signe saut", "Saute pendant le dash", "Tu vas bien plus loin"], ["signe slide", "Accroupi avant le sol", "Tu glisses au lieu de freiner"], ["signe vitesse", "Saute à la fin du slide", "Tu gardes ta vitesse"]]}
  },
  {
@@ -241,5 +263,71 @@
   "pour": ["souls20", "participation"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 951, "quoi": "lane gagnée : aller jouer ailleurs"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ta wave est loin devant, et tu attends la suivante.", "vue": [0.72, 0.5, 0.6], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.88, 0.5], ["sbires", 0.865, 0.4]]}, {"ton": "bien", "legende": "Tu passes par les camps, vers la lane voisine.", "vue": [0.72, 0.5, 0.6], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.82, 0.52], ["sbires", 0.865, 0.4], ["allie", 0.52, 0.56, "Dynamo"]], "fleches": [["toi", 0.795, 0.525, 0.6, 0.55]]}]}
+ },
+ {
+  "titre": "Quel mouvement, à quel moment ?",
+  "quoi_faire": "Regarde la distance et le décor devant toi, puis choisis le plus simple qui t'y amène.",
+  "erreur": "Refaire toujours le même enchaînement, ou tenter une figure quand un dash suffit.",
+  "details": "AVG le répète : aller d'un point à un autre par le plus court, pas faire du style. Hors du très haut niveau, le combat et la jungle rapportent plus que le mouvement fin : ces techniques viennent après.",
+  "pour": [],
+  "sources": [{"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 1810, "quoi": "choisir selon la distance"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 190, "quoi": "le plus court chemin"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 1135, "quoi": "poursuivi : dash, saut, slide"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 1952, "quoi": "le piège du style"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 1106, "quoi": "pas de figure s'il est collé"}],
+  "groupe": "Te déplacer",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["signe vitesse", "Longue rue plate", "signe slide", "Dash, saut, puis slide"], ["signe goutte", "Un ennemi est collé à toi", "signe dash", "Dash, saut, slide : rien de compliqué"], ["signe dash", "Plus de stamina", "signe saut", "Rebondis sur un rebord ou un mur"]]}
+ },
+ {
+  "titre": "Grimpe un muret sans perdre ta vitesse",
+  "quoi_faire": "Garde la touche accroupi enfoncée pendant que tu grimpes : tu repars en slide en haut.",
+  "erreur": "Tout lâcher pendant l'escalade : tu t'arrêtes net au sommet.",
+  "details": "Tu peux aussi garder saut enfoncé avant d'arriver au mur : ton héros s'accroche dès qu'il le touche.",
+  "pour": [],
+  "sources": [{"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 775, "quoi": "slide en sortie d'escalade"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 855, "quoi": "garder saut avant le mur"}],
+  "groupe": "Te déplacer",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["signe vitesse", "Cours vers le muret", "Garde saut enfoncé"], ["signe saut", "Ton héros s'accroche", "Il grimpe tout seul"], ["signe slide", "Garde accroupi", "Pendant toute l'escalade"], ["signe vitesse", "Tu repars en slide", "Sans t'arrêter en haut"]]}
+ },
+ {
+  "titre": "Rebondis sur un rebord : la vitesse d'un dash, gratuite",
+  "quoi_faire": "Saute vers un angle ou un rebord. Au moment où tu le touches, change de direction et saute.",
+  "erreur": "Changer de direction trop tôt, avant de toucher le rebord.",
+  "details": "On l'appelle edgeboost. Ça marche sur presque tous les angles : murets, rampes, coins de portes. Si ça rate, change ton angle d'approche, pas la vitesse de tes doigts.",
+  "pour": ["morts"],
+  "sources": [{"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 670, "quoi": "la vitesse d'un dash"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 511, "quoi": "le bon moment"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 361, "quoi": "la technique la plus utile"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 441, "quoi": "sur tous les rebords"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 695, "quoi": "fuir sans stamina"}],
+  "groupe": "Te déplacer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["signe saut", "Saute vers le rebord", "Dirige-toi vers lui"], ["signe eclair", "Tu le touches", "C'est le moment"], ["signe saut", "Saute en repartant", "Direction : là où tu vas"], ["signe vitesse", "Tu files", "Sans dépenser de stamina"]], "scenes": [{"ton": "bien", "legende": "Tu touches l'angle du muret, et il te relance.", "decor": "facade", "pions": [["toi", 18, 48]], "fleches": [["toi", 25, 46, 43, 38], ["toi", 48, 35, 86, 24]], "murs": [[0, 63, 100, 7, ""], [45, 40, 16, 23, "Muret"]]}]}
+ },
+ {
+  "titre": "Rebondis le long d'un mur : lâche « avancer »",
+  "quoi_faire": "Saute, lâche avancer, va vers le mur avec la touche de côté. Au contact, saute et remets avancer.",
+  "erreur": "Garder avancer enfoncé tout le long : ton héros ne va pas assez vers le mur.",
+  "details": "Regarde déjà là où tu veux aller juste avant de toucher le mur. Tu ne rebondis pas ? Tu ne le touches pas vraiment : va plus franchement vers lui.",
+  "pour": [],
+  "sources": [{"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 571, "quoi": "les touches, dans l'ordre"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 525, "quoi": "lâcher avancer"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 600, "quoi": "pourquoi ça rate"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 2880, "quoi": "regarder la sortie"}],
+  "groupe": "Te déplacer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["signe saut", "Saute", "Puis lâche avancer"], ["signe dash", "Va vers le mur", "Avec la touche de côté"], ["signe saut", "Saute au contact", "Pas avant"], ["signe vitesse", "Remets avancer", "Tu repars tout droit"]]}
+ },
+ {
+  "titre": "Le petit saut : dash, accroupi, saut",
+  "quoi_faire": "Coupe ton dash d'un coup très bref d'accroupi, puis saute aussitôt. Vise un rebord bas pour repartir très vite.",
+  "erreur": "Rester accroupi trop longtemps, ou sauter avant d'avoir coupé le dash.",
+  "details": "On l'appelle short hop. Mets accroupi aussi sur la molette de ta souris, c'est bien plus facile. Il a fallu 1 h 30 à AVG pour le réussir : entraîne-toi hors partie.",
+  "pour": [],
+  "sources": [{"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 1580, "quoi": "l'ordre des touches"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 1525, "quoi": "accroupi sur la molette"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 1455, "quoi": "avec une seule stamina"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 1600, "quoi": "si ça rate"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 1650, "quoi": "finir sur un rebord"}],
+  "groupe": "Te déplacer",
+  "niveau": "avance",
+  "schema": {"type": "suite", "etapes": [["signe dash", "Dash", "Vers un rebord bas"], ["signe slide", "Accroupi, très bref", "Un cran de molette"], ["signe saut", "Saute aussitôt", "Un tout petit saut"], ["signe vitesse", "Touche le rebord", "Il te relance"]]}
+ },
+ {
+  "titre": "Entraîne tes déplacements 15 minutes, pas en partie",
+  "quoi_faire": "Avant de jouer, passe 15 minutes dans le Sandbox à répéter un seul mouvement.",
+  "erreur": "Essayer un nouveau mouvement en pleine partie, puis abandonner après trois ratés.",
+  "details": "Commence par dash, saut, slide. Puis le muret, le rebord, le mur. En partie, tu ne dois plus penser aux touches.",
+  "pour": [],
+  "sources": [{"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 2640, "quoi": "15 à 30 minutes par jour"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 630, "quoi": "jusqu'au réflexe"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 2745, "quoi": "répéter un seul geste"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 265, "quoi": "les bases d'abord"}],
+  "groupe": "Te déplacer",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["signe dash", "Dash, saut, slide", "Jusqu'à ne plus y penser"], ["signe slide", "Le muret", "Grimpe et repars en slide"], ["signe saut", "Le rebord", "Puis le mur"], ["logo", "Lance ta partie", "Utilise ce que tu sais déjà faire"]]}
  }
 ]

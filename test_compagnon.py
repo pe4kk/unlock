@@ -490,7 +490,7 @@ class ReglesEnLigne(unittest.TestCase):
 
     def test_forme_stricte(self):
         source = REGLE["sources"][0]
-        mauvaises = [[{**REGLE, "pour": ["inconnu"]}], [{**REGLE, "pour": [[]]}], [{**REGLE, "details": 3}], {}, None, [], [1], [REGLE] * 61, [{**REGLE, "titre": ""}], [{**REGLE, "erreur": 3}],
+        mauvaises = [[{**REGLE, "pour": ["inconnu"]}], [{**REGLE, "pour": [[]]}], [{**REGLE, "details": 3}], {}, None, [], [1], [REGLE] * 91, [{**REGLE, "titre": ""}], [{**REGLE, "erreur": 3}],
                      [{**REGLE, "quoi_faire": "x" * 3001}], [{**REGLE, "sources": []}], [{**REGLE, "sources": "x"}],
                      [{k: v for k, v in REGLE.items() if k != "erreur"}], [REGLE, {**REGLE, "sources": [1]}]]
         mauvaises += [[{**REGLE, "sources": [{**source, **k}]}] for k in (

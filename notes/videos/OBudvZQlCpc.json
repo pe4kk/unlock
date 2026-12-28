@@ -39,7 +39,9 @@
    "theme": "build",
    "importance": 2,
    "details": "Ces deux objets constituent le premier pic de puissance. Une fois acquis, vous devez commencer à décaler (roaming) sur la carte et chercher des combats.",
-   "pourquoi": "Cela rend Paradox très forte dès le début pour agresser les autres lanes."
+   "pourquoi": "Cela rend Paradox très forte dès le début pour agresser les autres lanes.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -53,7 +55,9 @@
    "theme": "build",
    "importance": 3,
    "details": "C'est le pic de puissance le plus important pour le build basé sur le Kinetic Carbine (1). Les dégâts deviennent extrêmement punitifs pour l'adversaire.",
-   "pourquoi": "Ces objets démultiplient l'efficacité du tir chargé de Paradox."
+   "pourquoi": "Ces objets démultiplient l'efficacité du tir chargé de Paradox.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -67,7 +71,9 @@
    "theme": "build",
    "importance": 3,
    "details": "Ce duo transforme Paradox en menace 'nucléaire'. Echo Shard permet de doubler les capacités tandis qu'Escalating Exposure augmente les dégâts spirituels sur la durée.",
-   "pourquoi": "Cela fait de Paradox l'un des personnages les plus forts en fin de partie grâce à ses dégâts de zone massifs."
+   "pourquoi": "Cela fait de Paradox l'un des personnages les plus forts en fin de partie grâce à ses dégâts de zone massifs.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -81,7 +87,9 @@
    "theme": "economie",
    "importance": 2,
    "details": "Ces objets augmentent les dégâts contre les sbires (minions). Ils sont essentiels pour 'power farm' et rattraper un retard de souls.",
-   "pourquoi": "Permet de vider les vagues de sbires plus vite et de sécuriser les souls."
+   "pourquoi": "Permet de vider les vagues de sbires plus vite et de sécuriser les souls.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -95,7 +103,9 @@
    "theme": "lane",
    "importance": 2,
    "details": "C'est un achat prioritaire pour réduire les dégâts de poke subis et rester plus longtemps sur la lane.",
-   "pourquoi": "Augmente considérablement la survivabilité face au harcèlement direct."
+   "pourquoi": "Augmente considérablement la survivabilité face au harcèlement direct.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "general",
@@ -109,7 +119,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Counterspell est excellent contre les compositions riches en étourdissements ou silences. Dispel est recommandé spécifiquement contre les brûlures d'Inferno ou les effets de saignement.",
-   "pourquoi": "Ces objets permettent de rester actif dans le combat malgré les capacités adverses."
+   "pourquoi": "Ces objets permettent de rester actif dans le combat malgré les capacités adverses.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -123,7 +135,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Il faut prévoir la trajectoire des ennemis sur les ziplines pour les sniper et toujours avoir le Kinetic Carbine (1) chargé avant de sauter d'une ligne.",
-   "pourquoi": "Paradox tire sa valeur de sa capacité à frapper des cibles qui ne s'y attendent pas."
+   "pourquoi": "Paradox tire sa valeur de sa capacité à frapper des cibles qui ne s'y attendent pas.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -137,7 +151,9 @@
    "theme": "combat",
    "importance": 3,
    "details": "Séquence : Pulse Grenade (3) jetée à vos pieds -> Paradoxical Swap (4) sur l'ennemi -> Event Horizon (2) devant vous pour que l'ennemi le traverse en revenant -> Kinetic Carbine (1) pour finir. Avec l'ultime au max, vous pouvez swap plusieurs personnes.",
-   "pourquoi": "Ce combo garantit que l'ennemi atterrit dans la zone de dégâts de la bombe et traverse le mur de silence/dégâts."
+   "pourquoi": "Ce combo garantit que l'ennemi atterrit dans la zone de dégâts de la bombe et traverse le mur de silence/dégâts.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -151,7 +167,9 @@
    "theme": "build",
    "importance": 3,
    "details": "Le build Carbine est facile à contrer avec Spellbreaker. En achetant Escalating Exposure et Echo Shard, vous restez pertinent. Le but est de lancer deux bombes avec Echo Shard et de swap les ennemis dedans.",
-   "pourquoi": "Les dégâts spirituels (Spirit Damage) montent en flèche avec Escalating Exposure, permettant de 'micro-onder' l'équipe adverse."
+   "pourquoi": "Les dégâts spirituels (Spirit Damage) montent en flèche avec Escalating Exposure, permettant de 'micro-onder' l'équipe adverse.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -165,7 +183,9 @@
    "theme": "mouvement",
    "importance": 3,
    "details": "Paradox n'a aucune compétence de fuite naturelle. Warp Stone permet de s'engager pour un swap ou de s'échapper d'une situation périlleuse.",
-   "pourquoi": "C'est la seule 'carte de sortie de prison' fiable pour ce héros face à des ennemis mobiles ou invisibles."
+   "pourquoi": "C'est la seule 'carte de sortie de prison' fiable pour ce héros face à des ennemis mobiles ou invisibles.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -179,7 +199,9 @@
    "theme": "combat",
    "importance": 2,
    "details": "Le joueur montre qu'en sautant directement au-dessus ou sur la tête des ennemis, on réduit drastiquement leur temps de réaction. Cela permet de placer le Swap et la bombe avant qu'ils ne puissent s'échapper.",
-   "pourquoi": "Pour surprendre l'adversaire et garantir que les capacités touchent avant toute tentative d'esquive."
+   "pourquoi": "Pour surprendre l'adversaire et garantir que les capacités touchent avant toute tentative d'esquive.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -193,7 +215,9 @@
    "theme": "build",
    "importance": 3,
    "details": "Cet objet permet de ralentir et de verrouiller une cible, l'empêchant de sortir de la ligne de vue ou de s'échapper de la zone d'effet de la Pulse Grenade après un échange de position.",
-   "pourquoi": "Paradox a besoin que ses cibles restent immobiles pour maximiser les dégâts de ses bombes et assurer le suivi après l'ultime."
+   "pourquoi": "Paradox a besoin que ses cibles restent immobiles pour maximiser les dégâts de ses bombes et assurer le suivi après l'ultime.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -207,7 +231,9 @@
    "theme": "objectifs",
    "importance": 2,
    "details": "L'utilisation de deux charges de Pulse Grenade (double bomb) permet de faire fondre les points de vie des structures. La Kinetic Carbine est également efficace pour infliger des dégâts constants à distance (chip damage).",
-   "pourquoi": "Ses capacités de zone affectent lourdement les structures, faisant d'elle une menace majeure pour les objectifs si elle est laissée sans surveillance."
+   "pourquoi": "Ses capacités de zone affectent lourdement les structures, faisant d'elle une menace majeure pour les objectifs si elle est laissée sans surveillance.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -221,7 +247,9 @@
    "theme": "macro",
    "importance": 1,
    "details": "Le joueur explique que mourir pour sécuriser un objectif majeur comme un Shrine est toujours un échange rentable pour l'équipe.",
-   "pourquoi": "La destruction des Shrines est une condition de victoire plus importante que le maintien d'un ratio de morts positif."
+   "pourquoi": "La destruction des Shrines est une condition de victoire plus importante que le maintien d'un ratio de morts positif.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -235,7 +263,9 @@
    "theme": "positionnement",
    "importance": 3,
    "details": "Il faut impérativement savoir où se trouvent les héros de corps à corps dangereux comme Bebop, Warden, Mo & Krill (nommé Billy) ou Abrams. Paradox ne survit pas à un engagement rapproché surprise.",
-   "pourquoi": "Sa faible résistance la rend vulnérable au burst et aux contrôles de foule s'ils sont appliqués à bout portant."
+   "pourquoi": "Sa faible résistance la rend vulnérable au burst et aux contrôles de foule s'ils sont appliqués à bout portant.",
+   "phase": null,
+   "etat": null
   },
   {
    "heros": "Paradox",
@@ -249,7 +279,9 @@
    "theme": "macro",
    "importance": 3,
    "details": "Elle excelle dans le roaming, le contrôle de carte et la protection d'objectifs. Son ultime et le combo \"Shurima shuffle\" (référence au déplacement d'Azir dans LoL) servent à isoler des cibles pour vos alliés.",
-   "pourquoi": "Son kit est conçu pour l'utilité et le contrôle du rythme des combats plutôt que pour les dégâts bruts de fin de partie."
+   "pourquoi": "Son kit est conçu pour l'utilité et le contrôle du rythme des combats plutôt que pour les dégâts bruts de fin de partie.",
+   "phase": null,
+   "etat": null
   }
  ]
 }
