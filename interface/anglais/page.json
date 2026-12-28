@@ -853,7 +853,6 @@
 "en moyenne dans l'équipe": "on average in the team",
 "pour tes coéquipiers": "for your teammates",
 "({} % contre {} %)": "({1}% against {2}%)",
-"Dix secondes avant ta mort.": "Ten seconds before your death.",
 "Au moment de ton retour en jeu.": "At the moment you respawn.",
 "Le moment où la carte s'ouvre.": "The moment the map opens up.",
 "hors du combat": "outside the fight",
@@ -1166,5 +1165,17 @@
 "Ton allié le plus proche, {}, était à {} m.": "Your nearest ally, {1}, was {2} m away.",
 "Resté avec peu de vie": "Stayed on low health",
 "{} arrive quand il te reste {} % de ta vie. Tu recules, il te suit, et tu meurs {} s après.": "{1} shows up when you have {2}% health left. You back off, they follow, and you die {3} s later.",
-"Pars te soigner plus tôt, avant qu'un ennemi arrive.": "Leave to heal earlier, before an enemy shows up."
+"Pars te soigner plus tôt, avant qu'un ennemi arrive.": "Leave to heal earlier, before an enemy shows up.",
+"Dix secondes avant ta mort.": "Ten seconds before your death.",
+"Dix secondes avant ta mort, un seul ennemi était à moins de 40 m de toi.": "Ten seconds before your death, only one enemy was within 40 m of you.",
+"Dix secondes avant ta mort, aucun ennemi n'était à moins de 40 m de toi.": "Ten seconds before your death, no enemy was within 40 m of you.",
+"Deux secondes avant, ils étaient {}.": "Two seconds before, there were {1}.",
+"Pendant ce temps, ton équipe fait ailleurs {} kills de plus que l'adversaire.": "Meanwhile, elsewhere, your team gets {1} more kills than the enemy.",
+"Pendant ce temps, ton équipe fait ailleurs un kill de plus que l'adversaire.": "Meanwhile, elsewhere, your team gets one more kill than the enemy.",
+"Ce qui t'a fait le plus mal : {} ({}), au moins {} dégâts dans tes 30 dernières secondes, soit {} % de ta vie.": "What hurt you most: {1} ({2}), at least {3} damage in your last 30 seconds, or {4}% of your health.",
+"Ce qui t'a fait le plus mal : les tirs de {}, au moins {} dégâts dans tes 30 dernières secondes, soit {} % de ta vie.": "What hurt you most: {1}'s gunfire, at least {2} damage in your last 30 seconds, or {3}% of your health.",
+"Ce sont eux qui sont venus vers toi.": "They came to you.",
+"C'est toi qui es allé vers eux.": "You went to them.",
+"Vous avez avancé les uns vers les autres.": "You moved towards each other.",
+"Pendant ce temps, ton équipe prend {}.": "Meanwhile, your team takes {1}."
 }

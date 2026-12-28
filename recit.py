@@ -278,6 +278,29 @@ def raconter_phases(b, choix, morts):
     return sortie
 
 
+def constats(m, classes):
+    """Des faits sur une mort, jamais un reproche : les pros meurent autant quand trois ennemis arrivent d'un coup (relevé le 28 décembre 2026, 3 176 joueurs)."""
+    l = []
+    if m.get("arrivee"):
+        avant, apres, qui, kills, morts = m["arrivee"]
+        l.append("Dix secondes avant ta mort, un seul ennemi était à moins de 40 m de toi." if avant else "Dix secondes avant ta mort, aucun ennemi n'était à moins de 40 m de toi.")
+        l.append(f"Deux secondes avant, ils étaient {apres}.")
+        l.append({"eux": "Ce sont eux qui sont venus vers toi.", "toi": "C'est toi qui es allé vers eux.", "tous": "Vous avez avancé les uns vers les autres."}[qui])
+        gagne = (m.get("verdict") or {}).get("gagne") or []
+        if kills > morts:
+            l.append(f"Pendant ce temps, ton équipe fait ailleurs {kills - morts} kills de plus que l'adversaire." if kills - morts > 1 else "Pendant ce temps, ton équipe fait ailleurs un kill de plus que l'adversaire.")
+        elif gagne:
+            l.append(f"Pendant ce temps, ton équipe prend {butin([(0, 0, n) for n in gagne])}.")
+    if m.get("coup"):
+        heros, sort, degats, part = m["coup"]
+        nom = (classes.get(sort) or classes.get(sort.removesuffix("_dot")) or [None])[0]
+        if sort.startswith("citadel_weapon") or nom == "Gun Damage":
+            l.append(f"Ce qui t'a fait le plus mal : les tirs de {heros}, au moins {moteur.milliers(degats // 50 * 50)} dégâts dans tes 30 dernières secondes, soit {part} % de ta vie.")
+        elif nom:
+            l.append(f"Ce qui t'a fait le plus mal : {nom} ({heros}), au moins {moteur.milliers(degats // 50 * 50)} dégâts dans tes 30 dernières secondes, soit {part} % de ta vie.")
+    return " ".join(l)
+
+
 def points_forts(b):
     mes, forts = b["mesures"], []
     def net(k, seuil, texte):

@@ -3,6 +3,7 @@
 Une scène de plus ? Une fonction qui la reconstruit avec des valeurs inventées (le dépôt est public : jamais une vraie partie), et une ligne dans SCENES."""
 import unittest
 
+import analyse
 import decisions
 import recit
 import relecture
@@ -75,6 +76,46 @@ class Morts(unittest.TestCase):
     def test_la_base_tombe(self):
         """28/12/2026 : défendre seul sa base, 13 secondes avant la fin."""
         self.assertEqual(self.dit("ensemble", 1987, vie=20), ([], None))
+
+
+
+class DernieresSecondes(unittest.TestCase):
+    """28/12/2026 : les joueurs parlent surtout du sort qui les a tués."""
+    def partie(self, vie_avant=100):
+        points = {0: [(0, 0)] * 401, 1: [(500, 0)] * 401, 2: [(9000, 0)] * 401}
+        vies = [100 if t < 200 else vie_avant if t < 290 else 40 for t in range(401)]
+
+        class Trajets:
+            trajets = {0: {"health": vies}}
+            _indice = staticmethod(lambda joueur, t: t)
+            position = staticmethod(lambda joueur, t: points[joueur][t])
+        joueurs = [{"player_slot": k, "team": int(k > 0), "hero_id": 10 + k, "stats": [{"time_stamp_s": 0, "max_health": 1000}]} for k in range(3)]
+        mort = {"game_time_s": 300, "death_duration_s": 60, "killer_player_slot": 1}
+        joueurs[0]["death_details"] = [mort]
+        # la liste d'un sort commence au premier relevé où il touche : celle de « crochet » n'a qu'une valeur, pour le dernier relevé
+        source = lambda i, degats: {"source_details_index": i, "damage_to_players": [{"target_player_slot": 0, "damage": degats}]}
+        info = {"players": joueurs, "damage_matrix": {"sample_time_s": [180, 360], "source_details": {"stat_type": [0, 0], "source_name": ["crochet", "bombe"]},
+                "damage_dealers": [{"dealer_player_slot": 1, "damage_sources": [source(0, [450]), source(1, [900, 1100])]}]}}
+        return analyse.pire_coup(info, joueurs[0], Trajets, mort)
+
+    def test_le_sort_qui_a_fait_le_plus_mal(self):
+        self.assertEqual(self.partie(), [11, "crochet", 450, 45])
+
+    def test_rien_si_ce_n_est_pas_sur(self):
+        self.assertIsNone(self.partie(vie_avant=70))  # touché près de lui plus tôt dans la même tranche : on ne sait pas quand
+
+    def test_arrivee(self):
+        def dit(chemin, ennemis):
+            joueurs = [{"player_slot": k, "team": int(k > 0)} for k in range(4)]
+
+            class Trajets:
+                position = staticmethod(lambda k, t: ((chemin if k == 0 else ennemis)(t) * 39.37, 0))
+            return analyse.arrivee(joueurs[0], joueurs, Trajets, 1000)
+        self.assertEqual(dit(lambda t: 0, lambda t: 10 + 10 * (1000 - t))[:3], [0, 3, "eux"])
+        self.assertEqual(dit(lambda t: 90 - 10 * (1000 - t), lambda t: 100)[:3], [0, 3, "toi"])
+        self.assertIsNone(dit(lambda t: 0, lambda t: 20))
+        self.assertIn("au moins 750 dégâts", recit.constats({"coup": ["Haze", "x", 788, 40]}, {"x": ["Smoke Bomb", ""]}))  # vers le bas : « au moins » doit rester vrai
+        self.assertIn("Ce sont eux", recit.constats({"arrivee": [0, 3, "eux", 0, 0]}, {}))
 
 
 if __name__ == "__main__":

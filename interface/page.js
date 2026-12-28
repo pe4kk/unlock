@@ -257,7 +257,7 @@ function tri(p) {
 // Ce que dit une mort : la cause, et un seul conseil. Le même que dans « Tes choix » quand un choix y mène.
 function explication(p, m) {
   const [premier, ...autres] = m.points;
-  return [premier ? el("p", "", ...riche(premier.texte)) : null,
+  return [premier ? el("p", "", ...riche(premier.texte)) : null, m.constats ? el("p", "", ...riche(m.constats)) : null,
     autres.length ? el("p", "note", `Aussi : ${autres.map(q => q.titre[0].toLowerCase() + q.titre.slice(1)).join(", ")}.`) : null,
     m.conseil ? el("p", "", "Le conseil : ", versConseil(m.conseil.onglet, m.conseil.titre)) : null,
     m.choix != null && p.choix?.[m.choix]?.carte ? el("p", "", bouton("lien", () => versChoix(m.choix), "Voir ce moment dans tes choix")) : null].filter(Boolean);

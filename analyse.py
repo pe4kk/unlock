@@ -5,7 +5,7 @@ import statistics
 
 from communs import Erreur, horodatage
 
-VERSION = 25              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 26              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -305,6 +305,82 @@ def degats_subis(info, place, noms):
     return {"genres": genres, "sources": [[noms.get(h, "?"), nom, n] for (h, nom), n in pires]}
 
 
+DERNIERES = 30             # secondes avant la mort : ce qu'on regarde pour dire ce qui t'a fait le plus mal
+
+
+def pire_coup(info, moi, trajets, mort):
+    """Ce qui t'a fait le plus mal dans tes dernières secondes : [héros, nom interne du sort, dégâts au moins, part de ta vie]. None si ce n'est pas sûr.
+
+    Valve ne donne pas le coup final, seulement les dégâts cumulés de chaque sort toutes les trois minutes. On prend donc la tranche de la mort, et on
+    retire à chaque ennemi toute la vie que tu y as perdue près de lui avant ces dernières secondes : le premier doit rester devant tous les autres.
+    Relevé le 28 décembre 2026 : possible pour une mort sur cinq environ."""
+    d = info.get("damage_matrix") or {}
+    temps, details, t, moi_, eux = d.get("sample_time_s") or [], d.get("source_details") or {}, mort["game_time_s"], moi["player_slot"], {j["player_slot"]: j for j in info["players"] if j["team"] != moi["team"]}
+    n = next((n for n, s in enumerate(temps) if s >= t), None)
+    vies = (trajets.trajets.get(moi_) or {}).get("health") or []
+    maxi = releve(moi, t, "max_health")
+    if n is None or not vies or not maxi:
+        return None
+    def valeur(l, k):  # les relevés vides du début ne sont pas envoyés : la liste s'aligne sur la fin
+        k -= len(temps) - len(l)
+        return l[k] if 0 <= k < len(l) else 0
+    bas, haut = {}, {}  # sans les tirs critiques, qui peuvent compter double, et avec
+    for donneur in d.get("damage_dealers") or []:
+        qui = donneur.get("dealer_player_slot")
+        for s in donneur.get("damage_sources") or [] if qui in eux else []:
+            i = s["source_details_index"]
+            nom = details["source_name"][i]
+            if details["stat_type"][i] != 0 or nom in GENRES:
+                continue
+            recus = sum(valeur(c["damage"], n) - valeur(c["damage"], n - 1) for c in s["damage_to_players"] if c["target_player_slot"] == moi_)
+            cle = qui, nom.removesuffix("_crit")
+            haut[cle] = haut.get(cle, 0) + recus
+            if cle[1] == nom:
+                bas[cle] = bas.get(cle, 0) + recus
+    if not bas:
+        return None
+    def vie(s):
+        i = trajets._indice(moi_, s)
+        return vies[i] if 0 <= i < len(vies) else 0
+    debut, retour = temps[n - 1] if n else 0, t + (mort.get("death_duration_s") or 0) + 1
+    avant = dict.fromkeys({q for q, _ in bas}, 0)
+    for s in (*range(debut, max(debut, t - DERNIERES)), *range(min(temps[n], retour), temps[n])):
+        perdue, ici = (vie(s) - vie(s + 1)) * maxi / 100, trajets.position(moi_, s)
+        if perdue > 0 and ici and en_vie(moi, s):
+            for q in avant:
+                la = trajets.position(q, s)
+                if la and math.dist(ici, la) < 80 * UNITES_PAR_METRE:
+                    avant[q] += 1.2 * perdue  # les boucliers cachent une partie des dégâts
+    cle = max(bas, key=bas.get)
+    sur = bas[cle] - avant[cle[0]]
+    if sur < max(150, .1 * maxi, *(x for k, x in haut.items() if k != cle), 0):
+        return None
+    return [eux[cle[0]]["hero_id"], cle[1], round(sur), min(100, round(100 * sur / maxi))]
+
+
+def arrivee(moi, joueurs, trajets, t):
+    """Trois ennemis ou plus près de toi, quand il y en avait un au plus huit secondes avant : [avant, après, qui a avancé,
+    kills de ton équipe ailleurs pendant ce temps, morts de ton équipe ailleurs]. None sinon.
+    Un fait, pas une faute. « eux », « toi » ou « tous » : qui a réduit la distance avec ceux qui viennent d'arriver."""
+    lieu = lambda j, s: trajets.position(j["player_slot"], s) if en_vie(j, s) else None
+    loin, pres = lieu(moi, t - RECUL), lieu(moi, t - 2)
+    if not loin or not pres:
+        return None
+    rayon, eux = 40 * UNITES_PAR_METRE, [j for j in joueurs if j["team"] != moi["team"]]
+    a, b = [{j["player_slot"]: p for j in eux if (p := lieu(j, s))} for s in (t - RECUL, t - 2)]
+    avant, apres = {k for k, p in a.items() if math.dist(p, loin) < rayon}, {k for k, p in b.items() if math.dist(p, pres) < rayon}
+    if len(avant) > 1 or len(apres) < 3:
+        return None
+    toi = lui = 0
+    for k in apres - avant:
+        if k in a:  # sinon il revient tout juste en jeu
+            ecart = math.dist(loin, a[k])
+            toi, lui = toi + ecart - math.dist(pres, a[k]), lui + ecart - math.dist(loin, b[k])
+    ailleurs = [j["team"] == moi["team"] for j in joueurs if j is not moi for d in j.get("death_details") or []
+                if d.get("death_pos") and -RECUL <= d["game_time_s"] - t <= 20 and math.dist(pres, (d["death_pos"]["x"], d["death_pos"]["y"])) > 2 * rayon]
+    return [len(avant), len(apres), "eux" if lui > 0 and lui >= 2 * toi else "toi" if toi > 0 and toi >= 2 * lui else "tous", ailleurs.count(False), ailleurs.count(True)]
+
+
 ORIGINES = {"sbires": ("gold_lane_creep", "gold_lane_creep_orbs", "gold_denied"),
             "jungle": ("gold_neutral_creep", "gold_neutral_creep_orbs"), "caisses": ("caisses",), "objectifs": ("gold_treasure", "bonus"),
             "kills": ("gold_player", "gold_player_orbs"), "structures": ("gold_boss", "gold_boss_orb")}
@@ -429,6 +505,11 @@ def analyser(partie, compte, noms):
     victoire = moi["team"] == info.get("winning_team")
     coequipiers = [origine_des_souls(j) for j in equipe if j is not moi]
     miens = origine_des_souls(moi)
+    for m, d in zip(miennes, sorted(moi.get("death_details") or [], key=lambda d: d["game_time_s"])):
+        if m["seconde"] == d["game_time_s"]:
+            coup = pire_coup(info, moi, trajets, d)
+            m["coup"] = coup and [noms.get(coup[0], "?"), *coup[1:]]
+            m["arrivee"] = arrivee(moi, joueurs, trajets, d["game_time_s"]) if m["seconde"] >= FIN_DE_LANE else None
     chronique = raconter_faits(info, moi, trajets, noms)
     choix = juger_les_choix(info, moi, trajets, lieux, noms, (chronique or {}).get("combats", ()), miennes)
     accorder(miennes, choix["moments"])  # après les mesures : elles comparent des joueurs jugés de la même façon

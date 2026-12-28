@@ -141,8 +141,9 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
                  "tueur": m["tueur"]}
         cadre = [*(min(1.02 - .15, max(.15 - .02, v)) for v in m["carte"]), .3] if m["carte"] else None
         faute = choix[m["choix"]] if m.get("choix") is not None and not choix[m["choix"]]["bien"] else None
-        morts.append({k: v for k, v in m.items() if k not in ("faits", "film")} | ({"cadre": cadre, "film": recit.monter(m.get("film"), cadre)} if cadre else {})
+        morts.append({k: v for k, v in m.items() if k not in ("faits", "film", "coup", "arrivee")} | ({"cadre": cadre, "film": recit.monter(m.get("film"), cadre)} if cadre else {})
                      | expliquer(faits, m["carte"], bilan.get("sud"), regles, deja, images.get("terrain"), faute, not bilan.get("victoire", True) and ((bilan.get("chronique") or {}).get("duree") or math.inf) - m["seconde"] <= PERDUE))
+        morts[-1]["constats"] = recit.constats(m, images.get("classes", {}))
         if faute:
             faute["regle"] = morts[-1]["conseil"]  # un seul conseil pour la mort et pour le choix
     subis = bilan.get("degats_subis")
