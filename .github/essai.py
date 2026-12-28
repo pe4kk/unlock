@@ -1,4 +1,5 @@
 """Le parcours d'un joueur sur un vrai Windows, avec un Steam et un Deadlock factices. Lancé par windows.yml, jamais sur ton PC."""
+import base64
 import ctypes
 import json
 import os
@@ -50,7 +51,8 @@ def attendre(quoi, secondes=60):
 def ecran(nom):
     subprocess.run(["powershell", "-NoProfile", "-Command", "Add-Type -A System.Windows.Forms,System.Drawing;$b=[Windows.Forms.Screen]::PrimaryScreen.Bounds;"
                     "$i=New-Object Drawing.Bitmap $b.Width,$b.Height;[Drawing.Graphics]::FromImage($i).CopyFromScreen(0,0,0,0,$i.Size);"
-                    f"$i.Save('{SORTIE / (nom + '.png')}')"], check=False)
+                    f"$i.Save('{SORTIE / (nom + '.jpg')}',[Drawing.Imaging.ImageFormat]::Jpeg)"], check=False)
+    print(f"IMAGE {nom} " + base64.b64encode((SORTIE / (nom + ".jpg")).read_bytes()).decode(), flush=True)  # se lit aussi dans le journal de l'essai
 
 
 def steam_factice():
@@ -87,7 +89,7 @@ def principal():
     etats = lambda: [c["etat"] for c in lire("/pc.json")["controles"]]
     dire("compte Steam trouvé sans relancer", attendre(lambda: etats()[:3] == ["ok"] * 3, 30), etats())
     dire("-condebug absent : la page le dit", etats()[3:] == ["faire", "voir"], etats())
-    subprocess.run(["node", ".github/captures.js", str(SORTIE), "avant"], check=False)
+    dire("page et Paramètres sans erreur", subprocess.run(["node", ".github/captures.js", str(SORTIE), "avant"]).returncode == 0)
     (compte / "localconfig.vdf").write_text('"apps" { "1422450" { "LaunchOptions" "-condebug" } }', "utf-8")
     (jeu / "cfg/video.txt").write_text('"v" { "setting.fullscreen" "0" }', "utf-8")
     dire("tout est prêt", etats() == ["ok"] * 5, etats())
@@ -103,7 +105,7 @@ def principal():
     appuyer(action="tester")
     time.sleep(1)
     ecran("popup_gauche")
-    subprocess.run(["node", ".github/captures.js", str(SORTIE), "apres"], check=False)
+    dire("page et Paramètres sans erreur, une fois prêt", subprocess.run(["node", ".github/captures.js", str(SORTIE), "apres"]).returncode == 0)
 
     dire("mise à jour", lancer(f'"{CHEZ / "programme" / "mettre-a-jour.bat"}"', CHEZ, 400) == 0)
     dire("Unlock revient après la mise à jour", attendre(vivant))

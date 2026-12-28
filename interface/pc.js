@@ -1,5 +1,5 @@
 // Les Paramètres propres au PC : « Tout est prêt ? », la pop-up, tes héros, mettre à jour et arrêter. La page en ligne ne charge pas ce fichier.
-{
+addEventListener("DOMContentLoaded", () => {  // après apparence.js, qui crée la fenêtre des Paramètres
   const fenetre = $("parametres"), zone = el("div", ""), annonce = el("p", "note"), rappel = el("section", "tuile large");
   zone.id = "pc"; annonce.setAttribute("role", "status"); rappel.id = "a-regler"; rappel.hidden = true;
   fenetre.querySelector("header").after(zone, annonce);
@@ -58,8 +58,9 @@
       el("h3", "", "Unlock"),
       el("div", "choix", bouton("second", faire({action: "maj"}, "La mise à jour s'ouvre dans une fenêtre noire. Unlock redémarre à la fin."), "Mettre à jour"),
         bouton("second", faire({action: "arreter"}, "Unlock est arrêté. Il revient avec l'icône du bureau, ou au prochain démarrage de Windows."), "Arrêter Unlock")));
-    rappel.hidden = !reste || Boolean(etat.direct?.partie) || Boolean(idPartie(ouvert));
-    rappel.replaceChildren(el("p", "", el("b", "or", "Avant ta prochaine partie : "), d.controles.find(c => c.etat === "faire")?.texte ?? ""),
+    const urgent = d.controles.find(c => c.etat === "faire" && !c.copier);  // pour -condebug, la page a déjà son pas à pas
+    rappel.hidden = !urgent || Boolean(etat.direct?.partie) || Boolean(idPartie(ouvert));
+    rappel.replaceChildren(el("p", "", el("b", "or", "Avant ta prochaine partie : "), urgent?.texte ?? ""),
       bouton("principal", () => $("reglages").click(), "Voir ce qu'il reste à faire"));
   }
   let recu = "";
@@ -71,4 +72,4 @@
   }
   $("reglages").addEventListener("click", () => { dire(""); recu = ""; relire(); });
   relire(); setInterval(relire, 10000);
-}
+});

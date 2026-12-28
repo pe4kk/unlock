@@ -404,8 +404,8 @@ class Compagnon:
         comptees = [b for b in bilans if b["comptee"]]
         cle = f"objectif-{self.compte}"
         objectif, dernier = self.memoire.lire(cle) or (None, None)
+        self.choisir_heros(comptees)
         if not provisoire:
-            self.choisir_heros(comptees)
             nouveau = analyse.mettre_a_jour(comptees, objectif, dernier, self.config["heros"])
             if nouveau != (objectif, dernier):
                 objectif, dernier = nouveau

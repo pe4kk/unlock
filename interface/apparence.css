@@ -39,7 +39,7 @@ svg.scene,.apercu svg,.survols svg,.case svg{--fond:#0f1618;--carte:#192225;--cr
 @media(max-width:900px){.telephone #barre>div{gap:8px}.telephone #barre #message{flex:1;max-width:none;text-align:right}}
 /* Les Paramètres du PC (interface/pc.js) */
 #parametres h3{margin:24px 0 10px}#parametres select{width:100%;min-height:48px;padding:0 12px;font:inherit;color:var(--texte);background:var(--creux);border:1px solid var(--bord)}
-#pc>*+*{margin-top:10px}#pc .trois{display:grid;gap:8px}#pc .choix{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#pc button:disabled{opacity:.6}
+#pc>*+*{margin-top:10px}#pc .trois{display:grid;gap:8px}#pc .choix{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#pc button,#pc a.bouton{display:inline-flex;align-items:center;min-height:46px;padding:0 16px;border:1px solid var(--or);color:var(--texte);background:none;text-decoration:none;font-weight:600}#pc button:disabled{opacity:.6}
 .etapes{list-style:none;margin:0;padding:0;display:grid;gap:8px}.etapes li{display:flex;gap:12px;padding:12px 14px;background:var(--creux);border-left:4px solid var(--bord)}.etapes li.faire{border-color:var(--or)}
 .etapes p{margin:4px 0 0}.etapes .signe{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--or);color:var(--creux)}.etapes .ok .signe{background:none;color:var(--texte);border:1px solid var(--bord)}
 #a-regler{margin-bottom:20px}#a-regler p{margin:0 0 12px}
