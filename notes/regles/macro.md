@@ -4,7 +4,7 @@
 
 *Général*
 
-Après un combat gagné, prends un objectif. Et ne lâche pas deux Walkers pour deux kills.
+Après un combat gagné, pousse la wave, puis prends un objectif. Et ne lâche pas deux Walkers pour deux kills.
 
 **Détails :** Vérifié sur 1 422 combats gagnés, dans 680 parties récentes. À avance égale, l'équipe qui prend une structure dans les 90 s gagne plus souvent la partie : 58 % contre 52 % quand c'est serré, 50 % contre 31 % quand elle était loin derrière. Vers 10 minutes, garde surtout le Guardian du mid : il donne plus de contrôle sur la carte qu'un simple kill.
 
@@ -15,6 +15,7 @@ Après un combat gagné, prends un objectif. Et ne lâche pas deux Walkers pour 
 ▶ [How to Position (Midknight), 19:45](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1185s)  
 ▶ [How to Position (Midknight), 13:18](https://www.youtube.com/watch?v=c32x_V3a6qk&t=798s)  
 ▶ [You Can't Just Farm (Midknight), 29:42](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1782s)  
+▶ [Why You Win Fights but Still LOSE (Sport Guy), 2:31](https://www.youtube.com/watch?v=gRLlR4H4g1A&t=151s)  
 
 ## 2. Pas d'information, pas de push
 
@@ -24,7 +25,7 @@ Avant d'avancer sur une lane, regarde combien d'ennemis tu vois sur la carte. S'
 
 **Erreur fréquente :** Pousser alors que tes waves sont mauvaises et que personne n'est visible.
 
-**Corrige :** morts seul en zone ennemie, morts en infériorité
+**Corrige :** morts seul en zone ennemie, morts seul chez eux, contre plusieurs
 
 ▶ [How to Position (Midknight), 21:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1275s)  
 ▶ [How To Siege Walkers (AVG), 14:35](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=875s)  
@@ -37,12 +38,13 @@ Quand les ennemis se regroupent d'un côté, prends quelque chose de l'autre : l
 
 **Erreur fréquente :** Foncer là où ils t'attendent.
 
-**Corrige :** dégâts aux structures, morts en infériorité
+**Corrige :** dégâts aux structures, morts seul chez eux, contre plusieurs
 
 ▶ [You Can't Just Farm (Midknight), 13:35](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=815s)  
 ▶ [How To Siege Walkers (AVG), 14:15](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=855s)  
 ▶ [How To Siege Walkers (AVG), 4:45](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=285s)  
 ▶ [How To Siege Walkers (AVG), 14:25](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=865s)  
+▶ [When to Rotate SIMPLIFIED (Ghoul), 3:16](https://www.youtube.com/watch?v=cf85nPXOSSQ&t=196s)  
 
 ## 4. Achète au Secret Shop si tu as encore ta vie
 
@@ -65,13 +67,14 @@ Pas besoin de soin ? Achète au Secret Shop le plus proche et reste dans l'actio
 
 Lance-le quand vous êtes plus nombreux et que les lanes avancent.
 
-**Détails :** Sur 1 422 combats gagnés, ceux suivis d'un Mid Boss mènent aussi plus souvent à la victoire, à avance égale. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple.
+**Détails :** Sur 1 422 combats gagnés, ceux suivis d'un Mid Boss mènent aussi plus souvent à la victoire, à avance égale. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple. Depuis le 26 novembre 2026, il a moins de vie, mais il frappe 30 % plus fort.
 
 **Erreur fréquente :** Le commencer seul ou sans avantage.
 
 ▶ [You Can't Just Farm (Midknight), 16:43](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1003s)  
 ▶ [How to Position (Midknight), 25:35](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1535s)  
 ▶ [You Can't Just Farm (Midknight), 16:53](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1013s)  
+▶ [How to Counter Permafighting (AVG), 56:47](https://www.youtube.com/watch?v=aH9CZWtbsQ4&t=3407s)  
 
 ## 6. Ils ont le Rejuvenator : joue prudent
 
@@ -244,6 +247,7 @@ Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gag
 ▶ [You Can't Just Farm (Midknight), 29:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1795s)  
 ▶ [How To Siege Walkers (AVG), 4:45](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=285s)  
 ▶ [You Can't Just Farm (Midknight), 8:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=535s)  
+▶ [COMPLETE Macro Guide (Paz), 18:02](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=1082s)  
 
 ## 17. Tu es en avance ? Quitte tes camps du fond
 
@@ -260,6 +264,7 @@ Sers-toi de ton avance pendant que tu l'as : va chercher un Walker, un duel ou l
 ▶ [How To Siege Walkers (AVG), 5:00](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=300s)  
 ▶ [How To Siege Walkers (AVG), 2:50](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=170s)  
 ▶ [How To Siege Walkers (AVG), 3:10](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=190s)  
+▶ [Why You Keep Losing Games (DuckFilms), 17:11](https://www.youtube.com/watch?v=YUPVyxAro2Q&t=1031s)  
 
 ## 18. Après un combat, enchaîne plusieurs healing bats
 
@@ -328,7 +333,7 @@ Regarde où sont tes alliés sur la carte, et cherche les kills de ce côté-là
 
 **Erreur fréquente :** Avancer loin du côté où il n'y a personne pour t'aider.
 
-**Corrige :** morts seul en zone ennemie, morts en infériorité, participation aux kills, morts à peine revenu
+**Corrige :** morts seul en zone ennemie, morts seul chez eux, contre plusieurs, participation aux kills, morts à peine revenu
 
 ▶ [You Can't Just Farm (Midknight), 13:00](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=780s)  
 ▶ [You Can't Just Farm (Midknight), 13:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=785s)  
@@ -454,3 +459,111 @@ Avant de jouer, passe 15 minutes dans le Sandbox à répéter un seul mouvement.
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 10:30](https://www.youtube.com/watch?v=qi8css3PxxQ&t=630s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 45:45](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2745s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 4:25](https://www.youtube.com/watch?v=qi8css3PxxQ&t=265s)  
+
+## 31. Un combat loin de toi : y aller ou pas ?
+
+*Intermédiaire*
+
+Demande-toi si tu arriveras à temps. Non ? Prends quelque chose de l'autre côté. S'il peut leur donner le Mid Boss, vas-y.
+
+**Détails :** Avant 20 minutes, quatre ennemis visibles loin de toi laissent souvent un Walker peu gardé. Pas assez fort pour le prendre ? Pousse la wave et vole leurs camps.
+
+**Erreur fréquente :** Traverser toute la carte et arriver quand c'est fini.
+
+**Corrige :** participation aux kills, dégâts aux structures
+
+▶ [When to Rotate SIMPLIFIED (Ghoul), 3:40](https://www.youtube.com/watch?v=cf85nPXOSSQ&t=220s)  
+▶ [How to Counter Permafighting (AVG), 55:43](https://www.youtube.com/watch?v=aH9CZWtbsQ4&t=3343s)  
+▶ [You'll Out Farm Everyone (Shotty), 9:14](https://www.youtube.com/watch?v=NNbrCxDiS4o&t=554s)  
+
+## 32. Votre meilleur joueur est mort ? Attendez-le
+
+*Intermédiaire*
+
+Recule, garde ta jungle et tes waves. Repartez tous ensemble quand il revient.
+
+**Détails :** Même en avance, un ult de plus en face suffit à retourner un combat. Si vous défendez, perdre une structure coûte parfois moins cher qu'entrer un par un.
+
+**Erreur fréquente :** Continuer à attaquer à cinq contre six parce que vous étiez en avance.
+
+**Corrige :** morts seul chez eux, contre plusieurs, morts
+
+▶ [Your END Game Macro SUCKS (DuckFilms), 21:33](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1293s)  
+▶ [Your END Game Macro SUCKS (DuckFilms), 23:03](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1383s)  
+
+## 33. Vous avez le Rejuvenator : poussez ensemble
+
+*Général*
+
+Choisissez une lane où la wave est déjà loin, et attaquez-la à six. Pas de lane prête ? Poussez d'abord les waves.
+
+**Détails :** Le bonus dure 3 minutes : décidez tout de suite. Une structure prise pendant ce temps vous rapproche de la fin, un kill au loin non.
+
+**Erreur fréquente :** Partir chacun de son côté, à la jungle ou après un kill.
+
+**Corrige :** dégâts aux structures
+
+▶ [Your END Game Macro SUCKS (DuckFilms), 18:22](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1102s)  
+▶ [COMPLETE Macro Guide (Paz), 26:54](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=1614s)  
+
+## 34. Prépare un objectif une minute avant
+
+*Intermédiaire*
+
+Pour l'Urn de 10:00, achète vers 9:00 et pousse la wave du mid vers 9:30. Fais pareil avant celle de 15:00.
+
+**Détails :** Avec le mid poussé, l'ennemi doit s'en occuper et arrive en retard. Le Rift, lui, se voit sur la carte une minute avant de s'ouvrir.
+
+**Erreur fréquente :** Arriver blessé, avec tes souls encore en poche et le mid poussé chez toi.
+
+**Corrige :** participation aux kills
+
+▶ [COMPLETE Macro Guide (Paz), 15:42](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=942s)  
+▶ [COMPLETE Macro Guide (Paz), 18:24](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=1104s)  
+▶ [Your END Game Macro SUCKS (DuckFilms), 3:52](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=232s)  
+
+## 35. Ne courez pas à six sur un seul kill
+
+*Intermédiaire*
+
+À deux ou trois, c'est assez. Les autres gardent les waves et les camps.
+
+**Détails :** Plus vous êtes nombreux, moins le kill paie. Seul, tu touches 125 % de sa valeur. À deux, l'équipe en touche 115 % en tout, à trois 85 % et à six 50 %. Chiffres lus dans les données du jeu en décembre 2026. Un combat pour un gros objectif reste à jouer tous ensemble.
+
+**Erreur fréquente :** Tout le monde poursuit le même ennemi, et deux lanes restent vides.
+
+**Corrige :** souls à 20 min
+
+▶ [Why You Win Fights but Still LOSE (Sport Guy), 1:02](https://www.youtube.com/watch?v=gRLlR4H4g1A&t=62s)  
+▶ [When to Rotate SIMPLIFIED (Ghoul), 4:05](https://www.youtube.com/watch?v=cf85nPXOSSQ&t=245s)  
+
+## 36. Lane finie : laisse venir deux waves, puis pars
+
+*Intermédiaire*
+
+Attends-les près de ton Walker et tue-les ensemble. Tu as ensuite environ une minute pour la jungle.
+
+**Détails :** Conseil de Shotty. Une wave que personne ne tue est perdue, un camp t'attend. Si ton Walker est menacé, ou si tu veux mettre la pression chez eux, nettoie tout de suite.
+
+**Erreur fréquente :** Aller chercher une seule wave loin devant, puis courir après la suivante.
+
+**Corrige :** souls à 20 min, souls de jungle à 9 min
+
+▶ [Win In The First 10 Mins (Shotty), 7:14](https://www.youtube.com/watch?v=TD8fyjmrcDw&t=434s)  
+▶ [You'll Out Farm Everyone (Shotty), 7:34](https://www.youtube.com/watch?v=NNbrCxDiS4o&t=454s)  
+▶ [You'll Out Farm Everyone (Shotty), 8:01](https://www.youtube.com/watch?v=NNbrCxDiS4o&t=481s)  
+
+## 37. Combat gagné mais blessé ? Rentre acheter
+
+*Général*
+
+Peu de vie, compétences utilisées, souls en poche : rentre. Reviens avec ton objet et toute ta vie.
+
+**Détails :** Fais-le surtout avant un gros objectif. Si une structure est presque tombée et que les ennemis sont morts pour longtemps, finissez-la d'abord.
+
+**Erreur fréquente :** Rester pour un dernier objectif et mourir avec tes souls.
+
+**Corrige :** morts, morts à peine revenu
+
+▶ [Your END Game Macro SUCKS (DuckFilms), 11:55](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=715s)  
+▶ [How to Counter Permafighting (AVG), 54:03](https://www.youtube.com/watch?v=aH9CZWtbsQ4&t=3243s)  

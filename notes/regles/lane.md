@@ -217,22 +217,22 @@ Retiens deux trajets par lane, ceux de ton côté de la carte. Un saut contre un
 ▶ [Your Lane Has 2 Healing Bats (Mightycookie), 3:44](https://www.youtube.com/watch?v=qdhDH57b-vw&t=224s)  
 ▶ [Your Lane Has 2 Healing Bats (Mightycookie), 4:25](https://www.youtube.com/watch?v=qdhDH57b-vw&t=265s)  
 
-## 15. À 3 minutes, pars casser les caisses à tour de rôle
+## 15. Caisses : petit tour à 3 minutes, grand tour vers 6
 
 *Général*
 
-L'un de vous quitte la lane environ 1 min 30 pour vider les caisses. L'autre tient la wave en jouant prudemment.
+À 3 minutes, casse celles qui sont sur ton chemin. Vers 6 minutes, l'un de vous fait le grand tour pendant que l'autre tient la wave.
 
-**Détails :** Pars de l'arrière de ta base et reviens vers l'avant. Shotty conseille ça surtout aux débutants et aux rangs bas.
+**Détails :** Depuis le 26 novembre 2026, une caisse vaut 24 souls à 3 minutes, contre 28 avant, puis 30 à 6 minutes. Shotty conseille donc maintenant d'attendre un peu. Pars de l'arrière de ta base et reviens vers l'avant.
 
 **Erreur fréquente :** Rester à deux sur la lane et laisser toutes les caisses.
 
 **Corrige :** souls des caisses à 9 min, souls à 9 min, souls à 20 min
 
+▶ [Win In The First 10 Mins (Shotty), 6:28](https://www.youtube.com/watch?v=TD8fyjmrcDw&t=388s)  
 ▶ [The Only Lane Guide (Shotty), 7:25](https://www.youtube.com/watch?v=SNmByf4pHHs&t=445s)  
 ▶ [The Only Lane Guide (Shotty), 8:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=520s)  
 ▶ [The Only Lane Guide (Shotty), 9:05](https://www.youtube.com/watch?v=SNmByf4pHHs&t=545s)  
-▶ [Rank #1 Player Teaches Lane (AVG), 10:42](https://www.youtube.com/watch?v=gqufCrjMaOY&t=642s)  
 
 ## 16. Nettoie la wave avant d'aller chercher les orbes
 
@@ -451,6 +451,8 @@ Si le défendre peut te tuer, recule et laisse-le tomber.
 **Corrige :** morts avant 9 min
 
 ▶ [The Only Lane Guide (Shotty), 15:00](https://www.youtube.com/watch?v=SNmByf4pHHs&t=900s)  
+▶ [Win In The First 10 Mins (Shotty), 12:22](https://www.youtube.com/watch?v=TD8fyjmrcDw&t=742s)  
+▶ [Win In The First 10 Mins (Shotty), 0:39](https://www.youtube.com/watch?v=TD8fyjmrcDw&t=39s)  
 
 ## 31. À 4:50, nettoie la wave, puis prends le bonus du pont
 
@@ -981,6 +983,6 @@ Ils laissent mourir les sbires près de chez eux, sans les pousser. Appelle ton 
 
 **Erreur fréquente :** T'avancer seul pour quelques sbires : tu es loin de chez toi, et ils sont deux.
 
-**Corrige :** morts seul en zone ennemie, morts en infériorité, morts avant 9 min
+**Corrige :** morts seul en zone ennemie, morts seul chez eux, contre plusieurs, morts avant 9 min
 
 ▶ [The Only Lane Guide (Shotty), 11:34](https://www.youtube.com/watch?v=SNmByf4pHHs&t=694s)  

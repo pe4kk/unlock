@@ -14,12 +14,14 @@
 
 **Les caisses apparaissent à 3:00.**
 - Pourquoi : Un joueur les ramasse pendant que l'autre tient la lane : à deux, vous prenez plus de souls.
-- Quand : À 3:00, un des deux part, l'autre reste.
-- Limites : Celles des tunnels n'arrivent qu'à 5:00 (patch du 16/09). Une caisse cassée revient en 2 min 45 (patch du 29/11). Au mid, un court trajet suffit, environ 30 secondes : il y a beaucoup de caisses à côté (Shotty, 20:18).
+- Quand : À 3:00, casse celles sur ton chemin. Vers 6:00, un des deux fait le grand tour.
+- Limites : Celles des tunnels n'arrivent qu'à 5:00 (patch du 16/09). Une caisse cassée revient en 2 min 45 (patch du 29/11). Au mid, un court trajet suffit, environ 30 secondes : il y a beaucoup de caisses à côté (Shotty, 20:18). Depuis le 26/11, une caisse vaut 18 + 2 par minute : 24 à 3:00 au lieu de 28. Shotty conseille maintenant d'attendre plutôt 6:00.
 - Preuve du 2026-10-12 : [Average, 19:38](https://youtu.be/gqufCrjMaOY?t=1178), caisses à 3:00 (tableau lu à l'image)
 - Preuve du 2026-10-07 : [Shotty, 7:23](https://youtu.be/SNmByf4pHHs?t=443), les caisses à 3 minutes
 - Preuve du 2026-05-22 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/670617878982034052), apparition repoussée de 2 à 3 minutes
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Preuve du 2026-12-03 : [Shotty, 6:28](https://youtu.be/TD8fyjmrcDw?t=388), attendre plutôt 6 minutes pour le grand tour
+- Preuve du 2026-11-26 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/680768104678032838), caisse de 23 + 1,8 à 18 + 2 par minute
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : confirmé
 
 **Le bridge buff apparaît à 5:00.**
 - Pourquoi : Shotty l'estime à un objet de 1 600 souls.
@@ -107,6 +109,23 @@
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 87, 82, 78, 76, 76, 72 et 68 % de 12 116 parties
 - Preuve du 2026-12-20 : [Ando, 0:20](https://youtu.be/OBudvZQlCpc?t=20), Long Range et Sharpshooter, puis Express Shot et Tankbuster
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+
+**Après 10 minutes, un joueur plus riche que la moyenne de l'équipe ennemie met plus longtemps à revenir quand il meurt.**
+- Pourquoi : La mort du plus riche ouvre une longue fenêtre pour un objectif.
+- Quand : En avance : ne pas entrer seul chez eux. En retard : isoler leur joueur le plus riche.
+- Limites : Pénalité de 0 % à égalité jusqu'au maximum à 20 % d'avance ; complète à 25 minutes.
+- Preuve du 2026-11-29 : [notes de Valve](https://store.steampowered.com/feeds/news/app/1422450?l=english), de 0 à 20 % plus riche, au lieu de 15 à 30 %
+- Preuve du 2026-12-15 : [Average, 6:55](https://youtu.be/aH9CZWtbsQ4?t=415), la règle touche maintenant toute l'équipe en avance
+- Preuve du 2026-12-10 : [DuckFilms, 0:47](https://youtu.be/YUPVyxAro2Q?t=47), mêmes chiffres
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : confirmé
+
+**Plus il y a de joueurs sur un kill, moins il rapporte : 125 % de sa valeur seul, 115 % en tout à deux, 85 % à trois, 50 % à six.**
+- Pourquoi : Un joueur de plus sur un kill déjà fait laisse une wave ou un camp.
+- Quand : Deux ou trois suffisent ; les autres gardent les waves.
+- Limites : Un gros objectif se joue quand même à six.
+- Preuve du 2026-12-28 : fiches du jeu (deadlock-api, generic-data), parts par joueur : 1,25 ; 0,575 ; 0,283 ; 0,175 ; 0,11 ; 0,083
+- Preuve du 2026-11-01 : [Ghoul, 4:29](https://youtu.be/cf85nPXOSSQ?t=269), 125 % seul, 55 % à cinq
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : confirmé
 
 ## Probable
 
@@ -202,3 +221,26 @@
 - Limites : Compté dix secondes avant la première mort, à moins de 40 m du combat : une approche. Les équipes et les adversaires ne sont pas les mêmes. Rien ne prouve que ces combats soient bons à prendre.
 - Preuve du 2026-12-28 : deadlock-api, parties classées depuis le 29/09/2026, Combats à moins nombreux par 10 min après la lane : 1,29 chez des pros reconnus (381 parties), 1,17 chez les autres joueurs de ces parties, 1,00 au niveau du joueur (150 parties). Gagnés : environ un sur trois chez les pros, un sur quatre au niveau du joueur, contre 69 % et 60 % quand on n'est pas moins nombreux
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+
+**Temps de retour après une mort : environ 8 s à 5 min, 18 s à 10, 38 s à 20 et 70 s à 30.**
+- Pourquoi : C'est la durée de la fenêtre pour prendre un objectif.
+- Quand : Après un combat gagné, compte ce temps avant de choisir.
+- Limites : Une seule vidéo, d'avant les patchs de fin novembre. Les plus riches attendent plus longtemps.
+- Preuve du 2026-11-11 : [Sport Guy, 2:11](https://youtu.be/gRLlR4H4g1A?t=131), 8, 18, 38 et 70 secondes
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
+
+**Avant de faire tomber le Patron, prendre le Mid Boss s'il est disponible : la chute du Patron raccourcit les retours ennemis.**
+- Pourquoi : L'ennemi reviendrait plus vite pour un dernier combat.
+- Quand : Fin de partie, Mid Boss encore là.
+- Limites : Une seule vidéo ; la règle n'est pas vérifiée, donc pas de conseil sur le site.
+- Preuve du 2026-12-15 : [DuckFilms, 12:44](https://youtu.be/AOprsvGL9Ag?t=764), Mid Boss d'abord, puis le Patron
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
+
+## Contesté
+
+**Très en retard, on peut laisser le premier Rift et prendre un Walker de l'autre côté ; le deuxième, presque jamais.**
+- Pourquoi : Le gagnant du deuxième Rift enchaîne souvent sur le Mid Boss.
+- Limites : Average juge l'échange Rift contre Walker perdant, car le Walker peut encore se reprendre plus tard. Le conseil de Paz date d'avant le patch du 30/11, qui a retiré le bonus de résistance de l'équipe en retard.
+- Preuve du 2026-11-26 : [Paz, 19:36](https://youtu.be/2nnVJR_gCqM?t=1176), prendre un Walker de l'autre côté
+- Preuve du 2026-12-15 : [Average, 13:23](https://youtu.be/aH9CZWtbsQ4?t=803), échange perdant
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier

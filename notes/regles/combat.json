@@ -153,5 +153,16 @@
   "groupe": "Pendant le combat",
   "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu tires sur Abrams, et Haze te tue.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 70, null, null, 40], ["ennemi", 56, 50, "Abrams", null, 85], ["ennemi", 69, 38, "Haze", null, 90]], "fleches": [["tir toi", 51.5, 64, 54.5, 56], ["tir ennemi", 66, 42, 53, 66]]}, {"ton": "bien", "legende": "Haze d'abord : elle tombe en quelques balles.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 70, null, null, 75], ["ennemi", 56, 50, "Abrams", null, 90], ["ennemi", 69, 38, "Haze", null, 25]], "fleches": [["tir toi", 54, 65.5, 66, 42.5]]}]}
+ },
+ {
+  "titre": "Tu es le plus riche ? Ta mort coûte plus cher",
+  "quoi_faire": "Bats-toi avec ton équipe, et laisse passer les combats incertains. Un objet de défense peut valoir mieux qu'un objet de dégâts.",
+  "erreur": "Partir seul chez eux parce que tu es le plus fort.",
+  "pour": ["morts", "isolee"],
+  "sources": [{"titre": "Why You Keep Losing Games (DuckFilms)", "video": "YUPVyxAro2Q", "seconde": 47, "quoi": "la règle des retours"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 415, "quoi": "toute l'équipe est concernée"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 597, "quoi": "protéger ta vie"}],
+  "details": "Depuis le 29 novembre 2026, tu reviens plus tard dès que tu es plus riche que la moyenne de leur équipe. La règle commence à 10 minutes et compte à plein à 25. À l'inverse, si vous êtes en retard, cherchez à isoler leur joueur le plus riche.",
+  "groupe": "Avant de te battre",
+  "niveau": "intermediaire",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Le plus riche entre seul dans leur jungle.", "vue": [0.72, 0.4, 0.5], "pions": [["toi", 0.7, 0.35], ["ennemi", 0.62, 0.3], ["ennemi", 0.7, 0.26], ["ennemi", 0.79, 0.31]]}, {"ton": "bien", "legende": "Tu y entres avec ton équipe.", "vue": [0.72, 0.4, 0.5], "pions": [["toi", 0.7, 0.38], ["allie", 0.64, 0.4], ["allie", 0.76, 0.4], ["ennemi", 0.62, 0.3], ["ennemi", 0.7, 0.26]]}]}
  }
 ]

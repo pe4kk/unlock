@@ -10,7 +10,7 @@ En milieu de partie, reste près du centre ou d'un allié. Laisse les side lanes
 
 **Erreur fréquente :** Farmer seul sur un côté : l'équipe adverse vient à plusieurs et tu n'as aucune compétence pour fuir.
 
-**Corrige :** morts seul en zone ennemie, morts en infériorité
+**Corrige :** morts seul en zone ennemie, morts seul chez eux, contre plusieurs
 
 ▶ [How to Position (Midknight), 17:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1030s)  
 ▶ [How to Position (Midknight), 18:30](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1110s)  
@@ -58,7 +58,7 @@ Utilise le Swap à longue portée, pour sortir un ennemi de sa position sûre et
 
 **Erreur fréquente :** Sauter au visage de l'ennemi pour lancer ton Swap à bout portant : tu te retrouves au milieu de son équipe.
 
-**Corrige :** morts en infériorité
+**Corrige :** morts seul chez eux, contre plusieurs
 
 ▶ [How to Position (Midknight), 28:40](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1720s)  
 ▶ [How to Position (Midknight), 30:00](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1800s)  

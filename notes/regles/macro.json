@@ -1,10 +1,10 @@
 [
  {
   "titre": "Une structure vaut plus qu'un kill",
-  "quoi_faire": "Après un combat gagné, prends un objectif. Et ne lâche pas deux Walkers pour deux kills.",
+  "quoi_faire": "Après un combat gagné, pousse la wave, puis prends un objectif. Et ne lâche pas deux Walkers pour deux kills.",
   "erreur": "Courir après un dernier ennemi pendant que les structures tombent.",
   "pour": ["structures"],
-  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1185, "quoi": "garder ses Walkers"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 798, "quoi": "garder ses Guardians"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1782, "quoi": "des kills, puis un objectif"}],
+  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1185, "quoi": "garder ses Walkers"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 798, "quoi": "garder ses Guardians"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1782, "quoi": "des kills, puis un objectif"}, {"titre": "Why You Win Fights but Still LOSE (Sport Guy)", "video": "gRLlR4H4g1A", "seconde": 151, "quoi": "la wave, puis la structure"}],
   "groupe": "Attaquer",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu cours après le dernier ennemi.", "vue": [0.72, 0.33, 0.4], "pions": [["toi", 0.72, 0.345], ["ennemi", 0.62, 0.3, "Haze"]], "fleches": [["toi", 0.695, 0.335, 0.645, 0.31], ["ennemi", 0.6, 0.29, 0.56, 0.265]]}, {"ton": "bien", "legende": "Il s’enfuit ? Prends le Walker à côté.", "vue": [0.72, 0.33, 0.4], "pions": [["toi", 0.77, 0.37], ["allie", 0.81, 0.39, "Dynamo"], ["ennemi", 0.62, 0.3, "Haze"]], "fleches": [["tir toi", 0.777, 0.345, 0.793, 0.3], ["ennemi", 0.6, 0.29, 0.56, 0.265]]}]},
@@ -27,7 +27,7 @@
   "quoi_faire": "Quand les ennemis se regroupent d'un côté, prends quelque chose de l'autre : lane, jungle ou structure.",
   "erreur": "Foncer là où ils t'attendent.",
   "pour": ["structures", "inferiorite"],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 815, "quoi": "le côté fort, le côté faible"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 855, "quoi": "quand ils regardent ailleurs"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 285, "quoi": "un Walker pendant le Rift"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 865, "quoi": "pendant un gros événement"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 815, "quoi": "le côté fort, le côté faible"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 855, "quoi": "quand ils regardent ailleurs"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 285, "quoi": "un Walker pendant le Rift"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 865, "quoi": "pendant un gros événement"}, {"titre": "When to Rotate SIMPLIFIED (Ghoul)", "video": "cf85nPXOSSQ", "seconde": 196, "quoi": "un seul défenseur devant toi"}],
   "groupe": "Attaquer",
   "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous foncez là où ils sont cinq.", "vue": [0.5, 0.4, 1.05], "pions": [["toi", 0.3, 0.5], ["allie", 0.36, 0.52], ["ennemi", 0.15, 0.36], ["ennemi", 0.22, 0.4], ["ennemi", 0.29, 0.35], ["ennemi", 0.2, 0.28], ["ennemi", 0.32, 0.27]], "fleches": [["toi", 0.28, 0.47, 0.25, 0.44]]}, {"ton": "bien", "legende": "Ils sont à gauche : prends le Walker à droite.", "vue": [0.5, 0.4, 1.05], "pions": [["toi", 0.8, 0.44], ["allie", 0.87, 0.46], ["ennemi", 0.15, 0.36], ["ennemi", 0.22, 0.4], ["ennemi", 0.29, 0.35], ["ennemi", 0.2, 0.28], ["ennemi", 0.32, 0.27]], "fleches": [["toi", 0.8, 0.4, 0.8, 0.31]]}]},
@@ -49,8 +49,8 @@
   "quoi_faire": "Lance-le quand vous êtes plus nombreux et que les lanes avancent.",
   "erreur": "Le commencer seul ou sans avantage.",
   "pour": [],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1003, "quoi": "quand le lancer"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1535, "quoi": "jamais seul"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1013, "quoi": "lâcher le boss s'ils arrivent"}],
-  "details": "Sur 1 422 combats gagnés, ceux suivis d'un Mid Boss mènent aussi plus souvent à la victoire, à avance égale. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple.",
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1003, "quoi": "quand le lancer"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1535, "quoi": "jamais seul"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1013, "quoi": "lâcher le boss s'ils arrivent"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3407, "quoi": "deux morts, puis le Mid Boss"}],
+  "details": "Sur 1 422 combats gagnés, ceux suivis d'un Mid Boss mènent aussi plus souvent à la victoire, à avance égale. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple. Depuis le 26 novembre 2026, il a moins de vie, mais il frappe 30 % plus fort.",
   "groupe": "Objectifs",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["mort Haze", "Un ennemi mort", "Vous êtes plus nombreux"], [{"vue": [0.5, 0.38, 0.86], "calques": ["lanes", "structures"], "tombees": [[0.1726, 0.4077], [0.5, 0.4167], [0.878, 0.4137]], "pions": [["sbires", 0.17, 0.42], ["sbires", 0.5, 0.43], ["sbires", 0.88, 0.42]], "fleches": [["allie", 0.18, 0.375, 0.215, 0.335], ["allie", 0.515, 0.385, 0.54, 0.365], ["allie", 0.86, 0.38, 0.825, 0.335]]}, "Waves poussées", "Les lanes avancent seules"], ["rejuvenator", "Équipe réunie", "Lancez le Mid Boss ensemble"], ["signe sortie", "Ils arrivent ?", "Lâchez le boss, battez-vous"]]}
@@ -172,7 +172,7 @@
   "erreur": "Y aller seul, ou arriver quand le combat a déjà commencé.",
   "details": "Dans la partie analysée, un Rift s'ouvre à 30:15 et l'équipe n'est pas en place. Tu es trop loin pour venir ? C'est souvent le bon moment pour un Walker : presque tout le monde regarde ailleurs.",
   "pour": [],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1815, "quoi": "le Rift à 30:15"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 555, "quoi": "prévenir au micro"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1795, "quoi": "y aller dès la lane gagnée"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 285, "quoi": "un Walker pendant le Rift"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 535, "quoi": "prévenir au micro"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1815, "quoi": "le Rift à 30:15"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 555, "quoi": "prévenir au micro"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1795, "quoi": "y aller dès la lane gagnée"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 285, "quoi": "un Walker pendant le Rift"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 535, "quoi": "prévenir au micro"}, {"titre": "COMPLETE Macro Guide (Paz)", "video": "2nnVJR_gCqM", "seconde": 1082, "quoi": "visible une minute avant"}],
   "groupe": "Objectifs",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["Dynamo", "Préviens ton équipe", "Au micro"], ["signe vitesse", "Pars avant l'ouverture", "Arrivez ensemble"], ["walker", "Trop loin ?", "Attaque un Walker mal gardé"]]}
@@ -183,7 +183,7 @@
   "erreur": "Farmer tranquillement derrière : l'ennemi rattrape son retard.",
   "details": "À avance égale à 15 min, l'équipe qui a passé le plus de temps dans la moitié ennemie de 7 à 15 min gagne plus souvent (680 parties). Le Walker est souvent le plus simple : moins disputé que le reste, il oblige l'ennemi à venir à toi. AVG assiège quand son équipe a environ 8 000 souls d'avance. À égalité, c'est celui qui défend qui a l'avantage.",
   "pour": ["structures"],
-  "sources": [{"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 300, "quoi": "forcer au lieu de farmer"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 170, "quoi": "le Walker pour creuser l'écart"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 190, "quoi": "l'avance qu'il faut"}],
+  "sources": [{"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 300, "quoi": "forcer au lieu de farmer"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 170, "quoi": "le Walker pour creuser l'écart"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 190, "quoi": "l'avance qu'il faut"}, {"titre": "Why You Keep Losing Games (DuckFilms)", "video": "YUPVyxAro2Q", "seconde": 1031, "quoi": "prendre leurs camps d'abord"}],
   "groupe": "Farmer et acheter",
   "niveau": "avance",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu es le plus fort, et tu farmes chez toi.", "vue": [0.74, 0.5, 0.58], "calques": ["lanes", "structures", "camps"], "tombees": [[0.878, 0.4137]], "pions": [["toi", 0.72, 0.655]], "fleches": [["toi", 0.695, 0.66, 0.665, 0.672]]}, {"ton": "bien", "legende": "Tu vas mettre la pression sur leur Walker.", "vue": [0.74, 0.42, 0.58], "calques": ["lanes", "structures", "camps"], "tombees": [[0.878, 0.4137]], "pions": [["toi", 0.85, 0.4], ["sbires", 0.828, 0.345]], "fleches": [["tir toi", 0.842, 0.37, 0.812, 0.3]]}]}
@@ -332,5 +332,82 @@
   "groupe": "Te déplacer",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["signe dash", "Dash, saut, slide", "Jusqu'à ne plus y penser"], ["signe slide", "Le muret", "Grimpe et repars en slide"], ["signe saut", "Le rebord", "Puis le mur"], ["logo", "Lance ta partie", "Utilise ce que tu sais déjà faire"]]}
+ },
+ {
+  "titre": "Un combat loin de toi : y aller ou pas ?",
+  "quoi_faire": "Demande-toi si tu arriveras à temps. Non ? Prends quelque chose de l'autre côté. S'il peut leur donner le Mid Boss, vas-y.",
+  "erreur": "Traverser toute la carte et arriver quand c'est fini.",
+  "pour": ["participation", "structures"],
+  "sources": [{"titre": "When to Rotate SIMPLIFIED (Ghoul)", "video": "cf85nPXOSSQ", "seconde": 220, "quoi": "arriver trop tard"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3343, "quoi": "gagner ou perdre au change"}, {"titre": "You'll Out Farm Everyone (Shotty)", "video": "NNbrCxDiS4o", "seconde": 554, "quoi": "compter les ennemis visibles"}],
+  "details": "Avant 20 minutes, quatre ennemis visibles loin de toi laissent souvent un Walker peu gardé. Pas assez fort pour le prendre ? Pousse la wave et vole leurs camps.",
+  "groupe": "Aller aider",
+  "niveau": "intermediaire",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu traverses la carte pour un combat presque fini.", "vue": [0.5, 0.4, 1.05], "pions": [["toi", 0.62, 0.52], ["allie", 0.2, 0.53], ["ennemi", 0.15, 0.42], ["ennemi", 0.22, 0.45], ["ennemi", 0.29, 0.41], ["ennemi", 0.18, 0.34]], "fleches": [["toi", 0.58, 0.52, 0.32, 0.5]]}, {"ton": "bien", "legende": "Ils sont quatre là-bas : prends le Walker ici.", "vue": [0.5, 0.4, 1.05], "pions": [["toi", 0.86, 0.44], ["allie", 0.2, 0.53], ["sbires", 0.83, 0.36], ["ennemi", 0.15, 0.42], ["ennemi", 0.22, 0.45], ["ennemi", 0.29, 0.41], ["ennemi", 0.18, 0.34]], "fleches": [["toi", 0.85, 0.4, 0.815, 0.32]]}]}
+ },
+ {
+  "titre": "Votre meilleur joueur est mort ? Attendez-le",
+  "quoi_faire": "Recule, garde ta jungle et tes waves. Repartez tous ensemble quand il revient.",
+  "erreur": "Continuer à attaquer à cinq contre six parce que vous étiez en avance.",
+  "pour": ["inferiorite", "morts"],
+  "sources": [{"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 1293, "quoi": "un allié clé mort longtemps"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 1383, "quoi": "laisser un Shrine, puis revenir"}],
+  "details": "Même en avance, un ult de plus en face suffit à retourner un combat. Si vous défendez, perdre une structure coûte parfois moins cher qu'entrer un par un.",
+  "groupe": "Défendre",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["mort Haze", "Votre plus riche est mort", "Vous êtes cinq contre six"], ["camp", "Recule", "Jungle et waves chez toi"], ["signe vitesse", "Il revient", "Repartez à six"]]}
+ },
+ {
+  "titre": "Vous avez le Rejuvenator : poussez ensemble",
+  "quoi_faire": "Choisissez une lane où la wave est déjà loin, et attaquez-la à six. Pas de lane prête ? Poussez d'abord les waves.",
+  "erreur": "Partir chacun de son côté, à la jungle ou après un kill.",
+  "pour": ["structures"],
+  "sources": [{"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 1102, "quoi": "une seule décision, à six"}, {"titre": "COMPLETE Macro Guide (Paz)", "video": "2nnVJR_gCqM", "seconde": 1614, "quoi": "les waves d'abord"}],
+  "details": "Le bonus dure 3 minutes : décidez tout de suite. Une structure prise pendant ce temps vous rapproche de la fin, un kill au loin non.",
+  "groupe": "Objectifs",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["rejuvenator", "Bonus pris", "Vous avez 3 minutes"], ["sbire", "Waves poussées", "Choisissez la plus avancée"], ["walker", "Tous ensemble", "Prenez les structures"]]}
+ },
+ {
+  "titre": "Prépare un objectif une minute avant",
+  "quoi_faire": "Pour l'Urn de 10:00, achète vers 9:00 et pousse la wave du mid vers 9:30. Fais pareil avant celle de 15:00.",
+  "erreur": "Arriver blessé, avec tes souls encore en poche et le mid poussé chez toi.",
+  "pour": ["participation"],
+  "sources": [{"titre": "COMPLETE Macro Guide (Paz)", "video": "2nnVJR_gCqM", "seconde": 942, "quoi": "acheter, pousser, y aller"}, {"titre": "COMPLETE Macro Guide (Paz)", "video": "2nnVJR_gCqM", "seconde": 1104, "quoi": "le mid à quatre avant un Rift"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 232, "quoi": "prendre la zone avant"}],
+  "details": "Avec le mid poussé, l'ennemi doit s'en occuper et arrive en retard. Le Rift, lui, se voit sur la carte une minute avant de s'ouvrir.",
+  "groupe": "Objectifs",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["boutique", "9:00", "Achète"], ["sbire", "9:30", "Pousse la wave du mid"], ["urne", "10:00", "L'Urn arrive"]]}
+ },
+ {
+  "titre": "Ne courez pas à six sur un seul kill",
+  "quoi_faire": "À deux ou trois, c'est assez. Les autres gardent les waves et les camps.",
+  "erreur": "Tout le monde poursuit le même ennemi, et deux lanes restent vides.",
+  "pour": ["souls20"],
+  "sources": [{"titre": "Why You Win Fights but Still LOSE (Sport Guy)", "video": "gRLlR4H4g1A", "seconde": 62, "quoi": "six joueurs pour un kill"}, {"titre": "When to Rotate SIMPLIFIED (Ghoul)", "video": "cf85nPXOSSQ", "seconde": 245, "quoi": "trop de monde, moins de souls"}],
+  "details": "Plus vous êtes nombreux, moins le kill paie. Seul, tu touches 125 % de sa valeur. À deux, l'équipe en touche 115 % en tout, à trois 85 % et à six 50 %. Chiffres lus dans les données du jeu en décembre 2026. Un combat pour un gros objectif reste à jouer tous ensemble.",
+  "groupe": "Farmer et acheter",
+  "niveau": "intermediaire",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous êtes cinq sur un ennemi : les waves n'ont personne.", "vue": [0.5, 0.5, 0.95], "pions": [["ennemi", 0.5, 0.4], ["toi", 0.45, 0.47], ["allie", 0.5, 0.5], ["allie", 0.55, 0.47], ["allie", 0.41, 0.41], ["allie", 0.59, 0.41], ["sbires_e", 0.15, 0.52], ["sbires_e", 0.86, 0.53]]}, {"ton": "bien", "legende": "Deux sur lui, un sur chaque wave.", "vue": [0.5, 0.5, 0.95], "pions": [["ennemi", 0.5, 0.4], ["allie", 0.46, 0.47], ["allie", 0.54, 0.47], ["toi", 0.8, 0.57], ["allie", 0.2, 0.6], ["sbires_e", 0.15, 0.52], ["sbires_e", 0.86, 0.53]], "fleches": [["toi", 0.82, 0.56, 0.85, 0.545]]}]}
+ },
+ {
+  "titre": "Lane finie : laisse venir deux waves, puis pars",
+  "quoi_faire": "Attends-les près de ton Walker et tue-les ensemble. Tu as ensuite environ une minute pour la jungle.",
+  "erreur": "Aller chercher une seule wave loin devant, puis courir après la suivante.",
+  "pour": ["souls20", "jungle9"],
+  "sources": [{"titre": "Win In The First 10 Mins (Shotty)", "video": "TD8fyjmrcDw", "seconde": 434, "quoi": "deux waves, puis la jungle"}, {"titre": "You'll Out Farm Everyone (Shotty)", "video": "NNbrCxDiS4o", "seconde": 454, "quoi": "attendre la suivante"}, {"titre": "You'll Out Farm Everyone (Shotty)", "video": "NNbrCxDiS4o", "seconde": 481, "quoi": "la laisser venir à toi"}],
+  "details": "Conseil de Shotty. Une wave que personne ne tue est perdue, un camp t'attend. Si ton Walker est menacé, ou si tu veux mettre la pression chez eux, nettoie tout de suite.",
+  "groupe": "Farmer et acheter",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["walker", "Reste près du Walker", "La première wave arrive"], ["sbire", "Deux waves", "Tue-les ensemble"], ["camp", "Une minute libre", "Prends tes camps"]]}
+ },
+ {
+  "titre": "Combat gagné mais blessé ? Rentre acheter",
+  "quoi_faire": "Peu de vie, compétences utilisées, souls en poche : rentre. Reviens avec ton objet et toute ta vie.",
+  "erreur": "Rester pour un dernier objectif et mourir avec tes souls.",
+  "pour": ["morts", "enchainee"],
+  "sources": [{"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 715, "quoi": "rentrer après un combat gagné"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3243, "quoi": "acheter avant de rejoindre"}],
+  "details": "Fais-le surtout avant un gros objectif. Si une structure est presque tombée et que les ennemis sont morts pour longtemps, finissez-la d'abord.",
+  "groupe": "Farmer et acheter",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["signe coeur", "Peu de vie", "Et rien de prêt"], ["boutique", "Rentre", "Achète et soigne-toi"], ["rejuvenator", "Reviens", "Prêt pour l'objectif"]]}
  }
 ]

@@ -10,7 +10,7 @@ Engage quand vous êtes plus nombreux, ou par surprise.
 
 **Erreur fréquente :** Te battre à égalité ou à moins nombreux parce que tu penses pouvoir gagner.
 
-**Corrige :** morts en infériorité, morts seul en zone ennemie, morts à peine revenu
+**Corrige :** morts seul chez eux, contre plusieurs, morts seul en zone ennemie, morts à peine revenu
 
 ▶ [How to Position (Midknight), 36:50](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2210s)  
 ▶ [How to Position (Midknight), 11:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=670s)  
@@ -155,7 +155,7 @@ Tu tenais ton duel, mais quelqu'un d'autre te tire dessus. Recule immédiatement
 
 **Erreur fréquente :** Poursuivre ta cible sous les tirs du deuxième.
 
-**Corrige :** morts en infériorité, morts avant 9 min
+**Corrige :** morts seul chez eux, contre plusieurs, morts avant 9 min
 
 ▶ [Rank #1 Player Teaches Lane (AVG), 33:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1995s)  
 ▶ [How to Position (Midknight), 28:05](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1685s)  
@@ -188,7 +188,7 @@ Ils sont deux ou plus et tu es seul ? Utilise tes dashs tout de suite, vers ton 
 
 **Erreur fréquente :** Rendre les coups d'abord, et garder ta stamina pour trop tard.
 
-**Corrige :** morts en infériorité, morts seul en zone ennemie
+**Corrige :** morts seul chez eux, contre plusieurs, morts seul en zone ennemie
 
 ▶ [You Can't Just Farm (Midknight), 21:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1265s)  
 ▶ [You Can't Just Farm (Midknight), 20:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1215s)  
@@ -209,3 +209,19 @@ Dans un combat à plusieurs, tire d'abord sur l'ennemi qui a le moins de vie et 
 
 ▶ [You Can't Just Farm (Midknight), 27:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1635s)  
 ▶ [You Can't Just Farm (Midknight), 7:30](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=450s)  
+
+## 15. Tu es le plus riche ? Ta mort coûte plus cher
+
+*Intermédiaire*
+
+Bats-toi avec ton équipe, et laisse passer les combats incertains. Un objet de défense peut valoir mieux qu'un objet de dégâts.
+
+**Détails :** Depuis le 29 novembre 2026, tu reviens plus tard dès que tu es plus riche que la moyenne de leur équipe. La règle commence à 10 minutes et compte à plein à 25. À l'inverse, si vous êtes en retard, cherchez à isoler leur joueur le plus riche.
+
+**Erreur fréquente :** Partir seul chez eux parce que tu es le plus fort.
+
+**Corrige :** morts, morts seul en zone ennemie
+
+▶ [Why You Keep Losing Games (DuckFilms), 0:47](https://www.youtube.com/watch?v=YUPVyxAro2Q&t=47s)  
+▶ [How to Counter Permafighting (AVG), 6:55](https://www.youtube.com/watch?v=aH9CZWtbsQ4&t=415s)  
+▶ [Your END Game Macro SUCKS (DuckFilms), 9:57](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=597s)  
