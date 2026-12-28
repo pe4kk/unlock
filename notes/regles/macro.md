@@ -267,7 +267,7 @@ Sers-toi de ton avance pendant que tu l'as : va chercher un Walker, un duel ou l
 
 Au lieu de rentrer à la base, passe par des bats proches les unes des autres. Ta vie remonte en route.
 
-**Détails :** Du côté jaune, il y en a toute une série entre la lane et la jungle. Chacune rend 14 % de ta vie. Cette vidéo parle encore de 10 % : c'était avant le patch du 26 novembre 2026.
+**Détails :** Du côté jaune, il y en a toute une série entre la lane et la jungle. Chacune rend 14 % de ta vie. Cette vidéo parle encore de 10 % : c'était avant le patch du 30 octobre 2026.
 
 **Erreur fréquente :** En chercher une seule au hasard, puis rentrer quand même.
 

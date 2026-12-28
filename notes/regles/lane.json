@@ -126,19 +126,19 @@
   "titre": "Qui craindre, qui punir sur ta lane",
   "quoi_faire": "Repère ces héros dès le début. Chacun demande une réponse différente.",
   "erreur": "Jouer pareil contre tout le monde.",
-  "details": "Rat King a l'air solide, mais il est faible en début de partie. Recule seulement quand il pose son ult : environ 400 dégâts. Silver est très forte en lane selon Midknight, surtout avec son ult ; sur la partie entière, elle ne gagne pas plus que les autres. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.",
+  "details": "Rat King a l'air solide, mais il est faible en début de partie. Recule seulement quand il pose son ult : environ 400 dégâts. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.",
   "pour": [],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 63, "quoi": "Rat King, faible en lane"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 465, "quoi": "un dash contre les rats"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 495, "quoi": "l'ult de Rat King"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 345, "quoi": "Silver et son ult"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2235, "quoi": "respecter Silver"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 375, "quoi": "le camp de Billy, Rat King ou Shiv"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 63, "quoi": "Rat King, faible en lane"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 465, "quoi": "un dash contre les rats"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 495, "quoi": "l'ult de Rat King"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 375, "quoi": "le camp de Billy, Rat King ou Shiv"}],
   "groupe": "Matchups",
   "niveau": "intermediaire",
-  "schema": {"type": "choix", "lignes": [["Rat King", "Rat King, en début de partie", "signe balle", "Tire-lui dessus de loin"], ["Silver", "Silver a son ult", "signe sortie", "Garde tes distances"], ["Rat King", "Ses rats te collent", "signe vitesse", "Fais un dash pour t'en défaire"], ["Billy", "Billy ou Shiv prend un petit camp", "signe sortie", "Ne va pas le disputer de près"]]},
-  "quand": [{"tueur": ["Silver", "Rat King", "Billy", "Shiv"], "minute": [0, 12]}]
+  "schema": {"type": "choix", "lignes": [["Rat King", "Rat King, en début de partie", "signe balle", "Tire-lui dessus de loin"], ["Rat King", "Ses rats te collent", "signe vitesse", "Fais un dash pour t'en défaire"], ["Billy", "Billy ou Shiv prend un petit camp", "signe sortie", "Ne va pas le disputer de près"]]},
+  "quand": [{"tueur": ["Rat King", "Billy", "Shiv"], "minute": [0, 12]}]
  },
  {
   "titre": "Blessé ? Prends les deux healing bats de ta lane",
   "quoi_faire": "Dès 2:30, passe par les deux healing bats les plus proches entre deux waves. Chacune rend 14 % de ta vie maximale en 4 secondes, puis revient 2 minutes plus tard.",
   "erreur": "Rester blessé en lane, ou rentrer à la base, alors qu'un soin gratuit vole à côté.",
-  "details": "Elles servent aux deux équipes : celle que tu prends, l'ennemi ne l'a pas. Avec elles, un objet de soin en début de lane devient moins utile. Sur les lanes jaune et verte, deux sont proches de ton Guardian ; sur la bleue, une seule est vraiment près. Chiffres du patch du 26 novembre 2026.",
+  "details": "Elles servent aux deux équipes : celle que tu prends, l'ennemi ne l'a pas. Avec elles, un objet de soin en début de lane devient moins utile. Sur les lanes jaune et verte, deux sont proches de ton Guardian ; sur la bleue, une seule est vraiment près. Chiffres des patchs du 30 octobre et du 26 novembre 2026.",
   "pour": ["morts9", "sbires9"],
   "groupe": "Trades",
   "niveau": "general",
@@ -170,13 +170,13 @@
  },
  {
   "titre": "Nettoie la wave avant d'aller chercher les orbes",
-  "quoi_faire": "Les orbes de souls restent 18 secondes. Tue d'abord les sbires, prends l'espace, puis récupère-les.",
+  "quoi_faire": "Les orbes de souls restent plusieurs secondes au sol. Tue d'abord les sbires, prends l'espace, puis récupère-les.",
   "erreur": "Te précipiter sur une orbe et prendre des dégâts gratuits.",
   "pour": ["souls9", "morts9"],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 63, "quoi": "la wave d'abord"}],
   "groupe": "Farmer",
   "niveau": "general",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu fonces sur l’orbe, sous leurs tirs.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["image", 65, 46, "orbe", 0.8], ["sbires_e", 55, 45], ["ennemi", 66, 31, "Haze"], ["toi", 50, 69]], "fleches": [["toi", 53, 63, 63, 50], ["tir ennemi", 67, 37, 60, 51]]}, {"ton": "bien", "legende": "1. La wave. 2. L’orbe : elle attend 18 secondes.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["image", 70, 47, "orbe", 0.8], ["sbires_e", 55, 45], ["ennemi", 66, 31, "Haze"], ["toi", 50, 69]], "fleches": [["tir toi", 51, 62, 54, 52], ["toi", 55, 66, 67, 52]], "numeros": [[45, 57, "1"], [65, 60, "2"]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu fonces sur l’orbe, sous leurs tirs.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["image", 65, 46, "orbe", 0.8], ["sbires_e", 55, 45], ["ennemi", 66, 31, "Haze"], ["toi", 50, 69]], "fleches": [["toi", 53, 63, 63, 50], ["tir ennemi", 67, 37, 60, 51]]}, {"ton": "bien", "legende": "1. La wave. 2. L’orbe : elle attend.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["image", 70, 47, "orbe", 0.8], ["sbires_e", 55, 45], ["ennemi", 66, 31, "Haze"], ["toi", 50, 69]], "fleches": [["tir toi", 51, 62, 54, 52], ["toi", 55, 66, 67, 52]], "numeros": [[45, 57, "1"], [65, 60, "2"]]}]}
  },
  {
   "titre": "Tire sur les orbes au lieu d'aller en mêlée",
@@ -395,7 +395,7 @@
   "titre": "La petite pièce à côté de la lane est un piège",
   "quoi_faire": "N'y va pas tôt dans la partie. À partir de 8 minutes, prends plutôt les deux machines ensemble au fond de la jungle.",
   "erreur": "Y entrer trop tôt et ressortir avec 20 % de ta vie.",
-  "details": "Le Sinner's Sacrifice (la machine à frapper) rend chaque coup de poing : environ 80 dégâts, plus de 300 pour une série complète. Demande à ton allié de surveiller pendant que tu frappes.",
+  "details": "Le Sinner's Sacrifice (la machine à frapper) rend chaque coup de poing : 80 dégâts, plus 1 % de ta vie maximale. Demande à ton allié de surveiller pendant que tu frappes.",
   "pour": ["morts9"],
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1360, "quoi": "la pièce à éviter"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1378, "quoi": "80 dégâts par coup"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1408, "quoi": "les deux machines"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1416, "quoi": "un allié surveille"}],
   "groupe": "Farmer",

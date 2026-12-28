@@ -7,6 +7,8 @@ Une ligne par fait : le fait, pourquoi, quand il sert, ses limites, ses preuves,
     probable   une seule source sérieuse, ou une note de Helium (preuve de type « note »)
     contesté   les sources ne disent pas la même chose
     déduit     un raisonnement, que personne n'a dit ni montré
+apres_patchs dit si le fait tient toujours : confirmé (preuve plus récente que le dernier patch qui en parle), inchangé (preuve plus
+ancienne, aucune note de patch lue n'en parle), à revérifier. À chaque patch : lire ses notes, corriger, changer DERNIER_PATCH.
 Seuls les faits sûrs et récents partent dans la demande faite à Gemini (coach.py) : une erreur s'y répéterait dans chaque note.
 """
 import datetime as dt
@@ -16,6 +18,7 @@ from pathlib import Path
 ICI = Path(__file__).resolve().parent
 FICHIER = ICI / "notes" / "connaissances.json"
 CERTITUDES = ["sûr", "probable", "contesté", "déduit"]
+DERNIER_PATCH = "2026-11-29"  # dernier patch de Valve lu en entier (nouvelles Steam de Deadlock) ; le forum n'a plus rien depuis le 29/09
 JOURS = 60  # au-delà, un fait n'est plus envoyé tant qu'il n'a pas été revérifié
 
 
@@ -29,7 +32,7 @@ def perime(fait, jour=None):
 
 def consigne(faits=None, jour=None):
     """Les faits sûrs, à la fin de la demande faite à Gemini."""
-    surs = [f["fait"] for f in (lire() if faits is None else faits) if f["certitude"] == "sûr" and not perime(f, jour)]
+    surs = [f["fait"] for f in (lire() if faits is None else faits) if f["certitude"] == "sûr" and f["apres_patchs"] != "à revérifier" and not perime(f, jour)]
     if not surs:
         return ""
     return ("\n\nFaits du jeu déjà vérifiés, pour mieux comprendre ce que tu vois et entends :\n" + "\n".join(f"- {f}" for f in surs) +
@@ -48,9 +51,9 @@ def a_lire(faits):
             lignes += [f"- {nom} : {f[cle]}" for nom, cle in (("Pourquoi", "pourquoi"), ("Quand", "quand"), ("Limites", "limites")) if f[cle]]
             for p in f["preuves"]:
                 s = p.get("seconde")
-                ou = f"[{p['source']}, {s // 60}:{s % 60:02d}](https://youtu.be/{p['video']}?t={s})" if p["type"] == "vidéo" else p["source"]
-                lignes.append(f"- Preuve : {ou}, {p['dit']}")
-            lignes.append(f"- Vérifié le {f['verifie']}, patch du {f['patch']}")
+                ou = f"[{p['source']}, {s // 60}:{s % 60:02d}](https://youtu.be/{p['video']}?t={s})" if p["type"] == "vidéo" else f"[{p['source']}]({p['lien']})" if "lien" in p else p["source"]
+                lignes.append(f"- Preuve du {p['date']} : {ou}, {p['dit']}")
+            lignes.append(f"- Vérifié le {f['verifie']}, jusqu'au patch du {f['patch']} : {f['apres_patchs']}")
     return "\n".join(lignes) + "\n"
 
 
@@ -59,12 +62,7 @@ if __name__ == "__main__":
     coach.sorties_utf8()
     tous = lire()
     FICHIER.with_suffix(".md").write_text(a_lire(tous), encoding="utf-8")
-    try:
-        dernier = max(p["pub_date"][:10] for p in json.loads(coach.http(f"{coach.JEU}/patches")))
-    except (OSError, ValueError, KeyError):
-        dernier = ""
-        print("Liste des patchs illisible : seul l'âge des faits est contrôlé.")
     for f in tous:
-        if perime(f) or f["verifie"] < dernier:
-            print(f"À revérifier : {f['fait']} (vérifié le {f['verifie']}, dernier patch le {dernier or '?'})")
+        if perime(f) or f["patch"] < DERNIER_PATCH or f["apres_patchs"] == "à revérifier":
+            print(f"À revérifier : {f['fait']}")
     print(f"{len(tous)} faits, dont {sum(f['certitude'] == 'sûr' for f in tous)} sûrs.")

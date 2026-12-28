@@ -174,15 +174,13 @@ Vous perdez 100 PV chacun ? C'est celui qui récupère le plus vite qui a gagné
 
 Repère ces héros dès le début. Chacun demande une réponse différente.
 
-**Détails :** Rat King a l'air solide, mais il est faible en début de partie. Recule seulement quand il pose son ult : environ 400 dégâts. Silver est très forte en lane selon Midknight, surtout avec son ult ; sur la partie entière, elle ne gagne pas plus que les autres. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.
+**Détails :** Rat King a l'air solide, mais il est faible en début de partie. Recule seulement quand il pose son ult : environ 400 dégâts. Les héros changent avec les patchs : ces vidéos datent de l'automne 2026.
 
 **Erreur fréquente :** Jouer pareil contre tout le monde.
 
 ▶ [You Can't Just Farm (Midknight), 1:03](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=63s)  
 ▶ [You Can't Just Farm (Midknight), 7:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=465s)  
 ▶ [You Can't Just Farm (Midknight), 8:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=495s)  
-▶ [How to Position (Midknight), 5:45](https://www.youtube.com/watch?v=c32x_V3a6qk&t=345s)  
-▶ [How to Position (Midknight), 37:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2235s)  
 ▶ [The Only Lane Guide (Shotty), 6:15](https://www.youtube.com/watch?v=SNmByf4pHHs&t=375s)  
 
 ## 13. Blessé ? Prends les deux healing bats de ta lane
@@ -191,7 +189,7 @@ Repère ces héros dès le début. Chacun demande une réponse différente.
 
 Dès 2:30, passe par les deux healing bats les plus proches entre deux waves. Chacune rend 14 % de ta vie maximale en 4 secondes, puis revient 2 minutes plus tard.
 
-**Détails :** Elles servent aux deux équipes : celle que tu prends, l'ennemi ne l'a pas. Avec elles, un objet de soin en début de lane devient moins utile. Sur les lanes jaune et verte, deux sont proches de ton Guardian ; sur la bleue, une seule est vraiment près. Chiffres du patch du 26 novembre 2026.
+**Détails :** Elles servent aux deux équipes : celle que tu prends, l'ennemi ne l'a pas. Avec elles, un objet de soin en début de lane devient moins utile. Sur les lanes jaune et verte, deux sont proches de ton Guardian ; sur la bleue, une seule est vraiment près. Chiffres des patchs du 30 octobre et du 26 novembre 2026.
 
 **Erreur fréquente :** Rester blessé en lane, ou rentrer à la base, alors qu'un soin gratuit vole à côté.
 
@@ -240,7 +238,7 @@ L'un de vous quitte la lane environ 1 min 30 pour vider les caisses. L'autre tie
 
 *Général*
 
-Les orbes de souls restent 18 secondes. Tue d'abord les sbires, prends l'espace, puis récupère-les.
+Les orbes de souls restent plusieurs secondes au sol. Tue d'abord les sbires, prends l'espace, puis récupère-les.
 
 **Erreur fréquente :** Te précipiter sur une orbe et prendre des dégâts gratuits.
 
@@ -544,7 +542,7 @@ Celui qui tire le mieux de loin prend le pont. Celui qui a plus de vie et se bat
 
 N'y va pas tôt dans la partie. À partir de 8 minutes, prends plutôt les deux machines ensemble au fond de la jungle.
 
-**Détails :** Le Sinner's Sacrifice (la machine à frapper) rend chaque coup de poing : environ 80 dégâts, plus de 300 pour une série complète. Demande à ton allié de surveiller pendant que tu frappes.
+**Détails :** Le Sinner's Sacrifice (la machine à frapper) rend chaque coup de poing : 80 dégâts, plus 1 % de ta vie maximale. Demande à ton allié de surveiller pendant que tu frappes.
 
 **Erreur fréquente :** Y entrer trop tôt et ressortir avec 20 % de ta vie.
 
