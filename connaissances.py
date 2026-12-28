@@ -5,7 +5,8 @@
 Une ligne par fait : le fait, pourquoi, quand il sert, ses limites, ses preuves, le patch et le jour où il a été vérifié.
     sûr        deux preuves de sources différentes, dont une au moins qui ne vient pas de Gemini
     probable   une seule source sérieuse, ou une note de Helium (preuve de type « note »)
-    contesté   les sources ne disent pas la même chose
+    contesté   deux sources se contredisent sur la même situation et après le même patch. Comparer d'abord les dates et le contexte :
+               deux avis se complètent souvent, et un objet peu acheté ne contredit pas celui qui le conseille
     déduit     un raisonnement, que personne n'a dit ni montré
 apres_patchs dit si le fait tient toujours : confirmé (preuve plus récente que le dernier patch qui en parle), inchangé (preuve plus
 ancienne, aucune note de patch lue n'en parle), à revérifier. À chaque patch : lire ses notes, corriger, changer DERNIER_PATCH.

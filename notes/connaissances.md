@@ -145,8 +145,6 @@
 - Preuve du 2026-10-07 : [Shotty, 17:08](https://youtu.be/SNmByf4pHHs?t=1028), un sur le pont, un dessous
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
 
-## Contesté
-
 **Silver est très forte en lane.**
 - Pourquoi : Son combo enchaîne vite sur un kill.
 - Quand : Garde tes distances, même quand elle est à la moitié de sa vie.
@@ -155,10 +153,12 @@
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 49,9 % de victoires sur 8 632 parties
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
 
-**Billy est faible en début de lane.**
-- Limites : Les deux peuvent être vrais : faible en échange direct, utile dans un passage étroit. C'est déduit, pas vérifié.
+**Billy est faible dans l'échange à distance en début de lane, mais dangereux de près : il se place là où l'ennemi doit s'approcher, comme sous le pont du mid.**
+- Pourquoi : Le passage étroit amène l'ennemi à sa portée.
+- Quand : Au mid, avec un allié qui tire depuis le pont.
+- Limites : Les deux vidéos ont cinq jours d'écart, sans patch entre elles. « Dangereux de près » est l'avis d'un joueur, pas une phrase des vidéos. Billy a été un peu renforcé le 30/10.
 - Preuve du 2026-10-12 : [Average, 26:29](https://youtu.be/gqufCrjMaOY?t=1589), faible en lane
-- Preuve du 2026-10-07 : [Shotty, 17:46](https://youtu.be/SNmByf4pHHs?t=1066), bon sous le pont
+- Preuve du 2026-10-07 : [Shotty, 17:46](https://youtu.be/SNmByf4pHHs?t=1066), bon exemple de héros à mettre sous le pont
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
 
 **En fin de partie, Paradox peut passer aux bombes avec Escalating Exposure et Echo Shard.**
