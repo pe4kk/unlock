@@ -82,7 +82,7 @@
     }));
   }
   $("logo").onclick = e => { e.preventDefault(); retour = null; aller("nouveautes"); enHaut(0); };
-  $("retour").onclick = () => { const vers = retour?.ouvert; revenir(); history.replaceState(null, "", `#/${encodeURIComponent(vers)}`); };
+  $("retour").onclick = () => { if (retourSurPlace()) return; const vers = retour?.ouvert; revenir(); history.replaceState(null, "", `#/${encodeURIComponent(vers)}`); };
   document.body.classList.add("telephone");
   if (PUBLIQUE) document.body.classList.add("publique");
   pret();

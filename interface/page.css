@@ -228,9 +228,10 @@ span.case{display:inline-grid;place-items:center;overflow:hidden;flex:none;width
 /* Dans la liste, la leçon passe avant le résultat. */
 .rangee .pastille{background:none!important;padding:0;color:var(--bien);border:0}.rangee .pastille.d{color:var(--mal)}.rangee .mot{color:var(--clair)}
 .rangee .jauge{grid-template-columns:1fr auto}.rangee .jauge small{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.rangee .jauge .piste{height:6px}.rangee{position:relative}
-.pourquoi .mots-cles{display:block;margin:8px 0}.pourquoi .mots-cles>span{margin-right:8px}
+.pourquoi button.mots-cles{display:grid;grid-template-columns:auto 1fr 12px;gap:12px;width:100%;min-height:48px;padding:8px 4px 8px 0;margin:0;text-align:left;font-weight:400;border-top:1px solid var(--trait);border-radius:0}.pourquoi button.mots-cles:hover{background:var(--survol)}.pourquoi .mots-cles>.sens{all:unset;color:var(--texte);line-height:1.35}.pourquoi .mots-cles::after{content:"";width:8px;height:8px;border:solid var(--or);border-width:2px 2px 0 0;transform:rotate(45deg)}.pourquoi p+.mots-cles{margin-top:14px}.vise{box-shadow:0 0 0 3px var(--or)!important;border-radius:6px}.vise:focus{outline:0}
+.tuile>.combats{list-style:none;margin:0;padding:0}.tuile>.combats li{margin:0;display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--trait)}.combats small{color:var(--doux);font-size:15px}.combats .bien span{color:var(--bien)}.combats .mal span{color:var(--mal)}
 .videos{margin-top:0}
-@media(max-width:900px){.but-court>span{flex:1 1 100%}.kda{font-size:19px}.pourquoi .mots-cles{line-height:1.7}}
+@media(max-width:900px){.but-court>span{flex:1 1 100%}.kda{font-size:19px}}
 @media(max-width:600px){.bandeau:has(.avancee)>.fond{opacity:.25}.bandeau:has(.avancee)::before{background:none}.bandeau:has(.avancee)>.affiche{height:150px;right:-22px;opacity:1}.bandeau:has(.avancee) .avancee{padding:12px 0 0;background:none;max-width:228px;gap:8px}.bandeau .suivi{gap:6px}.bandeau .suivi li{width:38px;height:38px}}
 @media(min-width:601px) and (max-width:900px){.bandeau:has(.avancee)>div{max-width:74%}.bandeau:has(.avancee)>.affiche{opacity:1;right:-24px}}
 @media(max-width:360px){.conseil>summary{grid-template-columns:64px minmax(0,1fr) 14px;gap:10px}.apercu{width:64px;height:64px}.conseil summary b{font-size:18px;overflow-wrap:break-word}}

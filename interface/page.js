@@ -342,7 +342,9 @@ function avance(p) {
   for (let t = 600; t <= fin; t += 600) s.append(texteSvg(`${t / 60} min`, X(t), HT - 6, {class: "axe"}));
   s.append(trait("polyline", {points: pts.map(q => `${X(q[0])},${Y(q[1])}`).join(" "), fill: "none", stroke: "var(--texte)", "stroke-width": 2, "stroke-linejoin": "round"}));
   for (const [t, v] of [[a, q.avant], [z, q.apres]]) s.append(trait("circle", {cx: X(t), cy: Y(v), r: 5, fill: v >= 0 ? COULEURS.bien : COULEURS.mal, stroke: "#192225", "stroke-width": 2}));
-  return el("section", "tuile", el("h3", "", "L'avance de ton équipe"), el("p", "note", "Souls de ton équipe moins souls de la leur. En couleur, le tournant."), el("div", "graphique", s));
+  const t = el("section", "tuile", el("h3", "", "L'avance de ton équipe"), el("p", "note", "Souls de ton équipe moins souls de la leur. En couleur, le tournant."), el("div", "graphique", s));
+  t.dataset.preuve = "avance";
+  return t;
 }
 const SOURCES = {sbires: ["Sbires", "sbire"], jungle: ["Jungle", "monstre"], caisses: ["Caisses", "caisse"], objectifs: ["Bonus d'équipe", "urne"], kills: ["Kills", "crane"], structures: ["Structures", "walker"]};
 JEU.crane = "shop/images/minimap/boss_marker_neutral";
@@ -404,7 +406,39 @@ function aRetenir(p, q) {
     : lien ? [el("p", "but", lien)] : [el("p", "but", "Refais pareil")];
   return el("section", "retenir", el("p", "sur", "La prochaine fois"), ...quoi,
     n ? el("div", "pourquoi", el("h3", "", n.niveau >= 2 ? "Pourquoi revoir cette partie" : "Pas besoin de la revoir en entier"), jauge(n), el("p", "", n.raisons.length ? n.raisons.map(x => `${x}.`).join(" ") : "Partie sans suspense ni erreur marquante."),
-      ...(q.mots_cles ?? []).map(([mot, ton, sens]) => el("p", "mots-cles", el("span", ton, mot), ` ${sens[0].toUpperCase()}${sens.slice(1)}`))) : null);
+      ...(q.mots_cles ?? []).map(([mot, ton, sens]) => { const b = bouton("mots-cles", () => versPreuve(p, mot, ton, b), el("span", ton, mot), el("span", "sens", `${sens[0].toUpperCase()}${sens.slice(1)}`)); return b; })) : null);
+}
+// Toucher un mot clé mène à ce qui le prouve dans la page : les choix, les morts ou les chiffres concernés, tous encadrés.
+const PREUVES = {lane: "lane", structures: "structures", "dégâts": "degats", passif: "participation", "team fight": "combats", farm: "farm", jungle: "farm"};
+const DES_CHOIX = {"combats forcés mal": ["mauvais_combat"], "occasions mal": ["avance_perdue", "carte_ouverte"], "occasions bien": ["avance_prise"]};
+let surPlace = null;  // d'où l'on est parti, pour y revenir sans changer de page
+function oublier() { surPlace = null; for (const e of document.querySelectorAll(".vise")) e.classList.remove("vise"); }
+function versPreuve(p, mot, ton, depart) {
+  oublier();
+  const page = $("partie"), liste = page.querySelector("ol.morts"), genres = DES_CHOIX[`${mot} ${ton}`];
+  let cibles = genres ? [...page.querySelectorAll("[data-choix]")].filter(e => genres.includes(p.choix[e.dataset.choix].genre))
+    : mot === "placement" ? [...liste?.children ?? []].filter((_, i) => p.morts[i].verdict?.genre === "evitable")
+    : mot === "survie" ? [$("p-morts")] : [page.querySelector(`[data-preuve="${PREUVES[mot] ?? "avance"}"]`)];
+  cibles = cibles.filter(Boolean);
+  if (!cibles.length) cibles = [$("p-resume")].filter(Boolean);
+  if (!cibles.length) return;
+  for (const c of cibles) { c.classList.add("vise"); for (let d = c; d; d = d.parentElement?.closest("details")) if (d.localName === "details") d.open = true; }
+  if (mot === "placement" && cibles[0].parentElement === liste && !cibles[0].classList.contains("choisie")) cibles[0].querySelector(".ouvre").click();
+  surPlace = {y: scrollY, depart};
+  $("retour").hidden = false; $("retour").firstElementChild.textContent = "← Retour aux mots clés";
+  cibles[0].tabIndex = -1; cibles[0].focus({preventScroll: true}); cibles[0].scrollIntoView({block: "start"});
+}
+// Les chiffres derrière les mots clés, quand la page ne les montre pas déjà ailleurs.
+function preuves(p, q) {
+  const mots = p.comptee ? q?.mots_cles ?? [] : [], lane = mots.find(m => m[0] === "lane"), team = mots.find(m => m[0] === "team fight")?.[3];
+  const conseil = (k, ton) => { const lien = ton === "mal" && lienPour(k, p.heros, undefined, etatDeLane(p)); return lien ? el("p", "", "Le conseil : ", lien) : null; };
+  const tuile = (nom, titre, ...contenu) => { const t = el("section", "tuile", el("h3", "", titre), ...contenu); t.dataset.preuve = nom; return t; };
+  const seules = mots.filter(m => ["structures", "dégâts", "passif"].includes(m[0])).map(([mot, ton]) => [PREUVES[mot], ton]).filter(([k]) => p.mesures[k] && !manque(p).includes(k));
+  const l = [lane && tuile("lane", "Ta lane à 9 min", ...["souls9", "sbires9", "jungle9", "caisses9"].filter(k => p.mesures[k]).map(k => comparaison(k, p.mesures[k])), conseil("souls9", lane[1])),
+    team?.length && tuile("combats", team.every(c => !c[3]) ? "Les combats perdus sans toi" : "Tes combats à plusieurs", el("ul", "combats", ...team.map(([t, tues, perdus, avec]) =>
+      el("li", tues > perdus ? "bien" : perdus > tues ? "mal" : "", el("b", "", horloge(t)), el("span", "", `${pluriel(tues, "kill")}, ${pluriel(perdus, "mort")}`), el("small", "", avec ? "avec toi" : "sans toi"))))),
+    ...seules.map(([k, ton]) => tuile(k, MESURES[k], comparaison(k, p.mesures[k], ""), conseil(k, ton)))].filter(Boolean);
+  return l.length ? el("div", "tuiles paires", ...l) : null;
 }
 // Ta lane à 9 min : un conseil de lane gagnée ne sert à rien quand elle est perdue.
 const etatDeLane = p => { const l = p.mesures?.souls9; return l ? l[0] >= 1.1 * l[1] ? "gagnee" : l[0] <= .9 * l[1] ? "perdue" : "egale" : null; };
@@ -433,11 +467,13 @@ function deplacements(moi, heros, parties = 1) {
     el("p", "note", `Après 7 min, hors combat et hors zipline${parties > 1 ? `, en moyenne sur ${parties} parties` : ""}.`));
 }
 // Ce qui a manqué dans la partie, avec le conseil qui y répond. Les morts ont déjà le leur, juste au-dessus.
+const manque = p => p.revue.filter(k => !["isolee", "inferiorite", "enchainee", "morts"].includes(k));
 function revue(p) {
-  const l = p.revue.filter(k => !["isolee", "inferiorite", "enchainee", "morts"].includes(k));
+  const l = manque(p);
   if (!p.comptee || !l.length) return null;
   return el("section", "tuile", el("h3", "", "Ce qui a manqué"), ...l.map(k => {
     const lien = lienPour(k, p.heros, undefined, etatDeLane(p)), bloc = comparaison(k, p.mesures[k]);
+    bloc.dataset.preuve = k;
     if (lien) bloc.append(el("p", "", "Le conseil : ", lien));
     return bloc;
   }));
@@ -496,12 +532,14 @@ function farm(p) {
   const {lignes, qui, mots} = p.farm_lu, net = (k, a, b) => b && Math.abs(a - b) / b >= .15 ? (a > b) === (k !== "trou") ? "bien" : "mal" : "";
   const table = el("div", "table", el("table", "farm", el("thead", "", el("tr", "", el("th"), ...lignes.map(l => el("th", "", l.quand)))),
     el("tbody", "", ...FARM.filter(([k]) => lignes.some(l => l[k])).map(([k, nom, ecrire]) => el("tr", "", el("td", "", nom), ...lignes.map(l => el("td", net(k, ...(l[k] ?? [0, 0])), l[k] ? ecrire(l[k][0]) : "–", l[k] ? el("small", "", ecrire(l[k][1])) : null)))))));
-  return Object.assign(el("section", "tuile large", el("h3", "", "Ton farm"), ...(mots.length ? mots : ["Rien de net à corriger dans ton farm."]).map(m => el("p", "", ...riche(m))),
+  const t = Object.assign(el("section", "tuile large", el("h3", "", "Ton farm"), ...(mots.length ? mots : ["Rien de net à corriger dans ton farm."]).map(m => el("p", "", ...riche(m))),
     plier("farm", "Voir les chiffres", el("p", "note", `En grand : toi. En petit : ${qui}.`), table)), {id: "p-farm"});
+  t.dataset.preuve = "farm";
+  return t;
 }
 // Résumé, choix, morts et farm se lisent ; les chiffres attendent, repliés.
-function partie(p) {
-  const chiffres = Object.assign(plier("chiffres", "Tous les chiffres de la partie", courbe(p), ...details(p)), {id: "p-chiffres"});
+function partie(p, q) {
+  const chiffres = Object.assign(plier("chiffres", "Tous les chiffres de la partie", preuves(p, q), courbe(p), ...details(p)), {id: "p-chiffres"});
   chiffres.classList.add("projet");
   return [p.comptee ? null : el("p", "note", "Partie spéciale ou non comptée : elle n'entre pas dans ton profil ni dans ton objectif."),
     global(p), choix(p), mortsDeLaPartie(p), farm(p), chiffres].filter(Boolean);
@@ -586,7 +624,7 @@ function pageDePartie(p) {
   const avant = i > 0 ? l[i - 1] : null;
   const pas = () => el("nav", "pas-a-pas", ...(parUtilite() ? [vers(avant, "← Plus utile"), bouton("second", versListe, "Toutes"), vers(l[i + 1], "Suivante à revoir →")]
     : [vers(l[i + 1], "← Plus ancienne"), bouton("second", versListe, "Toutes"), vers(avant, "Plus récente →")]));
-  const blocs = partie(p), seule = l.length < 2;  // la page publique n'a qu'un exemple : pas de voisine
+  const blocs = partie(p, l[i]), seule = l.length < 2;  // la page publique n'a qu'un exemple : pas de voisine
   return [seule ? null : pas(), p.inventee ? el("p", "avis-exemple", "Partie inventée, pour te montrer. Les tiennes auront la même page.") : null, el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", p.heros), el("p", "note", jour(p))), bilan(p)), aRetenir(p, l[i]), sommaire(blocs), ...blocs, seule ? bouton("second", versListe, p.inventee ? "Voir mes parties" : "Toutes") : pas()].filter(Boolean);
 }
 function versListe() {
@@ -1170,7 +1208,7 @@ function ouvrir(nom) {
     return b;
   })));
   $("conseils").replaceChildren(...contenu);
-  $("retour").hidden = !retour;
+  oublier(); $("retour").hidden = !retour;
   if (retour) $("retour").firstElementChild.textContent = /^partie/.test(retour.ouvert) ? "← Retour à la partie" : "← Retour";
 }
 // Chaque onglet a son adresse : Précédent et Recharger marchent comme sur un site. Avec « / », elle ne désigne
@@ -1183,7 +1221,14 @@ function revenir() {
   scrollTo({top: r.y, behavior: "instant"});
   [...document.querySelectorAll("[data-vers]")].filter(b => b.dataset.vers === r.titre)[r.rang]?.focus({preventScroll: true});
 }
-$("retour").onclick = () => history.back();
+// Le retour vers les mots clés reste dans la page : rien à recharger.
+function retourSurPlace() {
+  if (!surPlace) return false;
+  const {y, depart} = surPlace;
+  oublier(); $("retour").hidden = !retour; scrollTo({top: y}); depart.focus({preventScroll: true});
+  return true;
+}
+$("retour").onclick = () => { retourSurPlace() || history.back(); };
 addEventListener("popstate", () => { perdu = ""; if (retour?.ouvert === adresse()) revenir(); else { const id = idPartie(ouvert); retour = null; ouvrir(adresse()); if (id && ouvert === "parties") surLaListe(id); else if (idPartie(ouvert)) enHaut(0); } });
 ouvert = adresse();
 if (location.hash && !location.hash.startsWith("#/")) history.replaceState(null, "", `#/${encodeURIComponent(ouvert)}`);  // un vieux favori

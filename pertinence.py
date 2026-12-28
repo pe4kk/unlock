@@ -72,7 +72,8 @@ BIEN, MAL, NEUTRE = "bien", "mal", "neutre"
 
 
 def mots_cles(b):
-    """Trois mots au plus, du plus net au moins net : [mot, ton, ce que ça veut dire]. Au moins un reproche et un compliment s'il y en a."""
+    """Trois mots au plus, du plus net au moins net : [mot, ton, ce que ça veut dire]. Au moins un reproche et un compliment s'il y en a.
+    « team fight » donne aussi ses combats : [début, tués, perdus, avec toi]. La page les liste quand on touche le mot."""
     c, mes = b.get("chronique"), b["mesures"]
     if not b["comptee"] or not c or not b.get("avances"):
         return []
@@ -97,12 +98,14 @@ def mots_cles(b):
     if len(grands) >= 4:
         manques = [f for f in grands if f not in dedans and f["perdus"] > f["tues"]]
         gagnes = sum(f["tues"] > f["perdus"] for f in dedans)
+        def liste(l):
+            return [[f["debut"], f["tues"], f["perdus"], f in dedans] for f in l]
         if len(manques) >= 3 and len(manques) > .35 * len(grands):
-            mots.append((1 + .3 * len(manques), "team fight", MAL, f"{len(manques)} combats perdus sans toi"))
+            mots.append((1 + .3 * len(manques), "team fight", MAL, f"{len(manques)} combats perdus sans toi", liste(manques)))
         elif len(dedans) >= 4 and gagnes >= .7 * len(dedans):
-            mots.append((1.2 * gagnes / len(dedans) + .3, "team fight", BIEN, f"{gagnes} combats gagnés sur {len(dedans)} avec toi"))
+            mots.append((1.2 * gagnes / len(dedans) + .3, "team fight", BIEN, f"{gagnes} combats gagnés sur {len(dedans)} avec toi", liste(dedans)))
         elif len(dedans) >= 4 and gagnes <= .3 * len(dedans):
-            mots.append((1.6 - gagnes / len(dedans), "team fight", MAL, f"{gagnes or 'aucun'} combat{'s' if gagnes > 1 else ''} gagné{'s' if gagnes > 1 else ''} sur {len(dedans)} avec toi"))
+            mots.append((1.6 - gagnes / len(dedans), "team fight", MAL, f"{gagnes or 'aucun'} combat{'s' if gagnes > 1 else ''} gagné{'s' if gagnes > 1 else ''} sur {len(dedans)} avec toi", liste(dedans)))
 
     genres = [m["genre"] for m in b.get("moments") or []]
     if (n := genres.count("mauvais_combat")) >= 2:
@@ -144,12 +147,12 @@ def mots_cles(b):
     for ton in (BIEN, MAL):  # une défaite a aussi ses réussites, une victoire ses défauts
         if len(choisis) == 3 and not any(m[2] == ton for m in choisis) and (autre := next((m for m in mots if m[2] == ton), None)):
             choisis[2] = autre
-    return [[mot, ton, texte] for _, mot, ton, texte in choisis]
+    return [list(m[1:]) for m in choisis]
 
 
 def lecon(mots):
     """La leçon de la partie en une phrase, tirée du reproche le plus net, sinon du premier mot : {mot, ton, texte}."""
     if not mots:
         return None
-    mot, ton, texte = next((m for m in mots if m[1] == MAL), mots[0])
+    mot, ton, texte, *_ = next((m for m in mots if m[1] == MAL), mots[0])
     return {"mot": mot, "ton": ton, "texte": f"{texte[0].upper()}{texte[1:]}."}
