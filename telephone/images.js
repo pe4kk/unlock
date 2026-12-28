@@ -3,7 +3,7 @@ const {chromium} = require("playwright");
 (async () => {
   const [, , adresse, sortie] = process.argv, vues = new Set(), b = await chromium.launch();
   await Promise.all([390, 1240].map(async width => {
-    const p = await b.newPage({viewport: {width, height: 900}});
+    const p = await b.newPage({locale: "fr-FR", viewport: {width, height: 900}});
     p.on("request", r => { if (/^https:/.test(r.url())) vues.add(r.url()); });
     p.on("pageerror", e => { console.error("ERREUR", e.message); process.exitCode = 1; });
     await p.route(/^https:/, r => r.fulfill({status: 200, contentType: "image/svg+xml", body: "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='9'/>"}));

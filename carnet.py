@@ -2,6 +2,7 @@
 
     notes/carnet.json        la liste des vidéos regardées (écrite par nuage.py)
     notes/videos/<id>.json   une vidéo et ses notes
+    notes/anglais/<id>.json  l'anglais de ces notes : {"texte français": "texte anglais"} (écrit par traduction.py)
 
 Sur le PC, ces fichiers sont copiés dans les données d'Unlock : le carnet s'ouvre même sans Internet.
 """
@@ -13,6 +14,8 @@ import re
 import time
 import urllib.error
 import urllib.request
+
+import langue
 
 EN_LIGNE = "https://raw.githubusercontent.com/pe4kk/unlock/main/notes/"
 TAILLE = 3_000_000  # octets
@@ -84,11 +87,11 @@ def video_valide(contenu):
                        for f in contenu["fiches"] if isinstance(f, dict) and _nombre(f.get("seconde")) is not None and _texte(f, "conseil")]}
 
 
-def lire(dossiers, video=None):
-    """Le contenu du premier de ces dossiers qui a la liste, ou les notes d'une vidéo. None s'il n'y a rien."""
+def lire(dossiers, video=None, anglais=False):
+    """Le contenu du premier de ces dossiers qui a la liste, les notes d'une vidéo, ou leur anglais. None s'il n'y a rien."""
     for d in dossiers:
         try:
-            return (d / "videos" / f"{video}.json" if video else d / "carnet.json").read_bytes()
+            return (d / ("anglais" if anglais else "videos") / f"{video}.json" if video else d / "carnet.json").read_bytes()
         except OSError:
             continue
     return None
@@ -124,6 +127,7 @@ def telecharger(dossier):
                 if entree(contenu)["empreinte"] != e["empreinte"]:
                     raise ValueError("la liste et les notes ne vont pas encore ensemble")
                 ecrire(fichier, propre)
+                (dossier / "anglais" / fichier.name).unlink(missing_ok=True)  # à reprendre avec les nouvelles notes
             except (OSError, ValueError, KeyError, TypeError, AttributeError, RecursionError, http.client.HTTPException) as x:
                 if reseau:
                     print(f"Notes de {e['id']} non téléchargées : {type(x).__name__} {x}")
@@ -131,6 +135,11 @@ def telecharger(dossier):
                 complet, e = False, anciennes.get(e["id"]) if fichier.exists() else None
         if e:
             gardees.append(e)
+            if e["notes"] and reseau and not (dossier / "anglais" / fichier.name).exists():
+                try:
+                    ecrire(dossier / "anglais" / fichier.name, langue.valide(_telecharger(f"anglais/{fichier.name}")))
+                except (OSError, ValueError, RecursionError, http.client.HTTPException):
+                    pass  # pas encore traduite : les notes restent en français
     if gardees:
         ecrire(dossier / "carnet.json", gardees)
     return complet

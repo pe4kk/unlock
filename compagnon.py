@@ -29,6 +29,7 @@ import analyse
 import carnet
 import coach
 import direct
+import langue
 import moteur
 import reglages
 import relecture
@@ -41,7 +42,8 @@ ARRET = coach.DONNEES / "arret"
 PAUSE = 5
 # Règles rédigées dans le cloud à partir des vidéos.
 REGLES_EN_LIGNE = "https://raw.githubusercontent.com/pe4kk/unlock/main/notes/regles/"
-TAILLE_REGLES = 200_000   # octets
+ANGLAIS_EN_LIGNE = "https://raw.githubusercontent.com/pe4kk/unlock/main/interface/anglais/conseils.json"
+TAILLE_REGLES, TAILLE_ANGLAIS = 200_000, 2_000_000   # octets
 CARTE = "https://assets-bucket.deadlock-api.com/assets-api-res/images/maps/minimap_midtown_mid.png"
 ETUDE = json.loads((coach.ICI / "notes" / "etude.json").read_text("utf-8"))  # ce que les parties des meilleurs montrent, à confirmer ou non
 REPERES = json.loads((coach.ICI / "notes" / "reperes.json").read_text("utf-8"))["heros"]  # déplacements des très bons joueurs
@@ -177,6 +179,18 @@ def telecharger_regles(heros, dossier):
             print(f"Règles en ligne injoignables : {type(e).__name__} {e}")
             return recues, False
     return recues, True
+
+
+def telecharger_anglais(dossier):
+    """L'anglais des conseils, qui changent sans mise à jour. Au moindre doute, celui en place reste."""
+    try:
+        with urllib.request.urlopen(ANGLAIS_EN_LIGNE, timeout=20) as r:
+            brut = r.read(TAILLE_ANGLAIS + 1)
+        if len(brut) > TAILLE_ANGLAIS:
+            raise ValueError("fichier trop gros")
+        carnet.ecrire(dossier / "conseils.json", langue.valide(brut))
+    except (OSError, ValueError, RecursionError, http.client.HTTPException) as e:
+        print(f"Anglais non téléchargé : {type(e).__name__} {e}")
 
 
 # ---------------------------------------------------------------- images
@@ -433,6 +447,8 @@ class Compagnon:
         if time.time() < self.prochaines_regles:
             return
         _, joignable = telecharger_regles(self.config["heros"], self.dossier_regles)
+        if joignable:
+            telecharger_anglais(coach.DONNEES / "anglais")
         self.prochaines_regles = time.time() + (6 * 3600 if joignable else 300)
 
     def actualiser_images(self):
@@ -481,10 +497,14 @@ class Compagnon:
             print(f"Image indisponible : {e}")
         return str(fichier) if fichier.exists() else None
 
+    def parler(self):
+        """La langue de la pop-up : elle traduit elle-même ses textes, juste avant de les afficher."""
+        return {"langue": self.config.get("direct", {}).get("langue", "fr"), "anglais": str(coach.DONNEES / "anglais")}
+
     def prevenir(self, mort):
         """Explique une mort en direct et affiche la pop-up. Sans mort : confirme que la partie est suivie."""
         reglages = self.config.get("direct", {})
-        contenu = {"titre": "Unlock suit ta partie", "duree": 7, "cote": reglages.get("cote", "droite"),
+        contenu = {"titre": "Unlock suit ta partie", "duree": 7, "cote": reglages.get("cote", "droite"), **self.parler(),
                    "sous_titre": "Après chaque mort, je t'explique quoi corriger."}
         if mort:
             partie = self.direct.etat.get("partie")
@@ -597,7 +617,7 @@ class Compagnon:
         try:
             p = direct.montrer({
                 "titre": "12:34, tué par Haze", "sous_titre": "Exemple : ta vraie pop-up ressemblera à ça", "duree": 10,
-                "cote": self.config.get("direct", {}).get("cote", "droite"), "carte": [.5, .4], "sud": True,
+                "cote": self.config.get("direct", {}).get("cote", "droite"), **self.parler(), "carte": [.5, .4], "sud": True,
                 "fond": self.fichier("carte", CARTE), "image": self.portrait("Haze"),
                 "points": [{"titre": "Seul contre 2", "texte": "Aucun allié assez près pour t'aider."}]})
         except OSError as e:
@@ -634,6 +654,9 @@ def servir(compagnon, port=PORT):
         if f.suffix in genres:
             pages[f"/interface/{f.name}"] = f.read_bytes(), genres[f.suffix]
 
+    for f in langue.ANGLAIS.glob("*.json"):
+        pages[f"/interface/anglais/{f.name}"] = f.read_bytes(), "application/json"
+
     notes = coach.DONNEES / "notes", coach.ICI / "notes"  # la copie à jour, sinon celle livrée avec le programme
 
     class Reponse(BaseHTTPRequestHandler):
@@ -643,8 +666,10 @@ def servir(compagnon, port=PORT):
                 return self.send_error(403)
             if self.path == "/etat.json":
                 corps, genre = json.dumps({**compagnon.etat, "direct": compagnon.en_direct()}).encode(), "application/json"
-            elif m := re.fullmatch(rf"/carnet(?:/({carnet.IDENTIFIANT}))?\.json", self.path):
-                corps, genre = carnet.lire(notes, m[1]), "application/json"
+            elif self.path == "/interface/anglais/conseils.json":  # avec les conseils arrivés depuis la dernière mise à jour
+                corps, genre = json.dumps(langue.lire(coach.DONNEES / "anglais")).encode(), "application/json"
+            elif m := re.fullmatch(rf"/carnet(?:/({carnet.IDENTIFIANT})(\.en)?)?\.json", self.path):
+                corps, genre = carnet.lire(notes, m[1], bool(m[2])), "application/json"
                 if corps is None:
                     return self.send_error(404)
             elif m := re.fullmatch(r"/partie/(\d{1,12})\.json", self.path):

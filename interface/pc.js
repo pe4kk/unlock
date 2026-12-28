@@ -48,6 +48,7 @@ addEventListener("DOMContentLoaded", () => {  // après apparence.js, qui crée 
   }
   function dessiner(d) {
     const popup = Object.assign(el("input", ""), {type: "checkbox", id: "popup-active", checked: d.reglages.popup !== false}), cote = el("select", "");
+    if ((d.reglages.langue ?? "fr") !== LANGUE) envoyer({action: "regler", choix: {langue: LANGUE}}).catch(() => { /* au prochain passage */ });  // la pop-up parle comme la page
     popup.onchange = () => regler({popup: popup.checked});
     cote.setAttribute("aria-label", "Côté de l'écran"); cote.append(new Option("À droite de l'écran", "droite"), new Option("À gauche de l'écran", "gauche"));
     cote.value = d.reglages.cote ?? "droite"; cote.onchange = () => regler({cote: cote.value});

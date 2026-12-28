@@ -9,6 +9,8 @@ import sys
 import tkinter as tk
 from tkinter import font
 
+import langue
+
 FOND, TEXTE, DOUX, OR, MAL, ALLIE = "#0f1618", "#f0eadc", "#aab5b2", "#e8b64c", "#f08573", "#5aa9e6"
 LARGEUR = 430
 
@@ -35,8 +37,11 @@ def construire(racine, contenu):
     def u(n):
         return round(n * e)
 
+    dire = langue.livre(contenu.get("anglais")).traduire if contenu.get("langue") == "en" else str
+
     def ligne(parent, texte, taille, couleur, place, gras=False, dessous=0, mini=None):
         """mini : rétrécit jusqu'à cette taille pour tenir sur une seule ligne."""
+        texte = dire(texte)
         police = font.Font(family="Segoe UI", size=-u(taille), weight="bold" if gras else "normal")
         while mini and taille > mini and police.measure(texte) > place:
             taille -= 1
@@ -112,7 +117,7 @@ def mini_carte(parent, contenu, cote):
     c.image = carte
     c.create_image(cote / 2, cote / 2, image=carte)
     x, y, r = bord + x * l, bord + y * l, cote / 16
-    c.create_text(cote / 2, cote - 2, text="Ta base", fill=TEXTE, font=("Segoe UI", -round(cote / 11)), anchor="s")
+    c.create_text(cote / 2, cote - 2, text="Your base" if contenu.get("langue") == "en" else "Ta base", fill=TEXTE, font=("Segoe UI", -round(cote / 11)), anchor="s")
     c.create_oval(x - 2 * r, y - 2 * r, x + 2 * r, y + 2 * r, outline=MAL, width=2)
     c.create_oval(x - r, y - r, x + r, y + r, fill=MAL, outline=FOND, width=2)
     return c
