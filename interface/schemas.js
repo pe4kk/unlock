@@ -57,11 +57,12 @@ const imageDuJeu = nom => Object.hasOwn(JEU, nom) ? `${BASE}${JEU[nom]}.webp` : 
 const GARDIEN = {large: 42, haut: 61, pieds: .88, tete: 47};
 const POSES = ["repos", "course", "tir", "slide", "sort", "mort"], FIGURINE = {taille: 66, pieds: .68, tete: 41, badge: 10.5};
 // window.FIGURINES_HEROS : un héros peut avoir sa propre planche, {Héros: {image, taille, pieds, tete}}. Aucune n'est dans le dépôt : voir telephone/LISEZMOI.md.
+const caseDe = (pose, dx, dy) => `${(Math.round(Math.atan2(-dy, dx) / (Math.PI / 4)) + 8) % 8} ${Math.max(0, POSES.indexOf(pose))} 1 1`;
 function figurine(camp, pose, dx, dy, x, y, heros) {
-  const propre = window.FIGURINES_HEROS?.[heros], {taille: t, pieds} = propre ?? FIGURINE, d = (Math.round(Math.atan2(-dy, dx) / (Math.PI / 4)) + 8) % 8;
+  const propre = window.FIGURINES_HEROS?.[heros], {taille: t, pieds} = propre ?? FIGURINE;
   // Une planche de héros n'a pas la couleur de son camp : c'est le cercle au sol qui la donne.
   return trait("g", {}, trait("ellipse", {cx: x, cy: y, rx: pose === "mort" ? 21 : 12, ry: pose === "mort" ? 12 : 7.5, fill: "#05080a", "fill-opacity": .5, ...(propre && {stroke: COULEURS[camp], "stroke-width": 2})}),
-    trait("svg", {x: x - t / 2, y: y - t * pieds, width: t, height: t, viewBox: `${d} ${Math.max(0, POSES.indexOf(pose))} 1 1`},
+    trait("svg", {x: x - t / 2, y: y - t * pieds, width: t, height: t, viewBox: caseDe(pose, dx, dy)},
       trait("image", {href: VUES3D + petite3D(propre?.image ?? `figurines-${camp}.webp`), width: 8, height: POSES.length, preserveAspectRatio: "none"})));
 }
 const COULEURS = {toi: "#e8b64c", allie: "#5aa9e6", ennemi: "#ef6f5c", neutre: "#c3cac7", bien: "#6cc79a", mal: "#ef6f5c", violet: "#a77bd8"};
@@ -297,6 +298,15 @@ function scene(s, ctx) {
   return svg;
 }
 
+// Un portrait et sa barre de vie, posés en (0, 0) : on les déplace ensuite. Les ennemis sont carrés, les alliés ronds.
+function jeton(qui, nom, r, ctx, defs, id) {
+  const c = COULEURS[qui], forme = plus => qui === "ennemi" ? trait("rect", {x: -r, y: -r, width: 2 * r, height: 2 * r, rx: 4, ...plus}) : trait("circle", {r, ...plus});
+  defs.append(trait("clipPath", {id}, forme({})));
+  const vie = trait("rect", {x: -12, y: -r - 6, height: 3, width: 24, fill: qui === "ennemi" ? COULEURS.ennemi : COULEURS.bien}), croix = trait("path", {d: `M${-r * .75} ${-r * .75}l${1.5 * r} ${1.5 * r}m0 ${-1.5 * r}l${-1.5 * r} ${1.5 * r}`, stroke: "#fff", "stroke-width": 3, "stroke-linecap": "round"});
+  const barre = trait("g", {}, trait("rect", {x: -13, y: -r - 7, width: 26, height: 5, rx: 1, fill: "#10171a"}), vie), portrait = vignetteSvg(ctx.portraits?.[nom], 0, 0, 2 * r, 2 * r, {"clip-path": `url(#${id})`});
+  const g = trait("g", {}, trait("title", {}, nom), forme({fill: "#4a6067"}), portrait, forme({fill: "none", stroke: c, "stroke-width": qui === "toi" ? 3.5 : 2.5}), barre, croix);
+  return {g, vie, barre, croix, r};
+}
 // Une scène rejouée : la carte ne bouge pas, les joueurs s'y déplacent avec le curseur. Le film vient de decisions.filmer : par joueur et
 // par image, cinq signes (x, y, vie en base 36). figee : la scène dessinée, montrée tant qu'on ne touche pas au curseur.
 const IMAGE = 2, SAUT = .18, VITESSE = 2.5;  // secondes entre deux images ; plus loin, c'est une téléportation ; vitesse de lecture
@@ -333,12 +343,7 @@ function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
     const defs = trait("defs", {}), id = `f${++numeroSvg}`; calque = trait("g", {}); trace = trait("polyline", {fill: "none", stroke: COULEURS.toi, "stroke-width": 3.5, "stroke-linejoin": "round", "stroke-linecap": "round", opacity: .75});
     svg.append(defs, trace, calque);
     pions = joueurs.map((j, n) => {
-      const r = j.qui === "toi" ? 14 : 12.5, c = COULEURS[j.qui], forme = plus => j.qui === "ennemi" ? trait("rect", {x: -r, y: -r, width: 2 * r, height: 2 * r, rx: 4, ...plus}) : trait("circle", {r, ...plus});
-      defs.append(trait("clipPath", {id: `${id}-${n}`}, forme({})));
-      const vie = trait("rect", {x: -12, y: -r - 6, height: 3, width: 24, fill: j.qui === "ennemi" ? COULEURS.ennemi : COULEURS.bien}), croix = trait("path", {d: `M${-r * .75} ${-r * .75}l${1.5 * r} ${1.5 * r}m0 ${-1.5 * r}l${-1.5 * r} ${1.5 * r}`, stroke: "#fff", "stroke-width": 3, "stroke-linecap": "round"});
-      const barre = trait("g", {}, trait("rect", {x: -13, y: -r - 7, width: 26, height: 5, rx: 1, fill: "#10171a"}), vie), portrait = vignetteSvg(ctx.portraits?.[j.nom], 0, 0, 2 * r, 2 * r, {"clip-path": `url(#${id}-${n})`});
-      const g = trait("g", {}, trait("title", {}, j.nom), forme({fill: "#4a6067"}), ...[portrait].filter(Boolean), forme({fill: "none", stroke: c, "stroke-width": j.qui === "toi" ? 3.5 : 2.5}), barre, croix);
-      return {j, g, vie, barre, croix, r};
+      return {j, ...jeton(j.qui, j.nom, j.qui === "toi" ? 14 : 12.5, ctx, defs, `${id}-${n}`)};
     });
     calque.append(...pions.filter(p => p.j.qui !== "toi").map(p => p.g), ...pions.filter(p => p.j.qui === "toi").map(p => p.g));
     cadre.replaceChildren(svg, dit);
@@ -379,6 +384,129 @@ function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
   curseur.addEventListener("input", () => { arreter(); touche = true; aller(Number(curseur.value)); });
   arreter();
   return [cadre, el("div", "commandes", jouer, el("span", "glisse", curseur, ...reperes), temps, lent), faits.length ? rangee : null].filter(Boolean);
+}
+
+// Un conseil raconté dans l'ordre : `film` dans son schéma, une ou deux versions (l'erreur, le bon geste). Tout est inventé pour l'exemple, et la page le dit.
+// Chaque étape dit où va chacun, qui tire, qui perd de la vie ; le dessin est calculé pour n'importe quel instant, donc on peut reculer.
+const DUREE = 4, INSTANT = .4;  // secondes par étape ; moment d'un `saut` dans son étape
+const doux = k => k <= 0 ? 0 : k >= 1 ? 1 : k * k * (3 - 2 * k);
+// Un point sur un trajet [x, y, x, y…], à la part k de sa longueur, et la direction suivie.
+function surLeTrajet(points, k) {
+  const bouts = points.slice(1).map((b, i) => [points[i], b, Math.hypot(b[0] - points[i][0], b[1] - points[i][1])]);
+  let reste = k * bouts.reduce((n, b) => n + b[2], 0);
+  for (const [i, [a, b, d]] of bouts.entries()) {
+    if (reste <= d && d || i === bouts.length - 1) { const p = d ? Math.min(1, reste / d) : 1; return {x: a[0] + (b[0] - a[0]) * p, y: a[1] + (b[1] - a[1]) * p, dx: b[0] - a[0], dy: b[1] - a[1]}; }
+    reste -= d;
+  }
+}
+// Où en est chacun à l'étape i, à la part k de cette étape.
+function ouEnEst(v, acteurs, i, k) {
+  const etat = {};
+  for (const nom of Object.keys(acteurs)) {
+    let ici = v.depart[nom] ?? null, vie = 100, bouge = null;
+    for (let n = 0; n <= i; n++) {
+      const e = v.etapes[n], p = n < i ? 1 : k, saut = e.saut?.[nom], quand = saut ? ici ? INSTANT : 0 : 0;  // arriver dans la scène : dès le début de l'étape
+      const va = e.va?.[nom], but = e.vie?.[nom];
+      bouge = null;
+      if (saut && p >= quand) ici = saut;
+      if (va && ici && p >= quand) {
+        const part = doux((p - quand) / (.85 - quand)), trajet = [ici]; for (let q = 0; q < va.length; q += 2) trajet.push([va[q], va[q + 1]]);
+        const m = surLeTrajet(trajet, part); ici = [m.x, m.y]; if (part > 0 && part < 1) bouge = [m.dx, m.dy];
+      }
+      if (but != null) vie += (but - vie) * Math.min(1, Math.max(0, (p - .3) / .6));
+    }
+    etat[nom] = ici && {x: ici[0], y: ici[1], vie, bouge};
+  }
+  return etat;
+}
+function derouler(film, ctx) {
+  const versions = film.versions, ecran = el("div", "version"), choix = versions.length > 1 ? versions.map((v, i) => { const [mot, signe] = TONS[v.ton]; return bouton("", () => montrer(i), `${signe} ${mot}`); }) : [];
+  let arret = () => {};
+  function montrer(i) {
+    arret(); choix.forEach((b, n) => b.setAttribute("aria-pressed", n === i));
+    const [arreter, ...pieces] = uneVersion(film, versions[i], ctx); arret = arreter; ecran.replaceChildren(...pieces);
+  }
+  const rang = choix.length ? el("div", "ranger", ...choix) : null;
+  if (rang) { rang.setAttribute("role", "group"); rang.setAttribute("aria-label", "L'erreur ou le bon geste"); }
+  montrer(versions.findIndex(v => v.ton === "bien"));
+  return el("figure", "film", el("h4", "", "Étape par étape"), rang, ecran, el("p", "note", "Exemple inventé pour expliquer : les durées et les barres de vie ne sont pas celles d'une vraie partie."));
+}
+function uneVersion(film, v, ctx) {
+  const {lane} = film, H = lane ? 240 : 250, zoom = film.zoom ?? 1, [ax, ay] = film.autour ?? [50, 50];
+  // Les pions ne bougent pas à l'écran quand la carte tourne pour l'autre équipe : leurs places ne dépendent que du cadre.
+  const X = x => L / 2 + (lane ? (x - ax) / 100 * zoom : (x - film.vue[0]) / film.vue[2]) * L, Y = y => H / 2 + (lane ? (y - ay) / 100 * zoom * PLAN.haut : (y - film.vue[1]) / film.vue[2] * L);
+  const rayon = r => (lane ? r / 100 * zoom : r / film.vue[2]) * L;
+  const debuts = [], fins = []; let duree = 0;
+  for (const e of v.etapes) { debuts.push(duree); duree += e.duree ?? DUREE; fins.push(duree - .01); }
+  const svg = scene({lane, petit: Boolean(lane), zoom: film.zoom, autour: film.autour, vue: film.vue, tombees: film.tombees, calques: film.calques, hauteur: H, pions: [], legende: "L'exemple, étape par étape"}, ctx);
+  // Une figurine dépasse du point qu'elle marque : un peu plus de rue au-dessus, sans sortir de l'image de la lane.
+  const lieux = [v.depart, ...v.etapes.flatMap(e => [e.va ?? {}, e.saut ?? {}])].flatMap(o => Object.values(o).flatMap(p => p.filter((_, i) => i % 2))), bord = lane ? Y(50) - VUE3D.haut / 2 * L * zoom / PLAN.large : 0;
+  const haut = lane ? Math.ceil(Math.min(90, Math.max(0, -bord), Math.max(0, 80 - Y(Math.min(...lieux))))) : 0;
+  if (lane) svg.setAttribute("viewBox", `0 ${-haut} ${L} ${H + haut}`);
+  const defs = trait("defs", {}), sol = trait("g", {}), tirs = trait("g", {}), gens = trait("g", {}), mots = trait("g", {}), id = `d${++numeroSvg}`, calme = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  svg.append(defs, sol, gens, tirs, mots);
+  const pions = Object.entries(film.acteurs).map(([nom, [genre, heros]], n) => {
+    const g = trait("g", {}), p = {nom, genre, g, camp: genre === "sbires" ? "allie" : /^(sbires_e|cible)$/.test(genre) ? "ennemi" : genre};
+    if (genre === "cible") {  // une structure de la carte : seulement sa barre de vie
+      p.vie = trait("rect", {x: -19, y: -25, width: 38, height: 5, fill: COULEURS.ennemi}); g.append(trait("rect", {x: -20, y: -26, width: 40, height: 7, rx: 2, fill: "#10171a", stroke: "#f0eadc", "stroke-width": 1}), p.vie);
+    } else if (genre.startsWith("sbires")) {
+      p.sbires = [[-9, 5], [9, 5], [0, -8]].map(([x, y]) => trait("g", {}, trait("circle", {cx: x, cy: y, r: 7.5, fill: "#10171a", stroke: COULEURS[p.camp], "stroke-width": 2}), vignetteSvg(imageDuJeu("sbire"), x, y, 12))); g.append(...p.sbires);
+    } else {
+      p.heros = heros ?? ctx.heros; Object.assign(p, jeton(p.camp, p.heros, lane ? FIGURINE.badge : 14, ctx, defs, `${id}-${n}`), {g, badge: null});
+      const badge = p.barre.parentNode; p.badge = badge;
+      if (lane) { p.corps = figurine(p.camp, "repos", 0, 1, 0, 0, p.heros); p.image = p.corps.querySelector("svg"); p.dessus = (window.FIGURINES_HEROS?.[p.heros] ?? FIGURINE).tete + 9; g.append(p.corps); }
+      g.append(badge); if (genre === "toi") g.append(texteSvg("TOI", 0, lane ? 17 : 28, {class: "t toi"}));
+    }
+    gens.append(g); return p;
+  });
+  const lignes = v.etapes.map((e, i) => { const b = bouton("", () => { aller(debuts[i]); lancer(fins[i]); }, el("b", "", String(i + 1)), el("span", "", e.dit)); return b; });
+  const curseur = el("input", "curseur"), jouer = bouton("lire", () => marche ? arreter() : lancer(), "▶"), grand = bouton("grand", () => { lancer(); jouer.focus({preventScroll: true}); }, "▶");
+  Object.assign(curseur, {type: "range", min: 0, max: duree, step: .1, value: 0}); curseur.setAttribute("aria-label", "Avancer ou reculer dans l'exemple"); grand.setAttribute("aria-label", "Jouer l'exemple"); 
+  const cadre = el("div", "ecran", svg, grand); let t = 0, marche = 0, etape = -1;
+  function poserLeSol(e) {
+    sol.replaceChildren(...(e.zones ?? []).map(([ton, x, y, r]) => trait("circle", {cx: X(x), cy: Y(y), r: rayon(r), fill: COULEURS[ton], "fill-opacity": .24, stroke: COULEURS[ton], "stroke-width": 2, "stroke-dasharray": "5 4"})),
+      ...(e.barres ?? []).map(([x1, y1, x2, y2]) => trait("line", {x1: X(x1), y1: Y(y1), x2: X(x2), y2: Y(y2), stroke: "#6fd6f2", "stroke-width": 8, "stroke-linecap": "round"})));
+    mots.replaceChildren(...(e.textes ?? []).map(([x, y, mot, ton]) => texteSvg(mot, X(x), Y(y), {fill: COULEURS[ton] ?? null})));
+    tirs.replaceChildren(...(e.tirs ?? []).map(([de]) => trait("line", {stroke: COULEURS[pions.find(p => p.nom === de).camp], "stroke-width": 3.5, "stroke-linecap": "round", "stroke-dasharray": "5 11"})));
+  }
+  function dessiner() {
+    const i = Math.max(0, debuts.findLastIndex(d => d <= t)), e = v.etapes[i], k = Math.min(1, (t - debuts[i]) / (e.duree ?? DUREE)), etat = ouEnEst(v, film.acteurs, i, k);
+    if (i !== etape) { etape = i; poserLeSol(e); lignes.forEach((l, n) => { l.classList.toggle("passe", n < i); n === i ? l.setAttribute("aria-current", "step") : l.removeAttribute("aria-current"); }); curseur.setAttribute("aria-valuetext", `Étape ${i + 1} sur ${lignes.length}`); }
+    const debout = nom => etat[nom] && etat[nom].vie > 0, ecart = (a, b) => [X(etat[b].x) - X(etat[a].x), Y(etat[b].y) - Y(etat[a].y)];
+    const tire = (e.tirs ?? []).map(([de, vers, a = 0, b = 1]) => debout(de) && debout(vers) && k >= a && k < b);
+    for (const [n, l] of [...tirs.children].entries()) {
+      l.style.display = tire[n] ? "" : "none"; if (!tire[n]) continue;
+      const [de, vers] = e.tirs[n], [dx, dy] = ecart(de, vers), d = Math.hypot(dx, dy) || 1, hauteur = nom => lane && /^(toi|allie|ennemi)$/.test(film.acteurs[nom][0]) ? 14 : 0, x = X(etat[de].x), y = Y(etat[de].y), m = Math.min(13, d / 3);
+      for (const [a, w] of Object.entries({x1: x + dx / d * m, y1: y - hauteur(de) + dy / d * m, x2: x + dx * (1 - m / d), y2: y + dy * (1 - m / d) - hauteur(vers), "stroke-dashoffset": -t * 70 % 16})) l.setAttribute(a, w.toFixed(1));
+    }
+    for (const p of pions) {
+      const q = etat[p.nom]; p.g.style.display = q && (q.vie > 0 || p.heros) ? "" : "none"; if (!q) continue;
+      const x = X(q.x), y = Y(q.y), mort = q.vie <= 0; p.y = y; p.g.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+      if (p.sbires) { p.sbires.forEach((s, n) => { s.style.display = n < Math.ceil(q.vie / 100 * 3) ? "" : "none"; }); continue; }
+      p.vie.setAttribute("width", (p.genre === "cible" ? 38 : 24) * Math.max(0, q.vie) / 100); if (!p.heros) continue;
+      p.croix.style.display = mort ? "" : "none"; p.barre.style.display = mort ? "none" : "";
+      if (!lane) continue;
+      const cible = e.tirs?.find(([de], n) => de === p.nom && tire[n])?.[1], face = pions.filter(o => o.heros && (o.camp === "ennemi") !== (p.camp === "ennemi") && debout(o.nom)).sort((a, b) => Math.hypot(...ecart(p.nom, a.nom)) - Math.hypot(...ecart(p.nom, b.nom)))[0];
+      const vers = cible ? ecart(p.nom, cible) : q.bouge ?? (face ? ecart(p.nom, face.nom) : [0, p.camp === "ennemi" ? 1 : -1]), pose = mort ? "mort" : e.gestes?.[p.nom] && k < .6 ? e.gestes[p.nom] : cible ? "tir" : q.bouge ? "course" : "repos";
+      p.image.setAttribute("viewBox", caseDe(pose, ...vers)); p.badge.setAttribute("transform", `translate(0 ${mort ? -27 : -p.dessus})`);
+      p.image.setAttribute("transform", pose === "course" && !calme ? `translate(0 ${(-3 * Math.abs(Math.sin(t * 9))).toFixed(1)})` : "translate(0 0)");
+    }
+    const ordre = pions.filter(p => etat[p.nom]).sort((a, b) => a.y - b.y);  // celui de devant cache celui de derrière
+    if (lane && ordre.some((p, n) => n && ordre[n - 1].g.compareDocumentPosition(p.g) & 2)) gens.append(...ordre.map(p => p.g));
+  }
+  function aller(s) { t = Math.min(duree, Math.max(0, s)); curseur.value = t; grand.hidden = true; dessiner(); }
+  function arreter() { cancelAnimationFrame(marche); marche = 0; jouer.textContent = "▶"; jouer.setAttribute("aria-label", "Jouer l'exemple"); }
+  function lancer(fin = duree) {
+    cancelAnimationFrame(marche); if (t >= duree) aller(0);
+    grand.hidden = true; jouer.textContent = "❚❚"; jouer.setAttribute("aria-label", "Mettre en pause");
+    let avant = performance.now();
+    const pas = n => { if (!cadre.isConnected || !cadre.offsetParent) return arreter(); aller(Math.min(fin, t + Math.min(.1, Math.max(0, n - avant) / 1000))); avant = n; if (t >= fin) return arreter(); marche = requestAnimationFrame(pas); };
+    marche = requestAnimationFrame(pas);
+  }
+  curseur.addEventListener("input", () => { arreter(); aller(Number(curseur.value)); });
+  arreter(); dessiner();
+  const reperes = debuts.slice(1).map(d => { const i = el("i", "pas"); i.style.left = `calc(11px + (100% - 22px) * ${d / duree})`; return i; });
+  return [arreter, el("div", "", cadre, el("div", "commandes", jouer, el("span", "glisse", curseur, ...reperes))), el("ol", "au-fil", ...lignes.map(l => el("li", "", l)))];
 }
 
 const TONS = {mal: ["À éviter", "✗"], bien: ["À faire", "✓"]};
@@ -455,7 +583,7 @@ function credits(s) {
   })) : null;
 }
 function schema(s, ctx) {
-  try { return Object.hasOwn(GENRES, s?.type) ? el("div", "schema", GENRES[s.type](s, ctx), s.type !== "scenes" && s.type !== "duel" && s.type !== "jauge" && s.scenes ? GENRES.scenes(s, ctx) : null, vrai(s), credits(s)) : null; }
+  try { return Object.hasOwn(GENRES, s?.type) ? el("div", "schema", s.film ? derouler(s.film, ctx) : null, GENRES[s.type](s, ctx), s.type !== "scenes" && s.type !== "duel" && s.type !== "jauge" && s.scenes ? GENRES.scenes(s, ctx) : null, vrai(s), credits(s)) : null; }
   catch (e) { console.warn("schéma illisible", e); return null; }  // le texte du conseil suffit
 }
 // Une petite image pour reconnaître un conseil replié : sa bonne scène, ou ses premières icônes.

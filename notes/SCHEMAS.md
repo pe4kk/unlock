@@ -96,3 +96,20 @@ Sur la carte, `tombees` : `[[x, y]]` barre une structure déjà détruite. Sans 
 - `numeros` : `[x, y, n]`, `textes` : `[x, y, texte, ton]`
 
 Une flèche s'arrête avant sa cible. Cinq ou six pions au plus. Regarde toujours le résultat avant de publier.
+
+## film : le conseil étape par étape
+
+Seulement quand l'ordre des gestes compte. `film`, à côté de `scenes` ou `etapes`, ajoute au-dessus une scène qui se joue, avec ses étapes écrites à côté. Il ne montre que ce que disent le conseil et ses sources ; la page précise que l'exemple est inventé.
+
+```json
+"film": {"lane": "verte", "zoom": 1.35, "autour": [56, 53],
+ "acteurs": {"toi": ["toi"], "haze": ["ennemi", "Haze"], "nous": ["sbires"], "eux": ["sbires_e"]},
+ "versions": [{"ton": "mal", …}, {"ton": "bien", "depart": {"toi": [46, 73], "haze": [65, 30]}, "etapes": [
+  {"dit": "Tire d'abord sur ses sbires, pas sur elle.", "tirs": [["toi", "eux"]], "vie": {"eux": 0}}]}]}
+```
+
+- Le cadre est celui d'une scène : `lane` (en %), ou `vue` (la carte, de 0 à 1) avec `tombees` et `calques`.
+- `acteurs` : un nom à toi, puis `toi`, `allie`, `ennemi`, `sbires`, `sbires_e`, ou `cible` (la barre de vie d'une structure).
+- `versions` : une `bien` obligatoire, une `mal` si l'erreur se montre. Deux à six étapes, une phrase chacune, `duree` de 4 secondes par défaut.
+- Dans une étape : `va` (le trajet, `[x, y, x, y…]`), `saut` (un Swap, ou quelqu'un qui arrive), `vie` (en % à la fin ; 0 = mort), `tirs` : `[de, vers, début, fin]` (de 0 à 1), `gestes` (une pose : `sort`, `slide`…), et pour cette étape seulement `zones`, `barres`, `textes`.
+- Laisse la place du portrait au-dessus et de « TOI » dessous.

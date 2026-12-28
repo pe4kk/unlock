@@ -1076,5 +1076,12 @@
 "Avec tes mots": "In your own words",
 "Pourquoi pas « {} » ?": "Why not “{1}”?",
 "Envoi…": "Sending…",
-"Envoyer": "Send"
+"Envoyer": "Send",
+"L'erreur ou le bon geste": "The mistake or the right play",
+"Étape par étape": "Step by step",
+"Exemple inventé pour expliquer : les durées et les barres de vie ne sont pas celles d'une vraie partie.": "Made-up example to explain the idea: the timings and health bars don't come from a real match.",
+"L'exemple, étape par étape": "The example, step by step",
+"Avancer ou reculer dans l'exemple": "Move forward or back through the example",
+"Étape {} sur {}": "Step {1} of {2}",
+"Jouer l'exemple": "Play the example"
 }

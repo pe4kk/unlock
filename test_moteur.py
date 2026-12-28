@@ -97,6 +97,24 @@ class Choisir(unittest.TestCase):
                 if "quand" in r:
                     moteur.verifier(r["quand"])
 
+    def test_films(self):
+        """Un conseil étape par étape : chaque nom existe, et personne n'agit avant d'être arrivé."""
+        films = [(r["titre"], r["schema"]["film"]) for f in (ICI / "notes" / "regles").glob("*.json") for r in json.loads(f.read_text("utf-8")) if "film" in r["schema"]]
+        self.assertTrue(films)
+        for titre, film in films:
+            self.assertTrue(("lane" in film) != ("vue" in film), titre)
+            self.assertIn("bien", [v["ton"] for v in film["versions"]], titre)
+            for v in film["versions"]:
+                self.assertTrue(2 <= len(v["etapes"]) <= 6, titre)
+                la = set(v["depart"])
+                for e in v["etapes"]:
+                    self.assertTrue(e["dit"].strip() and len(e["dit"]) <= 90, e["dit"])
+                    self.assertLessEqual(set(e), {"dit", "duree", "va", "saut", "vie", "tirs", "gestes", "zones", "barres", "textes"}, titre)
+                    la |= set(e.get("saut", {}))
+                    self.assertLessEqual({*e.get("va", {}), *e.get("vie", {}), *e.get("gestes", {}), *(n for t in e.get("tirs", []) for n in t[:2])}, la, e["dit"])
+                    self.assertTrue(all(len(p) >= 2 and len(p) % 2 == 0 for p in [*e.get("va", {}).values(), *e.get("saut", {}).values()]), e["dit"])
+                self.assertLessEqual(la, set(film["acteurs"]), titre)
+
 
 class Relire(unittest.TestCase):
     def test_le_direct_complete_l_apres_partie(self):
