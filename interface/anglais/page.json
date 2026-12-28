@@ -1062,5 +1062,19 @@
 "Sentinel : un rang un peu au-dessus de la moyenne": "Sentinel: a rank slightly above average",
 "ennemis": "enemies",
 "tu n'as pas joué cette partie": "you didn't play this game",
-"souls non dépensées": "unspent souls"
+"souls non dépensées": "unspent souls",
+"C'est faux": "It's wrong",
+"Je ne pouvais pas faire autrement": "I had no other option",
+"Pas le plus important": "Not what mattered most",
+"Je le sais déjà": "I already know this",
+"Pas clair": "Not clear",
+"Pas encore envoyé : gardé sur cet appareil.": "Not sent yet: kept on this device.",
+"Pas encore envoyé. Nouvel essai à ta prochaine visite.": "Not sent yet. It will try again on your next visit.",
+"Envoyé à Claude.": "Sent to Claude.",
+"Pourquoi tu n'es pas d'accord": "Why you disagree",
+"Avec tes mots, si tu veux": "In your own words, if you like",
+"Avec tes mots": "In your own words",
+"Pourquoi pas « {} » ?": "Why not “{1}”?",
+"Envoi…": "Sending…",
+"Envoyer": "Send"
 }

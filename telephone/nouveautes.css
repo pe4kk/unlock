@@ -32,3 +32,8 @@
 
 @media(max-width:360px){#bas button{font-size:12.5px;letter-spacing:-.01em}}
 .telephone #derniere:has(>.rangee){display:none}/* déjà sur l'accueil */
+/* Page privée : pourquoi tu refuses une consigne (telephone/avis.js). */
+.pourquoi-non:empty{display:none}.pourquoi-non{margin:14px 0;padding-top:12px;border-top:1px solid currentColor}.pourquoi-non .demande{font-weight:600}
+.raisons{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.raisons button,.pourquoi-non form button{min-height:44px;padding:6px 14px;border:1.5px solid currentColor;border-radius:8px;font-weight:600}
+.raisons [aria-pressed=true]{background:var(--fond);color:var(--or)}
+.pourquoi-non form{display:flex;gap:8px}.pourquoi-non input{flex:1;min-width:0;min-height:44px;padding:6px 12px;border:1.5px solid currentColor;border-radius:8px;background:transparent;color:inherit;font:inherit;font-size:16px}.pourquoi-non input::placeholder{color:inherit;opacity:.75}

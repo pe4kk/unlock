@@ -20,6 +20,7 @@
 Ils ont tout essayé le 28 décembre. Leurs bugs sont corrigés ; voici ce qu'ils demandent encore, dans l'ordre :
 1. **Une vraie partie sur le PC** : la pop-up n'a encore jamais servi dans un match.
 2. **Après la partie, une seule consigne : fait**, avec « Utile » et « Pas d'accord ». L'avis reste dans le navigateur, rien n'est envoyé.
+   Sur la page privée seulement, l'avis et sa raison (« C'est faux », « Je le sais déjà »…) partent dans la base de la page (`telephone/avis.js`), relue pour corriger le choix.
    Reste : dire à la partie suivante si la consigne a été tenue, une courbe de progrès, et les mêmes boutons sur chaque conseil.
 3. **Te comparer au même héros, à ton niveau**, au lieu de tes coéquipiers : un support ne frappe pas les structures comme un carry.
 4. **Une vraie page pour plus de héros** : quand se battre, premiers objets, à quoi sert chaque compétence.
