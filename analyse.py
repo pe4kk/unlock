@@ -5,7 +5,7 @@ import statistics
 
 from communs import Erreur, horodatage
 
-VERSION = 23              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 24              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -315,6 +315,32 @@ def origine_des_souls(joueur):
     return {k: sum(lire(fin, c) for c in champs) for k, champs in ORIGINES.items()}
 
 
+# Lane, mid game, late game. Les bornes tombent sur des relevés de Valve : on compte juste ce qui s'est passé entre deux.
+PHASES = (0, 540), (540, 1200), (1200, None)
+DANS_UNE_PHASE = {"souls": ("net_worth",), "degats": ("player_damage",), "structures": ("boss_damage",), "jungle": ("gold_neutral_creep", "gold_neutral_creep_orbs"),
+                  "caisses": ("caisses",), "denies": ("denies",), "soins": ("teammate_healing", "teammate_barriering"), "kills": ("kills", "assists"), "morts": ("deaths",)}
+
+
+def phases(info, moi):
+    """Toi face aux onze autres joueurs de la partie, phase par phase : [[début, fin, {mesure: [ta place sur 12, toi, leur moyenne]}]].
+    Ils ont ton rang, le même temps de jeu et le même patch : la même règle convient donc à tous les niveaux."""
+    duree, autres = info.get("duration_s") or 0, [j for j in info["players"] if j is not moi]
+    if len(autres) != 11:
+        return []
+    sortie = []
+    for debut, fin in PHASES:
+        fin = min(fin or duree, duree)
+        if fin - debut < 180:  # trop court pour en dire quelque chose
+            break
+        faits = {}
+        for nom, champs in DANS_UNE_PHASE.items():
+            gagne = lambda j: sum(releve(j, fin, c) - releve(j, debut, c) for c in champs)
+            toi, eux = gagne(moi), [gagne(j) for j in autres]
+            faits[nom] = [1 + sum(n > toi for n in eux), toi, round(statistics.mean(eux), 1)]
+        sortie.append([debut, fin, faits])
+    return sortie
+
+
 def nom_objectif(numero):
     if numero in (0, 9):
         return "Patron"
@@ -424,7 +450,7 @@ def analyser(partie, compte, noms):
         "deplacements": deplacements(moi, trajets, duree),
         "chronique": chronique,
         "degats_subis": degats_subis(info, moi["player_slot"], noms),
-        "mesures": mesures, **choix,
+        "phases": phases(info, moi), "mesures": mesures, **choix,
         "morts": [{**m, "temps": horodatage(m["seconde"]),
                    "autour": [[noms.get(h, "?"), *reste] for h, *reste in m["autour"]],
                    "tueur": noms.get(m["tueur"], "?") if m["tueur"] is not None else "sbires ou structure"}

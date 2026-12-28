@@ -395,11 +395,18 @@ function global(p) {
     return el("figure", "carte", ...rejeu, el("figcaption", "", el("span", "", c.lieu === undefined ? `Les morts de ${c.temps}. En bleu les vôtres, en rouge les leurs.` : `${c.temps}${c.lieu ? `, ${c.lieu}` : ""}. Croix blanche : mort dans ce combat.${tombees.length ? " Croix grise : structure détruite." : ""}`)));
   };
   const cartes = r.lignes.filter(l => l.carte).map(l => carte(l.carte));
-  const textes = r.lignes.map(l => {
+  const textes = r.lignes.filter(l => !(p.phases?.length && l.nom === "Bien joué")).map(l => {  // les phases le disent mieux
     const lien = l.mesure && p.comptee ? lienPour(l.mesure, p.heros, "Voir le conseil", etatDeLane(p)) : null;
     return el("p", "", el("b", l.nom === "À travailler" ? "or" : l.nom === "Bien joué" ? "bien" : "", `${l.nom === "À travailler" ? "Ce qui a manqué" : l.nom} : `), ...riche(l.texte), ...(lien ? [" ", lien] : []), ...(l.choix != null ? [" ", bouton("lien", () => versChoix(l.choix), "Voir la scène")] : []));
   });
-  return Object.assign(el("section", "tuile large global", el("h3", "", r.titre), el("div", cartes.length ? "cote-a-cote" : "", el("div", "", ...textes), cartes.length ? el("div", "cartes-du-resume", ...cartes) : null)), {id: "p-resume"});
+  return Object.assign(el("section", "tuile large global", el("h3", "", r.titre), el("div", cartes.length ? "cote-a-cote" : "", el("div", "", ...textes), cartes.length ? el("div", "cartes-du-resume", ...cartes) : null), phases(p)), {id: "p-resume"});
+}
+// Lane, mid game, late game : ce que tu as bien fait et ce qui est à revoir, avec la même exigence des deux côtés (recit.raconter_phases).
+function phases(p) {
+  if (!p.phases?.length) return null;
+  const cote = (nom, mot, l) => l.length ? el("div", mot, el("b", "", nom), el("ul", "", ...l.map(f => el("li", "", f.heure != null ? el("span", "heure", horloge(f.heure)) : null, " ", ...riche(f.texte), ...(f.choix != null ? [" ", bouton("lien", () => versChoix(f.choix), "Voir la scène")] : []))))) : null;
+  return el("div", "phases", ...p.phases.map(f => el("section", "", el("h4", "", f.nom, " ", el("small", "", `de ${horloge(f.de)} à ${horloge(f.a)}`)),
+    cote("Bien joué", "bien", f.bien), cote("À revoir", "mal", f.moins), f.bien.length + f.moins.length ? null : el("p", "note", "Rien ne ressort dans cette phase, ni en bien ni en mal."))));
 }
 // Tes avis sur les consignes : {partie: {sujet: 1 utile, -1 pas d'accord}}. Ils restent dans ce navigateur, rien n'est envoyé,
 // sauf sur la page privée, où telephone/avis.js remplit suiteAvis.

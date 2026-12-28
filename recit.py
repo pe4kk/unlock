@@ -234,6 +234,50 @@ def evolution(avant, apres):
     return f"{'votre avance' if avant > 0 else 'votre retard'} de {rond(avant)} souls disparaît"
 
 
+PHASES = "Lane", "Mid game", "Late game"
+# Un compliment suit la même exigence qu'un reproche : 1er ou 2e des 12 joueurs, et nettement devant la moyenne des autres.
+# Relevé le 28 décembre 2026 sur 1 000 parties : chaque ligne sort dans 10 à 20 % des phases d'un joueur quelconque, et dans 25 à 40 % de celles des pros.
+SALUER = {"souls": lambda n, x, y: f"N° {n} des 12 joueurs en souls : {rond(x)}, contre {rond(y)} en moyenne pour les autres.",
+          "degats": lambda n, x, y: f"N° {n} des 12 joueurs en dégâts aux héros : {rond(x)}, contre {rond(y)} en moyenne pour les autres.",
+          "structures": lambda n, x, y: f"N° {n} des 12 joueurs en dégâts aux structures : {rond(x)}, contre {rond(y)} en moyenne pour les autres.",
+          "jungle": lambda n, x, y: f"N° {n} des 12 joueurs en souls de jungle : {rond(x)}, contre {rond(y)} en moyenne pour les autres.",
+          "caisses": lambda n, x, y: f"N° {n} des 12 joueurs en souls de caisses : {rond(x)}, contre {rond(y)} en moyenne pour les autres.",
+          "soins": lambda n, x, y: f"N° {n} des 12 joueurs pour les soins et boucliers aux alliés : {rond(x)}, contre {rond(y)} en moyenne pour les autres.",
+          "denies": lambda n, x, y: f"N° {n} des 12 joueurs en denies : {x}, contre {y:.0f} en moyenne pour les autres.",
+          "kills": lambda n, x, y: f"N° {n} des 12 joueurs en kills et assists : {x}, contre {y:.0f} en moyenne pour les autres."}
+AU_MOINS = {"denies": 3, "kills": 3, "caisses": 300, "soins": 500, "structures": 500, "jungle": 300}  # en dessous, être devant ne veut rien dire
+
+
+def raconter_phases(b, choix, morts):
+    """La partie en lane, mid game et late game : [{nom, de, a, bien: [{texte, choix?}], moins: […]}], deux ou trois faits au plus de chaque côté.
+    Une phase où rien ne ressort reste vide, et la page le dit : aucun compliment pour remplir."""
+    sortie, dits = [], set()
+    for nom, (debut, fin, faits) in zip(PHASES, b.get("phases") or ()):
+        la = lambda t: debut <= t < fin
+        devant = [(k in dits, -x / max(y, .1), k) for k, (n, x, y) in faits.items() if k in SALUER and n <= 2 and x >= max(1.2 * y, AU_MOINS.get(k, 1))]
+        bien = []
+        for _, _, k in sorted(devant)[:2]:
+            dits.add(k)
+            bien.append({"texte": SALUER[k](*faits[k])})
+        n, x, y = faits["morts"]
+        if x == 0 and y >= 1.5:
+            bien.append({"texte": f"Aucune mort, quand les autres en ont {y:.0f} en moyenne."})
+        siens = sorted(((i, c) for i, c in enumerate(choix) if la(c["heure"])), key=lambda c: -c[1]["note"])
+        bien += [{"texte": f"{c['titre']}. {c['texte'].split('. ')[0].rstrip('.')}.", "choix": i, "heure": c["heure"]} for i, c in siens if c["bien"]][:1]
+        moins = [{"texte": f"{c['titre']}. {c.get('precis') or c['texte'].split('. ')[0].rstrip('.') + '.'}", "choix": i, "heure": c["heure"]} for i, c in siens if not c["bien"]][:2]
+        if len(moins) < 2:
+            moins += [{"texte": f"Mort évitable. {m['points'][0]['titre']}.", "heure": m["seconde"]} for m in morts
+                      if la(m["seconde"]) and m.get("choix") is None and (m.get("verdict") or {}).get("genre") == "evitable" and m["points"]][:1]
+        n, x, y = faits["souls"]
+        if n >= 11 and x <= .75 * y:
+            moins.append({"texte": f"N° {n} des 12 joueurs en souls : {rond(x)}, contre {rond(y)} en moyenne pour les autres."})
+        n, x, y = faits["morts"]
+        if n == 1 and x >= max(3, 1.75 * y):
+            moins.append({"texte": f"{x} morts, contre {y:.0f} en moyenne pour les autres."})
+        sortie.append({"nom": nom, "de": debut, "a": fin, "bien": bien[:3], "moins": moins[:3]})
+    return sortie
+
+
 def points_forts(b):
     mes, forts = b["mesures"], []
     def net(k, seuil, texte):

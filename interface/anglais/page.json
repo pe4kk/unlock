@@ -1142,5 +1142,17 @@
 "{} te tue.": "{1} kills you.",
 "{} te tue, et aucun allié n'était près de toi.": "{1} kills you, and no ally was near you.",
 "Attends un allié avant de repartir te battre.": "Wait for an ally before you go back to fight.",
-"Attends {} avant d'avancer.": "Wait for {1} before you push up."
+"Attends {} avant d'avancer.": "Wait for {1} before you push up.",
+"À revoir": "To review",
+"Rien ne ressort dans cette phase, ni en bien ni en mal.": "Nothing stands out in this phase, good or bad.",
+"N° {} des 12 joueurs pour les soins et boucliers aux alliés : {}, contre {} en moyenne pour les autres.": "No. {1} of the 12 players for healing and shielding allies: {2}, against {3} on average for the others.",
+"Aucune mort, quand les autres en ont {} en moyenne.": "No deaths, when the others have {1} on average.",
+"{} morts, contre {} en moyenne pour les autres.": "{1} deaths, against {2} on average for the others.",
+"N° {} des 12 joueurs en souls : {}, contre {} en moyenne pour les autres.": "No. {1} of the 12 players in souls: {2}, against {3} on average for the others.",
+"N° {} des 12 joueurs en dégâts aux héros : {}, contre {} en moyenne pour les autres.": "No. {1} of the 12 players in damage to heroes: {2}, against {3} on average for the others.",
+"N° {} des 12 joueurs en dégâts aux structures : {}, contre {} en moyenne pour les autres.": "No. {1} of the 12 players in damage to structures: {2}, against {3} on average for the others.",
+"N° {} des 12 joueurs en souls de jungle : {}, contre {} en moyenne pour les autres.": "No. {1} of the 12 players in jungle souls: {2}, against {3} on average for the others.",
+"N° {} des 12 joueurs en souls de caisses : {}, contre {} en moyenne pour les autres.": "No. {1} of the 12 players in crate souls: {2}, against {3} on average for the others.",
+"N° {} des 12 joueurs en denies : {}, contre {} en moyenne pour les autres.": "No. {1} of the 12 players in denies: {2}, against {3} on average for the others.",
+"N° {} des 12 joueurs en kills et assists : {}, contre {} en moyenne pour les autres.": "No. {1} of the 12 players in kills and assists: {2}, against {3} on average for the others."
 }

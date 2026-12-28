@@ -230,6 +230,18 @@ class Page(unittest.TestCase):
         for v in re.findall(r'"variante": "(\w+)"', (Path(__file__).parent / "recit.py").read_text("utf-8")):
             self.assertIn(v, recit.VARIANTES)
 
+    def test_la_partie_par_phases(self):
+        """Un compliment demande d'être dans les deux premiers et nettement devant ; une phase sans rien reste vide."""
+        rien = {k: [6, 10, 10] for k in analyse.DANS_UNE_PHASE}
+        b = {"phases": [[0, 540, rien], [540, 1200, {**rien, "structures": [1, 3300, 800], "souls": [2, 11000, 10000], "denies": [1, 2, 0.4]}], [1200, 2000, {**rien, "souls": [12, 5000, 10000]}]]}
+        choix = [{"bien": False, "heure": 700, "note": 2, "titre": "Combat mal engagé", "texte": "À 1 contre 2. Suite.", "precis": "Autour de toi : Haze."}]
+        lane, mid, late = recit.raconter_phases(b, choix, [])
+        self.assertEqual((lane["bien"], lane["moins"]), ([], []))
+        self.assertEqual([f["texte"][:42] for f in mid["bien"]], ["N° 1 des 12 joueurs en dégâts aux structur"])
+        self.assertEqual([(f["texte"], f["choix"]) for f in mid["moins"]], [("Combat mal engagé. Autour de toi : Haze.", 0)])
+        self.assertEqual((late["bien"], len(late["moins"])), ([], 1))
+        self.assertEqual(recit.raconter_phases({}, [], []), [])
+
     def test_un_rappel_de_temps_en_temps(self):
         """Deux combats au moins dans la partie, et jamais deux rappels à moins de cinq parties. Une partie d'avant la version 23 n'en a pas."""
         parties = [{"id": n, "date": n, "comptee": True, "risques": [[600, 2, 3], [900, 1, 4]]} for n in range(1, 12)]

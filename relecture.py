@@ -147,7 +147,7 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
     rates, eux = sum((bilan.get("fautes") or {}).values()), sum(decisions.des_meilleurs((bilan.get("chronique") or {}).get("duree") or 0).values())
     histoire = sans_double(recit.raconter(bilan, images.get("terrain")), choix)
     return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "farm")}, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
-            "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "rappel": rappel(bilan, bilans) if bilan.get("comptee") else None, "essentiel": essentiel(choix, morts, histoire, habitudes(bilan, bilans)), "farm_lu": recit.raconter_farm(bilan)}
+            "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "phases": recit.raconter_phases(bilan, choix, morts), "rappel": rappel(bilan, bilans) if bilan.get("comptee") else None, "essentiel": essentiel(choix, morts, histoire, habitudes(bilan, bilans)), "farm_lu": recit.raconter_farm(bilan)}
 
 
 def resumer(bilan, suivis, derniere=None):
