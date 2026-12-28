@@ -14,7 +14,7 @@ svg.scene,.apercu svg,.survols svg,.case svg{--fond:#0f1618;--carte:#192225;--cr
 [data-police=detective]{--titre:"Special Elite","Courier New",monospace;--corps:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;--e:.8}
 [data-police=theatre]{--titre:Limelight,Georgia,serif;--corps:Outfit,"Segoe UI",system-ui,sans-serif;--e:.76}
 :is([data-police=detective],[data-police=theatre]) :is(h1,h2,h3,.but,#logo){font-weight:400}
-:is([data-police=detective],[data-police=theatre]) :is(.bandeau,.retenir,.pourquoi,.rubrique,.tuile,.aller,.conseil,.projet,.demo,.second,.bascule button,.portrait,.apercu,.schema figure){border-radius:0}
+[data-police=theatre] :is(.bandeau,.retenir,.pourquoi,.rubrique,.tuile,.aller,.conseil,.projet,.demo,.second,.bascule button,.portrait,.apercu,.schema figure){border-radius:0}
 [data-police=detective] :is(.bandeau,.tuile,.aller,.conseil){border:1px solid var(--trait);box-shadow:2px 3px 0 #0002}
 [data-police=theatre] :is(.heure,.commandes output,.jauge b,.kda,.bilan b,.rang,.no,.numero){font-family:Outfit,sans-serif!important;font-weight:600}
 [data-police=theatre] .bandeau{outline:1px solid var(--or);outline-offset:-6px}
@@ -22,12 +22,14 @@ svg.scene,.apercu svg,.survols svg,.case svg{--fond:#0f1618;--carte:#192225;--cr
 [data-police=theatre] main h2:not(.tete h2)::after{content:"";flex:1;min-width:20px;height:5px;border:solid var(--or);border-width:1px 0}
 
 [data-couleurs=theatre]{--fond:#1d0c11;--carte:#31151c;--creux:#260f15;--trait:#5a2a33;--texte:#fbeedd;--doux:#d3b3ab;--or:#ecc27a;--survol:#421d26;--clair:#f1dccb;--bord:#8a5650;--bien:#8fd0a0;--mal:#ff9384}
+[data-couleurs=minuit]{--fond:#0e1320;--carte:#1a2236;--creux:#131a2a;--trait:#33405e;--texte:#eceef4;--doux:#abb5ca;--or:#dba070;--survol:#232d46;--clair:#d3d9e6;--bord:#64728f;--bien:#7fd0a6;--mal:#ff8a94}
 [data-couleurs=detective]{--fond:#d8ccb1;--carte:#ebe2cc;--creux:#cabc9d;--trait:#a8987a;--texte:#1d1812;--doux:#574b39;--or:#951d1d;--survol:#ddd1b6;--clair:#2d261c;--bord:#85765a;--bien:#17532c;--mal:#8c1f13;--allie:#22578c;color-scheme:light}
 [data-couleurs=detective] .mots-cles>span{background:#f7f1e2;color:#3f3527;border-color:#85765a}[data-couleurs=detective] .mots-cles>.bien{background:#eaf3e4;color:#17532c;border-color:#1f6638}[data-couleurs=detective] .mots-cles>.mal{background:#fbe9e2;color:#8c1f13;border-color:#a52a1c}
 
 #reglages{display:grid;place-items:center;width:46px;height:46px;flex:none;border-radius:10px;color:var(--texte)}
 #reglages svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
 #parametres{width:min(480px,calc(100vw - 28px));max-height:calc(100dvh - 40px);overflow:auto;padding:20px;background:var(--carte);color:var(--texte);border:1px solid var(--or)}
+html:not([data-police=theatre]) #parametres{border-radius:12px}html:not([data-police=theatre]) #parametres :is(label,select,button:not(header button)){border-radius:8px}
 #parametres::backdrop{background:#000a}
 #parametres header{display:flex;justify-content:space-between;align-items:center;gap:12px}#parametres h2{margin:0}
 #parametres header button{width:46px;height:46px;font-size:30px;line-height:1;text-align:center}

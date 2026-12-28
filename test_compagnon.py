@@ -781,10 +781,10 @@ class Apparence(unittest.TestCase):
 
     def test_chaque_choix_a_son_style_et_chaque_police_son_fichier(self):
         dossier = coach.ICI / "interface"; js, css = ((dossier / f"apparence.{x}").read_text("utf-8") for x in ("js", "css"))
-        for quoi, voulus in (("police", ["detective", "theatre", "origine"]), ("couleurs", ["theatre", "detective", "origine"])):
+        for quoi, voulus in (("police", ["detective", "theatre", "origine"]), ("couleurs", ["theatre", "minuit", "detective", "origine"])):
             ligne = next(l for l in js.splitlines() if l.strip().startswith(f"{quoi}: {{titre"))
             self.assertEqual(re.findall(r'\["(\w+)", "', ligne), voulus)
-            for v in voulus[:2]:  # « origine » est le style de page.css
+            for v in voulus[:-1]:  # « origine » est le style de page.css
                 self.assertIn(f"[data-{quoi}={v}]{{--", css)
         for f in re.findall(r"url\(([^)]+)\)", css + (dossier / "page.css").read_text("utf-8")):
             self.assertEqual((dossier / f).read_bytes()[:4], b"wOF2", f)

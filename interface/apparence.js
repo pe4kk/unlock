@@ -2,10 +2,10 @@
 {
   const REGLAGES = {
     police: {titre: "Police", choix: [["detective", "Détective", '"Special Elite"'], ["theatre", "Théâtre", "Limelight"], ["origine", "D'origine", '"Barlow Condensed"']]},
-    couleurs: {titre: "Couleurs", choix: [["theatre", "Théâtre", ["#1d0c11", "#31151c", "#ecc27a", "#fbeedd"]], ["detective", "Détective", ["#d8ccb1", "#ebe2cc", "#951d1d", "#1d1812"]], ["origine", "D'origine", ["#0f1618", "#192225", "#e8b64c", "#f0eadc"]]]},
+    couleurs: {titre: "Couleurs", choix: [["theatre", "Théâtre", ["#1d0c11", "#31151c", "#ecc27a", "#fbeedd"]], ["minuit", "Minuit et cuivre", ["#0e1320", "#1a2236", "#dba070", "#eceef4"]], ["detective", "Détective", ["#d8ccb1", "#ebe2cc", "#951d1d", "#1d1812"]], ["origine", "D'origine", ["#0f1618", "#192225", "#e8b64c", "#f0eadc"]]]},
   };
   // Des visuels tout faits : une police et des couleurs qui vont ensemble. Le premier est celui de départ.
-  const VISUELS = [["Détective et Théâtre", "detective", "theatre"], ["Détective", "detective", "detective"], ["Théâtre", "theatre", "theatre"], ["D'origine", "origine", "origine"]];
+  const VISUELS = [["Détective et Théâtre", "detective", "theatre"], ["Détective et Minuit", "detective", "minuit"], ["Détective", "detective", "detective"], ["Théâtre", "theatre", "theatre"], ["D'origine", "origine", "origine"]];
   const racine = document.documentElement;
   const memoire = (cle, valeur) => { try { return valeur === undefined ? localStorage.getItem(cle) : localStorage.setItem(cle, valeur); } catch { return null; } };
   function appliquer(quoi, valeur) {
