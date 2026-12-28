@@ -102,7 +102,9 @@ zooms_par_morceau_partie = 3  # davantage dans une partie : ce que le joueur fai
 # Pas de « lite » ici : il entend mal et ses notes sont fausses trop souvent. Mieux vaut attendre demain.
 # Le 3.8 est en dernier : souvent surchargé, il n'a encore donné aucune note. « gemini-flash-latest » et le 3.5 sont
 # de simples renvois vers le 3.8 et le 3.6 : même quota, inutile de les ajouter.
-modeles = ["gemini-helium", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.8-flash"]
+# « gemini-3-flash-preview » est écarté depuis le 28 décembre 2026 : sur un extrait vérifié, il se trompait de héros dans
+# les 23 passages qui en nommaient un. À remettre seulement s'il les reconnaît avec les portraits qu'on lui montre maintenant.
+modeles = ["gemini-helium", "gemini-3.6-flash", "gemini-3.8-flash"]
 # Essayé le 28 décembre 2026 sur trois extraits de 10 minutes : 77 notes en 3 demandes, contre 71 en 6 avec les autres.
 modeles_longs = ["gemini-helium"]
 # Pour les petites tâches : le modèle léger, dont le quota gratuit est plus large.

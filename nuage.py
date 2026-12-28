@@ -161,7 +161,7 @@ def passage(notes, config, minutes, relire=None, voir=None):
 
 def regarder(base, notes, config, jusqua, relire=None, voir=None):
     # Un appel bloqué ne doit pas user toute la durée permise.
-    gemini = Gemini("ajoutee-par-le-proxy", config["ia"]["modeles"], attente=5, delai=280)
+    gemini = Gemini("ajoutee-par-le-proxy", config["ia"]["modeles"], attente=5, delai=360)  # Helium a déjà mis 271 s
     avant, vues = compter(base), 0
     try:
         if relire:

@@ -1520,7 +1520,7 @@
   {
    "heros": "Paradox",
    "type": "mecanique",
-   "situation": "Duel contre un ennemi mobile (ex: Lash)",
+   "situation": "Duel contre un ennemi mobile (ex: Drifter)",
    "conseil": "Attendre que l'adversaire ait épuisé ses charges de dash avant de lancer son propre combo.",
    "erreur": "Lancer ses capacités alors que l'ennemi a encore toute son endurance pour esquiver.",
    "passage": "you need to actually wait till he down dashes",

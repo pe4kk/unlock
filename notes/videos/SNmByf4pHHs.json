@@ -200,7 +200,7 @@
    "vu": null,
    "theme": "economie",
    "importance": 2,
-   "details": "Des héros comme Mo & Krill peuvent 'one-shot' un camp. D'autres héros plus lents doivent utiliser des capacités ou des coups de poing lourds (heavy punch).",
+   "details": "Des héros comme Mina ou Lady Geist peuvent 'one-shot' un camp. D'autres héros plus lents doivent utiliser des capacités ou des coups de poing lourds (heavy punch).",
    "pourquoi": "Si vous nettoyez vite, vous pouvez voler le camp ennemi. Si vous êtes lent, vous risquez de vous faire surprendre.",
    "phase": null,
    "etat": null
@@ -360,7 +360,7 @@
    "vu": null,
    "theme": "economie",
    "importance": 3,
-   "details": "Le joueur contrôle Paradox et se dirige vers le distributeur Sinner's Sacrifice.",
+   "details": "Le joueur contrôle Vindicta et se dirige vers le distributeur Sinner's Sacrifice.",
    "pourquoi": "Pour ne plus avoir de sac d'âmes non sécurisées qui pourraient tomber en cas de mort.",
    "phase": null,
    "etat": null

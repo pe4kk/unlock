@@ -8,6 +8,7 @@
 
 Python 3.11 ou plus, aucune bibliothèque à installer.
 """
+import base64
 import copy
 import json
 import os
@@ -32,6 +33,7 @@ ICI = Path(__file__).resolve().parent
 DONNEES = Path(os.environ.get("COACH_DONNEES") or
                (Path.home() / "DeadlockCoach" / "donnees" if os.name == "nt" else ICI / "donnees"))
 GEMINI = "https://generativelanguage.googleapis.com/v1beta"
+JEU = "https://api.deadlock-api.com/v1"
 YOUTUBE = "https://www.googleapis.com/youtube/v3"
 FLUX = "https://www.youtube.com/feeds/videos.xml"
 TYPES = ["principe", "mecanique", "build"]
@@ -62,7 +64,7 @@ class TropLong(VideoIllisible):
 
 
 def http(url, cle=None, corps=None, delai=60):
-    entetes = {"Content-Type": "application/json"}
+    entetes = {"Content-Type": "application/json", "User-Agent": "Unlock"}  # le site des images refuse celui de Python
     if cle:
         entetes["x-goog-api-key"] = cle  # en en-tête : jamais visible dans une URL
     donnees = json.dumps(corps).encode() if corps is not None else None
@@ -94,6 +96,7 @@ class Gemini:
     def __init__(self, cle, modeles, attente=20, delai=900):
         self.cle, self.modeles, self.attente, self.delai = cle, list(modeles), attente, delai
         self.modeles_legers = []
+        self.reperes_heros = {}  # voir reperes_heros() : vide si le site des images ne répond pas
         self.utilise = None  # dernier modèle qui a répondu
         self.bilan = {}  # {modèle: {réponse: nombre}}, pour savoir où part le quota du jour
 
@@ -415,9 +418,61 @@ VOCABULAIRE = ("garde en anglais les noms de compétences, d'objets et de lieux,
                "headshot, zipline, healing bat, early, mid et late game).")
 
 
-def schema_fiches(heros):
+def reperes_heros():
+    """{héros: (ses compétences, son portrait)}. Gemini ne connaît pas les héros récents et les prenait pour d'autres."""
+    portraits, reperes = "https://assets-bucket.deadlock-api.com/", {}
+    try:
+        tous, objets = (json.loads(http(f"{JEU}/assets/{quoi}")) for quoi in ("heroes", "items"))
+        noms = {o["class_name"]: o.get("name") for o in objets}
+        for h in tous:
+            lien = (h.get("images") or {}).get("icon_image_small_webp") or ""
+            if h.get("player_selectable") and not h.get("disabled") and lien.startswith(portraits):
+                reperes[h["name"]] = ([noms[c] for n in range(1, 5) if noms.get(c := (h.get("items") or {}).get(f"signature{n}"))],
+                                      base64.b64encode(http(lien)).decode())
+    except (OSError, HTTPException, ValueError, KeyError, TypeError, AttributeError) as e:
+        print(f"  Portraits des héros indisponibles, je regarde sans eux ({e})")
+        return {}
+    return reperes
+
+
+def parties_heros(reperes):
+    """Les portraits à montrer à Gemini avant la question."""
+    if not reperes:
+        return []
+    return [{"text": "Portraits des héros, tels qu'ils apparaissent en haut de l'écran :"}] + [
+        p for nom, (_, image) in reperes.items() for p in ({"text": nom}, {"inlineData": {"mimeType": "image/webp", "data": image}})]
+
+
+def consigne_heros(reperes):
+    if not reperes:
+        return ""
+    liste = "\n".join(f"- {nom} : {', '.join(competences)}" for nom, (competences, _) in reperes.items())
+    return f"""
+
+Reconnaître les héros, à faire AVANT les notes. Voici tous les héros du jeu et leurs compétences :
+{liste}
+- Beaucoup sont plus récents que ce que tu connais : ne ramène jamais un héros inconnu à un héros que tu connais mieux.
+- heros_vus : une entrée par héros en jeu ou cité, dans chaque partie montrée. indice = ce qui le prouve : son nom entendu ou lu,
+  une compétence de la liste nommée ou lue, ou son portrait. sur = false si tu n'as aucun de ces indices.
+- Dans deroule, resume et fiches, n'écris que des noms de heros_vus où sur = true. Pour les autres, écris « l'ennemi », « l'allié »
+  ou « un coéquipier ». Un pseudo de joueur n'est pas un héros."""
+
+
+def heros_douteux(reponse, fiche, noms):
+    """Les héros nommés dans la fiche sans que Gemini les ait reconnus à coup sûr dans l'extrait."""
+    vus = reponse.get("heros_vus")
+    surs = {h.get("nom") for h in vus if isinstance(h, dict) and h.get("sur") is True} if isinstance(vus, list) else set()
+    texte = " ".join(str(fiche.get(k) or "") for k in ("situation", "conseil", "details", "pourquoi", "erreur", "passage"))
+    return {n for n in noms if n not in surs and re.search(rf"\b{re.escape(n)}\b", texte)}
+
+
+def schema_fiches(heros, reperes=()):
     # L'ordre compte : Gemini écrit le déroulé d'abord, puis en tire les fiches. Il en oublie deux fois moins.
-    return objet(est_deadlock={"type": "boolean"},
+    # Il nomme les héros encore avant, avec une preuve.
+    vus = {"heros_vus": {"type": "array", "items": objet(
+        nom={"type": "string", "enum": list(reperes)}, role={"type": "string", "enum": ["joueur", "allie", "ennemi", "cite"]},
+        indice=TEXTE, sur={"type": "boolean"})}} if reperes else {}
+    return objet(est_deadlock={"type": "boolean"}, **vus,
                  deroule={"type": "array", "items": objet(minute=TEXTE, quoi=TEXTE)}, resume=TEXTE,
                  fiches={"type": "array", "items": objet(
                      minute=TEXTE, heros={"type": "string", "enum": heros + ["general"]},
@@ -651,17 +706,22 @@ def est_partie(v):
 def regarder_morceau(base, gemini, v, debut, fin, config):
     """Renvoie (entrée de résumé, fiches). Sans résumé, l'extrait ne parle pas de Deadlock."""
     limites, heros, partie = config["limites"], config["heros"], est_partie(v)
+    reperes_du_jeu = gemini.reperes_heros
     try:
-        r = gemini.json([partie_video(v["id"], startOffset=f"{debut}s", endOffset=f"{fin}s"),
+        r = gemini.json([partie_video(v["id"], startOffset=f"{debut}s", endOffset=f"{fin}s"), *parties_heros(reperes_du_jeu),
                          {"text": f"Extrait : de {horodatage(debut)} à {horodatage(fin)} dans la vidéo. "
-                                  f"Donne les minutes dans la vidéo entière.\n\n{consigne_video(heros)}{CONSIGNE_PARTIE + reperes(v) if partie else ''}"}],
-                        schema_fiches(heros))
+                                  f"Donne les minutes dans la vidéo entière.\n\n{consigne_video(heros)}{consigne_heros(reperes_du_jeu)}{CONSIGNE_PARTIE + reperes(v) if partie else ''}"}],
+                        schema_fiches(heros, reperes_du_jeu))
     except TropLong:
         ajouter_consommation(base, fin - debut)  # Google l'a comptée quand même
         raise
     modele = gemini.utilise
     ajouter_consommation(base, fin - debut)
-    fiches = verifier_a_l_image(base, gemini, v["id"], fiches_valides(r, heros, debut, fin),
+    valides = fiches_valides(r, heros, debut, fin)
+    sures = [f for f in valides if not heros_douteux(r, f, reperes_du_jeu)]
+    if len(sures) < len(valides):
+        print(f"    {len(valides) - len(sures)} note(s) écartée(s) : héros pas reconnu à coup sûr")
+    fiches = verifier_a_l_image(base, gemini, v["id"], sures,
                                 limites["zooms_par_morceau_partie" if partie else "zooms_par_morceau"])
     if not r.get("est_deadlock"):
         return None, fiches
@@ -781,6 +841,7 @@ def relire(base, gemini, video, config, jusqua=None, apres=None):
         raise Erreur(f"Vidéo inconnue : {video}")
     gemini.modeles_legers = config["ia"]["modeles_commentaire"]
     gemini.disponibles()
+    gemini.reperes_heros = reperes_heros()
     print(f"Je relis : {v['titre']}")
     for debut, fin in a_relire(base, video):
         if (jusqua and time.time() > jusqua
@@ -913,6 +974,7 @@ def nourrir(base, gemini, config, cles, dossier, regles=True, jusqua=None, apres
     apres : appelée après chaque morceau enregistré. seulement : l'identifiant de la seule vidéo à regarder."""
     gemini.modeles_legers = config["ia"]["modeles_commentaire"]
     gemini.disponibles()  # clé refusée : on s'arrête avant d'accuser les vidéos
+    gemini.reperes_heros = reperes_heros()
     print("Recherche de vidéos...")
     print(f"  {decouvrir(base, config, cles)} nouvelle(s) vidéo(s)")
     choisies = [id_video(l) for l in config["videos"]]

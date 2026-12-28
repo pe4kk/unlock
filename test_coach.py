@@ -65,8 +65,15 @@ class Google:
         return gemini_dit({"est_deadlock": True, "deroule": self.deroule, "resume": "r", "fiches": self.fiches})
 
 
+REPERES = {"Rat King": (["Scrap Grenade"], "aW1hZ2U="), "Billy": (["Rising Ram"], "aW1hZ2U="), "Bebop": (["Hook"], "aW1hZ2U=")}
+
+
 class Tests(unittest.TestCase):
     def setUp(self):
+        sans_images = mock.patch.object(coach, "reperes_heros", return_value={})  # jamais de réseau pendant un test
+        self.lire_reperes = coach.reperes_heros
+        sans_images.start()
+        self.addCleanup(sans_images.stop)
         self.config = tomllib.loads((coach.ICI / "config.toml").read_text(encoding="utf-8"))
         self.config.update(videos=[], chaines=[])  # indépendant des choix du joueur
         self.base = coach.ouvrir_base(":memory:")
@@ -256,7 +263,7 @@ class Tests(unittest.TestCase):
             vus = []
 
             class Faux:
-                utilise, modeles, modeles_legers = "m", ["m"], []
+                utilise, modeles, modeles_legers, reperes_heros = "m", ["m"], [], {}
 
                 def json(self, parties, schema):
                     vus.append(parties[1]["text"])
@@ -266,6 +273,42 @@ class Tests(unittest.TestCase):
             self.assertEqual("Repères mesurés" in vus[0], attendu)
             self.assertEqual("À copier" in vus[0], chaine != "Paz")
 
+    def test_portraits_des_heros(self):
+        """Seuls les héros jouables, avec leurs compétences et leur portrait ; sans le site, on regarde quand même."""
+        portrait = {"icon_image_small_webp": "https://assets-bucket.deadlock-api.com/a.webp"}
+        heros = [{"name": "Rat King", "player_selectable": True, "images": portrait, "items": {"signature1": "g", "signature2": "absente"}},
+                 {"name": "Kali", "player_selectable": False, "images": portrait},
+                 {"name": "Ailleurs", "player_selectable": True, "images": {"icon_image_small_webp": "https://autre.site/a.webp"}}]
+        pages = {"heroes": heros, "items": [{"class_name": "g", "name": "Scrap Grenade"}, {"class_name": "sans_nom"}]}
+
+        def http(url, *_, **__):
+            return b"image" if url.endswith("a.webp") else json.dumps(pages[url.rsplit("/", 1)[1]]).encode()
+        with mock.patch.object(coach, "http", http):
+            self.assertEqual(self.lire_reperes(), {"Rat King": (["Scrap Grenade"], "aW1hZ2U=")})
+        with mock.patch.object(coach, "http", side_effect=urllib.error.URLError("non")), mock.patch("builtins.print"):
+            self.assertEqual(self.lire_reperes(), {})
+        self.assertEqual((coach.parties_heros({}), coach.consigne_heros({})), ([], ""))
+        self.assertNotIn("heros_vus", coach.schema_fiches(["Paradox"])["properties"])
+
+    def test_heros_pas_reconnu(self):
+        """Une note qui nomme un héros que Gemini n'a pas reconnu à coup sûr est écartée."""
+        self.gemini.reperes_heros, recu = REPERES, []
+
+        def json_(parties, schema):
+            recu.extend([parties, schema])
+            return {"est_deadlock": True, "resume": "r", "deroule": [], "fiches": [
+                        fiche(details="Billy avance"), fiche(details="Bebop avance"), fiche(details="l'ennemi avance")],
+                    "heros_vus": [{"nom": "Billy", "role": "ennemi", "indice": "son nom", "sur": True},
+                                  {"nom": "Bebop", "role": "ennemi", "indice": "", "sur": False}]}
+        v = {"id": "x", "titre": "Macro guide", "chaine": "Paz"}
+        with mock.patch.object(self.gemini, "json", side_effect=json_), mock.patch("builtins.print"):
+            _, fiches = coach.regarder_morceau(self.base, self.gemini, v, 0, 300, self.config)
+        self.assertEqual([f["details"] for f in fiches], ["Billy avance", "l'ennemi avance"])
+        parties, schema = recu
+        self.assertEqual(sum("inlineData" in p for p in parties), 3)
+        self.assertIn("- Rat King : Scrap Grenade", parties[-1]["text"])
+        self.assertEqual(list(schema["properties"])[:3], ["est_deadlock", "heros_vus", "deroule"])
+
     def test_partie_en_grands_morceaux(self):
         """Une partie est vue par morceaux deux fois plus longs, avec sa consigne."""
         self.config["limites"].update(minutes_par_jour=60, duree_max=20)
@@ -273,7 +316,7 @@ class Tests(unittest.TestCase):
             demandes = []
 
             class Faux:
-                utilise, modeles, modeles_legers = "m", ["m"], []
+                utilise, modeles, modeles_legers, reperes_heros = "m", ["m"], [], {}
 
                 def json(self, parties, schema):
                     demandes.append(parties[1]["text"])
