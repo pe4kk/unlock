@@ -382,14 +382,14 @@
  },
  {
   "titre": "Au mid : un sur le pont, un dessous",
-  "quoi_faire": "Avec Paradox, prends le pont. Avec Violet, joue dessous : celui qui a le plus de vie ou tire de près descend.",
+  "quoi_faire": "Celui qui tire le mieux de loin prend le pont. Celui qui a plus de vie et se bat de près joue dessous.",
   "erreur": "Rester tous les deux au même endroit : l'ennemi a toujours un coin sûr.",
   "details": "S'il fuit les tirs du pont, il descend droit sur ton allié. Un héros fragile qui descend sous le pont meurt au premier étourdissement. C'est la lane la plus dure à tenir : on s'y bat à 25 ou 30 mètres, et il n'y a pas de toit où fuir.",
   "pour": ["morts9", "sbires9"],
-  "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1030, "quoi": "Paradox sur le pont"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1063, "quoi": "Violet dessous"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1175, "quoi": "ne pas descendre fragile"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1005, "quoi": "la lane la plus dure"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1200, "quoi": "tirer de plus loin"}],
+  "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1030, "quoi": "Vindicta ou Rat King sur le pont"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1063, "quoi": "Billy ou Venator dessous"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1175, "quoi": "ne pas descendre fragile"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1005, "quoi": "la lane la plus dure"}, {"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 1200, "quoi": "tirer de plus loin"}],
   "groupe": "Premières minutes",
   "niveau": "intermediaire",
-  "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "Paradox tire d’en haut. Violet attend en bas celui qui descend.", "photo": "pont", "textes": [[37, 18.5, "Paradox : sur le pont", "toi"], [67, 59, "Violet : dessous", "allie"]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "Le bon tireur tire d’en haut. Son allié attend en bas celui qui descend.", "photo": "pont", "textes": [[37, 18.5, "Bon tireur : sur le pont", "toi"], [67, 59, "Fort de près : dessous", "allie"]]}]}
  },
  {
   "titre": "La petite pièce à côté de la lane est un piège",

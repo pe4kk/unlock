@@ -524,7 +524,7 @@ Descends l'escalier juste derrière ton Guardian : les caisses des égouts vienn
 
 *Intermédiaire*
 
-Avec Paradox, prends le pont. Avec Violet, joue dessous : celui qui a le plus de vie ou tire de près descend.
+Celui qui tire le mieux de loin prend le pont. Celui qui a plus de vie et se bat de près joue dessous.
 
 **Détails :** S'il fuit les tirs du pont, il descend droit sur ton allié. Un héros fragile qui descend sous le pont meurt au premier étourdissement. C'est la lane la plus dure à tenir : on s'y bat à 25 ou 30 mètres, et il n'y a pas de toit où fuir.
 

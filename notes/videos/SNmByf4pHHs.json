@@ -622,10 +622,10 @@
    "etat": null
   },
   {
-   "heros": "Paradox",
+   "heros": "general",
    "type": "principe",
    "situation": "Pendant les deux premières minutes en mid lane.",
-   "conseil": "Positionnez le héros fragile avec une bonne arme (Paradox) sur le pont.",
+   "conseil": "Place le héros qui a la meilleure arme de loin (Vindicta ou Rat King, par exemple) sur le pont.",
    "erreur": "Laisser le pont vide ou y mettre un héros à courte portée.",
    "passage": "have one person on bridge and one person below bridge",
    "seconde": 1030,
@@ -638,10 +638,10 @@
    "etat": null
   },
   {
-   "heros": "Violet",
+   "heros": "general",
    "type": "principe",
    "situation": "Pendant la phase de lane en mid lane.",
-   "conseil": "Placez le héros avec beaucoup de PV ou à courte portée (Violet) sous le pont.",
+   "conseil": "Place le héros qui a beaucoup de PV ou se bat de près (Billy ou Venator, par exemple) sous le pont.",
    "erreur": "Se regrouper au même endroit, laissant des zones de sécurité à l'ennemi.",
    "passage": "have your closer range higher HP characters... underneath the bridge",
    "seconde": 1063,
