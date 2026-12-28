@@ -90,6 +90,11 @@ def options_de_lancement(vdf, jeu=JEU):
     return None
 
 
+def option_ecrite(steam, compte):
+    vdf = _texte(Path(steam) / "userdata" / str(compte or 0) / "config" / "localconfig.vdf") if steam else ""
+    return "-condebug" in (options_de_lancement(vdf) or "").lower().split()
+
+
 def plein_ecran(video):
     """Vrai : plein écran exclusif. Faux : fenêtré. None : le fichier du jeu ne le dit pas."""
     lu = dict(re.findall(r'"setting\.(\w+)"\s*"([^"]*)"', video))
@@ -112,9 +117,11 @@ def controles(steam, compte, parties):
     if not journal:
         return [*liste, ligne("Deadlock", "faire", "Le jeu n'est pas installé sur ce PC, ou je ne le trouve pas.")]
     liste.append(ligne("Deadlock", "ok", "Trouvé."))
-    options = options_de_lancement(_texte(Path(steam) / "userdata" / str(compte or 0) / "config" / "localconfig.vdf"))
-    if "-condebug" in (options or "").lower().split():
+    ecrite = option_ecrite(steam, compte)
+    if ecrite and journal.exists():
         liste.append(ligne("Le journal du jeu", "ok", "L'option -condebug est en place."))
+    elif ecrite:
+        liste.append(ligne("Le journal du jeu", "faire", "L'option -condebug est en place. Lance Deadlock une fois, et ce sera bon."))
     else:
         liste.append(ligne("Le journal du jeu", "faire", "Dans Steam, propriétés de Deadlock, « Options de lancement », écris -condebug. "
                            "Sans ça, pas de pop-up pendant la partie. Steam ne l'enregistre parfois qu'en se fermant.", copier="-condebug", lien=f"steam://gameproperties/{JEU}"))

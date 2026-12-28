@@ -43,3 +43,5 @@ svg.scene,.apercu svg,.survols svg,.case svg{--fond:#0f1618;--carte:#192225;--cr
 .etapes{list-style:none;margin:0;padding:0;display:grid;gap:8px}.etapes li{display:flex;gap:12px;padding:12px 14px;background:var(--creux);border-left:4px solid var(--bord)}.etapes li.faire{border-color:var(--or)}
 .etapes p{margin:4px 0 0}.etapes .signe{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--or);color:var(--creux)}.etapes .ok .signe{background:none;color:var(--texte);border:1px solid var(--bord)}
 #a-regler{margin-bottom:20px}#a-regler p{margin:0 0 12px}
+#pc+.note{position:sticky;bottom:0;z-index:2;margin:10px 0 0;padding:12px 14px;border-radius:10px;background:var(--creux);color:var(--texte);box-shadow:0 0 0 1px currentColor}#pc+.note:empty{display:none}
+#pc details ul{margin:8px 0 0;padding-left:20px}#pc details li{margin-top:6px}

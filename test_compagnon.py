@@ -154,6 +154,30 @@ class Analyse(unittest.TestCase):
             self.assertFalse(analyser(partie([moi], **k))["comptee"], k)
         self.assertFalse(analyser(partie([{**moi, "abandon_match_time_s": 500}]))["comptee"])
 
+    def test_equipe_reduite_ne_compte_pour_personne(self):
+        moi = joueur(1, 0, 300)
+        for quand, comptee in ((200, False), (DUREE - 60, True)):
+            for equipe in (0, 1):
+                self.assertEqual(analyser(partie([moi, joueur(3, equipe, 300, abandon_match_time_s=quand)]))["comptee"], comptee)
+
+    def test_street_brawl_sans_recit_de_lane(self):
+        b = analyser(partie([joueur(1, 0, 300), joueur(7, 1, 310)], game_mode=4))
+        self.assertEqual((b["chronique"], b["moments"], b["farm"]), (None, [], []))
+
+    def test_retard_qui_grandit(self):
+        """Le trajet prend du retard petit à petit : entre deux repères, on compte un retard intermédiaire."""
+        j = joueur(1, 0, lambda t: t / 4)  # il avance tout droit
+        t = a.Trajets(partie([j])["match_info"])
+        t.reperes[1] = [(0, 0), (1000, 40)]
+        self.assertEqual([t._indice(1, x) for x in (0, 500, 1000, 1100)], [-1, 519, 1039, 1139])
+
+    def test_echange_avec_ta_mort_dedans(self):
+        def genre(allies, ennemis):
+            autres = [joueur(p, 0, 300, [mort(902)]) for p in (2, 3)[:allies]] + [joueur(p, 1, 300, [mort(903)]) for p in (7, 8)[:ennemis]]
+            return analyser(partie([joueur(1, 0, 300, [mort(900)]), *autres]))["morts"][0]["verdict"]["genre"]
+        self.assertEqual((genre(0, 1), genre(1, 2)), ("echangee", "echangee"))
+        self.assertNotEqual(genre(1, 1), "echangee")  # deux morts chez vous, une chez eux
+
     def test_mesures(self):
         b = analyser(partie([joueur(1, 0, 300, degats=900), joueur(2, 0, 280, degats=300)]))
         self.assertEqual(b["mesures"]["structures"], [900, 200])  # l'allié resté à la base fait 100
@@ -282,6 +306,15 @@ class Recit(unittest.TestCase):
         r = self.raconter(self.combat(900, mes=[mort(700), mort(790), mort(900)]), [(600, 20000), (1200, -4000)], winning_team=1)
         self.assertLessEqual(len(r["lignes"]), 5)
         self.assertLess(len(r["titre"]) + sum(len(l["nom"]) + len(l["texte"]) for l in r["lignes"]), 650)
+
+    def test_le_tournant_vient_apres_leur_derniere_avance(self):
+        t = recit.moment_cle({"victoire": False, "avances": [[600, 0], [900, -9000], [1500, 30000], [1800, 20000], [2100, -12000]]})
+        self.assertEqual(t, (1800, 20000, 2100, -12000))
+
+    def test_victoire_malgre_un_retour(self):
+        titre, court = recit.resultat({"victoire": True, "avances": [[600, 5000], [1200, 32000], [1800, -1000], [2100, 6000]]})
+        self.assertEqual(court, "Gagnée malgré leur retour")
+        self.assertIn("Vous meniez de 32\u202f000 souls à 20:00", titre)
 
     def test_sans_positions(self):
         self.assertIsNone(self.raconter([joueur(1, 0, 300)], trajets=False))
@@ -651,13 +684,15 @@ class Reglages(unittest.TestCase):
         self.assertEqual(reglages.lire(self.fichier), {"popup": False, "heros": ["Haze"]})
 
     def test_les_heros_les_plus_joues_sans_choix(self):
-        parties = [{"heros": h} for h in ("Haze", "Lash", "Haze", "Seven", "Lash", "Haze")]
-        self.comp.choisir_heros(parties[:4])
+        self.comp.noms = {1: "Haze", 2: "Lash", 3: "Seven"}
+        passe = [{"match_id": 100 + i, "hero_id": h} for i, h in enumerate([3] * 9 + [1, 2, 1, 3, 2, 1] * 5)]  # Seven : seulement dans les plus anciennes
+        ids = [m["match_id"] for m in passe]
+        self.comp.choisir_heros(passe, ids[:4])
         self.assertEqual(self.config["heros"], ["Paradox", "Violet"])  # trop tôt
-        self.comp.choisir_heros(parties)
+        self.comp.choisir_heros(passe, ids)
         self.assertEqual(self.config["heros"], ["Haze", "Lash"])
         self.comp.changer({"heros": ["Violet"]})
-        self.comp.choisir_heros(parties)
+        self.comp.choisir_heros(passe, ids)
         self.assertEqual(self.config["heros"], ["Violet"])
 
     def test_options_de_lancement(self):
@@ -676,6 +711,8 @@ class Reglages(unittest.TestCase):
         compte.mkdir(parents=True)
         self.assertEqual(etats(), ["ok", "ok", "ok", "faire", "voir"])
         (compte / "localconfig.vdf").write_text('"1422450" { "LaunchOptions" "-condebug" }', "utf-8")
+        self.assertEqual(etats()[3], "faire")  # l'option est écrite, mais le jeu n'a pas été relancé
+        (jeu / "console.log").write_text("")
         for plein, attendu in (("1", "faire"), ("0", "ok")):
             (jeu / "cfg/video.txt").write_text(f'"VideoConfig" {{ "setting.fullscreen" "{plein}" }}', "utf-8")
             self.assertEqual(etats(), ["ok", "ok", "ok", "ok", attendu])

@@ -4,6 +4,7 @@ Rien ne touche au jeu. Son journal (option de lancement -condebug) donne le num�
 les données viennent de la diffusion spectateur, publique et en retard d'environ 35 secondes.
 Unlock n'en montre que ce qui t'est déjà arrivé : jamais où sont les ennemis.
 """
+import http.client
 import json
 import math
 import re
@@ -73,15 +74,28 @@ def trouver_journal(steam):
 class Journal:
     """Suit la fin du fichier et retient la partie en cours."""
     def __init__(self, chemin):
-        self.chemin, self.lu, self.reste, self.partie = Path(chemin), None, b"", None
+        self.chemin, self.lu, self.reste, self.partie, self.fichier = Path(chemin), None, b"", None, None
+
+    def _derniere_annonce(self, taille, bloc=8_000_000):
+        """Où commencer la lecture : à la dernière partie annoncée, cherchée en remontant depuis la fin."""
+        with self.chemin.open("rb") as f:
+            fin = taille
+            while fin > 0:
+                debut = max(0, fin - bloc)
+                f.seek(debut)
+                if trouvees := list(LOBBY.finditer(f.read(fin - debut + 200))):  # 200 : une ligne à cheval sur deux blocs
+                    return debut + trouvees[-1].start()
+                fin = debut
+        return taille
 
     def lire(self):
         try:
             infos = self.chemin.stat()
             if self.lu is None:  # Unlock démarre après le jeu : la partie a peut-être déjà commencé
-                self.lu = max(0, infos.st_size - 5_000_000) if time.time() - infos.st_mtime < 300 else infos.st_size
-            elif infos.st_size < self.lu:  # le jeu a recommencé son journal
+                self.lu = self._derniere_annonce(infos.st_size) if time.time() - infos.st_mtime < 300 else infos.st_size
+            elif infos.st_size < self.lu or infos.st_ino != self.fichier:  # le jeu a recommencé son journal
                 self.lu, self.reste, self.partie = 0, b"", None
+            self.fichier = infos.st_ino
             with self.chemin.open("rb") as f:
                 f.seek(self.lu)
                 nouveau = f.read()
@@ -112,6 +126,7 @@ class Suivi:
         self.vus = defaultdict(int)       # dernier tick reçu par source
         self.numero, self.en_attente = 0, []
         self.derniere = None              # tick de la mort précédente
+        self.coupee, self.reprise = False, 0  # l'annonce des morts : coupée ? et le tick de sa dernière reprise
 
     @property
     def moi(self):
@@ -143,9 +158,9 @@ class Suivi:
         self.vus[source] = max(self.vus[source], tick)
 
     def nouvelles_morts(self, tout=False):
-        """Les morts dont toutes les données sont arrivées. Au bout de 10 s, on fait sans le reste.
+        """Les morts dont toutes les données sont arrivées. Au bout de 10 s, on fait sans le reste, sauf si l'annonce des morts est coupée.
         Un relevé n'est complet qu'au début du suivant : les joueurs arrivent un par un."""
-        pretes = [t for t in self.en_attente if tout or self.vus["joueurs"] >= t + 10 * TICKS
+        pretes = [t for t in self.en_attente if tout or not self.coupee and self.vus["joueurs"] >= max(t, self.reprise) + 10 * TICKS
                   or (min(self.vus["joueurs"], self.vus["pions"]) > t and self._mort_exacte(t))]
         self.en_attente = [t for t in self.en_attente if t not in pretes]
         # Sans annonce de mort, c'est une renaissance (Rejuvenator) ou la fin de la partie.
@@ -198,7 +213,7 @@ class Suivi:
         verdict = None
         if allies is not None:
             mal = allies == 0 and avance or ennemis > allies + 1
-            verdict = "echangee" if morts[False] and morts[False] >= morts[True] else "evitable" if mal else "ensemble" if morts[True] else "indecise"
+            verdict = "echangee" if morts[False] > morts[True] else "evitable" if mal else "ensemble" if morts[True] else "indecise"
         gains = {k: fin[k] - depart[k] for k in ("valeur", "structures", "kills", "assists")}
         avant = [p for p in self.lieux[fin["pion"] & MASQUE] if p[0] <= tick - 15 * TICKS]
         faits = {
@@ -233,7 +248,7 @@ class Diffusion:
     def __init__(self, partie, suivi):
         self.partie, self.suivi = partie, suivi
         self.fin, self.verrou, self.recu = threading.Event(), threading.Lock(), 0
-        self.debut = time.time()
+        self.debut = self.dernier = time.time()  # dernier : la dernière donnée reçue
         for source in REQUETES:
             threading.Thread(target=self._suivre, args=(source,), daemon=True).start()
 
@@ -243,18 +258,28 @@ class Diffusion:
             avant = self.recu
             try:
                 self._lire(source)
-            except (OSError, ValueError, KeyError) as e:
-                print(f"Direct {source} : {type(e).__name__} {e}")
+            except (OSError, ValueError, KeyError, http.client.HTTPException) as e:
+                if echecs < 10:  # le journal n'a pas besoin de la même ligne toute la partie
+                    print(f"Direct {source} : {type(e).__name__} {e}")
+            if source == "kills":
+                with self.verrou:
+                    self.suivi.coupee = True
             echecs = 0 if self.recu > avant else echecs + 1
-            if echecs >= 10:  # partie finie, ou jamais diffusée
-                self.fin.set()
-            self.fin.wait(15)  # le service accepte 20 demandes par minute
+            self.fin.wait(15 if echecs < 10 else 60)  # le service accepte 20 demandes par minute
+
+    def suite(self):
+        """direct, coupe (ça marchait), absente (rien reçu, sans doute pas diffusée) ou cherche."""
+        silence = time.time() - self.dernier
+        return ("direct" if silence < 60 else "coupe") if self.recu else "cherche" if silence < 150 else "absente"
 
     def _lire(self, source):
         url = f"{API}/matches/demo/live/query?" + urllib.parse.urlencode(
             {"match_id": self.partie, "query": REQUETES[source]})
         requete = urllib.request.Request(url, headers={"User-Agent": "deadlock-coach/2.0"})
         with urllib.request.urlopen(requete, timeout=60) as r:
+            if source == "kills":
+                with self.verrou:
+                    self.suivi.coupee, self.suivi.reprise = False, self.suivi.vus["joueurs"]
             for ligne in r:
                 if self.fin.is_set():
                     return
@@ -263,7 +288,7 @@ class Diffusion:
                 donnees = json.loads(ligne[5:])
                 if "tick" in donnees:
                     with self.verrou:
-                        self.recu += 1
+                        self.recu, self.dernier = self.recu + 1, time.time()
                         self.suivi.recevoir(source, donnees)
                 elif "error" in donnees:
                     print(f"Direct {source} : {str(donnees['error'])[:200]}")
@@ -275,15 +300,21 @@ AIDE = ("Pour les explications en pleine partie : dans Steam, clic droit sur Dea
         "puis écris -condebug dans « Options de lancement ».")
 
 
+MESSAGES = {"direct": "Partie suivie en direct", "cherche": "Partie trouvée, connexion au direct", "coupe": "Direct coupé, je réessaie",
+            "absente": "Partie pas diffusée pour l'instant"}
+
+
 class Direct:
     """Surveille le journal, suit la partie et prévient à chaque mort."""
     def __init__(self, reglages, steam, compte, prevenir):
         """steam() et compte() renvoient None tant que Steam n'est pas ouvert.
-        prevenir(mort) affiche une mort, prevenir(None) confirme que la partie est suivie."""
+        prevenir(mort) affiche une mort, prevenir(None) confirme que la partie est suivie.
+        connue(partie), à remplacer : cette partie est-elle déjà analysée, donc finie ?"""
+        self.connue = lambda partie: False
         self.reglages, self.steam, self.compte, self.prevenir = reglages, steam, compte, prevenir
         self.journal = self.diffusion = None
         self.confirmee = None
-        self.etat = {"message": "", "partie": None, "morts": []}
+        self.etat = {"message": "", "partie": None, "suite": None, "morts": []}
 
     def tourner(self):
         while True:
@@ -300,11 +331,14 @@ class Direct:
                 return
             self.journal = Journal(chemin)
         partie = self.journal.lire()
+        if partie and self.connue(partie):  # le jeu a été coupé sans l'écrire dans son journal
+            partie = None
         d = self.diffusion
         if d and d.partie != partie:
             d.fin.set()
             self._annoncer(d, tout=True)
             self.diffusion = d = None
+            self.etat = {**self.etat, "partie": None}
         if partie and not d and self.compte():
             self.diffusion = d = Diffusion(partie, Suivi(self.compte()))
             self.etat = {"message": "Partie trouvée", "partie": partie, "morts": []}
@@ -314,10 +348,8 @@ class Direct:
                 self.confirmee = partie
                 self.prevenir(None)
             self._annoncer(d)
-        self.etat = {**self.etat, "message":
-                     ("Partie terminée ou non diffusée" if d.fin.is_set() else "Partie suivie en direct" if d.recu
-                      else "Partie trouvée, connexion au direct") if d
-                     else "" if self.journal.chemin.exists() else AIDE}
+        suite = d.suite() if d else None
+        self.etat = {**self.etat, "suite": suite, "message": MESSAGES[suite] if d else "" if self.journal.chemin.exists() else AIDE}
 
     def _annoncer(self, d, tout=False):
         with d.verrou:

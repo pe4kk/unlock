@@ -36,7 +36,12 @@ addEventListener("DOMContentLoaded", () => {  // après apparence.js, qui crée 
       const s = el("select", ""); s.setAttribute("aria-label", `Héros ${n + 1}`);
       s.append(new Option("Aucun", ""), ...[...new Set([...d.connus, ...d.reglages.heros])].sort().map(h => new Option(h, h)));
       s.value = d.reglages.heros[n] ?? "";
-      s.onchange = () => { const h = liste.map(x => x.value).filter(Boolean); if (h.length) regler({heros: h}); else dire("Garde au moins un héros."); };
+      s.onchange = () => {
+        const h = liste.map(x => x.value).filter(Boolean), refus = !h.length ? "Garde au moins un héros." : new Set(h).size < h.length ? `${s.value} est déjà choisi.` : "";
+        if (refus) { s.value = d.reglages.heros[n] ?? ""; dire(refus); return; }
+        d.reglages.heros = h; liste.forEach((x, i) => { x.value = h[i] ?? ""; });  // pas de trou entre deux héros
+        regler({heros: h});
+      };
       return s;
     });
     return liste;
@@ -55,6 +60,11 @@ addEventListener("DOMContentLoaded", () => {  // après apparence.js, qui crée 
       bouton("second", faire({action: "tester"}, "La pop-up est à l'écran pour 10 secondes.", "La pop-up n'a pas pu s'afficher. Le détail est dans donnees\\journal.txt."), "Tester la pop-up"),
       el("p", "note", "Sans pop-up, Unlock analyse quand même tes parties une fois finies."),
       el("h3", "", "Tes héros"), el("div", "trois", ...choisirHeros(d)),
+      el("details", "", el("summary", "", "Ce qu'Unlock lit et envoie"),
+        el("ul", "", ...["Il lit le journal du jeu, le cache web récent de Steam (pour trouver tes parties finies), tes options de lancement et ton numéro de compte Steam.",
+          "Il ne modifie pas le jeu et ne lit pas sa mémoire.",
+          "Il envoie à deadlock-api.com, un service de la communauté, ton numéro de compte et les numéros de tes parties, avec leur code de téléchargement. Rien d'autre sur toi.",
+          "Valve n'a rien publié, à notre connaissance, sur ce genre d'outil pour Deadlock. Unlock est un projet de fan, sans lien avec Valve : personne ne peut te garantir qu'il est autorisé."].map(t => el("li", "", t)))),
       el("h3", "", "Unlock"),
       el("div", "choix", bouton("second", faire({action: "maj"}, "La mise à jour s'ouvre dans une fenêtre noire. Unlock redémarre à la fin."), "Mettre à jour"),
         bouton("second", faire({action: "arreter"}, "Unlock est arrêté. Il revient avec l'icône du bureau, ou au prochain démarrage de Windows."), "Arrêter Unlock")));

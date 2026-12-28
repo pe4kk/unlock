@@ -106,10 +106,10 @@ def points(faits):
             pass  # échangée, perdue à plusieurs, ou rien ne le prouve : pas une erreur de placement
         elif allies == 0 and f.get("chez_eux") and (ennemis or verdict):
             dire("isolee", f"Seul contre {ennemis} chez eux" if ennemis > 1 else "Seul en zone ennemie",
-                 "C'était déjà vrai 10 s avant. Avant d'avancer, vérifie qu'un allié peut venir t'aider.")
+                 "Compté 10 s avant ta mort, quand tu pouvais encore partir. Avant d'avancer, vérifie qu'un allié peut venir t'aider.")
         elif ennemis >= allies + (3 if allies and not verdict else 2):
             dire("inferiorite", f"Vous étiez {allies + 1} contre {ennemis}" if allies else f"Seul contre {ennemis}",
-                 "C'était déjà vrai 10 s avant. Quand le compte n'est pas bon, recule tout de suite.")
+                 "Compté 10 s avant ta mort, quand tu pouvais encore partir. Quand le compte n'est pas bon, recule tout de suite.")
     if f.get("revenu") and duree < 90 and f.get("verdict") not in ("echangee", "ensemble"):
         dire("enchainee", f"Mort {5 * round(duree / 5)} s après ton retour", "Rejoins d'abord un allié avant de te battre.")
     if f.get("souls", 0) >= 1600 and f.get("part_souls", 0) >= 15:

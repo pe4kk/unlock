@@ -350,6 +350,8 @@ def moments(f, combien=5, excusees=()):
         s = t - AVANT
         if f.vivant(moi, s):
             ici, manque = f.lieux[moi][s], f.vivants(f.eux, s) - f.vivants(f.nous, s)
+            if any(m["genre"] == "retour_trop_vite" and m["heure"] == t for m in trouves):
+                continue  # une mort, un seul jugement
             if manque >= 2 and f.avancee(ici) > .1 and not any(k != moi and f.pres(k, ici, s, PRES) for k in f.nous):
                 garder("seul_a_moins", False, s, 1.9, manque=manque, duree=round(retour - t), heure=t)
     # ils sont deux de moins et rien ne se passe autour de toi : le moment de prendre quelque chose

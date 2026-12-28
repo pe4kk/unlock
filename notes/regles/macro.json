@@ -20,7 +20,7 @@
   "groupe": "Attaquer",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu avances alors que 4 ennemis ont disparu.", "vue": [0.5, 0.42, 1.05], "pions": [["toi", 0.85, 0.4], ["ennemi", 0.17, 0.4], ["ennemi", 0.5, 0.36], ["?", 0.68, 0.34], ["?", 0.74, 0.26], ["?", 0.72, 0.44], ["?", 0.64, 0.24]], "fleches": [["toi", 0.84, 0.36, 0.81, 0.31]]}, {"ton": "bien", "legende": "Tu en vois 5, tous loin de toi : tu avances.", "vue": [0.5, 0.42, 1.05], "pions": [["toi", 0.85, 0.4], ["ennemi", 0.13, 0.44], ["ennemi", 0.2, 0.36], ["ennemi", 0.27, 0.42], ["ennemi", 0.44, 0.34], ["ennemi", 0.53, 0.42], ["?", 0.6, 0.22]], "fleches": [["toi", 0.84, 0.36, 0.81, 0.31]]}]},
-  "quand": [{"raison": ["renforts"]}, {"chez_eux": true, "allies": [0, 0], "ennemis": [1, 1], "minute": [9, null]}]
+  "quand": [{"raison": ["renforts"], "chez_eux": true}, {"chez_eux": true, "allies": [0, 0], "ennemis": [1, 1], "minute": [9, null]}]
  },
  {
   "titre": "Attaque le côté où ils ne sont pas",

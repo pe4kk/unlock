@@ -64,6 +64,9 @@ const AXES = {
   structures9: {but: o => `En lane, frappe leur Guardian plus qu'ils ne frappent le tien, dans ${o.cible} parties sur 5`,
     conseil: "Ta wave est poussée ? Tire sur le Guardian avant de partir aux caisses.",
     avant: o => `D'habitude : ${o.habitude} sur 5.`, total: t => `${t} sur 5`},
+  souls20: {but: o => `Aie plus de souls que tes coéquipiers à 20 min, dans ${o.cible} parties sur 5`,
+    conseil: "Entre deux combats, prends une wave, puis le camp le plus proche. Ne traverse pas la carte les mains vides.",
+    avant: o => `D'habitude : ${o.habitude} sur 5.`, total: t => `${t} sur 5`},
   caisses9: {but: o => `En lane, casse plus de caisses que tes adversaires dans ${o.cible} parties sur 5`,
     conseil: "Après 3 min, dès que ta wave est poussée, pars aux caisses et reviens pour la suivante.",
     avant: o => `D'habitude : ${o.habitude} sur 5.`, total: t => `${t} sur 5`},
@@ -85,7 +88,7 @@ const MESURES = {
   souls9: "Souls à 9 min, sur ta lane", sbires9: "Sbires tués à 9 min, sur ta lane", morts9: "Morts avant 9 min",
   caisses9: "Souls des caisses à 9 min", jungle9: "Souls de jungle à 9 min", structures9: "Dégâts aux structures à 9 min",
 };
-const AU_MOINS = ["structures", "structures9", "caisses9"];  // réussi ou raté, partie par partie
+const AU_MOINS = ["structures", "structures9", "caisses9", "souls20"];  // réussi ou raté, partie par partie
 const EN_LANE = ["souls9", "sbires9", "morts9", "caisses9", "jungle9", "structures9"];  // comparées aux adversaires de la lane
 const face = k => EN_LANE.includes(k) ? "tes adversaires" : "tes coéquipiers";
 const PAR_THEME = {
@@ -225,8 +228,10 @@ function carteDesMorts(p, choisir) {
 }
 // La cause qui revient dans une partie, et le conseil le plus donné pour elle.
 function revient(liste) {
-  const de = k => liste.filter(m => m.points.length && cause(m.points[0]) === k);
-  const k = [...new Set(liste.flatMap(m => m.points.slice(0, 1).map(cause)))].filter(k => COMPTEUR[k]).sort((a, b) => de(b).length - de(a).length)[0];
+  // Après la partie, le même compte que l'objectif : m.erreurs. En direct, la première cause de chaque mort.
+  const places = ["isolee", "inferiorite", "enchainee"], causes = m => m.erreurs ? [...m.erreurs, ...m.points.map(cause).filter(k => !places.includes(k))] : m.points.slice(0, 1).map(cause);
+  const de = k => liste.filter(m => causes(m).includes(k));
+  const k = [...new Set(liste.flatMap(causes))].filter(k => COMPTEUR[k]).sort((a, b) => de(b).length - de(a).length)[0];
   if (!k || de(k).length < 2) return null;
   const donnes = de(k).map(m => m.conseil).filter(Boolean), fois = c => donnes.filter(x => x.titre === c.titre).length;
   return {n: de(k).length, mot: COMPTEUR[k], conseil: donnes.sort((a, b) => fois(b) - fois(a))[0]};
@@ -346,7 +351,7 @@ function avance(p) {
   t.dataset.preuve = "avance";
   return t;
 }
-const SOURCES = {sbires: ["Sbires", "sbire"], jungle: ["Jungle", "monstre"], caisses: ["Caisses", "caisse"], objectifs: ["Bonus d'équipe", "urne"], kills: ["Kills", "crane"], structures: ["Structures", "walker"]};
+const SOURCES = {sbires: ["Sbires", "sbire"], jungle: ["Jungle", "monstre"], caisses: ["Caisses", "caisse"], objectifs: ["Urnes et bonus d'équipe", "urne"], kills: ["Kills", "crane"], structures: ["Structures", "walker"]};
 JEU.crane = "shop/images/minimap/boss_marker_neutral";
 function origine(p) {
   const s = Object.entries(p.souls ?? {}).filter(([, v]) => v[0] || v[1]);
@@ -789,7 +794,7 @@ function pliable(r, heros, note, rang) {
 let cherche = "";
 const simple = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 // Ce qu'on tape, et le mot du jeu qui veut dire la même chose.
-const SYNONYMES = {ulti: ["ult"], ultime: ["ult"], ultimate: ["ult"], teleporteur: ["zipline", "teleport"], teleportation: ["zipline", "teleport"], tyrolienne: ["zipline"], boutique: ["shop"], magasin: ["shop"], ame: ["soul"], tour: ["guardian", "walker"], tourelle: ["guardian", "walker"],
+const SYNONYMES = {urne: ["urn"], gardien: ["guardian"], marcheur: ["walker"], denier: ["deny", "denie"], refuser: ["deny", "denie"], ulti: ["ult"], ultime: ["ult"], ultimate: ["ult"], teleporteur: ["zipline", "teleport"], teleportation: ["zipline", "teleport"], tyrolienne: ["zipline"], boutique: ["shop"], magasin: ["shop"], ame: ["soul"], tour: ["guardian", "walker"], tourelle: ["guardian", "walker"],
   vague: ["wave"], creep: ["sbire"], minion: ["sbire"], mob: ["sbire", "camp"], boite: ["caisse"], box: ["caisse"], argent: ["soul"], vie: ["vie", "pv"], hp: ["vie", "pv"], esquive: ["dash"], glissade: ["slide"], chauve: ["bat"], boss: ["mid boss", "patron"], base: ["base"], duel: ["duel"], cooldown: ["cooldown", "recharge"]};
 // Une seule lettre fausse, en trop, oubliée, ou deux lettres inversées.
 function presque(a, b) {
@@ -804,7 +809,7 @@ function trouves(mots) {
   const test = x => { const court = x.replace(/s$/, ""); return new RegExp(`(^|[^a-z0-9])${court}${court.length > 3 ? "" : "s?(?![a-z0-9]|-toi)"}`); };  // « bats » trouve les bats, pas les combats
   let vocabulaire = null;
   const m = simple(mots).split(/[^a-z0-9]+/).filter(Boolean).map(x => {
-    const court = x.replace(/s$/, ""), sens = SYNONYMES[court] ?? (textes.some(q => test(x).test(q.tout)) || court.length < 4 ? [x] : null);
+    const court = x.replace(/s$/, ""), sens = SYNONYMES[court] ?? (textes.some(q => test(x).test(q.tout)) || court.length < 5 || Object.keys(etat.images?.heros ?? {}).some(h => simple(h) === x) ? [x] : null);  // trop court, ou un nom de héros : on ne corrige pas
     if (sens) return sens.map(test);
     vocabulaire ??= [...new Set(textes.flatMap(q => q.tout.split(/[^a-z0-9]+/)))].filter(v => v.length > 3);
     const proches = [...vocabulaire, ...Object.keys(SYNONYMES)].filter(v => presque(court, v.replace(/s$/, ""))).flatMap(v => SYNONYMES[v] ?? [v]);
@@ -1022,8 +1027,8 @@ const ENCHAINEMENTS = {
 function enPreparation(nom, siens = []) {
   const jouees = etat.parties.filter(p => p.heros === nom && p.comptee), {poids, pourquoi} = classer(etat);
   const mesures = ["structures", "degats", "participation"].filter(k => jouees.length && jouees.every(p => p.mesures[k]));
-  const moyenne = (k, i) => jouees.reduce((n, p) => n + p.mesures[k][i], 0) / jouees.length, nomme = r => JSON.stringify([r.quoi_faire, r.details]).includes(nom);
-  const trois = etat.onglets.filter(o => !o.heros).flatMap(o => o.regles).sort((a, b) => nomme(b) - nomme(a) || poids(b) - poids(a)).slice(0, 3);
+  const moyenne = (k, i) => jouees.reduce((n, p) => n + p.mesures[k][i], 0) / jouees.length, nomme = r => JSON.stringify([r.titre, r.quoi_faire, r.details, r.erreur, r.quand]).includes(nom);
+  const trois = etat.onglets.filter(o => !o.heros).flatMap(o => o.regles).filter(r => !nomme(r)).sort((a, b) => poids(b) - poids(a)).slice(0, 3);  // un conseil général qui cite ce héros explique comment le battre
   const carte = r => { const c = el("article", "priorite", el("header", "", el("div", "", pourquoi(r) ? el("p", "etiquette", pourquoi(r)) : null, el("h3", "", r.titre))), corps(r, contexte(nom, r.icones))); c.dataset.titre = r.titre; c.tabIndex = -1; return c; };
   return [bandeau({titre: nom, heros: true}),
     ...(siens.length ? [el("h2", "", `Pour jouer ${nom}`), ...siens.map(carte)] : []),
@@ -1108,9 +1113,11 @@ function presents(m) {
   const groupe = (classe, noms) => el("span", classe, ...noms.map((h, i) => el("span", "", portrait(h, 60) ?? "", el("small", "", classe === "nous" && !i ? "Toi" : h))));
   return el("div", "presents", groupe("nous", [m.heros, ...m.autour.filter(a => a[1]).map(a => a[0])]), el("b", "", "contre"), groupe("eux", m.autour.filter(a => !a[1]).map(a => a[0])));
 }
+// Quand le direct ne marche pas, le dire : la partie, elle, sera analysée à la fin.
+const DIRECT = {cherche: "Je me connecte au direct…", coupe: "Le direct est coupé. Je réessaie, et la partie sera analysée à la fin.", absente: "Cette partie n'est pas diffusée pour l'instant. Je réessaie, et elle sera analysée à la fin."};
 function direct(d, tout) {
   if (!d?.partie) return [];
-  const bloc = [el("div", "vivant", el("i", ""), el("b", "", "Partie en cours"), el("span", "", d.morts.length ? pluriel(d.morts.length, "mort") : "Tes morts s'afficheront ici, environ 35 secondes après."))];
+  const bloc = [el("div", "vivant", el("i", ""), el("b", "", "Partie en cours"), el("span", "", DIRECT[d.suite] ?? (d.morts.length ? pluriel(d.morts.length, "mort") : "Tes morts s'afficheront ici, environ 35 secondes après.")))];
   const but = tout.objectif ? el("aside", "tuile rappel", ...objectif(tout, true)) : null;
   if (!d.morts.length) return [...bloc, but].filter(Boolean);
   const m = d.morts.at(-1), r = trouver(m.conseil), [premier, ...autres] = m.points;
@@ -1168,6 +1175,8 @@ const enHaut = y => scrollTo({top: y, behavior: "instant"});  // une remontée a
 const DESSIN_LOUPE = "M10.500 17a6.500 6.500 0 1 0 0-13 6.500 6.500 0 0 0 0 13zM15.500 15.500 21 21";
 const loupe = bouton("", () => { retour = null; aller("recherche"); enHaut(0); $("champ")?.focus(); }, trait("svg", {viewBox: "0 0 24 24", "aria-hidden": "true"}, trait("path", {d: DESSIN_LOUPE})));
 loupe.id = "loupe"; loupe.setAttribute("aria-label", "Chercher un conseil"); $("message").after(loupe);
+// Le dernier héros ouvert, s'il est encore dans tes choix.
+const versHeros = heros => heros.some(o => o.nom === (siFarm(dernierHeros) ?? dernierHeros)) ? dernierHeros : heros[0].nom;
 let dernierHeros = null, perdu = "";  // perdu : une adresse qui ne mène nulle part
 let adresseInconnue = nom => idPartie(nom) ? "Cette partie n'est pas dans ta liste." : "Cette page n'existe pas ou plus.";
 function ouvrir(nom) {
@@ -1182,7 +1191,7 @@ function ouvrir(nom) {
   const allume = ici ? "heros" : siFarm(ouvert) ? siFarm(ouvert) : idCarnet(ouvert) ? "carnet" : desParties ? "parties" : ouvert;
   // Les héros partagent un onglet : on passe de l'un à l'autre en haut de leur page. La recherche est la loupe.
   const barre = noms.filter(o => !o.heros && o.nom !== "recherche").map(o => ({...o, vers: o.nom}));
-  if (heros.length) barre.splice(barre.findIndex(o => o.nom === "carnet"), 0, {nom: "heros", titre: "Héros", vers: dernierHeros ?? heros[0].nom});
+  if (heros.length) barre.splice(barre.findIndex(o => o.nom === "carnet"), 0, {nom: "heros", titre: "Héros", vers: versHeros(heros)});
   $("onglets").replaceChildren(...(barre.length > 1 ? barre.map(({nom, titre, vers}, i) => {
     const b = bouton("", () => { retour = null; aller(vers); enHaut(0); $(`onglet-${nom}`).focus({preventScroll: true}); }, titre);
     b.id = `onglet-${nom}`; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", nom === allume);
@@ -1248,7 +1257,7 @@ async function actualiser() {
   let d;
   try { d = await (await fetch("/etat.json")).json(); }
   catch { $("message").textContent = "Unlock est arrêté : relance-le depuis le bureau"; $("message").className = "arret"; return; }
-  $("message").textContent = d.direct?.partie ? "Partie suivie en direct" : /\d \/ \d/.test(d.message) ? d.message : d.message;
+  $("message").textContent = d.direct?.partie ? d.direct.message || "Partie suivie en direct" : /\d \/ \d/.test(d.message) ? d.message : d.message;
   $("message").title = d.maj ? `Vérifié à ${d.maj}` : "";
   $("message").className = d.direct?.partie ? "direct" : "";
   if (!d.parties) return;

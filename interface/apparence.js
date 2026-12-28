@@ -24,7 +24,7 @@
     const fenetre = creer("dialog", {id: "parametres"}, creer("header", {}, creer("h2", {id: "titre-parametres", textContent: "Paramètres"}), fermer));
     fenetre.setAttribute("aria-labelledby", "titre-parametres");
     const cocher = () => {
-      for (const r of fenetre.querySelectorAll("input")) r.checked = r.name === "visuel" ? VISUELS[r.value][1] === racine.dataset.police && VISUELS[r.value][2] === racine.dataset.couleurs : racine.dataset[r.name] === r.value;
+      for (const r of fenetre.querySelectorAll("input[type=radio]")) r.checked = r.name === "visuel" ? VISUELS[r.value][1] === racine.dataset.police && VISUELS[r.value][2] === racine.dataset.couleurs : racine.dataset[r.name] === r.value;
     };
     const couleurs = id => creer("i", {}, ...REGLAGES.couleurs.choix.find(c => c[0] === id)[2].map(c => { const b = creer("b"); b.style.background = c; return b; }));
     fenetre.append(creer("fieldset", {}, creer("legend", {textContent: "Visuel"}), ...VISUELS.map(([nom, police, teinte], n) => {

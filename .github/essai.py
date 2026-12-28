@@ -92,6 +92,8 @@ def principal():
     dire("page et Paramètres sans erreur", subprocess.run(["node", ".github/captures.js", str(SORTIE), "avant"]).returncode == 0)
     (compte / "localconfig.vdf").write_text('"apps" { "1422450" { "LaunchOptions" "-condebug" } }', "utf-8")
     (jeu / "cfg/video.txt").write_text('"v" { "setting.fullscreen" "0" }', "utf-8")
+    dire("-condebug écrit, jeu pas relancé : la page le dit", etats()[3] == "faire", etats())
+    (jeu / "console.log").write_text("", "utf-8")
     dire("tout est prêt", etats() == ["ok"] * 5, etats())
 
     u = ctypes.windll.user32

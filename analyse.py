@@ -5,7 +5,7 @@ import statistics
 
 from communs import Erreur, horodatage
 
-VERSION = 20              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 21              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -20,12 +20,12 @@ MESURES = {  # nom : vrai si plus haut veut dire mieux
     "structures": True, "degats": True, "participation": True, "souls20": True,
     "souls9": True, "sbires9": True, "morts9": False, "caisses9": True, "jungle9": True, "structures9": True,
 }
-CAISSES = 12  # numéro de source des caisses et statues chez Valve ; gold_treasure est un bonus d'équipe, plus tard dans la partie
+CAISSES, BONUS = 12, 8  # numéro de source des caisses et statues chez Valve ; puis des bonus d'équipe, à part de gold_treasure (les urnes)
 FACE_A_FACE = {  # à 9 min, comparées aux adversaires de la lane, pas aux coéquipiers
     "souls9": ("net_worth",), "sbires9": ("creep_kills",), "morts9": ("deaths",), "caisses9": ("caisses",),
     "jungle9": ("gold_neutral_creep", "gold_neutral_creep_orbs"), "structures9": ("boss_damage",)}
 # Se comptent en « autant ou plus que la référence, dans tant de parties sur 5 ».
-AU_MOINS = ("structures", "structures9", "caisses9")
+AU_MOINS = ("structures", "structures9", "caisses9", "souls20")
 ECART_MINIMAL = {"caisses9": 200, "jungle9": 200, "structures9": 500}  # en dessous, c'est du hasard, pas une erreur
 
 
@@ -37,7 +37,7 @@ def sur_carte(x, y):
 class Trajets:
     """Position de chaque joueur au fil de la partie.
 
-    Le relevé i ne correspond pas toujours à la seconde i : un trajet peut prendre du retard.
+    Le relevé i ne correspond pas toujours à la seconde i : un trajet prend du retard petit à petit.
     On le recale sur les morts, datées par ailleurs, qui se voient comme une chute de la vie à 0.
     """
     def __init__(self, info):
@@ -73,6 +73,9 @@ class Trajets:
                 reperes.append((m["game_time_s"], min(retards)))
         if not reperes or reperes[0][1] > 1:
             reperes.insert(0, (0, 1))
+        fin = len(t["x_pos"]) - duree / self.pas  # à la fin de la partie, le retard se lit dans la longueur du trajet
+        if duree > reperes[-1][0] and fin >= reperes[-1][1]:
+            reperes.append((duree, fin))
         return reperes
 
     def vie(self, joueur, instant):
@@ -88,8 +91,12 @@ class Trajets:
     def _indice(self, joueur, instant):
         r = self.reperes[joueur]
         k = bisect.bisect([a for a, _ in r], instant)
-        proche = min(r[max(0, k - 1):k + 1], key=lambda a: abs(a[0] - instant))
-        return round(instant / self.pas + proche[1]) - 1
+        if 0 < k < len(r):  # entre deux repères, le retard grandit petit à petit : 2,4 % de positions fausses, contre 6,5 % avec le repère le plus proche
+            (a, avant), (b, apres) = r[k - 1], r[k]
+            retard = avant + (apres - avant) * (instant - a) / (b - a)
+        else:
+            retard = r[min(k, len(r) - 1)][1]
+        return round(instant / self.pas + retard) - 1
 
 
 GLISSE, EN_L_AIR, ZIPLINE = 4, (7, 8), 6  # numéros de Valve
@@ -128,8 +135,8 @@ def en_vie(joueur, instant):
 
 
 def lire(s, champ):
-    if champ == "caisses":
-        return sum((g.get("gold") or 0) + (g.get("gold_orbs") or 0) for g in s.get("gold_sources") or [] if g.get("source") == CAISSES)
+    if champ in ("caisses", "bonus"):
+        return sum((g.get("gold") or 0) + (g.get("gold_orbs") or 0) for g in s.get("gold_sources") or [] if g.get("source") == (CAISSES if champ == "caisses" else BONUS))
     return s.get(champ) or 0
 
 
@@ -159,6 +166,7 @@ def prises_de(info):
 def juger(m, moi, joueurs, trajets, lieux, prises):
     """Une mort n'est pas une erreur en soi. Que voyait-on dix secondes avant, et qu'a-t-elle rapporté ?
 
+    Échangée : au moins autant de morts chez eux que chez vous, la tienne comprise.
     Règle choisie sur 287 parties, puis testée sur 297 autres. À durée égale, les joueurs moins bien classés ont 10 % de morts
     évitables de plus que les meilleurs (de 1 à 19 %). L'écart est faible : c'est un indice, pas une preuve. L'ancien critère
     d'infériorité, lui, allait dans le mauvais sens (6 % de moins)."""
@@ -176,7 +184,7 @@ def juger(m, moi, joueurs, trajets, lieux, prises):
     avant = entourage(moi, t - RECUL, joueurs, trajets, lieux) if en_vie(moi, t - RECUL) else None
     seul = bool(avant and avant["allies"] == 0 and avant["chez_eux"])
     moins = bool(avant and avant["ennemis"] > avant["allies"] + 1)
-    if kills and kills >= perdus or gagne and sum(map(POIDS.get, gagne)) >= sum(map(POIDS.get, cede)):
+    if kills > perdus or gagne and sum(map(POIDS.get, gagne)) >= sum(map(POIDS.get, cede)):
         genre = "echangee"
     elif seul or moins:
         genre = "evitable"
@@ -298,7 +306,7 @@ def degats_subis(info, place, noms):
 
 
 ORIGINES = {"sbires": ("gold_lane_creep", "gold_lane_creep_orbs", "gold_denied"),
-            "jungle": ("gold_neutral_creep", "gold_neutral_creep_orbs"), "caisses": ("caisses",), "objectifs": ("gold_treasure",),
+            "jungle": ("gold_neutral_creep", "gold_neutral_creep_orbs"), "caisses": ("caisses",), "objectifs": ("gold_treasure", "bonus"),
             "kills": ("gold_player", "gold_player_orbs"), "structures": ("gold_boss", "gold_boss_orb")}
 
 
@@ -325,7 +333,7 @@ def avances(info, moi):
 
 def raconter_faits(info, moi, trajets, noms):
     """Les combats et les structures, pour le bilan écrit par recit.py. Rien sans relevé de positions."""
-    if not trajets.trajets:
+    if not trajets.trajets or info.get("game_mode", 1) != 1:  # Street Brawl n'a ni lanes ni Walkers : le même récit n'aurait pas de sens
         return None
     import recit  # recit se sert de ce module : l'importer en haut tournerait en rond
     c = recit.chronique(info, moi, trajets)
@@ -337,7 +345,7 @@ def raconter_faits(info, moi, trajets, noms):
 
 def juger_les_choix(info, moi, trajets, lieux, noms, combats, chutes):
     import decisions  # même raison
-    fil = decisions.depuis(info, moi, trajets, lieux)
+    fil = decisions.depuis(info, moi, trajets, lieux) if info.get("game_mode", 1) == 1 else None
     def nommer(film):
         for j in film["joueurs"]:
             j[0] = noms.get(j[0], "?")
@@ -383,6 +391,10 @@ def analyser(partie, compte, noms):
         if lane:
             total = lambda j: sum(releve(j, BILAN_DE_LANE, c) for c in champs)
             mesures[k] = [total(moi), statistics.mean(total(j) for j in lane)]
+    # La lane se gagne à deux : la moyenne de ton duo, et celle du duo d'en face.
+    duo = [statistics.mean(releve(j, BILAN_DE_LANE) for j in l) for l in ([j for j in equipe if j.get("assigned_lane") == moi["assigned_lane"]], lane)] if lane else None
+    # Une équipe réduite pendant plus de la moitié de la partie : elle ne dit rien de ton jeu, gagnée ou perdue.
+    abandon = any(0 < (j.get("abandon_match_time_s") or 0) < duree / 2 for j in joueurs)
     miennes = morts[moi["player_slot"]]
     victoire = moi["team"] == info.get("winning_team")
     coequipiers = [origine_des_souls(j) for j in equipe if j is not moi]
@@ -396,8 +408,9 @@ def analyser(partie, compte, noms):
         "kda": [moi.get("kills") or 0, moi.get("deaths") or 0, moi.get("assists") or 0],
         # Street Brawl, bots, parties privées, annulées ou abandonnées : montrées, mais hors statistiques.
         "comptee": (info.get("game_mode", 1) == 1 and info.get("match_mode", 1) in (1, 4)
-                    and not info.get("not_scored") and not moi.get("abandon_match_time_s")
+                    and not info.get("not_scored") and not moi.get("abandon_match_time_s") and not abandon
                     and moi.get("player_match_outcome", 1) in (1, 2) and bool(trajets.trajets)),
+        "duo9": duo, "abandon": abandon,
         "sud": lieux[moi["team"]][1] < 0 if moi["team"] in lieux else None,
         "souls": {k: [n, statistics.mean(c[k] for c in coequipiers)] for k, n in miens.items()} if coequipiers else {},
         "courbe": [[s["time_stamp_s"], s.get("net_worth") or 0,

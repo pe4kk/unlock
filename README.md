@@ -82,18 +82,20 @@ Unlock ne demande aucune clé aux joueurs : ton PC télécharge seulement les co
 ## Limites
 
 - Les données ne montrent ni la visée, ni les compétences utilisées : un Swap raté ne se voit pas.
-- Les positions sont recalées, mais restent fausses de plus de 35 m dans environ 5 % des cas.
+- Les positions sont recalées, mais restent fausses de plus de 35 m dans environ 2 à 3 % des cas (9 614 positions vérifiées).
+- Un même geste n'a pas la même valeur pour tous les héros : Unlock te compare surtout à tes coéquipiers, pas encore au même héros à ton niveau.
 - L'IA peut se tromper sur une vidéo : ouvre le lien avant d'adopter une règle.
 
 ## Vie privée et sécurité
 
-- Le coach ne modifie pas le jeu et ne lit pas sa mémoire. Pendant la partie, il lit seulement le
-  journal du jeu et la diffusion spectateur.
+- Le coach ne modifie pas le jeu et ne lit pas sa mémoire. Il lit le journal du jeu, la diffusion
+  spectateur, le cache web récent de Steam (toutes les 30 secondes, pour trouver tes parties finies), tes options de
+  lancement et ton numéro de compte Steam.
 - Unlock est un projet de fan, sans lien avec Valve. Son logo s'inspire de celui de Deadlock.
 - Sur la page en ligne, le code Python tourne dans le navigateur avec [Pyodide](https://pyodide.org) (licence MPL 2.0).
 - Les images viennent de deadlock-api.com et appartiennent à Valve. Les polices sont libres : Barlow, Limelight, Outfit et IBM Plex Sans (licence OFL), Special Elite (licence Apache 2.0).
 - Les parties viennent de <https://deadlock-api.com>, un service communautaire indépendant de
-  Valve : il reçoit l'identifiant de ton compte Steam et de tes parties, qui y sont publiques.
+  Valve : il reçoit l'identifiant de ton compte Steam, ceux de tes parties et leur code de téléchargement. Elles y sont publiques.
 - « Mettre à jour » télécharge et exécute le code de ce dépôt GitHub : protège ton compte GitHub
   avec la double authentification.
 

@@ -93,13 +93,28 @@ def valeur(prises):
 
 # ---------------------------------------------------------------- le bilan
 
+def loin(f):
+    """Ta place dans ce combat si tu en étais loin, et en vie. Mort, tu n'as pas de place."""
+    moi = next((p for p in f["places"] if p[1] == "toi"), None)
+    return moi if moi and moi[5] > LOIN and not moi[4] else None
+
+
+def sans_toi(b):
+    """Les combats perdus où tu aurais pu être : après la lane, en vie, loin, ailleurs qu'à la base, et pas dans les dernières secondes. Le seul compte, partout."""
+    c = b["chronique"]
+    return [f for f in c["combats"] if f["debut"] >= APRES_LANE and f["perdus"] > f["tues"] and loin(f)
+            and c["duree"] - f["debut"] > SUITE and moteur.situer(loin(f)[2:4], b.get("sud"), None)[0] != "base"]  # rentrer acheter n'est pas une erreur
+
+
 def moment_cle(b):
-    """La période où l'écart a le plus bougé dans le sens du résultat, tant que la partie était encore ouverte."""
+    """La période où l'écart a le plus bougé dans le sens du résultat, tant que la partie était encore ouverte.
+    Jamais avant le dernier moment où les futurs perdants menaient nettement : la partie n'était pas encore décidée."""
     sens, points = 1 if b["victoire"] else -1, [[0, 0], *b["avances"]]
     def poids(k):
         avant, apres = points[k - 1][1] * sens, points[k][1] * sens
         return (apres - avant) * (1 if avant < 10000 else .5 if avant < 20000 else .25)
-    k = max(range(1, len(points)), key=poids, default=0)
+    encore = max((i for i, q in enumerate(points) if q[1] * sens <= -8000), default=0)
+    k = max(range(encore + 1, len(points)), key=poids, default=0)
     return (*points[k - 1], *points[k]) if k and poids(k) >= 3000 else None
 
 
@@ -114,10 +129,6 @@ def raconter(b, terrain):
     mes, victoire, duree, lignes = b["mesures"], b["victoire"], c["duree"], []
     titre, court = resultat(b)
 
-    def loin(f):
-        moi = next((p for p in f["places"] if p[1] == "toi"), None)
-        return moi if moi and moi[5] > LOIN and not moi[4] else None
-
     def carte(f, large=False):
         vus = [p[2:4] for p in f["places"] if p[4] or p[1] == "toi"] or [f["centre"]]
         milieu = [(min(v) + max(v)) / 2 for v in zip(*vus)]
@@ -128,9 +139,11 @@ def raconter(b, terrain):
 
     # 1. la lane
     if "souls9" in mes:
-        moi, eux = mes["souls9"]
-        mot = "gagnée" if moi >= 1.1 * eux else "perdue" if moi <= .9 * eux else "à égalité"
-        lignes.append({"nom": "Ta lane", "texte": f"{mot}, {rond(moi)} souls à 9 min contre {rond(eux)}."})
+        moi = mes["souls9"][0]
+        nous, eux = b.get("duo9") or mes["souls9"]
+        mot = "gagnée" if nous >= 1.1 * eux else "perdue" if nous <= .9 * eux else "à égalité"
+        seul = f" Toi : {rond(moi)}." if abs(nous - moi) > 1 else ""
+        lignes.append({"nom": "Ta lane", "texte": f"{mot}, {rond(nous)} souls{' en moyenne' if seul else ''} à 9 min contre {rond(eux)}.{seul}"})
 
     # 2. ce qui a décidé la partie
     cle = moment_cle(b)
@@ -173,7 +186,7 @@ def raconter(b, terrain):
         lignes.append({"nom": "Bien joué", "texte": f"{liste(forces)}."})
 
     # 4. ce qu'il reste à travailler : les deux plus nets, jamais deux fois le même sujet
-    pistes = a_travailler(b, c, dits, loin, ou, dans)
+    pistes = a_travailler(b, c, dits, ou, dans)
     choisies = []
     for note, mesure, texte, f in sorted(pistes, key=lambda p: -p[0]):
         if len(choisies) < 2 and mesure not in {x["mesure"] for x in choisies}:
@@ -189,6 +202,10 @@ def resultat(b):
         t, pire = min(a, key=lambda q: q[1])
         if pire <= -8000:
             return f"Vous étiez à {rond(pire)} souls de retard à {horodatage(t)}, et vous gagnez.", "Victoire renversée"
+        haut, mieux = max(a, key=lambda q: q[1])
+        creux = min((q for q in a if q[0] > haut), key=lambda q: q[1], default=None)
+        if mieux >= 10000 and creux and creux[1] <= 2000:
+            return f"Vous meniez de {rond(mieux)} souls à {horodatage(haut)}, ils reviennent, et vous gagnez quand même.", "Gagnée malgré leur retour"
         tete = next((a[k][0] for k in range(len(a)) if all(v > 2000 for _, v in a[k:])), None)
         return (f"Devant à partir de {horodatage(tete)}, et jusqu'au bout.", f"Devant dès {horodatage(tete)}") if tete and tete < a[-1][0] else ("Une partie serrée jusqu'à la fin.", "Serrée jusqu'à la fin")
     t, mieux = max(a, key=lambda q: q[1])
@@ -232,18 +249,17 @@ def points_forts(b):
     return [t for _, t in forts[:1 if b["kda"][1] else 2]]
 
 
-def a_travailler(b, c, dits, loin, ou, dans):
+def a_travailler(b, c, dits, ou, dans):
     """Les pistes possibles : [note, mesure, phrase, combat à montrer]. La dernière existe toujours en lane."""
     mes, duree, pistes = b["mesures"], c["duree"], []
     t, mieux = max(b["avances"], key=lambda q: q[1])
     derniere = max((p[0] for p in c["prises"] if p[1] and p[2] != "Mid Boss"), default=0)
     if not b["victoire"] and mieux >= 10000 and duree - derniere >= 300 and derniere:
         pistes.append((12, "structures", f"vous n'avez pas su finir : aucune structure prise après {horodatage(derniere)}, soit {round((duree - derniere) / 60)} min.", None))
-    rates = [f for f in c["combats"] if f["debut"] >= APRES_LANE and f["perdus"] > f["tues"] and loin(f) and f not in dits
-             and duree - f["debut"] > SUITE and moteur.situer(loin(f)[2:4], b.get("sud"), None)[0] != "base"]  # rentrer acheter n'est pas une erreur
+    rates = sans_toi(b)
     perdus = [f for f in c["combats"] if f["debut"] >= APRES_LANE and f["perdus"] > f["tues"]]
     if len(rates) >= 2 and len(rates) > .35 * len(perdus):  # même les meilleurs manquent près d'un combat perdu sur trois
-        f = max(rates, key=lambda f: f["perdus"] - f["tues"])
+        f = max(rates, key=lambda f: (f not in dits, f["perdus"] - f["tues"]))
         lieu = ou(loin(f)[2:4])
         pistes.append((5 + 1.5 * len(rates) + f["perdus"] - f["tues"], "participation", f"{len(rates)} combats perdus sans toi, sur {len(perdus)}. "
                        + f"À {horodatage(f['debut'])}, {f['perdus']} alliés meurent pendant que tu es à {10 * round(loin(f)[5] / 10)} m{f', {lieu}' if lieu else ''}.", f))
@@ -260,7 +276,7 @@ def a_travailler(b, c, dits, loin, ou, dans):
     vides = [f for f in c["combats"] if f["debut"] >= APRES_LANE and f["tues"] - f["perdus"] >= 2 and not loin(f) and any(p[1] == "toi" and not p[4] for p in f["places"])
              and not dans(f["debut"], f["fin"] + SUITE, True) and duree - f["fin"] > SUITE]
     if vides:
-        pistes.append((4 + 2 * len(vides), "structures", f"{len(vides)} combat{'s gagnés' if len(vides) > 1 else ' gagné'} sans prendre de structure derrière ({liste([horodatage(f['debut']) for f in vides])}).", None))
+        pistes.append((4 + 2 * len(vides), "structures", f"{len(vides)} combat{'s gagnés' if len(vides) > 1 else ' gagné'} nettement, sans structure derrière ({liste([horodatage(f['debut']) for f in vides])}).", None))
     for k, quoi in (("caisses9", "souls de caisses"), ("jungle9", "souls de jungle"), ("structures9", "dégâts aux structures"), ("sbires9", "sbires tués")):
         if k in mes and mes[k][0] < .7 * mes[k][1] and mes[k][1] - mes[k][0] >= analyse.ECART_MINIMAL.get(k, 4):
             pistes.append((4 + 4 * (1 - mes[k][0] / mes[k][1]), k, f"à 9 min, {moteur.milliers(mes[k][0])} {quoi}, contre {moteur.milliers(mes[k][1])} en face.", None))

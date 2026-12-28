@@ -176,6 +176,9 @@ class Orchestre(Fichiers):
             def __init__(self, partie, suivi):
                 self.partie, self.suivi, self.recu = partie, p.s, 1
                 self.fin, self.verrou = direct.threading.Event(), contextlib.nullcontext()
+
+            def suite(self):
+                return "direct"
         with mock.patch.object(direct, "Diffusion", Fausse), contextlib.redirect_stdout(io.StringIO()):
             d.tour()
             self.assertEqual((vues, d.etat["message"]), ([None], "Partie suivie en direct"))
@@ -188,7 +191,39 @@ class Orchestre(Fichiers):
                 j.write("Lobby 1 for Match 77 destroyed\n")
             d.tour()
         self.assertIsNone(d.diffusion)
-        self.assertEqual(len(d.etat["morts"]), 1)  # reste visible après la partie
+        self.assertEqual(len(d.etat["morts"]), 1)
+        self.assertIsNone(d.etat["partie"])  # la page revient aux parties finies
+
+    def test_partie_deja_analysee(self):
+        f = self.d / "console.log"
+        f.write_text("Lobby 1 for Match 77 created\n")
+        d = direct.Direct({"journal": str(f)}, lambda: None, lambda: MOI, print)
+        d.connue = lambda partie: partie == 77  # le jeu a planté : rien dans le journal ne dit que la partie est finie
+        d.tour()
+        self.assertEqual((d.diffusion, d.etat["partie"], d.etat["message"]), (None, None, ""))
+
+    def test_etat_du_direct(self):
+        with mock.patch.object(direct.threading, "Thread"):
+            d = direct.Diffusion(77, direct.Suivi(MOI))
+        t = d.dernier
+        def suite(apres, recu=0):
+            d.recu = recu
+            with mock.patch.object(direct.time, "time", lambda: t + apres):
+                return d.suite()
+        self.assertEqual((suite(10), suite(300), suite(10, 5), suite(300, 5)), ("cherche", "absente", "direct", "coupe"))
+        self.assertFalse(d.fin.is_set())
+
+    def test_mort_pendant_une_coupure(self):
+        p = UnePartie()
+        p.avancer(700, 760)
+        p.s.coupee = True  # l'annonce des morts est coupée : la mort attend au lieu d'être oubliée
+        p.mourir(760, annoncee=False)
+        p.avancer(772, 790)
+        self.assertEqual((p.morts, len(p.s.en_attente)), ([], 1))
+        p.s.coupee, p.s.reprise = False, p.s.vus["joueurs"]
+        p.s.recevoir("kills", {"tick": 760 * 64 - 32, "victime": 101, "tueur": 103})
+        p.avancer(790, 792)
+        self.assertEqual(len(p.morts), 1)
 
     def test_aide_sans_journal(self):
         d = direct.Direct({"journal": str(self.d / "absent.log")}, lambda: None, lambda: MOI, print)

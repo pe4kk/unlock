@@ -6,6 +6,7 @@ coup, sans jamais dire où sont les ennemis.
     python compagnon.py             lance le compagnon et ouvre la page
     python compagnon.py --discret   pareil, sans ouvrir la page (démarrage avec Windows)
 """
+import collections
 import gzip
 import http.client
 import json
@@ -215,6 +216,7 @@ def illustrations():
     par_classe = {o["class_name"]: [o["name"], adresse(o, "image_webp", "image")] for o in objets if o.get("name")}
     return {
         "noms": {h["id"]: h["name"] for h in heros},
+        "jouables": sorted(h["name"] for h in heros if h.get("player_selectable") and not h.get("disabled")),
         "heros": {h["name"]: a for h in heros if (a := adresse(h.get("images") or {}, "icon_image_small_webp"))},
         "fonds": {h["name"]: a for h in heros if (a := adresse(h.get("images") or {}, "background_image_webp"))},
         "cartes": {h["name"]: a for h in heros if (a := adresse(h.get("images") or {}, "icon_hero_card_webp"))},
@@ -322,6 +324,8 @@ class Compagnon:
         self.images, self.prochaines_images = {"heros": {}, "portraits": {}, "objets": {}}, 0
         self.direct = direct.Direct(config.get("direct", {}), lambda: registre(r"Software\Valve\Steam", "SteamPath"),
                                     lambda: self.compte, self.prevenir)
+        self.direct.connue = lambda partie: partie in self.bilans
+        self.verrou = threading.Lock()  # deux onglets peuvent régler en même temps
         self.deja, self._memoire_directe = [], None
         self.reveil = threading.Event()  # un réglage vient de changer
 
@@ -369,8 +373,9 @@ class Compagnon:
         a_faire = parties_du_cache(cache, depuis)
         if historique:
             try:
-                ids = a_analyser(api(f"/players/{self.compte}/match-history"))
-                self.erreur_historique = False
+                passe = api(f"/players/{self.compte}/match-history")
+                ids, self.erreur_historique = a_analyser(passe), False
+                self.choisir_heros(passe, ids)
             except Exception as e:
                 ids, self.erreur_historique = [], True
                 print(f"Historique indisponible : {type(e).__name__} {e}")
@@ -404,7 +409,6 @@ class Compagnon:
         comptees = [b for b in bilans if b["comptee"]]
         cle = f"objectif-{self.compte}"
         objectif, dernier = self.memoire.lire(cle) or (None, None)
-        self.choisir_heros(comptees)
         if not provisoire:
             nouveau = analyse.mettre_a_jour(comptees, objectif, dernier, self.config["heros"])
             if nouveau != (objectif, dernier):
@@ -527,8 +531,9 @@ class Compagnon:
                     self.actualiser_images()
                 except (OSError, ValueError, KeyError, http.client.HTTPException) as e:
                     print(f"Images indisponibles : {type(e).__name__} {e}")
-                if not self.compte:
-                    self.compte = compte_steam(self.config) or self.memoire.lire("compte")
+                ouvert = compte_steam(self.config)
+                if not self.compte or ouvert and ouvert != self.compte:  # premier lancement, ou un autre compte Steam
+                    self.compte, n = ouvert or self.memoire.lire("compte"), 0
                     if self.compte:
                         self.memoire.ecrire("compte", self.compte)
                         print(f"Compte Steam {self.compte}")
@@ -555,27 +560,36 @@ class Compagnon:
     def changer(self, choix):
         """Enregistre les choix du joueur et les applique tout de suite."""
         choix = reglages.valides(choix)
-        if self.choix:
-            reglages.ecrire({**reglages.lire(self.choix), **choix}, self.choix)
-        heros = self.config["heros"]
-        reglages.appliquer(self.config, choix)
-        if self.config["heros"] != heros:
-            self.prochaines_regles = 0
+        with self.verrou:
+            if self.choix:
+                reglages.ecrire({**reglages.lire(self.choix), **choix}, self.choix)
+            heros = self.config["heros"]
+            reglages.appliquer(self.config, choix)
+            if self.config["heros"] != heros:
+                self.prochaines_regles = 0
         self.reveil.set()
 
-    def choisir_heros(self, comptees):
-        """Sans choix du joueur, ses deux héros les plus joués, dès cinq parties."""
-        if not self.choix or len(comptees) < 5 or reglages.lire(self.choix).get("heros"):
+    def choisir_heros(self, passe, ids):
+        """Sans choix du joueur, ses deux héros les plus joués sur ses 30 dernières parties, dès cinq parties.
+        L'historique suffit : le choix est bon avant même la première analyse. ids : de la plus ancienne à la plus récente."""
+        if not self.choix or len(ids) < 5 or reglages.lire(self.choix).get("heros"):
             return
-        nombre = {}
-        for b in comptees[:30]:
-            nombre[b["heros"]] = nombre.get(b["heros"], 0) + 1
-        self.changer({"heros": sorted(nombre, key=lambda h: -nombre[h])[:2]})
+        recentes = set(ids[-30:])
+        joues = [h for m in passe if m["match_id"] in recentes and (h := self.noms.get(m.get("hero_id")))]
+        if joues:
+            self.changer({"heros": [h for h, _ in collections.Counter(joues).most_common(2)]})
+
+    def en_direct(self):
+        """Ce que la page sait du direct. L'option -condebug déjà écrite, il reste à relancer le jeu : les Paramètres le disent."""
+        d = self.direct.etat
+        if d["message"] == direct.AIDE and reglages.option_ecrite(registre(r"Software\Valve\Steam", "SteamPath"), self.compte):
+            return {**d, "message": ""}
+        return d
 
     def pc(self):
         """Ce que montrent les Paramètres sur le PC."""
         steam = registre(r"Software\Valve\Steam", "SteamPath")
-        return {"reglages": reglages.depuis_config(self.config), "connus": sorted(self.noms.values()),
+        return {"reglages": reglages.depuis_config(self.config), "connus": self.images.get("jouables") or sorted(self.noms.values()),
                 "controles": reglages.controles(steam, self.compte, len(self.bilans))}
 
     def tester(self):
@@ -628,7 +642,7 @@ def servir(compagnon, port=PORT):
             if hote not in ("127.0.0.1", "localhost"):  # un site web ne doit pas pouvoir lire la page
                 return self.send_error(403)
             if self.path == "/etat.json":
-                corps, genre = json.dumps({**compagnon.etat, "direct": compagnon.direct.etat}).encode(), "application/json"
+                corps, genre = json.dumps({**compagnon.etat, "direct": compagnon.en_direct()}).encode(), "application/json"
             elif m := re.fullmatch(rf"/carnet(?:/({carnet.IDENTIFIANT}))?\.json", self.path):
                 corps, genre = carnet.lire(notes, m[1]), "application/json"
                 if corps is None:

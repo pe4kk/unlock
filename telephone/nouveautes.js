@@ -1,7 +1,7 @@
 // L'accueil et la partie rejouée. Il vient après les scripts d'Unlock et réutilise leurs éléments.
 {
   const rubriquesDuPC = rubriques, conseilsDuPC = conseils, ouvrirDuPC = ouvrir, dessiner = actualiser;
-  rubriques = () => [{nom: "nouveautes", titre: "Accueil"}, ...rubriquesDuPC().filter(o => !PUBLIQUE || !o.attendu)];
+  rubriques = () => [{nom: "nouveautes", titre: "Accueil"}, ...rubriquesDuPC().filter(o => !PUBLIQUE || !o.attendu || chezToi.etat)];
   conseils = (d, o) => o.nom === "nouveautes" ? page(d) : conseilsDuPC(d, o);
   ouvrir = nom => { ouvrirDuPC(nom); barreDeDemo(); if (PUBLIQUE) chezToi.montrer(); barreDuBas(); };
   const inconnueDuPC = adresseInconnue;
@@ -11,7 +11,7 @@
   const regle = titre => etat.onglets.flatMap(o => o.regles.map(r => ({o, r}))).find(x => x.r.titre === titre);
 
   async function rejouer(n) {
-    demo = n || Number(!aSoi()); retour = null;
+    demo = n; retour = null;
     await dessiner();
     aller(n ? "parties" : "nouveautes"); enHaut(0);
     if (n) $("suivante")?.focus({preventScroll: true});
@@ -47,7 +47,7 @@
     const fond = [image(d.images.fonds?.[heros], null, "fond"), image(d.images.cartes?.[heros], null, "affiche")];
     // D'abord quoi faire maintenant. Le visiteur, lui, voit à quoi sert la page.
     const tete = ma ? el("header", "bandeau heros accroche", ...fond, el("div", "", ...objectif(d)))
-      : el("header", "bandeau heros accroche", ...fond, el("div", "", el("h1", "", j.titre), el("p", "", `${n} conseils illustrés, tirés de ${vues.size} vidéos. Et tes propres parties, expliquées.`), el("div", "choix", bouton("principal", () => { aller("parties"); enHaut(0); }, "Voir mes parties"), exemple() ? bouton("second", () => { retour = null; aller(`partie-${exemple()}`); enHaut(0); }, "Voir un exemple") : null),
+      : el("header", "bandeau heros accroche", ...fond, el("div", "", el("h1", "", j.titre), el("p", "", `Le coach gratuit pour Deadlock : il t'explique tes morts et quoi faire la prochaine fois. ${n} conseils illustrés, tirés de ${vues.size} vidéos. `), el("div", "choix", bouton("principal", () => { aller("parties"); enHaut(0); }, "Voir mes parties"), exemple() ? bouton("second", () => { retour = null; aller(`partie-${exemple()}`); enHaut(0); }, "Voir un exemple") : null),
         aSoi() ? null : el("p", "ou", "Donne ton pseudo Steam dans « Parties » : l'analyse se fait sur ton appareil, et personne d'autre ne la voit.")));
     const derniere = ma && derniereEnLigne(d) || ma && carte(portrait(p.heros, 84), `${p.heros}, ${p.victoire ? "victoire" : "défaite"}, ${jour(p)}`, p.essentiel?.phrase ? `La prochaine fois : ${p.essentiel.phrase[0].toLowerCase()}${p.essentiel.phrase.slice(1)}` : p.recit?.titre ?? "Voir ce qu'elle t'apprend", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); });
     const cartes = liste => liste.map(([titre, texte]) => versRegle(titre, texte)).filter(Boolean), nouveaux = cartes((ma ? j.nouveaux : j.a_voir) ?? []).slice(0, 3), [recent, ...avant] = j.jours;
@@ -78,7 +78,7 @@
     if (heros.length) vers.push(["heros", "Héros"]);
     const actif = ici?.heros ? "heros" : /^carnet/.test(ouvert) ? "nouveautes" : idPartie(ouvert) ? "parties" : siFarm(ouvert) ?? ouvert;
     bas.replaceChildren(...vers.map(([nom, titre]) => {
-      const b = bouton("", () => { retour = null; aller(nom === "heros" ? dernierHeros ?? heros[0].nom : nom); enHaut(0); }, dessin(nom), titre);
+      const b = bouton("", () => { retour = null; aller(nom === "heros" ? versHeros(heros) : nom); enHaut(0); }, dessin(nom), titre);
       b.dataset.nom = nom; if (nom === actif) b.setAttribute("aria-current", "page");
       return b;
     }));

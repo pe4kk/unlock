@@ -96,7 +96,7 @@ def mots_cles(b):
     grands = [f for f in c["combats"] if f["debut"] >= recit.APRES_LANE]
     dedans = [f for f in grands if any(p[1] == "toi" and (p[4] or p[5] <= recit.LOIN) for p in f["places"])]
     if len(grands) >= 4:
-        manques = [f for f in grands if f not in dedans and f["perdus"] > f["tues"]]
+        manques = recit.sans_toi(b)
         gagnes = sum(f["tues"] > f["perdus"] for f in dedans)
         def liste(l):
             return [[f["debut"], f["tues"], f["perdus"], f in dedans] for f in l]
@@ -111,7 +111,7 @@ def mots_cles(b):
     if (n := genres.count("mauvais_combat")) >= 2:
         mots.append((.9 + .3 * n, "combats forcés", MAL, f"{n} combats engagés avec peu de chances de les gagner"))
     if (n := genres.count("avance_perdue") + genres.count("carte_ouverte")) >= 2:
-        mots.append((.8 + .3 * n, "occasions", MAL, f"{n} fois, la carte était ouverte et rien n'a été pris"))
+        mots.append((.8 + .3 * n, "occasions", MAL, f"{n} occasions de structure laissées : un combat gagné ou une carte ouverte, et rien de pris"))
     elif genres.count("avance_prise") >= 2:
         mots.append((1.2, "occasions", BIEN, "des combats gagnés, puis transformés en structures"))
     apres = [t["apres"] for t in (b.get("farm") or [])[:3]]

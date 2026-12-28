@@ -12,6 +12,8 @@
       "jour": "2026-12-28",
       "resume": "Tes choix sur la mini-map, et pourquoi certains gagnent plus que les autres, mesuré sur plus de 800 joueurs. Et de nouveaux conseils, surtout pour se déplacer et pour Violet.",
       "points": [
+        ["Trois joueurs l'ont essayé de fond en comble", "une trentaine de défauts trouvés, presque tous corrigés : la page restait sur « Partie en cours » après le match, une coupure d'Internet arrêtait le suivi, et une mort perdue à 2 contre 1 s'affichait « échangée »."],
+        ["Des positions plus justes", "sur 9 614 positions vérifiées, celles qui sont fausses de plus de 35 m passent de 6,5 à 2,4 %. Tes verdicts et tes choix sont donc plus fiables."],
         ["Unlock sur PC, plus simple", "un seul fichier à télécharger, plus de clé à donner, et un bouton pour couper la pop-up ou tout arrêter. Tes réglages survivent aux mises à jour"],
         ["Les Guardians dans les schémas", "le tien en bleu, le leur en rouge, à leur vraie place dans les trois lanes"],
         ["Touche un mot clé", "dans une partie, chaque mot clé mène aux morts, aux choix ou aux chiffres qui l'expliquent. Un bouton te ramène"],

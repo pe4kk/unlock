@@ -1,10 +1,12 @@
 @echo off
 chcp 65001 >nul
 cd /d "%~dp0"
-where py >nul 2>nul
-if errorlevel 1 (
-  echo Python est introuvable. Installe-le depuis https://www.python.org/downloads/ puis relance ce fichier.
+set PY=
+py -3 -c "import sys; sys.exit(sys.version_info < (3, 11))" >nul 2>nul && set PY=py -3
+if not defined PY python -c "import sys; sys.exit(sys.version_info < (3, 11))" >nul 2>nul && set PY=python
+if not defined PY (
+  echo Python est introuvable. Relance l'installateur d'Unlock : il peut l'installer pour toi.
   pause
   exit /b 1
 )
-py -3 installation.py retirer & pause & exit /b
+%PY% installation.py retirer & pause & exit /b
