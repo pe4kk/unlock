@@ -236,11 +236,8 @@
 - Preuve du 2026-12-15 : [DuckFilms, 12:44](https://youtu.be/AOprsvGL9Ag?t=764), Mid Boss d'abord, puis le Patron
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
 
-## Contesté
-
 **Très en retard, on peut laisser le premier Rift et prendre un Walker de l'autre côté ; le deuxième, presque jamais.**
 - Pourquoi : Le gagnant du deuxième Rift enchaîne souvent sur le Mid Boss.
-- Limites : Average juge l'échange Rift contre Walker perdant, car le Walker peut encore se reprendre plus tard. Le conseil de Paz date d'avant le patch du 30/11, qui a retiré le bonus de résistance de l'équipe en retard.
+- Limites : Une seule vidéo, d'avant le patch du 30/11, qui a retiré le bonus de résistance de l'équipe en retard. Paz y va quand même si son équipe a de bien meilleurs ults.
 - Preuve du 2026-11-26 : [Paz, 19:36](https://youtu.be/2nnVJR_gCqM?t=1176), prendre un Walker de l'autre côté
-- Preuve du 2026-12-15 : [Average, 13:23](https://youtu.be/aH9CZWtbsQ4?t=803), échange perdant
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier

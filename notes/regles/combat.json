@@ -159,7 +159,7 @@
   "quoi_faire": "Bats-toi avec ton équipe, et laisse passer les combats incertains. Un objet de défense peut valoir mieux qu'un objet de dégâts.",
   "erreur": "Partir seul chez eux parce que tu es le plus fort.",
   "pour": ["morts", "isolee"],
-  "sources": [{"titre": "Why You Keep Losing Games (DuckFilms)", "video": "YUPVyxAro2Q", "seconde": 47, "quoi": "la règle des retours"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 415, "quoi": "toute l'équipe est concernée"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 597, "quoi": "protéger ta vie"}],
+  "sources": [{"titre": "Why You Keep Losing Games (DuckFilms)", "video": "YUPVyxAro2Q", "seconde": 47, "quoi": "la règle des retours"}, {"titre": "Why You Keep Losing Games (DuckFilms)", "video": "YUPVyxAro2Q", "seconde": 260, "quoi": "acheter de la défense"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 415, "quoi": "presque toute l'équipe est concernée"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 597, "quoi": "protéger ta vie"}],
   "details": "Depuis le 29 novembre 2026, tu reviens plus tard dès que tu es plus riche que la moyenne de leur équipe. La règle commence à 10 minutes et compte à plein à 25. À l'inverse, si vous êtes en retard, cherchez à isoler leur joueur le plus riche.",
   "groupe": "Avant de te battre",
   "niveau": "intermediaire",

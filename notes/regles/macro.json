@@ -339,7 +339,7 @@
   "erreur": "Traverser toute la carte et arriver quand c'est fini.",
   "pour": ["participation", "structures"],
   "sources": [{"titre": "When to Rotate SIMPLIFIED (Ghoul)", "video": "cf85nPXOSSQ", "seconde": 220, "quoi": "arriver trop tard"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3343, "quoi": "gagner ou perdre au change"}, {"titre": "You'll Out Farm Everyone (Shotty)", "video": "NNbrCxDiS4o", "seconde": 554, "quoi": "compter les ennemis visibles"}],
-  "details": "Avant 20 minutes, quatre ennemis visibles loin de toi laissent souvent un Walker peu gardé. Pas assez fort pour le prendre ? Pousse la wave et vole leurs camps.",
+  "details": "Avant 20 minutes, surtout si tu portes l'équipe : quatre ennemis visibles loin de toi laissent souvent un Walker peu gardé. Trop risqué, ou beaucoup de souls en poche ? Pousse la wave et prends des camps. Après 20 minutes, reste assez près pour aider : un combat perdu peut donner le Mid Boss.",
   "groupe": "Aller aider",
   "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu traverses la carte pour un combat presque fini.", "vue": [0.5, 0.4, 1.05], "pions": [["toi", 0.62, 0.52], ["allie", 0.2, 0.53], ["ennemi", 0.15, 0.42], ["ennemi", 0.22, 0.45], ["ennemi", 0.29, 0.41], ["ennemi", 0.18, 0.34]], "fleches": [["toi", 0.58, 0.52, 0.32, 0.5]]}, {"ton": "bien", "legende": "Ils sont quatre là-bas : prends le Walker ici.", "vue": [0.5, 0.4, 1.05], "pions": [["toi", 0.86, 0.44], ["allie", 0.2, 0.53], ["sbires", 0.83, 0.36], ["ennemi", 0.15, 0.42], ["ennemi", 0.22, 0.45], ["ennemi", 0.29, 0.41], ["ennemi", 0.18, 0.34]], "fleches": [["toi", 0.85, 0.4, 0.815, 0.32]]}]}
@@ -358,10 +358,10 @@
  {
   "titre": "Vous avez le Rejuvenator : poussez ensemble",
   "quoi_faire": "Choisissez une lane où la wave est déjà loin, et attaquez-la à six. Pas de lane prête ? Poussez d'abord les waves.",
-  "erreur": "Partir chacun de son côté, à la jungle ou après un kill.",
+  "erreur": "Partir chacun de son côté, dans votre jungle ou après un kill.",
   "pour": ["structures"],
   "sources": [{"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 1102, "quoi": "une seule décision, à six"}, {"titre": "COMPLETE Macro Guide (Paz)", "video": "2nnVJR_gCqM", "seconde": 1614, "quoi": "les waves d'abord"}],
-  "details": "Le bonus dure 3 minutes : décidez tout de suite. Une structure prise pendant ce temps vous rapproche de la fin, un kill au loin non.",
+  "details": "Le bonus dure 3 minutes. DuckFilms attaque tout de suite si une lane est prête. Paz pousse toutes les waves, vole la jungle ennemie, achète, puis se bat. Les deux sont d'accord : les waves d'abord, puis tous ensemble.",
   "groupe": "Objectifs",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["rejuvenator", "Bonus pris", "Vous avez 3 minutes"], ["sbire", "Waves poussées", "Choisissez la plus avancée"], ["walker", "Tous ensemble", "Prenez les structures"]]}
@@ -372,14 +372,14 @@
   "erreur": "Arriver blessé, avec tes souls encore en poche et le mid poussé chez toi.",
   "pour": ["participation"],
   "sources": [{"titre": "COMPLETE Macro Guide (Paz)", "video": "2nnVJR_gCqM", "seconde": 942, "quoi": "acheter, pousser, y aller"}, {"titre": "COMPLETE Macro Guide (Paz)", "video": "2nnVJR_gCqM", "seconde": 1104, "quoi": "le mid à quatre avant un Rift"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 232, "quoi": "prendre la zone avant"}],
-  "details": "Avec le mid poussé, l'ennemi doit s'en occuper et arrive en retard. Le Rift, lui, se voit sur la carte une minute avant de s'ouvrir.",
+  "details": "Avec le mid poussé, l'ennemi doit s'en occuper et arrive en retard. Dans le plan de Paz, celui qui porte l'équipe continue de farmer et les autres préparent. Le Rift apparaît au-dessus du pont une minute avant de s'ouvrir. Il n'est pas encore sur ta minimap : lève les yeux et préviens ton équipe.",
   "groupe": "Objectifs",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["boutique", "9:00", "Achète"], ["sbire", "9:30", "Pousse la wave du mid"], ["urne", "10:00", "L'Urn arrive"]]}
  },
  {
   "titre": "Ne courez pas à six sur un seul kill",
-  "quoi_faire": "À deux ou trois, c'est assez. Les autres gardent les waves et les camps.",
+  "quoi_faire": "À deux ou trois, c'est souvent assez. Les autres gardent les waves et les camps.",
   "erreur": "Tout le monde poursuit le même ennemi, et deux lanes restent vides.",
   "pour": ["souls20"],
   "sources": [{"titre": "Why You Win Fights but Still LOSE (Sport Guy)", "video": "gRLlR4H4g1A", "seconde": 62, "quoi": "six joueurs pour un kill"}, {"titre": "When to Rotate SIMPLIFIED (Ghoul)", "video": "cf85nPXOSSQ", "seconde": 245, "quoi": "trop de monde, moins de souls"}],

@@ -223,5 +223,6 @@ Bats-toi avec ton équipe, et laisse passer les combats incertains. Un objet de 
 **Corrige :** morts, morts seul en zone ennemie
 
 ▶ [Why You Keep Losing Games (DuckFilms), 0:47](https://www.youtube.com/watch?v=YUPVyxAro2Q&t=47s)  
+▶ [Why You Keep Losing Games (DuckFilms), 4:20](https://www.youtube.com/watch?v=YUPVyxAro2Q&t=260s)  
 ▶ [How to Counter Permafighting (AVG), 6:55](https://www.youtube.com/watch?v=aH9CZWtbsQ4&t=415s)  
 ▶ [Your END Game Macro SUCKS (DuckFilms), 9:57](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=597s)  

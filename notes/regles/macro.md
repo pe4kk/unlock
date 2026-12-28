@@ -466,7 +466,7 @@ Avant de jouer, passe 15 minutes dans le Sandbox à répéter un seul mouvement.
 
 Demande-toi si tu arriveras à temps. Non ? Prends quelque chose de l'autre côté. S'il peut leur donner le Mid Boss, vas-y.
 
-**Détails :** Avant 20 minutes, quatre ennemis visibles loin de toi laissent souvent un Walker peu gardé. Pas assez fort pour le prendre ? Pousse la wave et vole leurs camps.
+**Détails :** Avant 20 minutes, surtout si tu portes l'équipe : quatre ennemis visibles loin de toi laissent souvent un Walker peu gardé. Trop risqué, ou beaucoup de souls en poche ? Pousse la wave et prends des camps. Après 20 minutes, reste assez près pour aider : un combat perdu peut donner le Mid Boss.
 
 **Erreur fréquente :** Traverser toute la carte et arriver quand c'est fini.
 
@@ -497,9 +497,9 @@ Recule, garde ta jungle et tes waves. Repartez tous ensemble quand il revient.
 
 Choisissez une lane où la wave est déjà loin, et attaquez-la à six. Pas de lane prête ? Poussez d'abord les waves.
 
-**Détails :** Le bonus dure 3 minutes : décidez tout de suite. Une structure prise pendant ce temps vous rapproche de la fin, un kill au loin non.
+**Détails :** Le bonus dure 3 minutes. DuckFilms attaque tout de suite si une lane est prête. Paz pousse toutes les waves, vole la jungle ennemie, achète, puis se bat. Les deux sont d'accord : les waves d'abord, puis tous ensemble.
 
-**Erreur fréquente :** Partir chacun de son côté, à la jungle ou après un kill.
+**Erreur fréquente :** Partir chacun de son côté, dans votre jungle ou après un kill.
 
 **Corrige :** dégâts aux structures
 
@@ -512,7 +512,7 @@ Choisissez une lane où la wave est déjà loin, et attaquez-la à six. Pas de l
 
 Pour l'Urn de 10:00, achète vers 9:00 et pousse la wave du mid vers 9:30. Fais pareil avant celle de 15:00.
 
-**Détails :** Avec le mid poussé, l'ennemi doit s'en occuper et arrive en retard. Le Rift, lui, se voit sur la carte une minute avant de s'ouvrir.
+**Détails :** Avec le mid poussé, l'ennemi doit s'en occuper et arrive en retard. Dans le plan de Paz, celui qui porte l'équipe continue de farmer et les autres préparent. Le Rift apparaît au-dessus du pont une minute avant de s'ouvrir. Il n'est pas encore sur ta minimap : lève les yeux et préviens ton équipe.
 
 **Erreur fréquente :** Arriver blessé, avec tes souls encore en poche et le mid poussé chez toi.
 
@@ -526,7 +526,7 @@ Pour l'Urn de 10:00, achète vers 9:00 et pousse la wave du mid vers 9:30. Fais 
 
 *Intermédiaire*
 
-À deux ou trois, c'est assez. Les autres gardent les waves et les camps.
+À deux ou trois, c'est souvent assez. Les autres gardent les waves et les camps.
 
 **Détails :** Plus vous êtes nombreux, moins le kill paie. Seul, tu touches 125 % de sa valeur. À deux, l'équipe en touche 115 % en tout, à trois 85 % et à six 50 %. Chiffres lus dans les données du jeu en décembre 2026. Un combat pour un gros objectif reste à jouer tous ensemble.
 
