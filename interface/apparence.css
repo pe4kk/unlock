@@ -22,7 +22,7 @@ svg.scene,.apercu svg,.survols svg,.case svg{--fond:#0f1618;--carte:#192225;--cr
 [data-police=theatre] main h2:not(.tete h2)::after{content:"";flex:1;min-width:20px;height:5px;border:solid var(--or);border-width:1px 0}
 
 [data-couleurs=theatre]{--fond:#1d0c11;--carte:#31151c;--creux:#260f15;--trait:#5a2a33;--texte:#fbeedd;--doux:#d3b3ab;--or:#ecc27a;--survol:#421d26;--clair:#f1dccb;--bord:#8a5650;--bien:#8fd0a0;--mal:#ff9384}
-[data-couleurs=detective]{--fond:#d8ccb1;--carte:#ebe2cc;--creux:#cabc9d;--trait:#a8987a;--texte:#1d1812;--doux:#574b39;--or:#951d1d;--survol:#ddd1b6;--clair:#2d261c;--bord:#85765a;--bien:#1f6638;--mal:#a52a1c;--allie:#22578c;color-scheme:light}
+[data-couleurs=detective]{--fond:#d8ccb1;--carte:#ebe2cc;--creux:#cabc9d;--trait:#a8987a;--texte:#1d1812;--doux:#574b39;--or:#951d1d;--survol:#ddd1b6;--clair:#2d261c;--bord:#85765a;--bien:#17532c;--mal:#8c1f13;--allie:#22578c;color-scheme:light}
 [data-couleurs=detective] .mots-cles>span{background:#f7f1e2;color:#3f3527;border-color:#85765a}[data-couleurs=detective] .mots-cles>.bien{background:#eaf3e4;color:#17532c;border-color:#1f6638}[data-couleurs=detective] .mots-cles>.mal{background:#fbe9e2;color:#8c1f13;border-color:#a52a1c}
 
 #reglages{display:grid;place-items:center;width:46px;height:46px;flex:none;border-radius:10px;color:var(--texte)}
