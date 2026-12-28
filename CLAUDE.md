@@ -34,6 +34,7 @@ En français, simplement et court : il ne code pas. Dire la vraie note, ce qui r
 4. Après l'envoi, « Essai Windows » (GitHub Actions) refait toute l'installation sur un vrai Windows : `gh api repos/{owner}/{repo}/actions/runs`.
 
 ## Juger une partie
+- Une scène mal jugée, signalée par un joueur et vérifiée, entre dans `test_scenes.py`, reconstruite avec des valeurs inventées.
 - Les repères viennent de joueurs reconnus ou du plus haut niveau. Les matchs entre équipes pros ne servent qu'à la mécanique.
 - Ce qu'on sait du jeu, avec ses preuves : `notes/connaissances.json` (à lire : `.md`). À compléter à chaque fait vérifié, puis `python3 connaissances.py`. Une note de Helium y entre comme « probable » ; pour devenir « sûre », il lui faut une autre preuve : vérifier par les sous-titres, puis les chiffres publics. Seuls les faits « sûrs » partent dans la demande faite à Gemini.
 - Une habitude ne devient un conseil que vue dans plusieurs parties. Une statistique n'est pas une preuve : le dire.
