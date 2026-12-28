@@ -1,5 +1,5 @@
-// Tes avis sur les consignes partent aussi dans une base, où Claude les lit pour corriger le choix, et retrouvent tes autres appareils avec tes réglages.
-// Page privée : la base de la page. Page publique : le service de partage.js, seulement si tu as activé le partage ; sinon ce script ne fait rien.
+// Tes avis sur les consignes partent aussi dans une base, et retrouvent tes autres appareils avec tes réglages.
+// Page privée : la base de la page, où Claude les lit pour corriger le choix. Page publique : le service de partage.js, seulement si tu as activé le partage ; sinon ce script ne fait rien.
 // Le PC n'a pas ce script. Une fiche par partie et par sujet, `avis` à 0 quand tu annules.
 const partage = typeof PARTAGE === "undefined" ? null : PARTAGE;
 if (!partage || partage.code) {
@@ -9,7 +9,7 @@ if (!partage || partage.code) {
   try { Object.assign(attente, JSON.parse(localStorage.getItem(CLE)) ?? {}); } catch { /* rien en attente */ }
   const retenir = () => { try { localStorage.setItem(CLE, JSON.stringify(attente)); } catch { /* il reste la page ouverte */ } };
   const nomDe = (partie, sujet) => `${partie}-${sujet}`;
-  const RECUE = "Envoyé à Claude.", RELIEE = "Tes avis te suivent sur tous tes appareils.", SEULE = "Page pas reliée : tes avis restent sur cet appareil pour l'instant.";
+  const RECUE = partage ? "Partagé avec tes appareils." : "Envoyé à Claude.", RELIEE = "Tes avis te suivent sur tous tes appareils.", SEULE = "Page pas reliée : tes avis restent sur cet appareil pour l'instant.";
   let base = null, etatEnvoi = "", question = null, envoi = null;
 
   const ouverture = partage ? partage.ouvrir() : window.claude?.use ? window.claude.use("db").catch(() => null) : Promise.resolve(null);

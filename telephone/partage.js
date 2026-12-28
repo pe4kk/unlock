@@ -62,7 +62,7 @@ const PARTAGE = {service: "https://unlock-partage.powder-ski.workers.dev", code:
         essayer(entrer, async () => { await appeler("GET", "/", undefined, code); activer(code); });
       };
       const b = bouton("principal", () => essayer(b, async () => { const code = tirer(); await appeler("POST", "/", undefined, code); activer(code); }), "Activer le partage");
-      return el("section", "partage", titre, el("p", "", "Tes avis et tes réglages te suivent sur tous tes appareils. Claude lit aussi tes avis, pour améliorer les consignes."),
+      return el("section", "partage", titre, el("p", "", "Tes avis et tes réglages te suivent sur tous tes appareils."),
         el("p", "note", "Ce qui part : tes avis et tes raisons, avec la consigne, le héros et les numéros des parties, et tes réglages. Jamais ton pseudo."),
         b, el("p", "", "Déjà activé sur un autre appareil ? Entre son code ici."), f, statut);
     }
