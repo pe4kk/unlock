@@ -401,8 +401,10 @@ function global(p) {
   });
   return Object.assign(el("section", "tuile large global", el("h3", "", r.titre), el("div", cartes.length ? "cote-a-cote" : "", el("div", "", ...textes), cartes.length ? el("div", "cartes-du-resume", ...cartes) : null)), {id: "p-resume"});
 }
-// Tes avis sur les consignes : {partie: {sujet: 1 utile, -1 pas d'accord}}. Ils restent dans ce navigateur, rien n'est envoyé.
+// Tes avis sur les consignes : {partie: {sujet: 1 utile, -1 pas d'accord}}. Ils restent dans ce navigateur, rien n'est envoyé,
+// sauf sur la page privée, où telephone/avis.js remplit suiteAvis.
 const AVIS = {};
+let suiteAvis = null;
 try { Object.assign(AVIS, JSON.parse(localStorage.getItem("unlock-avis")) ?? {}); } catch { /* rien de gardé */ }
 function garderAvis() { try { localStorage.setItem("unlock-avis", JSON.stringify(AVIS)); return true; } catch { return false; } }
 function oublierAvis() { for (const id in AVIS) delete AVIS[id]; try { localStorage.removeItem("unlock-avis"); } catch { /* rien à effacer */ } }
@@ -424,18 +426,19 @@ function consigne(p, dit = "") {
   const {vide, c} = consigneDe(p), bloc = el("div", "consigne"), avis = AVIS[p.id]?.[c?.sujet], q = p.choix?.[c?.choix], m = p.morts?.[c?.mort];
   bloc.dataset.partie = p.id; bloc.partie = p;
   const juger = (sujet, v, texte) => {
-    const a = AVIS[p.id] ??= {};
+    const a = AVIS[p.id] ??= {}, jugee = (p.essentiel?.consignes ?? [p.essentiel]).find(x => x?.sujet === sujet) ?? {sujet};
     if (v) a[sujet] = v; else delete a[sujet];
     if (!Object.keys(a).length) delete AVIS[p.id];
     if (v < 0 && consigneDe(p).c) texte += " En voici une autre.";
     if (!garderAvis() && v) texte += " Ce navigateur ne garde rien : ton avis sera oublié à la fermeture.";
+    suiteAvis?.juge(p, jugee.phrase ? jugee : {...jugee, phrase: sujet === c?.sujet ? bloc.querySelector(".but").textContent : ""}, v);
     for (const b of document.querySelectorAll(`.consigne[data-partie="${p.id}"]`)) { const ici = b === bloc, neuf = consigne(b.partie, ici ? texte : ""); b.replaceWith(neuf); if (ici) neuf.querySelector(".avis button, .annuler")?.focus({preventScroll: true}); }
   };
   const refuses = Object.entries(AVIS[p.id] ?? {}).filter(([, v]) => v < 0).map(([s]) => s);
   const annuler = refuses.length ? Object.assign(bouton("lien annuler", () => juger(refuses.at(-1), 0, "Ton refus est annulé."), "Annuler mon refus")) : null;
   const statut = el("p", "dit-avis", dit); statut.setAttribute("role", "status");
   bloc.append(el("p", "sur", "Ta consigne pour la prochaine partie"));
-  if (!c) { bloc.append(el("p", "but", vide ? "Refais pareil" : "Pas d'autre consigne"), el("p", "", vide ? "Rien de net à corriger dans cette partie." : "Tu n'es d'accord avec aucune. Le détail de tes choix reste dans la partie."), statut, annuler ?? ""); return bloc; }
+  if (!c) { bloc.append(el("p", "but", vide ? "Refais pareil" : "Pas d'autre consigne"), el("p", "", vide ? "Rien de net à corriger dans cette partie." : "Tu n'es d'accord avec aucune. Le détail de tes choix reste dans la partie."), statut, suiteAvis?.demande(p) ?? "", annuler ?? ""); return bloc; }
   const [n, total] = c.parties ?? [], scene = q?.carte ? bouton("lien", () => versLaScene(p, c.choix), "Voir la scène") : null;
   bloc.append(el("p", "but", c.phrase ?? lienPour(c.mesure, p.heros, undefined, etatDeLane(p))),
     el("p", "", ...(c.de === "choix" && q ? [`Ici, à ${horloge(q.heure)} : ${q.titre[0].toLowerCase()}${q.titre.slice(1)}. `, scene] : c.de === "mort" && m ? [`À ${m.temps} : ${m.points[0].titre[0].toLowerCase()}${m.points[0].titre.slice(1)}.`] : c.texte ? [`Ici, ${c.texte}`] : []).filter(Boolean)));
@@ -446,7 +449,7 @@ function consigne(p, dit = "") {
     const votes = el("div", "avis", oui, non); votes.setAttribute("role", "group"); votes.setAttribute("aria-label", "Ton avis sur cette consigne");
     bloc.append(votes);
   }
-  bloc.append(statut, annuler ?? "");
+  bloc.append(statut, suiteAvis?.demande(p) ?? "", annuler ?? "");
   return bloc;
 }
 // Ce qu'il faut garder de la partie : la consigne, puis pourquoi la revoir. Le bloc fort de la page.

@@ -130,8 +130,9 @@ def main(donnees, sortie):
     shutil.rmtree(sortie / "partie", ignore_errors=True); (sortie / "partie").mkdir()
     (sortie / "parties.json").unlink(missing_ok=True)
     for n, p in entieres.items(): (sortie / "partie" / f"{int(n)}.json").write_text(json.dumps(p, ensure_ascii=False), "utf-8")
-    (sortie / "index.html").write_text(page(), "utf-8")
-    for f in [*(q for q in (RACINE / "interface").glob("*.*") if q.name != "pc.js"), ICI / "avant.js", ICI / "nouveautes.js", ICI / "nouveautes.css", donnees / "popup.webp"]:
+    # Tes avis partent dans la base de la page privée : ce script n'est jamais dans la page publique.
+    (sortie / "index.html").write_text(page().replace('<script src="nouveautes.js">', '<script src="avis.js"></script>\n<script src="nouveautes.js">'), "utf-8")
+    for f in [*(q for q in (RACINE / "interface").glob("*.*") if q.name != "pc.js"), ICI / "avant.js", ICI / "avis.js", ICI / "nouveautes.js", ICI / "nouveautes.css", donnees / "popup.webp"]:
         if f.exists() and f.suffix not in (".ico", ".svg"): shutil.copy(f, sortie / f.name)
     planches = [f for f in sorted(donnees.glob("heros-*.webp")) if not f.stem.endswith("-mini")]  # figurines de tes héros, images du jeu : page privée seulement
     for f in sorted(donnees.glob("heros-*.webp")): shutil.copy(f, sortie / f.name)  # avec leur petite version, `-mini`, pour les vignettes
