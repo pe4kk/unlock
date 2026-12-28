@@ -361,7 +361,7 @@ function degats(p) {
   const total = Object.values(d.genres).reduce((a, b) => a + b), part = k => Math.round(100 * d.genres[k] / total);
   const quoi = part("competences") >= 60 ? "Surtout des compétences : regarde les objets qui en réduisent les dégâts."
     : part("armes") >= 60 ? "Surtout des armes : regarde les objets de résistance aux balles, comme Metal Skin."
-    : d.sources[0]?.[1] ? `Le plus dangereux : ${d.sources[0][1]}, de ${d.sources[0][0]}, ${nombre(d.sources[0][3])} dégâts à lui seul.` : "";
+    : d.sources[0]?.[1] ? `Le plus dangereux : ${d.sources[0][1]}, par ${d.sources[0][0]}, ${nombre(d.sources[0][3])} dégâts à lui seul.` : "";
   return el("section", "tuile", el("h3", "", "Ce qui t'a fait mal"), el("p", "note", quoi),
     el("div", "parts", ...Object.keys(GENRES_DEGATS).map(k => { const i = el("i", k); i.style.flexGrow = d.genres[k]; i.title = `${GENRES_DEGATS[k]} : ${nombre(d.genres[k])}`; return i; })),
     el("p", "legende", ...Object.keys(GENRES_DEGATS).map(k => el("span", "", el("i", k), `${GENRES_DEGATS[k]} ${part(k)} %`))),
@@ -560,7 +560,7 @@ function toutes() {
     plus > 0 ? bouton("second", () => { const d = TRI.combien; TRI.combien += 20; $("avant").replaceChildren(...toutes()); $("avant").querySelectorAll(".rangee")[d]?.focus({preventScroll: true}); }, `Voir ${Math.min(20, plus)} parties de plus`) : null].filter(Boolean);
 }
 async function chargerPartie(id) {
-  const deja = etat.parties?.find(p => String(p.id) === id);
+  const deja = etat.parties?.find(p => String(p.id) === id && !p.courte);  // courte : juste de quoi classer les conseils
   if (deja) return PARTIES[id] = deja;
   if (PARTIES[id]) return PARTIES[id];
   const r = await fetch(`/partie/${id}.json`);

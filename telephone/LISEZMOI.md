@@ -6,7 +6,7 @@ La vraie page d'Unlock, avec un accueil, une barre en bas de l'écran et une par
 - `exemple.py` invente la partie montrée en entier au visiteur, et écrit `partie-exemple.json` et `exemple-resume.json`. À relancer quand l'analyse change.
 - `exemple.json` : les morts inventées de la démonstration de la fenêtre.
 - `construire.py <données> <sortie>` prépare tous les fichiers. `<données>` contient `etat.json`, `direct.json` et `popup.webp`. Ce sont des parties réelles : jamais dans le dépôt.
-  `parties.json` (facultatif) : le détail des parties qui ne sont pas parmi les dix dernières, `{numéro: partie}`, rangé en un fichier par partie, `partie/<numéro>.json`, lu quand on l'ouvre.
+  `parties.json` (facultatif) : le détail des parties plus anciennes que les dix de `etat.json`, `{numéro: partie}`, rangé en un fichier par partie, `partie/<numéro>.json`, lu quand on l'ouvre.
 - `<données>/heros-violet.webp` et `heros-paradox.webp` (facultatifs) : une planche de poses par héros, rangée comme `interface/figurines-*.webp`
   (6 poses, 8 directions, cadre 1,5 au lieu de 1,24). Elles remplacent la figurine neutre dans les schémas de la page privée, et `heros.js` les déclare.
   Ce sont des images du jeu : jamais dans le dépôt ni sur la page publique. Si `<données>` a disparu, elles se reprennent dans la page privée, comme `etat.json`.

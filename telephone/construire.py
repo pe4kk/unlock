@@ -122,12 +122,13 @@ def main(donnees, sortie):
     etat["attendus"] = [h for h in etat["attendus"] if h not in {o["titre"] for o in onglets}]
     journal = json.loads((ICI / "journal.json").read_text("utf-8"))
     journal["file"] = en_attente(cfg, vues)
+    entieres = {**(json.loads((donnees / "parties.json").read_text("utf-8")) if (donnees / "parties.json").exists() else {}), **{p["id"]: p for p in etat["parties"][1:]}}
+    etat["parties"][1:] = [{**{k: p.get(k) for k in ("id", "date", "heros", "comptee", "victoire", "revue")}, "courte": True, "morts": [{"conseil": m.get("conseil") and {"titre": m["conseil"]["titre"]}} for m in p["morts"]]} for p in etat["parties"][1:]]
     for nom, d in (("etat.json", etat), ("journal.json", journal), ("direct.json", json.loads((donnees / "direct.json").read_text("utf-8")))):
         (sortie / nom).write_text(json.dumps(d, ensure_ascii=False), "utf-8")
     shutil.rmtree(sortie / "partie", ignore_errors=True); (sortie / "partie").mkdir()
     (sortie / "parties.json").unlink(missing_ok=True)
-    if (donnees / "parties.json").exists():
-        for n, p in json.loads((donnees / "parties.json").read_text("utf-8")).items(): (sortie / "partie" / f"{int(n)}.json").write_text(json.dumps(p, ensure_ascii=False), "utf-8")
+    for n, p in entieres.items(): (sortie / "partie" / f"{int(n)}.json").write_text(json.dumps(p, ensure_ascii=False), "utf-8")
     (sortie / "index.html").write_text(page(), "utf-8")
     for f in [*(RACINE / "interface").glob("*.*"), ICI / "avant.js", ICI / "nouveautes.js", ICI / "nouveautes.css", donnees / "popup.webp"]:
         if f.exists() and f.suffix not in (".ico", ".svg"): shutil.copy(f, sortie / f.name)

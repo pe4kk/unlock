@@ -20,7 +20,7 @@ async function lire(fichier) { const r = await vraiFetch(fichier); if (!r.ok) th
 window.fetch = async (u, ...reste) => {
   // Le carnet : la page publique lit les notes là où elles sont dans le dépôt.
   if (/^\/carnet[./]/.test(u)) return vraiFetch(PUBLIQUE ? u.replace(/^\/carnet\//, "notes/videos/").replace(/^\/carnet/, "notes/carnet") : u.slice(1), ...reste);
-  // Le détail des parties, sauf les dix dernières qui sont dans etat.json : un fichier chacune, lu quand on l'ouvre.
+  // Le détail des parties, sauf la dernière qui est dans etat.json : un fichier chacune, lu quand on l'ouvre.
   const partie = /^\/partie\/(\d+)\.json$/.exec(u)?.[1];
   if (partie) {
     if (PUBLIQUE && chezToi.compte) { const p = await chezToi.detail(partie); return {ok: Boolean(p), status: p ? 200 : 404, json: async () => p}; }
