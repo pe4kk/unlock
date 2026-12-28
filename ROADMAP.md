@@ -41,7 +41,7 @@
   Enfin, apprendre des meilleurs ce qu'ils font dans la même situation, au lieu d'écrire les règles à la main.
 - **Une seule consigne en direct** : la page de la partie en cours donne jusqu'à trois ordres à la fois (reculer, acheter,
   frapper une structure). À vérifier en vraie partie, puis garder le plus utile et replier le reste.
-- **Des concepts expliqués en 3D** : les trois lanes existent en 3D (`lanes3d/`) et se filment aussi à hauteur de rue. Premier essai :
+- **Des concepts expliqués en 3D** : les trois lanes existent en 3D, de nuit (`lanes3d/`) et se filment aussi à hauteur de rue. Premier essai :
   « un sur le pont, un dessous ». Ensuite : de vrais personnages à la place des pantins, puis hauteur, angles de tir, murs et healing bats.
 - **Des photos toutes récentes** : vérifiées à la minimap, elles montrent la carte « City Never Sleeps ». Il manque une image récente
   du Mid Boss et du bonus du pont.

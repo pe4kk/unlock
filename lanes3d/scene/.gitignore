@@ -1,0 +1,4 @@
+textures/
+*.png
+*_masques.npz
+__pycache__/

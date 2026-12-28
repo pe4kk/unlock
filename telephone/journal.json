@@ -12,6 +12,7 @@
       "jour": "2026-12-28",
       "resume": "Tes choix sur la mini-map, et pourquoi certains gagnent plus que les autres, mesuré sur plus de 800 joueurs. Et de nouveaux conseils, surtout pour se déplacer et pour Violet.",
       "points": [
+        ["Les trois lanes, de nuit", "sous tous les schémas de lane : refaites de nuit comme en jeu, avec leurs rues, leurs toits et leurs lumières"],
         ["Une mini-map pour chaque choix", "sous « Tes choix » : qui était où, combien contre combien, ton trajet ensuite et qui meurt"],
         ["Rejoue la scène", "un curseur sous la mini-map : les joueurs bougent, perdent de la vie et meurent. Aussi pour le tournant de la partie et pour chacune de tes morts"],
         ["Un jugement plus juste", "« Carte ouverte, rien de pris » se compte quand tu sors de ta base, plus à la seconde où tu reviens en jeu"],
