@@ -10,6 +10,7 @@
 Tout ce qui doit durer est dans notes/, car la machine est effacée après chaque session :
   etat.json          les vidéos connues et le temps déjà utilisé
   videos/<id>.json   une vidéo et ses fiches
+  anglais/<id>.json  ses fiches en anglais (traduction.py)
   carnet.json        la liste des vidéos regardées, que la page affiche
   regles/            les règles, rédigées ensuite par Claude à partir des fiches
 La vraie clé Gemini est ajoutée en route par le proxy : ce programme ne la voit jamais.
@@ -25,6 +26,7 @@ from contextlib import closing
 
 import carnet
 import coach
+import traduction
 
 NOTES = coach.ICI / "notes"
 
@@ -215,6 +217,7 @@ def principal(args):
             options.error(f"{nom} attend l'identifiant ou le lien d'une vidéo YouTube")
     try:
         passage(NOTES, coach.lire_toml(coach.ICI / "config.toml"), choix.minutes, relire, voir)
+        traduction.carnet_en_anglais(minutes=1)
         return 0
     except (coach.Erreur, OSError, ValueError, KeyError, sqlite3.Error) as e:
         print(f"Erreur : {type(e).__name__} {e}", file=sys.stderr)

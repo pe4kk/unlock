@@ -277,8 +277,9 @@ class Relire(Dossier):
         for args, attendu in ((["--relire", "-lL1fJ9zhVw", "--minutes", "3"], (3, "-lL1fJ9zhVw", None)), (["--relire=abcdefghijk"], (9, "abcdefghijk", None)),
                               (["--relire", "https://youtu.be/abcdefghijk?t=3"], (9, "abcdefghijk", None)), ([], (9, None, None)),
                               (["--voir", "-lL1fJ9zhVw"], (9, None, "-lL1fJ9zhVw"))):
-            with mock.patch.object(nuage, "passage") as p:
+            with mock.patch.object(nuage, "passage") as p, mock.patch.object(nuage.traduction, "carnet_en_anglais") as anglais:
                 self.assertEqual(nuage.principal(args), 0)
+            anglais.assert_called_once()
             self.assertEqual(p.call_args.args[2:], attendu)
         with mock.patch("sys.stderr", io.StringIO()):
             for args in (["--relire", "court"], ["--relire"], ["--voir", "court"], ["--relire", "a" * 11, "--voir", "b" * 11]):

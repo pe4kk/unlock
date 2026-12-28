@@ -187,12 +187,41 @@ class Page(unittest.TestCase):
         self.assertIn("Le creux : avant 9 min, 300 souls", " ".join(creux["mots"]))
         self.assertTrue(all(len(l) == len(decisions.MEILLEURS["farm"]["champs"]) for l in decisions.MEILLEURS["farm"]["tous"]))
 
+    def rate(self, genre, note, **faits):
+        return {"bien": False, "genre": genre, "note": note, "conseil": "Recule.", **faits}
+
     def test_l_essentiel(self):
-        """Le choix qui a le plus pesé, la mort qui va avec, et une seule chose à faire."""
-        choix = [{"bien": True, "note": 9, "conseil": ""}, {"bien": False, "note": 2, "conseil": "Attends."}, {"bien": False, "note": 5, "conseil": "Recule.", "mort": 1}]
+        """La consigne qui a le plus pesé, avec sa scène et sa mort."""
+        choix = [{"bien": True, "note": 9, "conseil": ""}, self.rate("carte_ouverte", 2), self.rate("retour_trop_vite", 5, mort=1)]
         morts = [{"verdict": {"genre": "evitable"}, "points": []}, {"verdict": {"genre": "evitable"}, "points": []}]
         e = relecture.essentiel(choix, morts, None)
-        self.assertEqual((e["choix"], e["mort"], e["phrase"]), (2, 1, "Recule."))
+        self.assertEqual((e["choix"], e["mort"], [c["sujet"] for c in e["consignes"]]), (2, 1, ["retour", "structure"]))
+
+    def test_une_habitude_passe_devant(self):
+        """À peine moins grave, mais vue dans quatre parties sur dix : c'est elle qu'il faut corriger. Un combat bien choisi vient en dernier."""
+        choix = [self.rate("combat_gache", 9), self.rate("retour_trop_vite", 3), self.rate("avance_perdue", 1), self.rate("carte_ouverte", 1)]
+        l = relecture.consignes(choix, [], None, ({"structure": 4, "retour": 1}, 10))
+        self.assertEqual([(c["sujet"], c["parties"]) for c in l], [("structure", [4, 10]), ("retour", [1, 10]), ("execution", None)])
+
+    def test_un_sujet_refuse_ne_revient_pas_autrement(self):
+        h = {"lignes": [{"nom": "À travailler", "mesure": m, "texte": "…"} for m in ("inferiorite", "jungle9")]}
+        l = relecture.consignes([self.rate("seul_a_moins", 2)], [], h)
+        self.assertEqual([(c["sujet"], bool(c["phrase"])) for c in l], [("nombre", True), ("mesure-jungle9", False)])
+
+    def test_habitudes(self):
+        """Une partie compte une fois par sujet ; ni les suivantes, ni celles qui ne comptent pas, ni au-delà de dix."""
+        def partie(n, *genres, comptee=True):
+            return {"id": n, "date": n, "comptee": comptee, "moments": [{"bien": False, "genre": g} for g in genres]}
+        toutes = [partie(n, "avance_perdue", "carte_ouverte") for n in range(1, 15)] + [partie(15, "retour_trop_vite", comptee=False), partie(17, "retour_trop_vite")]
+        fois, n = relecture.habitudes(partie(16, "seul_a_moins"), toutes)
+        self.assertEqual((dict(fois), n), ({"structure": 9, "nombre": 1}, 10))
+
+    def test_chaque_faute_a_sa_consigne(self):
+        source = (Path(__file__).parent / "decisions.py").read_text("utf-8")
+        for genre in re.findall(r'garder\("(\w+)", False', source):
+            for raison in (*recit.MANQUE, None) if genre == "mauvais_combat" else (None,):
+                sujet = recit.sujet_du_choix({"bien": False, "genre": genre, "raisons": [raison] if raison else []})
+                self.assertIn(sujet, recit.CONSIGNES, (genre, raison))
 
     def test_une_seule_carte_par_scene(self):
         h = {"lignes": [{"nom": "Le tournant", "carte": {"t": 1000}}, {"nom": "À travailler", "carte": {"t": 2000}}]}

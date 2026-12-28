@@ -19,7 +19,7 @@ const vraiFetch = window.fetch.bind(window), vraiIntervalle = window.setInterval
 async function lire(fichier) { const r = await vraiFetch(fichier); if (!r.ok) throw new Error(`${fichier} : ${r.status}`); return r.json(); }
 window.fetch = async (u, ...reste) => {
   // Le carnet : la page publique lit les notes là où elles sont dans le dépôt.
-  if (/^\/carnet[./]/.test(u)) return vraiFetch(PUBLIQUE ? u.replace(/^\/carnet\//, "notes/videos/").replace(/^\/carnet/, "notes/carnet") : u.slice(1), ...reste);
+  if (/^\/carnet[./]/.test(u)) return vraiFetch(PUBLIQUE ? u.replace(/^\/carnet\/(.+)\.en\.json$/, "notes/anglais/$1.json").replace(/^\/carnet\//, "notes/videos/").replace(/^\/carnet/, "notes/carnet") : u.slice(1), ...reste);
   // Le détail des parties, sauf la dernière qui est dans etat.json : un fichier chacune, lu quand on l'ouvre.
   const partie = /^\/partie\/(\d+)\.json$/.exec(u)?.[1];
   if (partie) {

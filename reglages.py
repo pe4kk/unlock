@@ -9,6 +9,7 @@ from pathlib import Path
 
 import coach
 import direct
+import langue
 
 FICHIER = coach.DONNEES / "reglages.json"
 JEU = "1422450"  # Deadlock, dans Steam
@@ -22,6 +23,8 @@ def valides(brut):
         choix["popup"] = brut["popup"]
     if brut.get("cote") in ("droite", "gauche"):
         choix["cote"] = brut["cote"]
+    if brut.get("langue") in langue.LANGUES:
+        choix["langue"] = brut["langue"]
     if type(brut.get("duree")) is int and 5 <= brut["duree"] <= 60:
         choix["duree"] = brut["duree"]
     if type(brut.get("compte")) is int and brut["compte"] > 0:
@@ -51,7 +54,7 @@ def ecrire(choix, fichier=None):
 def appliquer(config, choix):
     """Les choix passent devant config.toml. Le même dictionnaire est gardé : le direct le lit aussi."""
     choix, d = valides(choix), config.setdefault("direct", {})
-    d |= {k: choix[k] for k in ("popup", "cote", "duree") if k in choix}
+    d |= {k: choix[k] for k in ("popup", "cote", "duree", "langue") if k in choix}
     if "heros" in choix:
         config["heros"] = choix["heros"]
     if "compte" in choix:

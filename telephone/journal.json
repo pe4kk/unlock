@@ -12,6 +12,8 @@
       "jour": "2026-12-28",
       "resume": "Tes choix sur la mini-map, et pourquoi certains gagnent plus que les autres, mesuré sur plus de 800 joueurs. Et de nouveaux conseils, surtout pour se déplacer et pour Violet.",
       "points": [
+        ["Unlock parle anglais", "français ou anglais, au choix dans les Paramètres : la page, les conseils, tes parties, la pop-up et le carnet. Les notes des vidéos sont traduites par l'IA."],
+        ["Une seule consigne après chaque partie", "sur l'accueil et en haut de la partie, avec la scène qui la justifie et le nombre de parties où l'erreur revient. « Utile » ou « Pas d'accord » : si tu refuses, une autre prend sa place. Ton avis reste sur ton appareil."],
         ["Trois joueurs l'ont essayé de fond en comble", "une trentaine de défauts trouvés, presque tous corrigés : la page restait sur « Partie en cours » après le match, une coupure d'Internet arrêtait le suivi, et une mort perdue à 2 contre 1 s'affichait « échangée »."],
         ["Des positions plus justes", "sur 9 614 positions vérifiées, celles qui sont fausses de plus de 35 m passent de 6,5 à 2,4 %. Tes verdicts et tes choix sont donc plus fiables."],
         ["Unlock sur PC, plus simple", "un seul fichier à télécharger, plus de clé à donner, et un bouton pour couper la pop-up ou tout arrêter. Tes réglages survivent aux mises à jour"],

@@ -15,6 +15,8 @@ Dans `sources`, ajoute `quoi` à chaque passage : ce qu'on y voit, en deux à ci
 côté »), mid lane ou « au mid », wave, push, freeze, trade, dive, ult, cooldown, stamina, parry, headshot, zipline, shop,
 healing bat, early, mid et late game. On garde en français ce qui se dit en français : sbires, caisses, souls, camps, toit, soin.
 
+Chaque texte affiché a aussi son anglais dans `interface/anglais/conseils.json` : `python3 traduction.py` donne la liste de ce qui manque, titres et légendes compris.
+
 `python3 regles.py` refuse un conseil mal écrit. Un test refuse un conseil sans schéma ni groupe.
 
 ## quand

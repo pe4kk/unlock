@@ -35,6 +35,7 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
   }
   function oublier() {
     parler({faire: "oublier"});
+    oublierAvis();
     try { localStorage.removeItem(CLE); } catch { /* rien à effacer */ }
     Object.assign(chezToi, {compte: null, etat: null, travail: "", erreur: "", lues: 0}); demo = 0;
     actualiser().then(() => { ouvrir("parties"); scrollTo({top: 0, behavior: "instant"}); });

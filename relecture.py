@@ -11,6 +11,7 @@ import pertinence
 import recit
 
 HISTORIQUE = 100          # parties analysées au premier lancement
+HABITUDE = 10             # parties regardées pour dire qu'une erreur revient
 RECENTES = 10             # celles dont la page reçoit tout de suite le détail
 
 
@@ -45,20 +46,53 @@ def raconter_les_choix(moments, sud=None, terrain=None):
     return [{k: v for k, v in m.items() if k != "plan"} | recit.raconter_choix(m) | ({"carte": recit.carte_du_choix(m, sud, terrain)} if m.get("plan") else {}) for m in moments]
 
 
-def essentiel(choix, morts, histoire):
-    """Ce qu'il faut voir d'abord : {choix, mort, phrase}. Le choix qui a le plus pesé, la mort la plus utile, et une seule chose à faire la prochaine fois."""
-    rates = [i for i, c in enumerate(choix) if not c["bien"]]
-    rates = [i for i in rates if choix[i].get("genre") != "combat_gache"] or rates  # y aller était bon : à montrer seulement faute de mieux
-    i = max(rates or range(len(choix)), key=lambda i: choix[i].get("note", 0), default=None)
-    evitables = [n for n, m in enumerate(morts) if (m.get("verdict") or {}).get("genre") == "evitable"]
-    n = choix[i].get("mort") if i is not None and not choix[i]["bien"] else None
-    n = n if n is not None else next(iter(evitables), None)
-    if rates and choix[i]["conseil"]:
-        return {"choix": i, "mort": n, "phrase": choix[i]["conseil"].removeprefix("Le choix d'y aller était bon. "), "de": "choix"}
-    if n is not None and morts[n]["points"]:
-        return {"choix": i, "mort": n, "phrase": morts[n]["points"][0]["texte"], "de": "mort"}
-    piste = next((l for l in (histoire or {}).get("lignes", ()) if l["nom"] == "À travailler"), None)
-    return {"choix": i, "mort": n, "phrase": None, "de": "mesure", "mesure": piste.get("mesure")} if piste else {"choix": i, "mort": n, "phrase": None, "de": None}
+def habitudes(bilan, bilans=()):
+    """(les sujets de tes choix ratés, et dans combien de parties ; nombre de parties regardées). Les dix dernières comptées à cette date, celle-ci comprise :
+    la consigne d'une ancienne partie ne change donc pas quand tu en joues de nouvelles."""
+    avant = sorted((b for b in bilans if b["comptee"] and b["id"] != bilan["id"] and b["date"] <= bilan["date"]), key=lambda b: b["date"])[-(HABITUDE - 1):]
+    vues = [*avant, bilan]
+    return collections.Counter(s for b in vues for s in {recit.sujet_du_choix(m) for m in b.get("moments") or []} if s), len(vues)
+
+
+def consignes(choix, morts, histoire, habitude=None):
+    """Quoi faire à la prochaine partie, de la meilleure consigne à la moins bonne : trois sujets différents au plus. La page n'en montre qu'une,
+    et passe à la suivante si le joueur n'est pas d'accord. Un sujet pèse par ce qu'il a coûté ici, et trois fois plus au maximum s'il revient souvent."""
+    fois, nombre = habitude or ({}, 1)
+    sujets = {}
+    for i, c in enumerate(choix):
+        if (s := recit.sujet_du_choix(c)) and c.get("conseil"):
+            sujets.setdefault(s, []).append(i)
+    def poids(s):
+        return sum(choix[i].get("note", 0) for i in sujets[s]) * (1 + min(4, max(0, fois.get(s, 1) - 1)) / 2)
+    def en_consigne(s):
+        i = max(sujets[s], key=lambda i: choix[i].get("note", 0))
+        return {"sujet": s, "de": "choix", "phrase": recit.CONSIGNES[s], "choix": i, "mort": choix[i].get("mort"),
+                "parties": [fois.get(s, 1), nombre] if s != "execution" else None}
+    liste = [en_consigne(s) for s in sorted(sujets, key=poids, reverse=True) if s != "execution"]
+    n = next((n for n, m in enumerate(morts) if (m.get("verdict") or {}).get("genre") == "evitable" and m["points"]), None)
+    if n is not None and not liste:
+        point = morts[n]["points"][0]
+        s = recit.SUJETS_DES_MESURES.get(point["mesure"])
+        liste.append({"sujet": s or f"mort-{point['mesure']}", "de": "mort", "phrase": recit.CONSIGNES.get(s, point["texte"]), "choix": None, "mort": n, "parties": None})
+    for l in (histoire or {}).get("lignes", ()):
+        s = recit.SUJETS_DES_MESURES.get(l.get("mesure"))
+        if l["nom"] == "À travailler" and l.get("mesure") and s not in [c["sujet"] for c in liste]:  # refusé une fois, un sujet ne revient pas sous un autre nom
+            liste.append({"sujet": s or f"mesure-{l['mesure']}", "de": "mesure", "phrase": recit.CONSIGNES.get(s), "mesure": l["mesure"], "texte": l["texte"], "choix": None, "mort": None, "parties": None})
+    if "execution" in sujets:  # y aller était bon : seulement faute de mieux
+        liste.append(en_consigne("execution"))
+    return liste[:3]
+
+
+def essentiel(choix, morts, histoire, habitude=None):
+    """Ce qu'il faut voir d'abord : {choix, mort, consignes}. La scène et la mort suivent la première consigne."""
+    liste = consignes(choix, morts, histoire, habitude)
+    premiere = liste[0] if liste else {}
+    i, n = premiere.get("choix"), premiere.get("mort")
+    if i is None:
+        i = max(range(len(choix)), key=lambda i: choix[i].get("note", 0), default=None)
+    if n is None:
+        n = next((n for n, m in enumerate(morts) if (m.get("verdict") or {}).get("genre") == "evitable"), None)
+    return {"choix": i, "mort": n, "consignes": liste}
 
 
 def sans_double(histoire, choix):
@@ -72,8 +106,8 @@ def sans_double(histoire, choix):
     return histoire
 
 
-def relire(bilan, regles, images, direct_vu=()):
-    """Tout ce que la page montre d'une partie finie. Ce qui a été vu en direct est plus précis : on s'en sert."""
+def relire(bilan, regles, images, direct_vu=(), bilans=()):
+    """Tout ce que la page montre d'une partie finie. Ce qui a été vu en direct est plus précis : on s'en sert. bilans : ses autres parties, pour savoir ce qui revient."""
     deja, morts, choix = [], [], raconter_les_choix(bilan.get("moments") or [], bilan.get("sud"), images.get("terrain"))
     for m in bilan["morts"]:
         vus = next((d for d in direct_vu if abs(d["seconde"] - m["seconde"]) <= 4), {})
@@ -91,7 +125,7 @@ def relire(bilan, regles, images, direct_vu=()):
         subis = {**subis, "sources": [[h, *classes.get(n, [None, None]), d] for h, n, d in subis["sources"]]}
     histoire = sans_double(recit.raconter(bilan, images.get("terrain")), choix)
     return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "farm")}, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
-            "recit": histoire, "choix": choix, "essentiel": essentiel(choix, morts, histoire), "farm_lu": recit.raconter_farm(bilan)}
+            "recit": histoire, "choix": choix, "essentiel": essentiel(choix, morts, histoire, habitudes(bilan, bilans)), "farm_lu": recit.raconter_farm(bilan)}
 
 
 def resumer(bilan, suivis, derniere=None):
@@ -122,7 +156,7 @@ def parties(bilans, regles, images, suivis, objectif, dernier, vus=None):
     """La part de l'état de la page qui dépend des parties. bilans : du plus ancien au plus récent."""
     comptees = [b for b in bilans if b["comptee"]]
     siens, heros = analyse.des_siens(comptees, suivis)
-    return {"parties": [relire(b, regles, images, (vus or {}).get(b["id"], ())) for b in bilans[::-1][:RECENTES]],
+    return {"parties": [relire(b, regles, images, (vus or {}).get(b["id"], ()), bilans) for b in bilans[::-1][:RECENTES]],
             "toutes": [resumer(b, suivis, bilans[-1]["date"]) for b in bilans[::-1]], "nombre": len(comptees),
             "farm": farm(comptees), "profil": analyse.profil(siens), "profil_de": heros, "profils": profils(comptees, suivis), "objectif": objectif, "dernier": dernier,
             "progres": analyse.progres(siens, objectif["axe"]) if objectif else [],
