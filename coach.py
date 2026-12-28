@@ -677,28 +677,54 @@ def ajouter_fiches(base, video, fiches):
                                   "pourquoi", "erreur", "passage", "seconde", "vu"))) for f in fiches])
 
 
+def modeles_longs(gemini, config):
+    """Les modèles encore disponibles qui prennent autant de notes sur un morceau deux fois plus long."""
+    return [m for m in gemini.modeles if m in config["ia"].get("modeles_longs", [])]
+
+
+def avec_modeles(gemini, modeles, faire):
+    """Lance faire() avec ces modèles seulement. Un modèle épuisé pendant ce temps reste écarté."""
+    tous, gemini.modeles = gemini.modeles, list(modeles)
+    try:
+        return faire()
+    finally:
+        gemini.modeles = [m for m in tous if m not in modeles or m in gemini.modeles]
+
+
 def regarder(base, gemini, v, config, jusqua=None, apres=None):
     """Regarde la vidéo morceau par morceau : les notes sont plus fines, et rien n'est à refaire
     si le quota s'arrête au milieu. Renvoie (nombre de fiches, vidéo terminée ?)."""
     limites = config["limites"]
     # Une partie choisie à la main est suivie de près ; les autres passent par grands morceaux.
     pas = limites["minutes_par_morceau_partie" if est_partie(v) and not v["imposee"] else "minutes_par_morceau"] * 60
+    # Le quota compte les demandes, pas les minutes : un morceau plus long fait voir plus de vidéo.
+    pas_long = 0 if est_partie(v) else limites.get("minutes_par_morceau_long", 0) * 60
     duree = min(v["duree"] or limites["duree_max"] * 60, limites["duree_max"] * 60)
     debut, resumes, total = v["vu_jusqua"] or 0, json.loads(v["resumes"] or "[]"), 0
     fins = []  # fins des morceaux recoupés, la plus proche en dernier
+    court = None  # début du morceau que les modèles longs n'ont pas pu voir
     while debut < duree:
         if jusqua and time.time() > jusqua:
             return total, False
+        longs = modeles_longs(gemini, config) if pas_long > pas and not fins and debut != court else []
+        taille = pas_long if longs else pas
         # Une fin de moins de 2 minutes est regardée avec le morceau d'avant.
-        fin = fins.pop() if fins else duree if duree - debut < pas + 120 else debut + pas
+        fin = fins.pop() if fins else duree if duree - debut < taille + 120 else debut + taille
         if consomme(base) + fin - debut > limites["minutes_par_jour"] * 60:
             return total, False
         try:
-            resume, fiches = regarder_morceau(base, gemini, v, debut, fin, config)
+            autres = [m for m in gemini.modeles if m not in modeles_longs(gemini, config)] if debut == court else []
+            resume, fiches = avec_modeles(gemini, longs or autres or gemini.modeles,
+                                          lambda: regarder_morceau(base, gemini, v, debut, fin, config))
         except HorsVideo:
             if debut:
                 break
             raise
+        except Indisponible:
+            if not longs or not set(gemini.modeles) - set(longs):
+                raise
+            court = debut  # les autres modèles reprennent ce morceau, en plus court
+            continue
         except TropLong:
             if fin - debut <= COUPE_MIN:
                 raise

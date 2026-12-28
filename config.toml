@@ -92,6 +92,7 @@ age_max_jours = 365         # une vidéo plus vieille est ignorée
 age_max_build_jours = 60    # un conseil de build expire vite, un principe non
 minutes_par_morceau = 5     # une vidéo est regardée par morceaux : plus c'est court, plus c'est détaillé
 minutes_par_morceau_partie = 10  # parties entières et streams, pleins de temps morts : deux fois plus de vidéo par jour (5 pour celles de la liste)
+minutes_par_morceau_long = 10  # pour les modeles_longs, plus bas : autant de notes, deux fois moins de demandes
 zooms_par_morceau = 1       # passages revus image par image
 zooms_par_morceau_partie = 3  # davantage dans une partie : ce que le joueur fait compte plus que ce qu'il dit
 
@@ -99,7 +100,11 @@ zooms_par_morceau_partie = 3  # davantage dans une partie : ce que le joueur fai
 # Essayés dans l'ordre : si l'un est indisponible ou épuisé, on passe au suivant.
 # Quota gratuit : environ 20 demandes par jour pour chaque modèle, bien plus pour le « lite ».
 # Pas de « lite » ici : il entend mal et ses notes sont fausses trop souvent. Mieux vaut attendre demain.
-modeles = ["gemini-flash-latest", "gemini-3.6-flash", "gemini-3-flash-preview"]
+# Le 3.8 est en dernier : souvent surchargé, il n'a encore donné aucune note. « gemini-flash-latest » et le 3.5 sont
+# de simples renvois vers le 3.8 et le 3.6 : même quota, inutile de les ajouter.
+modeles = ["gemini-helium", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.8-flash"]
+# Essayé le 28 décembre 2026 sur trois extraits de 10 minutes : 77 notes en 3 demandes, contre 71 en 6 avec les autres.
+modeles_longs = ["gemini-helium"]
 # Pour les petites tâches : le modèle léger, dont le quota gratuit est plus large.
 modeles_commentaire = ["gemini-flash-lite-latest", "gemini-flash-latest"]
 

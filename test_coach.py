@@ -149,6 +149,48 @@ class Tests(unittest.TestCase):
         self.assertEqual(self.morceaux(100, minutes_par_morceau=5), [(0, 300), (0, 150)])
         self.assertEqual(tuple(self.base.execute("SELECT statut, essais, vu_jusqua FROM videos").fetchone()), ("a_voir", 1, 0))
 
+    def longs(self, panne, titre="t"):
+        """Regarde 20 minutes avec un modèle « long » ; panne(modèles, essai) lève une erreur ou non."""
+        self.config["limites"].update(minutes_par_morceau=5, minutes_par_morceau_long=10)
+        self.config["ia"]["modeles_longs"] = ["long"]
+        self.gemini.modeles = ["long", "m1"]
+        self.base.execute("INSERT INTO videos(id,titre,duree,publiee) VALUES('aaaaaaaaaaa',?,1200,?)", (titre, HIER))
+        demandes = []
+
+        def json_(parties, schema):
+            e = parties[0]["videoMetadata"]
+            demandes.append((self.gemini.modeles[0], int(e["startOffset"][:-1]), int(e["endOffset"][:-1])))
+            panne(self.gemini.modeles, len(demandes))
+            return {"est_deadlock": True, "deroule": [], "resume": "r", "fiches": []}
+        with mock.patch.object(self.gemini, "json", side_effect=json_), mock.patch("builtins.print"):
+            total, finie = coach.regarder(self.base, self.gemini, self.base.execute("SELECT * FROM videos").fetchone(), self.config)
+        self.assertTrue(finie)
+        return demandes
+
+    def test_morceaux_longs(self):
+        self.assertEqual(self.longs(lambda *a: None), [("long", 0, 600), ("long", 600, 1200)])
+
+    def test_morceau_long_surcharge(self):
+        """Une surcharge passagère : ce morceau-là est repris en court par les autres, puis on retente."""
+        def panne(modeles, essai):
+            if essai == 1:
+                raise coach.Indisponible("503")
+        self.assertEqual(self.longs(panne), [("long", 0, 600), ("m1", 0, 300), ("long", 300, 900), ("long", 900, 1200)])
+        self.assertEqual(self.gemini.modeles, ["long", "m1"])
+
+    def test_morceau_long_epuise(self):
+        """Quota du jour fini : le modèle long n'est plus demandé, et les autres gardent les morceaux courts."""
+        def panne(modeles, essai):
+            if modeles[0] == "long":
+                modeles.remove("long")
+                raise coach.Indisponible("429")
+        self.assertEqual(self.longs(panne), [("long", 0, 600), *(("m1", d, d + 300) for d in range(0, 1200, 300))])
+        self.assertEqual(self.gemini.modeles, ["m1"])
+
+    def test_partie_entiere_sans_morceau_long(self):
+        self.config["limites"]["minutes_par_morceau_partie"] = 5
+        self.assertEqual(len(self.longs(lambda *a: None, titre="Paradox full match")), 4)
+
     def test_flux(self):
         xml = ('<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/"'
                ' xmlns="http://www.w3.org/2005/Atom"><entry><yt:videoId>abcdefghijk</yt:videoId><title>T</title>'
