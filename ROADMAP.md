@@ -12,6 +12,22 @@
 - Un moteur commun au direct et à l'après-partie. Une nouvelle vidéo ajoute des conseils et des situations sans
   toucher au code.
 
+- Installation en un seul fichier, sans clé, essayée sur un vrai Windows à chaque changement ; réglages dans la page.
+
+## 0. L'ordre choisi, d'après trois joueurs inventés (un débutant, un moyen, un très bon)
+
+Ils ont tout essayé le 28 décembre. Leurs bugs sont corrigés ; voici ce qu'ils demandent encore, dans l'ordre :
+1. **Une vraie partie sur le PC** : la pop-up n'a encore jamais servi dans un match.
+2. **Après la partie, une seule consigne**, puis une courbe de progrès. Et un bouton « utile » ou « pas d'accord » sur chaque conseil ;
+   rien n'est envoyé sans l'accord du joueur.
+3. **Te comparer au même héros, à ton niveau**, au lieu de tes coéquipiers : un support ne frappe pas les structures comme un carry.
+4. **Une vraie page pour plus de héros** : quand se battre, premiers objets, à quoi sert chaque compétence.
+5. **Des chances plus claires** : « à 2 contre 1, 4 % de chances » ne se comprend pas sans explication.
+6. Ensuite : des images de l'avertissement de Windows et du réglage Steam, la durée de la pop-up dans les Paramètres, les achats, le partage, l'anglais.
+
+Refusé pour l'instant : demander une clé Gemini aux joueurs. En Europe, les conditions connues de Google imposent la version payante pour une application
+proposée au public, et la clé d'un joueur n'a pas à servir au projet.
+
 ## 1. Tout de suite, sans rien faire
 
 - **Regarder les vidéos en attente**, une fois par jour : siège des Walkers et gain de lane par average, guide Violet
