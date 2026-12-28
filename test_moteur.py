@@ -2,9 +2,11 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import compagnon
 import moteur
+import relecture
 
 ICI = Path(__file__).resolve().parent
 TERRAIN = {"lanes": {"jaune": [[.2, .2], [.2, .8]], "bleue": [[.5, 0], [.5, 1]], "verte": [[.8, .2], [.8, .8]]}}
@@ -130,6 +132,17 @@ class Relire(unittest.TestCase):
         self.assertEqual([q["titre"] for q in p["morts"][0]["points"]][0], "Seul contre 3 chez eux")
         self.assertIn("souls non dépensées", p["morts"][0]["points"][1]["titre"])
         self.assertEqual(p["morts"][0]["lieu"], "dans ta base")
+
+    def test_defendre_jusqu_au_bout_n_est_pas_reproche(self):
+        """Mourir dans les dernières secondes d'une défaite : ni reproche ni conseil, sauf si la mort pouvait s'éviter."""
+        def erreurs(seconde, verdict="ensemble", victoire=False):
+            mort = {"seconde": seconde, "tueur": "Haze", "carte": None, "autour": [], "verdict": {"genre": verdict},
+                    "faits": {"seconde": seconde, "allies": 0, "ennemis": 3, "chez_eux": verdict == "evitable", "duree": 200, "vie": 20, "verdict": verdict}}
+            b = {"id": 1, "date": 1, "comptee": False, "heros": "Paradox", "victoire": victoire, "mesures": {}, "chronique": None, "morts": [mort]}
+            with mock.patch.object(relecture.recit, "raconter", return_value=None):
+                return relecture.relire(b | {"chronique": {"duree": 2000}}, [], {})["morts"][0]["points"]
+        self.assertEqual(erreurs(1987), [])
+        self.assertTrue(erreurs(1900) and erreurs(1987, "evitable") and erreurs(1987, victoire=True))
 
 
 if __name__ == "__main__":

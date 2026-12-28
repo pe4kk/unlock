@@ -24,11 +24,13 @@ def a_analyser(historique):
     return [m["match_id"] for m in sorted(bonnes, key=lambda m: m.get("start_time") or 0)][-HISTORIQUE:]
 
 
-def expliquer(faits, carte, sud, regles, deja, terrain, choix=None):
-    """Les erreurs d'une mort, l'endroit, et le conseil vidéo qui y répond. deja : conseils déjà donnés. choix : la faute qui y mène, qui parle d'abord."""
+def expliquer(faits, carte, sud, regles, deja, terrain, choix=None, perdue=False):
+    """Les erreurs d'une mort, l'endroit, et le conseil vidéo qui y répond. deja : conseils déjà donnés. choix : la faute qui y mène, qui parle d'abord.
+    perdue : la défaite tombe dans les secondes qui suivent. Défendre sa base jusqu'au bout n'appelle ni reproche ni conseil."""
     genre, lieu = moteur.situer(carte, sud, terrain) if sud is not None else (None, None)
     faits = {**faits, "lieu": genre}
-    erreurs = moteur.points(faits)
+    perdue = perdue and not choix and faits.get("verdict") != "evitable"
+    erreurs = [] if perdue else moteur.points(faits)
     if choix:
         raison = (choix.get("raisons") or [None])[0] if choix["genre"] == "mauvais_combat" else {"blesse": "vies", "seul": "seul_a_moins"}[choix["cause"]] if choix["genre"] == "poursuite" else None
         if "nous" in choix:  # un seul compte par mort : celui du choix
@@ -37,7 +39,7 @@ def expliquer(faits, carte, sud, regles, deja, terrain, choix=None):
         placement = {"isolee", "inferiorite", "enchainee"} | ({"morts"} if choix["genre"] == "poursuite" else set())  # le choix le dit déjà, avec son propre compte
         erreurs = [{"titre": choix["titre"], "texte": choix["conseil"], "mesure": recit.SUJET.get(raison or choix["genre"], "inferiorite")}, *(e for e in erreurs if e["mesure"] not in placement)][:moteur.POINTS]
     # Une mort échangée a rapporté : aucun conseil de position, qui dirait le contraire du verdict. Reste ce qui répond à une vraie erreur (souls, ult).
-    muet = choix["genre"] == "combat_gache" if choix else faits.get("verdict") == "echangee" and not erreurs
+    muet = choix["genre"] == "combat_gache" if choix else perdue or faits.get("verdict") == "echangee" and not erreurs
     conseil = None if muet else moteur.choisir(regles, faits, erreurs, deja)
     if conseil:
         deja.append(conseil["titre"])
@@ -91,6 +93,7 @@ def consignes(choix, morts, histoire, habitude=None):
     return liste[:3]
 
 
+PERDUE = 30               # secondes : avant la fin d'une défaite, il n'y a souvent plus d'autre choix que de défendre
 RAPPEL = 5                # parties : un rappel général ne revient pas avant
 
 
@@ -139,7 +142,7 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
         cadre = [*(min(1.02 - .15, max(.15 - .02, v)) for v in m["carte"]), .3] if m["carte"] else None
         faute = choix[m["choix"]] if m.get("choix") is not None and not choix[m["choix"]]["bien"] else None
         morts.append({k: v for k, v in m.items() if k not in ("faits", "film")} | ({"cadre": cadre, "film": recit.monter(m.get("film"), cadre)} if cadre else {})
-                     | expliquer(faits, m["carte"], bilan.get("sud"), regles, deja, images.get("terrain"), faute))
+                     | expliquer(faits, m["carte"], bilan.get("sud"), regles, deja, images.get("terrain"), faute, not bilan.get("victoire", True) and ((bilan.get("chronique") or {}).get("duree") or math.inf) - m["seconde"] <= PERDUE))
         if faute:
             faute["regle"] = morts[-1]["conseil"]  # un seul conseil pour la mort et pour le choix
     subis = bilan.get("degats_subis")
