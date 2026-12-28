@@ -41,9 +41,10 @@ class Chances(unittest.TestCase):
 
 class Moments(unittest.TestCase):
     ici, eux = (0, 0), {k: (200, 0) for k in range(6, 10)}
+    la_bas, en_face = (0, 1500), {k: (200, 1500) for k in range(6, 10)}  # de leur côté de la carte
 
     def test_seul_contre_quatre(self):
-        m = decisions.moments(fil({0: self.ici, **self.eux}, morts={0: [(1000, 30, self.ici, 6)]}))
+        m = decisions.moments(fil({0: self.la_bas, **self.en_face}, morts={0: [(1000, 30, self.la_bas, 6)]}))
         self.assertEqual([(x["genre"], x["t"], x["nous"], x["eux"]) for x in m], [("mauvais_combat", 990, 1, 4)])
         self.assertIn("nombre", m[0]["raisons"])
         self.assertIn("1 contre 4", recit.raconter_choix(m[0])["texte"])
@@ -67,7 +68,7 @@ class Moments(unittest.TestCase):
 
     def test_carte_du_moment(self):
         """La carte montre exactement ce que dit le texte : 1 contre 4, ta mort, et ton trajet."""
-        m = decisions.moments(fil({0: self.ici, **self.eux}, morts={0: [(1000, 30, self.ici, 6)]}))[0]
+        m = decisions.moments(fil({0: self.la_bas, **self.en_face}, morts={0: [(1000, 30, self.la_bas, 6)]}))[0]
         self.assertNotIn("vu", m)
         p = m["plan"]
         self.assertEqual([sum(q[5] and (q[1] == "ennemi") == eux for q in p["pions"]) for eux in (False, True)], [1, 4])
@@ -93,6 +94,16 @@ class Moments(unittest.TestCase):
         self.assertEqual(len(decisions.chemin(f, 100, 109)), 4)
         self.assertEqual(decisions.chemin(fil(), 100, 109), [])
 
+    def test_a_moins_nombreux(self):
+        """Un risque que les meilleurs prennent autant : perdu, ce n'est pas une faute. Sauf seul chez eux, ou avec des vies trop basses."""
+        def raisons(lieux, **k):
+            morts = {0: [(1000, 30, lieux[0], 6)]}
+            return [x["raisons"][0] for x in decisions.moments(fil(lieux, morts, **k)) if x["genre"] == "mauvais_combat"]
+        self.assertEqual(raisons({0: self.la_bas, **self.en_face}), ["nombre"])
+        self.assertEqual(raisons({0: self.la_bas, 1: self.la_bas, **self.en_face}), [])
+        self.assertEqual(raisons({0: self.ici, **self.eux}), [])
+        self.assertEqual(raisons({0: self.ici, 1: self.ici, 6: (200, 0), 7: (200, 0)}, vies={0: 15, 1: 15}), ["vies"])
+
     def test_mort_au_retour(self):
         m = decisions.moments(fil(morts={0: [(1000, 30, A, 6), (1060, 30, A, 6)]}))
         self.assertEqual([x["secondes"] for x in m if x["genre"] == "retour_trop_vite"], [30])
@@ -106,7 +117,7 @@ class Moments(unittest.TestCase):
             self.assertTrue(r["titre"] and r["texte"], g)
 
     def test_un_pourcentage_est_toujours_explique(self):
-        m = decisions.moments(fil({0: self.ici, **self.eux}, morts={0: [(1000, 30, self.ici, 6)]}))[0]
+        m = decisions.moments(fil({0: self.la_bas, **self.en_face}, morts={0: [(1000, 30, self.la_bas, 6)]}))[0]
         self.assertEqual(m["heure"], 1000)  # l'heure montrée est celle de la mort
         self.assertIn("% de chances de le gagner : vous étiez moins nombreux", recit.raconter_choix(m)["texte"])
 
@@ -200,21 +211,33 @@ class Page(unittest.TestCase):
     def test_une_habitude_passe_devant(self):
         """À peine moins grave, mais vue dans quatre parties sur dix : c'est elle qu'il faut corriger. Un combat bien choisi vient en dernier."""
         choix = [self.rate("combat_gache", 9), self.rate("retour_trop_vite", 3), self.rate("avance_perdue", 1), self.rate("carte_ouverte", 1)]
-        l = relecture.consignes(choix, [], None, ({"structure": 4, "retour": 1}, 10))
+        l = relecture.consignes(choix, [], None, ({"structure": 4, "retour": 1}, 10, {}))
         self.assertEqual([(c["sujet"], c["parties"]) for c in l], [("structure", [4, 10]), ("retour", [1, 10]), ("execution", None)])
 
     def test_un_sujet_refuse_ne_revient_pas_autrement(self):
-        h = {"lignes": [{"nom": "À travailler", "mesure": m, "texte": "…"} for m in ("inferiorite", "jungle9")]}
+        h = {"lignes": [{"nom": "À travailler", "mesure": m, "texte": "…"} for m in ("isolee", "jungle9")]}
         l = relecture.consignes([self.rate("seul_a_moins", 2)], [], h)
-        self.assertEqual([(c["sujet"], bool(c["phrase"])) for c in l], [("nombre", True), ("mesure-jungle9", False)])
+        self.assertEqual([(c["sujet"], bool(c["phrase"])) for c in l], [("seul", True), ("mesure-jungle9", False)])
+
+    def test_ce_qui_te_separe_des_meilleurs_passe_devant(self):
+        """Une faute que les meilleurs font aussi souvent que toi pèse moins qu'une faute qu'ils ne font presque jamais."""
+        choix = [self.rate("avance_perdue", 3), self.rate("retour_trop_vite", 2)]
+        l = relecture.consignes(choix, [], None, ({"structure": 5, "retour": 5}, 10, {"structure": 7.2, "retour": 1.4}))
+        self.assertEqual([(c["sujet"], c["parties"]) for c in l], [("retour", [5, 10, 1]), ("structure", [5, 10, 7])])
+
+    def test_les_meilleurs_a_duree_egale(self):
+        courte, longue = (sum(decisions.des_meilleurs(60 * m).values()) for m in (20, 40))
+        self.assertGreater(longue, 2 * courte)
+        self.assertEqual(sum(decisions.des_meilleurs(300).values()), 0)
+        self.assertLessEqual(set(decisions.MEILLEURS["fautes"]), set(recit.CONSIGNES))
 
     def test_habitudes(self):
         """Une partie compte une fois par sujet ; ni les suivantes, ni celles qui ne comptent pas, ni au-delà de dix."""
         def partie(n, *genres, comptee=True):
             return {"id": n, "date": n, "comptee": comptee, "moments": [{"bien": False, "genre": g} for g in genres]}
         toutes = [partie(n, "avance_perdue", "carte_ouverte") for n in range(1, 15)] + [partie(15, "retour_trop_vite", comptee=False), partie(17, "retour_trop_vite")]
-        fois, n = relecture.habitudes(partie(16, "seul_a_moins"), toutes)
-        self.assertEqual((dict(fois), n), ({"structure": 9, "nombre": 1}, 10))
+        fois, n, _ = relecture.habitudes(partie(16, "seul_a_moins"), toutes)
+        self.assertEqual((dict(fois), n), ({"structure": 9, "seul": 1}, 10))
 
     def test_chaque_faute_a_sa_consigne(self):
         source = (Path(__file__).parent / "decisions.py").read_text("utf-8")

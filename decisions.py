@@ -277,8 +277,11 @@ def dessiner(f, m, autour=(), chutes=()):
 
 # ---------------------------------------------------------------- les moments
 
-def moments(f, combien=5, excusees=()):
-    """Les choix qui ont compté, du plus important au moins important : [{genre, bien, t, …}]. Le texte s'écrit dans recit.py.
+RISQUES = ("nombre", "renforts")  # se battre à moins nombreux : les meilleurs le font autant ou plus. Une faute seulement seul chez eux
+
+
+def trouver(f, excusees=()):
+    """Tous les choix qui ont compté : [{genre, bien, t, …}]. Le texte s'écrit dans recit.py.
 
     heure : ce qui s'est passé, la seule heure montrée ; t : dix secondes avant, quand on pouvait encore choisir.
     excusees : les morts échangées ou perdues à plusieurs. Mourir vite n'y est pas une faute."""
@@ -317,7 +320,10 @@ def moments(f, combien=5, excusees=()):
         a = min(distance(f.lieux[moi][t], i) for i in autour) if f.vivant(moi, t) else None
         dedans = a is not None and a < PRES
         gros = min(3, len(g))
-        if dedans and perdus > tues and c["p"] <= .4:
+        expose = dedans and f.avancee(f.lieux[moi][t]) > .1 and not any(k != moi and f.pres(k, f.lieux[moi][t], t, PRES) for k in f.nous)
+        if dedans and perdus > tues and c["p"] <= .4 and not expose and faits["raisons"][:1] and faits["raisons"][0] in RISQUES:
+            pass  # un risque normal, perdu cette fois
+        elif dedans and perdus > tues and c["p"] <= .4:
             garder("mauvais_combat", False, t, gros * (1.3 if mort_vers(t0, fin + 5) is not None else .8) * (1 - c["p"]), **faits)
         elif dedans and perdus > tues and c["p"] >= .7 and len(g) >= 2:
             garder("combat_gache", False, t, gros * .8 * c["p"], **faits)
@@ -364,18 +370,38 @@ def moments(f, combien=5, excusees=()):
                 garder("carte_ouverte", False, t, 1.3, suite=suite, plus=f.vivants(f.nous, t) - f.vivants(f.eux, t))
         libre = (libre or t) if ouvert else None
 
+    return [m for m in trouves if m["note"] >= NET]
+
+
+def moments(f, combien=5, excusees=(), trouves=None):
+    """Ceux que la page montre, dans l'ordre de la partie, avec leur carte. trouves : ce que trouver() a déjà rendu."""
     # les plus nets d'abord, jamais deux fois le même instant ; au moins une réussite s'il y en a, deux moments au plus par genre
     choisis = []
     def prendre(liste, limite):
         for m in liste:
             if len(choisis) < limite and all(abs(m["t"] - x["t"]) >= 45 for x in choisis) and sum(x["genre"] == m["genre"] for x in choisis) < 2:
                 choisis.append(m)
-    trouves = sorted((m for m in trouves if m["note"] >= NET), key=lambda m: -m["note"])
+    trouves = sorted(trouver(f, excusees) if trouves is None else trouves, key=lambda m: -m["note"])
     prendre([m for m in trouves if not m["bien"]], combien - 1)
     prendre([m for m in trouves if m["bien"]], combien)
     for m in choisis:
         m["plan"] = dessiner(f, m, *m.pop("vu"))
     return sorted(choisis, key=lambda m: m["t"])
+
+
+def compter(trouves):
+    """Combien de choix ratés par sujet, sans la limite de la page. Un combat bien choisi et perdu n'en est pas un."""
+    import recit
+    n = {}
+    for s in map(recit.sujet_du_choix, trouves):
+        if s and s != "execution":
+            n[s] = n.get(s, 0) + 1
+    return n
+
+
+def des_meilleurs(duree):
+    """Ce que les meilleurs ratent en moyenne dans une partie de cette durée (en secondes) : {sujet: nombre}."""
+    return {s: n * max(0, duree - DEBUT) / 600 for s, n in ((MEILLEURS or {}).get("fautes") or {}).items()}
 
 
 # ---------------------------------------------------------------- le farm

@@ -24,7 +24,7 @@ class Points(unittest.TestCase):
 
     def test_erreurs(self):
         self.assertEqual(self.titres(allies=0, ennemis=3, chez_eux=True), ["Seul contre 3 chez eux"])
-        self.assertEqual(self.titres(allies=1, ennemis=4), ["Vous étiez 2 contre 4"])
+        self.assertEqual(self.titres(allies=1, ennemis=4), [])  # avec un allié à côté : un risque normal
         self.assertEqual(self.titres(allies=0, ennemis=3, chez_eux=True, seconde=200), [])  # en lane, c'est normal
         self.assertEqual(self.titres(revenu=True, duree=40), ["Mort 40 s après ton retour"])
         self.assertEqual(self.titres(vie=30.4), ["Déjà à 30 % de vie"])
@@ -63,14 +63,14 @@ class Choisir(unittest.TestCase):
         self.assertIsNone(self.choix([ivy]))  # un fait inconnu ne correspond jamais
 
     def test_erreur_principale_d_abord(self):
-        nombre = regle("Compte les ennemis", ["inferiorite"])
+        nombre = regle("Compte les ennemis", ["isolee"])
         structure = regle("Frappe", ["structures"], [{"structures": [0, 0], "minute": [12, None]}])
-        self.assertEqual(self.choix([structure, nombre], allies=0, ennemis=3, structures=0), "Compte les ennemis")
+        self.assertEqual(self.choix([structure, nombre], allies=0, ennemis=3, chez_eux=True, structures=0), "Compte les ennemis")
 
     def test_varie(self):
-        a, b = regle("A", ["inferiorite"]), regle("B", ["inferiorite"])
-        self.assertEqual(self.choix([a, b], allies=0, ennemis=3), "A")
-        self.assertEqual(self.choix([a, b], ["A"], allies=0, ennemis=3), "B")
+        a, b = regle("A", ["isolee"]), regle("B", ["isolee"])
+        self.assertEqual(self.choix([a, b], allies=0, ennemis=3, chez_eux=True), "A")
+        self.assertEqual(self.choix([a, b], ["A"], allies=0, ennemis=3, chez_eux=True), "B")
 
     def test_heros_et_lane(self):
         faits = {"seconde": 1200, "heros": "Violet", "allies": 0, "ennemis": 3}
@@ -124,10 +124,10 @@ class Relire(unittest.TestCase):
             m.ecrire("direct-7", [{"seconde": 902, "souls": 5000, "valeur": 20000, "allies": None}])
             u = compagnon.Compagnon({"heros": ["Paradox"], "ia": {}}, {}, m, Path(d))
             mort = {"seconde": 900, "temps": "15:00", "tueur": "Haze", "carte": [.5, .9], "autour": [],
-                    "faits": {"seconde": 900, "allies": 0, "ennemis": 3, "chez_eux": False, "duree": 200}}
+                    "faits": {"seconde": 900, "allies": 0, "ennemis": 3, "chez_eux": True, "duree": 200}}
             p = u.relire({"id": 7, "heros": "Paradox", "sud": True, "mesures": {}, "morts": [mort]}, [])
             m.base.close()
-        self.assertEqual([q["titre"] for q in p["morts"][0]["points"]][0], "Seul contre 3")
+        self.assertEqual([q["titre"] for q in p["morts"][0]["points"]][0], "Seul contre 3 chez eux")
         self.assertIn("souls non dépensées", p["morts"][0]["points"][1]["titre"])
         self.assertEqual(p["morts"][0]["lieu"], "dans ta base")
 

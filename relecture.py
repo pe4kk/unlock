@@ -3,6 +3,7 @@
 Le même code sert au compagnon sur PC et à la page publique, où il tourne dans le navigateur (telephone/chez-toi.js).
 """
 import collections
+import math
 
 import analyse
 import decisions
@@ -47,27 +48,32 @@ def raconter_les_choix(moments, sud=None, terrain=None):
 
 
 def habitudes(bilan, bilans=()):
-    """(les sujets de tes choix ratés, et dans combien de parties ; nombre de parties regardées). Les dix dernières comptées à cette date, celle-ci comprise :
+    """(les sujets de tes choix ratés, et dans combien de parties ; nombre de parties regardées ; dans combien les meilleurs les auraient, à durée égale). Les dix dernières comptées à cette date, celle-ci comprise :
     la consigne d'une ancienne partie ne change donc pas quand tu en joues de nouvelles."""
     avant = sorted((b for b in bilans if b["comptee"] and b["id"] != bilan["id"] and b["date"] <= bilan["date"]), key=lambda b: b["date"])[-(HABITUDE - 1):]
     vues = [*avant, bilan]
-    return collections.Counter(s for b in vues for s in {recit.sujet_du_choix(m) for m in b.get("moments") or []} if s), len(vues)
+    chez_eux = collections.Counter()
+    for b in vues:
+        for s, n in decisions.des_meilleurs((b.get("chronique") or {}).get("duree") or 0).items():
+            chez_eux[s] += 1 - math.exp(-n)  # la chance d'en voir au moins une
+    return collections.Counter(s for b in vues for s in {*(b.get("fautes") or ()), *(recit.sujet_du_choix(m) for m in b.get("moments") or [])} if s), len(vues), chez_eux
 
 
 def consignes(choix, morts, histoire, habitude=None):
     """Quoi faire à la prochaine partie, de la meilleure consigne à la moins bonne : trois sujets différents au plus. La page n'en montre qu'une,
-    et passe à la suivante si le joueur n'est pas d'accord. Un sujet pèse par ce qu'il a coûté ici, et trois fois plus au maximum s'il revient souvent."""
-    fois, nombre = habitude or ({}, 1)
+    et passe à la suivante si le joueur n'est pas d'accord. Un sujet pèse par ce qu'il a coûté ici, et par ce qui te sépare des meilleurs :
+    de deux fois moins, s'ils le ratent plus souvent que toi, à trois fois plus."""
+    fois, nombre, chez_eux = habitude or ({}, 1, {})
     sujets = {}
     for i, c in enumerate(choix):
         if (s := recit.sujet_du_choix(c)) and c.get("conseil"):
             sujets.setdefault(s, []).append(i)
     def poids(s):
-        return sum(choix[i].get("note", 0) for i in sujets[s]) * (1 + min(4, max(0, fois.get(s, 1) - 1)) / 2)
+        return sum(choix[i].get("note", 0) for i in sujets[s]) * min(3, max(.5, (fois.get(s, 1) + 1) / (chez_eux.get(s, 1) + 1)))
     def en_consigne(s):
         i = max(sujets[s], key=lambda i: choix[i].get("note", 0))
         return {"sujet": s, "de": "choix", "phrase": recit.CONSIGNES[s], "choix": i, "mort": choix[i].get("mort"),
-                "parties": [fois.get(s, 1), nombre] if s != "execution" else None}
+                "parties": [fois.get(s, 1), nombre, *([round(chez_eux[s])] if s in chez_eux else [])] if s != "execution" else None}
     liste = [en_consigne(s) for s in sorted(sujets, key=poids, reverse=True) if s != "execution"]
     n = next((n for n, m in enumerate(morts) if (m.get("verdict") or {}).get("genre") == "evitable" and m["points"]), None)
     if n is not None and not liste:
@@ -123,9 +129,10 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
     if subis:
         classes = images.get("classes", {})
         subis = {**subis, "sources": [[h, *classes.get(n, [None, None]), d] for h, n, d in subis["sources"]]}
+    rates, eux = sum((bilan.get("fautes") or {}).values()), sum(decisions.des_meilleurs((bilan.get("chronique") or {}).get("duree") or 0).values())
     histoire = sans_double(recit.raconter(bilan, images.get("terrain")), choix)
-    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "farm")}, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
-            "recit": histoire, "choix": choix, "essentiel": essentiel(choix, morts, histoire, habitudes(bilan, bilans)), "farm_lu": recit.raconter_farm(bilan)}
+    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "farm")}, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
+            "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "essentiel": essentiel(choix, morts, histoire, habitudes(bilan, bilans)), "farm_lu": recit.raconter_farm(bilan)}
 
 
 def resumer(bilan, suivis, derniere=None):

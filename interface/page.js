@@ -72,7 +72,7 @@ const AXES = {
     avant: o => `D'habitude : ${o.habitude} sur 5.`, total: t => `${t} sur 5`},
   isolee: {but: o => `Meurs seul en zone ennemie ${fois(o.cible)} au maximum en 5 parties`,
     conseil: "Avant de passer la moitié de la carte, demande-toi qui peut venir t'aider. Personne ? Attends."},
-  inferiorite: {but: o => `Meurs en infériorité ${fois(o.cible)} au maximum en 5 parties`,
+  inferiorite: {but: o => `Meurs seul chez eux, contre plusieurs ennemis, ${fois(o.cible)} au maximum en 5 parties`,
     conseil: "Compte les ennemis visibles avant de te battre. S'il en manque, attends ton équipe."},
   enchainee: {but: o => `Meurs à peine revenu ${fois(o.cible)} au maximum en 5 parties`,
     conseil: "En revenant en jeu, rejoins d'abord un allié au lieu de repartir au combat."},
@@ -83,7 +83,7 @@ for (const a of Object.values(AXES)) {
 }
 const MESURES = {
   structures: "Dégâts aux structures", degats: "Dégâts aux héros", morts: "Morts",
-  isolee: "Morts seul en zone ennemie", inferiorite: "Morts en infériorité", enchainee: "Morts à peine revenu",
+  isolee: "Morts seul en zone ennemie", inferiorite: "Morts seul chez eux, contre plusieurs", enchainee: "Morts à peine revenu",
   participation: "Participation aux kills", souls20: "Souls à 20 min",
   souls9: "Souls à 9 min, sur ta lane", sbires9: "Sbires tués à 9 min, sur ta lane", morts9: "Morts avant 9 min",
   caisses9: "Souls des caisses à 9 min", jungle9: "Souls de jungle à 9 min", structures9: "Dégâts aux structures à 9 min",
@@ -439,10 +439,10 @@ function consigne(p, dit = "") {
   const statut = el("p", "dit-avis", dit); statut.setAttribute("role", "status");
   bloc.append(el("p", "sur", "Ta consigne pour la prochaine partie"));
   if (!c) { bloc.append(el("p", "but", vide ? "Refais pareil" : "Pas d'autre consigne"), el("p", "", vide ? "Rien de net à corriger dans cette partie." : "Tu n'es d'accord avec aucune. Le détail de tes choix reste dans la partie."), statut, suiteAvis?.demande(p) ?? "", annuler ?? ""); return bloc; }
-  const [n, total] = c.parties ?? [], scene = q?.carte ? bouton("lien", () => versLaScene(p, c.choix), "Voir la scène") : null;
+  const [n, total, eux] = c.parties ?? [], scene = q?.carte ? bouton("lien", () => versLaScene(p, c.choix), "Voir la scène") : null;
   bloc.append(el("p", "but", c.phrase ?? lienPour(c.mesure, p.heros, undefined, etatDeLane(p))),
     el("p", "", ...(c.de === "choix" && q ? [`Ici, à ${horloge(q.heure)} : ${q.titre[0].toLowerCase()}${q.titre.slice(1)}. `, scene] : c.de === "mort" && m ? [`À ${m.temps} : ${m.points[0].titre[0].toLowerCase()}${m.points[0].titre.slice(1)}.`] : c.texte ? [`Ici, ${c.texte}`] : []).filter(Boolean)));
-  if (total >= 3) bloc.append(el("p", "", n > 1 ? `Une erreur du même genre dans ${n} de tes ${total} dernières parties.` : `Une seule fois sur tes ${total} dernières parties : pas encore une habitude.`));
+  if (total >= 3) bloc.append(el("p", "", n > 1 ? `Une erreur du même genre dans ${n} de tes ${total} dernières parties.` : `Une seule fois sur tes ${total} dernières parties : pas encore une habitude.`), eux == null ? "" : el("p", "", eux ? `Chez les meilleurs, ce serait environ ${eux} sur ${total}.` : `Chez les meilleurs, c'est rare : moins d'une sur ${total}.`));
   if (c.sujet) {
     const oui = bouton("", () => avis > 0 ? juger(c.sujet, 0, "") : juger(c.sujet, 1, "C'est noté."), "Utile"), non = bouton("", () => juger(c.sujet, -1, "C'est noté."), "Pas d'accord");
     oui.setAttribute("aria-pressed", avis > 0);
@@ -559,6 +559,13 @@ function carteDuChoix(p, c) {
 }
 const CLES = [["toi", "toi"], ["allie", "alliés"], ["ennemi", "ennemis"], ["trajet", "ton trajet"], ["saut", "téléportation"], ["croix", "meurt dans ce combat"], ["detruite", "structure détruite"], ["vie", "vie"]];
 // Tes choix, jugés dix secondes avant ce qui s'est passé (decisions.py). Le plus important d'abord, les autres repliés.
+// Combien de choix ratés, et combien chez les meilleurs dans une partie aussi longue : sans ce repère, tout le monde a l'air de rater autant.
+function faceAuxMeilleurs(p) {
+  if (!p.rates) return null;
+  const [n, moyenne] = p.rates, eux = moyenne.toLocaleString(LOCALE);
+  return el("p", "note", n > 1 ? `${n} choix ratés dans cette partie. Les meilleurs : ${eux} en moyenne, sur la même durée.`
+    : n ? `Un seul choix raté dans cette partie. Les meilleurs : ${eux} en moyenne, sur la même durée.` : `Aucun choix raté dans cette partie. Les meilleurs : ${eux} en moyenne, sur la même durée.`, n > p.choix.filter(c => !c.bien && c.genre !== "combat_gache").length ? " Seuls les plus importants sont montrés." : "");
+}
 function choix(p) {
   if (!p.choix?.length || !p.comptee) return null;
   const premier = p.essentiel?.choix ?? 0, ligne = i => {
@@ -568,7 +575,7 @@ function choix(p) {
     li.dataset.choix = i; li.tabIndex = -1;
     return li;
   }, autres = p.choix.map((_, i) => i).filter(i => i !== premier);
-  return Object.assign(el("section", "tuile large choix-de-partie", el("h3", "", "Tes choix"), el("p", "note", "Jugés sur la situation dix secondes avant, pas sur le résultat."),
+  return Object.assign(el("section", "tuile large choix-de-partie", el("h3", "", "Tes choix"), el("p", "note", "Jugés sur la situation dix secondes avant, pas sur le résultat."), faceAuxMeilleurs(p),
     plier("cles", "Lire les cartes et les chances", el("p", "cles", ...CLES.map(([cle, mot]) => el("span", "", el("i", cle), mot))), el("p", "note", "Les cartes montrent même les joueurs que tu ne voyais pas. Les chances viennent de milliers de parties : elles indiquent, elles ne prouvent pas.")), el("ol", "", ligne(premier)),
     autres.length ? plier("choix", autres.length > 1 ? `Tes ${autres.length} autres choix` : "Ton autre choix", el("ol", "", ...autres.map(ligne))) : null), {id: "p-choix"});
 }
@@ -1153,8 +1160,8 @@ function pageFarm(o) {
 
 // ---------------------------------------------------------------- en direct
 
-const COMPTEUR = {isolee: "seul en zone ennemie", inferiorite: "en infériorité", enchainee: "juste après ton retour", souls20: "avec trop de souls en poche", morts: "en restant blessé"};
-// « Seul contre 2 chez eux » compte aussi comme une infériorité.
+const COMPTEUR = {isolee: "seul en zone ennemie", inferiorite: "seul chez eux, contre plusieurs", enchainee: "juste après ton retour", souls20: "avec trop de souls en poche", morts: "en restant blessé"};
+// « Seul contre 2 chez eux » : plus précis que « seul en zone ennemie ».
 const cause = q => / contre /.test(q.titre) ? "inferiorite" : q.mesure;
 // Qui était à portée au moment de la mort. Des noms, jamais de position : la partie n'est pas finie.
 function presents(m) {

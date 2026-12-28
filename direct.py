@@ -212,7 +212,7 @@ class Suivi:
             avance = (la or ici)[1] * (1 if moi["equipe"] == EQUIPES[0] else -1) > 0.12 * analyse.CARTE
         verdict = None
         if allies is not None:
-            mal = allies == 0 and avance or ennemis > allies + 1
+            mal = allies == 0 and avance  # comme analyse.juger
             verdict = "echangee" if morts[False] > morts[True] else "evitable" if mal else "ensemble" if morts[True] else "indecise"
         gains = {k: fin[k] - depart[k] for k in ("valeur", "structures", "kills", "assists")}
         avant = [p for p in self.lieux[fin["pion"] & MASQUE] if p[0] <= tick - 15 * TICKS]

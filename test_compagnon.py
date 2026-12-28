@@ -94,9 +94,9 @@ class Analyse(unittest.TestCase):
                          [["isolee"]])
 
     def test_inferiorite_et_tueur_lointain(self):
-        proches = [joueur(2, 0, 280), joueur(8, 1, 305), joueur(9, 1, 305)]
-        self.assertEqual(self.erreurs([mort(900)], *proches, joueur(7, 1, 330)), [["inferiorite"]])
-        self.assertEqual(self.erreurs([mort(900)], *proches, joueur(7, 1, 360)), [[]])  # personne ne le voyait 10 s avant
+        moi = {"metres": 300}  # seul chez eux
+        self.assertEqual(self.erreurs([mort(900, **moi)], joueur(8, 1, 305), joueur(7, 1, 330), **moi), [["isolee", "inferiorite"]])
+        self.assertEqual(self.erreurs([mort(900, **moi)], joueur(8, 1, 305), joueur(7, 1, 360), **moi), [["isolee"]])  # personne ne le voyait 10 s avant
 
     def genre(self, *autres, moi=300, **k):
         b = analyser(partie([joueur(1, 0, moi, [mort(900)]), *autres], **k))
@@ -115,7 +115,9 @@ class Analyse(unittest.TestCase):
     def test_le_danger_arrive_trop_tard_pour_etre_vu(self):
         arrive = [joueur(p, 1, lambda t: 310 if t >= 895 else 390) for p in (7, 8, 9)]
         self.assertEqual(self.genre(joueur(2, 0, 290), *arrive), ("indecise", []))
-        self.assertEqual(self.genre(joueur(2, 0, 290), *[joueur(p, 1, 310) for p in (7, 8, 9)]), ("evitable", ["inferiorite"]))
+        self.assertEqual(self.genre(joueur(2, 0, 290), *[joueur(p, 1, 310) for p in (7, 8, 9)]), ("indecise", []))  # un allié à côté : un risque normal
+        self.assertEqual(self.genre(*[joueur(p, 1, 215) for p in (7, 8, 9)], moi=210), ("indecise", []))  # seul, mais au milieu : pareil chez les meilleurs
+        self.assertEqual(self.genre(*[joueur(p, 1, 310) for p in (7, 8, 9)]), ("evitable", ["isolee", "inferiorite"]))
 
     def test_morts_enchainees(self):
         self.assertEqual(self.erreurs([mort(600), mort(700), mort(900)], joueur(2, 0, 280)), [[], ["enchainee"], []])

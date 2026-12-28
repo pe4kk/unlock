@@ -195,3 +195,10 @@
 - Preuve du 2026-12-28 : deadlock-api, Phantom et plus, du 30/11 au 28/12/2026, 15 454 parties de Violet : Spirit Resilience 25,2 %, Counterspell 17,5 % (25,9 % contre Lash), Dispel Magic 10,9 % (22,0 % contre Infernus, 15,5 % contre Shiv), Metal Skin 3,5 % (7,1 % contre Haze)
 - Preuve du 2026-12-28 : deadlock-api, Phantom et plus, du 30/11 au 28/12/2026, victoires, face aux autres objets du même prix achetés au même moment : Spirit Resilience 54,5 % contre 51,4 % (2 588 achats) ; Counterspell contre Lash 48,1 % contre 49,4 % (770) ; Dispel Magic contre Infernus 55,8 % contre 55,1 % (362), contre Shiv 50,9 % contre 52,4 % (383) ; Metal Skin contre Haze 36,2 % contre 50,7 % (229)
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+
+**Se battre à moins nombreux est courant, même au plus haut niveau : ce n'est pas une erreur en soi.**
+- Pourquoi : Les meilleurs le font autant, mais ils perdent moins souvent ces combats.
+- Quand : Pour juger une partie : ne le reprocher que seul chez eux, ou avec des vies trop basses.
+- Limites : Compté dix secondes avant la première mort, à moins de 40 m du combat : une approche. Les équipes et les adversaires ne sont pas les mêmes. Rien ne prouve que ces combats soient bons à prendre.
+- Preuve du 2026-12-28 : deadlock-api, parties classées depuis le 29/09/2026, Combats à moins nombreux par 10 min après la lane : 1,29 chez des pros reconnus (381 parties), 1,17 chez les autres joueurs de ces parties, 1,00 au niveau du joueur (150 parties). Gagnés : environ un sur trois chez les pros, un sur quatre au niveau du joueur, contre 69 % et 60 % quand on n'est pas moins nombreux
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé

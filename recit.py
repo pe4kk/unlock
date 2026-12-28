@@ -269,7 +269,7 @@ def a_travailler(b, c, dits, ou, dans):
         if t >= APRES_LANE and valeur(perdu) >= 2 and verdicts.get(t) in (None, "evitable", "indecise"):  # un combat perdu à plusieurs n'est pas ta faute
             pistes.append(((4 if abs(ecart(b, t)) < 25000 else 0) + valeur(perdu), "morts", f"ta mort à {horodatage(t)} dure {d} s. Pendant ce temps, vous perdez {butin(perdu)}.", None))
     n = len(b["morts"])
-    for k, texte in (("isolee", "tu étais seul en zone ennemie, et ça n'a rien rapporté"), ("inferiorite", "ils étaient déjà plus nombreux que vous 10 s avant"), ("enchainee", "tu venais de revenir, depuis moins de 90 s")):
+    for k, texte in (("isolee", "tu étais seul en zone ennemie, et ça n'a rien rapporté"), ("enchainee", "tu venais de revenir, depuis moins de 90 s")):
         fois = sum(k in m["erreurs"] for m in b["morts"])
         if fois >= 2:
             pistes.append((3 + 1.5 * fois + 3 * fois / n, k, f"{'à chacune' if fois == n else f'à {fois}'} de tes {n} morts, {texte}.", None))
@@ -302,8 +302,7 @@ SUJET = {"nombre": "inferiorite", "renforts": "inferiorite", "vies": "morts", "s
 
 
 # La consigne d'après-partie : une situation, puis quoi faire. Les mêmes mots pour le même sujet, d'une partie à l'autre, pour qu'on la reconnaisse.
-CONSIGNES = {"nombre": "Compte avant de te battre. Moins nombreux ? Attends un allié, ou lâche ce combat.",
-             "vies": "Vos vies sont plus basses que les leurs ? Va te soigner avant de te battre.",
+CONSIGNES = {"vies": "Vos vies sont plus basses que les leurs ? Va te soigner avant de te battre.",
              "souls": "Ils sont plus riches ? Évite le combat de face, prends des souls ailleurs.",
              "terrain": "Vous êtes chez eux ? N'attaque pas de face : recule pour les faire venir.",
              "patience": "Rien ne vous donne l'avantage ? Recule, et attends un meilleur moment.",
@@ -313,17 +312,17 @@ CONSIGNES = {"nombre": "Compte avant de te battre. Moins nombreux ? Attends un a
              "seul": "Personne près de toi pour t'aider ? N'avance pas chez eux.",
              "tard": "Plus la partie dure, plus une mort coûte cher. N'avance pas sans un allié près de toi.",
              "execution": "Revois ce combat : ta cible, tes sorts et ta place."}
-SUJETS = {"avance_perdue": "structure", "carte_ouverte": "structure", "retour_trop_vite": "retour", "seul_a_moins": "nombre", "combat_sans_toi": "rejoindre", "combat_gache": "execution"}
-SUJETS_DES_MESURES = {"isolee": "seul", "inferiorite": "nombre", "enchainee": "retour", "structures": "structure", "morts": "tard"}  # les mêmes sujets, vus par les chiffres
+SUJETS = {"avance_perdue": "structure", "carte_ouverte": "structure", "retour_trop_vite": "retour", "seul_a_moins": "seul", "combat_sans_toi": "rejoindre", "combat_gache": "execution"}
+SUJETS_DES_MESURES = {"isolee": "seul", "inferiorite": "seul", "enchainee": "retour", "structures": "structure", "morts": "tard"}  # les mêmes sujets, vus par les chiffres
 
 
 def sujet_du_choix(m):
     """De quoi parle un choix raté. None pour une réussite."""
     if m["bien"]:
         return None
-    if m.get("genre") == "mauvais_combat":  # des renforts plus proches : bientôt plus nombreux, donc la même consigne
+    if m.get("genre") == "mauvais_combat":  # moins nombreux ou bientôt : une faute seulement si tu étais seul chez eux
         raison = (m.get("raisons") or ["patience"])[0]
-        return "nombre" if raison == "renforts" else raison
+        return "seul" if raison in ("nombre", "renforts") else raison
     return SUJETS.get(m.get("genre"))
 
 
