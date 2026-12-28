@@ -446,10 +446,12 @@ function uneVersion(film, v, ctx) {
   const defs = trait("defs", {}), sol = trait("g", {}), tirs = trait("g", {}), gens = trait("g", {}), mots = trait("g", {}), id = `d${++numeroSvg}`, calme = matchMedia("(prefers-reduced-motion:reduce)").matches;
   svg.append(defs, sol, gens, tirs, mots);
   const pions = Object.entries(film.acteurs).map(([nom, [genre, heros]], n) => {
-    const g = trait("g", {}), p = {nom, genre, g, camp: genre === "sbires" ? "allie" : /^(sbires_e|cible)$/.test(genre) ? "ennemi" : genre};
-    if (genre === "cible") {  // une structure de la carte : seulement sa barre de vie
-      p.vie = trait("rect", {x: -19, y: -25, width: 38, height: 5, fill: COULEURS.ennemi}); g.append(trait("rect", {x: -20, y: -26, width: 40, height: 7, rx: 2, fill: "#10171a", stroke: "#f0eadc", "stroke-width": 1}), p.vie);
-    } else if (genre.startsWith("sbires")) {
+    const g = trait("g", {}), p = {nom, genre, g, camp: genre === "sbires" ? "allie" : genre === "sbires_e" ? "ennemi" : genre === "cible" ? heros ?? "ennemi" : genre};
+    if (genre === "cible") {  // une structure de la carte : seulement sa barre de vie, à la couleur de son camp
+      const y = lane ? 13 : -26;  // un Guardian debout : la barre va à ses pieds
+      p.vie = trait("rect", {x: -19, y: y + 1, width: 38, height: 5, fill: COULEURS[p.camp]}); g.append(trait("rect", {x: -20, y, width: 40, height: 7, rx: 2, fill: "#10171a", stroke: "#f0eadc", "stroke-width": 1}), p.vie);
+    } else if (genre === "image") g.append(vignetteSvg(ctx.icones?.[heros] ?? imageDuJeu(heros), 0, 0, 28));
+    else if (genre.startsWith("sbires")) {
       p.sbires = [[-9, 5], [9, 5], [0, -8]].map(([x, y]) => trait("g", {}, trait("circle", {cx: x, cy: y, r: 7.5, fill: "#10171a", stroke: COULEURS[p.camp], "stroke-width": 2}), vignetteSvg(imageDuJeu("sbire"), x, y, 12))); g.append(...p.sbires);
     } else {
       p.heros = heros ?? ctx.heros; Object.assign(p, jeton(p.camp, p.heros, lane ? FIGURINE.badge : 14, ctx, defs, `${id}-${n}`), {g, badge: null});
@@ -482,6 +484,7 @@ function uneVersion(film, v, ctx) {
     for (const p of pions) {
       const q = etat[p.nom]; p.g.style.display = q && (q.vie > 0 || p.heros) ? "" : "none"; if (!q) continue;
       const x = X(q.x), y = Y(q.y), mort = q.vie <= 0; p.y = y; p.g.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+      if (p.genre === "image") continue;
       if (p.sbires) { p.sbires.forEach((s, n) => { s.style.display = n < Math.ceil(q.vie / 100 * 3) ? "" : "none"; }); continue; }
       p.vie.setAttribute("width", (p.genre === "cible" ? 38 : 24) * Math.max(0, q.vie) / 100); if (!p.heros) continue;
       p.croix.style.display = mort ? "" : "none"; p.barre.style.display = mort ? "none" : "";

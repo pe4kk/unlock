@@ -109,7 +109,7 @@ Seulement quand l'ordre des gestes compte. `film`, à côté de `scenes` ou `eta
 ```
 
 - Le cadre est celui d'une scène : `lane` (en %), ou `vue` (la carte, de 0 à 1) avec `tombees` et `calques`.
-- `acteurs` : un nom à toi, puis `toi`, `allie`, `ennemi`, `sbires`, `sbires_e`, ou `cible` (la barre de vie d'une structure).
+- `acteurs` : un nom à toi, puis `toi`, `allie`, `ennemi`, `sbires`, `sbires_e`, `cible` (la barre de vie d'une structure ; `["cible", "allie"]` pour la tienne) ou `["image", "orbe"]` (un objet, qui disparaît à 0 de vie).
 - `versions` : une `bien` obligatoire, une `mal` si l'erreur se montre. Deux à six étapes, une phrase chacune, `duree` de 4 secondes par défaut.
 - Dans une étape : `va` (le trajet, `[x, y, x, y…]`), `saut` (un Swap, ou quelqu'un qui arrive), `vie` (en % à la fin ; 0 = mort), `tirs` : `[de, vers, début, fin]` (de 0 à 1), `gestes` (une pose : `sort`, `slide`…), et pour cette étape seulement `zones`, `barres`, `textes`.
 - Laisse la place du portrait au-dessus et de « TOI » dessous.
