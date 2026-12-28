@@ -441,7 +441,7 @@ function consigne(p, dit = "") {
   if (!c) { bloc.append(el("p", "but", vide ? "Refais pareil" : "Pas d'autre consigne"), el("p", "", vide ? "Rien de net à corriger dans cette partie." : "Tu n'es d'accord avec aucune. Le détail de tes choix reste dans la partie."), statut, suiteAvis?.demande(p) ?? "", annuler ?? ""); return bloc; }
   const [n, total, eux] = c.parties ?? [], scene = q?.carte ? bouton("lien", () => versLaScene(p, c.choix), "Voir la scène") : null;
   bloc.append(el("p", "but", c.phrase ?? lienPour(c.mesure, p.heros, undefined, etatDeLane(p))),
-    el("p", "", ...(c.de === "choix" && q ? [`Ici, à ${horloge(q.heure)} : ${q.titre[0].toLowerCase()}${q.titre.slice(1)}. `, scene] : c.de === "mort" && m ? [`À ${m.temps} : ${m.points[0].titre[0].toLowerCase()}${m.points[0].titre.slice(1)}.`] : c.texte ? [`Ici, ${c.texte}`] : []).filter(Boolean)));
+    el("p", "", ...(c.de === "choix" && q ? [`Ici, à ${horloge(q.heure)} : ${q.titre[0].toLowerCase()}${q.titre.slice(1)}. `, q.precis ? `${q.precis} ` : null, scene] : c.de === "mort" && m ? [`À ${m.temps} : ${m.points[0].titre[0].toLowerCase()}${m.points[0].titre.slice(1)}.`] : c.texte ? [`Ici, ${c.texte}`] : []).filter(Boolean)));
   if (total >= 3) bloc.append(el("p", "", n > 1 ? `Une erreur du même genre dans ${n} de tes ${total} dernières parties.` : `Une seule fois sur tes ${total} dernières parties : pas encore une habitude.`), eux == null ? "" : el("p", "", eux ? `Chez les meilleurs, ce serait environ ${eux} sur ${total}.` : `Chez les meilleurs, c'est rare : moins d'une sur ${total}.`));
   if (c.sujet) {
     const oui = bouton("", () => avis > 0 ? juger(c.sujet, 0, "") : juger(c.sujet, 1, "C'est noté."), "Utile"), non = bouton("", () => juger(c.sujet, -1, "C'est noté."), "Pas d'accord");
@@ -566,6 +566,12 @@ function faceAuxMeilleurs(p) {
   return el("p", "note", n > 1 ? `${n} choix ratés dans cette partie. Les meilleurs : ${eux} en moyenne, sur la même durée.`
     : n ? `Un seul choix raté dans cette partie. Les meilleurs : ${eux} en moyenne, sur la même durée.` : `Aucun choix raté dans cette partie. Les meilleurs : ${eux} en moyenne, sur la même durée.`, n > p.choix.filter(c => !c.bien && c.genre !== "combat_gache").length ? " Seuls les plus importants sont montrés." : "");
 }
+// Un conseil général, de temps en temps (relecture.rappel) : ce n'est pas une faute, et la page le dit.
+function rappel(p) {
+  if (!p.rappel) return null;
+  const [n, t, nous, eux] = p.rappel;
+  return el("p", "note", el("b", "", "Rappel : "), `${n} combats perdus à moins nombreux, dont un à ${nous} contre ${eux}, à ${horloge(t)}. Même les meilleurs en perdent : ce n'est pas compté comme une faute. Compte avant d'y aller.`);
+}
 function choix(p) {
   if (!p.choix?.length || !p.comptee) return null;
   const premier = p.essentiel?.choix ?? 0, ligne = i => {
@@ -575,7 +581,7 @@ function choix(p) {
     li.dataset.choix = i; li.tabIndex = -1;
     return li;
   }, autres = p.choix.map((_, i) => i).filter(i => i !== premier);
-  return Object.assign(el("section", "tuile large choix-de-partie", el("h3", "", "Tes choix"), el("p", "note", "Jugés sur la situation dix secondes avant, pas sur le résultat."), faceAuxMeilleurs(p),
+  return Object.assign(el("section", "tuile large choix-de-partie", el("h3", "", "Tes choix"), el("p", "note", "Jugés sur la situation dix secondes avant, pas sur le résultat."), faceAuxMeilleurs(p), rappel(p),
     plier("cles", "Lire les cartes et les chances", el("p", "cles", ...CLES.map(([cle, mot]) => el("span", "", el("i", cle), mot))), el("p", "note", "Les cartes montrent même les joueurs que tu ne voyais pas. Les chances viennent de milliers de parties : elles indiquent, elles ne prouvent pas.")), el("ol", "", ligne(premier)),
     autres.length ? plier("choix", autres.length > 1 ? `Tes ${autres.length} autres choix` : "Ton autre choix", el("ol", "", ...autres.map(ligne))) : null), {id: "p-choix"});
 }

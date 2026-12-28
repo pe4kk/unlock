@@ -265,9 +265,7 @@ def dessiner(f, m, autour=(), chutes=()):
             d, k = min(allies)
             p["allie"] = [f.joueurs[k].get("heros"), round(d)]
         if g in ("avance_perdue", "carte_ouverte"):  # la plus proche encore debout ; le Walker ne se prend qu'après le Guardian de sa lane
-            debout = [(distance(s, ici), s, nom) for s, chute, nom, lane in f.debout if t < chute and nom != "patron"
-                      and not (nom == "walker" and any(n == "guardian" and l == lane and t < c for _, c, n, l in f.debout))]
-            p["cibles"] = [[*analyse.sur_carte(*s), nom, round(d)] for d, s, nom in sorted(debout)[:1]]
+            p["cibles"] = [[*analyse.sur_carte(*s), nom, round(d)] for d, s, nom in a_prendre(f, t)[:1]]
     if g == "avance_prise":
         p["cibles"] = [[*analyse.sur_carte(*s), nom, None] for s, chute, nom, _ in f.debout if t - 5 <= chute <= t + 90]
         if "Mid Boss" in m["prises"]:
@@ -277,17 +275,69 @@ def dessiner(f, m, autour=(), chutes=()):
 
 # ---------------------------------------------------------------- les moments
 
+def a_prendre(f, t):
+    """Leurs structures encore debout, la plus proche de toi d'abord : [(mètres, place, nom)]. Un Walker ne se prend qu'après le Guardian de sa lane."""
+    debout = [(s, nom, lane) for s, chute, nom, lane in f.debout if t < chute and nom != "patron"]
+    gardees = {lane for _, nom, lane in debout if nom == "guardian"}
+    return sorted((distance(s, f.lieux[f.moi][t]), s, nom) for s, nom, lane in debout if nom != "walker" or lane not in gardees)
+
+
+def retours(f, t):
+    """Dans combien de secondes chaque ennemi mort revient en jeu, le premier d'abord."""
+    return sorted(round(b - t) for k in f.eux for a, b in f.absent[k] if a <= t < b)
+
+
+def atteignable(f, t):
+    """Une structure était-elle prenable ? Y aller (8 m/s, une bonne allure en jeu), la frapper 10 s, avant le retour du deuxième ennemi mort.
+    Sinon, n'avoir rien pris n'est pas une faute. Relevé le 28 décembre 2026 sur 1 944 parties, en deux lots : le reproche ainsi réduit sépare
+    mieux le niveau de l'utilisateur des pros (1,4 et 1,6 fois plus fréquent, contre 1,3 et 1,5) et reste moins fréquent chez eux."""
+    cibles, r = a_prendre(f, t), retours(f, t)
+    return bool(cibles) and len(r) >= 2 and cibles[0][0] / 8 + 10 <= r[1]
+
+
+def detailler(f, m, chutes=()):
+    """Ce que recit.py peut dire de précis sur cette scène, au même instant que la carte. Rien n'est deviné : ce qui manque n'y est pas.
+    Les souls datent du dernier relevé de Valve (3 à 5 minutes) : à annoncer comme « environ »."""
+    p, moi, s = m["plan"], f.moi, {}
+    t, ta_mort = p["t"], next((c for c in f.chutes if c[1] == moi and c[0] == m["heure"]), None)
+    nom = lambda k: f.joueurs[k].get("heros")
+    riche = lambda k: f.relever(k, t, "net_worth")
+    if "cote" in m:
+        la = {q[0]: q for q in p["pions"] if q[5]}
+        nous, eux = ([k for k in camp if nom(k) in la and k != moi] for camp in (f.nous, f.eux))
+        dedans = [*nous, *([moi] if any(q[1] == "toi" and q[5] for q in p["pions"]) else [])]
+        s["eux"] = [nom(k) for k in eux]
+        if eux and dedans:
+            s["souls"] = [round(statistics.mean(map(riche, dedans))), round(statistics.mean(map(riche, eux)))]
+            k = max(eux, key=riche)
+            s["riche"] = [nom(k), riche(k), riche(moi)]
+        s["equipe"] = f.avance(t)
+        s["vie"] = f.vies[moi][t] if moi in dedans else None
+        s["allies"] = sorted([f.vies[k][t], nom(k)] for k in nous)
+        tueurs = [q for _, k, _, q in chutes if k in f.nous and q is not None and q in f.eux]
+        if tueurs:
+            k = max(set(tueurs), key=lambda k: (tueurs.count(k), -k))
+            s["tueur"] = [nom(k), tueurs.count(k), len([1 for _, k, *_ in chutes if k in f.nous])]
+        s["premier"] = chutes[0][1] == moi
+    if m["genre"] in ("avance_perdue", "carte_ouverte"):
+        s["retours"] = retours(f, t)[:2]
+    if m["genre"] in ("retour_trop_vite", "seul_a_moins") and ta_mort:
+        s["par"] = nom(ta_mort[3]) if ta_mort[3] in f.eux else None
+        s["seul"] = f.vivant(moi, t) and not any(k != moi and f.pres(k, f.lieux[moi][t], t, PRES) for k in f.nous)
+    return s
+
+
 RISQUES = ("nombre", "renforts")  # se battre à moins nombreux : les meilleurs le font autant ou plus. Une faute seulement seul chez eux
 
 
 def trouver(f, excusees=()):
-    """Tous les choix qui ont compté : [{genre, bien, t, …}]. Le texte s'écrit dans recit.py.
+    """(tous les choix qui ont compté : [{genre, bien, t, …}] ; les combats perdus à moins nombreux, qui n'en sont pas : [instant, nous, eux]). Le texte s'écrit dans recit.py.
 
     heure : ce qui s'est passé, la seule heure montrée ; t : dix secondes avant, quand on pouvait encore choisir.
     excusees : les morts échangées ou perdues à plusieurs. Mourir vite n'y est pas une faute."""
     if f is None:
-        return []
-    moi, trouves = f.moi, []
+        return [], []
+    moi, trouves, risques = f.moi, [], []
     memo = {}
     def v(t):
         t = max(0, min(f.duree, t))
@@ -322,7 +372,8 @@ def trouver(f, excusees=()):
         gros = min(3, len(g))
         expose = dedans and f.avancee(f.lieux[moi][t]) > .1 and not any(k != moi and f.pres(k, f.lieux[moi][t], t, PRES) for k in f.nous)
         if dedans and perdus > tues and c["p"] <= .4 and not expose and faits["raisons"][:1] and faits["raisons"][0] in RISQUES:
-            pass  # un risque normal, perdu cette fois
+            if c["nous"] < c["eux"]:  # un risque normal, perdu cette fois : relecture.rappel en parle de temps en temps
+                risques.append([t0, c["nous"], c["eux"]])
         elif dedans and perdus > tues and c["p"] <= .4:
             garder("mauvais_combat", False, t, gros * (1.3 if mort_vers(t0, fin + 5) is not None else .8) * (1 - c["p"]), **faits)
         elif dedans and perdus > tues and c["p"] >= .7 and len(g) >= 2:
@@ -345,7 +396,7 @@ def trouver(f, excusees=()):
             suite = ensuite(f, fin)
             if prises:
                 garder("avance_prise", True, fin, .8 + .3 * sum(map(analyse.POIDS.get, prises)), chutes=g, prises=prises, tues=tues, perdus=perdus, suite=suite)
-            elif suite in ("base", "trajet", "combat") and mort_vers(fin, fin + APRES) is None:  # mort juste après : rien pris n'est pas un choix
+            elif suite in ("base", "trajet", "combat") and mort_vers(fin, fin + APRES) is None and atteignable(f, fin):  # mort juste après : rien pris n'est pas un choix
                 garder("avance_perdue", False, fin, 1.6 if suite != "combat" else 1.2, chutes=g, tues=tues, perdus=perdus, suite=suite)
     for t, retour in miennes:
         if t < DEBUT or t > f.duree - 60:
@@ -366,11 +417,11 @@ def trouver(f, excusees=()):
         ouvert = f.vivant(moi, t) and distance(f.lieux[moi][t], f.bases[True]) > BASE and f.vivants(f.nous, t) - f.vivants(f.eux, t) >= 2 and not any(f.pres(k, f.lieux[moi][t], t, 80) for k in f.eux)
         if ouvert and libre is None:
             suite, prises = ensuite(f, t), [p for p in f.prises if t <= p[0] <= t + 90 and p[1] == f.camp]
-            if suite in ("base", "trajet") and not prises and mort_vers(t, t + APRES) is None and not any(m["genre"] == "avance_perdue" and abs(m["t"] - t) < 60 for m in trouves):
+            if suite in ("base", "trajet") and not prises and mort_vers(t, t + APRES) is None and atteignable(f, t) and not any(m["genre"] == "avance_perdue" and abs(m["t"] - t) < 60 for m in trouves):
                 garder("carte_ouverte", False, t, 1.3, suite=suite, plus=f.vivants(f.nous, t) - f.vivants(f.eux, t))
         libre = (libre or t) if ouvert else None
 
-    return [m for m in trouves if m["note"] >= NET]
+    return [m for m in trouves if m["note"] >= NET], risques
 
 
 def moments(f, combien=5, excusees=(), trouves=None):
@@ -381,11 +432,13 @@ def moments(f, combien=5, excusees=(), trouves=None):
         for m in liste:
             if len(choisis) < limite and all(abs(m["t"] - x["t"]) >= 45 for x in choisis) and sum(x["genre"] == m["genre"] for x in choisis) < 2:
                 choisis.append(m)
-    trouves = sorted(trouver(f, excusees) if trouves is None else trouves, key=lambda m: -m["note"])
+    trouves = sorted(trouver(f, excusees)[0] if trouves is None else trouves, key=lambda m: -m["note"])
     prendre([m for m in trouves if not m["bien"]], combien - 1)
     prendre([m for m in trouves if m["bien"]], combien)
     for m in choisis:
-        m["plan"] = dessiner(f, m, *m.pop("vu"))
+        autour, chutes = m.pop("vu")
+        m["plan"] = dessiner(f, m, autour, chutes)
+        m["scene"] = detailler(f, m, chutes)
     return sorted(choisis, key=lambda m: m["t"])
 
 

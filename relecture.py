@@ -72,7 +72,7 @@ def consignes(choix, morts, histoire, habitude=None):
         return sum(choix[i].get("note", 0) for i in sujets[s]) * min(3, max(.5, (fois.get(s, 1) + 1) / (chez_eux.get(s, 1) + 1)))
     def en_consigne(s):
         i = max(sujets[s], key=lambda i: choix[i].get("note", 0))
-        return {"sujet": s, "de": "choix", "phrase": recit.CONSIGNES[s], "choix": i, "mort": choix[i].get("mort"),
+        return {"sujet": s, "de": "choix", "phrase": recit.VARIANTES.get(choix[i].get("variante")) or recit.CONSIGNES[s], "choix": i, "mort": choix[i].get("mort"),
                 "parties": [fois.get(s, 1), nombre, *([round(chez_eux[s])] if s in chez_eux else [])] if s != "execution" else None}
     liste = [en_consigne(s) for s in sorted(sujets, key=poids, reverse=True) if s != "execution"]
     n = next((n for n, m in enumerate(morts) if (m.get("verdict") or {}).get("genre") == "evitable" and m["points"]), None)
@@ -87,6 +87,21 @@ def consignes(choix, morts, histoire, habitude=None):
     if "execution" in sujets:  # y aller était bon : seulement faute de mieux
         liste.append(en_consigne("execution"))
     return liste[:3]
+
+
+RAPPEL = 5                # parties : un rappel général ne revient pas avant
+
+
+def rappel(bilan, bilans=()):
+    """Perdre des combats à moins nombreux n'est pas une faute, mais le rappeler sert, de temps en temps : [nombre, instant, nous, eux] du pire, ou None.
+    Même règle pour tous : deux combats de ce genre dans la partie, et pas de rappel dans les quatre précédentes."""
+    avant = sorted((b for b in bilans if b["comptee"] and b["id"] != bilan["id"] and b["date"] <= bilan["date"]), key=lambda b: b["date"])
+    depuis = RAPPEL
+    for b in [*avant, bilan]:
+        depuis += 1
+        montre = len(b.get("risques") or ()) >= 2 and depuis >= RAPPEL
+        depuis = 0 if montre else depuis
+    return [len(bilan["risques"]), *max(bilan["risques"], key=lambda r: r[2] - r[1])] if montre else None
 
 
 def essentiel(choix, morts, histoire, habitude=None):
@@ -131,8 +146,8 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
         subis = {**subis, "sources": [[h, *classes.get(n, [None, None]), d] for h, n, d in subis["sources"]]}
     rates, eux = sum((bilan.get("fautes") or {}).values()), sum(decisions.des_meilleurs((bilan.get("chronique") or {}).get("duree") or 0).values())
     histoire = sans_double(recit.raconter(bilan, images.get("terrain")), choix)
-    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "farm")}, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
-            "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "essentiel": essentiel(choix, morts, histoire, habitudes(bilan, bilans)), "farm_lu": recit.raconter_farm(bilan)}
+    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "farm")}, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
+            "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "rappel": rappel(bilan, bilans) if bilan.get("comptee") else None, "essentiel": essentiel(choix, morts, histoire, habitudes(bilan, bilans)), "farm_lu": recit.raconter_farm(bilan)}
 
 
 def resumer(bilan, suivis, derniere=None):

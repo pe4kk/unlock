@@ -5,7 +5,7 @@ import statistics
 
 from communs import Erreur, horodatage
 
-VERSION = 22              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 23              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -355,13 +355,16 @@ def juger_les_choix(info, moi, trajets, lieux, noms, combats, chutes):
             c["film"] = nommer(decisions.filmer(fil, c["debut"] - 10, min(c["fin"] + 8, c["debut"] + 60)))
         for m in chutes:
             m["film"] = nommer(decisions.filmer(fil, m["seconde"] - 14, m["seconde"] + 4))
-    trouves = decisions.trouver(fil, [m["seconde"] for m in chutes if m["verdict"] and m["verdict"]["genre"] in ("echangee", "ensemble")])
+    trouves, risques = decisions.trouver(fil, [m["seconde"] for m in chutes if m["verdict"] and m["verdict"]["genre"] in ("echangee", "ensemble")])
     moments = decisions.moments(fil, trouves=trouves)
     for m in moments:
         nommer(m["plan"]["film"])
         for p in (*m["plan"]["pions"], *filter(None, [m["plan"].get("allie")])):
             p[0] = noms.get(p[0], "?")
-    return {"moments": moments, "fautes": decisions.compter(trouves) if fil else None, "farm": decisions.farmer(fil)}
+        s = m["scene"]
+        s |= {k: noms.get(s[k], "?") for k in ("par",) if s.get(k)} | {k: [noms.get(s[k][0], "?"), *s[k][1:]] for k in ("riche", "tueur") if s.get(k)}
+        s |= {"eux": [noms.get(h, "?") for h in s["eux"]], "allies": [[v, noms.get(h, "?")] for v, h in s["allies"]]} if "eux" in s else {}
+    return {"moments": moments, "risques": risques, "fautes": decisions.compter(trouves) if fil else None, "farm": decisions.farmer(fil)}
 
 
 def analyser(partie, compte, noms):

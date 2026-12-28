@@ -326,7 +326,70 @@ def sujet_du_choix(m):
     return SUJETS.get(m.get("genre"))
 
 
+# Les mêmes sujets, quand la scène permet d'en dire plus : la situation exacte, puis quoi faire.
+VARIANTES = {"toi_bas": "Ta vie est basse ? Va te soigner avant de te battre.",
+             "allie_bas": "Un allié est presque mort ? Attends qu'il se soigne avant d'attaquer.",
+             "un_riche": "Un ennemi est bien plus riche que toi ? Ne te bats pas contre lui sans un gros avantage.",
+             "allie_proche": "Un allié est tout près ? Attends-le avant d'avancer chez eux.",
+             "retour_seul": "Tu viens de revenir en jeu ? Attends un allié avant de te battre.",
+             "a_portee": "Combat gagné ? Va frapper la structure la plus proche avant leur retour.",
+             "ouverte": "Ils sont au moins deux de moins ? Va frapper la structure la plus proche."}
+
+
+def preciser(m):
+    """{precis, conseil, variante} : ce que la scène ajoute au reproche. Vide quand les données n'en disent pas plus : rester général plutôt qu'inventer."""
+    s, g, p = m.get("scene"), m["genre"], m.get("plan") or {}
+    if not s or m["bien"]:
+        return {}
+    allie, metres = p.get("allie") or (None, None)
+    sujet = sujet_du_choix(m)
+    if g == "mauvais_combat" and sujet == "vies":
+        bas = s["allies"][0] if s["allies"] else None
+        if s["vie"] is not None and s["vie"] <= 50:
+            return {"precis": f"Tu y vas avec {s['vie']} % de ta vie.", "conseil": "Soigne-toi avant d'y aller.", "variante": "toi_bas"}
+        if bas and bas[0] <= 40:
+            return {"precis": f"{bas[1]} n'avait plus que {bas[0]} % de sa vie.", "conseil": f"Attends que {bas[1]} se soigne, ou recule ensemble.", "variante": "allie_bas"}
+    if g == "mauvais_combat" and sujet == "souls":
+        if s.get("riche") and len(s["eux"]) <= 3 and s["riche"][1] >= 1.25 * s["riche"][2]:
+            nom, lui, moi = s["riche"]
+            return {"precis": f"{nom} avait environ {rond(lui)} souls, et toi {rond(moi)}.", "conseil": f"Évite {nom} de face, prends des souls ailleurs.", "variante": "un_riche"}
+        if s.get("souls") and s["souls"][1] >= 1.08 * s["souls"][0]:
+            return {"precis": f"Ils avaient environ {rond(s['souls'][1])} souls chacun, contre {rond(s['souls'][0])} chez vous."}
+        if s["equipe"] <= -5000:
+            return {"precis": f"Leur équipe avait environ {rond(s['equipe'])} souls d'avance."}
+    if g == "mauvais_combat" and sujet == "seul":
+        qui = [f"Autour de toi : {liste(s['eux'])}."] if any(s["eux"]) else []
+        if allie and metres <= 100:
+            return {"precis": " ".join([*qui, f"{allie} était à {metres} m de toi."]), "conseil": f"Attends {allie} avant d'avancer.", "variante": "allie_proche"}
+        if allie:
+            return {"precis": " ".join([*qui, f"L'allié le plus proche, {allie}, était à {metres} m : trop loin pour t'aider."])}
+    if g == "combat_gache" and s.get("tueur") and s["tueur"][1] >= max(2, s["tueur"][2] / 2):
+        nom, n, total = s["tueur"]
+        return {"precis": f"{nom} fait les {n} kills." if n == total else f"{nom} fait {n} des {total} kills.", "conseil": f"Le choix d'y aller était bon. Revois comment {nom} a pu vous tuer."}
+    if g == "combat_gache" and s.get("premier"):
+        return {"precis": "Tu meurs en premier.", "conseil": "Le choix d'y aller était bon. Revois ta place au début du combat."}
+    if g in ("avance_perdue", "carte_ouverte"):
+        x, r = (p.get("cibles") or [None])[0], s.get("retours") or ()
+        if x and len(r) == 2:
+            nom = x[2].title()
+            return {"precis": f"Un {nom} était à {x[3]} m, et les deux premiers ennemis morts revenaient dans {r[0]} s et {r[1]} s.",
+                    "conseil": f"Tu avais sans doute le temps : va frapper ce {nom} tout de suite.", "variante": "a_portee" if g == "avance_perdue" else "ouverte"}
+    if g == "retour_trop_vite" and s.get("par"):
+        if s["seul"]:
+            return {"precis": f"{s['par']} te tue, et aucun allié n'était près de toi.", "conseil": "Attends un allié avant de repartir te battre.", "variante": "retour_seul"}
+        return {"precis": f"{s['par']} te tue."}
+    if g == "seul_a_moins" and allie:
+        return {"precis": f"L'allié le plus proche, {allie}, était à {metres} m."}
+    return {}
+
+
 def raconter_choix(m):
+    """Le choix en général, puis ce que cette scène a de particulier."""
+    r, plus = _raconter(m), preciser(m)
+    return {**r, **plus, "texte": f"{r['texte']} {plus['precis']}"} if plus else r
+
+
+def _raconter(m):
     """{titre, texte, conseil} d'un moment trouvé par decisions.moments. Chaque pourcentage est suivi de ce qui l'explique."""
     f, g = m, m["genre"]
     morts = lambda n: f"{n} mort{'s' if n > 1 else ''}"

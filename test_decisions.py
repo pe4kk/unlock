@@ -66,6 +66,23 @@ class Moments(unittest.TestCase):
         self.assertIn("avance_perdue", genres())
         self.assertIn("avance_prise", genres(prises=[(1050, 0, "Walker", 7)]))
 
+    def test_rien_de_pris_faute_de_temps(self):
+        """Si le deuxième ennemi mort revient avant qu'on puisse frapper une structure, n'avoir rien pris n'est pas une faute."""
+        lieux = {0: self.ici, 1: self.ici, 6: (50, 0), 7: (50, 0)}
+        morts = lambda duree: {6: [(1000, duree, self.ici, 0)], 7: [(1004, duree, self.ici, 1)]}
+        f = fil(lieux, morts(60))
+        self.assertEqual(decisions.retours(f, 1004), [56, 60])
+        metres = decisions.a_prendre(f, 1004)[0][0]
+        juste = round(metres / 8 + 10)
+        for duree, attendu in ((juste + 3, True), (juste - 3, False)):
+            self.assertEqual("avance_perdue" in {x["genre"] for x in decisions.trouver(fil(lieux, morts(duree)))[0]}, attendu)
+
+    def test_moins_nombreux_se_garde_pour_le_rappel(self):
+        """Perdu à 2 contre 4 avec un allié : pas une faute, mais compté à part."""
+        lieux = {0: self.la_bas, 1: self.la_bas, **self.en_face}
+        trouves, risques = decisions.trouver(fil(lieux, morts={0: [(1000, 30, self.la_bas, 6)]}))
+        self.assertEqual(([m["genre"] for m in trouves if not m["bien"]], risques), ([], [[1000, 2, 4]]))
+
     def test_carte_du_moment(self):
         """La carte montre exactement ce que dit le texte : 1 contre 4, ta mort, et ton trajet."""
         m = decisions.moments(fil({0: self.la_bas, **self.en_face}, morts={0: [(1000, 30, self.la_bas, 6)]}))[0]
@@ -197,6 +214,29 @@ class Page(unittest.TestCase):
         creux = recit.raconter_farm({"heros": "Violet", "farm": [self.tranche | {"souls": 300}]})
         self.assertIn("Le creux : avant 9 min, 300 souls", " ".join(creux["mots"]))
         self.assertTrue(all(len(l) == len(decisions.MEILLEURS["farm"]["champs"]) for l in decisions.MEILLEURS["farm"]["tous"]))
+
+    def test_le_reproche_dit_la_scene(self):
+        """Ce que les données montrent se dit ; ce qu'elles ne montrent pas ne s'invente pas."""
+        combat = {"genre": "mauvais_combat", "bien": False, "nous": 1, "eux": 2, "cote": 20, "vies": [50, 90], "tues": 0, "perdus": 1, "t": 990, "heure": 1000, "fin": 1000}
+        scene = {"eux": ["Haze", "Seven"], "souls": [10000, 10200], "riche": ["Haze", 15000, 10000], "equipe": 0, "vie": 30, "allies": [], "premier": True}
+        plan = {"allie": ["Lash", 177]}
+        def dire(raison, **autres):
+            return recit.raconter_choix({**combat, "raisons": [raison], "scene": {**scene, **autres}, "plan": plan})
+        self.assertIn("Haze et Seven. L'allié le plus proche, Lash, était à 177 m", dire("nombre")["texte"])
+        self.assertIn("30 % de ta vie", dire("vies")["texte"])
+        self.assertIn(f"Haze avait environ {recit.rond(15000)} souls, et toi {recit.rond(10000)}", dire("souls")["texte"])
+        self.assertNotIn("precis", dire("vies", vie=80))
+        self.assertNotIn("precis", recit.raconter_choix({**combat, "raisons": ["vies"]}))
+        for v in re.findall(r'"variante": "(\w+)"', (Path(__file__).parent / "recit.py").read_text("utf-8")):
+            self.assertIn(v, recit.VARIANTES)
+
+    def test_un_rappel_de_temps_en_temps(self):
+        """Deux combats au moins dans la partie, et jamais deux rappels à moins de cinq parties. Une partie d'avant la version 23 n'en a pas."""
+        parties = [{"id": n, "date": n, "comptee": True, "risques": [[600, 2, 3], [900, 1, 4]]} for n in range(1, 12)]
+        self.assertEqual([b["id"] for b in parties if relecture.rappel(b, parties)], [1, 6, 11])
+        self.assertEqual(relecture.rappel(parties[0], parties), [2, 900, 1, 4])
+        self.assertIsNone(relecture.rappel({"id": 20, "date": 20, "comptee": True, "risques": [[600, 2, 3]]}, parties))
+        self.assertIsNone(relecture.rappel({"id": 1, "date": 1, "comptee": True}, []))
 
     def rate(self, genre, note, **faits):
         return {"bien": False, "genre": genre, "note": note, "conseil": "Recule.", **faits}
