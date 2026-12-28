@@ -83,6 +83,24 @@ class Moments(unittest.TestCase):
         trouves, risques = decisions.trouver(fil(lieux, morts={0: [(1000, 30, self.la_bas, 6)]}))
         self.assertEqual(([m["genre"] for m in trouves if not m["bien"]], risques), ([], [[1000, 2, 4]]))
 
+    def chasse(self, arrivee, vie, allie=None):
+        """Un ennemi plein de vie vient de sa base, tu recules vers la tienne, il te suit et te tue à 1000. arrivee : ta place quand il te rejoint."""
+        f = fil({**({1: allie} if allie else {})}, morts={0: [(1000, 30, (0, arrivee - 1200), 6)]}, vies={0: vie}, souls={6: 25})
+        for t in range(1501):
+            f.lieux[0][t] = (0, arrivee - 60 * max(0, min(20, t - 980)))
+            f.lieux[6][t] = (0, max(arrivee - 1000, arrivee + 400 + 300 * (980 - t)) if t < 980 else arrivee + 400 - 60 * (min(t, 1000) - 980))
+        return [m for m in decisions.trouver(f)[0] if not m["bien"]]
+
+    def test_poursuivi_n_est_pas_mal_engage(self):
+        """Il vient, tu recules : l'erreur, s'il y en a une, est d'avant."""
+        blesse, = self.chasse(0, 50)
+        self.assertEqual((blesse["genre"], blesse["cause"], blesse["vie"], recit.sujet_du_choix(blesse)), ("poursuite", "blesse", 50, "vies"))
+        self.assertLess(blesse["t"], 985)
+        self.assertIn("il te reste 50 % de ta vie", recit.raconter_choix(blesse)["texte"])
+        seul, = self.chasse(3000, 100)
+        self.assertEqual((seul["genre"], seul["cause"], recit.sujet_du_choix(seul)), ("poursuite", "seul", "seul"))
+        self.assertEqual(self.chasse(-2000, 100), [])  # de ton côté, en pleine forme : rien à te reprocher
+
     def test_carte_du_moment(self):
         """La carte montre exactement ce que dit le texte : 1 contre 4, ta mort, et ton trajet."""
         m = decisions.moments(fil({0: self.la_bas, **self.en_face}, morts={0: [(1000, 30, self.la_bas, 6)]}))[0]

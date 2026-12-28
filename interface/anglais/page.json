@@ -208,7 +208,6 @@
 "C'est ta mort n° {}.": "This is your death no. {1}.",
 "Chances de gagner la partie : {} %, puis {} % trois minutes après. Toute l'équipe y joue.": "Chances of winning the game: {1}%, then {2}% three minutes later. The whole team plays a part.",
 "Tes choix": "Your choices",
-"Jugés sur la situation dix secondes avant, pas sur le résultat.": "Judged on the situation ten seconds before, not on the result.",
 "Lire les cartes et les chances": "How to read the maps and the chances",
 "Les cartes montrent même les joueurs que tu ne voyais pas. Les chances viennent de milliers de parties : elles indiquent, elles ne prouvent pas.": "The maps even show the players you couldn't see. The chances come from thousands of games: they are a guide, not proof.",
 "Tes {} autres choix": "Your {1} other choices",
@@ -1154,5 +1153,17 @@
 "N° {} des 12 joueurs en souls de jungle : {}, contre {} en moyenne pour les autres.": "No. {1} of the 12 players in jungle souls: {2}, against {3} on average for the others.",
 "N° {} des 12 joueurs en souls de caisses : {}, contre {} en moyenne pour les autres.": "No. {1} of the 12 players in crate souls: {2}, against {3} on average for the others.",
 "N° {} des 12 joueurs en denies : {}, contre {} en moyenne pour les autres.": "No. {1} of the 12 players in denies: {2}, against {3} on average for the others.",
-"N° {} des 12 joueurs en kills et assists : {}, contre {} en moyenne pour les autres.": "No. {1} of the 12 players in kills and assists: {2}, against {3} on average for the others."
+"N° {} des 12 joueurs en kills et assists : {}, contre {} en moyenne pour les autres.": "No. {1} of the 12 players in kills and assists: {2}, against {3} on average for the others.",
+"Jugés sur la situation d'avant, pas sur le résultat.": "Judged on the situation beforehand, not on the result.",
+"Ta vie est basse ? Pars te soigner avant qu'un ennemi arrive.": "Low on health? Leave to heal before an enemy shows up.",
+"Seul chez eux ? Repars avant qu'ils arrivent.": "Alone on their side? Leave before they get there.",
+"Un ennemi": "An enemy",
+"Rattrapé, seul chez eux": "Caught alone on their side",
+"{} vient vers toi. Tu recules, il te suit, et tu meurs {} s après.": "{1} comes at you. You back off, they follow, and you die {2} s later.",
+"Seul chez eux, repars avant qu'ils arrivent, ou attends un allié.": "Alone on their side, leave before they get there, or wait for an ally.",
+"Le moment où l'ennemi arrive à moins de 40 m de toi.": "The moment the enemy gets within 40 m of you.",
+"Ton allié le plus proche, {}, était à {} m.": "Your nearest ally, {1}, was {2} m away.",
+"Resté avec peu de vie": "Stayed on low health",
+"{} arrive quand il te reste {} % de ta vie. Tu recules, il te suit, et tu meurs {} s après.": "{1} shows up when you have {2}% health left. You back off, they follow, and you die {3} s later.",
+"Pars te soigner plus tôt, avant qu'un ennemi arrive.": "Leave to heal earlier, before an enemy shows up."
 }

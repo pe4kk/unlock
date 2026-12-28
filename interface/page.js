@@ -565,7 +565,7 @@ function carteDuChoix(p, c) {
   return el("figure", "carte", ...rejeu, el("figcaption", "", el("span", "", k.legende, k.lieu ? ` Tu es ${k.lieu}.` : "")));
 }
 const CLES = [["toi", "toi"], ["allie", "alliés"], ["ennemi", "ennemis"], ["trajet", "ton trajet"], ["saut", "téléportation"], ["croix", "meurt dans ce combat"], ["detruite", "structure détruite"], ["vie", "vie"]];
-// Tes choix, jugés dix secondes avant ce qui s'est passé (decisions.py). Le plus important d'abord, les autres repliés.
+// Tes choix, jugés sur ce qui était visible avant (decisions.py). Le plus important d'abord, les autres repliés.
 // Combien de choix ratés, et combien chez les meilleurs dans une partie aussi longue : sans ce repère, tout le monde a l'air de rater autant.
 function faceAuxMeilleurs(p) {
   if (!p.rates) return null;
@@ -588,7 +588,7 @@ function choix(p) {
     li.dataset.choix = i; li.tabIndex = -1;
     return li;
   }, autres = p.choix.map((_, i) => i).filter(i => i !== premier);
-  return Object.assign(el("section", "tuile large choix-de-partie", el("h3", "", "Tes choix"), el("p", "note", "Jugés sur la situation dix secondes avant, pas sur le résultat."), faceAuxMeilleurs(p), rappel(p),
+  return Object.assign(el("section", "tuile large choix-de-partie", el("h3", "", "Tes choix"), el("p", "note", "Jugés sur la situation d'avant, pas sur le résultat."), faceAuxMeilleurs(p), rappel(p),
     plier("cles", "Lire les cartes et les chances", el("p", "cles", ...CLES.map(([cle, mot]) => el("span", "", el("i", cle), mot))), el("p", "note", "Les cartes montrent même les joueurs que tu ne voyais pas. Les chances viennent de milliers de parties : elles indiquent, elles ne prouvent pas.")), el("ol", "", ligne(premier)),
     autres.length ? plier("choix", autres.length > 1 ? `Tes ${autres.length} autres choix` : "Ton autre choix", el("ol", "", ...autres.map(ligne))) : null), {id: "p-choix"});
 }

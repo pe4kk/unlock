@@ -111,7 +111,7 @@ def points(faits):
         dire("enchainee", f"Mort {5 * round(duree / 5)} s après ton retour", "Rejoins d'abord un allié avant de te battre.")
     if f.get("souls", 0) >= 1600 and f.get("part_souls", 0) >= 15:
         dire("souls20", f"{milliers(f['souls'])} souls non dépensées", "Achète avant de repartir te battre.")
-    if duree > 15 and 0 < f.get("vie", 100) < 40:
+    if duree > 15 and 0 < f.get("vie", 100) < 40 and f.get("verdict") != "echangee":  # rester avec peu de vie a payé cette fois
         dire("morts", f"Déjà à {round(f['vie'])} % de vie", "C'était 15 s avant ta mort. Recule plus tôt.")
     if f.get("ultime"):
         dire("participation", "Ton ult était prêt", "Tu ne l'as pas utilisé dans ce combat.")

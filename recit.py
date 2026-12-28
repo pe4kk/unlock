@@ -342,7 +342,7 @@ MANQUE = {"nombre": "Attends un allié, ou lâche ce combat.", "renforts": "Frap
 CONTRE = {"nombre": "vous étiez moins nombreux", "renforts": "leurs renforts étaient plus près", "vies": "vos vies étaient plus basses", "souls": "ils étaient plus riches", "terrain": "c'était chez eux"}
 POUR = {"nombre": "vous étiez plus nombreux", "renforts": "vos renforts étaient plus près", "vies": "vos vies étaient plus hautes", "souls": "vous étiez plus riches", "terrain": "c'était chez vous"}
 SUJET = {"nombre": "inferiorite", "renforts": "inferiorite", "vies": "morts", "souls": "souls20", "terrain": "isolee",  # la mesure qui choisit le conseil vidéo
-         "retour_trop_vite": "enchainee", "seul_a_moins": "isolee"}
+         "retour_trop_vite": "enchainee", "seul_a_moins": "isolee", "blesse": "morts", "seul": "isolee"}
 
 
 # La consigne d'après-partie : une situation, puis quoi faire. Les mêmes mots pour le même sujet, d'une partie à l'autre, pour qu'on la reconnaisse.
@@ -367,11 +367,15 @@ def sujet_du_choix(m):
     if m.get("genre") == "mauvais_combat":  # moins nombreux ou bientôt : une faute seulement si tu étais seul chez eux
         raison = (m.get("raisons") or ["patience"])[0]
         return "seul" if raison in ("nombre", "renforts") else raison
+    if m.get("genre") == "poursuite":
+        return "vies" if m.get("cause") == "blesse" else "seul"
     return SUJETS.get(m.get("genre"))
 
 
 # Les mêmes sujets, quand la scène permet d'en dire plus : la situation exacte, puis quoi faire.
 VARIANTES = {"toi_bas": "Ta vie est basse ? Va te soigner avant de te battre.",
+             "traine": "Ta vie est basse ? Pars te soigner avant qu'un ennemi arrive.",
+             "repars": "Seul chez eux ? Repars avant qu'ils arrivent.",
              "allie_bas": "Un allié est presque mort ? Attends qu'il se soigne avant d'attaquer.",
              "un_riche": "Un ennemi est bien plus riche que toi ? Ne te bats pas contre lui sans un gros avantage.",
              "allie_proche": "Un allié est tout près ? Attends-le avant d'avancer chez eux.",
@@ -387,6 +391,9 @@ def preciser(m):
         return {}
     allie, metres = p.get("allie") or (None, None)
     sujet = sujet_du_choix(m)
+    if g == "poursuite":
+        loin = {"precis": f"Ton allié le plus proche, {allie}, était à {metres} m."} if allie and m["cause"] == "seul" else {}
+        return {**loin, "variante": "traine" if m["cause"] == "blesse" else "repars"}
     if g == "mauvais_combat" and sujet == "vies":
         bas = s["allies"][0] if s["allies"] else None
         if s["vie"] is not None and s["vie"] <= 50:
@@ -430,7 +437,7 @@ def preciser(m):
 def raconter_choix(m):
     """Le choix en général, puis ce que cette scène a de particulier."""
     r, plus = _raconter(m), preciser(m)
-    return {**r, **plus, "texte": f"{r['texte']} {plus['precis']}"} if plus else r
+    return {**r, **plus, "texte": " ".join(filter(None, (r["texte"], plus.get("precis"))))}
 
 
 def _raconter(m):
@@ -466,6 +473,13 @@ def _raconter(m):
         apres = {"base": "tu rentres à la base", "trajet": "tu marches sans rien prendre", "combat": "tu restes au combat"}[f["suite"]]
         return {"titre": "Combat gagné, rien de pris", "texte": f"{f['tues']} morts à {f['perdus']} pour vous, puis {apres}. Aucune structure dans les 90 s.",
                 "conseil": "Combat gagné ? Une structure tout de suite, sinon pousse la wave."}
+    if g == "poursuite":
+        lui = (m.get("scene") or {}).get("par") or "Un ennemi"
+        if m["cause"] == "blesse":
+            return {"titre": "Resté avec peu de vie", "texte": f"{lui} arrive quand il te reste {m['vie']} % de ta vie. Tu recules, il te suit, et tu meurs {m['secondes']} s après.",
+                    "conseil": "Pars te soigner plus tôt, avant qu'un ennemi arrive."}
+        return {"titre": "Rattrapé, seul chez eux", "texte": f"{lui} vient vers toi. Tu recules, il te suit, et tu meurs {m['secondes']} s après.",
+                "conseil": "Seul chez eux, repars avant qu'ils arrivent, ou attends un allié."}
     if g == "retour_trop_vite":
         return {"titre": "Mort juste après ton retour", "texte": f"Tu étais revenu en jeu depuis {f['secondes']} s.",
                 "conseil": "Reviens par une wave ou un camp près de chez toi, avec un allié."}
@@ -511,14 +525,16 @@ def carte_du_choix(m, sud, terrain):
         centre = [(u + v) / 2 for u, v in zip(a, b)]
         rayon = max(math.dist(centre, q) for q in comptes) + .02
     points = [*([[c - rayon for c in centre], [c + rayon for c in centre]] if comptes else []), *p["chemin"], *(c[:2] for c in cibles), *([moi[2:4]] if moi else [])] or [[.5, .5]]
-    proche = p.get("allie") if g in ("mauvais_combat", "combat_gache", "seul_a_moins") else None
+    proche = p.get("allie") if g in ("mauvais_combat", "combat_gache", "seul_a_moins", "poursuite") else None
     vue = cadrer(points, .1, .32)
     if (entier := cadrer([*points, *p["suivi"]], .1, .32))[2] <= max(.6, vue[2]):  # toute la scène à rejouer, si elle reste lisible
         vue = entier
     legende, zones, vies = [], [], "vies" in (m.get("raisons") or [])
-    if comptes:
+    if g == "poursuite":
+        legende.append("Le moment où l'ennemi arrive à moins de 40 m de toi.")
+    elif comptes:
         zones.append(["neutre", *(round(c, 4) for c in centre), round(rayon, 4), f"{m['nous']} contre {m['eux']}"])
-        legende.append("Dix secondes avant la première mort de ce combat.")
+        legende.append("Le moment où l'ennemi arrive à moins de 40 m de toi." if m.get("arrive") else "Dix secondes avant la première mort de ce combat.")
     elif g in ("avance_prise", "avance_perdue"):
         legende.append("Juste après le combat : les morts n'y sont plus.")
     elif g == "retour_trop_vite":

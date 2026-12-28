@@ -1,6 +1,7 @@
 """Tes choix dans une partie, comparés à ceux des meilleurs dans la même situation. Ni réseau, ni fichier autre que notes/meilleurs.json.
 
-Tout se juge avec ce qui était visible AVANT : un combat se juge dix secondes avant la première mort, jamais à son résultat.
+Tout se juge avec ce qui était visible AVANT : un combat se juge dix secondes avant la première mort, jamais à son résultat
+(ou, si tu fuyais déjà, quand l'ennemi est arrivé).
 1. Fil : la partie seconde par seconde, vue de ton équipe.
 2. chance() et cote() : la chance de gagner la partie, et celle de gagner un combat. Calculées sur des milliers de parties, vérifiées sur
    d'autres : elles donnent le bon gagnant environ trois fois sur quatre. Ce sont des indices, pas des preuves.
@@ -233,6 +234,8 @@ def filmer(f, debut, fin):
 def fenetre(f, m, t, ta_mort, chutes):
     """Du début à la fin de ce qu'il faut revoir : le combat entier, et ce que tu fais après s'il est gagné."""
     g = m["genre"]
+    if g == "poursuite" or m.get("arrive"):  # de son arrivée à la fin
+        return t - 8, min(t + 80, max(m["heure"], max(x for x, *_ in chutes) if "cote" in m else 0) + 6)
     if "cote" in m:
         return t - 6, min(t + 50, max(x for x, *_ in chutes) + 6)
     if g in ("avance_prise", "avance_perdue"):
@@ -250,7 +253,7 @@ def dessiner(f, m, autour=(), chutes=()):
     ta_mort = next((x for x, k, *_ in f.chutes if k == moi and x >= t), math.inf)
     fin = min(f.duree, ta_mort, t + (AVANT + 10 if "cote" in m else 25 if g == "seul_a_moins" else APRES))
     compte = [bool(autour) and f.vivant(k, t) and min(distance(f.lieux[k][t], a) for a in autour) < PRES for k in range(len(f.joueurs))]
-    morts = {k for _, k, *_ in (chutes if "cote" in m else ())} | ({moi} if g in ("retour_trop_vite", "seul_a_moins") else set())
+    morts = {k for _, k, *_ in (chutes if "cote" in m else ())} | ({moi} if g in ("retour_trop_vite", "seul_a_moins", "poursuite") else set())
     pions = [[j.get("heros"), "toi" if k == moi else "allie" if k in f.nous else "ennemi", *analyse.sur_carte(*f.lieux[k][t]), f.vies[k][t], compte[k], k in morts]
              for k, j in enumerate(f.joueurs) if f.vivant(k, t)]
     p = {"t": t, "pions": pions, "chemin": [analyse.sur_carte(*x) for x in chemin(f, m["t"] if g == "retour_trop_vite" else t, int(fin))],
@@ -295,6 +298,33 @@ def atteignable(f, t):
     return bool(cibles) and len(r) >= 2 and cibles[0][0] / 8 + 10 <= r[1]
 
 
+RECUL, SUIVI, BASSE = 10, 8, 60  # mètres reculés, mètres suivis en dix secondes ; en dessous de 60 % de vie, on ne traîne pas
+
+
+def poursuivi(f, mort):
+    """Tu recules et ton tueur te suit : tu ne t'es pas jeté dans ce combat, il faut chercher l'erreur avant. None sinon.
+    {t: quand il arrive à moins de PRES, k: lui, vie: la tienne à cet instant, vers: vrai si c'est toi qui es allé vers lui}.
+    Relevé le 28 décembre 2026 sur 3 176 joueurs de deux lots de parties : près de la moitié des combats perdus où tu meurs."""
+    fin, moi, bout, k = mort
+    d = fin - AVANT
+    if k is None or k not in f.eux or d < 0 or not all(f.vivant(q, d) for q in (moi, k)) or f.lieux[k][fin - 1] is None:
+        return None
+    metres = f.terrain / METRE / 2  # avancee() vaut 2 d'une base à l'autre
+    recul = lambda a, b: (f.avancee(a) - f.avancee(b)) * metres
+    if recul(f.lieux[moi][d], bout) < RECUL or recul(f.lieux[k][d], f.lieux[k][fin - 1]) < SUIVI:
+        return None
+    t, a_portee = d, lambda x: f.vivant(moi, x) and f.pres(k, f.lieux[moi][x], x, PRES)
+    while t > max(1, d - 60) and f.vivant(moi, t - 1) and any(a_portee(x) for x in range(max(0, t - 6), t)):
+        t -= 1
+    while t < d and not a_portee(t):
+        t += 1
+    b, toi, lui = max(0, t - 8), 0, 0
+    if f.vivant(moi, b) and f.vivant(k, b):  # qui a réduit la distance, dans les huit secondes d'avant ?
+        ecart = distance(f.lieux[moi][b], f.lieux[k][b])
+        toi, lui = ecart - distance(f.lieux[moi][t], f.lieux[k][b]), ecart - distance(f.lieux[moi][b], f.lieux[k][t])
+    return {"t": t, "k": k, "vie": f.vies[moi][t], "vers": toi >= 10 and toi > lui}
+
+
 def detailler(f, m, chutes=()):
     """Ce que recit.py peut dire de précis sur cette scène, au même instant que la carte. Rien n'est deviné : ce qui manque n'y est pas.
     Les souls datent du dernier relevé de Valve (3 à 5 minutes) : à annoncer comme « environ »."""
@@ -321,7 +351,7 @@ def detailler(f, m, chutes=()):
         s["premier"] = chutes[0][1] == moi
     if m["genre"] in ("avance_perdue", "carte_ouverte"):
         s["retours"] = retours(f, t)[:2]
-    if m["genre"] in ("retour_trop_vite", "seul_a_moins") and ta_mort:
+    if m["genre"] in ("retour_trop_vite", "seul_a_moins", "poursuite") and ta_mort:
         s["par"] = nom(ta_mort[3]) if ta_mort[3] in f.eux else None
         s["seul"] = f.vivant(moi, t) and not any(k != moi and f.pres(k, f.lieux[moi][t], t, PRES) for k in f.nous)
     return s
@@ -370,12 +400,33 @@ def trouver(f, excusees=()):
         a = min(distance(f.lieux[moi][t], i) for i in autour) if f.vivant(moi, t) else None
         dedans = a is not None and a < PRES
         gros = min(3, len(g))
-        expose = dedans and f.avancee(f.lieux[moi][t]) > .1 and not any(k != moi and f.pres(k, f.lieux[moi][t], t, PRES) for k in f.nous)
-        if dedans and perdus > tues and c["p"] <= .4 and not expose and faits["raisons"][:1] and faits["raisons"][0] in RISQUES:
+        ta_mort = next((q for q in g if q[1] == moi), None)
+        chasse = poursuivi(f, ta_mort) if ta_mort and dedans and perdus > tues and c["p"] <= .4 else None
+        seul = lambda t: f.avancee(f.lieux[moi][t]) > .1 and not any(k != moi and f.pres(k, f.lieux[moi][t], t, PRES) for k in f.nous)
+        expose = dedans and seul(t)
+        if chasse:  # le combat se juge quand l'ennemi arrive, pas quand tu fuis déjà
+            la, k = chasse["t"], chasse["k"]
+            place = (f.lieux[moi][la], f.lieux[k][la])
+            avant = cote(f, la, place, place[0])
+            suite = {"autour": place, "chutes": g, "heure": ta_mort[0], "vie": chasse["vie"], "secondes": ta_mort[0] - la}
+            if chasse["vie"] <= BASSE:
+                garder("poursuite", False, la, 1.3 * gros * (1 - avant["p"]), cause="blesse", **suite)
+            elif avant["p"] > .4:
+                pass  # rien n'annonçait que ça tournerait mal
+            elif chasse["vers"]:
+                pires = sorted(((r, x) for r, x in avant["raisons"].items() if x < 0), key=lambda r: r[1])
+                garder("mauvais_combat", False, la, 1.3 * gros * (1 - avant["p"]), **faits | {"autour": place, "cote": round(100 * avant["p"]), "arrive": True,
+                       "nous": avant["nous"], "eux": avant["eux"], "vies": avant["vies"], "raisons": raisons(pires)})
+            elif seul(la):
+                garder("poursuite", False, la, 1.3 * gros * (1 - avant["p"]), cause="seul", **suite)
+        elif dedans and perdus > tues and c["p"] <= .4 and ta_mort is None:
+            if c["nous"] < c["eux"]:  # perdu sans y mourir : les meilleurs en ont autant
+                risques.append([t0, c["nous"], c["eux"]])
+        elif dedans and perdus > tues and c["p"] <= .4 and not expose and faits["raisons"][:1] and faits["raisons"][0] in RISQUES:
             if c["nous"] < c["eux"]:  # un risque normal, perdu cette fois : relecture.rappel en parle de temps en temps
                 risques.append([t0, c["nous"], c["eux"]])
         elif dedans and perdus > tues and c["p"] <= .4:
-            garder("mauvais_combat", False, t, gros * (1.3 if mort_vers(t0, fin + 5) is not None else .8) * (1 - c["p"]), **faits)
+            garder("mauvais_combat", False, t, 1.3 * gros * (1 - c["p"]), **faits)
         elif dedans and perdus > tues and c["p"] >= .7 and len(g) >= 2:
             garder("combat_gache", False, t, gros * .8 * c["p"], **faits)
         elif dedans and tues > perdus and len(g) >= 2 and c["p"] <= .45:

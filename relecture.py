@@ -30,13 +30,15 @@ def expliquer(faits, carte, sud, regles, deja, terrain, choix=None):
     faits = {**faits, "lieu": genre}
     erreurs = moteur.points(faits)
     if choix:
-        raison = (choix.get("raisons") or [None])[0] if choix["genre"] == "mauvais_combat" else None
+        raison = (choix.get("raisons") or [None])[0] if choix["genre"] == "mauvais_combat" else {"blesse": "vies", "seul": "seul_a_moins"}[choix["cause"]] if choix["genre"] == "poursuite" else None
         if "nous" in choix:  # un seul compte par mort : celui du choix
             faits |= {"allies": choix["nous"] - 1, "ennemis": choix["eux"]}
         faits["raison"] = raison or choix["genre"]
         placement = {"isolee", "inferiorite", "enchainee"}  # le choix le dit déjà, avec son propre compte
         erreurs = [{"titre": choix["titre"], "texte": choix["conseil"], "mesure": recit.SUJET.get(raison or choix["genre"], "inferiorite")}, *(e for e in erreurs if e["mesure"] not in placement)][:moteur.POINTS]
-    conseil = moteur.choisir(regles, faits, erreurs, deja) if not choix or choix["genre"] != "combat_gache" else None
+    # Une mort échangée a rapporté : aucun conseil de position, qui dirait le contraire du verdict. Reste ce qui répond à une vraie erreur (souls, ult).
+    muet = choix["genre"] == "combat_gache" if choix else faits.get("verdict") == "echangee" and not erreurs
+    conseil = None if muet else moteur.choisir(regles, faits, erreurs, deja)
     if conseil:
         deja.append(conseil["titre"])
     return {"lieu": lieu, "points": erreurs, "conseil": conseil,

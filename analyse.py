@@ -5,7 +5,7 @@ import statistics
 
 from communs import Erreur, horodatage
 
-VERSION = 24              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 25              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -207,7 +207,7 @@ def entourage(moi, t, joueurs, trajets, lieux):
     return {"allies": n[True], "ennemis": n[False], "chez_eux": math.dist(ici, a) - math.dist(ici, b) > MILIEU * math.dist(a, b)}
 
 
-FAUTES = ("mauvais_combat", "retour_trop_vite", "seul_a_moins")      # le choix était mauvais : la mort pouvait s'éviter
+FAUTES = ("mauvais_combat", "poursuite", "retour_trop_vite", "seul_a_moins")      # le choix était mauvais : la mort pouvait s'éviter
 REUSSITES = ("combat_arrache", "combat_rejoint", "avance_prise")
 
 
