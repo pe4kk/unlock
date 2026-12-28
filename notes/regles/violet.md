@@ -145,3 +145,19 @@ Garde le pinceau vers le bas, sous tes pieds ou derrière toi, et saute dessus d
 ▶ [VIOLET movement tech (pinnkpawz), 5:45](https://www.youtube.com/watch?v=WXtUARTbHW8&t=345s)  
 ▶ [VIOLET movement tech (pinnkpawz), 5:00](https://www.youtube.com/watch?v=WXtUARTbHW8&t=300s)  
 ▶ [VIOLET movement tech (pinnkpawz), 6:45](https://www.youtube.com/watch?v=WXtUARTbHW8&t=405s)  
+
+## 11. Contre les capacités, prends Spirit Resilience
+
+*Intermédiaire*
+
+Garde ton build, mais regarde ce qui te tue. Si ce sont surtout des capacités, prends Spirit Resilience vers 20 à 25 min.
+
+**Détails :** Ce que font les Violet de rang Phantom et plus, en décembre 2026 : Spirit Resilience dans 25 % des parties, vers 25 min. Dispel Magic dans 22 % des parties contre Infernus et 16 % contre Shiv, 11 % en général. Counterspell dans 26 % contre Lash, 17 % en général. Metal Skin reste rare, même contre Haze (7 %), et gagne peu : garde-le pour une Haze qui te tue aux balles. C'est une habitude, pas une preuve.
+
+**Erreur fréquente :** Finir la partie sans aucun objet de défense adapté à l'équipe d'en face.
+
+**Corrige :** morts
+
+▶ [How to Position (Midknight), 33:35](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2015s)  
+▶ [10 Tips Paradox (Ando), 1:33](https://www.youtube.com/watch?v=OBudvZQlCpc&t=93s)  
+▶ [You Can't Just Farm (Midknight), 33:35](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=2015s)  

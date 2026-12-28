@@ -185,3 +185,9 @@
 - Preuve du 2026-03-03 : [Midknight, 32:37](https://youtu.be/c32x_V3a6qk?t=1957), très bon contre Drifter et Silver
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 1,7 % des parties de Paradox ; 37 % de victoires sur 212, mais c'est un objet qu'on prend quand on perd
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
+
+**Sur Violet, Spirit Resilience est l'objet de défense adapté le plus acheté parmi Spirit Resilience, Counterspell, Dispel Magic et Metal Skin ; Counterspell monte contre Lash, Dispel Magic contre Infernus et Shiv.**
+- Quand : Quand les capacités te tuent le plus, vers 20 à 25 min.
+- Limites : Une habitude d'achat, pas la preuve que l'objet fait gagner. Metal Skin gagne peu, mais c'est un objet qu'on prend quand on perd.
+- Preuve du 2026-12-28 : deadlock-api, Phantom et plus, du 30/11 au 28/12/2026, 15 454 parties de Violet : Spirit Resilience 25,2 %, Counterspell 17,5 % (25,9 % contre Lash), Dispel Magic 10,9 % (22,0 % contre Infernus, 15,5 % contre Shiv), Metal Skin 3,5 % (7,1 % contre Haze, 37 % de victoires)
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
