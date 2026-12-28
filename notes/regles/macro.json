@@ -92,7 +92,7 @@
   "quoi_faire": "Vide les camps de jungle et casse les caisses pendant tes déplacements.",
   "erreur": "Traverser la carte sans rien prendre.",
   "pour": ["souls20"],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 908, "quoi": "les camps en route"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 255, "quoi": "les caisses en route"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1284, "quoi": "parer les monstres"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 908, "quoi": "parer les monstres"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 255, "quoi": "les caisses en route"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1284, "quoi": "parer les monstres"}],
   "details": "Pare l'attaque de mêlée des monstres : tu les tues plus vite et tu gardes ta vie.",
   "groupe": "Farmer et acheter",
   "niveau": "general",

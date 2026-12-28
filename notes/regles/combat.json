@@ -19,7 +19,7 @@
   "pour": ["degats", "participation"],
   "groupe": "Avant de te battre",
   "niveau": "intermediaire",
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 560, "quoi": "tout est en cooldown, il fallait partir"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1141, "quoi": "attendre que Lash ait utilisé ses dashs"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1955, "quoi": "il ne peut pas te tuer d'un coup : accepte"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 495, "quoi": "Vindicta avec son ult prêt : refuse"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 560, "quoi": "tout est en cooldown, il fallait partir"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1141, "quoi": "attendre que Drifter ait utilisé ses dashs"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 1955, "quoi": "il ne peut pas te tuer d'un coup : accepte"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 495, "quoi": "Vindicta avec son ult prêt : refuse"}],
   "schema": {"type": "duel", "scenes": [{"ton": "mal", "nous": [["toi", 100]], "eux": [["Haze", 70], ["Drifter", 100]], "legende": "Un deuxième ennemi est proche : refuse, même s'il est blessé."}, {"ton": "bien", "nous": [["toi", 100]], "eux": [["Haze", 80]], "legende": "Il est seul, sans dash, et tes compétences sont prêtes : attaque."}]}
  },
  {

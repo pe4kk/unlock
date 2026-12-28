@@ -250,7 +250,6 @@ Garde toujours une place pour un objet qui te sort d'affaire.
 **Corrige :** morts
 
 ▶ [10 Tips Paradox (Ando), 4:29](https://www.youtube.com/watch?v=OBudvZQlCpc&t=269s)  
-▶ [You Can't Just Farm (Midknight), 10:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=655s)  
 ▶ [How to Position (Midknight), 32:30](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1950s)  
 
 ## 18. Au Mid Boss : mur sur le Rejuvenator, bombe dans la fosse
