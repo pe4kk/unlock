@@ -397,19 +397,63 @@ function global(p) {
   const cartes = r.lignes.filter(l => l.carte).map(l => carte(l.carte));
   const textes = r.lignes.map(l => {
     const lien = l.mesure && p.comptee ? lienPour(l.mesure, p.heros, "Voir le conseil", etatDeLane(p)) : null;
-    return el("p", "", el("b", l.nom === "À travailler" ? "or" : l.nom === "Bien joué" ? "bien" : "", `${l.nom} : `), ...riche(l.texte), ...(lien ? [" ", lien] : []), ...(l.choix != null ? [" ", bouton("lien", () => versChoix(l.choix), "Voir la scène")] : []));
+    return el("p", "", el("b", l.nom === "À travailler" ? "or" : l.nom === "Bien joué" ? "bien" : "", `${l.nom === "À travailler" ? "Ce qui a manqué" : l.nom} : `), ...riche(l.texte), ...(lien ? [" ", lien] : []), ...(l.choix != null ? [" ", bouton("lien", () => versChoix(l.choix), "Voir la scène")] : []));
   });
   return Object.assign(el("section", "tuile large global", el("h3", "", r.titre), el("div", cartes.length ? "cote-a-cote" : "", el("div", "", ...textes), cartes.length ? el("div", "cartes-du-resume", ...cartes) : null)), {id: "p-resume"});
 }
-// Ce qu'il faut garder de la partie : une seule chose à faire la prochaine fois, puis pourquoi la revoir. Le bloc fort de la page.
+// Tes avis sur les consignes : {partie: {sujet: 1 utile, -1 pas d'accord}}. Ils restent dans ce navigateur, rien n'est envoyé.
+const AVIS = {};
+try { Object.assign(AVIS, JSON.parse(localStorage.getItem("unlock-avis")) ?? {}); } catch { /* rien de gardé */ }
+function garderAvis() { try { localStorage.setItem("unlock-avis", JSON.stringify(AVIS)); return true; } catch { return false; } }
+function oublierAvis() { for (const id in AVIS) delete AVIS[id]; try { localStorage.removeItem("unlock-avis"); } catch { /* rien à effacer */ } }
+const refus = sujet => { const l = Object.values(AVIS).map(a => a[sujet]).filter(Boolean); return l.filter(v => v < 0).length >= 2 && l.reduce((n, v) => n + v, 0) < 0; };
+// La consigne à montrer : la meilleure que tu n'as pas refusée pour cette partie. Un sujet refusé dans deux parties passe après les autres.
+function consigneDe(p) {
+  const e = p.essentiel ?? {}, avis = AVIS[p.id] ?? {};
+  const l = (e.consignes ?? (e.phrase ? [e] : [])).filter(c => c.phrase || lienPour(c.mesure, p.heros, undefined, etatDeLane(p)));  // sans « consignes » : une analyse gardée d'avant
+  const reste = l.filter(c => !(avis[c.sujet] < 0));
+  return {vide: !l.length, c: reste.find(c => !refus(c.sujet)) ?? reste[0]};
+}
+function versLaScene(p, i) {
+  const deja = idPartie(ouvert) === String(p.id);
+  if (!deja) { retour = null; aller(`partie-${p.id}`); enHaut(0); }
+  chargerPartie(String(p.id)).then(() => setTimeout(() => versChoix(i)));
+}
+// Une seule chose à faire à la prochaine partie, ce qui la justifie, et ton avis. Le même bloc sur l'accueil et dans la partie.
+function consigne(p, dit = "") {
+  const {vide, c} = consigneDe(p), bloc = el("div", "consigne"), avis = AVIS[p.id]?.[c?.sujet], q = p.choix?.[c?.choix], m = p.morts?.[c?.mort];
+  bloc.dataset.partie = p.id; bloc.partie = p;
+  const juger = (sujet, v, texte) => {
+    const a = AVIS[p.id] ??= {};
+    if (v) a[sujet] = v; else delete a[sujet];
+    if (!Object.keys(a).length) delete AVIS[p.id];
+    if (v < 0 && consigneDe(p).c) texte += " En voici une autre.";
+    if (!garderAvis() && v) texte += " Ce navigateur ne garde rien : ton avis sera oublié à la fermeture.";
+    for (const b of document.querySelectorAll(`.consigne[data-partie="${p.id}"]`)) { const ici = b === bloc, neuf = consigne(b.partie, ici ? texte : ""); b.replaceWith(neuf); if (ici) neuf.querySelector(".avis button, .annuler")?.focus({preventScroll: true}); }
+  };
+  const refuses = Object.entries(AVIS[p.id] ?? {}).filter(([, v]) => v < 0).map(([s]) => s);
+  const annuler = refuses.length ? Object.assign(bouton("lien annuler", () => juger(refuses.at(-1), 0, "Ton refus est annulé."), "Annuler mon refus")) : null;
+  const statut = el("p", "dit-avis", dit); statut.setAttribute("role", "status");
+  bloc.append(el("p", "sur", "Ta consigne pour la prochaine partie"));
+  if (!c) { bloc.append(el("p", "but", vide ? "Refais pareil" : "Pas d'autre consigne"), el("p", "", vide ? "Rien de net à corriger dans cette partie." : "Tu n'es d'accord avec aucune. Le détail de tes choix reste dans la partie."), statut, annuler ?? ""); return bloc; }
+  const [n, total] = c.parties ?? [], scene = q?.carte ? bouton("lien", () => versLaScene(p, c.choix), "Voir la scène") : null;
+  bloc.append(el("p", "but", c.phrase ?? lienPour(c.mesure, p.heros, undefined, etatDeLane(p))),
+    el("p", "", ...(c.de === "choix" && q ? [`Ici, à ${horloge(q.heure)} : ${q.titre[0].toLowerCase()}${q.titre.slice(1)}. `, scene] : c.de === "mort" && m ? [`À ${m.temps} : ${m.points[0].titre[0].toLowerCase()}${m.points[0].titre.slice(1)}.`] : c.texte ? [`Ici, ${c.texte}`] : []).filter(Boolean)));
+  if (total >= 3) bloc.append(el("p", "", n > 1 ? `Une erreur du même genre dans ${n} de tes ${total} dernières parties.` : `Une seule fois sur tes ${total} dernières parties : pas encore une habitude.`));
+  if (c.sujet) {
+    const oui = bouton("", () => avis > 0 ? juger(c.sujet, 0, "") : juger(c.sujet, 1, "C'est noté."), "Utile"), non = bouton("", () => juger(c.sujet, -1, "C'est noté."), "Pas d'accord");
+    oui.setAttribute("aria-pressed", avis > 0);
+    const votes = el("div", "avis", oui, non); votes.setAttribute("role", "group"); votes.setAttribute("aria-label", "Ton avis sur cette consigne");
+    bloc.append(votes);
+  }
+  bloc.append(statut, annuler ?? "");
+  return bloc;
+}
+// Ce qu'il faut garder de la partie : la consigne, puis pourquoi la revoir. Le bloc fort de la page.
 function aRetenir(p, q) {
-  const e = p.essentiel ?? {}, c = p.choix?.[e.choix], m = p.morts[e.mort], n = q?.comptee && q.pertinence;
-  if (!p.comptee || !e.de && !n) return null;
-  const lien = e.de === "mesure" ? lienPour(e.mesure, p.heros, undefined, etatDeLane(p)) : null;
-  const quoi = e.de === "choix" ? [el("p", "but", e.phrase), el("p", "", `À ${horloge(c.heure)} : ${c.titre[0].toLowerCase()}${c.titre.slice(1)}. `, c.carte ? bouton("lien", () => versChoix(e.choix), "Voir la scène") : null)]
-    : e.de === "mort" ? [el("p", "but", e.phrase), el("p", "", `À ${m.temps} : ${m.points[0].titre[0].toLowerCase()}${m.points[0].titre.slice(1)}.`)]
-    : lien ? [el("p", "but", lien)] : [el("p", "but", "Refais pareil")];
-  return el("section", "retenir", el("p", "sur", "La prochaine fois"), ...quoi,
+  const n = q?.comptee && q.pertinence;
+  if (!p.comptee || !p.essentiel && !n) return null;
+  return el("section", "retenir", consigne(p),
     n ? el("div", "pourquoi", el("h3", "", n.niveau >= 2 ? "Pourquoi revoir cette partie" : "Pas besoin de la revoir en entier"), jauge(n), el("p", "", n.raisons.length ? n.raisons.map(x => `${x}.`).join(" ") : "Partie sans suspense ni erreur marquante."),
       ...(q.mots_cles ?? []).map(([mot, ton, sens]) => { const b = bouton("mots-cles", () => versPreuve(p, mot, ton, b), el("span", ton, mot), el("span", "sens", `${sens[0].toUpperCase()}${sens.slice(1)}`)); return b; })) : null);
 }
@@ -581,9 +625,9 @@ function jauge(q) {
 }
 const motsCles = mots => el("span", "mots-cles", ...(mots ?? []).map(([mot, ton, sens]) => Object.assign(el("span", ton, mot), {title: sens})));
 const travaille = h => (etat.profil_de?.length ? etat.profil_de : etat.onglets.filter(o => o.heros).map(o => o.titre)).includes(h);  // les héros que tu travailles d'abord
-function rangee(p, phrase) {
+function rangee(p) {
   const b = bouton("rangee", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, portrait(p.heros, 44), el("span", "", el("b", "", p.heros), el("small", "", jour(p))),
-    el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", phrase ? phrase : p.lecon ? `${p.lecon.mot[0].toUpperCase()}${p.lecon.mot.slice(1)} : ${p.lecon.texte[0].toLowerCase()}${p.lecon.texte.slice(1)}` : p.mot || "Voir les explications"));
+    el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", p.lecon ? `${p.lecon.mot[0].toUpperCase()}${p.lecon.mot.slice(1)} : ${p.lecon.texte[0].toLowerCase()}${p.lecon.texte.slice(1)}` : p.mot || "Voir les explications"));
   if (p.mots_cles?.length) b.append(motsCles(p.mots_cles));
   if (p.pertinence && p.comptee) b.append(jauge(p.pertinence));
   b.dataset.partie = p.id;
@@ -591,9 +635,10 @@ function rangee(p, phrase) {
 }
 // La plus récente, avec ce qu'il faut en retenir : ici et sur l'accueil.
 function derniereEnLigne(d) {
-  const p = d.parties[0], q = d.toutes?.find(q => q.id === p.id), t = p.essentiel?.phrase;
-  return q ? rangee(q, t && `La prochaine fois : ${t[0].toLowerCase()}${t.slice(1)}`) : null;
+  const p = d.parties[0], q = d.toutes?.find(q => q.id === p.id);
+  return q ? rangee(q) : null;
 }
+const saConsigne = p => p?.comptee && p.essentiel ? el("section", "retenir", consigne(p)) : null;
 function toutes() {
   const total = etat.toutes ?? [];
   if (total.length < 2) return [];
@@ -1278,7 +1323,7 @@ async function actualiser() {
   $("objectif").replaceChildren(...[fond, image(d.images.cartes?.[monHeros()], null, "affiche"), el("div", "", ...objectif(d))].filter(Boolean));
   for (const id of ["derniere", "profil"]) $(id).hidden = Boolean(suivie);  // en jeu, seulement la partie en cours
   const enLigne = p && (d.toutes ?? []).length > 1 && derniereEnLigne(d);
-  $("derniere").replaceChildren(...(enLigne ? [el("h2", "", "Ta dernière partie"), enLigne] : p ? [el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", `Dernière partie : ${p.heros}`), el("p", "note", jour(p))), bilan(p)), el("section", "tuile large", p.recit ? el("h3", "", p.recit.titre) : null, p.essentiel?.phrase ? el("p", "", el("b", "or", "La prochaine fois : "), ...riche(p.essentiel.phrase)) : null, bouton("principal", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, "Voir cette partie en détail"))] : []));
+  $("derniere").replaceChildren(...(enLigne ? [el("h2", "", "Ta dernière partie"), enLigne, saConsigne(p)].filter(Boolean) : p ? [el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", `Dernière partie : ${p.heros}`), el("p", "note", jour(p))), bilan(p)), el("section", "tuile large", p.recit ? el("h3", "", p.recit.titre) : null, bouton("principal", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, "Voir cette partie en détail")), saConsigne(p)].filter(Boolean) : []));
   $("raccourcis").hidden = Boolean(suivie); $("raccourcis").replaceChildren(...raccourcis(d));
   $("profil").replaceChildren(...profil(d));
   $("avant").replaceChildren(...toutes());

@@ -30,7 +30,7 @@ def publier(bilans, garde):
     return json.dumps([{**relecture.parties(l, REGLES, IMAGES, suivis, objectif, dernier), "attendus": suivis}, [objectif, dernier]])
 def detail(numero):
     b = BILANS.get(numero)
-    return json.dumps(b and relecture.relire(b, REGLES, IMAGES, ()))
+    return json.dumps(b and relecture.relire(b, REGLES, IMAGES, (), BILANS.values()))
 `;
 
 // ------------------------------------------------ la mémoire du navigateur

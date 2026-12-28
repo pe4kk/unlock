@@ -301,6 +301,32 @@ SUJET = {"nombre": "inferiorite", "renforts": "inferiorite", "vies": "morts", "s
          "retour_trop_vite": "enchainee", "seul_a_moins": "isolee"}
 
 
+# La consigne d'après-partie : une situation, puis quoi faire. Les mêmes mots pour le même sujet, d'une partie à l'autre, pour qu'on la reconnaisse.
+CONSIGNES = {"nombre": "Compte avant de te battre. Moins nombreux ? Attends un allié, ou lâche ce combat.",
+             "vies": "Vos vies sont plus basses que les leurs ? Va te soigner avant de te battre.",
+             "souls": "Ils sont plus riches ? Évite le combat de face, prends des souls ailleurs.",
+             "terrain": "Vous êtes chez eux ? N'attaque pas de face : recule pour les faire venir.",
+             "patience": "Rien ne vous donne l'avantage ? Recule, et attends un meilleur moment.",
+             "structure": "Ils sont moins nombreux ? Une structure tout de suite, sinon pousse la wave.",
+             "retour": "Tu viens de revenir en jeu ? Reprends par une wave ou un camp près de chez toi, pas par un combat.",
+             "rejoindre": "Un combat commence pas loin ? Pars tout de suite aider ton équipe.",
+             "seul": "Personne près de toi pour t'aider ? N'avance pas chez eux.",
+             "tard": "Plus la partie dure, plus une mort coûte cher. N'avance pas sans un allié près de toi.",
+             "execution": "Revois ce combat : ta cible, tes sorts et ta place."}
+SUJETS = {"avance_perdue": "structure", "carte_ouverte": "structure", "retour_trop_vite": "retour", "seul_a_moins": "nombre", "combat_sans_toi": "rejoindre", "combat_gache": "execution"}
+SUJETS_DES_MESURES = {"isolee": "seul", "inferiorite": "nombre", "enchainee": "retour", "structures": "structure", "morts": "tard"}  # les mêmes sujets, vus par les chiffres
+
+
+def sujet_du_choix(m):
+    """De quoi parle un choix raté. None pour une réussite."""
+    if m["bien"]:
+        return None
+    if m.get("genre") == "mauvais_combat":  # des renforts plus proches : bientôt plus nombreux, donc la même consigne
+        raison = (m.get("raisons") or ["patience"])[0]
+        return "nombre" if raison == "renforts" else raison
+    return SUJETS.get(m.get("genre"))
+
+
 def raconter_choix(m):
     """{titre, texte, conseil} d'un moment trouvé par decisions.moments. Chaque pourcentage est suivi de ce qui l'explique."""
     f, g = m, m["genre"]

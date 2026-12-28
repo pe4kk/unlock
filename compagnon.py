@@ -452,7 +452,7 @@ class Compagnon:
 
     def relire(self, bilan, regles):
         direct_vu = self.vus.get(bilan["id"])
-        return relecture.relire(bilan, regles, self.images, (self.memoire.lire(f"direct-{bilan['id']}") or []) if direct_vu is None else direct_vu)
+        return relecture.relire(bilan, regles, self.images, (self.memoire.lire(f"direct-{bilan['id']}") or []) if direct_vu is None else direct_vu, list(self.bilans.values()))
 
     def expliquer(self, faits, carte, sud, regles, deja):
         return relecture.expliquer(faits, carte, sud, regles, deja, self.images.get("terrain"))
