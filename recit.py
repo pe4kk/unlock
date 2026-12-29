@@ -309,21 +309,22 @@ def constats(m, classes, vu=None):
                  else f"Ta minimap montrait alors {montres} ennemis sur {vivants} en vie." if montres > 1
                  else f"Ta minimap montrait alors un seul ennemi sur {vivants} en vie, et pas un de ceux qui arrivaient." if not arrivants
                  else f"Ta minimap montrait alors un seul ennemi sur {vivants} en vie.")
+    coups = []  # dit d'abord : c'est ce qu'on cherche en ouvrant une mort
     final, pire = (coup_dit(vu[k], classes) if vu.get(k) else None for k in ("final", "pire"))
     if final and final == pire:
-        l.append(f"Ce qui t'a tué : {final}. C'est aussi ce qui t'a fait le plus mal : {moteur.milliers(vu['pire'][2])} dégâts dans tes 10 dernières secondes, soit {vu['pire'][3]} % de ta vie.")
+        coups.append(f"Ce qui t'a tué : {final}. C'est aussi ce qui t'a fait le plus mal : {moteur.milliers(vu['pire'][2])} dégâts dans tes 10 dernières secondes, soit {vu['pire'][3]} % de ta vie.")
     elif final:
-        l.append(f"Le coup final : {final}.")
+        coups.append(f"Le coup final : {final}.")
     if pire and final != pire:
-        l.append(f"Ce qui t'a fait le plus mal : {pire}, {moteur.milliers(vu['pire'][2])} dégâts dans tes 10 dernières secondes, soit {vu['pire'][3]} % de ta vie.")
+        coups.append(f"Ce qui t'a fait le plus mal : {pire}, {moteur.milliers(vu['pire'][2])} dégâts dans tes 10 dernières secondes, soit {vu['pire'][3]} % de ta vie.")
     elif not pire and m.get("coup"):
         heros, sort, degats, part = m["coup"]
         nom = (classes.get(sort) or classes.get(sort.removesuffix("_dot")) or [None])[0]
         if sort.startswith("citadel_weapon") or nom == "Gun Damage":
-            l.append(f"Ce qui t'a fait le plus mal : les tirs de {heros}, au moins {moteur.milliers(degats // 50 * 50)} dégâts dans tes 30 dernières secondes, soit {part} % de ta vie.")
+            coups.append(f"Ce qui t'a fait le plus mal : les tirs de {heros}, au moins {moteur.milliers(degats // 50 * 50)} dégâts dans tes 30 dernières secondes, soit {part} % de ta vie.")
         elif nom:
-            l.append(f"Ce qui t'a fait le plus mal : {nom} ({heros}), au moins {moteur.milliers(degats // 50 * 50)} dégâts dans tes 30 dernières secondes, soit {part} % de ta vie.")
-    return " ".join(l)
+            coups.append(f"Ce qui t'a fait le plus mal : {nom} ({heros}), au moins {moteur.milliers(degats // 50 * 50)} dégâts dans tes 30 dernières secondes, soit {part} % de ta vie.")
+    return " ".join(coups + l)
 
 
 def points_forts(b):
@@ -464,7 +465,7 @@ def preciser(m):
             return {"precis": " ".join([*qui, f"L'allié le plus proche, {allie}, était à {metres} m : trop loin pour t'aider."])}
     if g == "combat_gache" and s.get("tueur") and s["tueur"][1] >= max(2, s["tueur"][2] / 2):
         nom, n, total = s["tueur"]
-        return {"precis": f"{nom} fait les {n} kills." if n == total else f"{nom} fait {n} des {total} kills.", "conseil": f"Le choix d'y aller était bon. Revois comment {nom} a pu vous tuer."}
+        return {"precis": f"{nom} fait les {n} kills." if n == total else f"{nom} fait {n} des {total} kills.", "conseil": f"Le choix d'y aller était bon. Revois comment {nom} a pu tuer plusieurs d'entre vous."}
     if g == "combat_gache" and s.get("premier"):
         return {"precis": "Tu meurs en premier.", "conseil": "Le choix d'y aller était bon. Revois ta place au début du combat."}
     if g in ("avance_perdue", "carte_ouverte"):

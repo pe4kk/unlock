@@ -3,6 +3,7 @@ import base64
 import json
 import unittest
 
+import langue
 import recit
 import replay
 
@@ -93,6 +94,8 @@ class Replay(unittest.TestCase):
 
     def test_meme_coup(self):
         vu = {"final": ["Warden", "citadel_ability_melee_warden"], "pire": ["Warden", "citadel_ability_melee_warden", 700, 45]}
+        for final, attendu in ((["Haze", "citadel_weapon_haze_set"], "The final blow: gunfire from Haze."), (["Warden", "citadel_ability_melee_warden"], "melee from Warden")):
+            self.assertIn(attendu, langue.livre().traduire(recit.constats({}, self.CLASSES, {"final": final})))
         self.assertIn("Ce qui t'a tué : la mêlée de Warden. C'est aussi ce qui t'a fait le plus mal : 700 dégâts", recit.constats({}, {"citadel_ability_melee_warden": ["Melee", ""]}, vu))
 
 
