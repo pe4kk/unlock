@@ -251,7 +251,7 @@
   "niveau": "general",
   "quoi_faire": "Fais un dash, saute pendant le dash, puis maintiens accroupi juste avant de toucher le sol. Refais-le dès que ta stamina revient.",
   "erreur": "Faire un dash, puis finir le trajet en courant.",
-  "details": "Mesuré sur leurs parties : après 7 min, hors combat, les meilleures Violet passent 18 % de leur temps en slide, average 12 %. En slide, ils vont à 14 m/s, contre 7 m/s en courant. Les pentes et les escaliers font aussi glisser. Garde quand même un dash si un ennemi peut être tout près.",
+  "details": "Mesuré après 7 min, hors combat : average passe 12 % de son temps en slide. Chez Violet, 77 joueurs Eternus y passent 16 %, et 160 Emissary et Oracle 13 %. En slide, ils vont à 14 m/s, contre 7 m/s en courant. Les pentes et les escaliers font aussi glisser. Garde quand même un dash si un ennemi peut être tout près.",
   "pour": [],
   "sources": [{"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 0, "quoi": "la vidéo entière sur les déplacements"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 265, "quoi": "les bases"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 2123, "quoi": "garder la vitesse"}],
   "schema": {"type": "suite", "etapes": [["signe dash", "Dash", "Vers là où tu vas"], ["signe saut", "Saute pendant le dash", "Tu vas bien plus loin"], ["signe slide", "Accroupi avant le sol", "Tu glisses au lieu de freiner"], ["signe vitesse", "Saute à la fin du slide", "Tu gardes ta vitesse"]]}
@@ -405,7 +405,7 @@
   "erreur": "Rester pour un dernier objectif et mourir avec tes souls.",
   "pour": ["morts", "enchainee"],
   "sources": [{"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 715, "quoi": "rentrer après un combat gagné"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3243, "quoi": "acheter avant de rejoindre"}],
-  "details": "Fais-le surtout avant un gros objectif. Si une structure est presque tombée et que les ennemis sont morts pour longtemps, finissez-la d'abord.",
+  "details": "Fais-le surtout avant un gros objectif. Si une structure est presque tombée et que les ennemis sont morts pour longtemps, finissez-la d'abord. Mesuré sur Violet après 9 min, quand elle a moins de 40 % de sa vie et peut encore choisir : les Eternus rentrent 57 fois sur 100 et repartent se battre 14 fois. Les Emissary et Oracle : 44 et 24. Ça ne prouve pas que rentrer fait gagner, mais les meilleurs le font plus.",
   "groupe": "Farmer et acheter",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["signe coeur", "Peu de vie", "Et rien de prêt"], ["boutique", "Rentre", "Achète et soigne-toi"], ["rejuvenator", "Reviens", "Prêt pour l'objectif"]]}

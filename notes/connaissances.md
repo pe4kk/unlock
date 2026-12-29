@@ -241,3 +241,20 @@
 - Limites : Une seule vidéo, d'avant le patch du 30/11, qui a retiré le bonus de résistance de l'équipe en retard. Paz y va quand même si son équipe a de bien meilleurs ults.
 - Preuve du 2026-11-26 : [Paz, 19:36](https://youtu.be/2nnVJR_gCqM?t=1176), prendre un Walker de l'autre côté
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
+
+**À moins de 40 % de vie et hors de danger, mieux vaut rentrer à la base que repartir se battre.**
+- Pourquoi : Tu reviens avec toute ta vie, et tes souls deviennent un objet.
+- Quand : Après 9 min, quand plus personne ne t'attaque.
+- Limites : Mesuré sur Violet seulement. Les meilleurs le font plus : ça ne prouve pas que c'est ce qui les fait gagner. Si une structure est presque tombée et que les ennemis sont morts pour longtemps, la finir d'abord.
+- Preuve du 2026-12-15 : [DuckFilms, 11:55](https://youtu.be/AOprsvGL9Ag?t=715), combat gagné mais environ 20 % de vie et un achat possible : rentrer acheter et se soigner
+- Preuve du 2026-12-29 : deadlock-api, Violet, décembre 2026, parties de 25 à 48 min, sous 40 % de vie, 77 Eternus : base 57 % [49 ; 65], combat 14 % [9 ; 20], 174 cas. 160 Emissary et Oracle : base 44 % [39 ; 50], combat 24 % [20 ; 28], 426 cas
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : inchangé
+
+## Déduit
+
+**Après une wave, un camp ou un combat, les Violet Eternus font les mêmes choix que les Emissary et Oracle, mais elles vont plus vite.**
+- Pourquoi : Ce qui les sépare est le temps perdu entre deux actions, plus que l'action choisie.
+- Quand : Pour juger une partie : regarder les secondes entre deux actions avant de reprocher le choix.
+- Limites : Une exception : après un camp, les Eternus enchaînent moins souvent un autre camp (12 % contre 19) et vont plus au combat (54 contre 42). Violet seulement. Les choix fins (quelle lane, quel camp) ne sont pas mesurés.
+- Preuve du 2026-12-29 : deadlock-api, Violet, décembre 2026, parties de 25 à 48 min, temps jusqu'à l'action suivante, 77 Eternus contre 160 Emissary et Oracle : après une wave 13,5 s contre 16,3 ; après un camp 16,2 contre 19,5. Vitesse à pied 9,3 m/s contre 8,7, temps en slide 16 % contre 13
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : inchangé
