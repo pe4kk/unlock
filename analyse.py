@@ -360,7 +360,7 @@ def pire_coup(info, moi, trajets, mort):
 
 def arrivee(moi, joueurs, trajets, t):
     """Trois ennemis ou plus près de toi, quand il y en avait un au plus huit secondes avant : [avant, après, qui a avancé,
-    kills de ton équipe ailleurs pendant ce temps, morts de ton équipe ailleurs]. None sinon.
+    kills de ton équipe ailleurs pendant ce temps, morts de ton équipe ailleurs, les héros qui arrivent, ennemis en vie avant]. None sinon.
     Un fait, pas une faute. « eux », « toi » ou « tous » : qui a réduit la distance avec ceux qui viennent d'arriver."""
     lieu = lambda j, s: trajets.position(j["player_slot"], s) if en_vie(j, s) else None
     loin, pres = lieu(moi, t - RECUL), lieu(moi, t - 2)
@@ -376,9 +376,11 @@ def arrivee(moi, joueurs, trajets, t):
         if k in a:  # sinon il revient tout juste en jeu
             ecart = math.dist(loin, a[k])
             toi, lui = toi + ecart - math.dist(pres, a[k]), lui + ecart - math.dist(loin, b[k])
+    qui_est = {j["player_slot"]: j.get("hero_id") for j in eux}
     ailleurs = [j["team"] == moi["team"] for j in joueurs if j is not moi for d in j.get("death_details") or []
                 if d.get("death_pos") and -RECUL <= d["game_time_s"] - t <= 20 and math.dist(pres, (d["death_pos"]["x"], d["death_pos"]["y"])) > 2 * rayon]
-    return [len(avant), len(apres), "eux" if lui > 0 and lui >= 2 * toi else "toi" if toi > 0 and toi >= 2 * lui else "tous", ailleurs.count(False), ailleurs.count(True)]
+    return [len(avant), len(apres), "eux" if lui > 0 and lui >= 2 * toi else "toi" if toi > 0 and toi >= 2 * lui else "tous", ailleurs.count(False), ailleurs.count(True),
+            [qui_est[k] for k in apres - avant], len(a)]
 
 
 ORIGINES = {"sbires": ("gold_lane_creep", "gold_lane_creep_orbs", "gold_denied"),
@@ -510,12 +512,14 @@ def analyser(partie, compte, noms):
             coup = pire_coup(info, moi, trajets, d)
             m["coup"] = coup and [noms.get(coup[0], "?"), *coup[1:]]
             m["arrivee"] = arrivee(moi, joueurs, trajets, d["game_time_s"]) if m["seconde"] >= FIN_DE_LANE else None
+            if m["arrivee"]:
+                m["arrivee"][5] = [noms.get(h, "?") for h in m["arrivee"][5]]
     chronique = raconter_faits(info, moi, trajets, noms)
     choix = juger_les_choix(info, moi, trajets, lieux, noms, (chronique or {}).get("combats", ()), miennes)
     accorder(miennes, choix["moments"])  # après les mesures : elles comparent des joueurs jugés de la même façon
     return {
         "id": info["match_id"], "date": info.get("start_time") or 0, "duree": horodatage(duree),
-        "heros": noms.get(moi["hero_id"], "?"), "victoire": victoire,
+        "heros": noms.get(moi["hero_id"], "?"), "equipe": moi["team"], "pauses": [[p["game_time_s"], p["pause_duration_s"]] for p in info.get("match_pauses") or [] if p.get("pause_duration_s")], "victoire": victoire,
         "kda": [moi.get("kills") or 0, moi.get("deaths") or 0, moi.get("assists") or 0],
         # Street Brawl, bots, parties privées, annulées ou abandonnées : montrées, mais hors statistiques.
         "comptee": (info.get("game_mode", 1) == 1 and info.get("match_mode", 1) in (1, 4)

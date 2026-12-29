@@ -13,7 +13,7 @@ En français, simplement et court : il ne code pas. Dire la vraie note, ce qui r
 - Aucune pull request sans demande.
 
 ## Code
-- Python 3.11, bibliothèque standard seulement, et JavaScript sans outil. `analyse.py`, `relecture.py`, `recit.py`, `decisions.py`, `pertinence.py`, `moteur.py` et `communs.py` tournent aussi dans le navigateur.
+- Python 3.11, bibliothèque standard seulement, et JavaScript sans outil. `analyse.py`, `relecture.py`, `recit.py`, `decisions.py`, `pertinence.py`, `moteur.py`, `communs.py` et `replay.py` tournent aussi dans le navigateur.
 - `interface/` sert à la fois au PC, à la page publique et à une page privée. `interface/pc.js` : le PC seulement.
 - Un calcul de `analyse.py` change ? Augmenter `VERSION` : les parties sont alors refaites.
 - Un seul compte par sujet : les combats perdus sans toi viennent toujours de `recit.sans_toi`.

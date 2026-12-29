@@ -1,4 +1,13 @@
 // Les Paramètres propres au PC : « Tout est prêt ? », la pop-up, tes héros, mettre à jour et arrêter. La page en ligne ne charge pas ce fichier.
+// Le replay se lit en arrière-plan : on redemande jusqu'à ce qu'il soit prêt.
+window.lireLeReplay = async id => {
+  for (let n = 0; n < 70; n++) {
+    const r = await fetch(`/replay/${id}.json`), d = r.ok ? await r.json() : null;
+    if (d !== "lecture") return d;
+    await new Promise(ok => { setTimeout(ok, n < 6 ? 5000 : 15000); });
+  }
+  return null;
+};
 addEventListener("DOMContentLoaded", () => {  // après apparence.js, qui crée la fenêtre des Paramètres
   const fenetre = $("parametres"), zone = el("div", ""), annonce = el("p", "note"), rappel = el("section", "tuile large");
   zone.id = "pc"; annonce.setAttribute("role", "status"); rappel.id = "a-regler"; rappel.hidden = true;

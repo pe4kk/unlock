@@ -135,7 +135,8 @@ def sans_double(histoire, choix):
 def relire(bilan, regles, images, direct_vu=(), bilans=()):
     """Tout ce que la page montre d'une partie finie. Ce qui a été vu en direct est plus précis : on s'en sert. bilans : ses autres parties, pour savoir ce qui revient."""
     deja, morts, choix = [], [], raconter_les_choix(bilan.get("moments") or [], bilan.get("sud"), images.get("terrain"))
-    for m in bilan["morts"]:
+    replay = bilan.get("replay") or []  # une ligne par mort, vide tant que le replay n'a pas été lu (replay.py)
+    for rang, m in enumerate(bilan["morts"]):
         vus = next((d for d in direct_vu if abs(d["seconde"] - m["seconde"]) <= 4), {})
         faits = {**m["faits"], **{k: v for k, v in vus.items() if v is not None and not (m["faits"].get("verdict") and k in ("verdict", "allies", "ennemis", "chez_eux"))}, "heros": bilan["heros"],
                  "tueur": m["tueur"]}
@@ -143,7 +144,7 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
         faute = choix[m["choix"]] if m.get("choix") is not None and not choix[m["choix"]]["bien"] else None
         morts.append({k: v for k, v in m.items() if k not in ("faits", "film", "coup", "arrivee")} | ({"cadre": cadre, "film": recit.monter(m.get("film"), cadre)} if cadre else {})
                      | expliquer(faits, m["carte"], bilan.get("sud"), regles, deja, images.get("terrain"), faute, not bilan.get("victoire", True) and ((bilan.get("chronique") or {}).get("duree") or math.inf) - m["seconde"] <= PERDUE))
-        morts[-1]["constats"] = recit.constats(m, images.get("classes", {}))
+        morts[-1]["constats"] = recit.constats(m, images.get("classes", {}), replay[rang] if rang < len(replay) else None)
         if faute:
             faute["regle"] = morts[-1]["conseil"]  # un seul conseil pour la mort et pour le choix
     subis = bilan.get("degats_subis")
@@ -152,7 +153,7 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
         subis = {**subis, "sources": [[h, *classes.get(n, [None, None]), d] for h, n, d in subis["sources"]]}
     rates, eux = sum((bilan.get("fautes") or {}).values()), sum(decisions.des_meilleurs((bilan.get("chronique") or {}).get("duree") or 0).values())
     histoire = sans_double(recit.raconter(bilan, images.get("terrain")), choix)
-    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "farm")}, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
+    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "farm", "replay", "equipe")}, "replay": True if replay else None, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
             "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "phases": recit.raconter_phases(bilan, choix, morts), "rappel": rappel(bilan, bilans) if bilan.get("comptee") else None, "essentiel": essentiel(choix, morts, histoire, habitudes(bilan, bilans)), "farm_lu": recit.raconter_farm(bilan)}
 
 

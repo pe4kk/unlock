@@ -278,11 +278,20 @@ def raconter_phases(b, choix, morts):
     return sortie
 
 
-def constats(m, classes):
+def coup_dit(coup, classes):
+    """Le nom d'un coup du replay : « Static Charge (Seven) », « les tirs de Haze »… None si on ne sait pas le nommer."""
+    heros, sort = coup[:2]
+    nom = (classes.get(sort) or classes.get(sort.removesuffix("_dot")) or [None])[0]
+    if sort.startswith("citadel_weapon") or nom == "Gun Damage":
+        return f"les tirs de {heros}"
+    return f"la mêlée de {heros}" if "melee" in sort and nom == "Melee" else f"{nom} ({heros})" if nom else None
+
+
+def constats(m, classes, vu=None):
     """Des faits sur une mort, jamais un reproche : les pros meurent autant quand trois ennemis arrivent d'un coup (relevé le 28 décembre 2026, 3 176 joueurs)."""
     l = []
     if m.get("arrivee"):
-        avant, apres, qui, kills, morts = m["arrivee"]
+        avant, apres, qui, kills, morts = m["arrivee"][:5]
         l.append("Dix secondes avant ta mort, un seul ennemi était à moins de 40 m de toi." if avant else "Dix secondes avant ta mort, aucun ennemi n'était à moins de 40 m de toi.")
         l.append(f"Deux secondes avant, ils étaient {apres}.")
         l.append({"eux": "Ce sont eux qui sont venus vers toi.", "toi": "C'est toi qui es allé vers eux.", "tous": "Vous avez avancé les uns vers les autres."}[qui])
@@ -291,7 +300,23 @@ def constats(m, classes):
             l.append(f"Pendant ce temps, ton équipe fait ailleurs {kills - morts} kills de plus que l'adversaire." if kills - morts > 1 else "Pendant ce temps, ton équipe fait ailleurs un kill de plus que l'adversaire.")
         elif gagne:
             l.append(f"Pendant ce temps, ton équipe prend {butin([(0, 0, n) for n in gagne])}.")
-    if m.get("coup"):
+    vu = vu or {}
+    if m.get("arrivee") and vu.get("carte"):
+        montres, arrivants = vu["carte"]
+        vivants = m["arrivee"][6]
+        l.insert(1, "Ta minimap ne montrait alors aucun ennemi." if not montres
+                 else f"Ta minimap montrait alors {montres} ennemis sur {vivants} en vie, mais aucun de ceux qui arrivaient." if montres > 1 and not arrivants
+                 else f"Ta minimap montrait alors {montres} ennemis sur {vivants} en vie." if montres > 1
+                 else f"Ta minimap montrait alors un seul ennemi sur {vivants} en vie, et pas un de ceux qui arrivaient." if not arrivants
+                 else f"Ta minimap montrait alors un seul ennemi sur {vivants} en vie.")
+    final, pire = (coup_dit(vu[k], classes) if vu.get(k) else None for k in ("final", "pire"))
+    if final and final == pire:
+        l.append(f"Ce qui t'a tué : {final}. C'est aussi ce qui t'a fait le plus mal : {moteur.milliers(vu['pire'][2])} dégâts dans tes 10 dernières secondes, soit {vu['pire'][3]} % de ta vie.")
+    elif final:
+        l.append(f"Le coup final : {final}.")
+    if pire and final != pire:
+        l.append(f"Ce qui t'a fait le plus mal : {pire}, {moteur.milliers(vu['pire'][2])} dégâts dans tes 10 dernières secondes, soit {vu['pire'][3]} % de ta vie.")
+    elif not pire and m.get("coup"):
         heros, sort, degats, part = m["coup"]
         nom = (classes.get(sort) or classes.get(sort.removesuffix("_dot")) or [None])[0]
         if sort.startswith("citadel_weapon") or nom == "Gun Damage":

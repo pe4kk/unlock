@@ -2,12 +2,13 @@
 // Rien n'est envoyé : les parties viennent de deadlock-api.com, et les bilans restent dans la mémoire de ce navigateur.
 const VERSION = new URL(self.location).searchParams.get("v") ?? "", RACINE = new URL("../", self.location);
 const PYODIDE = ["https://cdn.jsdelivr.net/npm/pyodide@314.0.8/", "https://unpkg.com/pyodide@314.0.8/"];
-const MODULES = ["communs.py", "analyse.py", "moteur.py", "recit.py", "pertinence.py", "decisions.py", "relecture.py", "notes/meilleurs.json"];
+const MODULES = ["communs.py", "analyse.py", "moteur.py", "recit.py", "pertinence.py", "decisions.py", "relecture.py", "replay.py", "notes/meilleurs.json"];
 const API = "https://api.deadlock-api.com/v1", A_LA_FOIS = 3;
 const COLLE = `
 import collections, json, sys
 sys.path.insert(0, "/unlock")
-import analyse, relecture
+import analyse, relecture, replay
+REPLAYS = {}
 def preparer(public, atelier):
     global REGLES, IMAGES, NOMS
     p, a = json.loads(public), json.loads(atelier)
@@ -21,7 +22,8 @@ def lire(texte, compte):
 def publier(bilans, garde):
     global BILANS
     l = sorted(json.loads(bilans), key=lambda b: b["date"])
-    BILANS = {b["id"]: b for b in l}
+    BILANS = {b["id"]: b | REPLAYS.get(b["id"], {}) for b in l}
+    l = list(BILANS.values())
     comptees = [b for b in l if b["comptee"]]
     objectif, dernier = json.loads(garde)
     suivis = [h for h, _ in collections.Counter(b["heros"] for b in l[-20:]).most_common(2)]
@@ -31,6 +33,15 @@ def publier(bilans, garde):
 def detail(numero):
     b = BILANS.get(numero)
     return json.dumps(b and relecture.relire(b, REGLES, IMAGES, (), BILANS.values()))
+def demander_replay(numero, maintenant):
+    b = BILANS.get(numero)
+    return json.dumps(replay.demande(b)) if b and replay.a_lire(b, maintenant) else ""
+def lire_replay(numero, fichiers):
+    """Le bilan complété, à garder."""
+    b = BILANS[numero]
+    REPLAYS[numero] = {"replay": replay.lire(b, [f.to_bytes() for f in fichiers], NOMS, IMAGES["classes"])}
+    b |= REPLAYS[numero]
+    return json.dumps(b)
 `;
 
 // ------------------------------------------------ la mémoire du navigateur
@@ -107,13 +118,34 @@ async function lire(compte) {
   if (encore() && nouvelles.length) await publier(true);
 }
 
+// Le replay d'une partie, lu par deadlock-api.com à la demande : on n'envoie que le numéro de la partie. Quelques minutes d'attente, puis le bilan complété est gardé.
+const attendre = ms => new Promise(ok => { setTimeout(ok, ms); });
+async function lireReplay(compte, id) {
+  const py = await demarrer(); await lues;
+  const demande = py.appeler("demander_replay", id, Date.now() / 1000);
+  if (!demande) return false;
+  let r = await fetch(`${API}/matches/demo/query`, {method: "POST", headers: {"Content-Type": "application/json"}, body: demande});
+  if (!r.ok) return false;  // effacé, ou pas encore là : les explications d'avant restent
+  let suivi = await r.json();
+  for (let n = 0; n < 60 && !suivi.result_urls && suivi.status !== "failed"; n++) {
+    if (n) await attendre(n < 6 ? 5000 : 15000);  // déjà lu, il dit « done » sans donner les fichiers : on demande une fois tout de suite
+    r = await fetch(`${API}/matches/demo/query/${suivi.job_id}`);
+    if (r.ok) suivi = {...suivi, ...await r.json()};
+  }
+  if (!suivi.result_urls) return false;
+  const bilan = py.appeler("lire_replay", id, await Promise.all(suivi.result_urls.map(async u => { const f = await fetch(u); if (!f.ok) throw new Error(f.status); return new Uint8Array(await f.arrayBuffer()); })));
+  await memoire("readwrite", async s => { s("bilans").put({version: py.version, bilan}, cle(compte, id)); });
+  return true;
+}
+
 self.onmessage = async ({data: {faire, compte, id, numero}}) => {
   try {
     if (faire === "lire") await lire(compte);
     if (faire === "detail") { const py = await demarrer(); await lues; postMessage({compte, numero, detail: JSON.parse(py.appeler("detail", id))}); }
+    if (faire === "replay") { const py = await demarrer(), lu = await lireReplay(compte, id); postMessage({compte, numero, detail: lu ? JSON.parse(py.appeler("detail", id)) : null}); }
     if (faire === "oublier") { tour++; repartir(); await memoire("readwrite", async s => { s("bilans").clear(); s("divers").clear(); }); }
   } catch (e) {
     console.warn(e);
-    postMessage(faire === "detail" ? {compte, numero, detail: null, erreur: true} : {compte, travail: "", fini: true, erreur: !navigator.onLine ? "Pas de connexion : réessaie quand tu en as une." : e.statut ? "deadlock-api.com, d'où viennent les parties, n'a pas répondu. Réessaie dans un moment." : "L'analyse n'a pas pu démarrer. Réessaie dans un moment."});
+    postMessage(faire === "detail" || faire === "replay" ? {compte, numero, detail: null, erreur: true} : {compte, travail: "", fini: true, erreur: !navigator.onLine ? "Pas de connexion : réessaie quand tu en as une." : e.statut ? "deadlock-api.com, d'où viennent les parties, n'a pas répondu. Réessaie dans un moment." : "L'analyse n'a pas pu démarrer. Réessaie dans un moment."});
   }
 };

@@ -1177,5 +1177,16 @@
 "Ce sont eux qui sont venus vers toi.": "They came to you.",
 "C'est toi qui es allé vers eux.": "You went to them.",
 "Vous avez avancé les uns vers les autres.": "You moved towards each other.",
-"Pendant ce temps, ton équipe prend {}.": "Meanwhile, your team takes {1}."
+"Pendant ce temps, ton équipe prend {}.": "Meanwhile, your team takes {1}.",
+"Je lis le replay pour savoir quel coup t'a tué. Cela prend quelques minutes, tu peux continuer.": "Reading the replay to find out what killed you. It takes a few minutes, you can keep browsing.",
+"Replay lu : le détail de chaque mort est complété.": "Replay read: the details of each death are now complete.",
+"la mêlée de {}": "{1}'s melee",
+"Ce qui t'a tué : {}. C'est aussi ce qui t'a fait le plus mal : {} dégâts dans tes 10 dernières secondes, soit {} % de ta vie.": "What killed you: {1}. It also hurt you the most: {2} damage in your last 10 seconds, or {3}% of your health.",
+"Ce qui t'a fait le plus mal : {}, {} dégâts dans tes 10 dernières secondes, soit {} % de ta vie.": "What hurt you the most: {1}, {2} damage in your last 10 seconds, or {3}% of your health.",
+"Ta minimap ne montrait alors aucun ennemi.": "At that moment, your minimap showed no enemies.",
+"Le coup final : {}.": "The final blow: {1}.",
+"Ta minimap montrait alors {} ennemis sur {} en vie, mais aucun de ceux qui arrivaient.": "At that moment, your minimap showed {1} of the {2} living enemies, but none of those coming at you.",
+"Ta minimap montrait alors {} ennemis sur {} en vie.": "At that moment, your minimap showed {1} of the {2} living enemies.",
+"Ta minimap montrait alors un seul ennemi sur {} en vie, et pas un de ceux qui arrivaient.": "At that moment, your minimap showed only one of the {1} living enemies, and none of those coming at you.",
+"Ta minimap montrait alors un seul ennemi sur {} en vie.": "At that moment, your minimap showed only one of the {1} living enemies."
 }

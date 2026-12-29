@@ -1,4 +1,9 @@
 {
+"Unlock lit maintenant le replay de tes parties récentes, pour dire ce qui t'a vraiment tué.": "Unlock now reads the replay of your recent games, to tell you what really killed you.",
+"Le coup qui t'a tué": "What killed you",
+"quand tu ouvres une partie de moins d'un mois, Unlock lit son replay. Après quelques minutes, chaque mort dit le coup final et ce qui t'a fait le plus mal.": "when you open a game less than a month old, Unlock reads its replay. After a few minutes, each death shows the final blow and what hurt you the most.",
+"Ce que montrait ta minimap": "What your minimap showed",
+"si trois ennemis arrivent d'un coup, la page dit combien d'ennemis ta minimap montrait dix secondes avant ta mort. C'est un fait, pas un reproche.": "if three enemies show up at once, the page says how many enemies your minimap showed ten seconds before your death. It's a fact, not a criticism.",
 "Progresse en lane et en macro": "Get better in lane and in macro",
 "Elle arrive environ 35 secondes après ta mort : qui t'a tué, l'erreur, et quoi faire. Image de test.": "It arrives about 35 seconds after your death: who killed you, the mistake, and what to do. Test image.",
 "Lane, les toutes premières minutes": "Lane, the very first minutes",
@@ -193,8 +198,6 @@
 "Unlock parle anglais": "Unlock speaks English",
 "français ou anglais, au choix dans les Paramètres : la page, les conseils, tes parties, la pop-up et le carnet. Les notes des vidéos sont traduites par l'IA.": "French or English, your choice in the Settings: the page, the tips, your games, the pop-up and the notebook. The video notes are translated by the AI.",
 "Violet : quel objet contre qui": "Violet: which item against whom",
-"Ce qui t'a fait le plus mal": "What hurt you most",
-"environ une mort sur cinq dit maintenant quel sort t'a fait le plus de dégâts, quand les données le prouvent. Et si trois ennemis arrivent d'un coup, la page le dit, sans en faire un reproche.": "about one death in five now says which ability dealt you the most damage, when the data proves it. And if three enemies show up at once, the page says so, without making it a criticism.",
 "Ta partie en trois phases": "Your game in three phases",
 "lane, mid game, late game : ce que tu as bien fait et ce qui est à revoir. Un compliment se mérite : être premier ou deuxième des 12 joueurs de la partie, et nettement devant les autres.": "lane, mid game, late game: what you did well and what to review. Praise is earned: being first or second of the 12 players in the game, and clearly ahead of the others.",
 "Des reproches plus précis": "More precise criticism",

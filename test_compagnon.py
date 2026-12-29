@@ -469,6 +469,28 @@ REGLE = {"pour": [], "titre": "Groupe-toi", "quoi_faire": "q", "erreur": "e",
          "sources": [{"titre": "V", "video": "abc-_FGHIJ1", "seconde": 12}]}
 
 
+class Replay(unittest.TestCase):
+    def test_le_replay_complete_la_partie(self):
+        """La page demande, le téléchargement se fait à part, et la partie complétée est gardée."""
+        with tempfile.TemporaryDirectory() as tmp, mock.patch("builtins.print"), mock.patch.object(c.coach, "DONNEES", Path(tmp)):
+            comp = c.Compagnon({"heros": []}, {}, None, None)
+            bilan = {"id": 5, "date": time.time(), "equipe": 0, "heros": "Violet", "morts": [{"seconde": 600}]}
+            comp.bilans = {5: bilan}
+            reponses = [{"job_id": "a", "status": "done"}, {"status": "done", "result_urls": ["u"] * 4}]
+            with mock.patch.object(c, "api", side_effect=reponses) as api, mock.patch.object(c, "telecharger", return_value=b""), \
+                    mock.patch.object(c.replay, "lire", return_value=[{"final": ["Seven", "x"]}]):
+                comp.telecharger_replay(bilan, 101)
+            self.assertNotIn("101", json.dumps(api.call_args_list[0].args))
+            self.assertTrue(comp.replays[5])
+            memoire = c.Memoire(Path(tmp) / "coach.db")
+            self.assertEqual(memoire.bilans(101)[0]["replay"], [{"final": ["Seven", "x"]}])
+            memoire.base.close()
+            with mock.patch.object(c, "api", side_effect=OSError):  # effacé, ou service en panne : rien ne casse
+                comp.telecharger_replay({**bilan, "id": 6}, 101)
+            self.assertFalse(comp.replays[6])
+            self.assertIsNone(comp.lire_replay(7))
+
+
 class ReglesEnLigne(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()

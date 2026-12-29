@@ -257,7 +257,7 @@ function tri(p) {
 // Ce que dit une mort : la cause, et un seul conseil. Le même que dans « Tes choix » quand un choix y mène.
 function explication(p, m) {
   const [premier, ...autres] = m.points;
-  return [premier ? el("p", "", ...riche(premier.texte)) : null, m.constats ? el("p", "", ...riche(m.constats)) : null,
+  return [premier ? el("p", "", ...riche(premier.texte)) : null, Object.assign(el("p", "constats", ...riche(m.constats ?? "")), {hidden: !m.constats, mort: m.seconde}),
     autres.length ? el("p", "note", `Aussi : ${autres.map(q => q.titre[0].toLowerCase() + q.titre.slice(1)).join(", ")}.`) : null,
     m.conseil ? el("p", "", "Le conseil : ", versConseil(m.conseil.onglet, m.conseil.titre)) : null,
     m.choix != null && p.choix?.[m.choix]?.carte ? el("p", "", bouton("lien", () => versChoix(m.choix), "Voir ce moment dans tes choix")) : null].filter(Boolean);
@@ -282,12 +282,32 @@ function morts(p) {
   montrer(null);
   return el("div", "deux", place, liste);
 }
+// Le replay dit quel coup t'a tué et ce que montrait ta minimap. Il se lit en quelques minutes, une fois par partie : la page s'affiche tout de suite, et ces phrases arrivent ensuite.
+const REPLAYS = new Map();  // ceux demandés depuis l'ouverture de la page
+function attendreLeReplay(p) {
+  if (typeof lireLeReplay !== "function" || p.replay != null || p.inventee || !p.morts.length || Date.now() / 1000 - p.date > 29 * 86400) return null;
+  const mot = el("p", "note replay", "Je lis le replay pour savoir quel coup t'a tué. Cela prend quelques minutes, tu peux continuer.");
+  mot.setAttribute("role", "status");
+  if (!REPLAYS.has(p.id)) REPLAYS.set(p.id, Promise.resolve(lireLeReplay(p.id)).catch(() => null));
+  REPLAYS.get(p.id).then(neuve => {
+    if (!neuve) return mot.remove();
+    PARTIES[p.id] = neuve;
+    if (etat?.parties) etat.parties = etat.parties.map(q => q.id === p.id ? neuve : q);
+    for (const c of mot.closest("section")?.querySelectorAll(".constats") ?? []) {
+      const texte = neuve.morts.find(m => m.seconde === c.mort)?.constats;
+      c.replaceChildren(...riche(texte ?? "")); c.hidden = !texte;
+    }
+    mot.textContent = "Replay lu : le détail de chaque mort est complété.";
+  });
+  return mot;
+}
 // Le bloc « Tes morts » : le compte, ce qui revient, la mort la plus utile si « Tes choix » ne la montre pas déjà, et le reste replié.
 function mortsDeLaPartie(p) {
   const n = p.morts.length, r = p.comptee && revient(p.morts), utile = p.essentiel?.mort, m = p.morts[utile];
   const vue = !m || m.choix != null && m.choix === p.essentiel?.choix;
   return Object.assign(el("section", "tuile large", el("h3", "", "Tes morts"), n ? tri(p) : null,
     r ? el("p", "revient", el("b", "", `${r.n} morts sur ${n} ${r.mot}. `), ...(vue && r.conseil ? ["Le conseil : ", versConseil(r.conseil.onglet, r.conseil.titre)] : [])) : null,
+    attendreLeReplay(p),
     vue ? null : el("div", "mort-utile", el("p", "", el("b", "", `La plus utile à revoir : ${m.temps}, ${m.tueur}. `), constat(m)), ...explication(p, m), carteDUneMort(p, m)),
     n ? plier("morts", n > 1 ? `Tes ${n} morts, une par une` : "Ta mort en détail", morts(p)) : morts(p)), {id: "p-morts"});
 }

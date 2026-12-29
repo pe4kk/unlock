@@ -33,6 +33,7 @@ import langue
 import moteur
 import reglages
 import relecture
+import replay
 from communs import Erreur
 from relecture import a_analyser
 
@@ -60,6 +61,11 @@ def api(chemin, corps=None):
         if r.headers.get("Content-Encoding") == "gzip":
             brut = gzip.decompress(brut)
         return json.loads(brut or b"null")
+
+
+def telecharger(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "deadlock-coach/2.0"}), timeout=60) as r:
+        return r.read()
 
 
 # ---------------------------------------------------------------- Steam (Windows)
@@ -335,6 +341,7 @@ class Compagnon:
         self.echecs, self.sels_envoyes, self.erreur_historique = {}, set(), False
         self.etat, self.prochaines_regles = {}, 0
         self.bilans, self.vus, self.regles = {}, {}, []
+        self.replays = {}  # numéro de partie : « lecture », puis vrai s'il a été lu
         self.images, self.prochaines_images = {"heros": {}, "portraits": {}, "objets": {}}, 0
         self.direct = direct.Direct(config.get("direct", {}), lambda: registre(r"Software\Valve\Steam", "SteamPath"),
                                     lambda: self.compte, self.prevenir)
@@ -465,6 +472,38 @@ class Compagnon:
     def detail(self, numero):
         bilan = self.bilans.get(numero)
         return self.relire(bilan, self.regles) if bilan else None
+
+    def lire_replay(self, numero):
+        """Le détail complété par le replay, « lecture » pendant qu'il se lit, ou None s'il n'y a rien de plus. La page redemande jusqu'à la fin."""
+        bilan = self.bilans.get(numero)
+        if not bilan or numero in self.replays and self.replays[numero] != "lecture":
+            return self.detail(numero) if bilan and self.replays[numero] else None
+        if numero not in self.replays:
+            if not replay.a_lire(bilan, time.time()):
+                return None
+            self.replays[numero] = "lecture"
+            threading.Thread(target=self.telecharger_replay, args=(bilan, self.compte), daemon=True).start()
+        return "lecture"
+
+    def telecharger_replay(self, bilan, compte):
+        """deadlock-api.com lit le replay : quelques minutes d'attente. On n'envoie que le numéro de la partie."""
+        fini = None
+        try:
+            suivi = api("/matches/demo/query", replay.demande(bilan))
+            for n in range(60):
+                if suivi.get("result_urls") or suivi["status"] == "failed":  # déjà lu, il dit « done » sans donner les fichiers
+                    break
+                time.sleep(5 if n < 6 else 15) if n else None
+                suivi |= api(f"/matches/demo/query/{suivi['job_id']}")
+            if suivi.get("result_urls"):
+                fini = replay.lire(bilan, [telecharger(u) for u in suivi["result_urls"]], self.noms, self.images.get("classes", {}))
+                bilan["replay"] = fini
+                memoire = Memoire(coach.DONNEES / "coach.db")  # ce fil a besoin de sa propre connexion
+                memoire.ajouter(compte, bilan)
+                memoire.base.close()
+        except Exception as e:  # effacé, trop récent, ou service en panne : les explications d'avant restent
+            print(f"Partie {bilan['id']} : replay non lu ({type(e).__name__} {e})")
+        self.replays[bilan["id"]] = bool(fini)
 
     def relire(self, bilan, regles):
         direct_vu = self.vus.get(bilan["id"])
@@ -677,6 +716,8 @@ def servir(compagnon, port=PORT):
                 if partie is None:
                     return self.send_error(404)
                 corps, genre = json.dumps(partie).encode(), "application/json"
+            elif m := re.fullmatch(r"/replay/(\d{1,12})\.json", self.path):
+                corps, genre = json.dumps(compagnon.lire_replay(int(m[1]))).encode(), "application/json"
             elif self.path == "/pc.json":
                 corps, genre = json.dumps(compagnon.pc()).encode(), "application/json"
             elif self.path in pages:
