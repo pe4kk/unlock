@@ -291,6 +291,14 @@
 - Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 6:37 et 7:35, facile côté Hidden King, déconseillé côté Archmother sur la lane verte
 - Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
 
+**Farmer ou pousser n'est pas un choix de style : les très bons poussent la wave, prennent un camp tout près, puis reviennent à la wave suivante.**
+- Pourquoi : Une wave poussée oblige un ennemi à venir la défendre. Pendant ce temps, tu es libre de prendre un camp, une structure ou d'aider ailleurs.
+- Quand : Après 9 min. Le camp choisi est à environ 60 m de la wave.
+- Limites : L'avance de l'équipe, la vie et le nombre d'ennemis en vie changent très peu la part de push. La place des waves et ce que montre la minimap ne sont pas mesurés, or Average s'en sert. Ils gagnent plus souvent, ce qui joue aussi sur leur place sur la carte.
+- Preuve du 2026-12-03 : [Average, 8:24](https://youtu.be/-lL1fJ9zhVw?t=504), wave poussée : le défenseur doit aller au Walker, sans savoir où tu es
+- Preuve du 2026-12-29 : deadlock-api, décembre 2026, 90 parties de Lomein, 1 933 choix entre wave et camp, contre 826 joueurs Emissary et Oracle sur les mêmes héros. Après une wave : camp 29 % contre 25, retour à la base 5 % contre 11. En retard de plus de 2 000 souls, leurs waves poussées sont dans la moitié ennemie 32 % du temps contre 20
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : inchangé
+
 ## Déduit
 
 **Après une wave, un camp ou un combat, les Violet Eternus font les mêmes choix que les Emissary et Oracle, mais elles vont plus vite.**
