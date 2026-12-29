@@ -12,6 +12,10 @@
       "jour": "2026-12-29",
       "resume": "Unlock lit maintenant le replay de tes parties récentes, pour dire ce qui t'a vraiment tué.",
       "points": [
+        ["Sous le mid à 10 minutes", "six grosses caisses et deux petites : environ 600 souls en 10 secondes. Vérifié dans 11 parties Eternus, quelqu'un les prend à chaque fois."],
+        ["La boucle de caisses du mid", "le petit trajet que les Eternus font entre deux waves, dessiné sur la carte : 200 souls en 12 secondes."],
+        ["Quatre autres conseils de farm", "quand faire un tour court ou long, les grosses caisses, les statues dorées, et quand voler les caisses d'en face."],
+        ["Valeur des caisses corrigée", "26 souls à 3 minutes, et pas 24 : mesuré dans les parties, pas seulement lu dans les notes de patch."],
         ["Le coup qui t'a tué", "quand tu ouvres une partie de moins d'un mois, Unlock lit son replay. Après quelques minutes, chaque mort dit le coup final et ce qui t'a fait le plus mal."],
         ["Ce que montrait ta minimap", "si trois ennemis arrivent d'un coup, la page dit combien d'ennemis ta minimap montrait dix secondes avant ta mort. C'est un fait, pas un reproche."]
       ]
@@ -121,9 +125,9 @@
     ["Un bilan de lane à 9 minutes", "souls, sbires et morts face à tes adversaires directs"]
   ],
   "nouveaux": [
-    ["Le combo principal : bombe, Swap, mur, Carbine", "Paradox, étape par étape"],
-    ["Arrête ta wave avec ta peinture", "Violet, étape par étape"],
-    ["Orbe disputée : mets-toi devant, puis frappe-la", "Lane, étape par étape"],
-    ["L'Urn : tous ensemble, puis on recule", "Macro, étape par étape"]
+    ["À 10 minutes, descends sous le mid : 600 souls en 10 secondes", "Macro, vu dans 11 parties Eternus sur 11"],
+    ["Au mid : la boucle de caisses derrière ton Guardian", "Lane, dessinée sur la carte"],
+    ["Leur wave est sous leur Guardian ? Vole leurs caisses", "Lane, avancé"],
+    ["Statue dorée sur ton chemin ? Casse-la toujours", "Macro, un bonus pour toute la partie"]
   ]
 }

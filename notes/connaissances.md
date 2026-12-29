@@ -15,13 +15,14 @@
 **Les caisses apparaissent à 3:00.**
 - Pourquoi : Un joueur les ramasse pendant que l'autre tient la lane : à deux, vous prenez plus de souls.
 - Quand : À 3:00, casse celles sur ton chemin. Vers 6:00, un des deux fait le grand tour.
-- Limites : Celles des tunnels n'arrivent qu'à 5:00 (patch du 16/09). Une caisse cassée revient en 2 min 45 (patch du 29/11). Au mid, un court trajet suffit, environ 30 secondes : il y a beaucoup de caisses à côté (Shotty, 20:18). Depuis le 26/11, une caisse vaut 18 + 2 par minute : 24 à 3:00 au lieu de 28. Shotty conseille maintenant d'attendre plutôt 6:00.
+- Limites : Celles des tunnels n'arrivent qu'à 5:00 (patch du 16/09). Une caisse cassée revient en 2 min 45 (patch du 29/11). Au mid, un court trajet suffit, environ 30 secondes : il y a beaucoup de caisses à côté (Shotty, 20:18). Valeur mesurée fin décembre : 26 souls à 3:00, 30 à 5:00, 40 à 10:00, 60 à 20:00, soit 2 de plus que la formule des notes de patch (18 + 2 par minute). Shotty conseille maintenant d'attendre plutôt 6:00.
 - Preuve du 2026-10-12 : [Average, 19:38](https://youtu.be/gqufCrjMaOY?t=1178), caisses à 3:00 (tableau lu à l'image)
 - Preuve du 2026-10-07 : [Shotty, 7:23](https://youtu.be/SNmByf4pHHs?t=443), les caisses à 3 minutes
 - Preuve du 2026-05-22 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/670617878982034052), apparition repoussée de 2 à 3 minutes
 - Preuve du 2026-12-03 : [Shotty, 6:28](https://youtu.be/TD8fyjmrcDw?t=388), attendre plutôt 6 minutes pour le grand tour
 - Preuve du 2026-11-26 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/680768104678032838), caisse de 23 + 1,8 à 18 + 2 par minute
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : confirmé
+- Preuve du 2026-12-29 : deadlock-api, événements de 11 parties Eternus de décembre 2026, premières caisses cassées à 3:00 ; valeur de 26 souls à 3:00
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
 
 **Le bridge buff apparaît à 5:00.**
 - Pourquoi : Shotty l'estime à un objet de 1 600 souls.
@@ -126,6 +127,30 @@
 - Preuve du 2026-12-28 : fiches du jeu (deadlock-api, generic-data), parts par joueur : 1,25 ; 0,575 ; 0,283 ; 0,175 ; 0,11 ; 0,083
 - Preuve du 2026-11-01 : [Ghoul, 4:29](https://youtu.be/cf85nPXOSSQ?t=269), 125 % seul, 55 % à cinq
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : confirmé
+
+**Une grosse caisse (Tough Crate) rapporte le double d'une petite, et revient 2 min 45 après.**
+- Pourquoi : Deux petites sur le chemin valent un détour vers une grosse.
+- Quand : À chaque trajet de caisses.
+- Limites : La vidéo, plus ancienne que le patch du 30/10, dit 3 minutes de retour et des valeurs un peu plus hautes.
+- Preuve du 2026-12-29 : deadlock-api, événements de 11 parties Eternus de décembre 2026, 53 souls contre 26 ou 27 vers 3 à 4 min, 82 contre 40 à 10 min, 121 contre 60 à 20 min ; retours les plus courts autour de 167 s
+- Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 0:27, le double d'une caisse normale, au coup de poing chargé
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
+
+**Sous la mid lane, six grosses caisses et deux petites apparaissent à 10:00.**
+- Pourquoi : Environ 600 souls en une dizaine de secondes, pour un seul joueur.
+- Quand : À 10 minutes, avant l'ennemi.
+- Limites : Près du Mid Boss. L'heure exacte vient de la vidéo ; dans les parties, personne ne les casse avant 10:38. La note de Helium inversait les nombres (deux grosses, quatre petites).
+- Preuve du 2026-12-29 : deadlock-api, événements de 11 parties Eternus de décembre 2026, prises dans les 11 parties, la première fois entre 10:38 et 17:28, 11:50 au milieu ; places et sortes lues sur la carte du jeu
+- Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 0:49 et 9:29, pas avant 10 minutes
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
+
+**Les statues dorées donnent un petit bonus permanent, plus gros à partir de 10 puis de 30 minutes.**
+- Pourquoi : Les bonus s'additionnent toute la partie.
+- Quand : En passant, sans détour.
+- Limites : Ce qu'elles rapportent en victoires n'est pas mesuré.
+- Preuve du 2026-12-29 : fiches du jeu (deadlock-api, generic-data), bonus « permanent_pickup », puis lv2 à 10 min et lv3 à 30 min
+- Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 0:22 et 18:50, bonus permanents qui montent avec le temps
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
 
 ## Probable
 
@@ -249,6 +274,22 @@
 - Preuve du 2026-12-15 : [DuckFilms, 11:55](https://youtu.be/AOprsvGL9Ag?t=715), combat gagné mais environ 20 % de vie et un achat possible : rentrer acheter et se soigner
 - Preuve du 2026-12-29 : deadlock-api, Violet, décembre 2026, parties de 25 à 48 min, sous 40 % de vie, 77 Eternus : base 57 % [49 ; 65], combat 14 % [9 ; 20], 174 cas. 160 Emissary et Oracle : base 44 % [39 ; 50], combat 24 % [20 ; 28], 426 cas
 - Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : inchangé
+
+**Au mid, la boucle de caisses derrière son Guardian rapporte environ 200 souls en 12 secondes avant 10 minutes.**
+- Pourquoi : Elle tient entre deux waves.
+- Quand : Wave morte, vie correcte.
+- Limites : Trajet vu dans 8 parties sur 11, pas dans toutes. Une habitude, pas la preuve qu'elle fait gagner.
+- Preuve du 2026-12-29 : deadlock-api, événements de 11 parties Eternus de décembre 2026, 19 passages dans 8 parties, des deux équipes ; milieu : 196 souls, 12 s
+- Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 8:37, une ruelle, une grosse caisse, un bâtiment, sans soin sur le trajet
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
+
+**De 3 à 10 minutes, Hidden King prend plus de caisses chez l'ennemi qu'Archmother : 17 % de ses souls de caisses contre 11 %.**
+- Pourquoi : D'après la vidéo, le théâtre et Fairfax Plaza ont plus de sorties.
+- Quand : Wave poussée sous leur Guardian.
+- Limites : 11 parties seulement, et de gros écarts d'une partie à l'autre (4 à 42 % côté Hidden King, 0 à 18 % côté Archmother).
+- Preuve du 2026-12-29 : deadlock-api, événements de 11 parties Eternus de décembre 2026, 6 738 souls sur 38 982 côté Hidden King, 4 737 sur 44 825 côté Archmother
+- Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 6:37 et 7:35, facile côté Hidden King, déconseillé côté Archmother sur la lane verte
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
 
 ## Déduit
 

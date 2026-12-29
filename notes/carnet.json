@@ -29,7 +29,7 @@
    "macro",
    "economie"
   ],
-  "empreinte": "79f93a8f328d"
+  "empreinte": "98e1339d9d74"
  },
  {
   "id": "OBudvZQlCpc",
@@ -128,6 +128,22 @@
   "empreinte": "434e2dbfd0f1"
  },
  {
+  "id": "iS4OcsMWOZ0",
+  "titre": "Lomein Gets 15 Kills In 15 Minutes Against Pro Team!",
+  "chaine": "Lomein",
+  "publiee": "",
+  "duree": null,
+  "vu": 300,
+  "statut": "a_voir",
+  "notes": 20,
+  "themes": [
+   "build",
+   "combat",
+   "positionnement"
+  ],
+  "empreinte": "d86606d8c1de"
+ },
+ {
   "id": "qdhDH57b-vw",
   "titre": "Your Lane Has 2 Healing Bats You're Not Using (Deadlock)",
   "chaine": "Mightycookie",
@@ -158,6 +174,22 @@
    "mecanique"
   ],
   "empreinte": "c6210262ff48"
+ },
+ {
+  "id": "y3iQ9s8FkKY",
+  "titre": "How Pros Run Boxes in the New Map (Updated With Healing Bats)",
+  "chaine": "LordNM",
+  "publiee": "",
+  "duree": null,
+  "vu": 1200,
+  "statut": "vue",
+  "notes": 56,
+  "themes": [
+   "economie",
+   "lane",
+   "mouvement"
+  ],
+  "empreinte": "f4787a2055d7"
  },
  {
   "id": "z_qu1o2SxIc",

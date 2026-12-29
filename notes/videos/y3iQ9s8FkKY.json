@@ -1,0 +1,1219 @@
+{
+ "video": {
+  "id": "y3iQ9s8FkKY",
+  "titre": "How Pros Run Boxes in the New Map (Updated With Healing Bats)",
+  "chaine": "LordNM",
+  "publiee": "",
+  "duree": null,
+  "vues": null,
+  "statut": "vue",
+  "essais": 0,
+  "erreur": null,
+  "imposee": 1,
+  "vu_jusqua": 1200,
+  "resumes": [
+   {
+    "debut": 0,
+    "fin": 600,
+    "modele": "gemini-helium",
+    "resume": "Cette vidéo de 10 minutes est un guide complet sur les box runs dans Deadlock depuis la mise à jour ayant ajouté les heavy boxes (Tough Crates), les bonus de statues revus et les healing bats (Healing Snacks). L'auteur explique d'abord les mécaniques de base, la valeur en souls des caisses lourdes, les bonus permanents des statues ainsi que tous les timings d'apparition et de réapparition. Il insiste ensuite sur le moment idéal pour lancer une route dès 3:00 si on est bas en vie plutôt que de rentrer à la base, tout en rappelant de prévenir son coéquipier et de revenir pour son camp à 3:30. Il fournit deux commandes console utiles pour s'entraîner en sandbox à repérer les spawns des heavy boxes et des healing bats. La suite détaille méthodiquement les routes optimisées sur la green lane (côté Archmother par le théâtre rapportant environ 700 souls, et côté Hidden King par l'église et Chinatown en recommandant de la faire à l'envers), ainsi que sur la blue lane où il faut éviter de voler le théâtre à son green laner. Enfin, il aborde les invades de caisses : très faciles et sûrs côté Amber avec la priorité, mais risqués et déconseillés côté Sapphire où il préfère sécuriser ses propres spawns, sans oublier les quatre heavy/normales importantes sous la mid lane à 10:00.",
+    "deroule": [
+     {
+      "minute": "0:00",
+      "quoi": "Introduction expliquant pourquoi courir les caisses (box runs) depuis la récente mise à jour Deadlock : plus de souls et du soin sans rentrer à la base. Les notes de patch montrent les Tough Crates, les Buff Containers (statues dorées) et les Healing Snacks. Mention d'une vidéo de Poshypop liée en description."
+     },
+     {
+      "minute": "0:14",
+      "quoi": "Présentation des quatre éléments récupérés pendant un box run avec Silver : les heavy boxes, les statues, les caisses normales et les healing bats."
+     },
+     {
+      "minute": "0:22",
+      "quoi": "Affichage des bonus permanents donnés par les statues (qui augmentent avec le temps) : +5 % Max Ammo, +0,5 % Spirit Resist, +3 Spirit Power, +0,2 m Move Speed, +15 Bonus Health, +0,75 % Bullet Resist, +2 % Fire Rate, +0,75 % Cooldown Reduction et +4 % Weapon Damage. Les healing snacks rendent 10 % de vie max. Les heavy boxes exigent un heavy melee, garantissent des souls et rapportent le double des caisses normales (66 souls à 5 min, 86 à 10 min, 126 à 20 min, 166 à 30 min)."
+     },
+     {
+      "minute": "0:33",
+      "quoi": "Section Important Timings. Les healing bats apparaissent pour la première fois à 2:30. Les heavy boxes apparaissent à 3:00 en même temps que les caisses normales."
+     },
+     {
+      "minute": "0:43",
+      "quoi": "Apparitions spécifiques de certaines heavy boxes : celle dans la zone violette (purple goop) apparaît à 5:00, celle en haut du Bell Tower apparaît à 5:00, et celles sous la mid lane apparaissent à 10:00."
+     },
+     {
+      "minute": "0:54",
+      "quoi": "Timers de réapparition : 3 minutes après avoir été cassée pour une heavy box, et 3 minutes après avoir été ramassée pour un healing bat."
+     },
+     {
+      "minute": "0:56",
+      "quoi": "Section When to run boxes? À 3:00, si tu es bas en vie, il vaut mieux faire tes caisses et prendre les bats pour te soigner au lieu de rentrer à la base, afin de revenir avec plus d'or que l'adversaire resté seul."
+     },
+     {
+      "minute": "1:16",
+      "quoi": "Mise en garde contre le jeu passif ou AFK : il faut prévenir son coéquipier avant de quitter la lane. Timing du 3:00 pour revenir à 3:30 faire son camp. Mieux vaut une route rapide quand tu es fort en lane, et une route longue quand tu es low HP pour te soigner."
+     },
+     {
+      "minute": "1:41",
+      "quoi": "Présentation de deux commandes console pour s'entraîner à repérer les spawns : ent_absbox citadel_breakable_prop_tough_crate pour voir les heavy boxes et ent_absbox citadel_pickup_health_float_in_world pour voir les healing bats."
+     },
+     {
+      "minute": "1:58",
+      "quoi": "Route Green lane côté Archmother (Sapphire) : départ près de la heavy box à l'entrée du théâtre, puis enchaînement des caisses et deux soins optionnels au besoin."
+     },
+     {
+      "minute": "2:13",
+      "quoi": "Suite de la route théâtre : heavy boxes en haut des escaliers, utilisation de la corde, prise de deux autres soins dans le coin aux bougies, puis les caisses le long du couloir."
+     },
+     {
+      "minute": "2:31",
+      "quoi": "Fin de la route théâtre : dernière heavy box en sortant, soin optionnel avant la zipline, retour sur la lane avec environ 700 souls gagnées."
+     },
+     {
+      "minute": "2:55",
+      "quoi": "Seconde démonstration rapide de la route Archmother en montrant exactement où passer et comment enchaîner les healing bats si besoin de soin."
+     },
+     {
+      "minute": "3:22",
+      "quoi": "Détour vers le bâtiment Café pour prendre des soins en hauteur en s'agrippant au mur si tu es encore bas en vie, suivi de la dernière heavy box et du retour par zipline."
+     },
+     {
+      "minute": "3:46",
+      "quoi": "Variante rapide dans le théâtre : le créateur précise qu'il prend aussi ces healing bats en plein combat s'il passe à proximité."
+     },
+     {
+      "minute": "3:57",
+      "quoi": "Route Green lane côté Hidden King (Amber) : deux variantes présentées, en partant soit de la zipline vers l'église/souterrain soit directement depuis l'intérieur de l'église."
+     },
+     {
+      "minute": "4:15",
+      "quoi": "Suite de la route Hidden King side : descente vers l'extérieur pour un healing bat qui demande un bon mouvement, puis passage sous le bâtiment et remontée vers les caisses et la heavy box finale."
+     },
+     {
+      "minute": "4:39",
+      "quoi": "Extension possible vers Chinatown en prenant la zipline pour aller chercher d'autres heavy boxes et healing bats sur les toits ou en haut du pont."
+     },
+     {
+      "minute": "4:55",
+      "quoi": "Deuxième variante partant de l'église (bibliothèque), puis passant par l'arche de Chinatown où il faut sauter et faire un mantle pour récupérer le healing bat en hauteur."
+     },
+     {
+      "minute": "5:25",
+      "quoi": "Suite Chinatown : heavy boxes au sol, choix d'ignorer ou prendre les soins en hauteur, puis explication qu'il vaut mieux inverser cette route en partant de la lane via la zipline pour finir près du camp."
+     },
+     {
+      "minute": "5:56",
+      "quoi": "Fin de la route longue (si le coéquipier tient la lane seul) et conseil de la personnaliser selon le timing, par exemple monter à 5:00 chercher les caisses en hauteur."
+     },
+     {
+      "minute": "6:20",
+      "quoi": "Alternative via la boutique (Curiosity Shop / Teleporter) pour casser la heavy box au sous-sol, monter à la corde pour celle du toit et attraper un healing bat avant le retour."
+     },
+     {
+      "minute": "6:37",
+      "quoi": "Section Green lane Hidden King side invade : avantage d'envahir côté Amber après avoir pris la priorité en lane (shove la wave puis partir directement sur la route ennemie)."
+     },
+     {
+      "minute": "6:55",
+      "quoi": "Voies d'évasion lors de l'invade si les ennemis collapse : monter par la corde sur le toit du théâtre, descendre au Secret Shop, ou se cacher dans les passages adjacents."
+     },
+     {
+      "minute": "7:14",
+      "quoi": "Seconde route d'invade en sautant sur le toit après avoir poussé la lane pour commencer le parcours par la heavy box en hauteur."
+     },
+     {
+      "minute": "7:35",
+      "quoi": "Section Green lane Archmother side invade : le créateur déconseille d'envahir depuis ce côté car ses propres caisses sont meilleures et plus sûres. Le mid, le green et un TP yellow peuvent facilement punir un invade profond."
+     },
+     {
+      "minute": "7:55",
+      "quoi": "Démonstration des zones très exposées lors d'un invade profond côté Sapphire où les sorties faciles manquent."
+     },
+     {
+      "minute": "8:11",
+      "quoi": "Route Blue lane côté Archmother (mid) : le métro (subway) ne contient pas de heavy box sur cette partie. Monter à la corde vers le théâtre gâcherait le farm du green laner."
+     },
+     {
+      "minute": "8:37",
+      "quoi": "Alternative mid lane Archmother en évitant le métro : ruelle de caisses, passage vers une heavy box, bâtiment adjacent avec beaucoup de caisses et retour vers la lane (environ 600 souls, sans soins sur le trajet)."
+     },
+     {
+      "minute": "9:18",
+      "quoi": "Rappel sur les caisses de la zone violette (apparition à 5:00) et le soin en hauteur ; le créateur juge les caisses de mid lane plutôt moyennes."
+     },
+     {
+      "minute": "9:29",
+      "quoi": "Zone importante sous la mid lane (près du Mid-Boss) : deux heavy boxes et quatre caisses normales (deux groupes de deux), qui n'apparaissent qu'à 10:00."
+     },
+     {
+      "minute": "9:55",
+      "quoi": "Début de la section Blue lane côté Hidden King : l'auteur indique que le métro (subway) est nettement meilleur de ce côté."
+     }
+    ]
+   },
+   {
+    "debut": 600,
+    "fin": 1200,
+    "modele": "gemini-helium",
+    "resume": "Dans cet extrait en mode Testing Tools avec Silver, le créateur détaille ses routes de caisses et de healing bats sur le mid et la Yellow lane (côtés Hidden King et Archmother), ainsi que des variantes d'invade offensives. Il insiste d'abord sur les embranchements du subway du mid : une route engagée menant jusqu'au Curiosity Shop ennemi ou une sortie courte pour ne pas voler le farm du laner allié sur Yellow lane. Pour la Yellow lane, il distingue systématiquement les chemins rapides orientés farm pur et les détours conditionnels incluant des healing bats quand tu manques de vie, tout en montrant qu'on peut souvent inverser ou adapter l'ordre des salles. Il montre ensuite des invades agressifs, notamment Fairfax Plaza dès 5:00 qui offre de multiples sorties sûres. Enfin, il fait un tour rapide de la majorité des healing bats de la carte (en précisant que le bat du lustre demande la ligne de vue et que leur soin dépend des PV max) avant de rappeler deux règles d'or : ne jamais ignorer les statues dorées en chemin et construire ses propres routes centrées autour des heavy melee boxes et des petites caisses (deux petites équivalant à une grosse).",
+    "deroule": [
+     {
+      "minute": "10:00",
+      "quoi": "Le joueur montre une route de caisses depuis le subway du mid (côté sans théâtre) en passant directement prendre la heavy melee box."
+     },
+     {
+      "minute": "10:12",
+      "quoi": "Il montre l'embranchement vers la droite pour prendre une autre heavy box et précise que s'engager sur ce chemin oblige à commet jusqu'au bout pour voler la heavy box du Curiosity Shop ennemi et y acheter des objets."
+     },
+     {
+      "minute": "10:25",
+      "quoi": "Il remonte par-dessus le Curiosity Shop ennemi et explique qu'à partir de là il faut freestyler : récupérer d'autres caisses en hauteur, revenir en lane, invade, gank, acheter ou prendre un téléporteur."
+     },
+     {
+      "minute": "10:34",
+      "quoi": "Il présente l'alternative vers la gauche du subway vers le tunnel vert mais prévient que ça risque de voler le farm de l'allié sur Yellow lane."
+     },
+     {
+      "minute": "10:48",
+      "quoi": "Il montre les deux healing bats et les heavy boxes de ce tunnel vert puis la zipline menant aux caisses supérieures que le laner Yellow aura probablement déjà prises."
+     },
+     {
+      "minute": "11:02",
+      "quoi": "Il explique sa version courte recommandée : ne pas aller aussi loin dans le tunnel, prendre juste le healing bat si besoin, casser les caisses sur le passage et ressortir vers la rue de mid lane."
+     },
+     {
+      "minute": "11:15",
+      "quoi": "Il casse les caisses et la heavy box restantes dans la rue de mid lane près de Midas & Sons en vérifiant ce que les coéquipiers n'ont pas déjà pris."
+     },
+     {
+      "minute": "11:24",
+      "quoi": "Il compare les caisses du mid et des side lanes : moins rentables au mid mais beaucoup plus proches de la lane pour revenir instantanément ; il juge ce côté un peu meilleur grâce aux healing bats."
+     },
+     {
+      "minute": "11:35",
+      "quoi": "Carton 'BOX ROUTE YELLOW LANE' côté Hidden King : il montre le début de la route au shop avec la petite caisse, un healing bat en hauteur et deux caisses."
+     },
+     {
+      "minute": "11:48",
+      "quoi": "Il indique les deux emplacements principaux de healing bats sur Yellow lane (comme sur Green lane) avant de démarrer l'enchaînement vers la heavy box et le healing bat en sautant."
+     },
+     {
+      "minute": "12:08",
+      "quoi": "Il casse la heavy box près de l'ascenseur vert puis montre l'embranchement soin : si tu manques de vie, prends le healing bat extérieur en hauteur puis redescends prendre celui de la salle verte."
+     },
+     {
+      "minute": "12:23",
+      "quoi": "Il montre la variante rapide sans soin : ignore les détour heal, grimpe tout de suite à la corde pour prendre la heavy box sur le toit et enchaîner efficacement."
+     },
+     {
+      "minute": "12:36",
+      "quoi": "Il redescend par le passage Delivery pour prendre des caisses, un healing bat optionnel et une heavy box en bas, puis remonte par la corde pour freestyler sur le toit."
+     },
+     {
+      "minute": "12:48",
+      "quoi": "Il montre les choix finaux sur les toits : un healing bat dans la pièce ouverte ou un autre à l'extérieur, puis la descente vers une dernière heavy box."
+     },
+     {
+      "minute": "13:06",
+      "quoi": "Il descend l'escalier jusqu'à une autre heavy box et explique qu'on peut finir par le subway si personne ne l'a fait, ou terminer dans le Curiosity Shop ennemi pour voler sa heavy box et acheter."
+     },
+     {
+      "minute": "13:21",
+      "quoi": "Carton 'BOX ROUTE YELLOW LANE' côté Archmother : le joueur présente sa route favorite s'il est bas en vie ou veut farmer des caisses, avec un premier healing bat sur la passerelle et une heavy box."
+     },
+     {
+      "minute": "13:37",
+      "quoi": "Il casse une double caisse, sort par la fenêtre haute vers deux healing bats alignés dans la ruelle et descend sur une heavy box."
+     },
+     {
+      "minute": "13:48",
+      "quoi": "Il montre un double healing bat dans le plafond de l'escalier pour remonter sa vie, et donne une astuce d'efficacité : tirer sur les petites caisses pendant que tu fais une attaque lourde sur la heavy box."
+     },
+     {
+      "minute": "14:02",
+      "quoi": "Il indique le healing bat voisin et les sorties au choix : retourner en lane, prendre la heavy box vers la zipline ou freestyler."
+     },
+     {
+      "minute": "14:15",
+      "quoi": "Il montre le healing bat dans la pièce au lustre, puis la heavy box près de la statue d'Archmother, et souligne qu'on peut jouer toute la route en sens inverse."
+     },
+     {
+      "minute": "14:37",
+      "quoi": "Carton 'BOX INVADE YELLOW LANE' côté Archmother : quand tu mets la pression, traverse les toits près de Radio Station pour voler caisses, heavy box et healing bats ennemis."
+     },
+     {
+      "minute": "14:55",
+      "quoi": "Il montre la décision après le vol du healing bat : continuer en profondeur sur la route ennemie pour tout voler ou repartir prendre les caisses intérieures."
+     },
+     {
+      "minute": "15:10",
+      "quoi": "Il redescend en lane vers le spawn des camps à 4:00 (visible au chrono : Sinner's Sacrifice prêt près de Radio Station) et casse la heavy box adjacente."
+     },
+     {
+      "minute": "15:24",
+      "quoi": "Il ajoute qu'on peut aussi voler le healing bat du balcon vert en hauteur et rappelle de prendre toutes ces routes comme des modèles souples à adapter plutôt qu'un script figé."
+     },
+     {
+      "minute": "15:46",
+      "quoi": "Carton 'BOX INVADE YELLOW LANE' côté Hidden King : à 5:00, il montre l'invade de la salle Fairfax Plaza remplie de caisses, très facile et peu risquée grâce aux nombreuses sorties."
+     },
+     {
+      "minute": "15:59",
+      "quoi": "Il précise la sortie par l'étage avec une heavy box et un healing bat caché dans le lustre."
+     },
+     {
+      "minute": "16:06",
+      "quoi": "Speedrun des emplacements de healing bats avec vitesse boostée en Testing Tools : il commence par les deux bats principaux et le bat haut côté Amber Green."
+     },
+     {
+      "minute": "16:21",
+      "quoi": "Il passe côté Sapphire (Greenwich) et montre rapidement tous les healing bats des couloirs, balcons et de la pièce rouge à double bat."
+     },
+     {
+      "minute": "16:39",
+      "quoi": "Il explique que les healing bats rendent un pourcentage des PV max : vers 30 % de vie, il dit qu'en prenant sept bats tu te retrouves plein PV, d'où l'intérêt de tracer sa route autour d'eux."
+     },
+     {
+      "minute": "16:50",
+      "quoi": "Il montre les bats en hauteur sur les toits, la technique du side-dash pour attraper un bat en bordure, et continue vers les bats du couloir et des lanternes."
+     },
+     {
+      "minute": "17:12",
+      "quoi": "Il constate qu'il y a très peu de healing bats au mid lane puis revient détailler ceux de la Yellow lane près du passage de lane et de la fenêtre haute."
+     },
+     {
+      "minute": "17:23",
+      "quoi": "Il explique comment séquencer proprement les caisses et bats en hauteur de Yellow lane : ne pas monter à la zipline en premier, mais faire la caisse du bas puis le bat en montant pour éviter un aller-retour."
+     },
+     {
+      "minute": "17:41",
+      "quoi": "Il parcourt la suite des bats connectés de la salle verte et des toits et remarque que les positions sont presque symétriques entre les deux côtés de la carte."
+     },
+     {
+      "minute": "18:06",
+      "quoi": "Il termine le tour côté banque (Archmother) avec le double bat dans l'escalier, le bat du balcon et la salle au lustre."
+     },
+     {
+      "minute": "18:22",
+      "quoi": "Il révèle une mécanique précise : le healing bat posé sur le lustre exige la ligne de vue (LOS) pour être récupéré ; il ne peut pas être ramassé à travers le dessous du lustre."
+     },
+     {
+      "minute": "18:33",
+      "quoi": "Il montre les derniers bats symétriques autour d'Archmother et conclut son tour des spawns."
+     },
+     {
+      "minute": "18:45",
+      "quoi": "Conseil final capital : n'oublie jamais de casser les statues dorées sur tes routes, elles s'accumulent et sont extrêmement fortes."
+     },
+     {
+      "minute": "19:00",
+      "quoi": "Il montre l'habitude à prendre : casser la statue dorée juste à côté de chaque heavy box ou avant de sauter vers un double heal sans jamais passer devant."
+     },
+     {
+      "minute": "19:20",
+      "quoi": "Il invite le joueur à créer ses propres routes en mode carte en reliant efficacement toutes les heavy melee boxes, sans négliger les petites caisses (deux petites valent une heavy box) ni les healing bats si tu es bas en vie."
+     },
+     {
+      "minute": "19:43",
+      "quoi": "Écran de vote des héros (Solomon, Nurse Harrow, Baba) où le créateur demande de voter pour Solomon, puis écran de fin de stream."
+     }
+    ]
+   }
+  ]
+ },
+ "fiches": [
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Début ou milieu de partie, tu cherches à optimiser ton farm et ta tenue en lane sans perdre de temps à base.",
+   "conseil": "Intègre des parcours de caisses (box runs) entre tes waves et pendant tes temps morts pour récupérer plus de souls tout en te soignant sur place.",
+   "erreur": "Rester passivement en lane low HP ou rentrer à la base dès qu'on manque de vie.",
+   "passage": "You can now get way more souls doing boxes than previously while also healing up without the need of going back to base.",
+   "seconde": 1,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "La mise à jour permet de gagner nettement plus de souls qu'avant avec les caisses grâce aux Tough Crates et aux Buff Containers, et de se soigner avec les Healing Snacks.",
+   "pourquoi": "Évite des retours à la base coûteux en temps et en farm tout en accumulant des statistiques permanentes.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu planifies une route de farm hors de ta lane.",
+   "conseil": "Ramasse systématiquement les quatre types de ressources présents sur ta route : les heavy boxes, les statues dorées, les caisses normales et les healing bats si tu manques de vie.",
+   "erreur": "",
+   "passage": "The four things you pick up during box runs are heavy boxes, statues, regular boxes and healing bats.",
+   "seconde": 14,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "Les quatre éléments montrés avec Silver dans l'extrait : heavy boxes (cadenas), statues dorées, caisses en bois normales et healing bats verts volants.",
+   "pourquoi": "Combiner ces quatre éléments maximise à la fois tes souls, tes statistiques permanentes et ta régénération.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu passes devant des statues dorées (Buff Containers) lors de tes déplacements.",
+   "conseil": "Casse les statues dorées en priorité pour cumuler des bonus permanents qui évoluent avec la durée de la partie.",
+   "erreur": "Ignorer les statues en pensant qu'elles ne donnent pas de souls.",
+   "passage": "Statues give buffs that scale over time.",
+   "seconde": 22,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Bonus affichés à l'écran : +5 % Max Ammo, +0,5 % Spirit Resist, +3 Spirit Power, +0,2 m Move Speed, +15 Bonus Health, +0,75 % Bullet Resist, +2 % Fire Rate, +0,75 % Cooldown Reduction, +4 % Weapon Damage.",
+   "pourquoi": "Ces buffs sont permanents et montent en puissance au fil de la partie.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu manques de points de vie et tu croises un healing snack (healing bat) flottant.",
+   "conseil": "Tire ou frappe le healing bat pour récupérer instantanément un pourcentage de ta vie maximale.",
+   "erreur": "",
+   "passage": "Healing snacks give 10% max HP.",
+   "seconde": 25,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "Selon la vidéo, chaque healing snack rend 10 % des PV max. Contredit un fait connu.",
+   "pourquoi": "Permet de rester sur la carte et de tenir la lane sans rentrer à la base.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu rencontres une heavy box (caisse renforcée avec un cadenas).",
+   "conseil": "Utilise un heavy melee dessus pour la casser rapidement et empocher des souls garanties.",
+   "erreur": "Tirer sur une heavy box ou mettre un coup de poing léger au lieu d'un heavy melee.",
+   "passage": "Heavy boxes need to be heavy meleed and are guaranteed to drop souls. They give twice the amount of souls as regular boxes.",
+   "seconde": 27,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Une heavy box donne toujours des souls, équivalant au double d'une caisse normale : 66 souls à 5 min, 86 à 10 min, 126 à 20 min, 166 à 30 min.",
+   "pourquoi": "Le rendement est garanti et doublé par rapport aux caisses normales.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Début de la phase de lane avant la troisième minute.",
+   "conseil": "Surveille le chronomètre à 2:30 si tu as pris beaucoup de dégâts tôt en lane pour aller récupérer les premiers healing bats.",
+   "erreur": "",
+   "passage": "The bats, they spawn in 2 minutes and 30 seconds.",
+   "seconde": 36,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "Les healing bats apparaissent pour la première fois à 2:30.",
+   "pourquoi": "Connaître le spawn exact permet d'anticiper un trade risqué ou de se soigner juste avant les caisses à 3:00.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "La partie approche de 3:00.",
+   "conseil": "Prépare ton départ de lane vers les routes de caisses dès 3:00 pour prendre les heavy boxes et les caisses normales dès leur apparition.",
+   "erreur": "",
+   "passage": "The heavy boxes spawn every game at 3 minutes, same time as the boxes.",
+   "seconde": 39,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Les heavy boxes apparaissent à 3:00, en même temps que les caisses normales.",
+   "pourquoi": "Prendre ses caisses tôt donne une avance de souls immédiate et relance plus vite leur timer de réapparition.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "La partie atteint 5:00 près de la zone de brume/boue violette.",
+   "conseil": "Passe dans la zone de purple goop après 5:00 si tu es proche pour casser la heavy box qui vient d'apparaître.",
+   "erreur": "",
+   "passage": "The one in the purple goop spawns at 5 minutes.",
+   "seconde": 43,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "La heavy box située dans la zone violette (purple goop) apparaît pour la première fois à 5:00.",
+   "pourquoi": "Elle n'est pas encore présente lors de la première rotation à 3:00.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "La partie atteint 5:00 près du Chinatown Bell Tower.",
+   "conseil": "Monte en haut du Bell Tower après 5:00 pour récupérer la heavy box et les caisses qui y apparaissent.",
+   "erreur": "",
+   "passage": "The one on the bell tower spawns at 5 minutes.",
+   "seconde": 46,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "La heavy box sur le toit du Bell Tower (près des Sinner's Sacrifice) apparaît à 5:00.",
+   "pourquoi": "Compléter ce point optimise tes rotations à partir de 5 minutes.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "La partie atteint 10:00 autour de la mid lane.",
+   "conseil": "Descends sous la mid lane dès 10:00 pour sécuriser les caisses qui apparaissent dans le souterrain.",
+   "erreur": "Aller chercher les caisses sous la mid lane avant 10:00.",
+   "passage": "The one in the mid lane, like the mid boxes, is the same as before where it's 10 minutes.",
+   "seconde": 49,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Les caisses sous la mid lane n'apparaissent qu'à 10:00.",
+   "pourquoi": "Permet de rentabiliser un passage au mid en début de mid game.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu viens de casser une heavy box ou de prévoir ta prochaine rotation.",
+   "conseil": "Compte exactement 3 minutes après la destruction d'une heavy box avant de planifier un nouveau passage au même endroit.",
+   "erreur": "",
+   "passage": "Heavy boxes respawn 3 mins after being broken.",
+   "seconde": 54,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Le timer de respawn des heavy boxes est de 3 minutes après avoir été cassées.",
+   "pourquoi": "Évite de se déplacer pour rien vers un spot encore vide.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu as déjà utilisé un healing bat pour te soigner.",
+   "conseil": "Mémorise son emplacement et attends 3 minutes après l'avoir ramassé avant de compter dessus de nouveau.",
+   "erreur": "",
+   "passage": "Healing snacks respawn 3 mins after being picked up.",
+   "seconde": 54,
+   "vu": null,
+   "theme": "lane",
+   "importance": 1,
+   "details": "Selon la vidéo, les healing bats réapparaissent 3 minutes après avoir été ramassés. Contredit un fait connu.",
+   "pourquoi": "Permet d'estimer si tu peux compter sur un soin en route lors d'une rotation.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "À 3:00 en phase de lane, tu es bas en vie et tu envisages de rentrer à la base pour reset.",
+   "conseil": "Au lieu de retourner à la base, pars immédiatement faire ta route de caisses et récupère les healing bats sur le chemin pour te soigner et revenir en lane avec plus de souls.",
+   "erreur": "Rentrer systématiquement à la base dès qu'on est bas en vie.",
+   "passage": "If you're low and you want to reset to base you should almost always opt to run the boxes instead and make sure to get the bats to heal.",
+   "seconde": 56,
+   "vu": null,
+   "theme": "lane",
+   "importance": 3,
+   "details": "Montré à 3:00 dans l'extrait : l'objectif est de revenir plus riche que l'adversaire resté seul sur la lane.",
+   "pourquoi": "Un retour à la base ne rapporte rien alors que le box run soigne et génère de l'économie.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "En duo lane, tu décides de partir faire une route de caisses parce que tu es bas en vie ou que tu veux farm.",
+   "conseil": "Préviens toujours ton coéquipier à l'oral ou par ping de ce que tu vas faire et quand tu vas revenir avant de quitter la lane.",
+   "erreur": "Quitter sa lane sans rien dire et laisser son partenaire se battre en 1v2.",
+   "passage": "Don't just leave without saying anything, like don't be a jackass. Tell your teammate what you're doing.",
+   "seconde": 76,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 3,
+   "details": "Évite de jouer de manière trop passive ou AFK en laissant ton allié se faire surprendre seul sans information.",
+   "pourquoi": "L'allié peut adapter son placement et jouer prudemment en attendant ton retour.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu lances une rotation de caisses dès 3:00.",
+   "conseil": "Optimise ton trajet pour être revenu en lane à temps pour faire ton camp de 3:30.",
+   "erreur": "Prendre trop de temps sur une route de caisses et laisser un camp ou des waves partir sans toi.",
+   "passage": "If you do a three-minute box route and come back in time for your 3:30 camp, it's really good.",
+   "seconde": 90,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Synchroniser les caisses de 3:00 avec le retour au camp à 3:30 est très rentable.",
+   "pourquoi": "Enchaîner caisses et camp sans temps mort maximise ton revenu en early game.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu te demandes si tu dois faire une route courte ou longue sur la lane.",
+   "conseil": "Si ton duo ou ton héros est fort en lane et en bonne santé, privilégie une route courte et rapide ; opte pour la route longue uniquement si tu es bas en vie et que tu dois ramasser des soins.",
+   "erreur": "Faire une route trop longue quand ta lane devrait mettre la pression.",
+   "passage": "It's typically better if you're a strong laner to do a fast box route, unless you're low to go heal, you can do the long one.",
+   "seconde": 95,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "L'agressivité en lane reste supérieure au farm passif lorsque tu as l'avantage.",
+   "pourquoi": "Évite de gaspiller ta pression en lane tout en offrant du soin si nécessaire.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu veux t'entraîner en mode Testing/sandbox pour mémoriser l'emplacement de toutes les heavy boxes.",
+   "conseil": "Ouvre la console et entre la commande ent_absbox citadel_breakable_prop_tough_crate pour afficher la boîte de collision des heavy boxes à travers les murs.",
+   "erreur": "",
+   "passage": "ent_absbox citadel_breakable_prop_tough_crate",
+   "seconde": 101,
+   "vu": null,
+   "theme": "reglages",
+   "importance": 1,
+   "details": "Commande affichée à l'écran et testée en jeu : met en évidence chaque heavy box sur la carte.",
+   "pourquoi": "Facilite grandement l'apprentissage visuel des routes optimisées.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu veux repérer facilement l'emplacement des healing bats en mode entraînement.",
+   "conseil": "Ouvre la console et entre la commande ent_absbox citadel_pickup_health_float_in_world pour voir l'emplacement des healing bats.",
+   "erreur": "",
+   "passage": "ent_absbox citadel_pickup_health_float_in_world",
+   "seconde": 107,
+   "vu": null,
+   "theme": "reglages",
+   "importance": 1,
+   "details": "Permet de repérer instantanément la hauteur et le positionnement de chaque soin volant en jeu.",
+   "pourquoi": "Gain de temps pour mémoriser les chemins de soin sans chercher à l'aveugle.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues sur la green lane côté Archmother (Sapphire) et tu as besoin d'un box run complet.",
+   "conseil": "Pars de la heavy box à l'entrée vers le théâtre, traverse la salle principale en cassant les heavy boxes et les caisses, monte à la corde pour la heavy box et le couloir, puis reviens par la zipline.",
+   "erreur": "Attendre passivement en lane au lieu d'aller prendre ce parcours extrêmement rentable.",
+   "passage": "700 souls. You're gonna come back and you're gonna have way more souls than that guy that was just sitting here doing nothing.",
+   "seconde": 118,
+   "vu": "Le joueur exécute le parcours de caisses depuis l'entrée du théâtre, navigue à travers la salle principale, utilise les cordes et les tyroliennes conformément au conseil.",
+   "theme": "economie",
+   "importance": 3,
+   "details": "Cette route rapporte environ 700 souls selon la démonstration avec Silver (à 02:47) et inclut deux soins optionnels dès le début et deux autres en haut dans le coin des bougies.",
+   "pourquoi": "Route très dense en heavy boxes et en soins, proche de la lane.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu traverses le théâtre en étant bas en vie lors de la route Green lane Archmother.",
+   "conseil": "Passe par le coin aux bougies en haut après la corde pour prendre les deux healing bats supplémentaires avant de traverser le grand couloir.",
+   "erreur": "",
+   "passage": "Two more heals in this corner.",
+   "seconde": 141,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "Ces deux soins sont directement intégrés dans le passage du théâtre sans gros détour.",
+   "pourquoi": "Permet de récupérer environ 20 % de PV max en restant sur le trajet de farm.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "À la fin de la route du théâtre côté Archmother, tu es encore trop bas en vie pour retourner combattre.",
+   "conseil": "Au lieu de prendre immédiatement la zipline, grimpe contre le bâtiment Café pour attraper le healing bat en hauteur puis continue vers la dernière heavy box avant de rentrer.",
+   "erreur": "",
+   "passage": "Next heal is right here if you're still low, you come up here and it's right there.",
+   "seconde": 202,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "L'extrait montre un saut et de la prise de hauteur près de l'enseigne Café pour atteindre un soin (voire un autre encore plus haut).",
+   "pourquoi": "Évite de rentrer à la base si un seul soin de plus te permet de rester sur la carte.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Un combat éclate à l'intérieur ou tout près du théâtre alors que tu perds des PV.",
+   "conseil": "Prends les healing bats du théâtre même en plein combat dès que tu te déplaces à proximité.",
+   "erreur": "Considérer les healing bats uniquement comme un outil de farm hors combat.",
+   "passage": "And the heals are insane, I pick them up in fights anyway. If you're ever near them you can pick them up.",
+   "seconde": 228,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Le créateur souligne qu'il les utilise activement en fight pour regagner de la vie rapidement.",
+   "pourquoi": "Un soin rapide de 10 % PV max (selon la vidéo) peut faire basculer un duel ou permettre de survivre.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues sur la green lane côté Hidden King (Amber) et tu veux faire ta rotation.",
+   "conseil": "Choisis ton départ selon ton besoin de soin : prends la zipline pour atterrir en hauteur près du premier soin puis descends vers l'église, ou commence directement par l'intérieur de la bibliothèque.",
+   "erreur": "",
+   "passage": "If you need to heal you can either start in church or like get on the zip so you can be in the air.",
+   "seconde": 237,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Deux départs sont démontrés pour enchaîner ensuite les caisses de l'église, les heavy boxes et éventuellement Chinatown.",
+   "pourquoi": "S'adapte en temps réel à ton niveau de vie et au chemin le plus court.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu passes devant le healing bat extérieur entre l'église et Chinatown sur la route Hidden King.",
+   "conseil": "Soigne tes sauts et ton timing de mouvement pour atteindre le healing bat sans perdre de temps au sol.",
+   "erreur": "Rater son saut vers le bat et s'y reprendre à plusieurs fois.",
+   "passage": "You need to make sure you have the correct movement or you just won't get them.",
+   "seconde": 259,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "Le joueur met en garde sur le fait qu'un mouvement imprécis te fait rater le soin et te ralentit fortement.",
+   "pourquoi": "Maintient un rythme rapide pour revenir à temps sur ta wave.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu traverses l'arche de Chinatown en venant de l'église et tu as besoin de vie.",
+   "conseil": "Effectue un saut suivi d'un mantle sur le toit de l'arche pour attraper le healing bat suspendu au-dessus de la porte.",
+   "erreur": "",
+   "passage": "You just jump and then mantle, go down.",
+   "seconde": 295,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "Démontré deux fois à 05:10 et 05:16 : sauter sur l'arche puis s'accrocher (mantle) permet d'atteindre proprement le soin avant de retomber vers la heavy box.",
+   "pourquoi": "Permet de combiner le soin et la heavy box dans la même fluidité de mouvement.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu fais la route longue côté Hidden King sur la green lane (église et Chinatown).",
+   "conseil": "Fais la route dans l'ordre inverse : pars de la lane via la zipline vers les caisses de Chinatown puis reviens progressivement vers l'église et ta lane.",
+   "erreur": "Faire le chemin dans le sens église vers fond de Chinatown et perdre du temps au retour.",
+   "passage": "So like the route is better if you do it in reverse order than what I first showed you.",
+   "seconde": 345,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Inverser le trajet permet d'enchaîner proprement la dernière heavy box et le healing bat juste avant de retrouver ta lane ou tes camps.",
+   "pourquoi": "Beaucoup plus fluide pour revenir directement sur ta wave en fin de parcours.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu envisages de faire le parcours complet côté Hidden King jusqu'au fond de Chinatown.",
+   "conseil": "Ne lance cette longue route que si ton coéquipier est assez fort pour tenir la lane seul ; si tu atteins 5:00 en route, monte récupérer les caisses supplémentaires en hauteur.",
+   "erreur": "Partir pour la route longue alors que ton partenaire se fait dive ou écraser.",
+   "passage": "That's like the full Thanos long one if your teammate is not leaving, if he's strong enough to stay.",
+   "seconde": 367,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "L'auteur décrit le parcours complet comme une route très longue qui peut être personnalisée selon les besoins et la minute.",
+   "pourquoi": "Évite de sacrifier ta lane et ton allié pour quelques caisses supplémentaires.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu passes près du Teleporter / Curiosity Shop côté Hidden King sur la green lane.",
+   "conseil": "Descends prendre la heavy box devant la boutique, remonte par la corde pour celle qui se trouve sur le toit, puis attrape le healing bat avant de revenir en lane.",
+   "erreur": "",
+   "passage": "You can go down, get this heavy box, you can go up the rope because there's a heavy box here.",
+   "seconde": 380,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "Une variante modulable si tu ne veux pas continuer tout droit dans Chinatown.",
+   "pourquoi": "Ajoute deux heavy boxes faciles et un soin sans trop s'écarter.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues sur la green lane côté Hidden King (Amber), tu as la priorité et tu pousses (shove) la wave sous la tour ennemie.",
+   "conseil": "Enchaîne directement par un invade des caisses ennemies côté Sapphire en entrant par la ruelle de la heavy box vers le théâtre adverse.",
+   "erreur": "Rester passif sur ta lane ou farm tes propres caisses alors que tu pourrais priver l'ennemi de son théâtre très rentable.",
+   "passage": "If I get priority I'll push and I'll invade. Like I will shove in and then I'll just start it right here like this.",
+   "seconde": 397,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "L'auteur trouve que les lanes côté Amber sont beaucoup plus fortes pour envahir et voler le parcours du théâtre ennemi dès qu'on obtient la priorité.",
+   "pourquoi": "Vole des souls et des buffs à l'adversaire tout en augmentant ton avance.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en plein invade des caisses du théâtre ennemi et tu sens que les adversaires arrivent pour te piéger (collapse).",
+   "conseil": "Utilise immédiatement une des multiples sorties : monte tout en haut à la corde pour fuir par le toit, descends tout en bas vers le Secret Shop, ou cache-toi dans les alcôves voisines.",
+   "erreur": "Paniquer et essayer de revenir à pied par l'entrée principale face aux ennemis.",
+   "passage": "If they collapse, there's so many ways to leave. You go up top, you can just walk away, you go all the way down you're on secret shop, hide here.",
+   "seconde": 415,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Le théâtre offre de très nombreuses échappatoires verticales et horizontales qui rendent l'invade très peu risqué.",
+   "pourquoi": "Réduit fortement les chances de mourir tout en forçant les ennemis à perdre du temps.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de shove ta wave et tu veux envahir les caisses adverses de manière alternative.",
+   "conseil": "Passe par les rebords et saute sur le toit pour prendre la heavy box en hauteur et démarrer ton invade par le haut.",
+   "erreur": "",
+   "passage": "I like doing this invade where you end up on their roof. And now that you're on their roof you can start the route from up here.",
+   "seconde": 434,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "Applicable des deux côtés où cette structure est présente : offre une meilleure vue et un accès direct aux heavy boxes du toit.",
+   "pourquoi": "Varie ton point d'entrée pour éviter de croiser immédiatement les ennemis.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues sur la green lane côté Archmother (Sapphire) et tu hésites à aller envahir les caisses adverses.",
+   "conseil": "Ne cherche généralement pas à invade ; reste de ton côté et sécurise d'abord tes propres caisses pour empêcher l'ennemi de te les voler.",
+   "erreur": "Forcer un invade profond dans Chinatown ou l'église où il n'y a aucune sortie facile.",
+   "passage": "On Sapphire green I don't actually want to invade because my boxes are so much better that I would rather secure mine so they can't invade.",
+   "seconde": 455,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Selon l'auteur, les caisses côté Sapphire (théâtre) sont bien meilleures que celles en face, et un invade côté Amber est trop facilement puni par le mid, le green ou une téléportation depuis la yellow lane.",
+   "pourquoi": "Protège une énorme source d'économie fiable sans prendre le risque de mourir profondément en territoire ennemi.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues sur la blue lane (mid) côté Archmother et tu cherches à prendre des caisses entre deux waves.",
+   "conseil": "Évite de prendre le métro (subway) et ne monte surtout pas à la corde pour prendre les caisses du théâtre, sinon tu gâcheras l'économie de ton green laner.",
+   "erreur": "Prendre les caisses du métro puis monter voler le théâtre de son coéquipier de side lane.",
+   "passage": "Unless you go up the rope and then start taking theater, but then you're griefing your green laner really hard.",
+   "seconde": 491,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "Ce côté du métro ne contient pas de heavy box et empiète directement sur la meilleure route de ton allié green.",
+   "pourquoi": "Préserve le farm optimal de ton équipe sans te contenter d'un métro peu rentable.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues mid côté Archmother et tu veux une alternative propre sans gêner la green lane.",
+   "conseil": "Passe par la ruelle latérale près du taxi, prends la heavy box au fond, monte dans le bâtiment adjacent pour récupérer la multitude de caisses normales puis reviens sur ta lane.",
+   "erreur": "S'enfermer dans un métro peu rentable.",
+   "passage": "It's just like a chill one, you know, and you're still next to your lane.",
+   "seconde": 517,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Rapporte environ 600 souls mais ne propose aucun healing bat sur le chemin. L'auteur précise que ce parcours n'est pas garanti si les caisses ne drop pas toutes.",
+   "pourquoi": "Génère un bon revenu tout en restant très proche de la mid lane.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en mid lane autour de 5:00.",
+   "conseil": "Passe éventuellement prendre les caisses de la zone violette (purple goop) qui viennent d'apparaître et le soin en hauteur, sans en faire une priorité absolue.",
+   "erreur": "",
+   "passage": "Mid lane boxes are kind of mid. There's also a heal up there.",
+   "seconde": 558,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "L'auteur considère les caisses classiques autour de la mid lane comme relativement moyennes comparées aux side lanes.",
+   "pourquoi": "Ne gaspille pas trop de tempo sur des caisses secondaires au mid.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "La partie passe les 10:00 et tu tiens la mid lane.",
+   "conseil": "Fais un passage rapide dans le souterrain sous la mid lane (près du Mid-Boss) pour casser les heavy boxes et les caisses normales des deux côtés.",
+   "erreur": "Oublier complètement le souterrain sous la mid lane après 10 minutes.",
+   "passage": "These ones don't spawn until 10 minutes. If you're the guy in the lane you can just do that really quick.",
+   "seconde": 569,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "Contient deux groupes symétriques : au total deux heavy boxes et quatre caisses normales (le créateur dit four heavy melee boxes puis se montre en faire 2 + 4 normales dans l'extrait).",
+   "pourquoi": "C'est un spot très rapide, concentré et efficace dès la 10e minute.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu passes dans le subway du mid pour récupérer les heavy boxes et tu envisages de prendre le couloir de droite.",
+   "conseil": "Si tu choisis l'embranchement de droite dans le subway, engage-toi jusqu'au bout pour voler la heavy box du Curiosity Shop ennemi et acheter au shop avant de ressortir en hauteur.",
+   "erreur": "Prendre une seule heavy box à droite puis rebrousser chemin dans le subway.",
+   "passage": "If you do this route, you need to commit.",
+   "seconde": 612,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Après la première heavy box du subway, le couloir de droite amène à une deuxième heavy box puis au téléporteur et au Curiosity Shop ennemi où tu trouves une troisième heavy box. Une fois en haut par la trappe, freestyle selon la situation (caisses hautes, retour lane, gank ou invade).",
+   "pourquoi": "Faire demi-tour au milieu de ce couloir te fait perdre trop de temps par rapport au gain.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu sors du subway côté mid et tu hésites à entrer dans le tunnel vert sur la gauche vers la Yellow lane.",
+   "conseil": "Évite d'enfoncer toute la route du tunnel vert vers la Yellow lane si ton coéquipier sur place n'a pas encore fait ses caisses. Contente-toi de prendre le healing bat si besoin et ressors vite vers le mid.",
+   "erreur": "Vider profondément la zone de la side lane voisine en passant par le tunnel vert.",
+   "passage": "You might grief your yellow laner... honestly I wouldn't do this deep.",
+   "seconde": 635,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "La sortie gauche mène à une heavy box, deux healing bats et une zipline vers des caisses supérieures. Le créateur précise qu'il ne va généralement pas aussi loin pour ne pas voler les caisses de son laner Yellow.",
+   "pourquoi": "Tu risques de priver ton coéquipier de Yellow lane de son farm tout en perdant du temps sur des caisses souvent déjà prises.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues mid lane et tu te demandes si ta zone de caisses vaut la peine entre deux waves.",
+   "conseil": "Ramasse les caisses proches du mid même si elles rapportent moins que celles des side lanes, et profite du côté doté de healing bats pour rester sur la lane.",
+   "erreur": "Ignorer les caisses du mid en croyant qu'elles ne valent rien, ou aller trop loin vers une side lane.",
+   "passage": "Mid lane boxes aren't as good as the side lane ones, but it's very close to the lane.",
+   "seconde": 684,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Vers Midas & Sons et la sortie du tunnel vert, les caisses sont directement collées à la mid lane, ce qui permet de revenir presque instantanément.",
+   "pourquoi": "La proximité permet de prendre les ressources sans rater la wave suivante, et les healing bats compensent le volume plus faible.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu fais la box route de Yellow lane côté Hidden King et tu arrives à la heavy box du haut près de l'ascenseur vert.",
+   "conseil": "Adapte ton détour selon ta vie : si tu es blessé, prends le healing bat extérieur puis redescends prendre celui de la salle verte ; si tu es full vie, ignore-les et monte immédiatement à la corde.",
+   "erreur": "Prendre systématiquement le même chemin avec les détours soin même à 100 % de vie.",
+   "passage": "If you need to heal, grab this one... If you don't need to heal, be as efficient as possible.",
+   "seconde": 730,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Au bout de la pièce en hauteur côté Hidden King, sortir à la fenêtre donne un bat avant de replonger dans la salle verte pour un second. Sans besoin de soin, escalade la corde à l'intérieur pour atteindre directement la heavy box sur le toit.",
+   "pourquoi": "Éviter les détours de soin inutiles quand tu es plein PV maximise ta vitesse de farm.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu viens de casser la heavy box sur le toit côté Hidden King et tu vois l'ouverture au-dessus du panneau Delivery.",
+   "conseil": "Laisse-toi tomber par l'ouverture Delivery pour attraper la heavy box du bas (et le healing bat si besoin) puis remonte immédiatement par la corde.",
+   "erreur": "Oublier la heavy box située sous l'ouverture Delivery en restant uniquement sur le toit.",
+   "passage": "Heal there if you need again, there's a heavy down there as well, and then go up the rope again.",
+   "seconde": 756,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "En enchaînant le toit, le passage Delivery et le retour par la corde, tu récupères plusieurs petites caisses et la heavy box cachée en bas sans sortir de la zone.",
+   "pourquoi": "La corde te ramène directement au sommet pour continuer vers les trois caisses du toit ou les pièces adjacentes.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu arrives en fin de box route Yellow lane côté Hidden King près de l'escalier descendant.",
+   "conseil": "Descends prendre la heavy box de l'escalier puis termine soit par le subway s'il n'a pas été fait par tes alliés, soit par le Curiosity Shop ennemi pour voler sa heavy box et acheter.",
+   "erreur": "Remonter directement vers ta base ou ta lane sans vérifier la caisse du shop voisin ni le subway.",
+   "passage": "You can end in their secret shop, invade another heavy box, and buy.",
+   "seconde": 791,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "Montré entre 13:06 et 13:20 : la boucle rejoint directement la sortie basse vers le subway et le shop adverse.",
+   "pourquoi": "Tu rentabilises ton achat d'objet en volant une heavy box de plus en chemin.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu arrives sur une heavy melee box qui se trouve à proximité d'une petite caisse ou statue dorée.",
+   "conseil": "Pendant que tu lances ton attaque lourde sur la heavy box, tire en même temps sur la petite caisse voisine pour gagner du temps.",
+   "erreur": "Attendre que la heavy box explose avant de se tourner et d'aller taper la petite caisse.",
+   "passage": "Efficiency is everything, so while you're meleeing this, you should be shooting that.",
+   "seconde": 828,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Montré sur la route Archmother Yellow lane après le double healing bat de l'escalier : tu frappes la heavy box tout en vérifiant et détruisant la petite caisse juste à côté avec ton arme.",
+   "pourquoi": "L'efficacité de farm repose sur le fait d'enchaîner plusieurs actions sans aucun temps mort.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es très bas en vie sur la Yellow lane côté Archmother.",
+   "conseil": "Passe dans l'escalier intérieur côté Archmother pour attraper le double healing bat au plafond, puis rejoins si besoin le bat supplémentaire dans la pièce au lustre.",
+   "erreur": "Back à la fontaine alors que la route Archmother contient largement de quoi se soigner tout en farmant.",
+   "passage": "This is the Thanos part right here, double heal if you're ever low.",
+   "seconde": 828,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "La route Archmother enchaîne un bat sur la passerelle de départ, deux bats alignés dans la ruelle haute après la fenêtre, le double bat dans l'escalier, un bat en face puis celui de la salle du lustre près de la statue.",
+   "pourquoi": "Cette concentration exceptionnelle de healing bats permet de remonter toute ta barre de vie sans devoir retourner à la base.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu veux juste cibler rapidement les heavy boxes côté Archmother sans faire toute la boucle dans l'ordre classique.",
+   "conseil": "Commence près de la statue Archmother et remonte la route en sens inverse en ciblant prioritairement les heavy boxes.",
+   "erreur": "Toujours forcer l'entrée par le même bout de la route même quand tu es juste à côté de la sortie.",
+   "passage": "If you want to only run at the heavies... kind of like reverse order.",
+   "seconde": 861,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "Montré de 14:22 à 14:36 : le passage fonctionne dans les deux sens selon l'endroit d'où tu arrives (lane, spawn ou retour de fight).",
+   "pourquoi": "Adapter le sens de la route évite des détours inutiles selon ta position de départ.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu mets la pression sur les adversaires de Yellow lane et tu es côté Archmother.",
+   "conseil": "Traverse par les toits vers Radio Station pour invade les caisses, la heavy box et les healing bats de l'ennemi. Choisis ensuite de plonger dans leur route ou de redescendre vers la lane pour le spawn du camp.",
+   "erreur": "Rester passif devant la tour ennemie au lieu de vider les toits ennemis entre deux waves.",
+   "passage": "If you're pressing them, I like to invade like this... and you're back in the lane for the camp spawn.",
+   "seconde": 878,
+   "vu": "Le joueur se déplace sur les toits près de Radio Station et détruit les caisses et le contenu ennemi.",
+   "theme": "macro",
+   "importance": 3,
+   "details": "À 15:18, l'écran affiche le chrono à 04:00 et l'alerte de disponibilité du Sinner's Sacrifice près de Radio Station ; le joueur casse la heavy box adjacente juste en retombant vers la lane.",
+   "pourquoi": "En étant devant, voler leurs ressources et leurs soins t'enrichit tout en empêchant l'adversaire de récupérer en vie.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu suis une route de caisses apprise en vidéo pendant une vraie partie.",
+   "conseil": "Utilise les routes connues comme un modèle de base et adapte-les instantanément en fonction de ta vie, du timing et de ce qui a déjà été cassé.",
+   "erreur": "Suivre mécaniquement un trajet noir sur blanc sans réfléchir à l'état de la carte.",
+   "passage": "Take what I'm doing as a template, it's not fully black and white... think for yourselves.",
+   "seconde": 936,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "Le créateur montre qu'après un invade sur Radio Station, tu peux enchaîner sur le balcon vert, plonger au sol ou continuer tout droit vers la salle suivante.",
+   "pourquoi": "Une partie évolue en permanence ; rester rigide fait rater des soins utiles ou des objectifs de lane.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Il est 5:00 de jeu, tu es côté Hidden King sur Yellow lane et tu as de la pression.",
+   "conseil": "Invade la salle Fairfax Plaza ennemie remplie de caisses, puis sors par l'étage en attrapant la heavy box et le healing bat dans le lustre.",
+   "erreur": "Ne pas oser voler cette salle par peur d'être piégé alors qu'elle offre plein d'échappatoires.",
+   "passage": "Invading this is very easy, it's very hard for them to punish you, you have many outs.",
+   "seconde": 947,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "La salle Fairfax Plaza offre énormément de caisses regroupées et de multiples issues (porte latérale, escalier, étage), ce qui rend l'invade difficile à punir. Sortir par le haut mène à une heavy box et un healing bat dans le lustre.",
+   "pourquoi": "Les multiples portes de sortie te permettent de fuir facilement si des ennemis tournent sur toi.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu descends vers 30 % de vie pendant la phase de lane ou une rotation.",
+   "conseil": "Planifie ton trajet autour des healing bats au lieu de retourner à la fontaine : plusieurs bats successifs suffisent à te remettre presque plein PV car le soin est basé sur tes PV max.",
+   "erreur": "Faire un aller-retour à la base dès que tu perds la moitié de ta vie.",
+   "passage": "When you're 30% health, you hit seven bats, you're full HP now because it's based on your max health.",
+   "seconde": 1000,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "Le créateur précise que le soin des healing bats s'échelonne sur les PV max (il donne comme repère : à 30 % de vie, en prenant sept bats tu te retrouves full HP).",
+   "pourquoi": "Garder de la présence sur la carte tout en remontant ta vie évite de perdre du farm et du tempo.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Un healing bat est accroché dans une alcôve en hauteur près d'un toit côté rouge.",
+   "conseil": "Utilise un side-dash latéral devant l'ouverture ou depuis le rebord opposé pour attraper le healing bat sans perdre ta hauteur sur le toit.",
+   "erreur": "Sauter bêtement dans la rue pour ramasser le bat et perdre tout son avantage de hauteur.",
+   "passage": "You can grab that one by doing a side dash.",
+   "seconde": 1015,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "Montré entre 16:54 et 17:02 sur l'arche de toit menant vers la ruelle : tu chopes le bat au vol en passant devant.",
+   "pourquoi": "Tu conserves ta vitesse de rotation et ta position élevée pour enchaîner sur le bâtiment d'en face.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu prends des trades lourds sur la mid lane et tu cherches rapidement des healing bats pour remonter.",
+   "conseil": "Ne compte pas uniquement sur la mid lane pour te régénérer via les healing bats : décale plutôt vers les passages de side lanes si tu as besoin d'une série de soins.",
+   "erreur": "Tourner en rond au mid en cherchant des healing bats inexistants.",
+   "passage": "There's not much towards mid lane.",
+   "seconde": 1032,
+   "vu": null,
+   "theme": "lane",
+   "importance": 1,
+   "details": "Pendant son tour complet de la carte, le créateur note qu'il y a très peu de healing bats directement au mid par rapport aux side lanes très fournies.",
+   "pourquoi": "Les spawns de bats sont largement concentrés sur les extérieurs (Green/Yellow et couloirs reliés).",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu veux récupérer le healing bat placé près de la fenêtre haute de Yellow lane à côté de la zipline.",
+   "conseil": "Ne prends pas ce bat en premier depuis la zipline : passe d'abord casser la heavy box à l'intérieur en bas, remonte attraper ce bat, puis prends celui de l'extérieur ensuite.",
+   "erreur": "Chopper le bat depuis la zipline par réflexe puis redescendre prendre la heavy box et remonter.",
+   "passage": "Don't sequence it like that... get your box, go up, get this bat, then get this heal after.",
+   "seconde": 1043,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Ce séquençage précis (heavy box basse -> bat intérieur près du rebord -> bat extérieur) évite de faire deux fois le même saut ou demi-tour.",
+   "pourquoi": "Un bon ordre d'enchaînement économise plusieurs secondes à chaque rotation de farm.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu changes de côté de la carte entre Archmother et Hidden King et tu cherches tes repères pour les healing bats.",
+   "conseil": "Mémorise les emplacements d'un côté puis applique-les en miroir sur le côté opposé.",
+   "erreur": "Se sentir perdu sur un côté de la carte et oublier de prendre des soins pourtant faciles d'accès.",
+   "passage": "The heals are in similar spots on both sides, it's like mirrored.",
+   "seconde": 1082,
+   "vu": null,
+   "theme": "lane",
+   "importance": 1,
+   "details": "Le joueur montre que la plupart des healing bats (couloirs, doubles bats, salles hautes) sont situés aux endroits symétriques des deux côtés.",
+   "pourquoi": "Ça divise par deux l'effort de mémorisation pour te soigner efficacement quel que soit ton camp.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Tu passes dans la pièce du lustre côté Archmother pour attraper le healing bat posé dessus.",
+   "conseil": "Prends de la hauteur ou un angle donnant la ligne de vue directe (LOS) sur le dessus du lustre pour récupérer le healing bat.",
+   "erreur": "Sauter sous le lustre en boucle en croyant que la zone de ramassage traverse le plafond.",
+   "passage": "Fun fact, you have to get LOS of it, you can't pick it up through it.",
+   "seconde": 1102,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "Le joueur tente d'attraper le bat directement à travers le dessous du lustre et échoue (croix/blocage visible) ; il doit grimper sur le lustre ou se placer en hauteur pour avoir la LOS.",
+   "pourquoi": "Le jeu exige la ligne de vue réelle vers ce healing bat ; le modèle solide du lustre bloque la collecte par en dessous.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu croises une statue dorée pendant ta box route ou juste avant d'aller prendre une heavy box ou un healing bat.",
+   "conseil": "Casse systématiquement chaque statue dorée sur ton chemin au lieu de passer devant. Frappe-la juste avant de faire la heavy box ou de sauter vers un soin.",
+   "erreur": "Ignorer les statues dorées en courant d'une heavy box à l'autre pour gagner une demi-seconde.",
+   "passage": "Please don't forget the statues. These are absolutely broken, they will accumulate.",
+   "seconde": 1130,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "Montré entre 18:55 et 19:19 (bonus +7% Max Ammo visible à 19:14 après une statue cassée). Le joueur insiste lourdement : 'please don't forget the statues'.",
+   "pourquoi": "Les bonus permanents des statues s'accumulent et deviennent déterminants au fil de la partie.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu veux construire tes propres box routes performantes sur la carte.",
+   "conseil": "Entraîne-toi sur la carte pour créer tes propres trajets centrés autour des heavy melee boxes les plus proches, tout en ramassant chaque petite caisse placée sur le chemin.",
+   "erreur": "Courir uniquement d'une heavy box à l'autre en laissant toutes les paires de petites caisses intactes.",
+   "passage": "It has to revolve around getting to each heavy melee box as efficiently as possible while collecting the other boxes... two is the same as a heavy.",
+   "seconde": 1160,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "Le créateur précise la valeur : deux petites caisses rapportent autant qu'une heavy box (à l'écran, petite caisse ~49-50 souls, heavy box visible à ~100-145 selon le timing).",
+   "pourquoi": "Négliger les petites caisses sur le trajet te fait perdre l'équivalent de plusieurs heavy boxes sur une partie complète.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  }
+ ]
+}

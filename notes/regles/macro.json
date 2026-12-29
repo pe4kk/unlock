@@ -100,6 +100,28 @@
   "quand": [{"part_farm": [0, 70], "duree": [180, null]}, {"raison": ["souls"]}]
  },
  {
+  "titre": "À 10 minutes, descends sous le mid : 600 souls en 10 secondes",
+  "quoi_faire": "Six grosses caisses et deux petites apparaissent dans le souterrain, au centre de la carte. Passe les prendre avant l'ennemi.",
+  "erreur": "L'oublier, ou y descendre avant 10 minutes : il n'y a encore rien.",
+  "details": "Mesuré dans 11 parties Eternus de décembre 2026 : quelqu'un les prend dans toutes, la première fois vers 12 minutes en général, pour environ 600 souls en une dizaine de secondes. Des statues dorées sont juste à côté. C'est près du Mid Boss : regarde la carte avant de descendre, et dépense tes souls ensuite.",
+  "pour": ["souls20"],
+  "groupe": "Farmer et acheter",
+  "niveau": "intermediaire",
+  "sources": [{"titre": "How Pros Run Boxes (LordNM)", "video": "y3iQ9s8FkKY", "seconde": 569, "quoi": "sous la mid lane"}, {"titre": "How Pros Run Boxes (LordNM)", "video": "y3iQ9s8FkKY", "seconde": 49, "quoi": "pas avant 10 minutes"}],
+  "schema": {"type": "scenes", "scenes": [{"legende": "Au centre de la carte, un étage sous la lane. Les cercles : les six grosses caisses.", "ton": "bien", "vue": [0.5, 0.5, 0.2], "calques": ["lanes", "caisses"], "zones": [["bien", 0.4723, 0.4857, 0.0065], ["bien", 0.4725, 0.5164, 0.0065], ["bien", 0.4874, 0.4679, 0.0065], ["bien", 0.5126, 0.5326, 0.0065], ["bien", 0.5275, 0.4836, 0.0065], ["bien", 0.5276, 0.5143, 0.0065]], "pions": [["toi", 0.42, 0.54]], "fleches": [["toi", 0.44, 0.534, 0.463, 0.52, 0.463, 0.482, 0.486, 0.457, 0.537, 0.478, 0.537, 0.518, 0.523, 0.538]]}]}
+ },
+ {
+  "titre": "Statue dorée sur ton chemin ? Casse-la toujours",
+  "quoi_faire": "Frappe-la en passant, avant la grosse caisse ou le soin d'à côté. Son bonus dure toute la partie.",
+  "erreur": "Passer devant pour gagner une demi-seconde, ou croire qu'elle ne sert à rien parce qu'elle ne donne pas de souls.",
+  "details": "Vie, dégâts, cadence, munitions, cooldown : le bonus change à chaque statue, et ils s'additionnent. Ils deviennent plus gros à 10 minutes, puis à 30.",
+  "pour": ["degats", "souls20"],
+  "groupe": "Farmer et acheter",
+  "niveau": "general",
+  "sources": [{"titre": "How Pros Run Boxes (LordNM)", "video": "y3iQ9s8FkKY", "seconde": 1130, "quoi": "n'oublie pas les statues"}, {"titre": "How Pros Run Boxes (LordNM)", "video": "y3iQ9s8FkKY", "seconde": 22, "quoi": "la liste des bonus"}],
+  "schema": {"type": "suite", "etapes": [["bonus", "La statue d'abord", "Un coup en passant"], ["caisse", "Puis la caisse", "Ou le soin d'à côté"], ["Extra Health", "Un bonus permanent", "Plus gros à 10 et 30 minutes"]]}
+ },
+ {
   "titre": "Lane gagnée : va jouer chez eux",
   "quoi_faire": "Leur Guardian est tombé avant 8 minutes ? Entre dans leur jungle et va aider une autre lane.",
   "erreur": "Rester sur la lane gagnée, sans rien en faire.",

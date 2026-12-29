@@ -552,7 +552,21 @@
     "debut": 2100,
     "fin": 2400,
     "modele": "gemini-3-flash-preview",
-    "resume": "Le coach conclut la session en insistant sur la nécessité pour Paradox d'être beaucoup plus actif sur la carte. Il critique le style de jeu passif consistant à farmer de manière isolée (AFK farming), ce qui ne convient pas au rôle de ce héros. Contrairement à des personnages comme Wraith, Seven ou Infernus qui s'appuient massivement sur les dégâts d'arme (M1), Paradox doit participer davantage aux mouvements de l'équipe. Cette passivité est identifiée comme l'erreur principale ayant limité l'impact du joueur. L'activité constante est la clé pour progresser avec ce personnage. Le coach mentionne que c'est la note la plus importante de son analyse globale. Il encourage le joueur à ne pas rester inactif pour peser sur la partie. La vidéo se termine sur un message d'encouragement général pour la suite."
+    "resume": "Le coach conclut la session en insistant sur la nécessité pour Paradox d'être beaucoup plus actif sur la carte. Il critique le style de jeu passif consistant à farmer de manière isolée (AFK farming), ce qui ne convient pas au rôle de ce héros. Contrairement à des personnages comme Wraith, Seven ou Infernus qui s'appuient massivement sur les dégâts d'arme (M1), Paradox doit participer davantage aux mouvements de l'équipe. Cette passivité est identifiée comme l'erreur principale ayant limité l'impact du joueur. L'activité constante est la clé pour progresser avec ce personnage. Le coach mentionne que c'est la note la plus importante de son analyse globale. Il encourage le joueur à ne pas rester inactif pour peser sur la partie. La vidéo se termine sur un message d'encouragement général pour la suite.",
+    "deroule": [
+     {
+      "minute": "35:00",
+      "quoi": "Écran de défaite de fin de partie (Hidden King Defeated). On voit les cartes de l'équipe : un coéquipier partiellement masqué par la webcam, Paradox (Key Player, 9 Most Weapon Kills, 3 Most Ability Kills), Violet (21k Most Healing), Deadman Danny (12 Most Assists, 69k Most Player DMG), The Doorman (4.8k Most Objective DMG) et un autre coéquipier non identifiable avec certitude (9.8k). L'encadré en bas à gauche définit le terme M1 en citant Wraith, Seven et Infernus. Le coach commente brièvement les dégâts sur héros (\"cool hero damage\"). Le chat affiche des remarques du joueur sur une action de fin de match (parry raté/anticipé, porte commée, équipe pas dans le pit)."
+     },
+     {
+      "minute": "35:07",
+      "quoi": "Le coach conclut son analyse en affirmant que le point le plus important à retenir est que le joueur doit être plus actif et ne peut pas rester à AFK farm sur un héros et un rôle comme celui-ci."
+     },
+     {
+      "minute": "35:13",
+      "quoi": "Le coach remercie les spectateurs YouTube et l'image bascule sur un écran de fin animé (une chambre éclairée en tons chauds avec des encadrés bleus vides pour les liens vidéo) jusqu'à la fin de l'extrait."
+     }
+    ]
    }
   ]
  },

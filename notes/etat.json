@@ -11,6 +11,10 @@
   {
    "jour": "2026-12-28",
    "secondes": 9748
+  },
+  {
+   "jour": "2026-12-29",
+   "secondes": 1880
   }
  ],
  "videos": [
@@ -74,6 +78,20 @@
      "resume": "Dans cet extrait, le coach explique comment transformer une phase de push en avantage stratégique majeur en utilisant le 'facteur chaos'. Après avoir poussé sa wave, le joueur a le choix entre rejoindre son équipe pour un objectif global (le Rift) ou isoler un adversaire sous son propre Walker. L'isolation est souvent plus rentable car elle surprend l'ennemi et exploite son incapacité à défendre ses structures. Le coach souligne qu'en matchmaking, compter sur un 6v6 coordonné est risqué car les alliés tournent mal ; il vaut mieux punir les erreurs de placement individuelles. Le timing idéal pour ces agressions est lié aux événements de carte qui forcent les rotations adverses, laissant des cibles vulnérables. Enfin, il insiste sur l'importance de connaître ses power spikes (objets achetés) pour oser des dives, même en 1v2, si l'avance en souls est suffisante."
     }
    ]
+  },
+  {
+   "id": "0beWhemWn9A",
+   "titre": "How to Build & Play Celeste in 3 Minutes",
+   "chaine": "Midknight",
+   "publiee": "2026-12-28",
+   "duree": null,
+   "vues": 999,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
   },
   {
    "id": "19gKDmxn0Gc",
@@ -618,6 +636,20 @@
      "resume": "Cet extrait se concentre sur les stratégies avancées pour Paradox, soulignant son rôle de héros utilitaire et axé sur les objectifs plutôt que de carry pur. Le joueur insiste sur l'importance de l'imprévisibilité lors de l'exécution du combo \"nucléaire\" et recommande l'achat de Slowing Hex pour contrer les héros mobiles. Paradox est présentée comme une excellente option pour le \"backdoor\" grâce aux dégâts massifs de sa Pulse Grenade sur les structures. Une grande vigilance sur la carte est conseillée en raison de sa fragilité face aux héros de corps à corps comme Bebop ou Abrams. Enfin, l'identité de Paradox est définie par sa capacité à créer des opportunités pour son équipe et à soutenir le carry principal plutôt qu'à chercher la gloire individuelle."
     }
    ]
+  },
+  {
+   "id": "Osj7JM6f6yw",
+   "titre": "Losing walkers to the rattest duo in Deadlock",
+   "chaine": "MikaelS",
+   "publiee": "2026-12-28",
+   "duree": null,
+   "vues": 41227,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
   },
   {
    "id": "QyTYqL7dbdI",
@@ -1351,8 +1383,15 @@
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 300,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-helium",
+     "resume": "Cet extrait suit les neuf premières minutes de la partie de Shiv (Lomein) pour Cloud9 contre YFP, complétées par des replays et commentaires de crayon_fps et DeadlockNightShift. En début de lane, il joue très prudemment derrière le camion, le pilier et son Guardian allié, et achète vite Restorative Shot pour encaisser le poke adverse. Il transforme son avantage grâce à des parries décisifs au mid — notamment contre Abrams à 3:56, puis en plein combat à 5:28 et 7:51 — et sait se replier aussitôt très bas en PV par les couloirs intérieurs et la corde verticale. Après avoir acheté Close Quarters puis Battle Vest, il tente d'interrompre Abrams dans son camp de jungle mais refuse de sur-chasser après un stun. À 4:50, il anticipe parfaitement le timing du bridge buff par les toits pour le récupérer à 5:00 en même temps que son ultime, avant de retourner immédiatement au mid. En mid game, il ajoute Decay (3 200 souls) puis Cold Front (1 600 souls), utilise les air vents pour couper la route des ennemis en fuite et joue de manière agressive grâce à un allié soigneur collé à lui qui le maintient constamment en vie jusqu'à 5-0. Dès qu'un kill tombe après 8:00, il convertit l'avantage en camp de jungle et Sinner's Sacrifice au lieu d'errer sans objectif."
+    }
+   ]
   },
   {
    "id": "jKqXJfRawzc",
@@ -1813,12 +1852,25 @@
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 1200,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 600,
+     "modele": "gemini-helium",
+     "resume": "Cette vidéo de 10 minutes est un guide complet sur les box runs dans Deadlock depuis la mise à jour ayant ajouté les heavy boxes (Tough Crates), les bonus de statues revus et les healing bats (Healing Snacks). L'auteur explique d'abord les mécaniques de base, la valeur en souls des caisses lourdes, les bonus permanents des statues ainsi que tous les timings d'apparition et de réapparition. Il insiste ensuite sur le moment idéal pour lancer une route dès 3:00 si on est bas en vie plutôt que de rentrer à la base, tout en rappelant de prévenir son coéquipier et de revenir pour son camp à 3:30. Il fournit deux commandes console utiles pour s'entraîner en sandbox à repérer les spawns des heavy boxes et des healing bats. La suite détaille méthodiquement les routes optimisées sur la green lane (côté Archmother par le théâtre rapportant environ 700 souls, et côté Hidden King par l'église et Chinatown en recommandant de la faire à l'envers), ainsi que sur la blue lane où il faut éviter de voler le théâtre à son green laner. Enfin, il aborde les invades de caisses : très faciles et sûrs côté Amber avec la priorité, mais risqués et déconseillés côté Sapphire où il préfère sécuriser ses propres spawns, sans oublier les quatre heavy/normales importantes sous la mid lane à 10:00."
+    },
+    {
+     "debut": 600,
+     "fin": 1200,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait en mode Testing Tools avec Silver, le créateur détaille ses routes de caisses et de healing bats sur le mid et la Yellow lane (côtés Hidden King et Archmother), ainsi que des variantes d'invade offensives. Il insiste d'abord sur les embranchements du subway du mid : une route engagée menant jusqu'au Curiosity Shop ennemi ou une sortie courte pour ne pas voler le farm du laner allié sur Yellow lane. Pour la Yellow lane, il distingue systématiquement les chemins rapides orientés farm pur et les détours conditionnels incluant des healing bats quand tu manques de vie, tout en montrant qu'on peut souvent inverser ou adapter l'ordre des salles. Il montre ensuite des invades agressifs, notamment Fairfax Plaza dès 5:00 qui offre de multiples sorties sûres. Enfin, il fait un tour rapide de la majorité des healing bats de la carte (en précisant que le bat du lustre demande la ligne de vue et que leur soin dépend des PV max) avant de rappeler deux règles d'or : ne jamais ignorer les statues dorées en chemin et construire ses propres routes centrées autour des heavy melee boxes et des petites caisses (deux petites équivalant à une grosse)."
+    }
+   ]
   },
   {
    "id": "y6zq0PF2z_s",

@@ -1,0 +1,423 @@
+{
+ "video": {
+  "id": "iS4OcsMWOZ0",
+  "titre": "Lomein Gets 15 Kills In 15 Minutes Against Pro Team!",
+  "chaine": "Lomein",
+  "publiee": "",
+  "duree": null,
+  "vues": null,
+  "statut": "a_voir",
+  "essais": 0,
+  "erreur": null,
+  "imposee": 1,
+  "vu_jusqua": 300,
+  "resumes": [
+   {
+    "debut": 0,
+    "fin": 300,
+    "modele": "gemini-helium",
+    "resume": "Cet extrait suit les neuf premières minutes de la partie de Shiv (Lomein) pour Cloud9 contre YFP, complétées par des replays et commentaires de crayon_fps et DeadlockNightShift. En début de lane, il joue très prudemment derrière le camion, le pilier et son Guardian allié, et achète vite Restorative Shot pour encaisser le poke adverse. Il transforme son avantage grâce à des parries décisifs au mid — notamment contre Abrams à 3:56, puis en plein combat à 5:28 et 7:51 — et sait se replier aussitôt très bas en PV par les couloirs intérieurs et la corde verticale. Après avoir acheté Close Quarters puis Battle Vest, il tente d'interrompre Abrams dans son camp de jungle mais refuse de sur-chasser après un stun. À 4:50, il anticipe parfaitement le timing du bridge buff par les toits pour le récupérer à 5:00 en même temps que son ultime, avant de retourner immédiatement au mid. En mid game, il ajoute Decay (3 200 souls) puis Cold Front (1 600 souls), utilise les air vents pour couper la route des ennemis en fuite et joue de manière agressive grâce à un allié soigneur collé à lui qui le maintient constamment en vie jusqu'à 5-0. Dès qu'un kill tombe après 8:00, il convertit l'avantage en camp de jungle et Sinner's Sacrifice au lieu d'errer sans objectif.",
+    "deroule": [
+     {
+      "minute": "0:00",
+      "quoi": "Écran titre précisant que le joueur suivi (Lomein) et son équipe ont oublié d'enregistrer leurs comms, et que l'extrait utilise aussi des séquences de crayon_fps et DeadlockNightShift sur Twitch."
+     },
+     {
+      "minute": "0:10",
+      "quoi": "Horloge en jeu 0:37 à 0:48. En mid lane, le joueur (Shiv) reste derrière un camion et un pilier sur sa side gauche pour tirer sur les sbires tout en gardant sa vie pleine (736 à 833 PV)."
+     },
+     {
+      "minute": "0:24",
+      "quoi": "Horloge 1:28 à 1:44. Il achète Restorative Shot (800 souls) et encaisse du poke sous le pont avec un œil violet de révélation au-dessus de la tête. Il se met à couvert derrière le pilier et le camion pour profiter du soin passif de l'objet et garder ses PV autour de 730 à 788."
+     },
+     {
+      "minute": "0:40",
+      "quoi": "Horloge 1:46 à 2:01. Un sous-titre signale Rem ('I see Rem!'). Shiv reste près de son Guardian allié sous le pont, esquive le poke et se soigne avec Restorative Shot (646 à 735 PV) avant de reprendre un angle derrière le pilier."
+     },
+     {
+      "minute": "0:59",
+      "quoi": "Coupure vers 3:33 à 3:51 (score d'équipe 9k à 10k vs 9k). Shiv pousse en mid lane puis engage un ennemi sous l'arche du pont à 3:45 ; un ennemi est étourdi et il tombe à 698 PV avant de remonter à 839 PV en enchaînant ses sorts."
+     },
+     {
+      "minute": "1:15",
+      "quoi": "Horloge 3:52 à 3:58. Combat rapproché violent au mid : Shiv descend jusqu'à 472 PV, sécurise un kill à 3:55 (+404 souls), puis se replie aussitôt par l'allée à droite à 325 PV juste avant une pause de la partie."
+     },
+     {
+      "minute": "1:25",
+      "quoi": "Replay commenté par crayon_fps du point de vue d'Abrams ennemi. Il explique que Shiv a réussi un parry au mid contre Abrams, ce qui a permis de tuer Abrams (Slice and Dice, Melee et Gun Damage visibles dans le récapitulatif)."
+     },
+     {
+      "minute": "1:38",
+      "quoi": "Retour sur la vue de Shiv (3:58 à 4:10). Avec seulement 126 à 303 PV et l'œil violet au-dessus de sa tête, il traverse le bâtiment latéral et grimpe par une corde verticale pour fuir hors de danger avec 1 872 souls non dépensées."
+     },
+     {
+      "minute": "1:52",
+      "quoi": "Coupure vers 4:30 à 4:45. Shiv a acheté Close Quarters (800 souls) et Battle Vest (1 600 souls). Il entre dans la salle du camp de jungle latéral où se trouve Abrams, se fait stun (949 PV), échange quelques coups puis sort du couloir sans sur-chasser. À 4:45, un appel signale Lady Geist."
+     },
+     {
+      "minute": "2:10",
+      "quoi": "Horloge 4:48 à 5:08. L'équipe ping un push sur la green lane. Shiv passe par les toits, débloque son ultime grâce à un boon à 4:59 et attend directement sur le pad pour prendre le bridge buff dès son apparition à 5:00."
+     },
+     {
+      "minute": "2:26",
+      "quoi": "Horloge 5:06 à 5:25. Avec son bridge buff et son ultime prêts (1 140 à 1 214 PV), Shiv redescend aussitôt vers la mid lane pour rejoindre le combat sous l'arche du pont."
+     },
+     {
+      "minute": "2:40",
+      "quoi": "Horloge 5:25 à 5:39 (commentaire de DeadlockNightShift). Shiv encaisse un stun puis place un nouveau parry et un Killing Blow (+370 souls). Descendu à 542 PV, il hésite puis remonte rapidement à plus de 1 100 PV grâce aux soins d'un allié pendant que l'équipe ennemie recule."
+     },
+     {
+      "minute": "2:59",
+      "quoi": "Coupure vers 6:19 à 6:36 (28k vs 24k). Shiv observe depuis les toits avec 2 727 souls non dépensées. Un sous-titre annonce que Pocket allié est tombé. Shiv plonge au sol puis passe à travers un couloir intérieur pour casser les lignes de vue et récupérer (1 169 à 1 415 PV)."
+     },
+     {
+      "minute": "3:17",
+      "quoi": "Horloge 6:37 à 6:46. Il ressort du bâtiment par l'autre porte avec l'œil violet sur la tête et reprend la rotation sur la lane principale en conservant ses 2 727 souls non dépensées."
+     },
+     {
+      "minute": "3:25",
+      "quoi": "Coupure vers 7:26 à 7:40 (36k vs 31k). Shiv a acheté Decay (3 200 souls). L'équipe ping Paradox ('Let's take out Paradox!'). Il contourne par un couloir latéral et plonge par le haut pour infliger du saignement à une cible en contrebas."
+     },
+     {
+      "minute": "3:39",
+      "quoi": "Horloge 7:37 à 7:59 (overlay et casters de DeadlockNightShift). Shiv prend un air vent dans la ruelle pour couper la route d'un ennemi, réussit un kill (4 kill streak, +446 souls), place un parry, encaisse la Shoulder Charge d'Abrams (763 PV) mais remonte aussitôt à 1 301 PV grâce aux tirs soigneurs d'un coéquipier (Sia)."
+     },
+     {
+      "minute": "4:00",
+      "quoi": "Horloge 7:59 à 8:20. Les casters soulignent le combo avec l'allié soigneur qui rend Shiv presque impossible à tuer. Il poursuit un ennemi blessé dans le tunnel puis revient vers la mid lane en gardant environ 1 350 PV."
+     },
+     {
+      "minute": "4:20",
+      "quoi": "Horloge 8:21 à 8:43. Échange autour des arches du mid : Shiv est constamment soigné (1 347 à 1 589 PV), sécurise un nouveau kill à 8:32 (+496 souls) puis bifurque aussitôt dans la salle latérale pour nettoyer un petit camp et taper un Sinner's Sacrifice."
+     },
+     {
+      "minute": "4:45",
+      "quoi": "Bref replay de crayon_fps montrant Shiv à 5-0 après son kill, puis coupure à 9:13-9:22 (47k vs 43k). Shiv achète Cold Front (1 600 souls) au moment où le Guardian jaune allié est détruit, puis engage une rotation vers l'allée latérale."
+     }
+    ]
+   }
+  ]
+ },
+ "fiches": [
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 0:37 à 0:48 en mid lane, ta vie est pleine et un ennemi tient les escaliers en face de la wave.",
+   "conseil": "Tiens-toi derrière le camion ou le pilier et tire sur les sbires depuis cet angle de couvert. Ne t'avance au milieu de la rue que lorsque la voie est dégagée.",
+   "erreur": "",
+   "passage": "Vu : de 00:10 à 00:23, Shiv garde constamment un pilier ou le camion entre lui et l'adversaire pendant qu'il nettoie les sbires.",
+   "seconde": 10,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "0:37 à 0:48 en jeu, score 0-0 (env. 4k vs 3k), PV de 736 à 833. Shiv se décale sur la droite de la rue en utilisant le camion et la paroi comme écran face au héros adverse. Résultat : il farm la première vague sans perdre de vie significative. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "build",
+   "situation": "Horloge 1:29 en phase de lane, tu prends du poke répété et ta vie descend autour de 690-730 PV.",
+   "conseil": "Achète Restorative Shot dès 800 souls et tire régulièrement ton coup passif sur un héros ennemi ou un sbire pour te soigner. Continue jusqu'à avoir assez de regen ou d'objets défensifs.",
+   "erreur": "",
+   "passage": "Vu : à 00:25, l'info-bulle Restorative Shot s'affiche pendant que Shiv remonte ses PV depuis le couvert.",
+   "seconde": 25,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "1:29 en jeu, info-bulle Restorative Shot (800 souls, 6,2 s de cooldown : +20 soin sur héros, +10 sur non-héros). Shiv encaisse du poke avec un œil violet sur la tête et passe de 688 à 745 PV grâce aux déclenchements successifs tout en restant à couvert. À copier : oui",
+   "pourquoi": "Le passif de Restorative Shot offre du soin régulier toutes les 6,2 secondes pour tenir une lane sous poke.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 1:33 à 2:00 en lane, un œil violet de révélation est affiché au-dessus de ta tête et des ennemis te visent sous le pont.",
+   "conseil": "Recule derrière l'arche du pont ou à côté de ton Guardian allié et ne décale qu'un instant pour tirer avant de revenir à couvert. Attends la fin de la pression ennemie ou le retour de ta vague pour ressortir.",
+   "erreur": "",
+   "passage": "Vu : de 00:29 à 00:55, Shiv alterne entre l'angle du camion/mur et le corps de son Guardian allié pour limiter les dégâts subis.",
+   "seconde": 29,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "1:33 à 2:01 en jeu, PV entre 646 et 788, Shiv utilise d'abord le coin du mur sous le pont puis se colle à son Guardian bleu qui protège l'accès à la lane (1:47-1:50). Résultat : il survit à la pression et finit le trade avec 735 PV et 492 souls. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 3:45 en mid lane, ton équipe a une légère avance de souls (10k vs 9k) et ta wave tient sous le pont face à un ennemi exposé.",
+   "conseil": "Avance pour engager l'ennemi isolé sous l'arche avec tes dégâts de mêlée et tes sorts. Arrête l'agression dès que le kill est pris ou que des renforts arrivent.",
+   "erreur": "",
+   "passage": "Vu : de 01:07 à 01:20, Shiv force l'agression sous le pont et décroche un kill (+404 souls).",
+   "seconde": 67,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "3:45 à 3:55 en jeu, Shiv est à 1 060 souls puis 1 268 souls non dépensées. Il profite d'un ennemi étourdi au mid (3:47), enchaîne les coups (sa vie descend de 792 à 472 PV) et obtient un kill à +404 souls. À copier : difficile, demande de gérer précisément ses dégâts de burst et sa survie à courte portée.",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 3:55 en mid lane, tu viens de sécuriser un kill mais tes PV tombent sous 470 et tu continues d'être ciblé.",
+   "conseil": "Coupe aussitôt le combat et recule par l'allée latérale la plus proche sans chercher un second kill. Ne reviens qu'après t'être soigné.",
+   "erreur": "",
+   "passage": "Vu : à 01:19-01:23, Shiv s'enfuit aussitôt dans le couloir latéral après le bandeau KILL.",
+   "seconde": 79,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "3:55 à 3:58 en jeu, Shiv prend un kill (+404 souls) mais ses PV chutent à 472, 453 puis 378 et 325 PV. Il tourne immédiatement vers la ruelle à droite au lieu de s'enfoncer vers le Guardian ennemi. Résultat : il survit avec 1 872 souls en poche (pause à 01:24). À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Horloge 3:56 en mid lane, Abrams s'approche pour te frapper en mêlée alors que le duel est serré.",
+   "conseil": "Utilise ton parry sur la frappe de mêlée d'Abrams pour l'étourdir, puis enchaîne tes dégâts d'arme, ta mêlée et Slice and Dice pour l'achever.",
+   "erreur": "",
+   "passage": "Dit : 'Oh, Lomein with the parry mid!' (crayon_fps, 01:26).",
+   "seconde": 86,
+   "vu": "La vidéo montre l'Abrams adverse effectuer une attaque de mêlée, suivie par l'utilisation de la compétence de parade pour le contrer et le tuer avec les tirs et compétences.",
+   "theme": "mecanique",
+   "importance": 3,
+   "details": "Replay crayon_fps vu du côté d'Abrams (3:56-3:58) : Abrams tombe à 172, 125, 48 puis 0 PV après le parry de Shiv. Le récapitulatif affiche des dégâts d'ability, mêlée, arme et Slice and Dice. Résultat : retournement du duel et kill à +404 souls. À copier : difficile, exige de lire l'animation et d'appuyer sur parry au bon moment sous pression.",
+   "pourquoi": "Le parry retourne instantanément le duel de mêlée contre Abrams.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 3:58 à 4:10, tu sors d'un combat avec entre 126 et 303 PV et l'œil violet au-dessus de la tête.",
+   "conseil": "Fuis par l'intérieur des bâtiments et emprunte la corde verticale plutôt que de courir à découvert dans la lane. Reprends un angle sûr une fois sorti du champ de vision ennemi.",
+   "erreur": "",
+   "passage": "Vu : de 01:38 à 01:48, Shiv très bas en PV utilise la corde verticale intérieure pour échapper à toute poursuite.",
+   "seconde": 98,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "3:58 à 4:10 en jeu, PV descendant de 303 à 126 à cause de dégâts résiduels pendant la fuite. Shiv enchaîne l'allée, entre dans le bâtiment et monte la corde pour se mettre à l'abri près de son camp avec 1 872 souls. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "build",
+   "situation": "Horloge 4:30 à 4:36, tu sors de ton premier pic d'or (env. 1 872 souls gagnées après un kill au mid) sur un héros qui joue à courte portée.",
+   "conseil": "Achète Close Quarters (800 souls) pour les résistances mêlée et dégâts proches, puis Battle Vest (1 600 souls) pour renforcer ta survie et ton DPS tant que tu es au-dessus de 65 % de PV.",
+   "erreur": "",
+   "passage": "Vu : à 01:52 puis 01:57, les fiches de Close Quarters et Battle Vest s'affichent à l'achat.",
+   "seconde": 112,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "4:30 et 4:36 en jeu : info-bulles Close Quarters (800 souls, +20 % Melee Resist et +20 % dégâts à moins de 15 m) puis Battle Vest (1 600 souls, Bullet Resist, Out of Combat Regen, bonus Weapon Damage et Fire Rate au-dessus de 65 % PV). À copier : oui",
+   "pourquoi": "Ces deux objets rentabilisent le jeu rapproché et le maintien d'une barre de vie élevée.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 4:35, tu es plein en PV (1 186) et Abrams est seul dans la salle fermée d'un camp de jungle.",
+   "conseil": "Entre pour contester son camp et lui infliger du burst, mais recule aussitôt dehors dès la fin de son stun si le kill n'est pas garanti. Ne reste pas enfermé dans un couloir étroit contre Abrams.",
+   "erreur": "",
+   "passage": "Vu : de 01:55 à 02:02, Shiv teste l'escarmouche contre Abrams dans la salle du camp puis rompt le combat proprement.",
+   "seconde": 115,
+   "vu": "Le joueur entre dans la pièce pour affronter Abrams, subit un stun puis bat en retraite à l'extérieur après le combat rapproché, respectant ainsi la stratégie.",
+   "theme": "macro",
+   "importance": 3,
+   "details": "4:35 à 4:44 en jeu (18k vs 16k), Shiv entre, se fait stun par Abrams (1 186 à 949 PV), échange quelques balles puis ressort à reculons vers la sortie et repasse en rotation à 4:44 (PV 945 puis 1 008). Résultat : aucune mort et il arrive à l'heure pour le buff de 5:00. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 4:48 à 5:00, ton équipe se prépare à pousser une side lane (green lane) et le minutage du bridge buff approche.",
+   "conseil": "Monte sur les toits vers 4:50 pour te déplacer en hauteur vers le pont et positionne-toi directement sur le pad du bridge buff juste avant 5:00. Prends-le instantanément à son apparition.",
+   "erreur": "",
+   "passage": "Vu : de 02:15 à 02:23, Shiv passe par les toits et attend exactement sur la grille du buff à 5:00.",
+   "seconde": 131,
+   "vu": "Le joueur monte sur les toits vers 4:50, se déplace en hauteur vers le pont et se positionne sur le pad du bridge buff juste avant 5:00 pour le prendre instantanément à son apparition.",
+   "theme": "macro",
+   "importance": 3,
+   "details": "4:48 à 5:02 en jeu (20k vs 18k), Shiv emprunte la façade/les toits pendant que l'équipe ping 'Let's push Green!', débloque son ultime à 4:59 et récupère le bridge buff à 5:01 sans contestation. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 5:05, tu viens tout juste de récupérer le bridge buff et de débloquer ton ultime alors que tes alliés combattent en mid lane.",
+   "conseil": "Redescends immédiatement dans le combat au mid pour exploiter la durée du buff et la disponibilité de ton ultime. N'attends pas sur un côté après l'avoir pris.",
+   "erreur": "",
+   "passage": "Vu : de 02:24 à 02:37, Shiv enchaîne immédiatement la prise du bridge buff avec une rotation au mid.",
+   "seconde": 146,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "5:05 à 5:18 en jeu, Shiv saute des toits et file directement vers l'arche du mid (1 140 à 1 214 PV). Résultat : il entre au milieu du teamfight et obtient un kill avec Killing Blow à 5:28. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Horloge 5:25 à 5:29 en mid lane, tu es au milieu d'un combat sous le pont à environ 800-900 PV et un ennemi attaque en mêlée.",
+   "conseil": "Place un parry sur la mêlée adverse pour stopper son burst et créer l'ouverture pour finir la cible basse avec ton Killing Blow.",
+   "erreur": "",
+   "passage": "Dit : 'Beautiful gunshot follow, a beautiful riposte again.' (DeadlockNightShift, 02:43).",
+   "seconde": 163,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "5:25 à 5:29 en jeu, le caster de DeadlockNightShift salue la reprise de gunshot suivie d'un parry ('beautiful riposte') juste avant le bandeau KILLING BLOW (+370 souls). À copier : difficile, demande de lire un coup de mêlée dans la confusion d'un combat de groupe.",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 5:29 à 5:35, tu restes au mid après un kill mais tes PV chutent vers 540 alors qu'un ennemi est encore là.",
+   "conseil": "Ne force pas un duel perdu si tu es seul et bas en PV ; cherche plutôt à décrocher vers les piliers et ne te retourne que lorsque ton ultime est prêt ou qu'un allié te soigne.",
+   "erreur": "Vouloir rester dans le combat jusqu'au bout quand on est surclassé en PV.",
+   "passage": "Dit : 'realizing he might be outmatched! Oh, a hell of a time for your ultimate to come online!' (02:51-02:55).",
+   "seconde": 170,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "5:29 à 5:39 en jeu, Shiv descend à 542 PV ; le caster note qu'il réalise être dépassé ('outmatched') mais l'arrivée de son ultime et les soins alliés (581 -> 638 -> 1 025 -> 1 103 PV) retournent la situation. À copier : difficile, rester bas en PV sans soutien garanti est risqué.",
+   "pourquoi": "Sans ultime disponible ou soin allié, un duel à 540 PV contre un adversaire plus haut en vie est souvent perdu.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 6:34, tu as 1 170 PV après une escarmouche et l'ennemi contrôle encore l'axe de la lane.",
+   "conseil": "Glisse-toi à l'intérieur d'un bâtiment latéral pour briser la ligne de vue le temps de récupérer des PV, puis ressors par l'autre issue pour reprendre le combat ou la rotation.",
+   "erreur": "",
+   "passage": "Vu : de 03:15 à 03:22, Shiv traverse le bâtiment latéral pour se protéger et remonter ses PV avant de ressortir.",
+   "seconde": 195,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "6:34 à 6:46 en jeu (28k vs 26k), Pocket allié vient de tomber. Shiv passe par le hall intérieur (1 169 -> 1 239 -> 1 415 PV) et sort sur la rue principale avec l'œil violet toujours actif. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 6:20 à 6:46, tu cumules plus de 2 700 souls non dépensées tout en enchaînant les escarmouches.",
+   "conseil": "Profite du prochain passage près d'un shop ou d'une accalmie pour dépenser tes souls accumulées au lieu de te battre avec un gros retard d'objets.",
+   "erreur": "Rester sur 2 727 souls en poche pendant plus de 25 secondes d'escarmouches.",
+   "passage": "Vu : de 02:59 à 03:24, le compteur affiche 2 727 souls non dépensées.",
+   "seconde": 200,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "6:20 à 6:46 en jeu, le compteur de souls non dépensées reste bloqué à 2 727 souls pendant toute la séquence sur les toits et dans le couloir. Ce retard est corrigé avant 7:26 avec l'achat de Decay (3 200 souls). À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "build",
+   "situation": "Horloge 7:26, ton équipe mène 36k à 31k et tu dois chasser et faire fondre des cibles prioritaires comme Paradox ou Abrams.",
+   "conseil": "Achète Decay (3 200 souls) et applique-le dès l'ouverture de ta chasse sur la cible visée pour lui infliger des dégâts sur la durée proportionnels à ses PV actuels.",
+   "erreur": "",
+   "passage": "Vu : à 03:25, l'info-bulle Decay s'affiche pendant la rotation vers Paradox.",
+   "seconde": 205,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "7:26 en jeu : info-bulle Decay (3 200 souls, actif : dégâts sur la durée basés sur les PV actuels de la cible, non létaux et n'appliquent pas de réduction de soins ; coût/chiffres exacts du texte partiellement flous). Shiv achète l'objet juste au moment du ping 'Let's take out Paradox!'. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 7:40, un ennemi fuyant porte tes saignements et s'engouffre dans une ruelle intérieure.",
+   "conseil": "Utilise le vent (air vent) situé dans la ruelle pour prendre de la hauteur et retomber directement devant sa fuite sans perdre de temps au sol.",
+   "erreur": "",
+   "passage": "Dit : 'Oh, nice use of the vent here, it's going to be very difficult now for him to avoid this.' (03:44).",
+   "seconde": 223,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "7:40 à 7:46 en jeu (36k vs 31k), Shiv prend le vent vertical pour couper la trajectoire de la cible. Le caster note qu'il devient très difficile d'y échapper. Résultat : kill confirmé à 7:48 (4 kill streak, +446 souls). À copier : oui",
+   "pourquoi": "Le vent ferme instantanément la distance et rend la fuite de l'ennemi presque impossible.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 7:48 à 8:35, tu es en avance (36k vs 31k) et un allié capable de te soigner reste collé à toi pendant le combat.",
+   "conseil": "Joue très agressif et reste à portée de ton allié soigneur, même après avoir encaissé une Shoulder Charge d'Abrams ou un burst. Profite de ses soins continus pour rester devant et enchaîner les kills.",
+   "erreur": "",
+   "passage": "Dit : 'The Shiv looks unkillable when Sia can dump a clip into him and heal him back up!' (04:05).",
+   "seconde": 234,
+   "vu": null,
+   "theme": "combat",
+   "importance": 3,
+   "details": "7:50 à 8:35 en jeu : Shiv est stun par Abrams à 763 PV mais remonte immédiatement à 914, 1 104, 1 216 puis 1 301 PV grâce à son coéquipier soigneur (le joueur Sia). Même schéma à 8:30 où il repasse de 1 347 à 1 589 PV pour sécuriser un 5e kill (+496 souls). À copier : difficile, suppose un allié soigneur qui te suit en permanence et une bonne gestion de la distance de soin.",
+   "pourquoi": "Le soin continu du coéquipier rend le bruiser presque impossible à tomber en combat prolongé.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Horloge 8:35 (après l'apparition des Sinner's Sacrifice à 8:00), tu viens de prendre un kill en mid lane et tes PV sont pleins.",
+   "conseil": "Entre tout de suite dans la salle latérale pour nettoyer le petit camp de jungle et frapper le Sinner's Sacrifice avant de retourner en lane. Ne reste pas à attendre la vague suivante sans rien faire.",
+   "erreur": "",
+   "passage": "Vu : de 04:38 à 04:44, Shiv enchaîne immédiatement le kill au mid avec le camp de jungle et la machine Sinner's Sacrifice.",
+   "seconde": 279,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "8:35 à 8:44 en jeu (41k vs 36k), juste après le kill sur le joueur Braeden (+496 souls), Shiv se dirige immédiatement dans la pièce à droite, nettoie le camp neutre et s'arrête devant la machine Sinner's Sacrifice (souls passant de 1 521 à 1 711). À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "build",
+   "situation": "Horloge 9:13, ton équipe mène (47k vs 43k) mais le Guardian jaune allié vient d'être détruit.",
+   "conseil": "Ajoute Cold Front (1 600 souls) pour gagner un burst Spirit de zone et un ralentissement lors des rotations en début de mid game.",
+   "erreur": "",
+   "passage": "Vu : à 04:50, l'info-bulle de Cold Front s'affiche pendant le déplacement vers la side lane.",
+   "seconde": 290,
+   "vu": null,
+   "theme": "build",
+   "importance": 1,
+   "details": "9:13 en jeu : info-bulle Cold Front (1 600 souls, 30 s de cooldown, rayon 14 m : libère une onde glacée qui inflige des dégâts Spirit et ralentit les cibles touchées). Shiv l'achète pendant sa rotation juste avant l'annonce de la chute du Guardian jaune. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  }
+ ]
+}

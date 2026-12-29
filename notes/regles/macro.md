@@ -132,7 +132,37 @@ Vide les camps de jungle et casse les caisses pendant tes déplacements.
 ▶ [You Can't Just Farm (Midknight), 4:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=255s)  
 ▶ [You Can't Just Farm (Midknight), 21:24](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1284s)  
 
-## 10. Lane gagnée : va jouer chez eux
+## 10. À 10 minutes, descends sous le mid : 600 souls en 10 secondes
+
+*Intermédiaire*
+
+Six grosses caisses et deux petites apparaissent dans le souterrain, au centre de la carte. Passe les prendre avant l'ennemi.
+
+**Détails :** Mesuré dans 11 parties Eternus de décembre 2026 : quelqu'un les prend dans toutes, la première fois vers 12 minutes en général, pour environ 600 souls en une dizaine de secondes. Des statues dorées sont juste à côté. C'est près du Mid Boss : regarde la carte avant de descendre, et dépense tes souls ensuite.
+
+**Erreur fréquente :** L'oublier, ou y descendre avant 10 minutes : il n'y a encore rien.
+
+**Corrige :** souls à 20 min
+
+▶ [How Pros Run Boxes (LordNM), 9:29](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=569s)  
+▶ [How Pros Run Boxes (LordNM), 0:49](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=49s)  
+
+## 11. Statue dorée sur ton chemin ? Casse-la toujours
+
+*Général*
+
+Frappe-la en passant, avant la grosse caisse ou le soin d'à côté. Son bonus dure toute la partie.
+
+**Détails :** Vie, dégâts, cadence, munitions, cooldown : le bonus change à chaque statue, et ils s'additionnent. Ils deviennent plus gros à 10 minutes, puis à 30.
+
+**Erreur fréquente :** Passer devant pour gagner une demi-seconde, ou croire qu'elle ne sert à rien parce qu'elle ne donne pas de souls.
+
+**Corrige :** dégâts aux héros, souls à 20 min
+
+▶ [How Pros Run Boxes (LordNM), 18:50](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=1130s)  
+▶ [How Pros Run Boxes (LordNM), 0:22](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=22s)  
+
+## 12. Lane gagnée : va jouer chez eux
 
 *Intermédiaire*
 
@@ -149,7 +179,7 @@ Leur Guardian est tombé avant 8 minutes ? Entre dans leur jungle et va aider un
 ▶ [How to Win Your Lane (Metro Deadlock), 8:00](https://www.youtube.com/watch?v=cvj2B44dt10&t=480s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 10:18](https://www.youtube.com/watch?v=cvj2B44dt10&t=618s)  
 
-## 11. Seul en file : garde les bonus permanents
+## 13. Seul en file : garde les bonus permanents
 
 *Intermédiaire*
 
@@ -162,7 +192,7 @@ Un bonus permanent est libre ? Prends-le pour toi.
 ▶ [The Only Lane Guide (Shotty), 15:30](https://www.youtube.com/watch?v=SNmByf4pHHs&t=930s)  
 ▶ [The Only Lane Guide (Shotty), 15:08](https://www.youtube.com/watch?v=SNmByf4pHHs&t=908s)  
 
-## 12. Assiège le Walker petit à petit
+## 14. Assiège le Walker petit à petit
 
 *Avancé*
 
@@ -185,7 +215,7 @@ Pousse la wave jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur 
 ▶ [How To Siege Walkers (AVG), 9:05](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=545s)  
 ▶ [How To Siege Walkers (AVG), 8:45](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=525s)  
 
-## 13. Un ennemi seul sur un côté : allez-y à plusieurs
+## 15. Un ennemi seul sur un côté : allez-y à plusieurs
 
 *Intermédiaire*
 
@@ -200,7 +230,7 @@ Il pousse une lane loin de son équipe ? Appelle un allié et arrivez ensemble, 
 ▶ [How to Position (Midknight), 16:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=970s)  
 ▶ [How to Position (Midknight), 15:25](https://www.youtube.com/watch?v=c32x_V3a6qk&t=925s)  
 
-## 14. Wave poussée jusqu'au Walker : décide tout de suite
+## 16. Wave poussée jusqu'au Walker : décide tout de suite
 
 *Avancé*
 
@@ -216,7 +246,7 @@ Tu as deux bons choix : partir aider ton équipe ailleurs, ou rester battre le d
 ▶ [How To Siege Walkers (AVG), 11:40](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=700s)  
 ▶ [How To Siege Walkers (AVG), 12:40](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=760s)  
 
-## 15. Leur Walker est tombé ? Vide les camps derrière
+## 17. Leur Walker est tombé ? Vide les camps derrière
 
 *Intermédiaire*
 
@@ -232,7 +262,7 @@ Entre tout de suite dans leur jungle, du côté du Walker tombé, et prends leur
 ▶ [How To Siege Walkers (AVG), 6:15](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=375s)  
 ▶ [How To Siege Walkers (AVG), 5:18](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=318s)  
 
-## 16. Rift : soyez tous là quand il s'ouvre
+## 18. Rift : soyez tous là quand il s'ouvre
 
 *Intermédiaire*
 
@@ -249,7 +279,7 @@ Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gag
 ▶ [You Can't Just Farm (Midknight), 8:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=535s)  
 ▶ [COMPLETE Macro Guide (Paz), 18:02](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=1082s)  
 
-## 17. Tu es en avance ? Quitte tes camps du fond
+## 19. Tu es en avance ? Quitte tes camps du fond
 
 *Avancé*
 
@@ -266,7 +296,7 @@ Sers-toi de ton avance pendant que tu l'as : va chercher un Walker, un duel ou l
 ▶ [How To Siege Walkers (AVG), 3:10](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=190s)  
 ▶ [Why You Keep Losing Games (DuckFilms), 17:11](https://www.youtube.com/watch?v=YUPVyxAro2Q&t=1031s)  
 
-## 18. Après un combat, enchaîne plusieurs healing bats
+## 20. Après un combat, enchaîne plusieurs healing bats
 
 *Intermédiaire*
 
@@ -280,7 +310,7 @@ Au lieu de rentrer à la base, passe par des bats proches les unes des autres. T
 ▶ [All About Healing Snacks In 3 Minutes, 2:58](https://www.youtube.com/watch?v=z_qu1o2SxIc&t=178s)  
 ▶ [You Can't Just Farm (Midknight), 4:26](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=266s)  
 
-## 19. Avant d'aller aider, choisis la bonne cible
+## 21. Avant d'aller aider, choisis la bonne cible
 
 *Avancé*
 
@@ -295,7 +325,7 @@ Va vers un ennemi trop avancé ou fragile. S'il est au fond, collé à son Guard
 ▶ [Rank #1 Player Teaches Lane (AVG), 16:23](https://www.youtube.com/watch?v=gqufCrjMaOY&t=983s)  
 ▶ [How to Position (Midknight), 10:22](https://www.youtube.com/watch?v=c32x_V3a6qk&t=622s)  
 
-## 20. Il a disparu de ta lane ? Préviens les autres
+## 22. Il a disparu de ta lane ? Préviens les autres
 
 *Général*
 
@@ -307,7 +337,7 @@ Il ne revient pas pour sa wave ? Dis-le tout de suite, au micro ou sur la carte.
 
 ▶ [How to Win Your Lane (Metro Deadlock), 12:06](https://www.youtube.com/watch?v=cvj2B44dt10&t=726s)  
 
-## 21. Milieu de partie : qui garde les side lanes ?
+## 23. Milieu de partie : qui garde les side lanes ?
 
 *Intermédiaire*
 
@@ -323,7 +353,7 @@ Envoie sur les côtés ceux qui nettoient vite et survivent seuls. Violet, Seven
 ▶ [How to Position (Midknight), 17:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1030s)  
 ▶ [You Can't Just Farm (Midknight), 11:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=715s)  
 
-## 22. Joue du côté où sont tes alliés
+## 24. Joue du côté où sont tes alliés
 
 *Général*
 
@@ -339,13 +369,13 @@ Regarde où sont tes alliés sur la carte, et cherche les kills de ce côté-là
 ▶ [You Can't Just Farm (Midknight), 13:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=785s)  
 ▶ [You Can't Just Farm (Midknight), 13:30](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=810s)  
 
-## 23. Traverse la carte en slide, pas en courant
+## 25. Traverse la carte en slide, pas en courant
 
 *Général*
 
 Fais un dash, saute pendant le dash, puis maintiens accroupi juste avant de toucher le sol. Refais-le dès que ta stamina revient.
 
-**Détails :** Mesuré sur leurs parties : après 7 min, hors combat, les meilleures Violet passent 18 % de leur temps en slide, average 12 %. En slide, ils vont à 14 m/s, contre 7 m/s en courant. Les pentes et les escaliers font aussi glisser. Garde quand même un dash si un ennemi peut être tout près.
+**Détails :** Mesuré après 7 min, hors combat : average passe 12 % de son temps en slide. Chez Violet, 77 joueurs Eternus y passent 16 %, et 160 Emissary et Oracle 13 %. En slide, ils vont à 14 m/s, contre 7 m/s en courant. Les pentes et les escaliers font aussi glisser. Garde quand même un dash si un ennemi peut être tout près.
 
 **Erreur fréquente :** Faire un dash, puis finir le trajet en courant.
 
@@ -353,7 +383,7 @@ Fais un dash, saute pendant le dash, puis maintiens accroupi juste avant de touc
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 4:25](https://www.youtube.com/watch?v=qi8css3PxxQ&t=265s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 35:23](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2123s)  
 
-## 24. Après 7 minutes, sors de ta lane
+## 26. Après 7 minutes, sors de ta lane
 
 *Intermédiaire*
 
@@ -367,7 +397,7 @@ Pousse ta wave, puis pars : jungle, caisses ou une autre lane. Reviens pour la w
 
 ▶ [The Only Lane Guide (Shotty), 15:51](https://www.youtube.com/watch?v=SNmByf4pHHs&t=951s)  
 
-## 25. Quel mouvement, à quel moment ?
+## 27. Quel mouvement, à quel moment ?
 
 *Général*
 
@@ -383,7 +413,7 @@ Regarde la distance et le décor devant toi, puis choisis le plus simple qui t'y
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 32:32](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1952s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 18:26](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1106s)  
 
-## 26. Grimpe un muret sans perdre ta vitesse
+## 28. Grimpe un muret sans perdre ta vitesse
 
 *Général*
 
@@ -396,7 +426,7 @@ Garde la touche accroupi enfoncée pendant que tu grimpes : tu repars en slide e
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 12:55](https://www.youtube.com/watch?v=qi8css3PxxQ&t=775s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 14:15](https://www.youtube.com/watch?v=qi8css3PxxQ&t=855s)  
 
-## 27. Rebondis sur un rebord : la vitesse d'un dash, gratuite
+## 29. Rebondis sur un rebord : la vitesse d'un dash, gratuite
 
 *Intermédiaire*
 
@@ -414,7 +444,7 @@ Saute vers un angle ou un rebord. Au moment où tu le touches, change de directi
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 7:21](https://www.youtube.com/watch?v=qi8css3PxxQ&t=441s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 11:35](https://www.youtube.com/watch?v=qi8css3PxxQ&t=695s)  
 
-## 28. Rebondis le long d'un mur : lâche « avancer »
+## 30. Rebondis le long d'un mur : lâche « avancer »
 
 *Intermédiaire*
 
@@ -429,7 +459,7 @@ Saute, lâche avancer, va vers le mur avec la touche de côté. Au contact, saut
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 10:00](https://www.youtube.com/watch?v=qi8css3PxxQ&t=600s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 48:00](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2880s)  
 
-## 29. Le petit saut : dash, accroupi, saut
+## 31. Le petit saut : dash, accroupi, saut
 
 *Avancé*
 
@@ -445,7 +475,7 @@ Coupe ton dash d'un coup très bref d'accroupi, puis saute aussitôt. Vise un re
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 26:40](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1600s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 27:30](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1650s)  
 
-## 30. Entraîne tes déplacements 15 minutes, pas en partie
+## 32. Entraîne tes déplacements 15 minutes, pas en partie
 
 *Général*
 
@@ -460,7 +490,7 @@ Avant de jouer, passe 15 minutes dans le Sandbox à répéter un seul mouvement.
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 45:45](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2745s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 4:25](https://www.youtube.com/watch?v=qi8css3PxxQ&t=265s)  
 
-## 31. Un combat loin de toi : y aller ou pas ?
+## 33. Un combat loin de toi : y aller ou pas ?
 
 *Intermédiaire*
 
@@ -476,7 +506,7 @@ Demande-toi si tu arriveras à temps. Non ? Prends quelque chose de l'autre côt
 ▶ [How to Counter Permafighting (AVG), 55:43](https://www.youtube.com/watch?v=aH9CZWtbsQ4&t=3343s)  
 ▶ [You'll Out Farm Everyone (Shotty), 9:14](https://www.youtube.com/watch?v=NNbrCxDiS4o&t=554s)  
 
-## 32. Votre meilleur joueur est mort ? Attendez-le
+## 34. Votre meilleur joueur est mort ? Attendez-le
 
 *Intermédiaire*
 
@@ -491,7 +521,7 @@ Recule, garde ta jungle et tes waves. Repartez tous ensemble quand il revient.
 ▶ [Your END Game Macro SUCKS (DuckFilms), 21:33](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1293s)  
 ▶ [Your END Game Macro SUCKS (DuckFilms), 23:03](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1383s)  
 
-## 33. Vous avez le Rejuvenator : poussez ensemble
+## 35. Vous avez le Rejuvenator : poussez ensemble
 
 *Général*
 
@@ -506,7 +536,7 @@ Choisissez une lane où la wave est déjà loin, et attaquez-la à six. Pas de l
 ▶ [Your END Game Macro SUCKS (DuckFilms), 18:22](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1102s)  
 ▶ [COMPLETE Macro Guide (Paz), 26:54](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=1614s)  
 
-## 34. Prépare un objectif une minute avant
+## 36. Prépare un objectif une minute avant
 
 *Intermédiaire*
 
@@ -522,7 +552,7 @@ Pour l'Urn de 10:00, achète vers 9:00 et pousse la wave du mid vers 9:30. Fais 
 ▶ [COMPLETE Macro Guide (Paz), 18:24](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=1104s)  
 ▶ [Your END Game Macro SUCKS (DuckFilms), 3:52](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=232s)  
 
-## 35. Ne courez pas à six sur un seul kill
+## 37. Ne courez pas à six sur un seul kill
 
 *Intermédiaire*
 
@@ -537,7 +567,7 @@ Pour l'Urn de 10:00, achète vers 9:00 et pousse la wave du mid vers 9:30. Fais 
 ▶ [Why You Win Fights but Still LOSE (Sport Guy), 1:02](https://www.youtube.com/watch?v=gRLlR4H4g1A&t=62s)  
 ▶ [When to Rotate SIMPLIFIED (Ghoul), 4:05](https://www.youtube.com/watch?v=cf85nPXOSSQ&t=245s)  
 
-## 36. Lane finie : laisse venir deux waves, puis pars
+## 38. Lane finie : laisse venir deux waves, puis pars
 
 *Intermédiaire*
 
@@ -553,13 +583,13 @@ Attends-les près de ton Walker et tue-les ensemble. Tu as ensuite environ une m
 ▶ [You'll Out Farm Everyone (Shotty), 7:34](https://www.youtube.com/watch?v=NNbrCxDiS4o&t=454s)  
 ▶ [You'll Out Farm Everyone (Shotty), 8:01](https://www.youtube.com/watch?v=NNbrCxDiS4o&t=481s)  
 
-## 37. Combat gagné mais blessé ? Rentre acheter
+## 39. Combat gagné mais blessé ? Rentre acheter
 
 *Général*
 
 Peu de vie, compétences utilisées, souls en poche : rentre. Reviens avec ton objet et toute ta vie.
 
-**Détails :** Fais-le surtout avant un gros objectif. Si une structure est presque tombée et que les ennemis sont morts pour longtemps, finissez-la d'abord.
+**Détails :** Fais-le surtout avant un gros objectif. Si une structure est presque tombée et que les ennemis sont morts pour longtemps, finissez-la d'abord. Mesuré sur Violet après 9 min, quand elle a moins de 40 % de sa vie et peut encore choisir : les Eternus rentrent 57 fois sur 100 et repartent se battre 14 fois. Les Emissary et Oracle : 44 et 24. Ça ne prouve pas que rentrer fait gagner, mais les meilleurs le font plus.
 
 **Erreur fréquente :** Rester pour un dernier objectif et mourir avec tes souls.
 

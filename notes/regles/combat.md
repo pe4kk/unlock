@@ -70,6 +70,7 @@ Attends que l'ennemi soit assez près pour frapper.
 ▶ [How to Position (Midknight), 26:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1570s)  
 ▶ [You Can't Just Farm (Midknight), 31:47](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1907s)  
 ▶ [How to Position (Midknight), 2:08](https://www.youtube.com/watch?v=c32x_V3a6qk&t=128s)  
+▶ [Lomein, 15 Kills In 15 Minutes, 1:26](https://www.youtube.com/watch?v=iS4OcsMWOZ0&t=86s)  
 
 ## 6. N'utilise pas toute ta stamina d'un coup
 
@@ -177,6 +178,7 @@ Monte : une corde, un rebord, un toit. Beaucoup d'ennemis te suivent mal en haut
 ▶ [You Can't Just Farm (Midknight), 32:40](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1960s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 42:30](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2550s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 3:25](https://www.youtube.com/watch?v=qi8css3PxxQ&t=205s)  
+▶ [Lomein, 15 Kills In 15 Minutes, 1:38](https://www.youtube.com/watch?v=iS4OcsMWOZ0&t=98s)  
 
 ## 13. Seul contre plusieurs : pars au premier signe
 
