@@ -1,0 +1,1403 @@
+{
+ "video": {
+  "id": "IibNGGJN1eU",
+  "titre": "Why Lomein's Paradox is FEARED in Eternus Lobbys... | DEADLOCK ETERNUS RANKED",
+  "chaine": "Cursed Apple POVs",
+  "publiee": "",
+  "duree": null,
+  "vues": null,
+  "statut": "a_voir",
+  "essais": 0,
+  "erreur": null,
+  "imposee": 1,
+  "vu_jusqua": 900,
+  "resumes": [
+   {
+    "debut": 0,
+    "fin": 300,
+    "modele": "gemini-helium",
+    "resume": "Dans cet extrait couvrant les 5 premières minutes d'une partie de Deadlock, on suit Paradox en lane sur York Ave (lane de gauche), où il montre une phase d'early game très disciplinée autour des couverts, du timing des ressources et de son build. Dès les premiers échanges, il se replie derrière les caisses et les sacs de sable après chaque poke et achète Restorative Shot dès 1:35 de jeu pour tenir sa lane tout en contestant les orbs. Il débloque ses compétences dans l'ordre Pulse Grenade, Kinetic Carbine puis Time Wall, ce qui lui permet de sécuriser des angles décalés et de faire de lourds dégâts au Guardian ennemi en tirant à travers son Time Wall. Sur le plan économique, il quitte immédiatement la lane dès 3:00 de jeu pour casser des caisses dans l'allée latérale, puis répète ce schéma en revenant de réapparition avant d'anticiper l'apparition du bridge buff de 5:00. En revanche, l'extrait met aussi en évidence deux erreurs coûteuses : un stun subi en s'avançant trop sur les escaliers (qui le fait tomber à 122 PV) et surtout une rotation trop agressive à 405 PV avec plus de 2 000 souls non dépensées qui entraîne sa mort face à Wraith et Ivy. À son retour, il complète son build logique avec Battle Vest puis High-Velocity Rounds pour consolider sa tenue de lane et ses denials.",
+    "deroule": [
+     {
+      "minute": "0:00",
+      "quoi": "Début de l'extrait à 0:17 de jeu. Paradox prend la zipline jaune vers York Ave (lane de gauche) avec 695 PV et 600 souls, sans objet. Les sbires arrivent au centre."
+     },
+     {
+      "minute": "0:16",
+      "quoi": "Paradox se place près du panneau Downtown, échange des tirs et prend 80 dégâts (PV à 616). Il se met aussitôt à couvert derrière la caisse noire à droite."
+     },
+     {
+      "minute": "0:32",
+      "quoi": "Après s'être fait deny un orb (à 00:24) et avoir frôlé un double deny (00:29), Paradox monte sur les caisses et lance une Pulse Grenade vers la plateforme ennemie près du Guardian, sans toucher."
+     },
+     {
+      "minute": "0:48",
+      "quoi": "Paradox redescend derrière la caisse noire à Downtown (684 PV), assure ses last-hits et conteste les orbs. Il reçoit un boon à 1:08 de jeu (852 souls, 716 PV max). Un allié râle en vocal sur le début de lane."
+     },
+     {
+      "minute": "1:05",
+      "quoi": "Paradox tient les escaliers de York Ave et réussit un deny sur un orb ennemi à 01:08 (« Got a soul deny, we're back »), atteignant 1 071 souls."
+     },
+     {
+      "minute": "1:22",
+      "quoi": "À 1:35 de jeu, Paradox passe au Curiosity Shop sous l'arche et achète Restorative Shot (800 souls). Il revient immédiatement en lane, obtient un boon et débloque Kinetic Carbine."
+     },
+     {
+      "minute": "1:40",
+      "quoi": "Après avoir chargé Kinetic Carbine sur les escaliers et encaissé des cartes de Wraith, Paradox recule dans la salle latérale dans une zone de soin verte posée par un allié. Il lance une Pulse Grenade sur le pas de la porte et reconnaît l'avoir gaspillée."
+     },
+     {
+      "minute": "1:58",
+      "quoi": "Paradox se replace derrière les sacs de sable à Downtown, récupère des PV grâce aux procs de Restorative Shot et reçoit un boon à 2:17 de jeu (839 PV max). Il se plaint que l'ennemi conteste agressivement ses orbs."
+     },
+     {
+      "minute": "2:15",
+      "quoi": "Il charge Kinetic Carbine, tente un tir vers le pont du Guardian ennemi puis recule progressivement sur les escaliers jusqu'aux caisses de Downtown sous la pression ennemie. Un ping Retreat apparaît sur la minimap à 02:23."
+     },
+     {
+      "minute": "2:32",
+      "quoi": "Paradox monte sur les caisses en bois près des escaliers pour un angle décalé avec Kinetic Carbine chargée, puis encaisse des dégâts de cartes qui le font passer de 839 à 790 PV."
+     },
+     {
+      "minute": "2:49",
+      "quoi": "Dès 3:00 de jeu (02:42 vidéo), Paradox quitte la lane pour casser plusieurs caisses (décorées en paquets cadeaux) dans l'allée latérale, passant de 959 à 1 037 souls. À son retour, il reçoit un boon (902 PV max, 1 318 souls) et débloque Time Wall."
+     },
+     {
+      "minute": "3:06",
+      "quoi": "Paradox pose son Time Wall en haut des escaliers de York Ave et tire au travers directement sur le Guardian ennemi pour faire fondre ses PV tout en bloquant les tirs ennemis. Il annonce à son équipe que la tour tombe."
+     },
+     {
+      "minute": "3:24",
+      "quoi": "Après un repli rapide dans la zone de soin verte de l'allié, Paradox revient sur les escaliers, se fait stun à 03:26 et tombe à 122 PV dans un gros combat. Il pose un Time Wall défensif pour survivre pendant que son équipe gagne l'échange (score 16-14)."
+     },
+     {
+      "minute": "3:40",
+      "quoi": "Très bas en vie (151 PV), Paradox s'excuse auprès de son allié Lord, recule derrière les sacs de sable à Downtown et remonte progressivement à 403 PV grâce aux tirs de Restorative Shot sur la wave."
+     },
+     {
+      "minute": "3:56",
+      "quoi": "Encore à seulement 405 PV et avec plus de 2 000 souls non dépensées, Paradox tourne par le tunnel intérieur vers la lane voisine où un combat éclate. Il se retrouve vite à 57 PV et meurt à 04:05 dans les escaliers face à Wraith (Card Trick, Full Auto) et Ivy (Entangling Thorns)."
+     },
+     {
+      "minute": "4:14",
+      "quoi": "À la réapparition (4:34 de jeu), Paradox achète Battle Vest (1 600 souls, 1 116 PV max) et repart en zipline. En chemin, entre 04:17 et 04:22, il casse des caisses dans le bâtiment latéral (854 à 999 souls)."
+     },
+     {
+      "minute": "4:32",
+      "quoi": "Paradox annonce aller prendre le bridge buff et monte en avance sur la passerelle haute (4:50 de jeu). À 5:00 de jeu, il descend récupérer le buff Movement (récupération de stamina et vitesse de sprint) sur le pont avec l'aide et le soin d'un allié."
+     },
+     {
+      "minute": "4:48",
+      "quoi": "Avec Kinetic Carbine chargée, Paradox saute depuis la passerelle sur York Ave, tente un tir en l'air qu'il rate (04:45), puis assure la wave derrière les sacs de sable. Il passe ensuite au Curiosity Shop (04:56) acheter High-Velocity Rounds (800 souls)."
+     }
+    ]
+   },
+   {
+    "debut": 300,
+    "fin": 600,
+    "modele": "gemini-helium",
+    "resume": "Entre 05:00 et 10:00 dans la vidéo (05:23 à 10:23 en jeu), ce gameplay de Paradox montre comment transformer une partie équilibrée (21k contre 22k souls) en avance solide (51k contre 45k) grâce à une excellente alternance entre vagues, jungle et rotations. Plutôt que de forcer des duels risqués sur la Yellow lane dès son ultime débloqué, Paradox nettoie systématiquement ses vagues, surveille les ennemis disparus (Ivy) et envahit la jungle adverse dès qu'il a du temps libre. Son build (« Goober Paradox ») s'appuie sur une synergie claire de portée et d'ouverture (High-Velocity Rounds puis Sharpshooter à 06:44, Opening Rounds et Extra Health à 08:27). Ses rotations utilisent intelligemment la verticalité (toits) et le téléporteur (08:30), avec un très bon suivi des objectifs dès leur apparition (Sinner's Sacrifice et caisses à 08:07 juste après un kill, puis enchaînement Bridge Buff Survival à 10:00 en jeu et prise de l'urne dans la foulée à 10:12). Le seul vrai excès de confiance survient à 08:48 lorsqu'il frappe un double Sinner's Sacrifice ennemi seul avant l'arrivée d'Apollo : il perd beaucoup de vie sur la machine et se fait surprendre par Holliday, même si son repli et l'aide alliée transforment l'action en deux assists.",
+    "deroule": [
+     {
+      "minute": "5:00",
+      "quoi": "À 05:23 en jeu (équipe légèrement derrière ou à égalité, 21k contre 22k souls), Paradox est sur la Yellow lane (York Ave) et regarde brièvement High-Velocity Rounds (800 souls) dans la boutique. Il prend de l'information en haut des escaliers derrière un muret avec Kinetic Carbine."
+     },
+     {
+      "minute": "5:10",
+      "quoi": "Un allié ping « Attack Holliday! » sur la Yellow lane. Paradox contourne par le couloir de gauche (05:12-05:15), prend quelques dégâts de poke (1102 à 947 PV), remonte et repousse les sbires."
+     },
+     {
+      "minute": "5:22",
+      "quoi": "Paradox reçoit un boon et débloque son ultime Paradoxical Swap (touche 4). Il nettoie la vague de sbires sur Yellow et récupère les souls (588 à 677)."
+     },
+     {
+      "minute": "5:31",
+      "quoi": "Paradox annonce « I have the swap! Take their jungle? ». Il finit de pousser la wave avec un allié en posant Pulse Grenade, monte à 1364 souls et obtient un boon (+1 Ability Point à 05:42)."
+     },
+     {
+      "minute": "5:44",
+      "quoi": "En regardant la minimap, il prévient « Care blue, Ivy missing! », puis utilise la corde sur le bâtiment pour prendre la hauteur sur les toits bleus entre Yellow et la mid lane."
+     },
+     {
+      "minute": "5:48",
+      "quoi": "Sur le toit bleu (06:11 en jeu), il aide à mettre la pression sur un ennemi et ramasse les orbes de souls alentour (1426 à 1734 souls) tout en prenant des dégâts (1223 à 1063 PV)."
+     },
+     {
+      "minute": "6:01",
+      "quoi": "Il redescend derrière les caisses en Yellow lane, signale que l'ennemi en face a son outil de fuite ou d'ultime disponible, charge Kinetic Carbine et nettoie proprement la vague (1734 à 2032 souls)."
+     },
+     {
+      "minute": "6:13",
+      "quoi": "Un coéquipier propose d'aller casser le Guardian mid. Paradox propose d'abord de prendre la jungle ennemie puis de se déplacer : il entre immédiatement dans le camp côté ennemi sur Yellow (06:18-06:28) et le nettoie à distance avec ses tirs."
+     },
+     {
+      "minute": "6:31",
+      "quoi": "Il enchaîne avec le petit camp intérieur adjacent (2375 à 2467 souls) mais descend à 764 PV sous les dégâts des monstres neutres."
+     },
+     {
+      "minute": "6:41",
+      "quoi": "Il sort à la boutique « Goober Paradox » (Build ID 858583) avec 2467 souls, achète Sharpshooter (3200 souls prix total, 2400 dépensés en améliorant son composant) pour renforcer ses dégâts à longue distance (+40% au-delà de 15 m)."
+     },
+     {
+      "minute": "6:49",
+      "quoi": "Il annonce partir casser la mid lane mais prévient honnêtement un allié en difficulté qu'il est trop loin (« I'm far, bro »). Il traverse par les toits vers Broadway (mid lane)."
+     },
+     {
+      "minute": "7:05",
+      "quoi": "Alors qu'un allié dit qu'Ivy ultime mid, Paradox corrige l'appel : « She's ulting green, flying green Ivy! ». Il tire sur Ivy en vol sous l'arche de Broadway et ramasse des souls (877 à 1145)."
+     },
+     {
+      "minute": "7:20",
+      "quoi": "L'équipe est devant (32k contre 28k). Sur la mid lane, Bebop s'avance vers lui ; Paradox garde sa distance, pose Time Wall et tire avec Kinetic Carbine pour le repousser sans se faire attraper."
+     },
+     {
+      "minute": "7:32",
+      "quoi": "Il monte sur les toits vers la Green lane en annonçant « Coming to help you Apollo ». Depuis le toit en surplomb (07:38-07:45), il tire en plongée sur l'ennemi et obtient le kill (+270 souls) en restant presque plein de vie (1385 PV)."
+     },
+     {
+      "minute": "7:50",
+      "quoi": "Il avance dans l'allée vers la mid/green lane, tombe brièvement à court de stamina en poursuivant (07:52), puis entend qu'un ennemi est très bas en vie. Il rejoint ses alliés et achève Bebop à distance (08:04-08:06)."
+     },
+     {
+      "minute": "8:07",
+      "quoi": "Juste après le kill (08:30 en jeu), il file dans la bibliothèque voisine faire une machine Sinner's Sacrifice au corps à corps tout en cassant les caisses présentes (1346 à 1068 PV, monte à 2627 souls avec un boon à 08:19)."
+     },
+     {
+      "minute": "8:25",
+      "quoi": "À la boutique près de Green, il achète Opening Rounds (1600 souls) et Extra Health (800 souls), passant de 1160 à 1369 PV max."
+     },
+     {
+      "minute": "8:30",
+      "quoi": "Il prend aussitôt le téléporteur vers Yellow (10 York Ave) pour mettre la pression de l'autre côté de la carte et demande à Apollo de l'aider à prendre le double Sinner's Sacrifice ennemi."
+     },
+     {
+      "minute": "8:47",
+      "quoi": "Il attaque le double Sinner's Sacrifice ennemi seul pendant qu'Apollo est encore sur Yellow (08:48-08:54). Sa vie descend vers 1015 PV à cause des coups sur la machine, et il se fait surprendre par Holliday (tombant à 536 PV)."
+     },
+     {
+      "minute": "9:00",
+      "quoi": "Paradox utilise Time Wall pour ralentir/bloquer et survit jusqu'à l'arrivée d'un allié. Il chasse Holliday à travers le bâtiment vert puis sur les toits (09:05-09:16), récupérant deux assists (+124 et +91 souls)."
+     },
+     {
+      "minute": "9:20",
+      "quoi": "L'équipe domine (48k contre 44k). Paradox coordonne qui reprend Yellow vs mid, puis traverse par les toits côté allié et repère Ivy dans leur Secret Shop (« Ivy's in our secret shop! » à 09:32)."
+     },
+     {
+      "minute": "9:37",
+      "quoi": "À 10:00 pile en jeu, il récupère le Bridge Buff « Survival » (+279 Bonus Health et régénération, montant à 2106 PV max) juste avant l'apparition de l'urne."
+     },
+     {
+      "minute": "9:44",
+      "quoi": "Il se dirige immédiatement vers le pilier d'apparition de l'urne, la ramasse à 09:49 (10:12 en jeu) et commence à traverser les toits vers la mid lane pendant que des alliés combattent Victor et un autre ennemi."
+     }
+    ]
+   },
+   {
+    "debut": 600,
+    "fin": 900,
+    "modele": "gemini-helium",
+    "resume": "Dans cet extrait de 10:00 à 15:00 (heure de jeu 10:22 à 15:55), Paradox mène le tempo en milieu de partie avec son équipe devant au score (53k contre 47k au départ). Il commence par sécuriser la livraison de l'Urne en contournant par les toits face à quatre ennemis signalés, puis profite de The Broker sur place pour récupérer Charity Kettle et investir son boost économique sur Venator plutôt que sur Nurse Harrow. Il enchaîne avec un pickoff propre sur Seven dans l'église (Time Wall + Kinetic Carbine sans dépenser son ult), puis utilise le téléporteur pendant qu'il checke le scoreboard pour créer un surnombre vers l'Unstable Rift à droite après avoir demandé à un allié de split sur Seven. La principale erreur arrive à 12:08-12:35 : il reste trop longtemps sous un Walker ennemi actif malgré l'appel à reculer de ses alliés, meurt avec 39 secondes de respawn et laisse l'ennemi réduire l'écart de +10k à +4k souls. De retour, il se reconcentre sur le farm et la discipline : il nettoie les waves pour passer les paliers de 3 200 souls, réussit un Paradoxical Swap décisif à travers son Time Wall à 13:25, puis exécute une boucle de farm rentable combinant caisses et cadeaux (+500 souls en un couloir), buffs de pont et Sinner's Sacrifice avant d'acheter un objet à 3 200 souls (Hollow Point affiché) et de préparer Express Shot.",
+    "deroule": [
+     {
+      "minute": "10:00",
+      "quoi": "Heure de jeu 10:22. Paradox porte l'Urne (« DELIVER THE URN ») avec son équipe devant (53k contre 47k souls). Les alliés annoncent deux, trois puis quatre ennemis sur le côté (« four of them »). Paradox monte sur les toits à gauche pour contourner et garder l'Urne en sécurité, tout en cherchant son objet de Noël chez The Broker."
+     },
+     {
+      "minute": "10:16",
+      "quoi": "Heure de jeu 10:38. Paradox descend déposer l'Urne, reçoit un Boon et interagit directement avec The Broker à 10:20 pour récupérer l'objet gratuit Charity Kettle (Tier 1). À 10:24, il doit choisir un des trois alliés les moins riches (Nurse Harrow à 4 493, Venator à 8 491, Apollo à 9 882 souls) et choisit Venator avant de remonter sur les toits."
+     },
+     {
+      "minute": "10:33",
+      "quoi": "Heure de jeu 10:55. Paradox traverse les toits vers la lane gauche en annonçant son Charity Kettle. À 10:38, il survole Fortitude (3 200 souls, +375 HP, regen hors combat et +1,5 m/s au-dessus de 75 % HP), puis nettoie des sbires sur la lane gauche et obtient un Boon à 10:43. Un allié signale Seven dans l'église sans ult pendant deux secondes."
+     },
+     {
+      "minute": "10:48",
+      "quoi": "Heure de jeu 11:10. Paradox charge Kinetic Carbine avant d'entrer dans l'église, pose Time Wall en travers de l'entrée à 10:49 et achève Seven à 10:54 sans utiliser Paradoxical Swap. Il ressort en prenant quelques souls de sbires (665 à 833 souls) puis la partie est mise en pause brièvement à 11:03."
+     },
+     {
+      "minute": "11:04",
+      "quoi": "Heure de jeu 11:26. Reprise de la partie. Paradox défend l'entrée du couloir près du mid en échangeant quelques tirs. À 11:15, l'annonce « AN UNSTABLE RIFT IS OPENING » apparaît sur l'écran."
+     },
+     {
+      "minute": "11:20",
+      "quoi": "Heure de jeu 11:42. Un allié indique qu'il a l'ult de Shiv et un autre note que Seven n'a pas d'ult donc restera à gauche. Paradox reçoit un Boon à 11:24, quitte aussitôt la lane gauche et descend dans le couloir du téléporteur à 11:29."
+     },
+     {
+      "minute": "11:36",
+      "quoi": "Heure de jeu 11:58. Pendant la canalisation du téléporteur (11:32), Paradox ouvre le tableau des scores et dit à un allié de split sur Seven (« split on that Seven »). Il arrive côté droit vers le Rift et le Walker ennemi ; un allié précise que Victor a son ult et qu'il faut garder Nurse Harrow en vie."
+     },
+     {
+      "minute": "11:52",
+      "quoi": "Heure de jeu 12:14. Combat dans le couloir près de l'Unstable Rift : l'équipe annonce « Wraith is one » et Wraith tombe à 11:53. Le Rift est sécurisé à 11:56 puis Paradox avance frapper le Walker ennemi depuis le rebord du couloir, chargeant Kinetic Carbine."
+     },
+     {
+      "minute": "12:08",
+      "quoi": "Heure de jeu 12:30. Le rayon du Walker cible Paradox (sa vie descend de 2 909 à 2 423 HP). Un allié conseille de reculer (« you can back ») mais Paradox reste et demande de l'aide pour finir les ennemis très bas (« I need help guys »), tout en esquivant des tirs et des bombes sous le Walker."
+     },
+     {
+      "minute": "12:24",
+      "quoi": "Heure de jeu 12:46. Paradox pose Time Wall face aux ennemis devant le Walker et continue de se battre alors que sa vie baisse vite (2 142 -> 1 260 -> 707 -> 367 HP). Il meurt à 12:35 avec un timer de respawn de 39 secondes."
+     },
+     {
+      "minute": "12:40",
+      "quoi": "Coupure vers la réapparition (heure de jeu 13:36). L'écart en souls s'est resserré à 76k contre 72k (+4k contre +10k avant sa mort). Paradox ouvre son build « Goober Paradox » avec 2 795 souls sans acheter tout de suite, puis prend la zipline pour retourner en lane."
+     },
+     {
+      "minute": "12:56",
+      "quoi": "Heure de jeu 13:52. Paradox nettoie une wave sur la lane pour atteindre 3 264 souls et reçoit un Boon, pendant que le Guardian jaune allié est détruit. À 13:04, The Broker annonce des objets Tier 3, et à 13:08 son Charity Kettle est plein (500 souls donnés à Venator)."
+     },
+     {
+      "minute": "13:12",
+      "quoi": "Heure de jeu 14:08. Paradox monte sur les toits vers la lane green en chargeant Kinetic Carbine. Il tire depuis la hauteur sur les ennemis regroupés devant la porte du bâtiment, puis pose Time Wall dans l'encadrement à 13:21."
+     },
+     {
+      "minute": "13:28",
+      "quoi": "Heure de jeu 14:24. Paradox utilise Paradoxical Swap à travers son Time Wall pour ramener un ennemi au milieu de ses alliés (« Repositioning! ») et sécurise le kill. Il poursuit brièvement en rechargeant Kinetic Carbine et reçoit un Boon à 13:36."
+     },
+     {
+      "minute": "13:44",
+      "quoi": "Heure de jeu 14:40. Paradox coupe la poursuite après que l'équipe a signalé « Seven has no ult ». Il nettoie la wave sous le pont (4 117 -> 4 349 souls) puis entre dans un bâtiment plein de cadeaux de Noël et caisses cassables à 13:53."
+     },
+     {
+      "minute": "14:00",
+      "quoi": "Heure de jeu 14:56. Paradox casse méthodiquement toutes les caisses et cadeaux du couloir intérieur (4 448 -> 4 992 souls), sort charger Kinetic Carbine sur une wave (5 102 souls, Boon reçu) et vise le pont où des buffs viennent d'apparaître."
+     },
+     {
+      "minute": "14:16",
+      "quoi": "Heure de jeu 15:12. Paradox ramasse un buff, entre dans la salle de Sinner's Sacrifice (14:21) et commence à taper la machine et les cibles neutres en plaisantant qu'il travaille dur pour donner de l'argent à Venator via Charity Kettle."
+     },
+     {
+      "minute": "14:32",
+      "quoi": "Heure de jeu 15:28. En frappant le Sinner's Sacrifice (sa vie baisse de 2 824 à 2 513 HP), il survole Express Shot (3 200 souls), récupère ses buffs et sort avec 5 891 souls. À 14:38, près du tunnel du shop, ses souls passent de 5 891 à 2 691 (-3 200) pendant que Hollow Point (3 200 souls) est affiché à l'écran."
+     },
+     {
+      "minute": "14:48",
+      "quoi": "Heure de jeu 15:44. Paradox pose Time Wall dans un couloir face aux ennemis, envisage de swap (« Probably swap them on it ») puis recule sagement sans forcer l'ult. Un allié propose un +1 sur green pour prendre la tour ; à 14:56 Paradox entre au Curiosity Shop avec 3 156 souls en survolant Express Shot (3 200 souls)."
+     }
+    ]
+   }
+  ]
+ },
+ "fiches": [
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tout début de lane (0:34 de jeu), tu sors de la zipline près du panneau Downtown avec 695 PV et tu viens d'encaisser un poke qui te retire 80 PV.",
+   "conseil": "Coupe immédiatement la ligne de vue en te plaquant derrière la caisse la plus proche à droite de l'allée. Ne continue pas à tirer à découvert tant que tu n'as pas récupéré l'avantage d'angle.",
+   "erreur": "Rester au milieu de la route pour finir un sbire en encaissant des salves gratuites.",
+   "passage": "Dit : « I took 80 damage to the whip. Nice shot. »",
+   "seconde": 16,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "0:34 de jeu, PV passent de 695 à 616 après le poke. Paradox glisse aussitôt derrière la grande caisse noire à droite, ce qui stoppe les dégâts gratuits tout en gardant un peek rapide sur la wave. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Première wave sur York Ave (0:42 de jeu), les sbires tombent bas en vie et les ennemis visent activement les orbs depuis la hauteur.",
+   "conseil": "Pré-vise immédiatement le haut du sbire que tu achèves pour sécuriser l'orb avant la réaction ennemie. Recharge derrière ton couvert quand plusieurs sbires vont mourir ensemble.",
+   "erreur": "Tuer deux sbires d'affilée sans attendre ni sécuriser les orbs correspondants.",
+   "passage": "Dit : « And we're denied... Oh, we're about to get double denied there. »",
+   "seconde": 24,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "0:42 à 0:47 de jeu, Paradox se fait deny un orb puis remarque qu'il a failli subir un double deny car il n'avait pas sécurisé ses orbs à temps. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "0:53 de jeu sur York Ave, un ennemi se trouve en hauteur sur la passerelle du Guardian avec toute sa mobilité disponible.",
+   "conseil": "Garde ta Pulse Grenade au lieu de la lancer à distance vers un ennemi libre de bouger près de sa tour. Attends qu'il soit bloqué sur une wave ou engagé dans un couloir pour qu'elle fasse plusieurs ticks.",
+   "erreur": "Lancer une grenade prévisible en espérant toucher un ennemi qui n'est pas forcé de rester dans la zone.",
+   "passage": "Dit : « I'm gonna throw grenade on them... It didn't work, bro. »",
+   "seconde": 35,
+   "vu": null,
+   "theme": "combat",
+   "importance": 1,
+   "details": "0:53 de jeu, Paradox monte sur les caisses et jette Pulse Grenade sur la plateforme ennemie ; l'ennemi s'écarte sans dégât notable et la compétence part en cooldown inutilement. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "1:06 de jeu, ton allié s'agace après des échanges compliqués et tu es à 684 PV derrière les caisses de Downtown face à une wave ennemie qui se meurt.",
+   "conseil": "Reste calme derrière ton couvert, assure tes propres sbires et surveille la moindre ouverture pour deny les orbs ennemis plutôt que de forcer un dive.",
+   "erreur": "Vouloir compenser un début de lane tendu par une agression risquée.",
+   "passage": "Dit : « They didn't get orb. »",
+   "seconde": 48,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "1:06 à 1:09 de jeu, en jouant patiemment depuis sa caisse noire, Paradox récupère son boon à 1:08 (852 souls) et constate que les ennemis ont manqué leurs propres orbs. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "1:26 de jeu sur les escaliers de York Ave, la wave ennemie meurt pendant que tes adversaires sont concentrés sur leur positionnement.",
+   "conseil": "Lève les yeux vers les orbs ennemis dès qu'un de tes sbires tombe et tire en priorité pour voler la soul. Utilise cet avantage pour reprendre le rythme des trades.",
+   "erreur": "Ignorer les orbs adverses en se concentrant uniquement sur ses propres last-hits.",
+   "passage": "Dit : « Got a soul deny! We're back. »",
+   "seconde": 68,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "1:26 de jeu, Paradox réussit un soul deny qui le propulse à 1 071 souls, lui permettant d'aller acheter immédiatement son premier objet. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "1:35 de jeu, tu viens de franchir 800 souls (1 071 souls en poche) et la boutique Curiosity Shop est accessible juste sous l'arche à côté de ta lane.",
+   "conseil": "Recule immédiatement au Curiosity Shop sous l'arche pour acheter Restorative Shot (800 souls) en tout premier objet. Reviens aussitôt en lane pour profiter du sustain et des dégâts d'arme supplémentaires.",
+   "erreur": "Rester en lane avec plus de 1 000 souls non dépensées alors que le shop est à quelques mètres.",
+   "passage": "Vu : achat de Restorative Shot (800 souls) au Curiosity Shop à 01:17 (1:35 de jeu).",
+   "seconde": 77,
+   "vu": null,
+   "theme": "build",
+   "importance": 3,
+   "details": "1:35 de jeu, Paradox passe de 1 071 à 271 souls en achetant Restorative Shot (+6 % Weapon Damage, soin de 20 sur NPC/orbs et 50 sur héros toutes les 6 s). Il revient dès 1:37 en lane et se soigne immédiatement (+28 puis +55 sur des cibles de lane). À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Entre 1:42 et 3:14 de jeu, tu reçois tes premiers boons débloquant tes compétences sur Paradox (tu as déjà Pulse Grenade).",
+   "conseil": "Débloque Kinetic Carbine en deuxième compétence pour disposer tôt de ton burst et de ton poke longue distance, puis débloque Time Wall en troisième pour prendre le contrôle des escaliers et du Guardian.",
+   "erreur": "",
+   "passage": "Vu : icônes et activation de Kinetic Carbine à 01:29 puis tooltip et pose de Time Wall à 02:59-03:03.",
+   "seconde": 84,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "Ordre exact observé : départ avec Pulse Grenade (1), déblocage de Kinetic Carbine (3) au boon de 1:42 de jeu (01:24 vidéo), puis Time Wall (2) au boon de 3:14 de jeu (02:56 vidéo). À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "1:48 de jeu, tu remontes les escaliers de York Ave face au Guardian et aux ennemis postés sur la passerelle.",
+   "conseil": "Charge Kinetic Carbine à couvert sur le bas des escaliers avant de te montrer. Ne fais ton peek que lorsque le tir est chargé, puis décale aussitôt après avoir tiré pour éviter la réponse ennemie.",
+   "erreur": "Charger Kinetic Carbine au milieu de l'allée à découvert en encaissant des dégâts pendant la charge.",
+   "passage": "Vu : charge de Kinetic Carbine à couvert avant de peek sur les escaliers à 01:30.",
+   "seconde": 90,
+   "vu": "Le joueur charge bien sa Kinetic Carbine à l'abri avant de monter et d'engager le combat sur la passerelle.",
+   "theme": "combat",
+   "importance": 2,
+   "details": "1:48 à 1:52 de jeu, Paradox charge sa Carbine, peek furtivement pour tirer sur la passerelle et encaisse malgré tout des cartes de Wraith qui descendent ses PV de 791 à 705. À copier : difficile, demande de timer son peek et sa visée rapidement sous le feu.",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "1:58 de jeu, tu te replies dans la salle latérale de York Ave dans une zone de soin verte posée par ton allié et l'ennemi recule hors de l'embrasure de la porte.",
+   "conseil": "Conserve ta Pulse Grenade au lieu de la jeter dans la porte par réflexe quand les adversaires se retirent déjà. Profite simplement du soin pour revenir avec ton cooldown disponible au prochain échange.",
+   "erreur": "Jeter une compétence par panique ou automatisme en reculant alors que la cible quitte la zone.",
+   "passage": "Dit : « I should... perhaps wasted my grenade. »",
+   "seconde": 100,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "1:58 à 2:02 de jeu, Paradox lance sa grenade sur le seuil de la salle alors que l'ennemi n'y entre pas, tout en prenant des ticks verts (+22/+44). Il reconnaît immédiatement son erreur en vocal. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "2:15 de jeu, tu as environ 670 PV derrière les sacs de sable à Downtown et ton Restorative Shot est disponible.",
+   "conseil": "Fais procer ton Restorative Shot sur un sbire ou un orb dès qu'il revient de cooldown pour remonter ta barre de vie gratuitement sans jamais quitter ta lane.",
+   "erreur": "Oublier d'exploiter le proc de Restorative Shot dès son retour de 6 s et rester bas en vie.",
+   "passage": "Vu : soin vert sur un tir de lane derrière les sacs de sable à 01:57.",
+   "seconde": 117,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "2:15 à 2:16 de jeu, Paradox tire sur la wave depuis son couvert derrière les sacs de sable et regagne des PV (+55 vert visible) pour remonter de 674 à 720 PV juste avant son boon. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "2:20 de jeu, ton vis-à-vis en lane joue de façon obsessionnelle sur tes orbs et ralentit ton farm.",
+   "conseil": "Accepte la pression psychologique sans forcer un trade suicide pour te venger. Continue de sécuriser ce que tu peux avec des tirs propres et attends une vraie erreur de placement ou ton avantage d'objet.",
+   "erreur": "S'agacer et plonger sous la tour ennemie parce que l'adversaire réussit plusieurs denials.",
+   "passage": "Dit : « Guy's going for my orbs and shit. »",
+   "seconde": 122,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 1,
+   "details": "2:18 à 2:25 de jeu, malgré sa frustration en vocal contre l'ennemi qui vise ses orbs, Paradox ne dive pas et reste discipliné en haut des escaliers près de son allié. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "2:48 de jeu sur York Ave, la ligne de mire habituelle en bas des escaliers est surveillée par les ennemis.",
+   "conseil": "Monte sur la pile de caisses en bois sur le côté des escaliers avec Kinetic Carbine chargée pour ouvrir un angle décalé imprévisible, puis redescends aussitôt après ton tir.",
+   "erreur": "Toujours peek au même endroit au sol où l'ennemi a déjà calé son viseur.",
+   "passage": "Vu : saut sur les caisses en bois à 02:30 pour charger et tirer Kinetic Carbine.",
+   "seconde": 150,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "2:48 à 2:52 de jeu, Paradox se perche sur les caisses pour surprendre l'ennemi sur le pont, tire sa Carbine puis prend une riposte en cartes (839 à 790 PV) mais garde l'initiative. À copier : difficile, demande d'enchaîner saut, tir chargé et repli rapide.",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'horloge du jeu affiche exactement 3:00 (02:42 dans la vidéo) et la wave vient d'être stabilisée sur York Ave.",
+   "conseil": "Quitte aussitôt l'axe de la lane pour entrer dans l'allée latérale juste derrière York Ave et casse toutes les caisses qui viennent d'apparaître. Reviens sur la wave suivante en moins de 10 secondes.",
+   "erreur": "Rester planté en lane à attendre la wave suivante alors que les caisses viennent d'apparaître à deux pas.",
+   "passage": "Vu : détour immédiat dans l'allée latérale à 3:00 de jeu pour casser les caisses (02:42-02:49).",
+   "seconde": 162,
+   "vu": "À partir de 02:43 (horloge du jeu à 3:00), le joueur quitte la lane York Ave pour entrer dans l'allée latérale et détruit les caisses qui y sont apparues, confirmant ainsi le conseil.",
+   "theme": "economie",
+   "importance": 3,
+   "details": "De 3:00 à 3:07 de jeu (02:42 à 02:49 vidéo), Paradox fonce dans le couloir latéral et brise 3 à 4 caisses (visuel cadeaux), passant de 959 à 1 037 souls (~78 souls gagnées en 6 s sans perdre de sbire important). À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "3:21 de jeu, tu viens de débloquer Time Wall, ta wave monte sur les escaliers de York Ave et le Guardian ennemi est à découvert sur son pont.",
+   "conseil": "Pose ton Time Wall en travers du haut des escaliers entre toi et le Guardian ennemi, puis tire à travers pour accélérer et booster tes balles directement sur la structure tout en figeant la riposte ennemie.",
+   "erreur": "Utiliser Time Wall uniquement en panique défensive au lieu d'en faire un outil agressif pour pousser un objectif.",
+   "passage": "Vu : pose de Time Wall en haut des escaliers à 03:03 et tirs répétés sur le Guardian ennemi.",
+   "seconde": 183,
+   "vu": "L'action montre le joueur posant le Time Wall sur les escaliers face au Guardian pour tirer à travers, ce qui confirme le conseil donné.",
+   "theme": "objectifs",
+   "importance": 3,
+   "details": "3:21 à 3:29 de jeu (03:03 à 03:11 vidéo), Paradox place Time Wall devant la wave alliée, reste collé derrière pour tirer sur le Guardian (qui descend de 2 653 vers 1 800 PV) et charge même sa Kinetic Carbine à travers le mur. Il alerte ensuite son équipe que la tour tombe. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "3:34 de jeu, ta wave sur les escaliers vient de fondre après avoir gratté le Guardian et tu as environ 885 PV tandis que ton allié pose un cercle de soin vert dans la salle latérale.",
+   "conseil": "Décroche du haut des escaliers dès que tu perds le soutien des sbires et entre quelques secondes dans la zone de soin alliée avant de réengager.",
+   "erreur": "Continuer à tirer seul sur la tour quand la wave alliée meurt.",
+   "passage": "Vu : repli dans la zone de soin verte de la salle latérale à 03:16.",
+   "seconde": 196,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "3:34 à 3:37 de jeu, Paradox recule dans la pièce latérale pour prendre deux ticks verts (+44) et se repositionner proprement au lieu de se faire encercler devant le Guardian. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "3:44 de jeu, tu ressors sur les escaliers de York Ave avec 746 PV face aux ennemis prêts à contre-attaquer.",
+   "conseil": "Garde une distance de sécurité sur le bas des escaliers et respecte les contrôles adverses avant de monter. Si tu te fais stun, pose aussitôt ton Time Wall défensif en reculant pour couper le burst.",
+   "erreur": "Remonter trop vite en ligne droite sur les escaliers et encaisser un stun sans sortie claire.",
+   "passage": "Dit : « Lord, that is totally on me, bro. My fucking bad. »",
+   "seconde": 206,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "3:44 à 3:50 de jeu (03:26 à 03:32 vidéo), Paradox se fait stun en s'exposant en haut des escaliers, chute de 746 à 122 PV dans l'échange et ne survit qu'en posant son Time Wall en retrait pendant que son équipe finit le combat (score 16-14). Il reconnaît sa faute. À copier : difficile, sa survie à 122 PV repose sur le Time Wall et l'aide immédiate de l'allié.",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "3:56 de jeu, tu viens de survivre à un combat avec seulement 151 PV et tu as 2 045 souls sur toi près de Downtown.",
+   "conseil": "Ne retourne pas dans la mêlée. Recule immédiatement derrière les sacs de sable à Downtown et utilise les procs de Restorative Shot sur les sbires pour stabiliser ta vie tout en surveillant la carte.",
+   "erreur": "Rester collé aux escaliers avec 150 PV au lieu de se mettre hors de portée d'un finish rapide.",
+   "passage": "Vu : stabilisation de 151 à 403 PV derrière les sacs de sable à 03:38-03:48.",
+   "seconde": 218,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "3:56 à 4:06 de jeu, Paradox se replie et récupère tranquillement de 151 à 403 PV grâce au sustain sur la wave de lane sans perdre de temps mort. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "4:10 de jeu, tu n'as que 405 PV, tu portes plus de 2 150 souls non dépensées et un combat s'engage dans le tunnel vers la lane voisine.",
+   "conseil": "Refuse cette rotation en combat rapproché quand tu es à moins de la moitié de ta vie et riche en souls. Va dépenser ton or ou remonte d'abord tes PV avant d'aller aider, sinon tu offres un kill gratuit.",
+   "erreur": "Se croire obligé de rejoindre un combat proche avec 400 PV et un gros sac de souls au lieu de reset et acheter.",
+   "passage": "Dit : « I tried, man, I tried. »",
+   "seconde": 232,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "4:10 à 4:23 de jeu (03:52 à 04:05 vidéo), Paradox décide quand même d'entrer dans le combat intérieur à 405 PV avec plus de 2 100 souls sur lui ; il tombe aussitôt à 57 PV puis meurt à 04:05 sous les dégâts de Wraith (Card Trick, Full Auto) et d'Ivy (Entangling Thorns), avec 2 418 souls non investies. À copier : oui (ne pas imiter la rotation low HP).",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "4:34 de jeu, tu réapparais à la fontaine avec environ 2 400 souls et tu as déjà Restorative Shot.",
+   "conseil": "Achète Battle Vest (1 600 souls) avant de repartir en zipline pour renforcer ta résistance aux balles, ta régénération hors combat et ton DPS tant que tu restes au-dessus de 65 % de PV.",
+   "erreur": "",
+   "passage": "Vu : achat de Battle Vest (1 600 souls) à la réapparition à 04:08.",
+   "seconde": 248,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "4:34 de jeu, Paradox achète Battle Vest (+18 % Bullet Resist, +3 Out of Combat Regen, passif +22 % Weapon Damage et +7 % Fire Rate au-dessus de 65 % PV). Il repart avec 786 souls et 1 116 PV max. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "4:42 de jeu, tu reviens de base par la zipline et des caisses intactes sont alignées dans le bâtiment sur ton trajet vers la lane et le pont.",
+   "conseil": "Fais un rapide crochet pour briser les caisses sur ton passage sans ralentir ta progression vers le prochain timing d'objectif.",
+   "erreur": "Courir en ligne droite sur la lane en laissant des caisses intactes à deux mètres du trajet.",
+   "passage": "Vu : enchaînement de caisses dans le couloir à 04:17-04:22.",
+   "seconde": 257,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "4:42 à 4:47 de jeu (04:17 à 04:22 vidéo), Paradox enchaîne 4 caisses (visuel cadeaux) dans la pièce intérieure et passe de 854 à 999 souls (+145 souls en 5 secondes) juste avant de filer vers le pont. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "4:49 de jeu, il reste environ 10 secondes avant l'apparition du bridge buff de 5:00.",
+   "conseil": "Décroche vers la passerelle du pont une dizaine de secondes avant 5:00 et préviens ton équipe que tu t'en occupes. Descends prendre le buff dès son spawn puis retourne immédiatement mettre la pression en lane.",
+   "erreur": "Arriver en retard au bridge buff ou le laisser gratuitement aux ennemis faute d'anticipation.",
+   "passage": "Dit : « You don't have to stress, I'll go to the buff... I'm gonna go back and win the lane for you. »",
+   "seconde": 264,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "4:49 à 5:06 de jeu (04:24 à 04:41 vidéo), Paradox s'installe sur la hauteur du pont à 4:55, descend exactement à 5:00 pour prendre le buff bleu Movement (récupération de stamina et vitesse de sprint) avec le soutien d'un allié, puis fonce directement vers York Ave. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "5:10 de jeu, tu viens de prendre le buff Movement et tu sautes depuis le pont haut au-dessus de York Ave avec Kinetic Carbine chargée.",
+   "conseil": "Évite de gaspiller un tir de Kinetic Carbine en plein saut en plongée sauf si tu es sûr de ton angle : atterris d'abord derrière un couvert ou vise calmement une cible immobile.",
+   "erreur": "Tenter un tir spectaculaire en plein saut au lieu d'assurer le poke au sol.",
+   "passage": "Dit : « Fuck, missed. »",
+   "seconde": 285,
+   "vu": null,
+   "theme": "combat",
+   "importance": 1,
+   "details": "5:10 de jeu, Paradox tente un tir aérien en plongeant dans York Ave et rate complètement sa cible. À copier : difficile, exécution risquée et peu rentable comparée à un tir stable.",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "5:22 de jeu, après avoir encaissé et poussé une wave avec Restorative Shot et Battle Vest, tu disposes de 1 298 souls près du Curiosity Shop de York Ave.",
+   "conseil": "Achète High-Velocity Rounds (800 souls) pour augmenter la vélocité de tes balles, faciliter tes last-hits et denials à distance, et préparer tes améliorations d'arme de mid game.",
+   "erreur": "",
+   "passage": "Vu : achat de High-Velocity Rounds (800 souls) au Curiosity Shop à 04:56.",
+   "seconde": 296,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "5:22 de jeu, Paradox passe de 1 298 à 498 souls au Curiosity Shop pour acheter High-Velocity Rounds (+60 % Bullet Velocity, +10 % Weapon Damage, évolue vers Opening Rounds, Sharpshooter ou Express Shot). À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "En phase de lane (05:23 en jeu), tu es sur la Yellow lane face aux escaliers ennemis avec environ 1100 PV et un ennemi au bout de la vue.",
+   "conseil": "Tiens un angle derrière le muret sur le côté droit et charge Kinetic Carbine avant de montrer ton corps. Recule si l'ennemi répond sans que tu aies d'allié prêt à enchaîner.",
+   "erreur": "Rester immobile au milieu des escaliers sans couvert pour tirer sur la vague.",
+   "passage": "Vu : il se cale derrière le muret à droite des escaliers sur York Ave avec Kinetic Carbine prête.",
+   "seconde": 300,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "05:23 en jeu, 21k contre 22k souls. Paradox joue autour du muret à droite de York Ave, charge Kinetic Carbine et ne s'expose que par à-coups jusqu'à l'arrivée d'un allié. Résultat : aucun dégât gratuit encaissé en attendant l'opportunité. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Un allié ping d'attaquer un ennemi (Holliday) en haut de la Yellow lane et tu as une voie latérale accessible à gauche.",
+   "conseil": "Passe brièvement par le couloir latéral pour chercher un nouvel angle, mais ressors dès que tu encaisses trop de poke avant d'être sous 900 PV.",
+   "erreur": "",
+   "passage": "Vu : après le ping Attack Holliday, il glisse dans le couloir de gauche puis remonte vers la vague.",
+   "seconde": 310,
+   "vu": null,
+   "theme": "lane",
+   "importance": 1,
+   "details": "05:33 en jeu. Après le ping « Attack Holliday! », Paradox contourne par le passage sur la gauche, perd environ 155 PV (1102 à 947), remonte sur la lane et retourne aider sur la vague. L'action ne donne pas de kill direct mais force les ennemis à surveiller deux angles. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu viens de débloquer ton ultime Paradoxical Swap (05:54 en jeu), ton équipe est légèrement devant et ta vague sur Yellow est en cours de nettoyage.",
+   "conseil": "Annonce clairement à ton duo que tu as ton ultime et propose d'envahir leur jungle plutôt que de forcer sous leur Guardian. Termine d'abord de tuer les sbires avant de partir.",
+   "erreur": "Plonger sous la tourelle ennemie dès le niveau de l'ultime débloqué ou laisser une vague entière mourir sans la prendre.",
+   "passage": "Dit : « I have the swap! Take their jungle? I will play with you inside their jungle. »",
+   "seconde": 331,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "05:54 en jeu, 26k contre 21k souls, 1118 PV. Paradox dit qu'il a son swap et propose de prendre leur jungle (« I will play with you inside their jungle »), mais il nettoie d'abord la wave avec Pulse Grenade (1180 à 1364 souls) et récupère son boon à 05:42 avant de bouger. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de nettoyer ta lane (06:08 en jeu) et tu ne vois plus l'ennemi Ivy sur la minimap près de la mid/blue lane.",
+   "conseil": "Préviens immédiatement tes coéquipiers à l'oral ou au ping que l'ennemi a disparu en précisant la lane menacée. Continue ensuite ta rotation au lieu de rester passif.",
+   "erreur": "",
+   "passage": "Dit : « Care blue, Ivy missing! »",
+   "seconde": 345,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "06:08 en jeu. Paradox regarde sa minimap en montant à la corde et annonce « Care blue, Ivy missing! ». Cela permet au joueur sur blue de jouer prudemment contre un gank potentiel. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu veux te déplacer entre la Yellow lane et la mid lane (06:09 en jeu) ou rejoindre un combat sur la carte.",
+   "conseil": "Prends la corde pour monter sur les toits bleus et circule en hauteur plutôt que par la rue principale. Redescends seulement quand tu as un angle sûr ou un objectif précis.",
+   "erreur": "Traverser les couloirs bas où tu n'as ni vision ni échappatoire verticale.",
+   "passage": "Vu : il grimpe sur le bâtiment par la corde à 05:44 pour rejoindre la hauteur.",
+   "seconde": 346,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "06:09-06:21 en jeu. Paradox utilise la corde après avoir nettoyé Yellow pour accéder au toit bleu, où il tire sur un adversaire et récolte des souls (1426 à 1734) tout en gardant un retrait rapide. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ta vague sur Yellow est nettoyée (06:36 en jeu), tu as environ 2032 souls et un allié propose d'aller casser la mid lane.",
+   "conseil": "Si la mid lane peut attendre quelques secondes, envahis d'abord les camps de la jungle ennemie sur ton chemin pour maximiser tes souls avant de faire la rotation. Annonce le délai à ton coéquipier.",
+   "erreur": "Courir directement à l'autre bout de la carte les mains vides alors que la jungle ennemie est pleine juste à côté de toi.",
+   "passage": "Dit : « Taking their jungle then I will move over. »",
+   "seconde": 373,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "06:36 en jeu, 27k contre 24k souls, 1165 PV. Un allié propose de casser mid. Paradox négocie le tempo (« Taking their jungle then I will move over »), enchaîne deux camps dans la jungle ennemie entre 06:18 et 06:38 et passe de 2032 à 2467 souls (+435 souls) avant d'acheter Sharpshooter. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es dans la jungle ennemie (06:45 en jeu) avec environ 1200 PV et tu vois deux camps rapprochés (un camp extérieur et un camp intérieur adjacent).",
+   "conseil": "Enchaîne le camp extérieur puis le petit camp intérieur adjacent en restant derrière les caisses/murs pour limiter les dégâts subis. Surveille tes PV et arrête ou passe à la boutique dès que tu passes sous 800 PV.",
+   "erreur": "Rester farmer sans regarder sa barre de vie en territoire ennemi.",
+   "passage": "Vu : il enchaîne les deux camps intérieurs en perdant des PV (1218 à 764), puis sort vers la boutique.",
+   "seconde": 382,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "06:45-07:01 en jeu. Paradox nettoie le camp Barrel Mimic II puis entre dans la pièce adjacente pour les deux sbires neutres. Il monte de 2032 à 2467 souls mais descend à 764 PV ; il s'arrête aussitôt et se dirige vers la boutique. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Tu sors de la jungle à 07:07 en jeu avec 2467 souls devant la Curiosity Shop et tu as déjà High-Velocity Rounds / Long Range dans ton build « Goober Paradox ».",
+   "conseil": "Achète Sharpshooter en priorité pour obtenir +40% de dégâts d'arme au-delà de 15 m, +20% de Weapon Fall-off Range et +60% de Bullet Velocity. Profite de ce pic de puissance pour chercher des tirs à moyenne et longue distance depuis les toits.",
+   "erreur": "Jouer au corps à corps juste après avoir investi dans un objet de dégâts longue distance.",
+   "passage": "Vu : il achète Sharpshooter dans la boutique à 06:44-06:48.",
+   "seconde": 404,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "07:07-07:11 en jeu. Sharpshooter est affiché à 3200 souls prix total (Paradox passe de 2467 à 67 souls en payant l'amélioration de 2400 souls). Le tooltip confirme : +20% Weapon Fall-off Range, +25% Weapon Zoom, +60% Bullet Velocity, +40% Weapon Damage, -1m Sprint Speed et passif +40% Weapon Damage au-delà de 15 m. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Un allié demande de l'aide à l'autre bout de la carte (07:14 en jeu) alors que tu viens juste de finir tes achats sur Yellow.",
+   "conseil": "Dis immédiatement et clairement que tu es trop loin si tu ne peux pas arriver à temps. Cela évite à ton coéquipier de s'engager en pensant que tu vas le sauver.",
+   "erreur": "Promettre qu'on arrive ou rester silencieux et laisser un allié mourir en 1v2.",
+   "passage": "Dit : « I'm far, bro. »",
+   "seconde": 411,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "07:14 en jeu, 30k contre 26k souls. Paradox répond « I'm far, bro » en commençant sa rotation sur les toits vers Broadway. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "En pleine rotation vers la mid lane (07:28 en jeu), un coéquipier annonce qu'Ivy lance son ultime mid, mais tu la vois en vol sur la Green lane.",
+   "conseil": "Corrige immédiatement l'information à l'oral en répétant la bonne lane et la position exacte de la menace, puis ajuste ta trajectoire sans perdre de temps.",
+   "erreur": "",
+   "passage": "Dit : « She's ulting green, ulting green, ulting green! Flying green Ivy! »",
+   "seconde": 425,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "07:28 en jeu. Paradox répète « She's ulting green, ulting green, ulting green! Flying green Ivy! » et tire aussitôt vers les airs sous l'arche de Broadway pour aider à repousser Ivy tout en ramassant des souls (877 à 1145). À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Sur la mid lane (07:44 en jeu), Bebop s'avance vers toi en ligne droite pour menacer avec son grappin ou son uppercut alors que tu viens d'acheter Sharpshooter.",
+   "conseil": "Recule immédiatement pour rester au-delà de 15 m, pose Time Wall entre toi et Bebop et punis-le avec Kinetic Carbine et tes balles. Arrête de reculer dès qu'il abandonne la poursuite ou se replie.",
+   "erreur": "Laisser Bebop rentrer au corps à corps et perdre l'avantage de portée de Paradox avec Sharpshooter.",
+   "passage": "Vu : face à Bebop sur Broadway, Paradox pose Time Wall et tire en reculant.",
+   "seconde": 441,
+   "vu": "Le joueur recule face à Bebop, pose un Time Wall pour créer de la distance et le punit avec sa Kinetic Carbine et ses tirs.",
+   "theme": "matchup",
+   "importance": 2,
+   "details": "07:44-07:50 en jeu, 32k contre 28k souls. Contre Bebop qui s'avance sur Broadway, Paradox maintient une distance de sécurité (1421 à 1360 PV encaissés au minimum), place son mur temporel et inflige de gros dégâts jusqu'à forcer son repli. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Ton allié Apollo est sous pression sur la Green lane (07:55 en jeu) et tu arrives depuis la mid lane.",
+   "conseil": "Ne redescends pas directement dans la rue : passe par le toit qui surplombe le combat et tire en plongée sur l'ennemi ciblé. Tu peux ainsi décrocher le kill ou forcer la fuite sans encaisser de dégâts.",
+   "erreur": "Sauter dans la mêlée au milieu des sbires et des ennemis alors que le toit donne un angle totalement gratuit.",
+   "passage": "Vu : il arrive par le toit au-dessus d'Apollo et tue l'ennemi en tirant vers le bas.",
+   "seconde": 452,
+   "vu": "Le joueur arrive par les toits et tire en hauteur sur les ennemis pour soutenir son allié Apollo.",
+   "theme": "positionnement",
+   "importance": 3,
+   "details": "07:55-08:08 en jeu. Paradox prévient « Coming to help you Apollo », grimpe sur le toit au-dessus de l'allée Green, inflige des tirs propres vers le bas (227, 427 dégâts) et sécurise un kill (+270 souls) tout en restant à 1385 PV. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu poursuis un ennemi très bas en vie après un combat gagné sur Green (08:15 en jeu) en enchaînant les dashs dans le couloir.",
+   "conseil": "Garde toujours au moins une barre de stamina pour esquiver ou te replier en cas de contre-attaque. N'épuise pas toute ta stamina uniquement pour traverser un couloir vide.",
+   "erreur": "Spammer les dashs en ligne droite et arriver au combat suivant sans aucune stamina.",
+   "passage": "Vu : l'indication « OUT OF STAMINA » clignote à 07:52 pendant qu'il traverse l'allée.",
+   "seconde": 472,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "08:15 en jeu. En avançant vers la mid/green après le kill, l'alerte « OUT OF STAMINA » apparaît à l'écran. Paradox n'est pas puni car les ennemis fuient, mais cela aurait été dangereux face à un contrôle. À copier : difficile, demande de gérer son rythme de dash-jump.",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'horloge en jeu vient de dépasser 08:00 (08:30 en jeu), tu viens de tuer Bebop près d'un bâtiment intérieur et tu as plus de 1300 PV.",
+   "conseil": "Profite immédiatement du tempo après le kill pour entrer dans le bâtiment adjacent et faire la machine Sinner's Sacrifice ainsi que toutes les caisses de la pièce avant de repartir en boutique. Ne traîne pas si tes PV passent sous la moitié.",
+   "erreur": "Ignorer l'apparition des Sinner's Sacrifice à 8:00 et aller immédiatement en boutique ou attendre la prochaine vague.",
+   "passage": "Vu : juste après le kill, il file dans la bibliothèque frapper le Sinner's Sacrifice et casser les caisses.",
+   "seconde": 487,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "08:30-08:42 en jeu. Right after killing Bebop, Paradox entre dans la bibliothèque et frappe le Sinner's Sacrifice tout en cassant les caisses alentour. Il perd environ 278 PV (1346 à 1068) mais encaisse plus de 500 souls (de ~2116 à 2627) et un boon (+Ability Point à 08:19). À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Tu as 2627 souls devant la boutique près de Green à 08:48 en jeu, après avoir déjà acheté Sharpshooter.",
+   "conseil": "Achète Opening Rounds (1600 souls) pour renforcer ton burst d'ouverture (+35% Weapon Damage contre les ennemis au-dessus de 50% PV et +60% Bullet Velocity), puis complète avec Extra Health (800 souls) pour tenir les combats et les coups sur les Sinner's Sacrifice.",
+   "erreur": "Empiler uniquement des objets de dégâts sans aucun PV max alors que les Sinner's Sacrifice et les escarmouches grignotent la barre de vie.",
+   "passage": "Vu : il achète Opening Rounds (1600) puis Extra Health (800) à la boutique.",
+   "seconde": 505,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "08:48-08:52 en jeu. Paradox dépense 2400 souls (Opening Rounds 1600 + Extra Health 800, lui restant 339 souls après un petit gain passif). Ses PV max passent de 1160 à 1369. Le combo Sharpshooter + Opening Rounds rend chaque premier tir de Kinetic Carbine à longue distance dévastateur. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de terminer tes achats à la boutique latérale (08:53 en jeu) et la pression est à jouer de l'autre côté de la carte sur Yellow.",
+   "conseil": "Prends immédiatement le téléporteur juste à côté de la boutique vers Yellow (10 York Ave) au lieu de traverser toute la carte à pied. Préviens l'allié du côté d'arrivée pour coordonner une invasion ou une prise d'objectif.",
+   "erreur": "Courir lentement d'une side lane à l'autre alors qu'un téléporteur est disponible juste à côté du shop.",
+   "passage": "Vu : à la sortie de la boutique il entre aussitôt dans le téléporteur vers 10 York Ave.",
+   "seconde": 510,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "08:53-09:00 en jeu. Paradox entre directement dans le téléporteur après avoir acheté Opening Rounds et Extra Health, ressort à York Ave et propose à Apollo de prendre ensemble le double Sinner's Sacrifice ennemi. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu entres seul dans la salle du double Sinner's Sacrifice ennemi (09:11 en jeu) pendant que ton allié Apollo est encore en route sur Yellow.",
+   "conseil": "Attends ton allié avant d'entamer le double Sinner's Sacrifice côté ennemi, ou arrête dès la première machine finie si ta vie descend vers 1000 PV. Enchaîner seul les coups sur les deux machines en territoire adverse te laisse vulnérable à un ambush.",
+   "erreur": "Vouloir faire deux Sinner's Sacrifice d'affilée seul chez l'ennemi en sacrifiant sa barre de vie sans connaître la position des adversaires.",
+   "passage": "Vu : il perd sa vie sur la première machine puis se fait surprendre par Holliday à 08:56 en tombant à 536 PV.",
+   "seconde": 528,
+   "vu": "Le joueur entre seul dans la salle du double Sinner's Sacrifice ennemi alors que son allié est encore sur Yellow, confirmant qu'il engage seul la situation.",
+   "theme": "economie",
+   "importance": 3,
+   "details": "09:11-09:20 en jeu. Paradox commence seul le double Sinner's Sacrifice ennemi ; les coups lui coûtent des PV (1351 à 1015). Holliday surgit au pire moment et le descend jusqu'à 536 PV. Il ne s'en sort que grâce à Time Wall et au renfort rapide de ses alliés. À copier : difficile, sa survie a dépendu d'un repli réactif et d'un renfort rapide.",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu es bas en vie (environ 536 PV) dans le couloir ennemi face à Holliday après une embuscade (09:23 en jeu), mais un allié arrive en renfort.",
+   "conseil": "Pose Time Wall pour freiner la poursuite et bloquer les tirs, temporise le temps que le renfort arrive, puis retourne immédiatement chasser la cible affaiblie par le bâtiment et les toits.",
+   "erreur": "Paniquer et fuir jusqu'à la base alors que les alliés ont déjà retourné l'échange.",
+   "passage": "Vu : il pose Time Wall à 09:00 puis repart chasser Holliday dans le bâtiment vert et sur les toits.",
+   "seconde": 540,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "09:23-09:39 en jeu. Après avoir failli mourir (536 PV), Paradox place son mur, survit avec l'aide de ses alliés, puis poursuit Holliday dans le bâtiment vert et jusqu'sur les toits pour valider deux assists (+124 et +91 souls). À copier : difficile, demande de garder son sang-froid à 500 PV et une bonne poursuite verticale.",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'équipe vient de gagner une escarmouche (09:43 en jeu, 48k contre 44k souls) et tout le monde repart vers les lanes.",
+   "conseil": "Fixe rapidement à l'oral qui gère Yellow et qui garde mid pour éviter d'envoyer deux joueurs sur la même vague ou d'en laisser une sans défense.",
+   "erreur": "",
+   "passage": "Dit : « I'll get yellow maybe? Or you got yellow, that's fine, I'll stay... »",
+   "seconde": 560,
+   "vu": null,
+   "theme": "macro",
+   "importance": 1,
+   "details": "09:43 en jeu. Paradox dit « I'll get yellow maybe? Or you got yellow, that's fine, I'll stay in the [mid/blue] » et laisse son allié s'occuper de Yellow pendant qu'il remonte vers mid/l'objectif. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu traverses les toits côté allié (09:55 en jeu) juste avant les objectifs de 10:00 et tu aperçois Ivy dans votre Secret Shop.",
+   "conseil": "Annonce immédiatement la position précise d'Ivy à ton équipe afin d'empêcher des achats dangereux ou un vol d'objectif à l'approche de la dixième minute.",
+   "erreur": "",
+   "passage": "Dit : « Ivy's in our secret shop! »",
+   "seconde": 572,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "09:55 en jeu. Depuis la hauteur, Paradox voit l'ennemi et appelle « Ivy's in our secret shop! », alertant tout le monde au moment exact où l'urne va apparaître. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'horloge en jeu atteint 10:00 pile (09:37 dans la vidéo), ton équipe domine et tu es près du pont entre les lanes.",
+   "conseil": "Récupère immédiatement le Bridge Buff à son apparition à 10:00 en jeu avant de te diriger vers l'urne. Le buff Survival augmente tes PV max et ta régénération juste avant le combat autour de l'urne.",
+   "erreur": "Oublier l'horaire des 10:00 et laisser les Bridge Buffs gratuits à l'équipe ennemie.",
+   "passage": "Vu : à 10:00 en jeu il récupère le buff vert Survival (+279 Bonus Health) et monte à 2106 PV.",
+   "seconde": 577,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 3,
+   "details": "10:00 en jeu. Paradox ramasse le Bridge Buff « Survival » (+279 Bonus Health et régénération, faisant passer ses PV max à 2106), puis enchaîne dans les secondes qui suivent avec l'urne. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de récupérer le Bridge Buff Survival (10:07 en jeu), l'équipe est devant (51k contre 45k) et l'urne vient d'apparaître.",
+   "conseil": "Enchaîne directement sur le pilier de l'urne, ramasse-la et traverse par la hauteur/mid lane vers le point de dépôt opposé pendant que tes coéquipiers occupent les ennemis comme Victor sur la carte.",
+   "erreur": "Prendre un fight inutile ou retourner en jungle alors que l'urne vient d'apparaître avec une avance au score.",
+   "passage": "Vu : il enchaîne le Bridge Buff puis la prise de l'urne (« DELIVER THE URN ») à 09:49.",
+   "seconde": 584,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "10:07-10:23 en jeu. Paradox ramasse l'urne à 09:49 (10:12 en jeu, message « DELIVER THE URN ») juste après son buff Survival et part livrer par la mid lane (Broadway) pendant qu'un allié signale Victor ailleurs. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu portes l'Urne à 10:25, ton équipe mène 53k contre 47k, et tes alliés annoncent 3 à 4 ennemis regroupés sur ton côté.",
+   "conseil": "Contourne par les toits (high ground) pour rester hors de portée du groupe ennemi et avance vers le point de dépôt sans prendre de duel. Ne descends que quand la zone de livraison est libre.",
+   "erreur": "Rester au niveau de la rue ou forcer le combat à pied en portant l'Urne.",
+   "passage": "Dit : « four of them, four of them, four of them » / Vu : Paradox passe par les toits avec l'Urne",
+   "seconde": 603,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "10:22 en jeu, Paradox porte l'Urne avec 2 106 HP et 1 342 souls. Les alliés comptent « two, three, four of them ». Il prend les toits à gauche en gardant de la hauteur et livre l'Urne sans être contesté à 10:38 (passant de 1 406 à 2 257 souls + Boon). À copier : oui",
+   "pourquoi": "Se faire attraper avec l'Urne contre 4 ennemis offre un gros retournement de souls et d'objectif.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de livrer l'Urne vers 10:40 et lePNJ événementiel The Broker est disponible juste sur ton chemin.",
+   "conseil": "Enchaîne la récupération de ton objet gratuit chez The Broker dès que tu passes devant après l'Urne ou une wave, sans faire un retour exprès à travers toute la carte.",
+   "erreur": "Oublier l'événement ou perdre un trajet entier plus tard pour aller chercher un objet gratuit.",
+   "passage": "Dit : « I need my Christmas item » / Vu : récupération de Charity Kettle chez The Broker à 10:20",
+   "seconde": 619,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "10:42 en jeu, juste après avoir validé l'Urne et reçu son Boon, Paradox clique sur The Broker à côté du bâtiment et récupère Charity Kettle (Tier 1 gratuit). Cela lui coûte seulement 4 secondes d'arrêt. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "build",
+   "situation": "Le menu Charity Kettle te demande de choisir un bénéficiaire parmi tes 3 alliés les moins riches (ici Nurse Harrow 4 493, Venator 8 491, Apollo 9 882 souls).",
+   "conseil": "Donne le bonus de donation au core/carry en retard plutôt qu'au support qui a le moins de souls si tu veux accélérer le pic de dégâts de l'équipe.",
+   "erreur": "Cliquer automatiquement sur le joueur le plus bas en souls sans regarder son rôle.",
+   "passage": "Vu : écran Charity Kettle montrant Nurse Harrow, Venator et Apollo / Dit : « I'm trying to give you money, Venator »",
+   "seconde": 624,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "10:46 en jeu, Paradox choisit Venator (8 491 souls) plutôt que Nurse Harrow (4 493 souls) ou Apollo (9 882 souls). À 13:08 (14:04 en jeu), le chaudron est plein et verse 500 souls à Venator (plus le bonus de vie permanente de Paradox). À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Vers 11:00 avec Paradox en build arme/pickoff, tu as déjà tes premiers objets et prépares ton prochain palier à 3 200 souls.",
+   "conseil": "Prévois Fortitude (3 200 souls) comme option défensive et de tempo pour garder ta vie pleine entre deux rotations grâce à la régénération hors combat.",
+   "erreur": "",
+   "passage": "Vu : infobulle Fortitude ouverte dans le shop à 10:38",
+   "seconde": 638,
+   "vu": null,
+   "theme": "build",
+   "importance": 1,
+   "details": "11:01 en jeu, Paradox survole Fortitude (3 200 souls : +375 Bonus Health, régénération hors combat de +3,25 % max HP/sec après 10s, et +1,5 m/s Move Speed au-dessus de 75 % HP). Il n'a que 251 souls à cet instant, il repère juste l'item pour la suite. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "À 11:07, un allié annonce que Seven est seul dans l'église et n'a plus son ult pendant 2 secondes.",
+   "conseil": "Charge Kinetic Carbine avant de franchir l'entrée pour délivrer ton burst dès la première ligne de vue, avant que Seven ne récupère son ult.",
+   "erreur": "Entrer dans la pièce à la vue de l'ennemi avant de charger Kinetic Carbine.",
+   "passage": "Dit : « She has no ult for like two seconds, I'm gonna try to insta-kill him » / Vu : charge de Kinetic Carbine avant l'entrée",
+   "seconde": 645,
+   "vu": "Le joueur charge sa Kinetic Carbine en approchant de l'église, puis engage Seven avec un tir puissant pour l'éliminer rapidement, confirmant le conseil.",
+   "theme": "combat",
+   "importance": 2,
+   "details": "11:08 en jeu, Paradox est plein HP (2 801 HP) et charge Kinetic Carbine en approchant de la porte de l'église. Il entre aussitôt et surprend Seven à l'intérieur. À copier : oui",
+   "pourquoi": "Entrer sans la charge laisse 1 à 2 secondes à Seven pour lancer son ult et retourner le duel.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu pousses un ennemi blessé ou isolé (ici Seven) coincé dans une pièce avec une porte étroite.",
+   "conseil": "Pose Time Wall directement en travers de l'encadrement de la porte pour bloquer les tirs de riposte et finir la cible à l'arme sans gaspiller Paradoxical Swap.",
+   "erreur": "Utiliser Paradoxical Swap par réflexe sur un kill déjà garanti et arriver sans ult sur le combat suivant.",
+   "passage": "Vu : Time Wall posé dans la porte de l'église puis kill sur Seven sans utiliser l'ult",
+   "seconde": 648,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "11:10 à 11:16 en jeu, dans l'église, Paradox pose Time Wall dans l'ouverture, touche Seven avec ses tirs et récupère le kill (+234 souls) en conservant son ult et presque toute sa vie (2 843 HP -> 2 805 HP). À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 11:42, un Unstable Rift vient d'apparaître à droite pendant que tu tiens le côté gauche et que Seven est absent.",
+   "conseil": "Annonce les cooldowns d'ult clés des deux équipes (ici Shiv a son ult, Seven ne l'a pas) pour prédire sur quelle lane l'ennemi va rester et choisir où créer un surnombre.",
+   "erreur": "Rester du même côté que l'ennemi qui refuse le combat au lieu d'aller forcer l'objectif ailleurs.",
+   "passage": "Dit : « I have Shiv ult. Seven doesn't have ult so he's gonna stay on the left »",
+   "seconde": 680,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "11:42 en jeu, un allié dit « I have Shiv ult » puis « Seven doesn't have ult so he's gonna stay on the left ». Juste après avoir pris son Boon (11:46), Paradox quitte effectivement le côté gauche pour aller jouer le Rift à droite. À copier : oui",
+   "pourquoi": "Un Seven sans ult évite les gros combats d'objectif et cherche plutôt à farmer une side lane tranquille.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de nettoyer ta wave côté gauche (11:51) et un combat éclate autour de l'Unstable Rift / Walker sur la lane opposée.",
+   "conseil": "Prends immédiatement le téléporteur souterrain pour rejoindre le côté opposé en quelques secondes et imposer un surnombre numérique.",
+   "erreur": "Traverser toute la carte à pied ou rester à gauche en attendant la wave suivante alors que l'objectif est déjà engagé.",
+   "passage": "Vu : Paradox descend au téléporteur après sa wave et ressort côté droit sur le combat",
+   "seconde": 689,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "11:51 en jeu, Paradox descend dans le tunnel du téléporteur juste après son Boon (1 230 souls, plein HP 2 909) et réapparaît côté York Ave à 11:56. Il arrive pile à temps pour tuer Wraith et pousser le Walker. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en train de canaliser le téléporteur pendant environ 3 secondes (temps mort forcé).",
+   "conseil": "Ouvre le tableau des scores (Tab) pendant la canalisation du téléporteur pour vérifier les morts, les écarts de souls et les objets avant d'entrer dans le combat.",
+   "erreur": "Rester passif pendant les canalisations puis entrer dans le fight sans savoir qui est devant en souls ou mort.",
+   "passage": "Vu : scoreboard ouvert pendant la canalisation du téléporteur à 11:32",
+   "seconde": 692,
+   "vu": null,
+   "theme": "macro",
+   "importance": 1,
+   "details": "11:54 en jeu, Paradox ouvre le scoreboard durant le chargement du téléporteur et repère l'état des équipes juste avant d'arriver sur York Ave (score 66k contre 55k). À copier : oui",
+   "pourquoi": "",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu quittes la lane gauche où se trouve Seven sans ult pour renforcer l'équipe à droite.",
+   "conseil": "Appelle clairement un allié à split ou tenir la pression sur Seven afin qu'il ne puisse pas pousser ta lane gratuitement pendant le combat d'équipe.",
+   "erreur": "Partir en rotation sans prévenir l'équipe et laisser un core ennemi prendre un objectif sans réponse.",
+   "passage": "Dit : « You might want to just split on that Seven »",
+   "seconde": 693,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "11:55 en jeu, Paradox demande à un coéquipier : « You might want to just split on that Seven ». L'allié valide aussitôt pendant que Paradox fonce aider sur le Rift. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Avant d'entrer dans un fight devant le Walker ennemi, tu sais que Victor possède son ult.",
+   "conseil": "Identifie à voix haute la menace principale et votre condition pour gagner le fight (ici protéger Nurse Harrow) pour que toute l'équipe joue autour du même objectif.",
+   "erreur": "S'éparpiller en poursuivant des kills sans protéger la cible alliée qui fait gagner le combat long.",
+   "passage": "Dit : « They have a Victor with ult, but we have a Nurse Harrow. We just need to keep our Harrow alive »",
+   "seconde": 700,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "12:02 en jeu, un allié annonce « They have a Victor with ult, but we have a Nurse Harrow. We just need to keep our Harrow alive ». Juste après, l'équipe sécurise le kill sur Wraith à 12:15. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu attaques le Walker ennemi depuis un couloir et son rayon laser se verrouille sur toi.",
+   "conseil": "Recule immédiatement derrière l'angle du mur dès que le rayon te touche pour couper la ligne de vue au lieu d'encaisser le faisceau pour placer deux tirs de plus.",
+   "erreur": "Sous-estimer les dégâts soutenus du faisceau du Walker en milieu de partie.",
+   "passage": "Vu : le laser du Walker fait tomber la vie de Paradox de 2 909 à 2 423 HP",
+   "seconde": 725,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "12:27 en jeu, Paradox encaisse le laser du Walker en continu et tombe rapidement de 2 909 à 2 423 HP en quelques secondes avant de finir par se décaler. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es sous le Walker ennemi avec ta vie qui descend (2 400 HP), et un allié signale que l'action est trop profonde (« it's too deep / you can back »).",
+   "conseil": "Quitte immédiatement la zone du Walker et réinitialise avec ton équipe dès que les alliés reculent, même si un ennemi semble bas en vie.",
+   "erreur": "Rester seul sous le Walker en suppliant les alliés de revenir sur un appel déjà perdu.",
+   "passage": "Dit : « It's too deep... you can back » / « I need help guys, they're both one! » / Vu : mort à 12:35",
+   "seconde": 728,
+   "vu": "Le joueur recule de la zone du Walker sous les alertes des alliés, illustrant parfaitement la nécessité de réinitialiser le combat.",
+   "theme": "positionnement",
+   "importance": 3,
+   "details": "12:30 à 12:57 en jeu, Paradox refuse de reculer et appelle « I need help guys... they're both one! ». Les ennemis le coincent sous le Walker avec ses alliés trop loin/morts et le tuent à 12:35 (39 secondes de respawn). Pendant son absence, l'avance de l'équipe chute de +10k (72k-62k) à +4k (76k-72k). À copier : non (erreur à éviter).",
+   "pourquoi": "Forcer un combat en infériorité sous une structure ennemie retourne une situation gagnante en grosse perte de tempo.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Après 10 minutes de jeu, ton équipe mène en souls et tu te bats de manière risquée en territoire ennemi.",
+   "conseil": "Évite de prendre un duel à quitte ou double quand tu es devant en souls : une mort à ce stade t'inflige un très long timer de respawn.",
+   "erreur": "Jouer en milieu de partie avec le même niveau de risque qu'en early game.",
+   "passage": "Vu : écran « Respawn in: 39 » à 12:35 et écart réduit à 76k-72k au respawn",
+   "seconde": 755,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "12:57 en jeu (12:35 vidéo), Paradox meurt avec une grosse avance de souls et subit 39 secondes de respawn. Entre 12:28 et 13:34 en jeu, le score passe de 72k vs 62k (+10k) à 76k vs 72k (+4k) et le Guardian jaune allié finit par tomber peu après. À copier : oui",
+   "pourquoi": "Mourir en avance après 10 minutes allonge le temps de respawn et donne à l'ennemi une longue fenêtre pour revenir.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Tu réapparais au spawn avec 2 795 souls alors que tes prochains objets majeurs coûtent 3 200 souls.",
+   "conseil": "Garde tes souls au lieu d'acheter des petits objets par défaut et repars directement prendre une wave pour atteindre le palier des 3 200.",
+   "erreur": "Dépenser ses souls dans un objet secondaire juste pour vider son portefeuille au spawn.",
+   "passage": "Vu : ouverture du build « Goober Paradox » avec 2 795 souls sans achat",
+   "seconde": 760,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "13:36 en jeu, Paradox ouvre son menu « Goober Paradox » avec 2 795 souls, n'achète rien et prend tout de suite la zipline. Il atteint 3 264 souls dès sa première wave à 13:54. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "En revenant de mort (13:47 en jeu), une wave ennemie s'avance vers toi et le Guardian jaune allié tombe au loin.",
+   "conseil": "Nettoie la wave devant toi immédiatement pour sécuriser tes souls et ton Boon avant d'enchaîner vers le combat d'équipe.",
+   "erreur": "Courir directement traverser la carte vers un combat sans ramasser la wave facile sous ses yeux.",
+   "passage": "Vu : clean de wave de 12:51 à 12:58 avec Boon reçu et notification Charity Kettle plein",
+   "seconde": 771,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "13:47 à 13:54 en jeu, Paradox abat les sbires sur la lane, passe de 2 889 à 3 264 souls et obtient un Boon (+1 Ability Point, +Power), juste au moment où The Broker débloque le Tier 3 et où Charity Kettle verse 500 souls à Venator. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Un combat se prépare autour d'une porte de bâtiment sur la lane voisine (14:05 en jeu).",
+   "conseil": "Passe par les toits au-dessus de Broadway tout en chargeant Kinetic Carbine pour arriver en hauteur avec l'angle et le burst déjà prêts.",
+   "erreur": "Arriver à pied au niveau du sol face à la ligne de mire directe de l'ennemi.",
+   "passage": "Vu : rotation sur les toits avec Kinetic Carbine chargé avant de descendre vers le combat green",
+   "seconde": 789,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 1,
+   "details": "14:05 à 14:15 en jeu, Paradox traverse les toits, charge son carbine en l'air et tire aussitôt sur le groupe ennemi au niveau du porche en gardant la couverture de la corniche. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Les ennemis sont regroupés dans une entrée de bâtiment étroite pendant que ton équipe contrôle l'intérieur (14:17 en jeu).",
+   "conseil": "Pose Time Wall en travers du passage puis déclenche Paradoxical Swap à travers le mur pour expédier la cible au milieu de tes alliés.",
+   "erreur": "Tenter un swap à découvert sans placer Time Wall entre la cible et sa position d'arrivée.",
+   "passage": "Vu : Time Wall dans la porte suivi de Paradoxical Swap et kill immédiat (« Repositioning! »)",
+   "seconde": 801,
+   "vu": "L'action montre le joueur utiliser Time Wall puis Paradoxical Swap pour capturer et amener un ennemi au milieu de ses alliés.",
+   "theme": "combat",
+   "importance": 3,
+   "details": "14:17 à 14:24 en jeu, Paradox place Time Wall devant la porte, ajuste son angle et swap l'ennemi à travers le mur (« Repositioning! »). L'ennemi meurt instantanément (+279 souls) et Paradox remonte à 3 018 HP grâce au kill/soutien. À copier : difficile, demande de bien aligner le mur dans l'axe et de déclencher le swap rapidement.",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton équipe vient de tuer un ennemi à 14:30 et les survivants reculent vers leur moitié de carte.",
+   "conseil": "Coupe la poursuite dès que les ennemis sont hors de portée sûre et transforme ce temps libre en farm (wave + caisses) au lieu de pousser trop loin.",
+   "erreur": "Courir après des survivants jusqu'à leurs tours et se faire surprendre par les renforts.",
+   "passage": "Vu : demi-tour immédiat après le kill et retour sur la wave sous le pont",
+   "seconde": 818,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "14:34 à 14:46 en jeu, Paradox poursuit jusqu'à la limite de la ruelle, obtient un Boon à 13:36 puis fait demi-tour aussitôt à 13:38 quand un allié rappelle « Seven has no ult ». Il part nettoyer une wave sous le pont (4 117 -> 4 349 souls). À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Entre deux waves (14:49 en jeu), tu traverses un bâtiment intérieur rempli de caisses cassables et de cadeaux de Noël.",
+   "conseil": "Vide toutes les caisses et cadeaux d'un même couloir en un seul trajet continu sans en laisser derrière toi avant de ressortir sur la wave suivante.",
+   "erreur": "Ignorer les caisses/cadeaux entre deux waves et rater des centaines de souls gratuites.",
+   "passage": "Vu : trajet de farm complet dans le bâtiment de cadeaux/caisses (4 448 -> 4 992 souls)",
+   "seconde": 833,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "14:49 à 15:02 en jeu, Paradox traverse le bâtiment au-dessus du tunnel et détruit chaque caisse et cadeau à l'arme/mêlée : ses souls grimpent de 4 448 à 4 992 (+544 souls en ~13 secondes), puis il sort directement sur la wave qui arrive (5 102 souls). À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "À 15:11 en jeu, après avoir fini ta wave, un allié annonce que les buffs du pont sont disponibles (« couple of buffs up »).",
+   "conseil": "Récupère le buff dès que tu as nettoyé ta wave pour garder l'avantage de combat et priver l'ennemi de ce bonus.",
+   "erreur": "Laisser les buffs du pont libres pour les ennemis qui défendent.",
+   "passage": "Dit : « There's a couple of buffs up » / Vu : Paradox ramasse un buff à 14:17",
+   "seconde": 855,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "15:11 à 15:14 en jeu, Paradox glisse jusqu'au pont juste après son Boon (5 102 -> 5 265 souls) et ramasse le buff avant de bifurquer dans la salle de Sinner's Sacrifice. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "À 15:17 en jeu, tu sors du pont avec presque toute ta vie (2 945 HP) et la salle de Sinner's Sacrifice est disponible.",
+   "conseil": "Fais le Sinner's Sacrifice pour accumuler souls et buffs permanents, mais surveille ta vie car chaque coup de poing t'inflige des dégâts.",
+   "erreur": "Taper un Sinner's Sacrifice en étant trop bas en vie et devenir une cible facile en sortant.",
+   "passage": "Vu : farm de la salle Sinner's Sacrifice (2 945 -> 2 513 HP, 5 265 -> 5 891 souls)",
+   "seconde": 861,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "15:17 à 15:31 en jeu, Paradox enchaîne les tirs et coups de mêlée dans la salle de Sinner's Sacrifice : ses souls montent de 5 265 à 5 891 (+626 souls avec le ménage environnant) tandis que sa vie baisse de 2 945 à 2 513 HP avant de ressortir vers le shop. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Tu as 5 891 souls en sortant du Sinner's Sacrifice (15:34 en jeu) et tu passes devant un shop / tunnel de téléporteur.",
+   "conseil": "Achète ton objet de milieu de partie à 3 200 souls (ici Hollow Point affiché à l'écran) dès que tu dépasses largement le palier pour convertir ton avance en stats.",
+   "erreur": "Se balader avec près de 6 000 souls non dépensées et perdre son avance statistique au combat suivant.",
+   "passage": "Vu : souls passant de 5 891 à 2 691 avec infobulle Hollow Point (3 200 souls) ouverte",
+   "seconde": 878,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "15:34 à 15:35 en jeu, les souls de Paradox passent de 5 891 à 2 691 (-3 200 exact) pendant que l'infobulle Hollow Point (3 200 souls : +6,5 regen hors combat, +125 Bonus Health, +20 % dégâts arme et -10 % Bullet Resist ennemi au-dessus de 65 % HP) est affichée. À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu croises des ennemis dans un couloir en hauteur (15:42 en jeu) et tu viens de poser Time Wall pour bloquer le passage.",
+   "conseil": "Garde Paradoxical Swap en réserve tant que l'ennemi ne s'avance pas dans un bon angle de kill, et recule si l'équipe adverse se replie.",
+   "erreur": "Forcer un Paradoxical Swap par impatience et se retrouver en danger sans appui proche.",
+   "passage": "Dit : « Probably swap them on it » / Vu : Time Wall posé puis retrait sans utiliser l'ult",
+   "seconde": 886,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "15:42 à 15:48 en jeu, Paradox pose Time Wall face au couloir et dit « Probably swap them on it », mais voyant l'ennemi garder ses distances il n'utilise pas son ult et redescend calmement (3 119 HP). À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "À 15:52 en jeu, un allié propose un surnombre sur green pour prendre la tour et tu as 3 156 souls devant le Curiosity Shop.",
+   "conseil": "Complète Express Shot (3 200 souls, évolution de High-Velocity Rounds) juste avant le siège pour maximiser ton burst de vélocité et d'arme.",
+   "erreur": "Oublier de finaliser une évolution clé à quelques dizaines de souls près avant de lancer un siège.",
+   "passage": "Dit : « I can get a plus one green, we can kill this guy and take tower » / Vu : infobulle Express Shot au Curiosity Shop",
+   "seconde": 896,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "15:52 à 15:55 en jeu, un allié appelle « I can get a plus one green, we can kill this guy and take tower ». Paradox se rend au Curiosity Shop avec 3 156 souls (à 44 souls du palier) et survole Express Shot (3 200 souls : +60 % Bullet Velocity, +16 % Weapon Damage, prochain tir frappé deux fois avec +100 % Bullet Velocity et 2 munitions bonus consommées). À copier : oui",
+   "pourquoi": "",
+   "phase": "milieu",
+   "etat": "devant"
+  }
+ ]
+}

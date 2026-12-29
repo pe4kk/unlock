@@ -32,6 +32,22 @@
   "empreinte": "98e1339d9d74"
  },
  {
+  "id": "IibNGGJN1eU",
+  "titre": "Why Lomein's Paradox is FEARED in Eternus Lobbys... | DEADLOCK ETERNUS RANKED",
+  "chaine": "Cursed Apple POVs",
+  "publiee": "",
+  "duree": null,
+  "vu": 900,
+  "statut": "a_voir",
+  "notes": 70,
+  "themes": [
+   "macro",
+   "combat",
+   "economie"
+  ],
+  "empreinte": "433de6cb96cd"
+ },
+ {
   "id": "OBudvZQlCpc",
   "titre": "10 Tips to Instantly Improve on Paradox | Deadlock",
   "chaine": "Ando's Hardstuck ",
@@ -133,15 +149,15 @@
   "chaine": "Lomein",
   "publiee": "",
   "duree": null,
-  "vu": 300,
-  "statut": "a_voir",
-  "notes": 20,
+  "vu": 900,
+  "statut": "vue",
+  "notes": 48,
   "themes": [
-   "build",
-   "combat",
-   "positionnement"
+   "positionnement",
+   "macro",
+   "build"
   ],
-  "empreinte": "d86606d8c1de"
+  "empreinte": "0caa3cecbfb0"
  },
  {
   "id": "qdhDH57b-vw",

@@ -233,6 +233,7 @@ Retiens deux trajets par lane, ceux de ton côté de la carte. Un saut contre un
 ▶ [The Only Lane Guide (Shotty), 7:25](https://www.youtube.com/watch?v=SNmByf4pHHs&t=445s)  
 ▶ [The Only Lane Guide (Shotty), 8:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=520s)  
 ▶ [The Only Lane Guide (Shotty), 9:05](https://www.youtube.com/watch?v=SNmByf4pHHs&t=545s)  
+▶ [Why Lomein's Paradox is FEARED, 2:42](https://www.youtube.com/watch?v=IibNGGJN1eU&t=162s)  
 
 ## 16. Au mid : la boucle de caisses derrière ton Guardian
 
@@ -342,6 +343,7 @@ Choisis un trajet avec des caisses et des soins : tu gagnes des souls et tu vois
 ▶ [You Can't Just Farm (Midknight), 4:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=255s)  
 ▶ [You Can't Just Farm (Midknight), 4:26](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=266s)  
 ▶ [How Pros Run Boxes (LordNM), 15:36](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=936s)  
+▶ [Why Lomein's Paradox is FEARED, 4:17](https://www.youtube.com/watch?v=IibNGGJN1eU&t=257s)  
 
 ## 23. Frappe quand il a utilisé ses compétences
 
@@ -525,6 +527,7 @@ Dépense tes souls, tue toute la wave à 4:50, puis sois au pont à 5:00 pile.
 ▶ [The Only Lane Guide (Shotty), 10:35](https://www.youtube.com/watch?v=SNmByf4pHHs&t=635s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 19:30](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1170s)  
 ▶ [Lomein, 15 Kills In 15 Minutes, 2:11](https://www.youtube.com/watch?v=iS4OcsMWOZ0&t=131s)  
+▶ [Why Lomein's Paradox is FEARED, 4:24](https://www.youtube.com/watch?v=IibNGGJN1eU&t=264s)  
 
 ## 35. Dépense tes souls avant de te battre
 
@@ -541,6 +544,7 @@ Tu reviens des caisses ou des camps ? Passe acheter avant de reprendre le combat
 ▶ [The Only Lane Guide (Shotty), 10:06](https://www.youtube.com/watch?v=SNmByf4pHHs&t=606s)  
 ▶ [The Only Lane Guide (Shotty), 10:16](https://www.youtube.com/watch?v=SNmByf4pHHs&t=616s)  
 ▶ [The Only Lane Guide (Shotty), 10:00](https://www.youtube.com/watch?v=SNmByf4pHHs&t=600s)  
+▶ [Why Lomein's Paradox is FEARED, 3:52](https://www.youtube.com/watch?v=IibNGGJN1eU&t=232s)  
 
 ## 36. Cale tes sorties sur les waves : toutes les 30 secondes
 
@@ -607,6 +611,7 @@ N'y va pas tôt dans la partie. À partir de 8 minutes, prends plutôt les deux 
 ▶ [The Only Lane Guide (Shotty), 22:58](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1378s)  
 ▶ [The Only Lane Guide (Shotty), 23:28](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1408s)  
 ▶ [The Only Lane Guide (Shotty), 23:36](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1416s)  
+▶ [Why Lomein's Paradox is FEARED, 8:48](https://www.youtube.com/watch?v=IibNGGJN1eU&t=528s)  
 
 ## 40. La wave d'abord, le combat ensuite
 

@@ -80,6 +80,7 @@ Lance Pulse Grenade à tes pieds, fais Paradoxical Swap pour amener l'ennemi ded
 ▶ [How to Position (Midknight), 35:23](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2123s)  
 ▶ [You Can't Just Farm (Midknight), 23:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1435s)  
 ▶ [You Can't Just Farm (Midknight), 24:07](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1447s)  
+▶ [Why Lomein's Paradox is FEARED, 13:21](https://www.youtube.com/watch?v=IibNGGJN1eU&t=801s)  
 
 ## 6. Garde ta bombe pour la wave
 
@@ -155,6 +156,8 @@ Commence à charger derrière un mur, puis décale-toi juste pour tirer.
 ▶ [You Can't Just Farm (Midknight), 20:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1245s)  
 ▶ [You Can't Just Farm (Midknight), 27:52](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1672s)  
 ▶ [You Can't Just Farm (Midknight), 28:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1730s)  
+▶ [Why Lomein's Paradox is FEARED, 1:30](https://www.youtube.com/watch?v=IibNGGJN1eU&t=90s)  
+▶ [Why Lomein's Paradox is FEARED, 2:30](https://www.youtube.com/watch?v=IibNGGJN1eU&t=150s)  
 
 ## 11. Recule quand tes compétences sont en cooldown
 

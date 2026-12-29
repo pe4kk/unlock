@@ -14,7 +14,7 @@
   },
   {
    "jour": "2026-12-29",
-   "secondes": 1880
+   "secondes": 3588
   }
  ],
  "videos": [
@@ -537,8 +537,27 @@
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 900,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait couvrant les 5 premières minutes d'une partie de Deadlock, on suit Paradox en lane sur York Ave (lane de gauche), où il montre une phase d'early game très disciplinée autour des couverts, du timing des ressources et de son build. Dès les premiers échanges, il se replie derrière les caisses et les sacs de sable après chaque poke et achète Restorative Shot dès 1:35 de jeu pour tenir sa lane tout en contestant les orbs. Il débloque ses compétences dans l'ordre Pulse Grenade, Kinetic Carbine puis Time Wall, ce qui lui permet de sécuriser des angles décalés et de faire de lourds dégâts au Guardian ennemi en tirant à travers son Time Wall. Sur le plan économique, il quitte immédiatement la lane dès 3:00 de jeu pour casser des caisses dans l'allée latérale, puis répète ce schéma en revenant de réapparition avant d'anticiper l'apparition du bridge buff de 5:00. En revanche, l'extrait met aussi en évidence deux erreurs coûteuses : un stun subi en s'avançant trop sur les escaliers (qui le fait tomber à 122 PV) et surtout une rotation trop agressive à 405 PV avec plus de 2 000 souls non dépensées qui entraîne sa mort face à Wraith et Ivy. À son retour, il complète son build logique avec Battle Vest puis High-Velocity Rounds pour consolider sa tenue de lane et ses denials."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-helium",
+     "resume": "Entre 05:00 et 10:00 dans la vidéo (05:23 à 10:23 en jeu), ce gameplay de Paradox montre comment transformer une partie équilibrée (21k contre 22k souls) en avance solide (51k contre 45k) grâce à une excellente alternance entre vagues, jungle et rotations. Plutôt que de forcer des duels risqués sur la Yellow lane dès son ultime débloqué, Paradox nettoie systématiquement ses vagues, surveille les ennemis disparus (Ivy) et envahit la jungle adverse dès qu'il a du temps libre. Son build (« Goober Paradox ») s'appuie sur une synergie claire de portée et d'ouverture (High-Velocity Rounds puis Sharpshooter à 06:44, Opening Rounds et Extra Health à 08:27). Ses rotations utilisent intelligemment la verticalité (toits) et le téléporteur (08:30), avec un très bon suivi des objectifs dès leur apparition (Sinner's Sacrifice et caisses à 08:07 juste après un kill, puis enchaînement Bridge Buff Survival à 10:00 en jeu et prise de l'urne dans la foulée à 10:12). Le seul vrai excès de confiance survient à 08:48 lorsqu'il frappe un double Sinner's Sacrifice ennemi seul avant l'arrivée d'Apollo : il perd beaucoup de vie sur la machine et se fait surprendre par Holliday, même si son repli et l'aide alliée transforment l'action en deux assists."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de 10:00 à 15:00 (heure de jeu 10:22 à 15:55), Paradox mène le tempo en milieu de partie avec son équipe devant au score (53k contre 47k au départ). Il commence par sécuriser la livraison de l'Urne en contournant par les toits face à quatre ennemis signalés, puis profite de The Broker sur place pour récupérer Charity Kettle et investir son boost économique sur Venator plutôt que sur Nurse Harrow. Il enchaîne avec un pickoff propre sur Seven dans l'église (Time Wall + Kinetic Carbine sans dépenser son ult), puis utilise le téléporteur pendant qu'il checke le scoreboard pour créer un surnombre vers l'Unstable Rift à droite après avoir demandé à un allié de split sur Seven. La principale erreur arrive à 12:08-12:35 : il reste trop longtemps sous un Walker ennemi actif malgré l'appel à reculer de ses alliés, meurt avec 39 secondes de respawn et laisse l'ennemi réduire l'écart de +10k à +4k souls. De retour, il se reconcentre sur le farm et la discipline : il nettoie les waves pour passer les paliers de 3 200 souls, réussit un Paradoxical Swap décisif à travers son Time Wall à 13:25, puis exécute une boucle de farm rentable combinant caisses et cadeaux (+500 souls en un couloir), buffs de pont et Sinner's Sacrifice avant d'acheter un objet à 3 200 souls (Hollow Point affiché) et de préparer Express Shot."
+    }
+   ]
   },
   {
    "id": "Jad3le25w-o",
@@ -1379,17 +1398,29 @@
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 300,
+   "vu_jusqua": 900,
    "resumes": [
     {
      "debut": 0,
      "fin": 300,
      "modele": "gemini-helium",
      "resume": "Cet extrait suit les neuf premières minutes de la partie de Shiv (Lomein) pour Cloud9 contre YFP, complétées par des replays et commentaires de crayon_fps et DeadlockNightShift. En début de lane, il joue très prudemment derrière le camion, le pilier et son Guardian allié, et achète vite Restorative Shot pour encaisser le poke adverse. Il transforme son avantage grâce à des parries décisifs au mid — notamment contre Abrams à 3:56, puis en plein combat à 5:28 et 7:51 — et sait se replier aussitôt très bas en PV par les couloirs intérieurs et la corde verticale. Après avoir acheté Close Quarters puis Battle Vest, il tente d'interrompre Abrams dans son camp de jungle mais refuse de sur-chasser après un stun. À 4:50, il anticipe parfaitement le timing du bridge buff par les toits pour le récupérer à 5:00 en même temps que son ultime, avant de retourner immédiatement au mid. En mid game, il ajoute Decay (3 200 souls) puis Cold Front (1 600 souls), utilise les air vents pour couper la route des ennemis en fuite et joue de manière agressive grâce à un allié soigneur collé à lui qui le maintient constamment en vie jusqu'à 5-0. Dès qu'un kill tombe après 8:00, il convertit l'avantage en camp de jungle et Sinner's Sacrifice au lieu d'errer sans objectif."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-helium",
+     "resume": "Cet extrait de match pro entre Cloud9 et YFP (suivi principalement sur la POV de C9 Lomein jouant Shiv, avec les commentaires de crayonfps et des casteurs de DeadlockNightShift) montre comment transformer un début de mid game favorable en victoire expéditive grâce à un effet boule de neige parfaitement géré. Vers 09:20-09:35 en jeu, Shiv profite de l'avance d'équipe et récupère un énorme sac d'1k souls non sécurisées sur Rem, ce qui fait définitivement basculer la partie selon les commentateurs. Il enchaîne alors des achats défensifs et de duel parfaitement adaptés : Dispel Magic juste avant les 10 minutes contre les contrôles de Rem et Mirage, Hunter's Aura pour écraser les cibles isolées, puis Rebuttal via un drop express par la trappe au-dessus de la boutique et Healbane. Sur le plan macro, chaque combat gagné débouche immédiatement sur un objectif : une livraison d'Urn qui se convertit en Walker détruit, une Rift sécurisée immédiatement suivie d'un Sinner's Sacrifice, puis le combat du Rejuvenator à 14 minutes qui mène C9 jusqu'au score de 15-0 sur Shiv. La synergie avec son allié qui le soigne en continu lui permet de survivre aux contrôles et de stat-check YFP, mais la fin montre aussi de la discipline : il esquive patiemment le Walker derrière des caisses, refuse de back avec 5 000 souls pour garder le tempo sur la dernière Shrine, et assiège le Hidden King depuis les escaliers extérieurs."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-helium",
+     "resume": "Cet extrait court (10:00 à 10:51) montre la conclusion du premier match de la finale Night Shift NA entre Cloud9 et YFP, puis la réaction post-match sur le stream de crayon_fps. À 16:48 en jeu, Cloud9 possède déjà près de 48k souls d'avance et termine directement le Patron ennemi malgré les 7,226 souls non dépensées de son Shiv (C9 Lomein). Pris dans STUNNED et CURSED! pendant le siège final, Shiv perd environ 600 PV mais recule sur les escaliers pour survivre jusqu'à l'écran Victory à 17:01. L'écran MVP récompense Shiv, et le tableau des scores confirme une domination écrasante : 28 kills à 6 et environ 50k souls d'écart grâce à une courbe de souls constamment croissante. Shiv termine à 15 kills et 0 mort avec le meilleur score de dégâts aux joueurs (33,750) et de très gros dégâts aux objectifs (25,135). Enfin, lorsque le chat demande de révéler le build du joueur, le streamer rappelle qu'avec une avance aussi écrasante et presque un kill par minute, le build n'explique pas la victoire."
     }
    ]
   },

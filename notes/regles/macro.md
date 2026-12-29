@@ -52,6 +52,8 @@ Quand les ennemis se regroupent d'un côté, prends quelque chose de l'autre : l
 
 Pas besoin de soin ? Achète au Secret Shop le plus proche et reste dans l'action.
 
+**Détails :** Une trappe dans le toit descend droit devant le marchand : Lomein achète et repart en quelques secondes.
+
 **Erreur fréquente :** Rentrer à la base avec toute ta vie juste pour un objet.
 
 **Corrige :** souls à 20 min
@@ -60,6 +62,7 @@ Pas besoin de soin ? Achète au Secret Shop le plus proche et reste dans l'actio
 ▶ [You Can't Just Farm (Midknight), 8:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=525s)  
 ▶ [You Can't Just Farm (Midknight), 11:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=710s)  
 ▶ [You Can't Just Farm (Midknight), 12:00](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=720s)  
+▶ [Lomein, 15 Kills In 15 Minutes, 7:58](https://www.youtube.com/watch?v=iS4OcsMWOZ0&t=478s)  
 
 ## 5. Mid Boss : après un kill, waves poussées
 
@@ -115,6 +118,7 @@ Attends l'équipe avant de la contester, avec un héros qui fait de gros dégât
 ▶ [How to Position (Midknight), 22:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1335s)  
 ▶ [How to Position (Midknight), 12:02](https://www.youtube.com/watch?v=c32x_V3a6qk&t=722s)  
 ▶ [How to Position (Midknight), 31:55](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1915s)  
+▶ [Why Lomein's Paradox is FEARED, 10:03](https://www.youtube.com/watch?v=IibNGGJN1eU&t=603s)  
 
 ## 9. Farme en chemin
 
@@ -214,6 +218,8 @@ Pousse la wave jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur 
 ▶ [How To Siege Walkers (AVG), 7:15](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=435s)  
 ▶ [How To Siege Walkers (AVG), 9:05](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=545s)  
 ▶ [How To Siege Walkers (AVG), 8:45](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=525s)  
+▶ [Lomein, 15 Kills In 15 Minutes, 8:48](https://www.youtube.com/watch?v=iS4OcsMWOZ0&t=528s)  
+▶ [Why Lomein's Paradox is FEARED, 12:08](https://www.youtube.com/watch?v=IibNGGJN1eU&t=728s)  
 
 ## 15. Un ennemi seul sur un côté : allez-y à plusieurs
 
@@ -310,7 +316,24 @@ Au lieu de rentrer à la base, passe par des bats proches les unes des autres. T
 ▶ [All About Healing Snacks In 3 Minutes, 2:58](https://www.youtube.com/watch?v=z_qu1o2SxIc&t=178s)  
 ▶ [You Can't Just Farm (Midknight), 4:26](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=266s)  
 
-## 21. Avant d'aller aider, choisis la bonne cible
+## 21. Kill réussi après 8 minutes ? Va frapper la machine à côté
+
+*Intermédiaire*
+
+L'ennemi vient de mourir et tu as presque toute ta vie ? Prends la machine Sinner's Sacrifice et les caisses de la pièce, puis va acheter.
+
+**Détails :** Lomein le fait dans deux parties différentes, et encore après un Rift gagné. Ça coûte environ 280 points de vie. La fois où Lomein en frappe deux, sans allié, côté ennemi, Holliday arrive par surprise : il reste 536 points de vie, et l'équipe doit venir aider.
+
+**Erreur fréquente :** Attendre la wave suivante sans rien faire, ou frapper deux machines seul chez eux.
+
+**Corrige :** souls à 20 min
+
+▶ [Why Lomein's Paradox is FEARED, 8:07](https://www.youtube.com/watch?v=IibNGGJN1eU&t=487s)  
+▶ [Lomein, 15 Kills In 15 Minutes, 4:39](https://www.youtube.com/watch?v=iS4OcsMWOZ0&t=279s)  
+▶ [Lomein, 15 Kills In 15 Minutes, 7:20](https://www.youtube.com/watch?v=iS4OcsMWOZ0&t=440s)  
+▶ [Why Lomein's Paradox is FEARED, 8:48](https://www.youtube.com/watch?v=IibNGGJN1eU&t=528s)  
+
+## 22. Avant d'aller aider, choisis la bonne cible
 
 *Avancé*
 
@@ -325,7 +348,7 @@ Va vers un ennemi trop avancé ou fragile. S'il est au fond, collé à son Guard
 ▶ [Rank #1 Player Teaches Lane (AVG), 16:23](https://www.youtube.com/watch?v=gqufCrjMaOY&t=983s)  
 ▶ [How to Position (Midknight), 10:22](https://www.youtube.com/watch?v=c32x_V3a6qk&t=622s)  
 
-## 22. Il a disparu de ta lane ? Préviens les autres
+## 23. Il a disparu de ta lane ? Préviens les autres
 
 *Général*
 
@@ -337,7 +360,7 @@ Il ne revient pas pour sa wave ? Dis-le tout de suite, au micro ou sur la carte.
 
 ▶ [How to Win Your Lane (Metro Deadlock), 12:06](https://www.youtube.com/watch?v=cvj2B44dt10&t=726s)  
 
-## 23. Milieu de partie : qui garde les side lanes ?
+## 24. Milieu de partie : qui garde les side lanes ?
 
 *Intermédiaire*
 
@@ -353,7 +376,7 @@ Envoie sur les côtés ceux qui nettoient vite et survivent seuls. Violet, Seven
 ▶ [How to Position (Midknight), 17:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1030s)  
 ▶ [You Can't Just Farm (Midknight), 11:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=715s)  
 
-## 24. Joue du côté où sont tes alliés
+## 25. Joue du côté où sont tes alliés
 
 *Général*
 
@@ -369,7 +392,7 @@ Regarde où sont tes alliés sur la carte, et cherche les kills de ce côté-là
 ▶ [You Can't Just Farm (Midknight), 13:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=785s)  
 ▶ [You Can't Just Farm (Midknight), 13:30](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=810s)  
 
-## 25. Traverse la carte en slide, pas en courant
+## 26. Traverse la carte en slide, pas en courant
 
 *Général*
 
@@ -383,7 +406,7 @@ Fais un dash, saute pendant le dash, puis maintiens accroupi juste avant de touc
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 4:25](https://www.youtube.com/watch?v=qi8css3PxxQ&t=265s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 35:23](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2123s)  
 
-## 26. Après 7 minutes, sors de ta lane
+## 27. Après 7 minutes, sors de ta lane
 
 *Intermédiaire*
 
@@ -397,7 +420,7 @@ Pousse ta wave, puis pars : jungle, caisses ou une autre lane. Reviens pour la w
 
 ▶ [The Only Lane Guide (Shotty), 15:51](https://www.youtube.com/watch?v=SNmByf4pHHs&t=951s)  
 
-## 27. Quel mouvement, à quel moment ?
+## 28. Quel mouvement, à quel moment ?
 
 *Général*
 
@@ -413,7 +436,7 @@ Regarde la distance et le décor devant toi, puis choisis le plus simple qui t'y
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 32:32](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1952s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 18:26](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1106s)  
 
-## 28. Grimpe un muret sans perdre ta vitesse
+## 29. Grimpe un muret sans perdre ta vitesse
 
 *Général*
 
@@ -426,7 +449,7 @@ Garde la touche accroupi enfoncée pendant que tu grimpes : tu repars en slide e
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 12:55](https://www.youtube.com/watch?v=qi8css3PxxQ&t=775s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 14:15](https://www.youtube.com/watch?v=qi8css3PxxQ&t=855s)  
 
-## 29. Rebondis sur un rebord : la vitesse d'un dash, gratuite
+## 30. Rebondis sur un rebord : la vitesse d'un dash, gratuite
 
 *Intermédiaire*
 
@@ -444,7 +467,7 @@ Saute vers un angle ou un rebord. Au moment où tu le touches, change de directi
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 7:21](https://www.youtube.com/watch?v=qi8css3PxxQ&t=441s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 11:35](https://www.youtube.com/watch?v=qi8css3PxxQ&t=695s)  
 
-## 30. Rebondis le long d'un mur : lâche « avancer »
+## 31. Rebondis le long d'un mur : lâche « avancer »
 
 *Intermédiaire*
 
@@ -459,7 +482,7 @@ Saute, lâche avancer, va vers le mur avec la touche de côté. Au contact, saut
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 10:00](https://www.youtube.com/watch?v=qi8css3PxxQ&t=600s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 48:00](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2880s)  
 
-## 31. Le petit saut : dash, accroupi, saut
+## 32. Le petit saut : dash, accroupi, saut
 
 *Avancé*
 
@@ -475,7 +498,7 @@ Coupe ton dash d'un coup très bref d'accroupi, puis saute aussitôt. Vise un re
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 26:40](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1600s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 27:30](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1650s)  
 
-## 32. Entraîne tes déplacements 15 minutes, pas en partie
+## 33. Entraîne tes déplacements 15 minutes, pas en partie
 
 *Général*
 
@@ -490,7 +513,7 @@ Avant de jouer, passe 15 minutes dans le Sandbox à répéter un seul mouvement.
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 45:45](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2745s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 4:25](https://www.youtube.com/watch?v=qi8css3PxxQ&t=265s)  
 
-## 33. Un combat loin de toi : y aller ou pas ?
+## 34. Un combat loin de toi : y aller ou pas ?
 
 *Intermédiaire*
 
@@ -506,7 +529,7 @@ Demande-toi si tu arriveras à temps. Non ? Prends quelque chose de l'autre côt
 ▶ [How to Counter Permafighting (AVG), 55:43](https://www.youtube.com/watch?v=aH9CZWtbsQ4&t=3343s)  
 ▶ [You'll Out Farm Everyone (Shotty), 9:14](https://www.youtube.com/watch?v=NNbrCxDiS4o&t=554s)  
 
-## 34. Votre meilleur joueur est mort ? Attendez-le
+## 35. Votre meilleur joueur est mort ? Attendez-le
 
 *Intermédiaire*
 
@@ -521,7 +544,7 @@ Recule, garde ta jungle et tes waves. Repartez tous ensemble quand il revient.
 ▶ [Your END Game Macro SUCKS (DuckFilms), 21:33](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1293s)  
 ▶ [Your END Game Macro SUCKS (DuckFilms), 23:03](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1383s)  
 
-## 35. Vous avez le Rejuvenator : poussez ensemble
+## 36. Vous avez le Rejuvenator : poussez ensemble
 
 *Général*
 
@@ -536,7 +559,7 @@ Choisissez une lane où la wave est déjà loin, et attaquez-la à six. Pas de l
 ▶ [Your END Game Macro SUCKS (DuckFilms), 18:22](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1102s)  
 ▶ [COMPLETE Macro Guide (Paz), 26:54](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=1614s)  
 
-## 36. Prépare un objectif une minute avant
+## 37. Prépare un objectif une minute avant
 
 *Intermédiaire*
 
@@ -552,7 +575,7 @@ Pour l'Urn de 10:00, achète vers 9:00 et pousse la wave du mid vers 9:30. Fais 
 ▶ [COMPLETE Macro Guide (Paz), 18:24](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=1104s)  
 ▶ [Your END Game Macro SUCKS (DuckFilms), 3:52](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=232s)  
 
-## 37. Ne courez pas à six sur un seul kill
+## 38. Ne courez pas à six sur un seul kill
 
 *Intermédiaire*
 
@@ -567,7 +590,7 @@ Pour l'Urn de 10:00, achète vers 9:00 et pousse la wave du mid vers 9:30. Fais 
 ▶ [Why You Win Fights but Still LOSE (Sport Guy), 1:02](https://www.youtube.com/watch?v=gRLlR4H4g1A&t=62s)  
 ▶ [When to Rotate SIMPLIFIED (Ghoul), 4:05](https://www.youtube.com/watch?v=cf85nPXOSSQ&t=245s)  
 
-## 38. Lane finie : laisse venir deux waves, puis pars
+## 39. Lane finie : laisse venir deux waves, puis pars
 
 *Intermédiaire*
 
@@ -583,7 +606,7 @@ Attends-les près de ton Walker et tue-les ensemble. Tu as ensuite environ une m
 ▶ [You'll Out Farm Everyone (Shotty), 7:34](https://www.youtube.com/watch?v=NNbrCxDiS4o&t=454s)  
 ▶ [You'll Out Farm Everyone (Shotty), 8:01](https://www.youtube.com/watch?v=NNbrCxDiS4o&t=481s)  
 
-## 39. Combat gagné mais blessé ? Rentre acheter
+## 40. Combat gagné mais blessé ? Rentre acheter
 
 *Général*
 
