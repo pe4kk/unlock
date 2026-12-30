@@ -136,12 +136,12 @@
 - Preuve du 2026-12-30 : deadlock-api, 900 parties classées du 01/12 au 30/12/2026, Ascendant et plus, 8 s à 5 min (2 154 morts), 18 à 10 (2 276), 39 à 20 (2 357), 70 à 30 (1 296), 85 à 40 (180)
 - Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
 
-**Quand la première barre de vie du Patron tombe, ses défenseurs déjà morts reviennent 20 s plus tôt, mais jamais à moins de 10 s de la chute. Ceux qui meurent ensuite attendent le temps normal.**
+**Quand la première barre de vie du Patron tombe, ses défenseurs déjà morts reviennent 20 s plus tôt, mais jamais moins de 10 s après la fin de cette barre. Ceux qui meurent ensuite attendent le temps normal.**
 - Pourquoi : Les ennemis morts reviennent défendre plus vite que le chrono annoncé.
 - Quand : Fin de partie, plusieurs ennemis morts : enchaîne vite sur la deuxième barre, ou garde des forces pour leur retour.
 - Limites : Ne dit pas s'il vaut mieux prendre le Mid Boss avant : c'est l'avis d'une vidéo, pas une mesure. Ne pas reprocher d'avoir pris le Patron en premier.
 - Preuve du 2026-12-30 : notes de patch du 21/11/2024, lues par une recherche web, retours en cours réduits de 20 s, jamais sous 10 s
-- Preuve du 2026-12-30 : deadlock-api, 150 parties classées de décembre 2026, Ascendant et plus, vie seconde par seconde, 163 défenseurs morts à qui il restait 30 s ou plus : retour 19 à 20 s plus tôt que prévu ; ceux à qui il restait 12 à 30 s reviennent presque tous 10 à 13 s après la chute ; sans chute du Patron, retour à l'heure prévue
+- Preuve du 2026-12-30 : deadlock-api, 150 parties classées de décembre 2026, Ascendant et plus, vie seconde par seconde, 163 défenseurs morts à qui il restait 30 s ou plus : retour 19 à 20 s plus tôt que prévu ; ceux à qui il restait 12 à 30 s reviennent presque tous 10 à 13 s après la fin de la première barre ; tant que la première barre tient, retour à l'heure prévue
 - Preuve du 2026-12-15 : [DuckFilms, 12:44](https://youtu.be/AOprsvGL9Ag?t=764), Mid Boss d'abord, puis le Patron
 - Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
 
