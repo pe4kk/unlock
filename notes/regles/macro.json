@@ -38,7 +38,7 @@
   "quoi_faire": "Pas besoin de soin ? Achète au Secret Shop le plus proche et reste dans l'action.",
   "erreur": "Rentrer à la base avec toute ta vie juste pour un objet.",
   "pour": ["souls20"],
-  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1310, "quoi": "éviter le retour"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 525, "quoi": "ne pas rentrer à la base"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 710, "quoi": "rester près de l'action"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 720, "quoi": "pas de zipline pour acheter"}, {"titre": "Lomein, 15 Kills In 15 Minutes", "video": "iS4OcsMWOZ0", "seconde": 478, "quoi": "par la trappe du toit"}],
+  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1310, "quoi": "éviter le retour"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 525, "quoi": "ne pas rentrer à la base"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 710, "quoi": "rester près de l'action"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 720, "quoi": "pas de zipline pour acheter"}, {"titre": "Lomein, 15 Kills In 15 Minutes", "video": "iS4OcsMWOZ0", "seconde": 478, "quoi": "par la trappe du toit"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1000, "quoi": "deux machines, puis le shop"}],
   "groupe": "Farmer et acheter",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu rentres à la base avec toute ta vie : tu quittes l’action.", "vue": [0.5, 0.72, 0.75], "calques": ["lanes", "structures", "boutiques"], "pions": [["toi", 0.6, 0.58]], "fleches": [["toi", 0.585, 0.61, 0.5, 0.72, 0.47, 0.88]]}, {"ton": "bien", "legende": "Le Secret Shop est à deux pas : tu restes dans l’action.", "vue": [0.655, 0.57, 0.3], "calques": ["lanes", "structures", "boutiques"], "pions": [["toi", 0.605, 0.62]], "fleches": [["toi", 0.628, 0.602, 0.665, 0.568]], "textes": [[0.6823, 0.522, "Secret Shop"]]}]},
@@ -50,11 +50,22 @@
   "quoi_faire": "Lance-le quand vous êtes plus nombreux et que les lanes avancent.",
   "erreur": "Le commencer seul ou sans avantage.",
   "pour": [],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1003, "quoi": "quand le lancer"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1535, "quoi": "jamais seul"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1013, "quoi": "lâcher le boss s'ils arrivent"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3407, "quoi": "deux morts, puis le Mid Boss"}],
-  "details": "Sur 1 422 combats gagnés, ceux suivis d'un Mid Boss mènent aussi plus souvent à la victoire, à avance égale. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple. Depuis le 26 novembre 2026, il a moins de vie, mais il frappe 30 % plus fort.",
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1003, "quoi": "quand le lancer"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1535, "quoi": "jamais seul"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1013, "quoi": "lâcher le boss s'ils arrivent"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3407, "quoi": "deux morts, puis le Mid Boss"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1116, "quoi": "arrêter la poursuite"}],
+  "details": "Mesuré dans 900 parties classées de décembre 2026, rang Ascendant et plus : quand le boss tombe, au moins deux ennemis étaient déjà morts 15 secondes plus tôt dans 85 % des cas. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple. Depuis le 26 novembre 2026, il a moins de vie, mais il frappe 30 % plus fort.",
   "groupe": "Objectifs",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["mort Haze", "Un ennemi mort", "Vous êtes plus nombreux"], [{"vue": [0.5, 0.38, 0.86], "calques": ["lanes", "structures"], "tombees": [[0.1726, 0.4077], [0.5, 0.4167], [0.878, 0.4137]], "pions": [["sbires", 0.17, 0.42], ["sbires", 0.5, 0.43], ["sbires", 0.88, 0.42]], "fleches": [["allie", 0.18, 0.375, 0.215, 0.335], ["allie", 0.515, 0.385, 0.54, 0.365], ["allie", 0.86, 0.38, 0.825, 0.335]]}, "Waves poussées", "Les lanes avancent seules"], ["rejuvenator", "Équipe réunie", "Lancez le Mid Boss ensemble"], ["signe sortie", "Ils arrivent ?", "Lâchez le boss, battez-vous"]]}
+ },
+ {
+  "titre": "Le boss va tomber ? Garde un stun pour le voleur",
+  "quoi_faire": "Décidez qui garde un stun. Il ne sert que pour l'ennemi qui saute dans la fosse prendre le Rejuvenator.",
+  "erreur": "Tout lancer sur le boss, puis regarder le Rejuvenator descendre sans surveiller l'entrée.",
+  "details": "Chez Lomein, Vyper garde son ult et l'annonce au micro : Holliday saute, elle est figée, puis tuée. Mesuré dans 900 parties classées de décembre 2026, rang Ascendant et plus : l'autre équipe prend 17 % des Rejuvenators. C'est 32 % quand aucun ennemi n'est mort, et 4 % quand quatre le sont ou plus. Donc tuez d'abord, puis surveillez l'entrée.",
+  "pour": [],
+  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1166, "quoi": "Holliday figée en plein saut"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1132, "quoi": "un mur en travers de l'entrée"}],
+  "groupe": "Objectifs",
+  "niveau": "intermediaire",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous fixez tous le Rejuvenator : l'ennemi saute et le prend.", "decor": "fosse", "pions": [["image", 50, 30, "rejuvenator", 1.2], ["toi", 36, 50], ["allie", 56, 54, "Vyper"], ["ennemi", 82, 16, "Holliday"]], "fleches": [["ennemi", 76, 18, 57, 27]]}, {"ton": "bien", "legende": "Vyper a gardé son ult : l'ennemi est figé avant d'arriver.", "decor": "fosse", "pions": [["image", 50, 30, "rejuvenator", 1.2], ["toi", 36, 50], ["allie", 56, 54, "Vyper"], ["ennemi", 82, 16, "Holliday"]], "fleches": [["tir allie", 61, 48, 76, 24]]}]}
  },
  {
   "titre": "Ils ont le Rejuvenator : joue prudent",
@@ -227,11 +238,11 @@
   "titre": "Kill réussi après 8 minutes ? Va frapper la machine à côté",
   "quoi_faire": "L'ennemi vient de mourir et tu as presque toute ta vie ? Prends la machine Sinner's Sacrifice et les caisses de la pièce, puis va acheter.",
   "erreur": "Attendre la wave suivante sans rien faire, ou frapper deux machines seul chez eux.",
-  "details": "Lomein le fait dans deux parties différentes, et encore après un Rift gagné. Ça coûte environ 280 points de vie. La fois où Lomein en frappe deux, sans allié, côté ennemi, Holliday arrive par surprise : il reste 536 points de vie, et l'équipe doit venir aider.",
+  "details": "Lomein le fait dans deux parties différentes, et encore après un Rift gagné. Une machine coûte environ 280 points de vie. Vers 16 minutes, avec 3 100 points de vie, Lomein en frappe deux, coup par coup, dans la même pièce : environ 650 souls en 14 secondes, pour 700 points de vie. Plus tôt, sans allié, côté ennemi, Holliday arrive par surprise : il reste 536 points de vie, et l'équipe doit venir aider.",
   "pour": ["souls20"],
   "groupe": "Farmer et acheter",
   "niveau": "intermediaire",
-  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 487, "quoi": "juste après son kill"}, {"titre": "Lomein, 15 Kills In 15 Minutes", "video": "iS4OcsMWOZ0", "seconde": 279, "quoi": "un kill, puis la machine"}, {"titre": "Lomein, 15 Kills In 15 Minutes", "video": "iS4OcsMWOZ0", "seconde": 440, "quoi": "après un Rift gagné"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 528, "quoi": "seul chez eux : surpris"}],
+  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 487, "quoi": "juste après son kill"}, {"titre": "Lomein, 15 Kills In 15 Minutes", "video": "iS4OcsMWOZ0", "seconde": 279, "quoi": "un kill, puis la machine"}, {"titre": "Lomein, 15 Kills In 15 Minutes", "video": "iS4OcsMWOZ0", "seconde": 440, "quoi": "après un Rift gagné"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 528, "quoi": "seul chez eux : surpris"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 921, "quoi": "deux machines en 14 secondes"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "L'ennemi est mort et tu as ta vie : tu frappes, puis tu vas acheter.", "photo": "machine"}, {"ton": "mal", "legende": "Seul chez eux, tu frappes les deux : ta vie descend et ils arrivent.", "photo": "deux machines"}]}
  },
  {
@@ -390,6 +401,17 @@
   "schema": {"type": "suite", "etapes": [["mort Haze", "Votre plus riche est mort", "Vous êtes cinq contre six"], ["camp", "Recule", "Jungle et waves chez toi"], ["signe vitesse", "Il revient", "Repartez à six"]]}
  },
  {
+  "titre": "Pas de wave avec vous ? N'entrez pas dans leur base",
+  "quoi_faire": "Walker tombé : attendez que vos sbires passent devant, puis entrez avec eux. Pas de wave ? Reculez et prenez autre chose.",
+  "erreur": "Foncer sous les Shrines parce que le combat vient d'être gagné.",
+  "details": "Même Lomein s'y fait prendre : Walker détruit, son équipe entre sans sbires, et l'attaque tourne mal. Un allié le dit tout de suite après : « on s'est emballés ». Plus tard, la même équipe tue Holliday à l'entrée de la base, enchaîne sur le Shrine, puis gagne.",
+  "pour": ["morts", "structures"],
+  "groupe": "Attaquer",
+  "niveau": "general",
+  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1358, "quoi": "dans la base sans wave"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1376, "quoi": "« on s'est emballés »"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1596, "quoi": "un kill, puis le Shrine"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 1102, "quoi": "une seule décision, à six"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous entrez seuls : ils vous attendent dans leur base.", "vue": [0.56, 0.24, 0.42], "calques": ["lanes", "structures"], "tombees": [[0.56, 0.34]], "pions": [["toi", 0.54, 0.255], ["allie", 0.6, 0.265], ["ennemi", 0.5, 0.17], ["ennemi", 0.62, 0.17]], "fleches": [["toi", 0.545, 0.235, 0.555, 0.2]]}, {"ton": "bien", "legende": "Vos sbires passent devant, et vous entrez avec eux.", "vue": [0.56, 0.24, 0.42], "calques": ["lanes", "structures"], "tombees": [[0.56, 0.34]], "pions": [["sbires", 0.565, 0.245], ["toi", 0.53, 0.32], ["allie", 0.61, 0.32], ["ennemi", 0.5, 0.17], ["ennemi", 0.62, 0.17]], "fleches": [["toi", 0.54, 0.3, 0.555, 0.27]]}]}
+ },
+ {
   "titre": "Vous avez le Rejuvenator : poussez ensemble",
   "quoi_faire": "Choisissez une lane où la wave est déjà loin, et attaquez-la à six. Pas de lane prête ? Poussez d'abord les waves.",
   "erreur": "Partir chacun de son côté, dans votre jungle ou après un kill.",
@@ -438,8 +460,8 @@
   "quoi_faire": "Peu de vie, compétences utilisées, souls en poche : rentre. Reviens avec ton objet et toute ta vie.",
   "erreur": "Rester pour un dernier objectif et mourir avec tes souls.",
   "pour": ["morts", "enchainee"],
-  "sources": [{"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 715, "quoi": "rentrer après un combat gagné"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3243, "quoi": "acheter avant de rejoindre"}],
-  "details": "Fais-le surtout avant un gros objectif. Si une structure est presque tombée et que les ennemis sont morts pour longtemps, finissez-la d'abord. Mesuré sur Violet après 9 min, quand elle a moins de 40 % de sa vie et peut encore choisir : les Eternus rentrent 57 fois sur 100 et repartent se battre 14 fois. Les Emissary et Oracle : 44 et 24. Ça ne prouve pas que rentrer fait gagner, mais les meilleurs le font plus.",
+  "sources": [{"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 715, "quoi": "rentrer après un combat gagné"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3243, "quoi": "acheter avant de rejoindre"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 965, "quoi": "tout le monde rentre acheter"}],
+  "details": "Fais-le surtout avant un gros objectif. Si une structure est presque tombée et que les ennemis sont morts pour longtemps, finissez-la d'abord. Même sans blessure : après un Walker, avec 15 000 souls d'avance, Lomein fait rentrer toute l'équipe, car les waves sont perdues et les poches pleines. Mesuré sur Violet après 9 min, quand elle a moins de 40 % de sa vie et peut encore choisir : les Eternus rentrent 57 fois sur 100 et repartent se battre 14 fois. Les Emissary et Oracle : 44 et 24. Ça ne prouve pas que rentrer fait gagner, mais les meilleurs le font plus.",
   "groupe": "Farmer et acheter",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["signe coeur", "Peu de vie", "Et rien de prêt"], ["boutique", "Rentre", "Achète et soigne-toi"], ["rejuvenator", "Reviens", "Prêt pour l'objectif"]]}

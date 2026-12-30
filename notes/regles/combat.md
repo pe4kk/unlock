@@ -130,7 +130,22 @@ Mets-toi à couvert dès le son.
 
 ▶ [How to Position (Midknight), 24:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1455s)  
 
-## 10. Finis au tir, pas en mêlée
+## 10. Leur gros ult est lancé ? Sors, puis reviens
+
+*Général*
+
+Seven ou Victor lance son ult : quitte la zone tout de suite, derrière un mur. Reprends le combat quand il est fini.
+
+**Détails :** L'ult de Seven ne touche que ceux qu'il voit : un mur suffit. Lomein montre les deux dans la même partie. Au Mid Boss, Victor arrive : un mur à l'entrée, tout le monde évite son ult, et le combat est gagné. Plus tard, Seven lance le sien : Lomein annonce que c'est perdu, mais reste au coin du mur, et meurt 20 secondes après, pour 84 secondes d'attente.
+
+**Erreur fréquente :** Dire « on ne gagnera pas » et rester tirer quand même.
+
+**Corrige :** morts
+
+▶ [Why Lomein's Paradox is FEARED, 25:07](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1507s)  
+▶ [Why Lomein's Paradox is FEARED, 18:52](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1132s)  
+
+## 11. Finis au tir, pas en mêlée
 
 *Intermédiaire*
 
@@ -146,7 +161,7 @@ Il lui reste très peu de vie ? Tire deux balles de plus.
 ▶ [The Only Lane Guide (Shotty), 18:20](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1100s)  
 ▶ [The Only Lane Guide (Shotty), 18:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1120s)  
 
-## 11. Un deuxième ennemi arrive ? Pars tout de suite
+## 12. Un deuxième ennemi arrive ? Pars tout de suite
 
 *Général*
 
@@ -161,7 +176,7 @@ Tu tenais ton duel, mais quelqu'un d'autre te tire dessus. Recule immédiatement
 ▶ [Rank #1 Player Teaches Lane (AVG), 33:15](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1995s)  
 ▶ [How to Position (Midknight), 28:05](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1685s)  
 
-## 12. Pour fuir, prends de la hauteur
+## 13. Pour fuir, prends de la hauteur
 
 *Intermédiaire*
 
@@ -180,7 +195,7 @@ Monte : une corde, un rebord, un toit. Beaucoup d'ennemis te suivent mal en haut
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 3:25](https://www.youtube.com/watch?v=qi8css3PxxQ&t=205s)  
 ▶ [Lomein, 15 Kills In 15 Minutes, 1:38](https://www.youtube.com/watch?v=iS4OcsMWOZ0&t=98s)  
 
-## 13. Seul contre plusieurs : pars au premier signe
+## 14. Seul contre plusieurs : pars au premier signe
 
 *Général*
 
@@ -197,7 +212,7 @@ Ils sont deux ou plus et tu es seul ? Utilise tes dashs tout de suite, vers ton 
 ▶ [You Can't Just Farm (Midknight), 9:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=595s)  
 ▶ [You Can't Just Farm (Midknight), 32:20](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1940s)  
 
-## 14. Vise les fragiles, pas celui qui encaisse
+## 15. Vise les fragiles, pas celui qui encaisse
 
 *Intermédiaire*
 
@@ -212,7 +227,7 @@ Dans un combat à plusieurs, tire d'abord sur l'ennemi qui a le moins de vie et 
 ▶ [You Can't Just Farm (Midknight), 27:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1635s)  
 ▶ [You Can't Just Farm (Midknight), 7:30](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=450s)  
 
-## 15. Tu es le plus riche ? Ta mort coûte plus cher
+## 16. Tu es le plus riche ? Ta mort coûte plus cher
 
 *Intermédiaire*
 

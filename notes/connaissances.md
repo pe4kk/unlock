@@ -128,6 +128,14 @@
 - Preuve du 2026-11-01 : [Ghoul, 4:29](https://youtu.be/cf85nPXOSSQ?t=269), 125 % seul, 55 % à cinq
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : confirmé
 
+**Temps de retour après une mort : environ 8 s à 5 min, 18 s à 10, 39 s à 20 et 70 s à 30.**
+- Pourquoi : C'est la durée de la fenêtre pour prendre un objectif.
+- Quand : Après un combat gagné, compte ce temps avant de choisir.
+- Limites : C'est le milieu. Un joueur plus riche que l'équipe adverse attend plus longtemps : jusqu'à 57 s à 20 min et 90 s à 30 min pour un sur dix.
+- Preuve du 2026-11-11 : [Sport Guy, 2:11](https://youtu.be/gRLlR4H4g1A?t=131), 8, 18, 38 et 70 secondes
+- Preuve du 2026-12-30 : deadlock-api, 900 parties classées du 01/12 au 30/12/2026, Ascendant et plus, 8 s à 5 min (2 154 morts), 18 à 10 (2 276), 39 à 20 (2 357), 70 à 30 (1 296), 85 à 40 (180)
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+
 **Une grosse caisse (Tough Crate) rapporte le double d'une petite, et revient 2 min 45 après.**
 - Pourquoi : Deux petites sur le chemin valent un détour vers une grosse.
 - Quand : À chaque trajet de caisses.
@@ -247,20 +255,6 @@
 - Preuve du 2026-12-28 : deadlock-api, parties classées depuis le 29/09/2026, Combats à moins nombreux par 10 min après la lane : 1,29 chez des pros reconnus (381 parties), 1,17 chez les autres joueurs de ces parties, 1,00 au niveau du joueur (150 parties). Gagnés : environ un sur trois chez les pros, un sur quatre au niveau du joueur, contre 69 % et 60 % quand on n'est pas moins nombreux
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
 
-**Temps de retour après une mort : environ 8 s à 5 min, 18 s à 10, 38 s à 20 et 70 s à 30.**
-- Pourquoi : C'est la durée de la fenêtre pour prendre un objectif.
-- Quand : Après un combat gagné, compte ce temps avant de choisir.
-- Limites : Une seule vidéo, d'avant les patchs de fin novembre. Les plus riches attendent plus longtemps.
-- Preuve du 2026-11-11 : [Sport Guy, 2:11](https://youtu.be/gRLlR4H4g1A?t=131), 8, 18, 38 et 70 secondes
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
-
-**Avant de faire tomber le Patron, prendre le Mid Boss s'il est disponible : la chute du Patron raccourcit les retours ennemis.**
-- Pourquoi : L'ennemi reviendrait plus vite pour un dernier combat.
-- Quand : Fin de partie, Mid Boss encore là.
-- Limites : Une seule vidéo ; la règle n'est pas vérifiée, donc pas de conseil sur le site.
-- Preuve du 2026-12-15 : [DuckFilms, 12:44](https://youtu.be/AOprsvGL9Ag?t=764), Mid Boss d'abord, puis le Patron
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
-
 **Très en retard, on peut laisser le premier Rift et prendre un Walker de l'autre côté ; le deuxième, presque jamais.**
 - Pourquoi : Le gagnant du deuxième Rift enchaîne souvent sur le Mid Boss.
 - Limites : Une seule vidéo, d'avant le patch du 30/11, qui a retiré le bonus de résistance de l'équipe en retard. Paz y va quand même si son équipe a de bien meilleurs ults.
@@ -290,6 +284,40 @@
 - Preuve du 2026-12-29 : deadlock-api, événements de 11 parties Eternus de décembre 2026, 6 738 souls sur 38 982 côté Hidden King, 4 737 sur 44 825 côté Archmother
 - Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 6:37 et 7:35, facile côté Hidden King, déconseillé côté Archmother sur la lane verte
 - Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
+
+**L'équipe qui n'a pas tué le Mid Boss prend quand même 17 % des Rejuvenators, et moins souvent quand ses joueurs sont morts.**
+- Pourquoi : Le Rejuvenator descend après la mort du boss : un seul ennemi vivant peut sauter dessus.
+- Quand : Mid Boss : tuer d'abord, puis garder un stun pour l'entrée de la fosse.
+- Limites : Les équipes ne sont pas les mêmes d'un cas à l'autre : le lien avec le nombre de morts n'est pas la preuve d'une cause.
+- Preuve du 2026-12-30 : deadlock-api, 900 parties classées du 01/12 au 30/12/2026, Ascendant et plus, 1 837 Mid Boss, 314 Rejuvenators pris par l'autre équipe : 32 % quand aucun ennemi n'est mort (140 cas), 26 % avec un mort, 20 % avec deux, 12 % avec trois, 4 % avec quatre ou plus (408 cas)
+- Preuve du 2026-12-30 : Helium sur Lomein (IibNGGJN1eU), 19:26, Holliday saute pour le voler, Vyper avait gardé son ult pour elle
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+
+**L'ult de Seven (Storm Cloud) ne blesse pas un ennemi hors de sa vue.**
+- Pourquoi : Un mur ou un toit suffit à l'annuler.
+- Quand : Dès qu'il s'envole : derrière un mur, puis reprendre le combat.
+- Limites : Il grandit avec le temps et les améliorations : sortir de la zone peut prendre trop longtemps, le mur est plus sûr.
+- Preuve du 2026-12-30 : fiches du jeu (deadlock-api, items), aucun dégât hors de la ligne de vue
+- Preuve du 2026-12-30 : Helium sur Lomein (IibNGGJN1eU), 25:07, « on ne gagne pas ce combat avec l'ult de Seven » ; Lomein reste et meurt
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+
+**Time Wall de Paradox arrête les tirs ennemis, mais pas les ennemis : ils passent, ralentis.**
+- Pourquoi : Il protège une équipe qui finit un objectif, sans fermer vraiment la porte.
+- Quand : En travers de l'entrée, pendant que l'équipe tire sur un Walker, le Mid Boss ou le Patron.
+- Limites : Le silence ne vient qu'avec la deuxième amélioration.
+- Preuve du 2026-12-30 : fiches du jeu (deadlock-api, items), arrête projectiles et balles, ralentit brièvement ceux qui le touchent ; amélioration 2 : silence de 2,3 s
+- Preuve du 2026-12-30 : Helium sur Lomein (IibNGGJN1eU), 17:52, 18:52 et 27:08, posé trois fois devant l'entrée d'un objectif
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+
+## Contesté
+
+**La chute du Patron ne raccourcit pas les retours ennemis, contrairement à ce que dit une vidéo.**
+- Pourquoi : La vidéo en tirait un ordre : le Mid Boss d'abord, puis le Patron.
+- Quand : Pour juger une fin de partie : ne pas reprocher d'avoir pris le Patron en premier.
+- Limites : Le Mid Boss d'abord peut rester un bon choix pour une autre raison : son bonus. Le passage de la vidéo n'a pas été réécouté.
+- Preuve du 2026-12-15 : [DuckFilms, 12:44](https://youtu.be/AOprsvGL9Ag?t=764), Mid Boss d'abord, puis le Patron
+- Preuve du 2026-12-30 : deadlock-api, 900 parties classées du 01/12 au 30/12/2026, Ascendant et plus, après la chute de leur Patron, 1 727 morts dans la minute, 1 343 dans les deux suivantes : le même temps de retour qu'à la même minute avant sa chute, à une seconde près
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
 
 ## Déduit
 

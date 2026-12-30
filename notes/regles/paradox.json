@@ -175,8 +175,8 @@
   "quoi_faire": "Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en fin de partie.",
   "erreur": "Rester sur la Carbine en fin de partie : l'ennemi la contre facilement avec Spellbreaker.",
   "pour": [],
-  "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 18, "quoi": "le début"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 43, "quoi": "le mid game"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 57, "quoi": "la fin"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 200, "quoi": "passer aux bombes"}],
-  "details": "Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando, et les chiffres ne le confirment pas. À partir du rang Ascendant, Echo Shard acheté entre 18 et 30 min gagne 49 % des parties (1 192 achats), contre 60 % avec les autres objets du même prix achetés au même moment. Pour les deux ensemble, 233 parties : trop peu pour conclure.",
+  "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 18, "quoi": "le début"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 43, "quoi": "le mid game"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 57, "quoi": "la fin"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 200, "quoi": "passer aux bombes"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1665, "quoi": "les dégâts en fin de partie"}],
+  "details": "Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando, et les chiffres ne le confirment pas. À partir du rang Ascendant, Echo Shard acheté entre 18 et 30 min gagne 49 % des parties (1 192 achats), contre 60 % avec les autres objets du même prix achetés au même moment. Pour les deux ensemble, 233 parties : trop peu pour conclure. Un exemple qui reste sur l'arme : Lomein gagne une partie de 30 minutes avec un tiers de ses dégâts à la Carbine et un tiers au pistolet. La bombe : 6 %.",
   "groupe": "Objets",
   "niveau": "general",
   "schema": {"type": "paliers", "colonnes": [["Début de partie", ["Long Range", "Sharpshooter"], "Puis commence à bouger"], ["Milieu de partie", ["Express Shot", "Tankbuster"], "Pour la Carbine"], ["Fin de partie", ["Escalating Exposure", "Echo Shard"], "Pour les bombes"]]}
@@ -191,6 +191,17 @@
   "groupe": "Objets",
   "niveau": "general",
   "schema": {"type": "choix", "lignes": [["signe sortie", "Engager ou t’échapper", "Warp Stone", "Warp Stone"], ["signe vitesse", "Te déplacer tôt dans la partie", "Extra Stamina", "Extra Stamina"], ["signe balle", "Gros dégâts d’arme", "Metal Skin", "Metal Skin"]]}
+ },
+ {
+  "titre": "Ton équipe finit l'objectif ? Ton mur à l'entrée",
+  "quoi_faire": "Walker, Mid Boss ou Patron presque tombé : pose Time Wall en travers du passage par où ils reviennent, puis continue de tirer.",
+  "erreur": "Garder ton mur pour attaquer, et laisser la porte ouverte.",
+  "details": "Le mur arrête leurs tirs. Un ennemi peut le traverser, mais il est ralenti, et réduit au silence dès la deuxième amélioration. Lomein le fait trois fois dans la même partie : devant un Walker, contre Victor au Mid Boss, puis à l'entrée du Patron pour finir la partie. Quand le Mid Boss est mort, le mur sert plutôt sur le Rejuvenator.",
+  "pour": ["structures"],
+  "groupe": "Objectifs",
+  "niveau": "intermediaire",
+  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1628, "quoi": "l'entrée du Patron fermée"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1132, "quoi": "contre Victor au Mid Boss"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1072, "quoi": "devant le Walker"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ils reviennent par la porte pendant que vous tirez.", "decor": "dessus", "murs": [[0, 20, 36, 6], [64, 20, 36, 6]], "pions": [["image", 50, 56, "patron", 1.3], ["toi", 28, 42], ["allie", 72, 44, "Vyper"], ["ennemi", 42, 8, "Holliday"], ["ennemi", 58, 8, "Victor"]], "fleches": [["ennemi", 50, 14, 50, 40]]}, {"ton": "bien", "legende": "Ton mur arrête leurs tirs et les ralentit : vous finissez.", "decor": "dessus", "murs": [[0, 20, 36, 6], [64, 20, 36, 6]], "pions": [["image", 50, 56, "patron", 1.3], ["toi", 28, 42], ["allie", 72, 44, "Vyper"], ["ennemi", 42, 8, "Holliday"], ["ennemi", 58, 8, "Victor"]], "barres": [[37, 23, 63, 23, "Ton mur"]], "fleches": [["tir toi", 34, 46, 43, 52]]}]}
  },
  {
   "titre": "Au Mid Boss : mur sur le Rejuvenator, bombe dans la fosse",

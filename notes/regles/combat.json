@@ -98,6 +98,17 @@
   "quand": [{"tueur": ["Ivy"], "minute": [8, null]}]
  },
  {
+  "titre": "Leur gros ult est lancé ? Sors, puis reviens",
+  "quoi_faire": "Seven ou Victor lance son ult : quitte la zone tout de suite, derrière un mur. Reprends le combat quand il est fini.",
+  "erreur": "Dire « on ne gagnera pas » et rester tirer quand même.",
+  "details": "L'ult de Seven ne touche que ceux qu'il voit : un mur suffit. Lomein montre les deux dans la même partie. Au Mid Boss, Victor arrive : un mur à l'entrée, tout le monde évite son ult, et le combat est gagné. Plus tard, Seven lance le sien : Lomein annonce que c'est perdu, mais reste au coin du mur, et meurt 20 secondes après, pour 84 secondes d'attente.",
+  "pour": ["morts"],
+  "groupe": "Pendant le combat",
+  "niveau": "general",
+  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1507, "quoi": "rester sous l'ult de Seven"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1132, "quoi": "éviter l'ult de Victor"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes échanger des tirs sous l'ult de Seven.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "zones": [["mal", 60, 42, 19, "Son ult"]], "pions": [["toi", 54, 56, null, null, 40], ["ennemi", 62, 38, "Seven"]], "fleches": [["tir toi", 56, 51, 60, 44]]}, {"ton": "bien", "legende": "Tu sors de la zone, et tu reviens quand c'est fini.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "zones": [["mal", 60, 42, 19, "Son ult"]], "pions": [["toi", 44, 73, null, null, 85], ["ennemi", 62, 38, "Seven"]], "fleches": [["toi", 50, 62, 46, 69]]}]}
+ },
+ {
   "titre": "Finis au tir, pas en mêlée",
   "quoi_faire": "Il lui reste très peu de vie ? Tire deux balles de plus.",
   "erreur": "Le coup de poing pour finir vite : il pare et c'est toi qui es étourdi.",

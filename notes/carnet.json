@@ -37,15 +37,15 @@
   "chaine": "Cursed Apple POVs",
   "publiee": "",
   "duree": null,
-  "vu": 900,
-  "statut": "a_voir",
-  "notes": 70,
+  "vu": 1800,
+  "statut": "vue",
+  "notes": 116,
   "themes": [
-   "macro",
    "combat",
+   "macro",
    "economie"
   ],
-  "empreinte": "433de6cb96cd"
+  "empreinte": "295e3a01d129"
  },
  {
   "id": "OBudvZQlCpc",

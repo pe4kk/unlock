@@ -231,7 +231,7 @@ Un ennemi entre dans ta base pendant que tes alliés reviennent ? Mets-toi dans 
 
 Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en fin de partie.
 
-**Détails :** Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando, et les chiffres ne le confirment pas. À partir du rang Ascendant, Echo Shard acheté entre 18 et 30 min gagne 49 % des parties (1 192 achats), contre 60 % avec les autres objets du même prix achetés au même moment. Pour les deux ensemble, 233 parties : trop peu pour conclure.
+**Détails :** Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando, et les chiffres ne le confirment pas. À partir du rang Ascendant, Echo Shard acheté entre 18 et 30 min gagne 49 % des parties (1 192 achats), contre 60 % avec les autres objets du même prix achetés au même moment. Pour les deux ensemble, 233 parties : trop peu pour conclure. Un exemple qui reste sur l'arme : Lomein gagne une partie de 30 minutes avec un tiers de ses dégâts à la Carbine et un tiers au pistolet. La bombe : 6 %.
 
 **Erreur fréquente :** Rester sur la Carbine en fin de partie : l'ennemi la contre facilement avec Spellbreaker.
 
@@ -239,6 +239,7 @@ Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en fin de
 ▶ [10 Tips Paradox (Ando), 0:43](https://www.youtube.com/watch?v=OBudvZQlCpc&t=43s)  
 ▶ [10 Tips Paradox (Ando), 0:57](https://www.youtube.com/watch?v=OBudvZQlCpc&t=57s)  
 ▶ [10 Tips Paradox (Ando), 3:20](https://www.youtube.com/watch?v=OBudvZQlCpc&t=200s)  
+▶ [Why Lomein's Paradox is FEARED, 27:45](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1665s)  
 
 ## 17. Prends de quoi te déplacer et survivre
 
@@ -255,7 +256,23 @@ Garde toujours une place pour un objet qui te sort d'affaire.
 ▶ [10 Tips Paradox (Ando), 4:29](https://www.youtube.com/watch?v=OBudvZQlCpc&t=269s)  
 ▶ [How to Position (Midknight), 32:30](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1950s)  
 
-## 18. Au Mid Boss : mur sur le Rejuvenator, bombe dans la fosse
+## 18. Ton équipe finit l'objectif ? Ton mur à l'entrée
+
+*Intermédiaire*
+
+Walker, Mid Boss ou Patron presque tombé : pose Time Wall en travers du passage par où ils reviennent, puis continue de tirer.
+
+**Détails :** Le mur arrête leurs tirs. Un ennemi peut le traverser, mais il est ralenti, et réduit au silence dès la deuxième amélioration. Lomein le fait trois fois dans la même partie : devant un Walker, contre Victor au Mid Boss, puis à l'entrée du Patron pour finir la partie. Quand le Mid Boss est mort, le mur sert plutôt sur le Rejuvenator.
+
+**Erreur fréquente :** Garder ton mur pour attaquer, et laisser la porte ouverte.
+
+**Corrige :** dégâts aux structures
+
+▶ [Why Lomein's Paradox is FEARED, 27:08](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1628s)  
+▶ [Why Lomein's Paradox is FEARED, 18:52](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1132s)  
+▶ [Why Lomein's Paradox is FEARED, 17:52](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1072s)  
+
+## 19. Au Mid Boss : mur sur le Rejuvenator, bombe dans la fosse
 
 *Avancé*
 
