@@ -50,18 +50,18 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
     const nom = /\/id\/([^/?#]+)/.exec(saisie)?.[1] ?? saisie, pareil = j => j.personaname?.toLowerCase() === nom.toLowerCase();
     return (await demander(`/players/steam-search?search_query=${encodeURIComponent(nom)}`)).sort((a, b) => pareil(b) - pareil(a)).slice(0, 8);
   }
-  // L'icône du rang de chaque joueur trouvé, à droite de son nom, avec sa division dessinée dessus. Elle vient de deadlock-api.com ; si elle manque, le rang est écrit. Il arrive après la liste ; s'il manque, la liste marche quand même.
+  // L'icône du rang de chaque joueur trouvé, à droite de son nom, et le chiffre de sa division en clair : celui dessiné sur l'icône est trop petit au téléphone. Elle vient de deadlock-api.com ; si elle manque, le nom du rang est écrit. Tout arrive après la liste ; s'il manque, la liste marche quand même.
   const RANGS = ["", "Initiate", "Seeker", "Acolyte", "Sentinel", "Mystic", "Ritualist", "Emissary", "Oracle", "Phantom", "Ascendant", "Eternus"];
   function iconeDuRang(rang, division) {
-    const nom = `${RANGS[rang]} ${division}`, i = Object.assign(el("img", ""), {alt: nom, title: nom, width: 52, height: 52});
+    const nom = RANGS[rang], i = Object.assign(el("img", ""), {alt: nom, title: `${nom} ${division}`, width: 52, height: 52});
     i.onerror = () => i.replaceWith(nom);
     i.src = `${API}/assets/ranks/${rang}/${division}/image?format=webp`;
-    return i;
+    return [i, el("b", "", String(division))];
   }
   async function mettreLesRangs(cases) {
     try {
       for (const {account_id, rank, subrank} of await demander(`/players/rank?account_ids=${[...cases.keys()].join(",")}`))
-        cases.get(account_id)?.append(RANGS[rank] ? iconeDuRang(rank, subrank) : rank === 0 ? "Sans rang" : "");
+        cases.get(account_id)?.append(...RANGS[rank] ? iconeDuRang(rank, subrank) : rank === 0 ? ["Sans rang"] : []);
     } catch { /* pas de rang : le nom et l'image suffisent */ }
   }
   function formulaire() {
