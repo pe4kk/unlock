@@ -301,7 +301,7 @@ Entre tout de suite dans leur jungle, du côté du Walker tombé, et prends leur
 
 Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gagner ta lane ? Vas-y directement.
 
-**Détails :** Dans la partie analysée, un Rift s'ouvre à 30:15 et l'équipe n'est pas en place. Tu es trop loin pour venir ? C'est souvent le bon moment pour un Walker : presque tout le monde regarde ailleurs. En retard au score, joue au bord de la zone : Lomein tire de loin, annonce la cible presque morte, et son équipe prend le Rift à 100 contre 99. Plus tard, avec 22 000 souls de retard, la même équipe y gagne le combat 4 à 0, à couvert et sur une seule cible à la fois, puis part au Mid Boss. Cette partie date sans doute d'avant le patch du 30 novembre, qui a retiré un bonus à l'équipe en retard.
+**Détails :** Dans la partie analysée, un Rift s'ouvre à 30:15 et l'équipe n'est pas en place. Tu es trop loin pour venir ? C'est souvent le bon moment pour un Walker : presque tout le monde regarde ailleurs. En retard au score, joue au bord de la zone : Lomein tire de loin, annonce la cible presque morte, et son équipe prend le Rift à 100 contre 99. Plus tard, avec 22 000 souls de retard, la même équipe y gagne le combat 4 à 0, à couvert et sur une seule cible à la fois, puis part au Mid Boss. Depuis le patch du 30 novembre, l'équipe en retard a un bonus de moins : ce retour est peut-être plus dur aujourd'hui.
 
 **Erreur fréquente :** Y aller seul, ou arriver quand le combat a déjà commencé.
 

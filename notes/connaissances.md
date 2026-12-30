@@ -131,7 +131,7 @@
 **Temps de retour après une mort : environ 8 s à 5 min, 18 s à 10, 39 s à 20 et 70 s à 30.**
 - Pourquoi : C'est la durée de la fenêtre pour prendre un objectif.
 - Quand : Après un combat gagné, compte ce temps avant de choisir.
-- Limites : C'est le milieu. Un joueur plus riche que l'équipe adverse attend plus longtemps : jusqu'à 57 s à 20 min et 90 s à 30 min pour un sur dix. Une partie de Lomein montre 50 s à 32 min : elle date sûrement d'un patch plus ancien, car en décembre presque personne n'attend moins de 73 s à cette minute.
+- Limites : C'est le milieu. Un joueur plus riche que l'équipe adverse attend plus longtemps : jusqu'à 57 s à 20 min et 90 s à 30 min pour un sur dix. Une partie de Lomein, de date inconnue, montre 50 s à 32 min : pas expliqué.
 - Preuve du 2026-11-11 : [Sport Guy, 2:11](https://youtu.be/gRLlR4H4g1A?t=131), 8, 18, 38 et 70 secondes
 - Preuve du 2026-12-30 : deadlock-api, 900 parties classées du 01/12 au 30/12/2026, Ascendant et plus, 8 s à 5 min (2 154 morts), 18 à 10 (2 276), 39 à 20 (2 357), 70 à 30 (1 296), 85 à 40 (180)
 - Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé

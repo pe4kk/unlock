@@ -264,7 +264,7 @@ Un ennemi entre dans ta base pendant que tes alliés reviennent ? Mets-toi dans 
 
 Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en fin de partie.
 
-**Détails :** Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando, et les chiffres ne le confirment pas. À partir du rang Ascendant, Echo Shard acheté entre 18 et 30 min gagne 49 % des parties (1 192 achats), contre 60 % avec les autres objets du même prix achetés au même moment. Pour les deux ensemble, 233 parties : trop peu pour conclure. Un exemple qui reste sur l'arme : Lomein gagne une partie de 30 minutes avec un tiers de ses dégâts à la Carbine et un tiers au pistolet. La bombe : 6 %.
+**Détails :** Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando, et les chiffres ne le confirment pas. À partir du rang Ascendant, Echo Shard acheté entre 18 et 30 min gagne 49 % des parties (1 192 achats), contre 60 % avec les autres objets du même prix achetés au même moment. Pour les deux ensemble, 233 parties : trop peu pour conclure. Lomein reste sur l'arme jusqu'au bout : dans deux parties de 30 et 37 minutes, une gagnée et une perdue, la Carbine fait 33 et 40 % de ses dégâts, le pistolet environ 30 %, la bombe moins de 10 %.
 
 **Erreur fréquente :** Rester sur la Carbine en fin de partie : l'ennemi la contre facilement avec Spellbreaker.
 
@@ -273,6 +273,7 @@ Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en fin de
 ▶ [10 Tips Paradox (Ando), 0:57](https://www.youtube.com/watch?v=OBudvZQlCpc&t=57s)  
 ▶ [10 Tips Paradox (Ando), 3:20](https://www.youtube.com/watch?v=OBudvZQlCpc&t=200s)  
 ▶ [Why Lomein's Paradox is FEARED, 27:45](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1665s)  
+▶ [C9 Lomein, Paradox (Eternus), 39:01](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=2341s)  
 
 ## 19. Prends de quoi te déplacer et survivre
 

@@ -6,11 +6,11 @@
   "publiee": "",
   "duree": null,
   "vues": null,
-  "statut": "a_voir",
+  "statut": "vue",
   "essais": 0,
   "erreur": null,
   "imposee": 1,
-  "vu_jusqua": 2100,
+  "vu_jusqua": 2400,
   "resumes": [
    {
     "debut": 0,
@@ -577,6 +577,86 @@
      {
       "minute": "34:44",
       "quoi": "Les deux équipes se retrouvent devant la base ennemie (228k-230k contre 223k-226k). Alors qu'un combat se prépare, un allié indique qu'il lui manque 200 souls pour un objet ; Paradox demande de patienter pour lui laisser finir son achat."
+     }
+    ]
+   },
+   {
+    "debut": 2100,
+    "fin": 2400,
+    "modele": "gemini-helium",
+    "resume": "À 35 minutes de jeu (230k contre 226k souls), l'équipe de Paradox (Hidden King) tente de lire un appel d'Unstable Rift au bell tower que Paradox identifie comme un appât ennemi. Il pré-charge Kinetic Carbine sur les hauteurs pour ouvrir le combat, mais subit un disarm avant que ses alliés ne retournent le fight autour du Drug Store. Emporté par l'élan, Paradox fonce seul dans le subway ennemi où il est silenced et forcé de reculer, avant de revenir punir un ennemi en fuite près de Greenwich avec un combo Kinetic Carbine et Paradoxical Swap. L'équipe sécurise ensuite l'Unstable Rift (Power Increase), ce qui permet à Paradox de vendre Battle Vest pour libérer un slot et convertir ses 9 800 à 11 000 souls. Profitant d'un timing où un allié a Silencer et où Victor n'a pas son ult, le groupe force au mid et appelle le focus sur Victor après un Curse. Cependant, juste après, Paradox poursuit deux ennemis low HP sans soutien dans un couloir étroit : il se fait enchaîner Capacitor, Stun, Asleep et Curse pour 88 secondes de respawn. Le combat final dégénère en escarmouche complètement dispersée autour de Hidden King, ce qui offre la victoire aux ennemis à 38:44 malgré les 13 kills et 53k dégâts de Paradox (dont 40% via Kinetic Carbine).",
+    "deroule": [
+     {
+      "minute": "35:00",
+      "quoi": "À 230k contre 226k souls, tous les joueurs sont en vie et l'annonce Unstable Rift s'affiche. Paradox dit qu'il se cache, repère que les ennemis appâtent au bell tower et demande de se regrouper à six. L'équipe signale un double Curse ennemi."
+     },
+     {
+      "minute": "35:12",
+      "quoi": "Paradox ouvre rapidement Tab pour inspecter les builds ennemis et un coéquipier précise qu'ils n'ont pas de Counterspell. Paradox demande à un allié d'avancer et pré-charge Kinetic Carbine sur les hauteurs près du bell tower."
+     },
+     {
+      "minute": "35:19",
+      "quoi": "Paradox lâche un tir de Kinetic Carbine chargé depuis la corniche et met un ennemi low HP. Le combat éclate en bas : Paradox place Time Wall, subit un effet de cadenas rouge (disarm) et dit qu'il pense le fight perdu alors que ses alliés rentrent."
+     },
+     {
+      "minute": "35:30",
+      "quoi": "Les alliés retournent le combat autour du Drug Store et plusieurs ennemis tombent. Paradox continue de poke à mi-distance autour des piliers. Un allié rappelle que les ennemis n'ont plus d'ults."
+     },
+     {
+      "minute": "35:45",
+      "quoi": "Paradox traverse un bâtiment pour poursuivre dans le subway ennemi vers Archmother pendant qu'un coéquipier signale trois ennemis dans le subway. Dès son entrée à 35:50, Paradox est silenced, prend de lourds dégâts et recule immédiatement vers sa sortie."
+     },
+     {
+      "minute": "36:00",
+      "quoi": "À égalité de souls (232k contre 233k), l'équipe hésite à back. Un allié demande à Silver s'il a Cheat Death (réponse : c'est son prochain item) et prévient que Grey Talon peut le tuer. Paradox remonte sur les toits vers Greenwich."
+     },
+     {
+      "minute": "36:14",
+      "quoi": "Près de sa base/Greenwich, Paradox punit un ennemi en fuite avec Kinetic Carbine et Paradoxical Swap, ce qui déclenche les félicitations d'un coéquipier."
+     },
+     {
+      "minute": "36:25",
+      "quoi": "Paradox traverse la carte vers un bâtiment en hauteur où s'ouvre un faisceau violet d'Unstable Rift qu'un allié annonce vouloir tenter. Il passe par les toits et redescend par une trappe de toit à 36:44 pour casser la ligne de vue."
+     },
+     {
+      "minute": "36:48",
+      "quoi": "Un allié prévient que l'ennemi a l'Urn et que Bebop arrive sur lui. Paradox reste caché derrière un angle avec Kinetic Carbine pré-chargée en attendant qu'une cible traverse."
+     },
+     {
+      "minute": "37:00",
+      "quoi": "Paradox traverse les toits pour rejoindre la salle verte du tunnel où se trouve l'objectif. Il aide à finir de sécuriser l'Unstable Rift (100%, Boon Power Increase reçu à 37:12)."
+     },
+     {
+      "minute": "37:14",
+      "quoi": "Avec 9 802 souls en poche (245k contre 236k), Paradox ouvre la Curiosity Shop. Il vend Battle Vest pour libérer un slot et achète du late game (Reactive Barrier visible à l'écran, et survole Escalating Exposure)."
+     },
+     {
+      "minute": "37:24",
+      "quoi": "Un allié propose de forcer mid car il a Silencer et que l'ult de Victor n'est pas disponible. Paradox rejoint le groupe à Greenwich, jette un œil à Tab en volant, et un vocal signale Haze."
+     },
+     {
+      "minute": "37:33",
+      "quoi": "Le combat reprend dans la rue de Greenwich : l'équipe appelle à focus Victor juste après un Curse. Paradox participe avec Pulse Grenade et Kinetic Carbine puis pousse vers l'intérieur."
+     },
+     {
+      "minute": "37:45",
+      "quoi": "Paradox entre dans le couloir étroit menant vers Mid-Boss et pose Time Wall pour bloquer/échanger. Il rate son action ou subit une réponse immédiate et lâche : c'est tellement mauvais."
+     },
+     {
+      "minute": "37:52",
+      "quoi": "Paradox voit deux ennemis low HP dans la zone mid/Archmother et continue d'avancer seul alors que son équipe est dispersée. Il encaisse Capacitor, Stun, Asleep et Cursed à 37:59 et meurt en trois secondes pour 88 secondes de respawn."
+     },
+     {
+      "minute": "38:04",
+      "quoi": "Une fois mort, Paradox ouvre Tab et son récapitulatif des dégâts reçus (Shining Wonder de Celeste, Guided Owl de Grey Talon, Capacitor, Spirit Burn). La caméra suit Wraith puis Holliday puis Silver dans un combat totalement dispersé où l'équipe tombe peu à peu."
+     },
+     {
+      "minute": "38:38",
+      "quoi": "Un coéquipier s'en prend à Wraith à l'oral. Paradox garde son calme en disant que le combat était simplement trop split pour être gagné. Les ennemis détruisent Hidden King à 38:44 : défaite."
+     },
+     {
+      "minute": "38:52",
+      "quoi": "Écran d'après-partie : Celeste est MVP, Paradox termine Eternus III (-350 pts), meilleur score de kills (13) avec 51% de participation. Le graphique des dégâts à 39:01 montre que Kinetic Carbine (21 514), Gun Damage (11 317) et Mystic Reverb (5 357) forment l'essentiel de ses 53 233 dégâts."
      }
     ]
    }
@@ -2790,6 +2870,310 @@
    "pourquoi": "Attendre 5 à 10 secondes pour un objet complet offre souvent un avantage décisif dans le dernier combat de la partie.",
    "phase": "fin",
    "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "35:00, score 230k contre 226k souls, tous les joueurs vivants, l'annonce Unstable Rift s'affiche et les ennemis se montrent groupés vers le bell tower.",
+   "conseil": "Attends le regroupement complet de ton équipe à six avant d'engager un objectif contesté. Annonce en vocal si la présence ennemie ressemble à un bait.",
+   "erreur": "Entrer seul dans la zone contestée dès l'apparition de l'objectif.",
+   "passage": "Dit : That's a bait bro, they're all here on the bell tower. Can we 6-man this?",
+   "seconde": 2104,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "35:04, vie pleine (3812), 6v6. Paradox reste caché en retrait et demande : 'Can we 6-man this?'. L'équipe se regroupe ensuite sur les toits avant d'ouvrir le combat, ce qui évite de se faire attraper par un double Curse ennemi isolé. À copier : oui",
+   "pourquoi": "Les ennemis tendent un bait et possèdent deux Curse pour punir une entrée isolée.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Juste avant un gros teamfight en fin de partie, tu es à couvert en approche de la zone ennemie.",
+   "conseil": "Ouvre brièvement Tab pour vérifier les objets défensifs des ennemis, en particulier Counterspell. Partage l'information à ton équipe avant de lancer tes sorts.",
+   "erreur": "Lancer son combo ou son ult sans savoir si la cible dispose d'un Counterspell pour l'annuler.",
+   "passage": "Dit : No counterspell on them by the way.",
+   "seconde": 2112,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "35:12, Paradox ouvre le tableau de scores alors qu'il prépare son placement au bell tower. Un coéquipier vérifie et call aussitôt 'No counterspell on them by the way', confirmant que les contrôles et swaps passeront librement. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "35:14, tu approches d'un combat de rue autour d'un objectif avec tes alliés prêts à avancer en dessous.",
+   "conseil": "Pré-charge Kinetic Carbine avant de prendre la ligne de vue sur une hauteur. Tire dès qu'un ennemi se montre pour ouvrir le combat en le mettant low HP.",
+   "erreur": "Attendre d'être à découvert au milieu des ennemis pour commencer à charger Kinetic Carbine.",
+   "passage": "Vu : charge Kinetic Carbine sur les toits et tire à travers l'arche pour chunk un ennemi.",
+   "seconde": 2114,
+   "vu": "Le joueur pré-charge Kinetic Carbine en approchant du combat et l'utilise ensuite pour tirer sur les ennemis en hauteur dès qu'ils apparaissent, confirmant ainsi le conseil.",
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "35:14 à 35:19, Paradox charge Kinetic Carbine tout en montant sur la corniche face à l'arche. Il décoche son tir à 35:19 en travers de la rue, chunk un ennemi et crée l'ouverture pour le reste du fight. À copier : difficile, demande de connaître les trajets aériens et d'avoir une bonne précision au tir chargé.",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "35:23, tu viens d'engager au milieu d'un teamfight tardif et tu reçois un disarm/silence ennemi en plein affrontement.",
+   "conseil": "Recule immédiatement derrière un angle de mur ou un pilier dès que ton icône de blocage s'affiche. Reviens uniquement pour poke à mi-distance lorsque tes armes et sorts sont de nouveau disponibles.",
+   "erreur": "Rester exposé au milieu de plusieurs ennemis pendant un disarm ou un silence en espérant taper.",
+   "passage": "Vu : cadenas rouge à 35:24, Paradox se met aussitôt derrière le coin du bâtiment avant de reprendre le poke.",
+   "seconde": 2123,
+   "vu": "À partir de 35:23, le joueur s'engage dans le combat mais subit des entraves, recule rapidement à l'abri derrière un mur, puis revient pour poke à distance dès que ses capacités sont prêtes.",
+   "theme": "combat",
+   "importance": 1,
+   "details": "35:24, un cadenas rouge apparaît au-dessus de Paradox (disarm) juste après qu'il ait posé Time Wall. Il se décale aussitôt sur la gauche près du mur du Drug Store au lieu de rester au centre de la mêlée, survit avec presque toute sa vie et peut ensuite reprendre le combat. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "35:39, un teamfight intense vient de tourner à l'avantage de ton équipe autour d'une place centrale.",
+   "conseil": "Profite tout de suite de la fenêtre où les ennemis viennent de dépenser leurs ults pour pousser et prendre de l'espace. Garde tes appels vocaux clairs sur les cooldowns majeurs consommés.",
+   "erreur": "Temporiser ou repartir farmer après avoir forcé les ults adverses.",
+   "passage": "Dit : They have no ults, they have no ults now.",
+   "seconde": 2139,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "35:39, alors que plusieurs ennemis tombent après le combat du Drug Store, un allié annonce 'They have no ults, they have no ults now' pour pousser immédiatement l'avantage. À copier : oui",
+   "pourquoi": "Les ennemis n'ont plus leurs ults pour défendre le push qui suit.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "35:49, après des kills autour du mid, plusieurs ennemis se replient et se regroupent dans le subway vers Archmother.",
+   "conseil": "Évite d'entrer seul dans le goulot d'étranglement du subway ennemi contre plusieurs défenseurs. Arrête ta poursuite au seuil dès que tu prends un silence ou un gros burst.",
+   "erreur": "Poursuivre aveuglément dans un couloir étroit tenu par trois ennemis.",
+   "passage": "Vu : entre dans le subway à 35:50, reçoit le statut SILENCED et fait demi-tour sous le feu.",
+   "seconde": 2149,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "35:49, un allié signale trois ennemis dans le subway. Paradox s'y engage pourtant devant les autres à 35:50, se fait aussitôt silenced et encaisse un faisceau vert qui le force à rebrousser chemin à 35:55 (descendant autour de 3 200 HP). Il s'en sort mais perd son tempo offensif. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "36:00, score à 232k contre 233k souls, tu viens d'échouer à percer le subway ennemi et plusieurs adversaires sont en train de pousser.",
+   "conseil": "Recule et vérifie en vocal si tes carrys ont leurs objets de survie comme Cheat Death avant de relancer un combat. Réserve le fight au moment où tes alliés clés peuvent encaisser le burst de Grey Talon.",
+   "erreur": "Réengager un combat serré sans vérifier si le carry a son item défensif.",
+   "passage": "Dit : Do you have Cheat Death? ... Yeah, it's my next item... the fucking GT can kill you!",
+   "seconde": 2160,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "36:00 à 36:12, un allié demande à Silver s'il a Cheat Death (il répond que c'est son prochain item). Les coéquipiers insistent alors pour back : 'I think you should get back... the fucking GT can kill you'. À copier : oui",
+   "pourquoi": "Sans Cheat Death, les ennemis comme Grey Talon ont assez de dégâts pour tuer Silver.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "36:14, tu remontes sur les hauteurs près de Greenwich et tu aperçois un ennemi qui traîne ou fuit à mi-distance sous ta base.",
+   "conseil": "Punis un ennemi mal placé en enchaînant Kinetic Carbine puis Paradoxical Swap dès qu'il est à portée. Ce burst rapide sécurise un pick décisif avant l'objectif suivant.",
+   "erreur": "Laisser repartir gratuitement un ennemi qui s'est trop avancé vers ta base.",
+   "passage": "Vu : combo Kinetic Carbine + Paradoxical Swap réussi à 36:14-36:15 près de Hidden King.",
+   "seconde": 2174,
+   "vu": null,
+   "theme": "combat",
+   "importance": 1,
+   "details": "36:14 à 36:17, Paradox repère un ennemi aérien/en mouvement près de Hidden King, tire son Kinetic Carbine chargé et place Paradoxical Swap instantanément, déclenchant l'enthousiasme de son équipe ('you're actually him'). Il ressort à 3 876 HP. À copier : difficile, exige un timing très rapide et une visée précise sur cible mobile.",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "36:44, tu te déplaces sur les toits près d'un Unstable Rift contesté et tu veux changer de niveau sans te faire repérer.",
+   "conseil": "Utilise les trappes de toit pour descendre brutalement dans le bâtiment inférieur au lieu de sauter à découvert dans la rue. Garde ce réflexe pour casser la ligne de vue avant d'attendre une cible.",
+   "erreur": "Rester sur les toits exposés à tous les tirs ennemis lors d'une rotation.",
+   "passage": "Vu : plonge par la trappe du toit à 36:44 pour entrer discrètement dans le bâtiment.",
+   "seconde": 2204,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "36:44, Paradox se laisse tomber directement par la petite ouverture/grille de ventilation d'un toit afin de passer de la zone ouverte vers les couloirs intérieurs et préparer un angle caché sur la suite du fight. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "36:48, un coéquipier se fait chasser à l'étage près du Rift pendant qu'un porteur ennemi transporte l'Urn.",
+   "conseil": "Annonce clairement en vocal qui porte l'Urn et si Bebop est sur un allié. Tiens ensuite une ligne couverte avec ton sort chargé prêt à punir l'entrée.",
+   "erreur": "Avancer à découvert sans savoir si Bebop est prêt à hook ou où est l'Urn.",
+   "passage": "Dit : He's got the urn! ... It's Bebop on you!",
+   "seconde": 2208,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "36:48 à 36:54, un allié call 'He's got the urn!' et un autre précise 'It's Bebop on you!'. Paradox s'installe immédiatement en retrait derrière le muret de la porte avec Kinetic Carbine chargée pour couvrir l'angle sans se montrer trop tôt. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "37:06, score environ 242k contre 236k souls, la salle verte de l'Unstable Rift est libre de pression immédiate.",
+   "conseil": "Sécurise rapidement le Rift dans le tunnel vert dès que le passage se dégage afin de récupérer le boon d'équipe (Power Increase). Repars aussitôt vers la boutique pour convertir tes souls.",
+   "erreur": "Négliger l'Unstable Rift alors que le chemin est ouvert et laisser l'équipe sans le bonus.",
+   "passage": "Vu : Rift secured à 37:12 avec le bonus Power Increase avant d'ouvrir le shop.",
+   "seconde": 2226,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "37:06 à 37:12, Paradox entre dans la zone verte, termine de la sécuriser ('100% RIFT SECURED! BOON RECEIVED: Power Increase') puis se dirige immédiatement vers la Curiosity Shop à 37:14. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "37:14, tu disposes d'environ 9 800 à 11 000 souls mais tous tes slots d'objets sont déjà pleins avec des achats de début/milieu de partie.",
+   "conseil": "Vends un objet early peu rentable comme Battle Vest pour libérer un slot et acheter un objet de fin de partie plus impactant. Ne laisse jamais près de 10k souls dormir dans ta poche à 35+ minutes.",
+   "erreur": "Garder un Battle Vest early jusqu'à la fin de la partie et partir au teamfight décisif avec 10k souls non dépensées.",
+   "passage": "Vu : ITEM SOLD Battle Vest et achats multiples au shop à 37:20 (solde passant de 11 160 à 1 176 souls).",
+   "seconde": 2234,
+   "vu": null,
+   "theme": "build",
+   "importance": 3,
+   "details": "37:14 à 37:22, Paradox ouvre la Curiosity Shop dans son build Goober Paradox (9 802 puis 11 160 souls), vend Battle Vest et achète de nouveaux objets dont Reactive Barrier, redescendant à 1 176 souls avant le fight mid. Escalating Exposure est aussi survolé dans ses options de fin de partie. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "37:24, ton équipe mène (252k contre 239k souls), un allié vient de compléter Silencer et le tank ennemi (Victor) n'a pas son ult.",
+   "conseil": "Force un combat décisif au mid dès que cette fenêtre de cooldowns s'ouvre. Regroupe toute ton équipe sur la même voie au lieu de te disperser.",
+   "erreur": "Rester passif ou partir farm la jungle pendant un pic d'objets (Silencer) et un cooldown majeur ennemi.",
+   "passage": "Dit : I have Silencer bro... can we just force mid? ... they're not gonna have Victor ult.",
+   "seconde": 2244,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "37:13 à 37:24, un coéquipier propose de forcer mid car il a acheté Silencer, et un autre confirme que l'équipe adverse n'a pas l'ult de Victor. Paradox rejoint aussitôt l'équipe à Greenwich avec ses nouveaux items pour lancer l'assaut. À copier : oui",
+   "pourquoi": "Silencer couplé à l'absence d'ult de Victor prive l'équipe ennemie de sa principale réponse en teamfight.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "37:33, le teamfight s'engage en rue fermée (Greenwich) et un allié s'apprête à lancer son Curse sur Victor.",
+   "conseil": "Concentre instantanément tout le focus de ton équipe sur la cible annoncée juste après le Curse pour l'éliminer avant qu'elle ne puisse réagir ou régénérer.",
+   "erreur": "Taper chacun une cible différente pendant un Curse et gaspiller la durée du contrôle.",
+   "passage": "Dit : Victor! Kill Victor! After I curse, kill him!",
+   "seconde": 2253,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "37:34, un coéquipier crie 'Victor! Kill Victor! After I curse, kill him!'. L'équipe tourne aussitôt ses dégâts vers le même angle tandis que Paradox soutient avec ses sorts et ses tirs. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "37:45, tu arrives à l'entrée étroite menant au Mid-Boss face à plusieurs ennemis déjà placés dedans.",
+   "conseil": "Évite d'entrer trop vite et d'utiliser Time Wall à l'aveugle dans un goulet étroit sans que tes alliés soient directement derrière toi. Prépare plutôt un angle plus large ou attends leur arrivée.",
+   "erreur": "Claquer ses cooldowns dans une entrée étroite où l'ennemi a déjà le contrôle de la zone.",
+   "passage": "Dit : No, that's so bad.",
+   "seconde": 2265,
+   "vu": "Le joueur entre rapidement et utilise son Time Wall seul dans le couloir étroit sans soutien immédiat, ce qui confirme le conseil.",
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "37:45 à 37:50, Paradox entre dans le tunnel Mid-Boss, pose Time Wall et tire son Kinetic Carbine alors que l'action se retourne contre lui. Il reconnaît aussitôt 'No, that's so bad'. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "37:52, fin de partie (38 min), deux ennemis semblent low HP près de leur zone mais tes coéquipiers sont dispersés loin de toi.",
+   "conseil": "Ne poursuis jamais deux ennemis low HP sans soutien proche en late game, même si le kill semble facile. Replie-toi pour te regrouper car une seule mort te sort pendant 80 à 90 secondes et coûte la partie.",
+   "erreur": "Chasser des cibles affaiblies en solitaire et forcer un combat totalement split.",
+   "passage": "Vu : meurt sous Capacitor/Asleep/Cursed à 38:00 (88s de respawn) puis Dit : We're just split as fuck... Why are we not together bro?",
+   "seconde": 2272,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 3,
+   "details": "37:52, Paradox repère deux ennemis low HP et avance seul dans le couloir. À 37:59-38:00 il se prend Capacitor, Stun, Asleep et Cursed puis meurt en quelques secondes avec 88 secondes de respawn. Son équipe perd le combat en infériorité numérique et cède Hidden King à 38:44. À copier : oui",
+   "pourquoi": "À 38 minutes, le respawn est si long (88 s) qu'une mort isolée détruit immédiatement la défense de la base.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "38:04, tu viens de mourir dans un teamfight tardif et tu as plusieurs dizaines de secondes d'attente.",
+   "conseil": "Regarde immédiatement le panneau Incoming Damage et Tab pendant ton temps mort pour identifier précisément les sorts et objets qui t'ont éliminé. Prépare ainsi tes prochains achats défensifs ou tes placements.",
+   "erreur": "Rester frustré devant l'écran de mort sans vérifier quelles sources de dégâts dominent le combat.",
+   "passage": "Vu : ouverture de Tab puis lecture du panneau Incoming Damage à 38:07.",
+   "seconde": 2284,
+   "vu": null,
+   "theme": "reglages",
+   "importance": 1,
+   "details": "38:07, le récapitulatif des dégâts reçus de Paradox affiche Shining Wonder (940, Celeste), Guided Owl (726, Grey Talon), Capacitor et Spirit Burn, ce qui révèle un lourd burst magique/items couplé aux contrôles. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "38:38, le combat final dégénère et un coéquipier s'énerve en accusant Wraith de la défaite.",
+   "conseil": "Analyse la vraie cause tactique de l'échec (par exemple un teamfight trop dispersé) au lieu d'entrer dans la dispute ou de blâmer un seul joueur.",
+   "erreur": "Chercher un bouc émissaire en vocal quand l'équipe entière joue désynchronisée.",
+   "passage": "Dit : Bro, it's just been a split fight, you can't just fight through that.",
+   "seconde": 2318,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 1,
+   "details": "38:35 à 38:40, un allié insulte Wraith ('you're the worst Wraith I've seen all week'). Paradox tempère calmement : 'It's just been a split fight, you can't just fight through that'. À copier : oui",
+   "pourquoi": "Blâmer un allié empêche de corriger la vraie erreur collective qui était le manque de regroupement.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Écran de fin de partie à 37:19 de jeu sur un match disputé où Paradox a fini meilleur tueur (13 kills, 53 233 dégâts).",
+   "conseil": "Appuie-toi sur la synergie Kinetic Carbine, Gun Damage et Mystic Reverb pour maximiser ton impact en late game. Positionne-toi toujours pour toucher des Carbine chargées plutôt que de forcer au corps à corps.",
+   "erreur": "Sous-estimer le poids de Kinetic Carbine et des procs d'objets (Mystic Reverb, Tankbuster) dans le burst total de Paradox.",
+   "passage": "Vu : tableau Damage Dealt by Type à 39:01 (Kinetic Carbine en tête avec 21 514 dégâts).",
+   "seconde": 2341,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "39:01, détail exact des 53 233 dégâts de Paradox à 37:19 : Kinetic Carbine 21 514 (~40%), Gun Damage 11 317 (+3 335 crit), Mystic Reverb 5 357, Pulse Grenade 3 836 (+700 DoT), Paradoxical Swap 3 656, Tankbuster 3 400, Spirit Burn 2 723, Express Shot 1 709, Capacitor 1 012. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "peu_importe"
   }
  ]
 }

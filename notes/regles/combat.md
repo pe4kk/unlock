@@ -249,7 +249,7 @@ Dans un combat à plusieurs, tire d'abord sur l'ennemi qui a le moins de vie et 
 
 Bats-toi avec ton équipe, et laisse passer les combats incertains. Un objet de défense peut valoir mieux qu'un objet de dégâts.
 
-**Détails :** Depuis le 29 novembre 2026, tu reviens plus tard dès que tu es plus riche que la moyenne de leur équipe. La règle commence à 10 minutes et compte à plein à 25. À l'inverse, si vous êtes en retard, cherchez à isoler leur joueur le plus riche.
+**Détails :** Depuis le 29 novembre 2026, tu reviens plus tard dès que tu es plus riche que la moyenne de leur équipe. La règle commence à 10 minutes et compte à plein à 25. À l'inverse, si vous êtes en retard, cherchez à isoler leur joueur le plus riche. En fin de partie, c'est vrai pour tous : à 37 minutes, Lomein poursuit seul deux ennemis presque morts, meurt pour 88 secondes, et l'équipe perd la partie.
 
 **Erreur fréquente :** Partir seul chez eux parce que tu es le plus fort.
 
@@ -259,3 +259,4 @@ Bats-toi avec ton équipe, et laisse passer les combats incertains. Un objet de 
 ▶ [Why You Keep Losing Games (DuckFilms), 4:20](https://www.youtube.com/watch?v=YUPVyxAro2Q&t=260s)  
 ▶ [How to Counter Permafighting (AVG), 6:55](https://www.youtube.com/watch?v=aH9CZWtbsQ4&t=415s)  
 ▶ [Your END Game Macro SUCKS (DuckFilms), 9:57](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=597s)  
+▶ [C9 Lomein, Paradox (Eternus), 37:52](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=2272s)  
