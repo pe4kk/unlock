@@ -37,15 +37,15 @@
   "chaine": "Deadlock PRO POVS",
   "publiee": "",
   "duree": null,
-  "vu": 1200,
+  "vu": 2100,
   "statut": "a_voir",
-  "notes": 81,
+  "notes": 138,
   "themes": [
    "macro",
-   "combat",
-   "positionnement"
+   "positionnement",
+   "combat"
   ],
-  "empreinte": "3f785d86a21b"
+  "empreinte": "6479f8720501"
  },
  {
   "id": "IibNGGJN1eU",

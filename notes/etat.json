@@ -18,7 +18,7 @@
   },
   {
    "jour": "2026-12-30",
-   "secondes": 2388
+   "secondes": 3416
   }
  ],
  "videos": [
@@ -457,7 +457,7 @@
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 1200,
+   "vu_jusqua": 2100,
    "resumes": [
     {
      "debut": 0,
@@ -482,6 +482,24 @@
      "fin": 1200,
      "modele": "gemini-helium",
      "resume": "Dans cet extrait de milieu et fin de partie avec Paradox (équipe Amber menée de 2k à 22k souls contre Sapphire), le joueur illustre comment rester discipliné et mentalement solide dans une partie qui semble perdue. Au début, il refuse les chases suicides contre Wraith ou le Victor à 1 PV sous ult, réclame de l'anti-heal à l'équipe, rentabilise ses temps morts dans une salle de Sinner's Sacrifice puis investit ses souls dans un objet de régénération hors combat (3 200 souls) et dans Compress Cooldown imbue sur Kinetic Carbine (amélioré ensuite en Superior Cooldown). Malgré une ambiance très toxique en vocal où des alliés réclament l'abandon, Paradox garde son calme, répond de façon constructive et continue de nettoyer des waves avec Express Shot et de surveiller la carte. Le tournant arrive à 18:39 à l'ouverture d'un Unstable Rift (comeback rift) : Paradox prend la hauteur via la zipline, place un Kinetic Carbine de 700 dégâts avec stun, puis joue proprement autour des couvertures sous le pont en ciblant Victor sans Infuser. L'équipe Amber remporte un teamfight décisif (4 morts ennemis), sécurise le rift, effectue des achats rapides et enchaîne immédiatement sur un appel Mid Boss pour convertir le retournement de situation."
+    },
+    {
+     "debut": 1200,
+     "fin": 1500,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de fin de partie (28:41 à 33:07 en jeu), le joueur sur Paradox et son équipe ambre sont légèrement derrière aux souls (118k contre 126k) mais parviennent à sécuriser le Mid-Boss et trois Rejuvenators après un combat dans le pit. En sortant, ils repèrent Bebop ennemi avec l'urne et mettent en pause pour définir un plan : chasser le porteur d'urne avec le jump pad de Holliday, laisser Yamato gérer Drifter seule et contrôler la jungle. Cependant, l'exécution déraille lorsqu'un allié se fait hook par Bebop devant un Walker ennemi, forçant l'équipe à s'engager sous les tourelles et l'Hyper Beam, ce qui gaspille tout l'avantage du Rejuvenator. Après un bref désaccord vocal, Paradox repart à la macro en enchaînant camps de jungle, vagues, caisses sur les toits et un Sinner's Sacrifice protégé par un Time Wall défensif. Elle complète ensuite Mystic Reverb (en vendant Restorative Shot) pour l'imbuer sur Kinetic Carbine, mais gâche son nouveau pic de puissance en plongeant sans vision dans un groupe ennemi où elle meurt instantanément sous Sleep et Curse pour 50 secondes. De retour en spectateur alors que les équipes sont à égalité (155k partout), le joueur conclut en appelant ses alliés à attendre son respawn et à se regrouper avant de reprendre un combat."
+    },
+    {
+     "debut": 1500,
+     "fin": 1800,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de fin de partie (entre 25:00 et 30:00 de vidéo), Paradox et son équipe renversent totalement un retard de 13k souls (152k contre 165k) pour passer à +17k (200k contre 183k) devant le Shrine ennemi. Au départ, après un respawn agressif près du Secret Shop contre Haze, Paradox survit grâce à la verticalité des toits puis réalise avec son équipe qu'il faut absolument cesser les combats isolés. Le retournement commence par une punition rapide de Victor isolé au camp du sous-sol, suivie de la prise de l'urne et d'un gros combat gagné autour de l'objectif/rift grâce à un Paradoxical Swap suivi de Warp Stone. Paradox commet ensuite une erreur macro en quittant un combat de son équipe pour courir livrer l'urne seul, ce qu'il regrette immédiatement à voix haute, même si le coup passe et coïncide avec la chute du dernier Walker ennemi (extra slot débloqué). S'ensuit une phase de domination propre : éliminations rapides de Victor trop avancé puis de Drifter coupé par l'intérieur, passage au shop avant de sécuriser le 2e étage contre Grey Talon, puis lancement du Mid Boss. Lorsque Celeste et Abrams contestent, Paradox arrête le boss, joue les portes avec Time Wall, Swap et Warp Stone pour punir les entrées, puis enchaîne directement le push final mid jusqu'à l'Enemy Shrine."
+    },
+    {
+     "debut": 1800,
+     "fin": 2100,
+     "modele": "gemini-helium",
+     "resume": "Entre 30:00 et 35:00 de vidéo (phase de fin de partie), Paradox mène d'abord un siège dans la base ennemie avec environ +23k souls d'avance (206k contre 183k). Après la chute du Shrine ennemi, il tente un Paradoxical Swap mais vérifie aussitôt le tableau des scores en constatant que l'adversaire a Debuff Reducer. L'équipe s'attarde malgré tous les ennemis vivants et un seul Rejuvenator, perd plusieurs membres et bat en retraite ; Paradox se fait attraper dans une rue étroite par Haze (Sleep Dagger) faute d'aide alliée, juste avant une pause. Il utilise ce temps mort pour réclamer qu'un allié nettoie la wave bleue et préparer Superior Duration et Weakening Headshot (5 651 souls), puis écope de 90 secondes de mort. L'ennemi envahit la base jaune et détruit le Shrine, réduisant presque totalement l'écart (216k contre 213k), mais les coéquipiers tiennent autour du Hidden King en identifiant Victor comme une cible tuable. Paradox relance aussitôt un contre-push en exploitant l'absence de l'ultime de Victor, joue les toits pour éviter Haze, valide l'achat de Curse contre Victor et demande de rester groupés contre les picks isolés. Enfin, à 34:56, alors que l'équipe campe devant l'Archmother ennemie, Paradox freine l'engage pour laisser un allié acheter son objet à 200 souls."
     }
    ]
   },

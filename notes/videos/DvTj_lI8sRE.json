@@ -10,7 +10,7 @@
   "essais": 0,
   "erreur": null,
   "imposee": 1,
-  "vu_jusqua": 1200,
+  "vu_jusqua": 2100,
   "resumes": [
    {
     "debut": 0,
@@ -329,6 +329,254 @@
      {
       "minute": "19:50",
       "quoi": "Quatre ennemis étant morts pour environ 35 à 45 secondes, l'équipe appelle immédiatement à foncer au Mid Boss. Paradox traverse le bâtiment pour rejoindre le combat dans la fosse du boss."
+     }
+    ]
+   },
+   {
+    "debut": 1200,
+    "fin": 1500,
+    "modele": "gemini-helium",
+    "resume": "Dans cet extrait de fin de partie (28:41 à 33:07 en jeu), le joueur sur Paradox et son équipe ambre sont légèrement derrière aux souls (118k contre 126k) mais parviennent à sécuriser le Mid-Boss et trois Rejuvenators après un combat dans le pit. En sortant, ils repèrent Bebop ennemi avec l'urne et mettent en pause pour définir un plan : chasser le porteur d'urne avec le jump pad de Holliday, laisser Yamato gérer Drifter seule et contrôler la jungle. Cependant, l'exécution déraille lorsqu'un allié se fait hook par Bebop devant un Walker ennemi, forçant l'équipe à s'engager sous les tourelles et l'Hyper Beam, ce qui gaspille tout l'avantage du Rejuvenator. Après un bref désaccord vocal, Paradox repart à la macro en enchaînant camps de jungle, vagues, caisses sur les toits et un Sinner's Sacrifice protégé par un Time Wall défensif. Elle complète ensuite Mystic Reverb (en vendant Restorative Shot) pour l'imbuer sur Kinetic Carbine, mais gâche son nouveau pic de puissance en plongeant sans vision dans un groupe ennemi où elle meurt instantanément sous Sleep et Curse pour 50 secondes. De retour en spectateur alors que les équipes sont à égalité (155k partout), le joueur conclut en appelant ses alliés à attendre son respawn et à se regrouper avant de reprendre un combat.",
+    "deroule": [
+     {
+      "minute": "20:00",
+      "quoi": "Combat autour du Mid-Boss à 28:41 en jeu. L'équipe ambre est derrière aux souls (118k contre 126k). Un coéquipier rigole et prévient de ne pas rester dans la zone rose/violette après qu'un joueur meurt quasi instantanément."
+     },
+     {
+      "minute": "20:15",
+      "quoi": "L'équipe ambre termine le Mid-Boss à 20:18. Paradox descend aussitôt dans le pit pour sécuriser le cristal du Rejuvenator qui tombe au sol."
+     },
+     {
+      "minute": "20:26",
+      "quoi": "Paradox récupère le Rejuvenator et affronte des ennemis qui plongent dans le pit. L'équipe prend deux kills et remonte presque à égalité (125k contre 126k)."
+     },
+     {
+      "minute": "20:35",
+      "quoi": "Le joueur ouvre le tableau des scores puis sort du pit vers Radio Station. Un coéquipier signale que Victor n'a plus son ult."
+     },
+     {
+      "minute": "20:42",
+      "quoi": "Paradox repère Bebop ennemi qui transporte l'urne et note qu'il ne peut pas prendre la zipline. Un coéquipier met la partie en pause à 20:45."
+     },
+     {
+      "minute": "20:55",
+      "quoi": "Pendant la pause (tableau des scores ouvert), le joueur annonce le plan : l'allié Holliday doit chasser Bebop avec l'urne grâce à son jump pad, personne ne doit aider contre Drifter (Yamato est censée survivre), puis l'équipe doit prendre le contrôle de la jungle."
+     },
+     {
+      "minute": "21:15",
+      "quoi": "La pause se termine. Un allié rappelle que l'équipe a trois Rejuvenators et que leurs ults reviennent bientôt de cooldown."
+     },
+     {
+      "minute": "21:20",
+      "quoi": "Paradox traverse les rues en suivant le call. Un allié fait un kill et Paradox reçoit un Boon à 21:29 (~3 238 PV), mais la communication autour de Victor low HP reste confuse."
+     },
+     {
+      "minute": "21:35",
+      "quoi": "Paradox monte sur les toits et file vers la lane bleue parce qu'un allié vient de se faire hook par Bebop près du Walker ennemi."
+     },
+     {
+      "minute": "21:45",
+      "quoi": "Paradox descend devant le Walker, pose un Time Wall et place un silence, mais se retrouve sous l'Hyper Beam de Bebop et subit des contrôles. Elle tombe à 1 016 PV, est silenciée et fuit par l'allée."
+     },
+     {
+      "minute": "21:58",
+      "quoi": "Le joueur s'énerve en constatant que tout leur Rejuvenator vient d'être gaspillé sur ce fight sous Walker, à l'opposé de son plan de prendre la jungle."
+     },
+     {
+      "minute": "22:15",
+      "quoi": "L'équipe débat brièvement de ce qui a raté : s'être fait hook sous le Walker et ne pas avoir fini Victor et Drifter. Paradox prend ensuite la zipline (22:26) et ouvre le tableau des scores (22:31)."
+     },
+     {
+      "minute": "22:39",
+      "quoi": "Paradox nettoie un camp de jungle allié puis monte en zipline pour prendre des sbires et un camp près du pont (22:57), ce qui lui donne un Boon et un point de compétence."
+     },
+     {
+      "minute": "23:04",
+      "quoi": "Le joueur consulte les améliorations de Time Wall et Pulse Grenade, puis traverse les toits (Fairfax). Un coéquipier prévient à 23:13 qu'un ennemi a Curse et risque de chasser Haze dans la jungle."
+     },
+     {
+      "minute": "23:22",
+      "quoi": "Paradox casse des caisses sur un toit (+130 souls), descend vers un Sinner's Sacrifice près de Radio Station, pose un Time Wall défensif à 23:31 pour le taper en sécurité, puis casse d'autres caisses dans le couloir menant au teleporter."
+     },
+     {
+      "minute": "23:55",
+      "quoi": "Paradox croise un ennemi dans un couloir, pose un Time Wall et tire dessus, mais l'ennemi active Metal Skin. Paradox se replie immédiatement en arrière pour ne pas mourir."
+     },
+     {
+      "minute": "24:08",
+      "quoi": "Au Curiosity Shop, Paradox vend Restorative Shot et achète Mystic Reverb (6 400 souls), qu'elle imbue sur Kinetic Carbine (+414 dégâts max)."
+     },
+     {
+      "minute": "24:20",
+      "quoi": "Paradox ressort aussitôt vers la lane en annonçant qu'elle va les tuer. Elle fonce dans un groupe d'ennemis, prend Sleep et Curse à 24:25 et meurt instantanément (24:27, 50 secondes de respawn)."
+     },
+     {
+      "minute": "24:35",
+      "quoi": "En spectateur (Wraith à 24:38 puis Lady Geist à 24:48), le joueur ouvre le tableau des scores (155k partout) et demande à ses coéquipiers d'attendre son respawn puis de se regrouper avant le prochain combat."
+     }
+    ]
+   },
+   {
+    "debut": 1500,
+    "fin": 1800,
+    "modele": "gemini-helium",
+    "resume": "Dans cet extrait de fin de partie (entre 25:00 et 30:00 de vidéo), Paradox et son équipe renversent totalement un retard de 13k souls (152k contre 165k) pour passer à +17k (200k contre 183k) devant le Shrine ennemi. Au départ, après un respawn agressif près du Secret Shop contre Haze, Paradox survit grâce à la verticalité des toits puis réalise avec son équipe qu'il faut absolument cesser les combats isolés. Le retournement commence par une punition rapide de Victor isolé au camp du sous-sol, suivie de la prise de l'urne et d'un gros combat gagné autour de l'objectif/rift grâce à un Paradoxical Swap suivi de Warp Stone. Paradox commet ensuite une erreur macro en quittant un combat de son équipe pour courir livrer l'urne seul, ce qu'il regrette immédiatement à voix haute, même si le coup passe et coïncide avec la chute du dernier Walker ennemi (extra slot débloqué). S'ensuit une phase de domination propre : éliminations rapides de Victor trop avancé puis de Drifter coupé par l'intérieur, passage au shop avant de sécuriser le 2e étage contre Grey Talon, puis lancement du Mid Boss. Lorsque Celeste et Abrams contestent, Paradox arrête le boss, joue les portes avec Time Wall, Swap et Warp Stone pour punir les entrées, puis enchaîne directement le push final mid jusqu'à l'Enemy Shrine.",
+    "deroule": [
+     {
+      "minute": "25:00",
+      "quoi": "Paradox est mort (17 s avant respawn) avec le tableau des scores ouvert : son équipe est menée 152k contre 165k (~13k de retard). Le récapitulatif des dégâts subis affiche Radiant Daggers, Light Eater (Celeste) et Fixation (Haze). Il demande à ses alliés de pousser les waves et se reprend pour préciser la lane verte et non la bleue."
+     },
+     {
+      "minute": "25:15",
+      "quoi": "Paradox réapparaît, repère un ennemi près du Secret Shop sur la minimap et annonce qu'il va l'intercepter. Un coéquipier prévient que Haze est invisible sur le toit, mais Paradox maintient un appel agressif (« kill them all »)."
+     },
+     {
+      "minute": "25:30",
+      "quoi": "Paradox engage près du Secret Shop avec sa Kinetic Carbine chargée et blesse gravement Haze (« Haze one! »). Mis sous pression (il descend vers 2500 HP), il recule immédiatement en prenant de la hauteur sur les toits et tuyaux."
+     },
+     {
+      "minute": "25:45",
+      "quoi": "Posté sur le tuyau en hauteur, Paradox observe le combat en contrebas sans pouvoir sauter dans la mêlée en sécurité. Il constate que l'équipe est dispersée et demande de combattre là où tout le monde peut s'aider."
+     },
+     {
+      "minute": "26:00",
+      "quoi": "Un allié signale Victor isolé au camp de jungle du sous-sol (« basement camp »). Paradox plonge aussitôt à travers la carte pour rejoindre l'allié et aide à éliminer Victor (kill à 26:05, « An Unstable Rift is opening »)."
+     },
+     {
+      "minute": "26:15",
+      "quoi": "Paradox récupère l'urne apparue sur sa route (« DELIVER THE URN ») et traverse la carte tout en répétant à ses alliés de se regrouper absolument plutôt que de nettoyer les side lanes (« we need to play together, fuck the waves »)."
+     },
+     {
+      "minute": "26:30",
+      "quoi": "En portant l'urne, Paradox arrive près du combat de l'objectif/rift, reste en arrière-ligne, puis lance son Paradoxical Swap sur un ennemi affaibli suivi aussitôt de Warp Stone pour ne pas rester exposé au centre."
+     },
+     {
+      "minute": "26:45",
+      "quoi": "L'équipe sécurise l'objectif (« SECURED! »), ce qui fait bondir le score d'équipe de 159k à 168k contre 167k (fin du retard économique). Paradox subit brievement le Spirit Snare de Grey Talon puis participe à la chasse d'un fuyard avant de repartir livrer l'urne."
+     },
+     {
+      "minute": "27:00",
+      "quoi": "Paradox court dans le bâtiment York avec l'urne mais réalise en regardant ses alliés qu'il a quitté un combat derrière lui : il s'en veut en direct (« I fucked up, I threw, I left my teammates. Why did I do this urn? »)."
+     },
+     {
+      "minute": "27:15",
+      "quoi": "Paradox livre l'urne (gros gain personnel : de ~3035 à ~4635 souls et « BOON RECEIVED »). Au même moment, son équipe détruit le dernier Walker ennemi et débloque un extra slot (175k vs 168k)."
+     },
+     {
+      "minute": "27:30",
+      "quoi": "Près du shop et du téléporteur, Paradox tombe sur Victor isolé qui pousse trop loin (« Victor is trolling! ») et l'élimine rapidement avec un allié (178k vs 170k)."
+     },
+     {
+      "minute": "27:45",
+      "quoi": "Un allié signale Drifter avancé devant la base. Paradox passe par les couloirs intérieurs pour couper son angle de fuite, monte face à lui et le capture avec son kit (Express Shot + compétence à 27:57, « I caught him baby! ») ; Drifter meurt (182k vs 176k)."
+     },
+     {
+      "minute": "28:05",
+      "quoi": "Après ce pick défensif, Paradox passe au Curiosity Shop (il dépense ses souls, descendant de 3576 à 761) et rappelle à son équipe que jouer groupé est surpuissant (« the group together tech is OP »)."
+     },
+     {
+      "minute": "28:20",
+      "quoi": "Un allié repère Grey Talon au deuxième étage du bâtiment près du Mid Boss. Paradox monte immédiatement sécuriser le haut et abat Grey Talon à l'Express Shot / tir chargé (28:31), creusant l'écart à 186k vs 175k."
+     },
+     {
+      "minute": "28:40",
+      "quoi": "Après l'élimination de Grey Talon et le regroupement de l'équipe, l'appel est lancé pour le Mid Boss (« Let's go for the Rejuvenator! »). Paradox descend dans la fosse et applique son DPS avec Kinetic Carbine, Pulse Grenade et Express Shot."
+     },
+     {
+      "minute": "28:55",
+      "quoi": "Les ennemis (dont Celeste et Abrams) contestent le Mid Boss depuis le haut et la porte. Paradox cesse immédiatement de taper le boss pour défendre, encaisse un peu, se replie par la sortie et utilise la hauteur et les entrées pour temporiser."
+     },
+     {
+      "minute": "29:12",
+      "quoi": "De retour dans la fosse malgré un debuff « CURSED! », Paradox gère les angles, annonce qu'il va Swap le premier ennemi qui entre (« I'll swap whoever comes in »), puis exécute Time Wall + Paradoxical Swap + Warp Stone pour isoler l'attaquant."
+     },
+     {
+      "minute": "29:28",
+      "quoi": "L'équipe élimine deux attaquants ennemis dans la fosse (196k vs 183k). Paradox remonte aussitôt et part pousser la mid lane (Broadway) en groupe vers la base ennemie."
+     },
+     {
+      "minute": "29:45",
+      "quoi": "L'équipe enfonce la mid lane jusqu'aux défenses de la base ennemie (200k vs 183k). Paradox charge sa Kinetic Carbine et tire sur l'Enemy Shrine en gardant sa distance de sécurité."
+     }
+    ]
+   },
+   {
+    "debut": 1800,
+    "fin": 2100,
+    "modele": "gemini-helium",
+    "resume": "Entre 30:00 et 35:00 de vidéo (phase de fin de partie), Paradox mène d'abord un siège dans la base ennemie avec environ +23k souls d'avance (206k contre 183k). Après la chute du Shrine ennemi, il tente un Paradoxical Swap mais vérifie aussitôt le tableau des scores en constatant que l'adversaire a Debuff Reducer. L'équipe s'attarde malgré tous les ennemis vivants et un seul Rejuvenator, perd plusieurs membres et bat en retraite ; Paradox se fait attraper dans une rue étroite par Haze (Sleep Dagger) faute d'aide alliée, juste avant une pause. Il utilise ce temps mort pour réclamer qu'un allié nettoie la wave bleue et préparer Superior Duration et Weakening Headshot (5 651 souls), puis écope de 90 secondes de mort. L'ennemi envahit la base jaune et détruit le Shrine, réduisant presque totalement l'écart (216k contre 213k), mais les coéquipiers tiennent autour du Hidden King en identifiant Victor comme une cible tuable. Paradox relance aussitôt un contre-push en exploitant l'absence de l'ultime de Victor, joue les toits pour éviter Haze, valide l'achat de Curse contre Victor et demande de rester groupés contre les picks isolés. Enfin, à 34:56, alors que l'équipe campe devant l'Archmother ennemie, Paradox freine l'engage pour laisser un allié acheter son objet à 200 souls.",
+    "deroule": [
+     {
+      "minute": "30:00",
+      "quoi": "Siège de la base ennemie avec environ +23k souls d'avance (206k contre 183k). Paradox (3 689 PV) poke l'entrée près du Shrine ennemi avec Kinetic Carbine pendant qu'un allié demande de taper l'autre Shrine."
+     },
+     {
+      "minute": "30:15",
+      "quoi": "Le Shrine ennemi tombe et la barre de vie de l'Archmother apparaît. Paradox charge Kinetic Carbine et annonce qu'il peut placer un Paradoxical Swap ('I can swap here')."
+     },
+     {
+      "minute": "30:21",
+      "quoi": "Paradox tente un swap sur un défenseur près de l'Archmother mais échoue à obtenir l'effet attendu. Il ouvre le tableau des scores (Tab) et repère que l'ennemi possède Debuff Reducer."
+     },
+     {
+      "minute": "30:31",
+      "quoi": "Paradox continue de poke depuis l'escalier avec Express Shot et Time Wall ; ses PV tombent de 3 689 à 2 162 pendant qu'un coéquipier meurt en annonçant qu'il est condamné."
+     },
+     {
+      "minute": "30:38",
+      "quoi": "L'équipe réalise qu'elle n'a qu'un seul Rejuvenator et que tous les ennemis sont vivants. Les alliés demandent de décrocher ; Paradox tire un dernier coup et quitte la base ennemie par la rue latérale."
+     },
+     {
+      "minute": "30:52",
+      "quoi": "En retraite vers son camp, Paradox régénère ses PV jusqu'à 3 689 et tire vers l'arrière avec Express Shot pour couvrir sa fuite alors que des coéquipiers tombent encore."
+     },
+     {
+      "minute": "31:03",
+      "quoi": "Paradox arrive dans un carrefour éclairé en vert où Haze et un ennemi le rattrapent. Il réclame un jump pad à son allié qui continue de fuir, puis se fait endormir par Haze (ASLEEP) au moment où le jeu est mis en pause à 31:09."
+     },
+     {
+      "minute": "31:15",
+      "quoi": "Pendant la pause, Paradox reproche à son allié de l'avoir abandonné ; l'allié explique qu'il y avait quatre ennemis. Paradox enchaîne immédiatement sur la macro en ordonnant à l'équipe d'aller nettoyer la wave bleue pour compenser sa mort."
+     },
+     {
+      "minute": "31:25",
+      "quoi": "Paradox profite de la pause pour ouvrir le magasin ('Goober Paradox') avec 5 651 souls disponibles. Il place en file d'achat Superior Duration (3 200 souls) et Weakening Headshot (1 600 souls) tout en regardant Warp Stone."
+     },
+     {
+      "minute": "31:40",
+      "quoi": "À la reprise, Paradox meurt instantanément (SILENCED) avec un temps de retour de 90 secondes. Pendant sa mort, il finalise l'achat de Superior Duration et Weakening Headshot alors que l'ennemi fonce vers la base jaune."
+     },
+     {
+      "minute": "32:02",
+      "quoi": "Les ennemis envahissent la base jaune et font tomber le Friendly Shrine (216k contre 202k). Paradox passe en spectateur sur Holliday qui défend l'accès au Hidden King depuis les angles d'entrée."
+     },
+     {
+      "minute": "32:28",
+      "quoi": "La défense s'organise autour du Hidden King ; un allié signale que Victor est très tuable ('very killable') malgré plusieurs Curse reçus. L'équipe parvient finalement à repousser l'assaut ennemi hors de la base."
+     },
+     {
+      "minute": "32:51",
+      "quoi": "Paradox réapparaît (216k contre 213k) et propose un contre-push immédiat en vert pour mettre la pression sur l'Archmother ennemie et forcer des timers de mort ennemis."
+     },
+     {
+      "minute": "33:05",
+      "quoi": "En avançant par la zipline vers le côté ennemi, Paradox grappille des sbires pour remonter ses souls (environ 1 826) et annonce que l'ennemi n'a plus l'ultime de Victor ('They have no Victor ult')."
+     },
+     {
+      "minute": "33:30",
+      "quoi": "Paradox nettoie des sbires devant la base ennemie mais constate que les ennemis ont déjà tous réapparu et défendent. Redoutant Haze, il coupe par le bâtiment CAFE et utilise un saut vertical pour monter sur les toits."
+     },
+     {
+      "minute": "33:55",
+      "quoi": "Depuis le toit au-dessus de la rue à lanternes, Paradox descend en angle sûr, charge Kinetic Carbine et poke le groupe ennemi dans l'arche avant de décrocher vers la zipline face aux ultimes ennemis."
+     },
+     {
+      "minute": "34:16",
+      "quoi": "Un allié demande s'il doit acheter Curse contre Victor ; un coéquipier confirme que c'est idéal contre Infuser. Paradox traverse les toits, repère un ennemi invisible et demande de rester groupés pour contrer les picks monocibles."
+     },
+     {
+      "minute": "34:44",
+      "quoi": "Les deux équipes se retrouvent devant la base ennemie (228k-230k contre 223k-226k). Alors qu'un combat se prépare, un allié indique qu'il lui manque 200 souls pour un objet ; Paradox demande de patienter pour lui laisser finir son achat."
      }
     ]
    }
@@ -1630,6 +1878,918 @@
    "pourquoi": "Une mort ennemie multiple en fin de partie ouvre la fenêtre la plus sûre pour prendre le Mid Boss et effacer un gros retard.",
    "phase": "fin",
    "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Fin de partie (28:41), ton équipe affronte le Mid-Boss dans le pit et tu vois une attaque zone rose/violette se déclencher au centre.",
+   "conseil": "Sors immédiatement de la zone d'impact rose/violette du Mid-Boss pendant le combat, même si tu perds une seconde de dégâts. Reprends le DPS juste après l'explosion pour éviter une mort gratuite.",
+   "erreur": "Rester immobile sous l'attaque pour finir le boss plus vite.",
+   "passage": "Dit : 'Don't stand in the fucking pink shit, man! He literally instantly died!'",
+   "seconde": 1200,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "À 28:41 en jeu (score 118k contre 126k), un joueur meurt presque instantanément après être resté dans la zone rose/violette dans le pit. Paradox se tient en retrait près du bord avec environ 2 950 PV puis esquive. À copier : oui",
+   "pourquoi": "Cette attaque inflige suffisamment de dégâts pour tuer quasi instantanément un joueur mal placé.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Le Mid-Boss vient de tomber (20:18), le cristal du Rejuvenator descend dans le pit et des ennemis tentent de plonger pour le contester.",
+   "conseil": "Reste collé au cristal dès la mort du Mid-Boss pour le sécuriser rapidement, puis retourne-toi immédiatement sur les ennemis qui tombent en retard dans le pit. Ne fuis pas avant d'avoir validé le buff.",
+   "erreur": "Quitter le pit trop tôt et laisser l'équipe ennemie voler ou contester le cristal.",
+   "passage": "Vu : Paradox sécurise le cristal vert du Rejuvenator puis enchaîne deux kills dans le pit.",
+   "seconde": 1220,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "À 20:18 le Mid-Boss meurt et le cristal vert descend. Paradox (~1 750 PV) reste dans le pit, sécurise le Rejuvenator à 20:25, puis aide à éliminer deux ennemis qui plongent (kills à 20:31-20:32, score passe à 125k contre 126k). À copier : oui",
+   "pourquoi": "Sécuriser le buff puis punir les entrées désordonnées permet d'inverser l'écart aux souls.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu croises ou repères un ennemi (ici Bebop) qui transporte l'urne près des rails de zipline.",
+   "conseil": "Signale immédiatement le porteur d'urne et coupe-lui la fuite à pied ou avec de la mobilité. N'hésite pas à forcer un catch, car il ne peut pas utiliser la zipline pour s'échapper.",
+   "erreur": "Supposer que le porteur d'urne va fuir par la zipline et abandonner la poursuite.",
+   "passage": "Dit : 'Yo yo he has urn, fuck! He can't grab the zipline, fuck, he has our urn!'",
+   "seconde": 1242,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "À 29:25 en jeu, Paradox sort du Mid-Boss vers Radio Station (125k contre 126k) et repère Bebop ennemi avec l'urne. Le joueur s'exclame qu'il ne peut pas prendre la zipline et un coéquipier pause la partie pour organiser la chasse. À copier : oui",
+   "pourquoi": "Un porteur d'urne est ralenti dans ses déplacements macro puisqu'il perd l'accès à la zipline.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'équipe vient de récupérer le Rejuvenator, l'ennemi Bebop fuit avec l'urne et un allié (Yamato) est isolé contre un ennemi (Drifter).",
+   "conseil": "Assigne un seul héros mobile (comme Holliday avec son jump pad) à la poursuite du porteur d'urne et décide explicitement d'ignorer le duel perdu ou neutre à l'opposé de la carte. Donne des tâches claires à chaque allié plutôt que de tous courir au même endroit.",
+   "erreur": "Laisser tous les coéquipiers courir vers le premier allié en difficulté sans plan global.",
+   "passage": "Dit : 'I need you to chase this Bebop with the urn... Drifter can never kill our Yamato by the way, he's dead. You don't need to help him.'",
+   "seconde": 1255,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Pendant la pause à 20:55 (29:26 en jeu, tableau des scores ouvert), le joueur répartit les rôles : Holliday poursuit Bebop avec le jump pad, personne ne va aider Yamato contre Drifter ('Drifter can never kill our Yamato'). La chasse aboutit ensuite à un kill pour l'équipe à 21:29. À copier : oui",
+   "pourquoi": "Éviter que toute l'équipe ne perde du temps sur un duel déjà perdu ou sur un seul objectif permet de mieux exploiter le tempo.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de sécuriser le Rejuvenator en fin de partie (29:26) et les deux équipes sont presque à égalité aux souls (125k contre 126k).",
+   "conseil": "Après avoir tué le porteur d'urne ou une cible isolée, convertis ton Rejuvenator en contrôle de la jungle ennemie et neutre plutôt que de forcer un combat sous les structures ennemies. Reviens au farm dès que le pick initial est pris.",
+   "erreur": "Se précipiter sous un Walker ennemi bien défendu juste parce qu'on a un Rejuvenator.",
+   "passage": "Dit : 'We need to kill this guy... And then we need to go claim jungle.'",
+   "seconde": 1265,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Pendant la pause à 21:05, le joueur prévoit exactement : tuer le porteur d'urne puis prendre toute la jungle. L'équipe ne respectera pas ce plan en forçant sous le Walker bleu à 21:44, ce qui leur fera perdre tout l'avantage du Rejuvenator et passer derrière (135k contre 138k). À copier : oui",
+   "pourquoi": "Voler et vider la jungle sous Rejuvenator creuse un écart de souls sûr sans prendre le risque d'un wipe sous tourelle.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "La partie reprend après une pause en fin de match, juste après un Mid-Boss remporté.",
+   "conseil": "Avant de lancer le prochain combat, rappelle à voix haute ou vérifie combien de Rejuvenators il reste à ton équipe et quand vos ults majeurs reviennent de cooldown. Engage seulement en fonction de ces deux compteurs.",
+   "erreur": "Jouer uniquement au feeling sans tenir compte du nombre de Rejuvenators restants ni des cooldowns d'ult.",
+   "passage": "Dit : 'We have three Rejuvenators, keep that in mind. Our ults are coming off cooldown, keep that in mind.'",
+   "seconde": 1276,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "À 21:16, juste avant la fin du décompte de pause (3, 2, 1), un allié rappelle que l'équipe dispose de trois Rejuvenators et que leurs ults reviennent bientôt. À copier : oui",
+   "pourquoi": "Avoir la même information sur les ressources disponibles évite des engagements trop timides ou mal synchronisés.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton équipe a encore des Rejuvenators actifs mais un allié se fait hook par Bebop directement sous le Walker ennemi.",
+   "conseil": "Refuse de plonger sous le Walker ennemi pour sauver un allié hooké si le reste de l'équipe ennemie est regroupé avec ses contrôles. Abandonne le Walker et recule vers la jungle tant que vous n'avez pas un meilleur angle.",
+   "erreur": "Vouloir absolument sauver le joueur hooké et forcer un 5v5/6v6 dans la zone la plus favorable à l'ennemi.",
+   "passage": "Dit : 'Oh my god, we wasted all of our Rejuv! This was not in my plan! My plan was to take the jungle!'",
+   "seconde": 1304,
+   "vu": "L'action montre le joueur et son équipe engageant sous le Walker ennemi pour sauver un allié hooké par Bebop, ce qui entraîne un team fight chaotique face au reste de l'équipe ennemie regroupée.",
+   "theme": "positionnement",
+   "importance": 3,
+   "details": "À 21:44 (lane bleue, ~29:55 en jeu), Bebop hook un allié devant le Walker. Paradox et son équipe descendent se battre sous le Walker et l'Hyper Beam de Bebop : Paradox tombe de 3 238 à 1 016 PV en 10 secondes sous silence, et tout le Rejuvenator est consommé pour rien (132k contre 138k ensuite). À copier : oui",
+   "pourquoi": "Un fight forcé sous une structure ennemie face à un Hyper Beam permet à l'équipe adverse de brûler vos Rejuvenators gratuitement.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Combat mal engagé devant un Walker ennemi, tu viens de poser ton Time Wall et de placer un silence sur une cible, mais tu passes sous les 1 500 PV.",
+   "conseil": "Utilise Time Wall pour couper les tirs ennemis puis décroche immédiatement vers une allée latérale dès que ta vie passe sous la moitié. N'attends pas la mort pour courir si tu es silencié.",
+   "erreur": "Rester dans le couloir principal en continuant de tirer avec moins d'un tiers de sa vie.",
+   "passage": "Vu : Paradox passe de 2 908 à 1 016 PV sous le Walker et s'échappe par le tunnel latéral.",
+   "seconde": 1308,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "À 21:48, Paradox lance Time Wall, silence une cible, encaisse l'Hyper Beam de Bebop puis subit un silence qui la fait tomber à 1 016 PV (sur ~3 238). Elle esquive aussitôt par l'allée couverte à 21:54 et survit. À copier : difficile, demande une bonne lecture de ses PV sous la pression des contrôles.",
+   "pourquoi": "Conserver sa vie permet de réinitialiser le tempo et d'aller farmer au lieu d'offrir un gros kill.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'équipe vient de perdre un avantage majeur (Rejuvenator gaspillé) et les coéquipiers commencent à se reprocher leurs erreurs en vocal.",
+   "conseil": "Résume l'erreur en une phrase factuelle (cible ratée ou fight forcé) puis passe aussitôt à l'action suivante sur la carte. Prends une zipline et relance ton rythme de farm.",
+   "erreur": "Rester statique en vocal pour débattre pendant que l'ennemi reprend l'initiative.",
+   "passage": "Dit : 'The problem is that we didn't kill the Victor and Drifter on the guy who got killed with the Rejuv initially.'",
+   "seconde": 1346,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 1,
+   "details": "Entre 22:15 et 22:30, l'équipe identifie deux causes (le hook sous Walker et le fait de ne pas avoir tué Victor et Drifter). Paradox ne s'arrête pas dans la discussion : elle vérifie rapidement Tab (22:31) et file en zipline vers la jungle. À copier : oui",
+   "pourquoi": "S'attarder sur la frustration fait perdre des secondes précieuses de farm et de contrôle de carte.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "30:47 en jeu, ton équipe vient de gaspiller son Rejuvenator et se retrouve légèrement derrière (135k contre 138k) sans combat favorable visible.",
+   "conseil": "Enchaîne un camp de jungle allié puis remonte en zipline sur la vague/camp près du pont pour sécuriser ton prochain objet majeur. Évite de chercher un nouveau combat tant que ton pic d'item n'est pas fini.",
+   "erreur": "Courir vers la prochaine escarmouche à égalité ou en retard sans avoir fini son objet.",
+   "passage": "Vu : Paradox nettoie un camp allié puis prend immédiatement la zipline pour enchaîner sur le pont central.",
+   "seconde": 1359,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "À 22:39, Paradox quitte la zipline pour vider le camp allié (+71 souls par monstre), puis remonte en zipline (22:51) nettoyer des sbires/monstres vers le pont central (22:58-23:02), gagnant un Boon et un point de compétence (23:00). À copier : oui",
+   "pourquoi": "Stabiliser l'économie après un mauvais combat permet d'atteindre des objets clés (ici Mystic Reverb) sans creuser l'écart.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Milieu/fin de partie tendue (135k contre 140k), un carry de ton équipe demande ce qu'il doit faire alors que le plan de départ a échoué.",
+   "conseil": "Si ton héros scale très bien en fin de partie, donne la priorité absolue au farm de camps de jungle et de waves pour prendre de l'avance en souls plutôt que d'errer autour de combats stériles.",
+   "erreur": "Passer de longues minutes à rôder sans prendre ni camp ni vague.",
+   "passage": "Dit : 'You're on the best hero in the game bro, get fucking fed, just farm and hit jungle camps.'",
+   "seconde": 1371,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "À 22:51 en vocal, un coéquipier rappelle sèchement à un allié (sur un carry jugé 'le meilleur héros du jeu') d'arrêter de perdre du temps et de farmer les camps de jungle pour devenir fed. À copier : oui",
+   "pourquoi": "Un carry qui continue de farmer en fin de partie offre une condition de victoire fiable.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu repères dans le tableau des scores ou en vocal qu'un ennemi a acheté Curse contre un de tes carrys (ici Haze).",
+   "conseil": "Préviens immédiatement l'équipe et évite d'aller farmer seul dans des zones de jungle sans échappatoire tant que tu n'as pas d'allié proche ni d'information sur la position de l'utilisateur de Curse.",
+   "erreur": "Ignorer les achats ennemis de contrôle fort et continuer à farmer à l'aveugle dans la jungle.",
+   "passage": "Dit : 'This guy has Curse on Haze, he's gonna hunt for me in the jungle.'",
+   "seconde": 1393,
+   "vu": null,
+   "theme": "matchup",
+   "importance": 1,
+   "details": "À 23:13 en jeu (~31:20), un coéquipier avertit qu'un ennemi possède Curse contre Haze et risque de la traquer dans la jungle. Paradox continue son trajet par les toits (Fairfax) pour garder de la vision et des issues. À copier : oui",
+   "pourquoi": "Curse empêche d'utiliser compétences et objets, ce qui rend tout joueur isolé très vulnérable en jungle.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu traverses la carte par les toits en attendant les vagues ou un regroupement, et tu es proche de ton prochain gros objet (Mystic Reverb).",
+   "conseil": "Ne traverse pas la carte à vide : casse chaque caisse sur les toits, détourne-toi vers les Sinner's Sacrifice sur ton chemin et nettoie les caisses du couloir vers le teleporter. Enchaîne tout sans t'arrêter pour gratter plusieurs centaines de souls.",
+   "erreur": "Marcher ou prendre les toits en ligne droite en ignorant les caisses et les Sinner's Sacrifice.",
+   "passage": "Vu : Paradox passe de 4 643 à plus de 5 800 souls en enchaînant caisses de toit, Sinner's Sacrifice et caisses de couloir.",
+   "seconde": 1405,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Entre 23:25 et 23:55 (31:33 à 32:03 en jeu), Paradox passe de ~4 643 à 5 873 souls en un seul trajet : caisses sur toit (+130), Sinner's Sacrifice à Radio Station (+306), caisses dans le couloir menant au teleporter (+66, +132, etc.). À copier : oui",
+   "pourquoi": "Ces ressources secondaires permettent de boucler rapidement un objet à 6 400 souls sans prendre de gros risque.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu veux frapper un Sinner's Sacrifice exposé sur la rue (Radio Station) alors que des ennemis peuvent être invisibles ou proches.",
+   "conseil": "Pose ton Time Wall devant l'angle de rue ouvert juste avant de commencer à frapper le Sinner's Sacrifice. Cela bloque les tirs ennemis potentiels et t'offre une seconde pour réagir.",
+   "erreur": "Taper un Sinner's Sacrifice en zone exposée sans couper la ligne de tir ennemie.",
+   "passage": "Dit : 'Put up a Time Wall to protect myself from the dangers of the enemies.'",
+   "seconde": 1411,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "À 23:31, un allié signale qu'il y a possiblement des ennemis invisibles près de lui. Paradox pose aussitôt un Time Wall orienté vers la rue avant de frapper le Sinner's Sacrifice (+306 souls à 23:33) et de consulter rapidement la boutique (23:36). À copier : oui",
+   "pourquoi": "Un Sinner's Sacrifice oblige à rester immobile quelques secondes en perdant de la vie ; le mur neutralise une embuscade à distance.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu affrontes un ennemi dans un couloir étroit avec ton Time Wall posé, mais l'ennemi active Metal Skin pour encaisser tes balles.",
+   "conseil": "Arrête immédiatement de gaspiller tes munitions et ton temps sur un ennemi sous Metal Skin si tu es en danger. Décroche derrière un angle de mur le temps que l'effet s'estompe.",
+   "erreur": "Rester exposé pour finir de vider son chargeur dans un Metal Skin.",
+   "passage": "Dit : 'About to die here...' puis un coéquipier confirme : 'He has Metal Skin.'",
+   "seconde": 1437,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "À 23:56 (32:04 en jeu), Paradox engage un ennemi dans le couloir, pose son Time Wall et tire dessus ; un coéquipier annonce Metal Skin (24:02). Paradox réalise qu'elle risque de mourir si elle reste et recule vers le shop intérieur à 24:04, survivant avec 3 404 PV. À copier : oui",
+   "pourquoi": "Prolonger un duel face à un ennemi immunisé aux dégâts d'arme te fait perdre ton trade gratuitement.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Fin de partie (32:16), tu as autour de 6 200 souls et tu es à quelques centaines de souls de finir Mystic Reverb (6 400 souls).",
+   "conseil": "Vends un petit objet de début de partie remplaçable (ici Restorative Shot) pour débloquer immédiatement Mystic Reverb au Curiosity Shop, puis imbue-le sur Kinetic Carbine pour maximiser ton burst.",
+   "erreur": "Attendre plusieurs vagues supplémentaires en gardant un petit objet peu rentable en fin de match.",
+   "passage": "Dit : 'I almost have Mystic Reverb guys...' puis vu : vente de Restorative Shot et imbue de Mystic Reverb sur Kinetic Carbine.",
+   "seconde": 1448,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "À 24:08-24:15, Paradox ouvre le build 'Goober Paradox' avec 6 203 souls, vend Restorative Shot, achète Mystic Reverb (6 400 souls, il lui reste 336 souls) et l'imbue sur Kinetic Carbine (affiche 414 dégâts max, 0,8 s Time Stop max, 42 % bonus speed). À copier : oui",
+   "pourquoi": "Atteindre immédiatement un objet T4 majeur comme Mystic Reverb donne beaucoup plus d'impact en fin de partie qu'un petit objet de lane.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu viens juste de terminer un gros objet (Mystic Reverb) et tu repères plusieurs ennemis regroupés sur la rue/lane devant toi (149k contre 156k).",
+   "conseil": "Ne plonge pas seul en avant pour tester ton nouvel objet face à un groupe ennemi sans information sur leurs contrôles ni soutien immédiat de ton équipe. Garde ta distance et poke derrière un angle au lieu de sauter dans le tas.",
+   "erreur": "Surestimer son nouveau pic de puissance et se jeter solo dans un groupe entier qui a tous ses contrôles.",
+   "passage": "Vu : Paradox fonce sur le groupe ennemi, subit 'ASLEEP' et 'CURSED!' à 24:25 et meurt instantanément à 24:27 (50 s de respawn).",
+   "seconde": 1464,
+   "vu": "Le joueur plonge seul au milieu d'un groupe ennemi avec son nouvel objet, se fait étourdir et tuer instantanément, ce qui confirme le conseil de ne pas sauter dans le tas sans soutien.",
+   "theme": "positionnement",
+   "importance": 3,
+   "details": "À 24:21-24:27 (32:29 en jeu), juste après son achat de Mystic Reverb, Paradox sort du shop, saute sur la rue devant un groupe ennemi complet et subit instantanément Sleep et Curse : elle meurt en 2 secondes (3 431 dégâts subis) pour 50 secondes de respawn sans avoir rentabilisé son achat. À copier : oui",
+   "pourquoi": "En fin de partie, une mort isolée sous Sleep et Curse offre près d'une minute de supériorité numérique à l'ennemi.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es mort avec 25 à 30 secondes de respawn restant à 33:00 de jeu et les équipes sont à égalité parfaite aux souls (155k contre 155k).",
+   "conseil": "Profite du temps mort pour demander clairement à ton équipe de temporiser, d'attendre ton retour et de se regrouper avant d'engager le prochain combat. Ne les laisse pas forcer un fight en infériorité numérique.",
+   "erreur": "Rester silencieux pendant son timer de mort alors que les alliés risquent d'engager seuls.",
+   "passage": "Dit : 'Step one, let me respawn first. Step two, group together.'",
+   "seconde": 1488,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "À 24:48, le joueur regarde le tableau des scores (155k partout, 28 s restantes sur son compteur de respawn) pendant que ses alliés Wraith et Lady Geist tournent autour du combat, et leur donne deux consignes simples : attendre son respawn puis se regrouper. À copier : oui",
+   "pourquoi": "À égalité après 30 minutes, un combat perdu en 5v6 peut coûter directement la partie.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es mort (15 s de respawn), ton équipe accuse 13k souls de retard (152k vs 165k) et tu regardes la minimap pour guider tes coéquipiers.",
+   "conseil": "Précise toujours la couleur exacte de la lane quand tu donnes un appel macro à ton équipe. Ne te contente pas de dire de pousser les waves si une seule lane est sûre ou prioritaire.",
+   "erreur": "Donner des instructions génériques comme « poussez les lanes » sans nommer la couleur.",
+   "passage": "Dit : « guys you can push your waves... on the green, not the blue, sorry, I need to be specific ».",
+   "seconde": 1505,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "À 25:05-25:10, en étant mort, le joueur dit « you can push your waves » puis doit se reprendre aussitôt : « on the green, not the blue, sorry, I need to be specific ». L'équipe est menée 152k vs 165k et risque de se faire attraper sur la mauvaise lane. Résultat : il perd plusieurs secondes à clarifier son appel. À copier : oui",
+   "pourquoi": "Un appel vague pousse les alliés à s'exposer sur une lane dangereuse ou non prioritaire alors que l'équipe est déjà en retard.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu viens de réapparaître avec 13k souls de retard, et la minimap montre un ennemi isolé près du Secret Shop.",
+   "conseil": "Scanne la minimap dès ton respawn avant même de quitter la fontaine. Fonce sur la zipline vers une menace claire et isolée pour créer un combat en avantage numérique.",
+   "erreur": "Sortir du spawn en mode automatique sur sa lane sans vérifier où se trouvent les ennemis déjà engagés.",
+   "passage": "Dit : « this guy's gonna be in the secret shop, we know where he is ».",
+   "seconde": 1516,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "À 25:16, dès sa sortie du spawn (3415 HP), Paradox repère sur la minimap un ennemi dans la zone du Secret Shop et annonce immédiatement sa trajectoire avant d'emprunter la zipline avec sa Kinetic Carbine prête. Cela lui permet d'arriver en retard contrôlé sur le duel impliquant Haze. À copier : oui",
+   "pourquoi": "Lire l'information sur la minimap pendant le temps mort permet de réagir sans hésitation à la seconde du respawn.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton équipe est derrière (154k vs 166k) et un allié signale que Haze est invisible sur le toit juste au-dessus du combat.",
+   "conseil": "Ralentis quand un allié annonce un assassin invisible en hauteur au lieu de forcer un all-in à l'aveugle. Vérifie ton positionnement et garde un outil de sortie prêt avant d'engager.",
+   "erreur": "Tunnel-vision sous le coup de l'émotion en ignorant les avertissements des coéquipiers.",
+   "passage": "Dit : « Haze is invis on the roof » puis « Who fucking cares, kill them all » (il manque de mourir 8 secondes plus tard).",
+   "seconde": 1525,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "À 25:23-25:35, un allié prévient « Haze is invis on the roof ». Paradox répond « who cares, kill them all », court dans la zone, touche Haze mais tombe de 3415 HP à ~2520 HP en quelques secondes et doit fuir sans sécuriser le kill. À copier : difficile, sa survie ne tient qu'à son réflexe de fuite par les toits.",
+   "pourquoi": "Ignorer une information critique sur un ennemi invisible donne l'initiative gratuite du burst à l'adversaire.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu as engagé Haze près du Secret Shop, ta barre de vie descend autour de 2500/3400 HP et tes cooldowns offensifs viennent de partir.",
+   "conseil": "Casse la ligne de vue en sautant immédiatement vers les toits et les tuyaux en hauteur plutôt que de reculer en ligne droite au sol. Reprends ton souffle en observant le combat d'en haut le temps que tes sorts reviennent.",
+   "erreur": "Continuer à strafer au sol ou fuir en ligne droite dans le couloir où l'ennemi garde la ligne de vue.",
+   "passage": "Vu : Paradox passe de 3030 à 2520 HP puis grimpe sur le tuyau bleu en hauteur pour échapper au focus et temporiser ses cooldowns.",
+   "seconde": 1536,
+   "vu": "L'action montre le joueur en position de combat au Secret Shop avec Haze, subissant des dégâts, puis utilisant le saut et les tuyaux en hauteur pour casser la ligne de vue, reprendre de la hauteur et observer le combat depuis les toits.",
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "À 25:36-25:43, après avoir mis Haze low HP sans la finir, Paradox subit le retour ennemi et tombe à 2520 HP. Il enchaîne ses sauts/walljumps pour monter sur le grand tuyau bleu au-dessus de la ruelle, où les ennemis ne peuvent plus le suivre facilement, puis remonte à 2880 HP tout en rechargeant sa Kinetic Carbine. À copier : difficile, demande de bien maîtriser le mouvement vertical et les rebords de la carte.",
+   "pourquoi": "La hauteur interrompt le focus ennemi et offre un angle d'observation gratuit sans mourir.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es isolé en hauteur à 2880 HP pendant que tes coéquipiers se battent ailleurs sans que tu puisses les rejoindre rapidement.",
+   "conseil": "Demande à ton équipe de déplacer le combat vers une zone accessible où tu peux vraiment aider. Refuse de te jeter seul en 1vX juste pour « participer ».",
+   "erreur": "Sauter de son toit en catastrophe dans une mêlée déjà perdue au lieu de recaler le point de ralliement.",
+   "passage": "Dit : « Yo, can we fight where we can actually fucking help? ».",
+   "seconde": 1548,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "À 25:48-25:56, depuis son tuyau en hauteur, Paradox lance des tirs de couverture (Express Shot / grenade) mais refuse de descendre s'écraser dans le mur ennemi. Il appelle ses alliés au micro pour recaler le fight sur un point commun. À copier : oui",
+   "pourquoi": "Un combat livré dans un coin coupé du reste de l'équipe mène presque toujours à des morts échelonnées.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Un allié signale que Victor est en train de faire le camp de jungle du sous-sol tout seul pendant que ton équipe est encore derrière (155k vs 166k).",
+   "conseil": "Traverse immédiatement la carte pour rejoindre ton allié dès qu'un ennemi isolé se montre dans un camp fermé. Ferme l'entrée avec ta Kinetic Carbine chargée et achève-le en supériorité numérique avant de repartir.",
+   "erreur": "Laisser son allié en 1v1 au camp et continuer de poke sans impact depuis les toits.",
+   "passage": "Vu : appel vocal sur Victor au basement camp, rotation immédiate de Paradox qui traverse le couloir et participe au kill en quelques secondes.",
+   "seconde": 1560,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "À 25:56-26:06, un allié répète « Victor on basement camp ». Paradox quitte aussitôt sa position de hauteur, coupe par le passage vers le camp du sous-sol, place son Express Shot/carbine sur Victor coincé dans le couloir et obtient le kill à 26:05. Cela débloque la séquence qui va ouvrir le rift et lancer la remontée. À copier : oui",
+   "pourquoi": "Quand tu es en retard économique, attraper un ennemi seul dans la jungle est le moyen le plus sûr de reprendre de l'air sans prendre un 6v6 défavorable.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en late game (155k vs 167k), ton équipe vient d'éliminer Victor et l'objectif/rift s'ouvre pendant que tu récupères l'urne.",
+   "conseil": "Ordonne à toute l'équipe de se regrouper immédiatement sur le même point d'action et d'abandonner les waves en side lane. Joue le 6v5 tant que l'ennemi a un mort.",
+   "erreur": "Laisser un ou deux coéquipiers partir pousser des waves chacun de leur côté pendant qu'un objectif majeur se joue.",
+   "passage": "Dit : « We need to play together, team. We need to be together. Fuck the waves, I'm not gonna lie. ».",
+   "seconde": 1576,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 3,
+   "details": "À 26:16-26:23, juste après le kill sur Victor, Paradox ramasse l'urne (« DELIVER THE URN ») et insiste trois fois au micro pour regrouper l'équipe avant le combat du rift. L'équipe se retrouve groupée, remporte la séquence à 26:42 et efface quasiment tout le retard de souls en moins d'une minute (155k→168k). À copier : oui",
+   "pourquoi": "En late game, la valeur d'un teamfight gagné en supériorité numérique sur un objectif dépasse largement celle d'une wave de side lane.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Un ennemi affaibli se trouve à portée de ton Paradoxical Swap devant ton équipe regroupée, et tu portes encore beaucoup de vie (3415 HP).",
+   "conseil": "Annonce ton Swap à tes alliés juste avant de le lancer pour qu'ils préparent leur focus, puis active Warp Stone immédiatement après l'échange pour sortir du pack ennemi sans mourir à la place de ta cible.",
+   "erreur": "Lancer Swap en silence sans que les alliés soient prêts à focus, ou rester planté à l'endroit d'arrivée.",
+   "passage": "Vu/Dit : « Swap, swap, swap, kill please! » puis déclenchement visible de Warp Stone juste après le Swap.",
+   "seconde": 1594,
+   "vu": "L'action montre le joueur annoncer et réaliser un Swap sur l'ennemi affaibli suivi immédiatement par l'activation de Warp Stone pour se replier, confirmant la stratégie.",
+   "theme": "combat",
+   "importance": 3,
+   "details": "À 26:34-26:40, Paradox repère un ennemi low HP en face de son équipe, annonce « I'm gonna swap this guy », enchaîne Paradoxical Swap puis Warp Stone aussitôt pour se téléporter hors du danger (il ressort à 3694-3757 HP). Ses alliés finissent la cible isolée et sécurisent l'objectif à 26:42. À copier : difficile, demande de bien anticiper l'arrivée et d'enchaîner Swap + Warp Stone sans hésitation.",
+   "pourquoi": "Paradoxical Swap t'envoie dans la position de l'ennemi : sans Warp Stone (ou un outil d'évasion), tu offres ton propre kill en échange.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Le combat sur l'objectif/rift se termine en faveur de ton équipe alors que vous étiez menés de 8k souls (159k vs 167k).",
+   "conseil": "Verrouille aussitôt la sécurisation de l'objectif puis poursuis uniquement les ennemis isolés qui fuient sans défense pour convertir la victoire du fight en retournement économique.",
+   "erreur": "Partir chacun dans sa jungle juste après un kill au lieu de sécuriser l'objectif et pousser l'avantage.",
+   "passage": "Vu : bannière « SECURED! » à 26:42 qui fait passer le score de 159k-167k à 168k-167k.",
+   "seconde": 1602,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "À 26:42-26:52, l'affichage indique « SECURED! » et le score d'équipe bondit de 159k contre 167k à 168k contre 167k (+9k relatifs en quelques secondes). Paradox subit le Spirit Snare de Grey Talon en poursuite mais son équipe finit un fuyard et reprend l'avantage au score. À copier : oui",
+   "pourquoi": "Les gros objectifs neutres permettent de combler un retard économique entier en une seule séquence gagnée.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu portes l'urne juste après un combat gagné, mais un nouvel affrontement s'engage derrière toi avec tes coéquipiers.",
+   "conseil": "Ne quitte jamais un fight encore en cours pour aller livrer l'urne seul à l'autre bout de la carte. Termine d'abord le combat ou reste près du groupe avant de faire la course.",
+   "erreur": "Tunnel-vision sur la barre « DELIVER THE URN » dès qu'on l'a dans les mains au lieu de surveiller le combat des alliés.",
+   "passage": "Dit : « Fuck, that's really bad. I fucked up, sorry. I threw. I left my teammates. Why did I even leave them? Why did I do this fucking shitty urn? ».",
+   "seconde": 1620,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "À 26:58-27:14, Paradox s'engouffre dans le couloir York avec l'urne et s'aperçoit sur la minimap qu'il a laissé ses alliés affronter l'ennemi en infériorité numérique. Il le reconnaît aussitôt en direct comme une erreur grave (« I threw »). Son équipe s'en sort malgré tout mais le choix était un très mauvais pari. À copier : oui (ne pas reproduire son départ).",
+   "pourquoi": "Livrer l'urne en abandonnant tes coéquipiers risque de leur faire perdre le fight, ce qui peut annuler l'avantage et offrir un push à l'ennemi.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu arrives au point de dépôt de l'urne au moment où tes alliés mettent la pression sur le dernier Walker ennemi.",
+   "conseil": "Coordonne la livraison de l'urne et la chute des derniers Walkers pour cumuler instantanément le boon, l'afflux de souls et le déblocage du slot d'objet supplémentaire avant le combat suivant.",
+   "erreur": "Oublier d'utiliser ses souls et son point de compétence après une livraison réussie.",
+   "passage": "Vu : « BOON RECEIVED » à 27:19 (+1600 souls pour Paradox), suivi à 27:26 de « Extra Slot Unlocked ».",
+   "seconde": 1639,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "À 27:19-27:26, Paradox livre l'urne : ses souls passent de ~3035 à ~4635 (+1600) avec « BOON RECEIVED » et un point de compétence à améliorer. Quelques secondes plus tard (27:26), l'écran affiche « Extra Slot Unlocked » grâce à la chute de tous les Walkers ennemis, portant l'équipe à 175k contre 168k. À copier : oui",
+   "pourquoi": "Combiner ces deux spikes en même temps te donne une avance d'objet et de niveau écrasante sur la défense adverse.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Juste après la chute du dernier Walker ennemi (175k vs 168k), tu croises Victor tout seul près de la sortie vers le shop.",
+   "conseil": "Punis instantanément tout ennemi isolé qui pousse trop loin après la perte d'une structure. Un simple 2v1 sans risque garantit encore un avantage numérique gratuit pour le push suivant.",
+   "erreur": "Ignorer un ennemi isolé par peur de perdre du temps ou laisser ses alliés se faire surprendre par lui.",
+   "passage": "Dit : « Oh my god free kill! He's trolling! » puis kill immédiat sur Victor à 27:32.",
+   "seconde": 1649,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "À 27:28-27:33, Victor est aperçu isolé dans la rue près du Curiosity Shop. Paradox s'exclame « free kill, he's trolling! », charge un tir et l'exécute rapidement avec un allié, faisant passer le score d'équipe à 178k vs 170k. À copier : oui",
+   "pourquoi": "Quand un adversaire se fait attraper seul après un objectif perdu, l'éliminer empêche son équipe de défendre proprement.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Drifter s'est avancé devant ta base et menace un allié pendant que tu reviens depuis le téléporteur.",
+   "conseil": "Emprunte les couloirs intérieurs et les escaliers pour couper l'angle de fuite de l'ennemi au lieu de le suivre dans la rue principale. Surprends-le en arrivant dans son dos ou sur son flanc avec un tir chargé prêt.",
+   "erreur": "Courir en ligne droite derrière la cible, ce qui lui laisse le temps de fuir librement vers sa base.",
+   "passage": "Vu : Paradox traverse le couloir intérieur en escalier pour intercepter Drifter à 27:57 (« I caught him baby! »).",
+   "seconde": 1665,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "À 27:43-27:58, plutôt que de courir derrière Drifter dans la grande allée, Paradox coupe à travers le bâtiment avec les escaliers, remonte la pente et arrive en plein angle fermé sur Drifter avec sa Kinetic Carbine chargée. Il déclenche son Express Shot et le capture à 27:57 (« I caught him baby! »), permettant à l'équipe d'achever Drifter (182k vs 176k). À copier : oui",
+   "pourquoi": "Les raccourcis intérieurs te permettent de prendre l'ennemi en tenaille avec tes alliés et d'empêcher son escape.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as environ 3500 souls en poche et tu viens de repousser Drifter juste à côté du Curiosity Shop avec une pause de quelques secondes avant le Mid Boss.",
+   "conseil": "Passe rapidement au shop dépenser tes souls en chemin dès qu'une fenêtre calme s'ouvre juste après un pick. Garde ton inventaire plein avant d'aller forcer le Mid Boss.",
+   "erreur": "Foncer au Mid Boss en oubliant son or disponible dans la poche alors qu'on passe devant la boutique.",
+   "passage": "Vu : Paradox passe par le Curiosity Shop à 28:11 et ses souls chutent de 3576 à 761 juste avant d'aller vers le Mid Boss.",
+   "seconde": 1688,
+   "vu": null,
+   "theme": "economie",
+   "importance": 1,
+   "details": "À 28:09-28:12, en remontant de la base vers le centre de la carte, Paradox rentre brièvement dans le Curiosity Shop et passe de 3576 souls à 761 souls (environ 2800 souls investies immédiatement) sans interrompre la rotation vers le Mid Boss. À copier : oui",
+   "pourquoi": "Porter plus de 3000 souls non dépensées en fin de partie revient à disputer le combat décisif avec un objet de retard.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton équipe est passée devant (182k vs 176k) après avoir puni plusieurs ennemis isolés et la partie approche du dénouement.",
+   "conseil": "Maintiens toute l'équipe regroupée pour convertir ton avance plutôt que de repartir chacun farmer de son côté. Déplacez-vous en bloc vers les menaces restantes et le Mid Boss.",
+   "erreur": "Se relâcher dès qu'on reprend l'avantage au score et se disperser dans la jungle.",
+   "passage": "Dit : « We need to group together. The group together tech is OP. ».",
+   "seconde": 1695,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "À 28:15-28:18, après les kills sur Victor et Drifter, Paradox rappelle l'importance de rester groupés (« the group together tech is OP »). Cette discipline permet immédiatement de supprimer Grey Talon au 2e étage puis d'enchaîner le Mid Boss à plusieurs. À copier : oui",
+   "pourquoi": "À ce stade de la partie, rester groupé rend l'équipe presque impossible à attraper isolément et force l'ennemi à se jeter dans un désavantage numérique.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Grey Talon est repéré au deuxième étage du bâtiment du Mid Boss avant que ton équipe ne lance le boss.",
+   "conseil": "Monte d'abord sécuriser la hauteur et éliminer tout ennemi posté au 2e étage avant de descendre frapper le Mid Boss. Ne laisse jamais un sniper/poke adverse en vie juste au-dessus de la fosse.",
+   "erreur": "Descendre directement dans la fosse du Mid Boss en espérant ignorer l'ennemi au-dessus de sa tête.",
+   "passage": "Vu/Dit : « He's in second floor! » puis Paradox monte le tuer à 28:31 avant de rejoindre le Mid Boss.",
+   "seconde": 1702,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "À 28:21-28:34, un allié signale la menace en hauteur au second floor. Paradox monte immédiatement, prend l'angle sur le rebord et abat Grey Talon avec son Express Shot / tir chargé à 28:31 (186k vs 175k). Seulement après ce pick, il saute dans la fosse du Mid Boss. À copier : oui",
+   "pourquoi": "Un ennemi laissé en hauteur peut poke toute ton équipe et voler ou contester le Mid Boss sans se mettre en danger.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton équipe vient d'éliminer Grey Talon au-dessus du Mid Boss, mène de 11k souls (186k vs 175k) et tout le monde est déjà regroupé autour du bâtiment.",
+   "conseil": "Lance immédiatement le Mid Boss dès que l'appel tombe en profitant de l'avantage numérique et de la proximité de toute l'équipe. Utilise tes cooldowns offensifs pour le descendre vite avant que les ennemis ne se regroupent.",
+   "erreur": "Hésiter 10 secondes ou retourner farmer une caisse pendant que l'équipe commence le boss.",
+   "passage": "Dit : « Let's go for the Rejuvenator! » et descente immédiate de Paradox dans la fosse à 28:43.",
+   "seconde": 1720,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "À 28:38-28:53, un allié appelle « Let's go for the Rejuvenator! ». Paradox descend immédiatement par l'escalier dans la fosse et applique sa Pulse Grenade, sa Kinetic Carbine et son Express Shot pour faire fondre la barre de vie du Mid Boss avec ses coéquipiers. À copier : oui",
+   "pourquoi": "Chaque seconde gagnée réduit le temps dont dispose l'adversaire pour coordonner une contestation.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Ton équipe est en train de taper le Mid Boss mais Celeste et Abrams commencent à contester depuis les entrées de la fosse.",
+   "conseil": "Arrête immédiatement de taper le Mid Boss dès que les ennemis entrent en contestation et pivote sur eux. Sors vers les portes latérales et utilise les rebords/voiles pour temporiser si tu prends du burst au lieu de mourir coincé dans la fosse.",
+   "erreur": "Essayer de « forcer » le Mid Boss en ignorant les ennemis qui rentrent par les côtés.",
+   "passage": "Dit : « Fight, fight, fight! Celeste very low! At the ball, don't look at Abrams, I'm in the veil! ».",
+   "seconde": 1736,
+   "vu": "L'action montre le joueur cesser d'attaquer le Mid Boss dès l'arrivée des ennemis, puis pivoter sur eux et sortir de la fosse pour temporiser.",
+   "theme": "combat",
+   "importance": 3,
+   "details": "À 28:55-29:10, dès que les tirs ennemis tombent sur le Mid Boss, Paradox stoppe son DPS PvE, engage la contestation (« fight fight fight! »), tombe à 3352 HP sous la pression puis sort par la porte/le voile pour briser la ligne de vue et reprendre l'information au-dessus du combat avant de redescendre avec ses cooldowns prêts. À copier : oui",
+   "pourquoi": "Continuer à frapper le boss pendant que l'ennemi entre vous expose à perdre à la fois le combat et le Rejuvenator.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "La contestation au Mid Boss continue, tu subis un debuff « CURSED! » mais tu tiens la ligne de la fosse avec tes alliés derrière toi.",
+   "conseil": "Annonce que tu vas Swap le premier ennemi qui franchit l'entrée, place un Time Wall pour bloquer les projectiles et l'avancée, puis enchaîne Paradoxical Swap et Warp Stone dès qu'une cible s'expose.",
+   "erreur": "Paniquer sous le debuff Cursed et gaspiller son Swap trop tôt sur une cible hors d'atteinte des alliés.",
+   "passage": "Dit : « I'll swap whoever comes in! » puis enchaînement Time Wall, Paradoxical Swap et Warp Stone qui élimine les deux attaquants.",
+   "seconde": 1752,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "À 29:13-29:28, Paradox encaisse « CURSED! », joue prudemment au fond de la fosse le temps que la malédiction passe, annonce « I'll swap whoever comes in », puis utilise Time Wall, Paradoxical Swap et Warp Stone sur les attaquants à 29:25-29:27. Deux ennemis tombent immédiatement dans la fosse, offrant la fin de partie (196k vs 183k). À copier : difficile, demande de survivre au Curse et de coordonner Wall + Swap + Warp Stone sous pression.",
+   "pourquoi": "Dans un espace fermé comme la fosse du Mid Boss, forcer un attaquant isolé au milieu de ton équipe avec Swap condamne l'assaut adverse.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton équipe vient de repousser la contestation au Mid Boss en tuant deux ennemis clés et mène maintenant largement (196k vs 183k).",
+   "conseil": "Remonte directement hors de la fosse et fonce pousser la mid lane (Broadway) en groupe jusqu'aux structures de la base ennemie. Garde la pression jusqu'à l'Enemy Shrine sans faire de détours inutiles.",
+   "erreur": "Aller nettoyer ses propres camps ou reculer au shop après avoir gagné le combat décisif du Mid Boss.",
+   "passage": "Vu : sortie immédiate du Mid Boss à 29:32, push direct en groupe sur Broadway jusqu'à attaquer l'Enemy Shrine à 29:47.",
+   "seconde": 1772,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "À 29:32-29:59, dès la mort des deux ennemis dans la fosse, Paradox grimpe par les escaliers vers Broadway, rejoint les alliés qui poussent la wave mid et entre directement sur les défenses de la base ennemie. À 29:47 l'équipe atteint l'Enemy Shrine à 200k contre 183k (+17k souls). À copier : oui",
+   "pourquoi": "Un avantage numérique tardif ouvre un couloir direct vers la base ennemie : perdre du temps en jungle laisse les ennemis réapparaître.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "En fin de partie devant le Shrine ennemi, tu as tous tes PV (3 689) et tu as déjà une avance de souls (206k contre 183k) sans besoin de plonger dans le spawn.",
+   "conseil": "Charge Kinetic Carbine à distance et poke les défenseurs qui sortent de l'entrée avant de t'engager dans la fosse du Shrine. Reste sur le rebord extérieur tant que tes alliés n'ont pas ouvert l'angle.",
+   "erreur": "Plonger directement dans le couloir de la base ennemie et offrir un pick gratuit aux défenseurs.",
+   "passage": "Vu : Paradox charge Kinetic Carbine sur le rebord devant le Shrine ennemi à 30:02.",
+   "seconde": 1802,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "À 30:00-30:10 (206k vs 183k, 3 689 PV), Paradox reste en hauteur autour du Shrine ennemi et prépare Kinetic Carbine en visant l'ouverture vers l'Archmother plutôt que de sauter dans le couloir. Résultat : il met la pression sans perdre de PV avant la chute du Shrine à 30:15. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu tentes une ouverture avec Paradoxical Swap ou Kinetic Carbine contre un défenseur, mais le contrôle ou l'enchaînement ne se déroule pas comme prévu.",
+   "conseil": "Ouvre aussitôt le tableau des scores (Tab) pour vérifier si ta cible possède Debuff Reducer avant de retenter le même swap. Adapte ensuite ta cible vers un ennemi sans réduction d'effets.",
+   "erreur": "",
+   "passage": "Dit : 'Oh wait what? How did... Oh he has Debuff Reducer.'",
+   "seconde": 1821,
+   "vu": "Le joueur ouvre le tableau des scores via la touche Tab pour vérifier les objets des adversaires en plein combat, confirmant le conseil d'inspecter les statistiques de réduction d'effets.",
+   "theme": "matchup",
+   "importance": 2,
+   "details": "À 30:21-30:25 (207k vs 186k), Paradox crie 'Swap, swap, swap' devant l'Archmother mais rate l'effet attendu ; il appuie immédiatement sur Tab à 30:23 et repère que la cible a Debuff Reducer. À copier : oui",
+   "pourquoi": "Debuff Reducer réduit la durée des contrôles et des ralentissements, ce qui casse le timing habituel du combo.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Après avoir pris un Shrine dans la base ennemie, un ou deux alliés tombent, vous n'avez qu'un seul Rejuvenator et tous les ennemis sont vivants.",
+   "conseil": "Arrête immédiatement de forcer l'Archmother et décroche vers les rues extérieures dès l'appel de retraite. Garde tes joueurs en vie pour protéger ton avance au lieu de rendre un wipe complet.",
+   "erreur": "Vouloir gratter quelques dégâts supplémentaires sur l'Archmother malgré la mort des alliés.",
+   "passage": "Dit : 'You guys either kill them or leave. We only have one Rejuv, they're all up.'",
+   "seconde": 1835,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "À 30:36-30:45 (208k vs 186k, Paradox à 2 162 PV), l'équipe entend 'We have one Rejuv, they're all up' et décide de quitter la base. Paradox tire une dernière balle puis sort par la rue latérale (Broadway). En restant trop longtemps avant cette décision, l'équipe avait déjà concédé plusieurs morts qui ont mené au contre-assaut. À copier : oui",
+   "pourquoi": "Sans avantage numérique ni plusieurs Rejuvenators, forcer la base adverse quand toute l'équipe ennemie est debout donne des timers de mort catastrophiques.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu quittes la base ennemie sous pression avec environ 60 % de tes PV (2 162/3 689) alors que des ennemis te suivent depuis l'entrée.",
+   "conseil": "Lâche un tir de Kinetic Carbine ou Express Shot en arrière vers le passage avant de filer vers le couloir suivant. Reprends aussitôt ta course sans te retourner pour rester devant tes poursuivants.",
+   "erreur": "",
+   "passage": "Vu : Paradox charge et tire en arrière à la sortie de la base ennemie à 30:43 puis à 31:00.",
+   "seconde": 1844,
+   "vu": null,
+   "theme": "combat",
+   "importance": 1,
+   "details": "À 30:42-30:44 puis à 31:00, Paradox envoie un tir vers l'arrière en reculant tout en maintenant son mouvement de fuite vers les rues secondaires. Résultat : il sort proprement de l'enceinte ennemie sans se faire rattraper tout de suite. À copier : difficile, demande de viser vite en pleine glissade sans casser le rythme de fuite.",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de sortir d'un combat en base ennemie avec environ la moitié de ta vie (2 162 PV) pendant que des coéquipiers tombent encore derrière toi.",
+   "conseil": "Maintiens la distance sans reprendre de dégâts pour laisser ta régénération hors combat remonter ta vie au maximum. Ne retourne aider un allié condamné que si ta vie est revenue et que le rapport de force le permet.",
+   "erreur": "Faire demi-tour avec la moitié de sa vie pour essayer de sauver un allié déjà encerclé.",
+   "passage": "Vu : La vie de Paradox remonte de 2 153 à 3 689 PV pendant sa fuite entre 30:35 et 30:55.",
+   "seconde": 1855,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Entre 30:35 et 30:55, Paradox passe de 2 153 PV à 3 689 PV (vie pleine) pendant sa retraite continue hors du feu ennemi. À 30:54 les alliés rappellent 'We need to live'. À copier : oui",
+   "pourquoi": "Mourir en cascade à la fin d'un siège laisse la base grande ouverte pendant plus d'une minute.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu fuis avec un allié et quatre ennemis te poursuivent juste derrière dans une rue étroite.",
+   "conseil": "Évalue le nombre d'ennemis avant de revenir sauver un coéquipier en retard : s'ils sont quatre et que vous n'êtes que deux, continue de fuir pour ne pas donner deux morts. Annonce ton choix en vocal pour qu'il prenne une autre route.",
+   "erreur": "Se fier à un sauvetage allié sans vérifier combien d'ennemis sont dans la poursuite.",
+   "passage": "Dit : 'Okay well see there's four there, but hypothetically if there were two I'd come back and help you.'",
+   "seconde": 1865,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "À 31:03-31:09 (210k vs 191k), Paradox réclame un jump pad à son allié mais meurt endormi par Haze. L'allié explique pendant la pause à 31:13 : 'there's four there, hypothetically if there were two I'd come back'. Erreur de communication/synchronisation : Paradox s'attendait à une aide que son allié jugeait suicidaire. À copier : oui",
+   "pourquoi": "Tenter un sauvetage en 2v4 en late game double les morts et accélère la perte d'objectifs.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu traverses un carrefour découvert en retraite alors que Haze est en vie et non localisée sur la minimap.",
+   "conseil": "Évite les trajectoires en ligne droite à portée de Haze quand tu es isolé et sans outil d'évasion. Passe par les toits ou utilise tes dashes pour casser la ligne de mire avant d'atteindre un allié.",
+   "erreur": "Courir tout droit dans un carrefour sans couverture en attendant l'aide d'un allié.",
+   "passage": "Vu : Paradox passe en état ASLEEP face à Haze et un ennemi au corps à corps à 31:09.",
+   "seconde": 1869,
+   "vu": "Le joueur traverse une zone ouverte en ligne droite sans outil d'évasion disponible, ce qui le conduit à être piégé et endormi par les ennemis, confirmant le conseil.",
+   "theme": "combat",
+   "importance": 2,
+   "details": "À 31:07-31:09, Paradox traverse la rue ouverte à plat et se fait toucher par le Sleep Dagger de Haze (statut ASLEEP) juste à côté d'un ennemi au corps à corps. Résultat : il se fait instantanément éliminer à la reprise de la pause (31:42) sous Silence. À copier : oui",
+   "pourquoi": "Haze punit immédiatement un joueur isolé en terrain ouvert grâce à Sleep Dagger suivi de son burst.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu vas mourir en fin de partie (ou tu viens de mourir) et tes coéquipiers encore vivants ne sont pas en état de défendre un 4v5 immédiat.",
+   "conseil": "Demande tout de suite en vocal à un allié d'aller nettoyer la wave de la lane opposée (ici bleu). Coupe l'avancée des sbires ennemis avant qu'ils n'entrent dans votre base avec le groupe adverse.",
+   "erreur": "S'attarder sur l'erreur précédente en vocal au lieu de préparer la défense des lanes pendant le temps mort.",
+   "passage": "Dit : 'You need to go clear the blue wave! Somebody needs to go clear the blue wave for my death!'",
+   "seconde": 1878,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "À 31:18-31:22 pendant la pause (Paradox endormi juste avant sa mort à 210k vs 191k), Paradox cesse de râler sur sa mort et dirige la macro : 'You need to go clear the blue wave! Somebody needs to go clear the blue wave for my death!' Un allié accepte aussitôt ('I'm going, I'll get it'). À copier : oui",
+   "pourquoi": "Une wave poussée permet à l'ennemi d'enchaîner directement sur un Shrine ou le Patron après un pick.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Tu as une pause ou un long timer de mort et plus de 5 000 souls en banque (ici 5 651 souls) en fin de partie.",
+   "conseil": "Ouvre le magasin pendant le temps mort pour planifier tes prochains achats et file-les en quick buy. Achète Superior Duration (3 200 souls) puis Weakening Headshot (1 600 souls) pour renforcer tes contrôles et les dégâts subis par tes cibles.",
+   "erreur": "Attendre d'être revenu à la fontaine pour réfléchir à ses achats et perdre plusieurs secondes précieuses.",
+   "passage": "Vu : Paradox met Superior Duration (3 200) et Weakening Headshot (1 600) en file d'achat à 31:27 et les achète à 32:00.",
+   "seconde": 1885,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "À 31:25-31:32, Paradox ouvre son build 'Goober Paradox' avec 5 651 souls, met en file Superior Duration (+30 % Ability Duration, amélioration de Duration Extender, 3 200 souls) et Weakening Headshot (1 600 souls, réduit Bullet Resist), regarde aussi Warp Stone (3 200 souls), puis valide les achats dès sa mort à 31:59-32:01. À copier : oui",
+   "pourquoi": "Dépenser ses souls pendant la mort évite de perdre du temps en jeu une fois réapparu et assure un pic de puissance immédiat pour la défense.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "La partie dépasse 30 minutes et tu possèdes une avance en souls par rapport à l'équipe ennemie.",
+   "conseil": "Joue plus prudemment qu'en milieu de partie et refuse tout duel inutile en zone non sécurisée. Anticipe que chaque erreur personnelle va te coûter près d'une minute et demie hors du terrain.",
+   "erreur": "Continuer à prendre des risques individuels en late game comme si le temps de retour était court.",
+   "passage": "Dit : 'Oh, they're gonna drop our base. I'm dead for 90 seconds.'",
+   "seconde": 1904,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "À 31:44, Paradox meurt à environ 31:44 de vidéo (210k vs 191k) et subit un timer de réapparition de 90 secondes ('I'm dead for 90 seconds'). Pendant son absence, l'ennemi détruit le Friendly Shrine et fait fondre l'avance de 23k à 3k souls. À copier : oui",
+   "pourquoi": "Une mort à 90 secondes laisse ton équipe en infériorité numérique assez longtemps pour perdre un ou deux objectifs majeurs.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'ennemi entre en nombre dans votre base pour attaquer votre Shrine puis votre Patron pendant qu'un ou deux alliés attendent encore leur retour.",
+   "conseil": "Place-toi derrière les piliers et les arches d'entrée pour poke sans offrir d'angle direct à toute l'équipe adverse. Gagne le maximum de secondes jusqu'à la réapparition des coéquipiers avant d'engager le combat décisif.",
+   "erreur": "Sortir en plein milieu de la fosse du Patron et mourir avant le retour des alliés.",
+   "passage": "Vu : Holliday joue les couverts et les angles de porte en défendant le Shrine et le Hidden King entre 32:07 et 32:27.",
+   "seconde": 1927,
+   "vu": "Le joueur utilise les arches pour se positionner et temporiser pendant que ses coéquipiers reviennent de réapparition, confirmant le conseil.",
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "À 32:07-32:27 (216k vs 202k), Holliday défend la base en jouant les coins d'entrée autour du couloir et des escaliers face au push ennemi sur le Shrine puis le Hidden King. Résultat : l'équipe tient assez longtemps pour que les alliés reviennent et retournent le fight à 32:35. À copier : oui",
+   "pourquoi": "Gagner dix à quinze secondes transforme une défense désespérée en combat complet à effectif égal.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Votre Shrine vient de tomber, le score de souls se resserre et un coéquipier estime que la partie est déjà perdue.",
+   "conseil": "Reste concentré sur la défense et cherche immédiatement le maillon faible du push ennemi (ici Victor). Focalise le feu dessus avec l'équipe pour briser leur siège et retourner la dynamique.",
+   "erreur": "Abandonner mentalement après la chute d'un Shrine et arrêter de chercher une ouverture de kill.",
+   "passage": "Dit : 'Yo, Victor is like very killable!'",
+   "seconde": 1949,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "À 32:12-32:16, Paradox pense que la partie est finie ('Absolutely nothing we can do. They're gonna drop our Patron'). À 32:29, un allié relance la défense en annonçant 'Victor is like very killable'. Quelques secondes plus tard (32:35-32:48), l'équipe repousse les ennemis hors de la base et les poursuit dans la rue. À copier : oui",
+   "pourquoi": "En fin de partie, un seul bon fight défensif près du spawn permet de récupérer la carte et de repartir en contre-push.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vous venez de repousser l'assaut ennemi sur votre base, les équipes sont presque à égalité de souls (216k vs 213k) et tu viens de réapparaître.",
+   "conseil": "Enchaîne directement par un contre-push sur la lane (ici vert) pour mettre la pression sur leur Patron. Force les ennemis à défendre et cherche à leur imposer des timers de mort à leur tour.",
+   "erreur": "Rester passif dans sa base ou se disperser dans la jungle après une défense gagnée.",
+   "passage": "Dit : 'We need to counter-drop in green... Pressuring to put them on death timers, that probably matters more.'",
+   "seconde": 1971,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "À 32:51-33:04 (216k vs 213k), Paradox propose de 'counter-drop in green' pour 'pressure their Patron'. Son allié précise : 'Pressuring to put them on death timers, that probably matters more.' Paradox acquiesce et file aussitôt sur la zipline vers le côté ennemi en farmant quelques sbires (+69 souls). À copier : oui",
+   "pourquoi": "En late game, l'objectif principal d'un contre-push n'est pas forcément de finir tout de suite, mais d'arracher des kills avec 60 à 90 secondes de mort.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu prépares un contre-push vers la base ennemie à égalité de souls (216k vs 216k) et tu sais qu'un ultime clé vient d'être dépensé.",
+   "conseil": "Annonce en vocal l'absence de l'ultime majeur ennemi (ici l'ultime de Victor) avant le regroupement. Utilise cette fenêtre pour forcer le combat sur cette cible tant qu'elle ne peut pas ressusciter ou retourner l'échange.",
+   "erreur": "Attendre passivement que les ultimes ennemis reviennent avant de déclencher le fight.",
+   "passage": "Dit : 'They have no Victor ult is what's happening, so we need to go fucking kill.'",
+   "seconde": 1990,
+   "vu": null,
+   "theme": "combat",
+   "importance": 3,
+   "details": "À 33:10-33:13 (216k vs 216k), Paradox rappelle à l'équipe : 'They have no Victor ult is what's happening, so we need to go fucking kill.' L'équipe pousse alors agressivement vers le côté adverse. À copier : oui",
+   "pourquoi": "En fin de partie, la fenêtre sans ultime défensif majeur transforme un combat équilibré en élimination rapide.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu arrives devant la base ennemie après un contre-push (225k vs 216k), mais les ennemis sont déjà tous revenus à la vie et tiennent leur base.",
+   "conseil": "Stoppe immédiatement l'avancée frontale dès que tu constates qu'ils ont tous réapparu. Recule vers une position haute ou un bâtiment latéral pour rejouer le tempo sans te faire attraper.",
+   "erreur": "Continuer à courir dans l'entrée de la base ennemie alors que la fenêtre de supériorité numérique est refermée.",
+   "passage": "Dit : 'Man, they already respawned, huh? This is bad. They're hiding in their base and shit.'",
+   "seconde": 2016,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "À 33:30-33:40 (225k vs 216k), Paradox nettoie la wave devant l'entrée ennemie puis réalise : 'Man, they already respawned, huh? This is bad. They're hiding in their base and shit.' Au lieu d'entrer seul au sol, il bifurque aussitôt dans le bâtiment CAFE à 33:40. À copier : oui",
+   "pourquoi": "Forcer une base où tous les défenseurs sont regroupés et à pleine vie mène souvent à un retournement.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu dois te repositionner près de la base ennemie alors que Haze représente une menace d'embuscade au sol et que tu manques d'un objet vert défensif.",
+   "conseil": "Passe par l'intérieur d'un bâtiment puis utilise le saut vertical pour monter sur les toits plutôt que d'emprunter la rue principale. Prends tes angles de poke depuis la hauteur afin de garder une sortie rapide.",
+   "erreur": "Rester dans les rues étroites sans vision alors qu'un assassin ennemi te traque.",
+   "passage": "Dit : 'Man I really need a green item. This Haze is gonna get me.'",
+   "seconde": 2022,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "À 33:40-33:55 (223k vs 215k), Paradox entre par le CAFE, monte verticalement sur les toits et déclare : 'Man I really need a green item. This Haze is gonna get me.' Il obtient ainsi une descente propre vers l'arche à lanternes à 33:58 pour charger Kinetic Carbine. À copier : oui",
+   "pourquoi": "Les toits cassent les lignes de chasse classiques au sol et réduisent le risque de se faire surprendre par Haze.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "build",
+   "situation": "En fin de partie à égalité (227k vs 220k), Victor est présent dans l'équipe ennemie et s'appuie sur Infuser pour survivre et infliger des dégâts.",
+   "conseil": "Achète Curse sur un membre de l'équipe et garde-le spécifiquement pour le moment où Victor active Infuser. Annonce en vocal que tu as Curse prêt avant de lancer le prochain combat.",
+   "erreur": "Dépenser son slot d'objet actif sur un achat générique ou utiliser Curse sur une cible sans impact.",
+   "passage": "Dit : 'What about I buy Curse for Victor?' / 'You Curse when he pops Infuser.'",
+   "seconde": 2056,
+   "vu": null,
+   "theme": "matchup",
+   "importance": 2,
+   "details": "À 34:16-34:24, un allié demande : 'What about I buy Curse for Victor?' Un coéquipier approuve immédiatement : 'That would probably do a lot. You Curse when he pops Infuser.' À 34:42, l'allié confirme : 'I have Curse.' À copier : oui",
+   "pourquoi": "Neutraliser Infuser au bon moment empêche Victor d'encaisser le burst et de retourner le teamfight.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'équipe ennemie joue un plan basé sur l'invisibilité, les contrôles monocibles (Haze, Curse) et les éliminations rapides sur un joueur isolé (228k vs 223k).",
+   "conseil": "Regroupe toute l'équipe en un bloc serré avant de pousser vers la base ennemie. Évite de laisser un allié s'avancer seul dans une autre rue où il pourrait se faire pick instantanément.",
+   "erreur": "Continuer à se séparer en late game contre une composition qui cherche les picks isolés.",
+   "passage": "Dit : 'Yes, we need to group together... because they can only do that to one guy.'",
+   "seconde": 2078,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "À 34:35-34:42 (228k vs 223k), après avoir vu un ennemi passer invisible et signalé un joueur très bas en PV, Paradox appelle : 'Yes, we need to group together. The technology is crazy, because they can only do that to one guy.' L'équipe se rassemble alors devant la rue centrale menant à l'Archmother. À copier : oui",
+   "pourquoi": "Un enchaînement monocible perd son efficacité si quatre alliés sont immédiatement présents pour punir et couvrir la cible.",
+   "phase": "fin",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Votre équipe est regroupée devant la base ennemie prête pour l'assaut final (230k vs 226k), mais un coéquipier annonce qu'il lui manque 200 souls pour terminer un objet.",
+   "conseil": "Freine l'engagement pendant quelques secondes et laisse-le prendre les quelques sbires ou caisses nécessaires pour finir son achat. Lance le combat une fois toute l'équipe équipée de son pic de puissance.",
+   "erreur": "Forcer l'engage immédiatement alors qu'un allié clé combat avec 200 souls inutilisées en poche.",
+   "passage": "Dit : 'I need 200 for an item.' / 'He's going for an item, we need to let him have that.'",
+   "seconde": 2096,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "À 34:55-34:59 (230k vs 226k), un allié dit 'I need 200 for an item'. Paradox stoppe aussitôt l'élan et répond : 'That's not good, he's going for an item, we need to let him have that.' L'équipe patiente donc avant d'entrer sur l'Archmother. À copier : oui",
+   "pourquoi": "Attendre 5 à 10 secondes pour un objet complet offre souvent un avantage décisif dans le dernier combat de la partie.",
+   "phase": "fin",
+   "etat": "a_egalite"
   }
  ]
 }

@@ -74,7 +74,7 @@ Pas besoin de soin ? Achète au Secret Shop le plus proche et reste dans l'actio
 
 Lance-le quand vous êtes plus nombreux et que les lanes avancent.
 
-**Détails :** Mesuré dans 900 parties classées de décembre 2026, rang Ascendant et plus : quand le boss tombe, au moins deux ennemis étaient déjà morts 15 secondes plus tôt dans 85 % des cas. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple. Depuis le 26 novembre 2026, il a moins de vie, mais il frappe 30 % plus fort.
+**Détails :** Mesuré dans 900 parties classées de décembre 2026, rang Ascendant et plus : quand le boss tombe, au moins deux ennemis étaient déjà morts 15 secondes plus tôt dans 85 % des cas. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple. Depuis le 26 novembre 2026, il a moins de vie, mais il frappe 30 % plus fort. Regarde aussi en haut : un tireur posté au-dessus de la fosse se tue avant de descendre.
 
 **Erreur fréquente :** Le commencer seul ou sans avantage.
 
@@ -84,6 +84,8 @@ Lance-le quand vous êtes plus nombreux et que les lanes avancent.
 ▶ [How to Counter Permafighting (AVG), 56:47](https://www.youtube.com/watch?v=aH9CZWtbsQ4&t=3407s)  
 ▶ [Why Lomein's Paradox is FEARED, 18:36](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1116s)  
 ▶ [C9 Lomein, Paradox (Eternus), 19:49](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1189s)  
+▶ [C9 Lomein, Paradox (Eternus), 28:22](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1702s)  
+▶ [C9 Lomein, Paradox (Eternus), 28:56](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1736s)  
 
 ## 6. Le boss va tomber ? Garde un stun pour le voleur
 
@@ -132,12 +134,16 @@ Attends ton équipe et joue depuis les hauteurs. À moitié vie, va te soigner a
 
 Attends l'équipe avant de la contester, avec un héros qui fait de gros dégâts. Frappe les orbes en mêlée, puis repars.
 
+**Détails :** Tu la portes et un combat commence derrière toi ? Finis le combat d'abord : Lomein part la livrer et le regrette aussitôt. C'est l'ennemi qui la porte ? Coupe-lui la route, il ne peut pas prendre la zipline.
+
 **Erreur fréquente :** Y aller à deux, ou continuer à se battre après l'avoir déposée.
 
 ▶ [How to Position (Midknight), 22:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1335s)  
 ▶ [How to Position (Midknight), 12:02](https://www.youtube.com/watch?v=c32x_V3a6qk&t=722s)  
 ▶ [How to Position (Midknight), 31:55](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1915s)  
 ▶ [Why Lomein's Paradox is FEARED, 10:03](https://www.youtube.com/watch?v=IibNGGJN1eU&t=603s)  
+▶ [C9 Lomein, Paradox (Eternus), 27:00](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1620s)  
+▶ [C9 Lomein, Paradox (Eternus), 20:42](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1242s)  
 
 ## 10. Farme en chemin
 
@@ -255,6 +261,7 @@ Il pousse une lane loin de son équipe ? Appelle un allié et arrivez ensemble, 
 
 ▶ [How to Position (Midknight), 16:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=970s)  
 ▶ [How to Position (Midknight), 15:25](https://www.youtube.com/watch?v=c32x_V3a6qk&t=925s)  
+▶ [C9 Lomein, Paradox (Eternus), 26:00](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1560s)  
 
 ## 17. Wave poussée jusqu'au Walker : décide tout de suite
 
@@ -294,7 +301,7 @@ Entre tout de suite dans leur jungle, du côté du Walker tombé, et prends leur
 
 Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gagner ta lane ? Vas-y directement.
 
-**Détails :** Dans la partie analysée, un Rift s'ouvre à 30:15 et l'équipe n'est pas en place. Tu es trop loin pour venir ? C'est souvent le bon moment pour un Walker : presque tout le monde regarde ailleurs. En retard au score, joue au bord de la zone : Lomein tire de loin, annonce la cible presque morte, et son équipe prend le Rift à 100 contre 99. Plus tard, avec 22 000 souls de retard, la même équipe y gagne le combat 4 à 0, à couvert et sur une seule cible à la fois, puis part au Mid Boss.
+**Détails :** Dans la partie analysée, un Rift s'ouvre à 30:15 et l'équipe n'est pas en place. Tu es trop loin pour venir ? C'est souvent le bon moment pour un Walker : presque tout le monde regarde ailleurs. En retard au score, joue au bord de la zone : Lomein tire de loin, annonce la cible presque morte, et son équipe prend le Rift à 100 contre 99. Plus tard, avec 22 000 souls de retard, la même équipe y gagne le combat 4 à 0, à couvert et sur une seule cible à la fois, puis part au Mid Boss. Cette partie date sans doute d'avant le patch du 30 novembre, qui a retiré un bonus à l'équipe en retard.
 
 **Erreur fréquente :** Y aller seul, ou arriver quand le combat a déjà commencé.
 
@@ -575,7 +582,7 @@ Recule, garde ta jungle et tes waves. Repartez tous ensemble quand il revient.
 
 Walker tombé : attendez que vos sbires passent devant, puis entrez avec eux. Pas de wave ? Reculez et prenez autre chose.
 
-**Détails :** Même Lomein s'y fait prendre : Walker détruit, son équipe entre sans sbires, et l'attaque tourne mal. Un allié le dit tout de suite après : « on s'est emballés ». Plus tard, la même équipe tue Holliday à l'entrée de la base, enchaîne sur le Shrine, puis gagne.
+**Détails :** Même Lomein s'y fait prendre : Walker détruit, son équipe entre sans sbires, et l'attaque tourne mal. Un allié le dit tout de suite après : « on s'est emballés ». Plus tard, la même équipe tue Holliday à l'entrée de la base, enchaîne sur le Shrine, puis gagne. Regarde aussi qui est vivant en face : dans une autre partie, Shrine pris et six ennemis debout, l'équipe reste, perd plusieurs joueurs, et ses 23 000 souls d'avance tombent à 3 000.
 
 **Erreur fréquente :** Foncer sous les Shrines parce que le combat vient d'être gagné.
 
@@ -585,6 +592,7 @@ Walker tombé : attendez que vos sbires passent devant, puis entrez avec eux. Pa
 ▶ [Why Lomein's Paradox is FEARED, 22:56](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1376s)  
 ▶ [Why Lomein's Paradox is FEARED, 26:36](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1596s)  
 ▶ [Your END Game Macro SUCKS (DuckFilms), 18:22](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1102s)  
+▶ [C9 Lomein, Paradox (Eternus), 30:35](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1835s)  
 
 ## 38. Vous avez le Rejuvenator : poussez ensemble
 
@@ -592,7 +600,7 @@ Walker tombé : attendez que vos sbires passent devant, puis entrez avec eux. Pa
 
 Choisissez une lane où la wave est déjà loin, et attaquez-la à six. Pas de lane prête ? Poussez d'abord les waves.
 
-**Détails :** Le bonus dure 3 minutes. DuckFilms attaque tout de suite si une lane est prête. Paz pousse toutes les waves, vole la jungle ennemie, achète, puis se bat. Les deux sont d'accord : les waves d'abord, puis tous ensemble.
+**Détails :** Le bonus dure 3 minutes. DuckFilms attaque tout de suite si une lane est prête. Paz pousse toutes les waves, vole la jungle ennemie, achète, puis se bat. Les deux sont d'accord : les waves d'abord, puis tous ensemble. Ne le gâche pas pour sauver un allié : l'équipe de Lomein plonge sous un Walker pour aider un joueur pris par Bebop, et repart avec 6 000 souls de retard.
 
 **Erreur fréquente :** Partir chacun de son côté, dans votre jungle ou après un kill.
 
@@ -600,6 +608,7 @@ Choisissez une lane où la wave est déjà loin, et attaquez-la à six. Pas de l
 
 ▶ [Your END Game Macro SUCKS (DuckFilms), 18:22](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1102s)  
 ▶ [COMPLETE Macro Guide (Paz), 26:54](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=1614s)  
+▶ [C9 Lomein, Paradox (Eternus), 21:44](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1304s)  
 
 ## 39. Prépare un objectif une minute avant
 

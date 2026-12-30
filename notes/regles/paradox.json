@@ -48,6 +48,17 @@
   "quand": [{"ennemis": [3, null], "chez_eux": true, "minute": [9, null]}]
  },
  {
+  "titre": "Swap, puis Warp Stone : ramène-le et ressors",
+  "quoi_faire": "Annonce ta cible, fais Paradoxical Swap, puis active Warp Stone tout de suite : tu quittes leur groupe pendant que ton équipe finit l'ennemi.",
+  "erreur": "Échanger ta place et rester au milieu d'eux, sans sortie.",
+  "details": "Lomein le fait deux fois dans la même partie, au Rift puis au Mid Boss, et l'équipe gagne les deux combats. Warp Stone ne fait pas gagner plus que les autres objets du même prix, mais le Swap t'envoie chez l'ennemi : il te faut une sortie.",
+  "sources": [{"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1594, "quoi": "au Rift"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1752, "quoi": "au Mid Boss"}],
+  "pour": ["morts"],
+  "groupe": "Combo",
+  "niveau": "avance",
+  "schema": {"type": "suite", "etapes": [["Paradox", "Préviens", "« Je le swap »"], ["Paradoxical Swap", "Il arrive chez vous", "Et toi chez eux", "4"], ["Warp Stone", "Ressors", "Tout de suite"], ["mort Haze", "Vous le finissez", "Tous sur la même cible"]]}
+ },
+ {
   "titre": "Le combo principal : bombe, Swap, mur, Carbine",
   "quoi_faire": "Lance Pulse Grenade à tes pieds, fais Paradoxical Swap pour amener l'ennemi dedans, pose Time Wall tout de suite, puis finis avec Kinetic Carbine.",
   "erreur": "Attendre trop longtemps après la bombe, ou oublier le mur.",
@@ -222,7 +233,7 @@
   "pour": ["structures"],
   "groupe": "Objectifs",
   "niveau": "intermediaire",
-  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1628, "quoi": "l'entrée du Patron fermée"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1132, "quoi": "contre Victor au Mid Boss"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1072, "quoi": "devant le Walker"}],
+  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1628, "quoi": "l'entrée du Patron fermée"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1132, "quoi": "contre Victor au Mid Boss"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1072, "quoi": "devant le Walker"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1752, "quoi": "la fosse tenue, deux kills"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1411, "quoi": "un mur avant de frapper la machine"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ils reviennent par la porte pendant que vous tirez.", "decor": "dessus", "murs": [[0, 20, 36, 6], [64, 20, 36, 6]], "pions": [["image", 50, 56, "patron", 1.3], ["toi", 28, 42], ["allie", 72, 44, "Vyper"], ["ennemi", 42, 8, "Holliday"], ["ennemi", 58, 8, "Victor"]], "fleches": [["ennemi", 50, 14, 50, 40]]}, {"ton": "bien", "legende": "Ton mur arrête leurs tirs et les ralentit : vous finissez.", "decor": "dessus", "murs": [[0, 20, 36, 6], [64, 20, 36, 6]], "pions": [["image", 50, 56, "patron", 1.3], ["toi", 28, 42], ["allie", 72, 44, "Vyper"], ["ennemi", 42, 8, "Holliday"], ["ennemi", 58, 8, "Victor"]], "barres": [[37, 23, 63, 23, "Ton mur"]], "fleches": [["tir toi", 34, 46, 43, 52]]}]}
  },
  {
