@@ -97,7 +97,7 @@ if (LANGUE !== "fr" && OU) {
   racine.style.visibility = "hidden";  // ne pas montrer un instant le français
   // Les pseudos Steam restent tels quels.
   const unTexte = n => {
-    if (textes.get(n) === n.data || !n.data.trim() || n.parentElement?.closest(".joueur,.compte b,script,style,[translate=no]")) return;
+    if (textes.get(n) === n.data || !n.data.trim() || n.parentElement?.closest(".joueur span,.compte b,script,style,[translate=no]")) return;
     const t = traduire(n.data);
     textes.set(n, t);
     if (t !== n.data) n.data = t;

@@ -50,6 +50,14 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
     const nom = /\/id\/([^/?#]+)/.exec(saisie)?.[1] ?? saisie, pareil = j => j.personaname?.toLowerCase() === nom.toLowerCase();
     return (await demander(`/players/steam-search?search_query=${encodeURIComponent(nom)}`)).sort((a, b) => pareil(b) - pareil(a)).slice(0, 8);
   }
+  // Le rang de chaque joueur trouvé, à droite de son nom. Il arrive après la liste ; s'il manque, la liste marche quand même.
+  const RANGS = ["", "Initiate", "Seeker", "Acolyte", "Sentinel", "Mystic", "Ritualist", "Emissary", "Oracle", "Phantom", "Ascendant", "Eternus"];
+  async function mettreLesRangs(cases) {
+    try {
+      for (const {account_id, rank, subrank} of await demander(`/players/rank?account_ids=${[...cases.keys()].join(",")}`))
+        cases.get(account_id)?.append(RANGS[rank] ? `${RANGS[rank]} ${subrank}` : rank === 0 ? "Sans rang" : "");
+    } catch { /* pas de rang : le nom et l'image suffisent */ }
+  }
   function formulaire() {
     const champ = Object.assign(el("input", ""), {id: "pseudo", type: "search", placeholder: "Pseudo Steam", autocomplete: "off", autocapitalize: "off", spellcheck: false, enterKeyHint: "search"});
     champ.setAttribute("aria-label", "Ton pseudo Steam");
@@ -64,7 +72,9 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
       try {
         const joueurs = await trouver(saisie);
         dit.textContent = joueurs.length ? "Lequel es-tu ?" : "Personne avec ce pseudo. Vérifie les lettres, ou colle l'adresse de ton profil Steam.";
-        liste.replaceChildren(...joueurs.map(j => bouton("joueur", () => choisir({id: j.account_id, nom: j.personaname}), Object.assign(el("img", ""), {src: j.avatarmedium, alt: "", width: 48, height: 48}), el("span", "", j.personaname))));
+        const rangs = new Map(joueurs.map(j => [j.account_id, el("small", "rang-joueur")]));
+        liste.replaceChildren(...joueurs.map(j => bouton("joueur", () => choisir({id: j.account_id, nom: j.personaname}), Object.assign(el("img", ""), {src: j.avatarmedium, alt: "", width: 48, height: 48}), el("span", "", j.personaname), rangs.get(j.account_id))));
+        if (joueurs.length) mettreLesRangs(rangs);
       } catch (e) { dit.textContent = navigator.onLine === false || e instanceof TypeError ? "Pas de connexion. Vérifie ton Internet, puis réessaie." : "Le service qui cherche les joueurs est en panne. Ce n'est pas ton pseudo : réessaie dans un moment."; }
     };
     return el("section", "tuile large", el("h2", "grand", "Vois tes propres parties"), el("p", "", "Donne ton pseudo Steam une seule fois. Unlock lit tes 100 dernières parties et te dit lesquelles revoir."), f, dit, liste,
