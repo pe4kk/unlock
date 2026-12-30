@@ -131,7 +131,7 @@
 **Temps de retour après une mort : environ 8 s à 5 min, 18 s à 10, 39 s à 20 et 70 s à 30.**
 - Pourquoi : C'est la durée de la fenêtre pour prendre un objectif.
 - Quand : Après un combat gagné, compte ce temps avant de choisir.
-- Limites : C'est le milieu. Un joueur plus riche que l'équipe adverse attend plus longtemps : jusqu'à 57 s à 20 min et 90 s à 30 min pour un sur dix. Une partie de Lomein, de date inconnue, montre 50 s à 32 min : pas expliqué.
+- Limites : C'est le milieu. Un joueur plus riche que l'équipe adverse attend plus longtemps : jusqu'à 57 s à 20 min et 90 s à 30 min pour un sur dix. Une partie de Lomein, de date inconnue, montre 50 s à 32 min : pas expliqué. C'est le temps prévu au moment de la mort : il est plus court si la première barre du Patron tombe entre-temps.
 - Preuve du 2026-11-11 : [Sport Guy, 2:11](https://youtu.be/gRLlR4H4g1A?t=131), 8, 18, 38 et 70 secondes
 - Preuve du 2026-12-30 : deadlock-api, 900 parties classées du 01/12 au 30/12/2026, Ascendant et plus, 8 s à 5 min (2 154 morts), 18 à 10 (2 276), 39 à 20 (2 357), 70 à 30 (1 296), 85 à 40 (180)
 - Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
@@ -211,7 +211,7 @@
 **Au mid, un joueur sur le pont et un dessous pendant les deux premières minutes.**
 - Pourquoi : Celui du haut force l'ennemi à passer dessous, où l'autre l'attend.
 - Quand : En haut : qui a la meilleure arme, comme Vindicta ou Rat King. Dessous : Billy ou Venator.
-- Limites : Si tu rates beaucoup de tirs, le haut du pont perd son intérêt. Violet : les parties où elle tient le plus le pont sont plus souvent des lanes gagnées, mais chez un même joueur l'écart disparaît. Elle ou son allié en haut : pas de différence mesurée. Aucune raison de l'y envoyer à tout prix.
+- Limites : Si tu rates beaucoup de tirs, le haut du pont perd son intérêt. Violet : les parties où elle tient le plus le pont sont plus souvent des lanes gagnées, mais chez un même joueur l'écart n'est plus visible. La marge est large (± 5 points) : un petit effet a pu échapper à la mesure. Pas de preuve qu'il faille l'y envoyer à tout prix, pas de preuve du contraire.
 - Preuve du 2026-10-07 : [Shotty, 17:08](https://youtu.be/SNmByf4pHHs?t=1028), un sur le pont, un dessous
 - Preuve du 2026-12-28 : deadlock-api, Phantom et plus, du 30/11 au 28/12/2026, 5 676 lanes de Violet au mid. Beaucoup de pont de 0:20 à 1:00 contre presque pas : 59,9 % de lanes gagnées contre 53,4 % ; à rangs et héros égaux +4,2 points (± 3,8) ; même joueur +0,3 (± 5,4). Position estimée, juste 9 fois sur 10
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
