@@ -113,7 +113,22 @@ Pour punir une cible isolée en lane, touche avec Kinetic Carbine, puis enchaîn
 ▶ [You Can't Just Farm (Midknight), 0:33](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=33s)  
 ▶ [You Can't Just Farm (Midknight), 1:28](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=88s)  
 
-## 8. Sers-toi de la Carbine pour courir
+## 8. Guardian sans défenseur ? Tire à travers ton mur
+
+*Intermédiaire*
+
+Wave poussée et adversaire parti : pose Time Wall juste devant toi, puis vide ton chargeur sur le Guardian à travers.
+
+**Détails :** Tes balles qui passent dans le mur vont plus vite et font plus mal, et celles des ennemis s'arrêtent dedans. Lomein le fait à 4 minutes, quand l'adversaire rentre à la base, et repart en chargeant la Carbine.
+
+**Erreur fréquente :** Rester quand ils reviennent : recule dès que ta vie descend.
+
+**Corrige :** dégâts aux structures
+
+▶ [C9 Lomein, Paradox (Eternus), 3:54](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=234s)  
+▶ [C9 Lomein, Paradox (Eternus), 3:41](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=221s)  
+
+## 9. Sers-toi de la Carbine pour courir
 
 *Intermédiaire*
 
@@ -127,8 +142,9 @@ Pour fuir ou te replacer, active Kinetic Carbine et cours avec : elle donne 30 %
 
 ▶ [How to Position (Midknight), 12:35](https://www.youtube.com/watch?v=c32x_V3a6qk&t=755s)  
 ▶ [You Can't Just Farm (Midknight), 19:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1190s)  
+▶ [C9 Lomein, Paradox (Eternus), 2:33](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=153s)  
 
-## 9. Reste invisible sur la carte
+## 10. Reste invisible sur la carte
 
 *Avancé*
 
@@ -140,13 +156,13 @@ Quand tu ne te bats pas, passe hors de la vue des ennemis. Tant qu'ils ne savent
 ▶ [You Can't Just Farm (Midknight), 23:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1385s)  
 ▶ [You Can't Just Farm (Midknight), 23:00](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1380s)  
 
-## 10. Charge ta Carbine cachée, sors pour tirer
+## 11. Charge ta Carbine cachée, sors pour tirer
 
 *Général*
 
 Commence à charger derrière un mur, puis décale-toi juste pour tirer.
 
-**Détails :** Profite du temps de charge pour regarder la carte ou changer de place. Et ne tire pas trop vite : en fin de partie, une Carbine ratée laisse l'ennemi s'enfuir.
+**Détails :** Profite du temps de charge pour regarder la carte ou changer de place. Et ne tire pas trop vite : en fin de partie, une Carbine ratée laisse l'ennemi s'enfuir. Ça marche aussi sur la zipline : charge avant d'atterrir, et tire en arrivant sur le combat.
 
 **Erreur fréquente :** Charger debout au milieu de la rue : tout le monde te tire dessus.
 
@@ -158,8 +174,10 @@ Commence à charger derrière un mur, puis décale-toi juste pour tirer.
 ▶ [You Can't Just Farm (Midknight), 28:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1730s)  
 ▶ [Why Lomein's Paradox is FEARED, 1:30](https://www.youtube.com/watch?v=IibNGGJN1eU&t=90s)  
 ▶ [Why Lomein's Paradox is FEARED, 2:30](https://www.youtube.com/watch?v=IibNGGJN1eU&t=150s)  
+▶ [C9 Lomein, Paradox (Eternus), 7:14](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=434s)  
+▶ [C9 Lomein, Paradox (Eternus), 8:58](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=538s)  
 
-## 11. Recule quand tes compétences sont en cooldown
+## 12. Recule quand tes compétences sont en cooldown
 
 *Général*
 
@@ -172,7 +190,7 @@ Une fois ton Swap et le reste utilisés, passe derrière ton équipe et tire de 
 ▶ [How to Position (Midknight), 31:25](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1885s)  
 ▶ [How to Position (Midknight), 34:20](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2060s)  
 
-## 12. Prends au Swap l'ennemi qui passe un angle
+## 13. Prends au Swap l'ennemi qui passe un angle
 
 *Avancé*
 
@@ -183,7 +201,7 @@ Lance le Swap juste avant qu'il disparaisse derrière le mur : il est obligé d'
 ▶ [How to Position (Midknight), 28:50](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1730s)  
 ▶ [How to Position (Midknight), 29:00](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1740s)  
 
-## 13. Attends que l'ennemi mobile ait utilisé ses dashs
+## 14. Attends que l'ennemi mobile ait utilisé ses dashs
 
 *Avancé*
 
@@ -196,7 +214,7 @@ Contre un héros comme Drifter, laisse-le dépenser sa mobilité, puis lance ton
 ▶ [You Can't Just Farm (Midknight), 19:01](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1141s)  
 ▶ [10 Tips Paradox (Ando), 5:21](https://www.youtube.com/watch?v=OBudvZQlCpc&t=321s)  
 
-## 14. Tu hésites à lancer ton Swap ? Lance-le
+## 15. Tu hésites à lancer ton Swap ? Lance-le
 
 *Général*
 
@@ -212,7 +230,7 @@ Une occasion se présente et tu ne sais pas si tu peux le tuer sans ton Swap ? L
 ▶ [You Can't Just Farm (Midknight), 25:01](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1501s)  
 ▶ [You Can't Just Farm (Midknight), 34:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=2090s)  
 
-## 15. En défense de base, ramène-le dans ton spawn
+## 16. En défense de base, ramène-le dans ton spawn
 
 *Avancé*
 
@@ -225,7 +243,7 @@ Un ennemi entre dans ta base pendant que tes alliés reviennent ? Mets-toi dans 
 ▶ [You Can't Just Farm (Midknight), 33:30](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=2010s)  
 ▶ [You Can't Just Farm (Midknight), 33:10](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1990s)  
 
-## 16. Les paliers de ton build
+## 17. Les paliers de ton build
 
 *Général*
 
@@ -241,7 +259,7 @@ Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en fin de
 ▶ [10 Tips Paradox (Ando), 3:20](https://www.youtube.com/watch?v=OBudvZQlCpc&t=200s)  
 ▶ [Why Lomein's Paradox is FEARED, 27:45](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1665s)  
 
-## 17. Prends de quoi te déplacer et survivre
+## 18. Prends de quoi te déplacer et survivre
 
 *Général*
 
@@ -256,7 +274,24 @@ Garde toujours une place pour un objet qui te sort d'affaire.
 ▶ [10 Tips Paradox (Ando), 4:29](https://www.youtube.com/watch?v=OBudvZQlCpc&t=269s)  
 ▶ [How to Position (Midknight), 32:30](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1950s)  
 
-## 18. Ton équipe finit l'objectif ? Ton mur à l'entrée
+## 19. Fortitude : cache-toi 10 secondes, et ta vie remonte
+
+*Intermédiaire*
+
+Tu as Fortitude et tu es blessé : va dans une pièce en hauteur, sans tirer ni te montrer. Ressors quand ta vie est pleine.
+
+**Détails :** Après 10 secondes sans dégât, l'objet rend un peu plus de 2 % de ta vie par seconde. Lomein passe de 1 147 à 2 327 points de vie en 15 secondes, sans rentrer à la base, ou casse des caisses pendant ce temps. À partir du rang Ascendant, 36 % des Paradox l'achètent, et gagnent autant qu'avec les autres objets du même prix achetés au même moment : un choix de confort.
+
+**Erreur fréquente :** Continuer à jeter un œil dehors : le moindre dégât relance l'attente.
+
+**Corrige :** morts
+
+▶ [C9 Lomein, Paradox (Eternus), 11:41](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=701s)  
+▶ [C9 Lomein, Paradox (Eternus), 10:48](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=648s)  
+▶ [C9 Lomein, Paradox (Eternus), 10:02](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=602s)  
+▶ [C9 Lomein, Paradox (Eternus), 11:26](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=686s)  
+
+## 20. Ton équipe finit l'objectif ? Ton mur à l'entrée
 
 *Intermédiaire*
 
@@ -272,7 +307,7 @@ Walker, Mid Boss ou Patron presque tombé : pose Time Wall en travers du passage
 ▶ [Why Lomein's Paradox is FEARED, 18:52](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1132s)  
 ▶ [Why Lomein's Paradox is FEARED, 17:52](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1072s)  
 
-## 19. Au Mid Boss : mur sur le Rejuvenator, bombe dans la fosse
+## 21. Au Mid Boss : mur sur le Rejuvenator, bombe dans la fosse
 
 *Avancé*
 

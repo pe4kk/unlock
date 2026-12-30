@@ -18,7 +18,7 @@
   },
   {
    "jour": "2026-12-30",
-   "secondes": 996
+   "secondes": 2388
   }
  ],
  "videos": [
@@ -457,8 +457,33 @@
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 1200,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-helium",
+     "resume": "Dans ces cinq premières minutes de partie (environ 0:22 à 5:22 en jeu), le joueur incarne Paradox sur la mid lane. Il privilégie une tenue de lane très propre et rythmée : il joue derrière les couverts latéraux, sécurise ses orbes et enchaîne trois denies dès la première minute, tout en achetant rapidement Restorative Shot (800 souls) puis Battle Vest (1600 souls) sans perdre de temps au shop. Entre chaque wave poussée, il gratte systématiquement le Guardian ennemi, notamment à 03:54 quand il profite du reset de son adversaire pour poser Time Wall et tirer à travers. Côté survie, il évite de dive quand il manque de stamina (01:49), recharge Kinetic Carbine pour dissuader les poursuites lors de ses replis, et s'appuie sur le rayon vert du sbire soigneur de sa propre wave pour remonter en vie sans devoir rentrer à la base. Son équipe subit le First Blood causé par Victor (Pain Battery) et surveille un Yamato en difficulté, mais le joueur maintient le moral en annonçant ses bons départs. Enfin, sur l'appel collectif de la buff wave juste avant 5:00, il nettoie sa wave, conteste et récupère le Bridge Buff doré à 5:00 de jeu avant de tourner aussitôt par le tunnel vers une side lane pour aider un coéquipier blessé."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de 5 minutes, un joueur jouant Paradox mène une partie très active autour de la transition fin de phase de lane / début de milieu de partie, avec une légère avance constante pour son équipe (20k à 20k au début, jusqu'à 54k contre 49k à 10:00). Il illustre de bonnes habitudes de pression sur le Guardian en utilisant les couverts de la rue, d'écoute sonore pour anticiper un gank sur la blue lane et de prise de bonus en passant (statues dorées, Curiosity Shop de terrain). Dès son ult débloqué et après l'achat de High-Velocity Rounds et Long Range, il enchaîne des rotations aériennes rapides par les toits et la zipline en pré-chargeant Kinetic Carbine. L'extrait montre toutefois aussi le coût de la gourmandise : rester sous la tour adverse après une escarmouche puis traîner côté ennemi avec seulement 617 HP lui vaut d'être rattrapé par Drifter et achevé par le Charged Shot et le Guided Owl de Grey Talon. On voit également un échec lié à une mauvaise estimation de sa portée de compétence dans une ruelle. À l'inverse, sa dernière séquence montre un meilleur réflexe de survie lorsqu'il appelle immédiatement à l'aide et utilise le relief pour s'échapper vivant à 545 HP."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de 5 minutes (10:00 à 15:00), le joueur suit Paradox dans une partie très serrée qui bascule de +4k d'avance (53k vs 49k puis 67k vs 65k) à 12k de retard (80k vs 92k). Il commence par sécuriser Fortitude (3 200 souls) au Curiosity Shop et démontre à plusieurs reprises la valeur de sa régénération hors combat en cassant des caisses/statues ou en se cachant en hauteur pour remonter à plein PV sans back base. En phase de combat, il survit à un dive 3 mid en posant un Time Wall dans un escalier étroit (bait low HP pour un assist) puis retourne un fight dans le couloir du Teleporter grâce à un Paradoxical Swap (+185 souls). Le tournant négatif survient à 12:12 : il peek une porte sans localiser Bebop, se fait hook et, malgré une pause pour lire le Tab (repérant Haze à 9k gold), il sous-estime le nombre d'ennemis derrière l'angle (4 au lieu d'1) et meurt, offrant la pression à l'adversaire. De retour en jeu, il se ressaisit en jouant proprement en périphérie lors de l'Unstable Rift (qu'il aide à sécuriser 100% – 99% en appelant Haze low), échappe à une nouvelle chasse grâce à sa mobilité et tourne finalement vers le Yellow Walker attaqué en passant par le couloir intérieur."
+    },
+    {
+     "debut": 900,
+     "fin": 1200,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de milieu et fin de partie avec Paradox (équipe Amber menée de 2k à 22k souls contre Sapphire), le joueur illustre comment rester discipliné et mentalement solide dans une partie qui semble perdue. Au début, il refuse les chases suicides contre Wraith ou le Victor à 1 PV sous ult, réclame de l'anti-heal à l'équipe, rentabilise ses temps morts dans une salle de Sinner's Sacrifice puis investit ses souls dans un objet de régénération hors combat (3 200 souls) et dans Compress Cooldown imbue sur Kinetic Carbine (amélioré ensuite en Superior Cooldown). Malgré une ambiance très toxique en vocal où des alliés réclament l'abandon, Paradox garde son calme, répond de façon constructive et continue de nettoyer des waves avec Express Shot et de surveiller la carte. Le tournant arrive à 18:39 à l'ouverture d'un Unstable Rift (comeback rift) : Paradox prend la hauteur via la zipline, place un Kinetic Carbine de 700 dégâts avec stun, puis joue proprement autour des couvertures sous le pont en ciblant Victor sans Infuser. L'équipe Amber remporte un teamfight décisif (4 morts ennemis), sécurise le rift, effectue des achats rapides et enchaîne immédiatement sur un appel Mid Boss pour convertir le retournement de situation."
+    }
+   ]
   },
   {
    "id": "FLzp9VJbCdM",

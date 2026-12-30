@@ -1,19 +1,13 @@
 {
-"Fin de partie : le Mid Boss, la base ennemie et les gros ults, d'après une partie de Lomein et 900 parties classées.": "End of the game: the Mid Boss, the enemy base and big ults, from one of Lomein's games and 900 ranked games.",
 "Le Rejuvenator se fait voler une fois sur six": "The Rejuvenator gets stolen one time in six",
 "mesuré dans 900 parties de haut niveau. Une fois sur trois quand aucun ennemi n'est mort, presque jamais quand quatre le sont. D'où un nouveau conseil : garder un stun pour le voleur.": "measured in 900 high-level games. One time in three when no enemy is dead, almost never when four are. Hence a new tip: save a stun for the thief.",
 "Pas de wave, pas de Shrine": "No wave, no Shrine",
 "même Lomein perd un combat en entrant dans la base ennemie sans sbires.": "even Lomein loses a fight by entering the enemy base without troopers.",
-"Leur gros ult est lancé": "Their big ult is out",
-"sors de la zone, puis reviens. L'ult de Seven ne touche pas ce qui est derrière un mur.": "leave the area, then come back. Seven's ult does not hit what is behind a wall.",
-"Paradox : ton mur à l'entrée": "Paradox: your wall at the entrance",
-"pendant que ton équipe finit un Walker, le Mid Boss ou le Patron.": "while your team finishes a Walker, the Mid Boss or the Patron.",
 "Temps de retour après une mort, vérifiés": "Respawn times, checked",
 "8 secondes à 5 minutes, 18 à 10, 39 à 20 et 70 à 30. Et la chute du Patron ne les raccourcit pas, contrairement à ce que dit une vidéo.": "8 seconds at 5 minutes, 18 at 10, 39 at 20 and 70 at 30. And the Patron falling does not shorten them, unlike what one video says.",
 "Macro, mesuré dans 900 parties": "Macro, measured in 900 games",
 "Macro, avant d'attaquer les Shrines": "Macro, before attacking the Shrines",
 "Combats, contre Seven ou Victor": "Fights, against Seven or Victor",
-"Paradox, pour finir une structure": "Paradox, to finish a structure",
 "Sous le mid à 10 minutes": "Under mid at 10 minutes",
 "six grosses caisses et deux petites : environ 600 souls en 10 secondes. Vérifié dans 11 parties Eternus, quelqu'un les prend à chaque fois.": "six big crates and two small ones: about 600 souls in 10 seconds. Checked in 11 Eternus games, someone takes them every time.",
 "La boucle de caisses du mid": "The mid crate loop",
@@ -240,5 +234,11 @@
 "Paradox, étape par étape": "Paradox, step by step",
 "Violet, étape par étape": "Violet, step by step",
 "Lane, étape par étape": "Lane, step by step",
-"Macro, étape par étape": "Macro, step by step"
+"Macro, étape par étape": "Macro, step by step",
+"Deux parties de Lomein sur Paradox, et 900 parties classées pour vérifier. Sept nouveaux conseils, et une vingtaine complétés.": "Two of Lomein's Paradox games, and 900 ranked games to check. Seven new tips, and about twenty improved.",
+"Paradox : deux usages du mur": "Paradox: two uses for the wall",
+"tirer à travers sur un Guardian sans défenseur : tes balles font plus mal. Et fermer l'entrée pendant que ton équipe finit un objectif.": "shoot through it at an undefended Guardian: your bullets hit harder. And close the entrance while your team finishes an objective.",
+"Bebop, Seven et Victor": "Bebop, Seven and Victor",
+"ne pas se montrer dans une porte face au hook, et passer derrière un mur quand un gros ult est lancé.": "don't show yourself in a doorway against the hook, and get behind a wall when a big ult is out.",
+"Paradox, en lane": "Paradox, in lane"
 }

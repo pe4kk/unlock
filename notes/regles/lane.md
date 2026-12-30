@@ -382,12 +382,15 @@ Ne reste pas à découvert devant leur wave.
 
 Mieux vaut un aller-retour à la base que mourir sous ton Guardian.
 
+**Détails :** Loin de ta lane, c'est encore plus vrai : à la moitié de sa vie côté ennemi, Lomein cherche un autre kill. Drifter arrive, et Grey Talon termine de loin.
+
 **Erreur fréquente :** Rester avec très peu de vie : tu invites l'ennemi à venir te tuer.
 
 **Corrige :** morts avant 9 min, morts à peine revenu
 
 ▶ [You Can't Just Farm (Midknight), 3:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=225s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 34:45](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2085s)  
+▶ [C9 Lomein, Paradox (Eternus), 8:20](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=500s)  
 
 ## 26. Tu perds la course aux waves : Monster Rounds
 
@@ -514,7 +517,7 @@ Si le défendre peut te tuer, recule et laisse-le tomber.
 
 Dépense tes souls, tue toute la wave à 4:50, puis sois au pont à 5:00 pile.
 
-**Détails :** Ce bonus vaut à peu près un objet à 1 600 souls. Tu es sur le toit au-dessus du pont ? Saute juste après le bord : le conduit d'air, lui, s'entend de loin. S'ils l'ont pris, joue en retrait et attends qu'il se termine.
+**Détails :** Ce bonus vaut à peu près un objet à 1 600 souls. Tu es sur le toit au-dessus du pont ? Saute juste après le bord : le conduit d'air, lui, s'entend de loin. S'ils l'ont pris, joue en retrait et attends qu'il se termine. Une fois le bonus pris, ta wave est déjà loin : va aider la side lane d'à côté.
 
 **Erreur fréquente :** Arriver après eux, ou avec beaucoup de souls en poche.
 
@@ -528,6 +531,8 @@ Dépense tes souls, tue toute la wave à 4:50, puis sois au pont à 5:00 pile.
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 19:30](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1170s)  
 ▶ [Lomein, 15 Kills In 15 Minutes, 2:11](https://www.youtube.com/watch?v=iS4OcsMWOZ0&t=131s)  
 ▶ [Why Lomein's Paradox is FEARED, 4:24](https://www.youtube.com/watch?v=IibNGGJN1eU&t=264s)  
+▶ [C9 Lomein, Paradox (Eternus), 4:08](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=248s)  
+▶ [C9 Lomein, Paradox (Eternus), 4:45](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=285s)  
 
 ## 35. Dépense tes souls avant de te battre
 
@@ -651,7 +656,7 @@ Saute entre l'ennemi et ton orbe : ton corps arrête ses tirs. Puis prends-la d'
 
 Le sbire soigneur lâche un soin vert, partagé entre ceux qui sont à côté. Demande à ton allié de s'éloigner pour tout prendre.
 
-**Détails :** Personne n'est blessé ? Tue ce sbire en dernier, et garde-le pour le trade suivant.
+**Détails :** Personne n'est blessé ? Tue ce sbire en dernier, et garde-le pour le trade suivant. Lomein reste près de ce sbire, en retrait, et reprend une cinquantaine de points de vie à chaque fois, sans rater une wave.
 
 **Erreur fréquente :** Le tuer alors que vous avez toute votre vie : le soin est perdu.
 
@@ -659,6 +664,7 @@ Le sbire soigneur lâche un soin vert, partagé entre ceux qui sont à côté. D
 
 ▶ [How to Win Your Lane (Metro Deadlock), 4:55](https://www.youtube.com/watch?v=cvj2B44dt10&t=295s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 4:30](https://www.youtube.com/watch?v=cvj2B44dt10&t=270s)  
+▶ [C9 Lomein, Paradox (Eternus), 2:59](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=179s)  
 
 ## 43. À deux : l'un nettoie, l'autre frappe
 
@@ -886,6 +892,7 @@ Après 3 minutes, videz la wave ensemble. Puis partez chacun d'un côté casser 
 ▶ [How to Win Your Lane (Metro Deadlock), 11:04](https://www.youtube.com/watch?v=cvj2B44dt10&t=664s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 10:52](https://www.youtube.com/watch?v=cvj2B44dt10&t=652s)  
 ▶ [The Only Lane Guide (Shotty), 22:20](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1340s)  
+▶ [C9 Lomein, Paradox (Eternus), 6:44](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=404s)  
 
 ## 56. Attends que les sbires se regroupent, puis lance ta compétence
 
@@ -1024,13 +1031,14 @@ Compte tes avantages : souls, vie, ult, objets. Il t'en reste un ? Sers-t'en tou
 
 S'il s'en va après chaque wave, pousse la tienne plus vite. Puis tire sur son Guardian pendant qu'il n'est pas là.
 
-**Détails :** Quelques tirs à chaque absence suffisent : à force, le Guardian tombe tôt.
+**Détails :** Quelques tirs à chaque absence suffisent : à force, le Guardian tombe tôt. Pareil quand il rentre à la base : Lomein pousse tout de suite la wave et tire sur le Guardian avant son retour.
 
 **Erreur fréquente :** Le laisser farmer ses caisses sans que ça lui coûte rien.
 
 **Corrige :** dégâts aux structures à 9 min, dégâts aux structures, souls à 9 min
 
 ▶ [How to Win Your Lane (Metro Deadlock), 11:34](https://www.youtube.com/watch?v=cvj2B44dt10&t=694s)  
+▶ [C9 Lomein, Paradox (Eternus), 3:41](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=221s)  
 
 ## 65. Attaquer sous leur Guardian : seulement si tu peux ressortir
 
@@ -1038,7 +1046,7 @@ S'il s'en va après chaque wave, pousse la tienne plus vite. Puis tire sur son G
 
 Il est presque mort et ton héros sait fuir ou encaisser ? Vas-y. Sinon, reste derrière et tire sur le Guardian.
 
-**Détails :** On appelle ça un dive. Yamato et Apollo le font bien. Un héros lourd ou sans fuite n'y va que si l'ennemi est à un tir de mourir. Le pire est d'hésiter, et de ne faire ni l'un ni l'autre.
+**Détails :** On appelle ça un dive. Yamato et Apollo le font bien. Un héros lourd ou sans fuite n'y va que si l'ennemi est à un tir de mourir. Le pire est d'hésiter, et de ne faire ni l'un ni l'autre. Kill réussi ? Ressors aussitôt : leur renfort arrive dans les secondes qui suivent.
 
 **Erreur fréquente :** Mourir en le tuant : un partout, et c'est celui qui était en retard qui y gagne.
 
@@ -1048,6 +1056,7 @@ Il est presque mort et ton héros sait fuir ou encaisser ? Vas-y. Sinon, reste d
 ▶ [Rank #1 Player Teaches Lane (AVG), 36:50](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2210s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 9:32](https://www.youtube.com/watch?v=cvj2B44dt10&t=572s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 37:45](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2265s)  
+▶ [C9 Lomein, Paradox (Eternus), 6:09](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=369s)  
 
 ## 66. Leur wave reste collée à leur Guardian ? N'y va pas seul
 

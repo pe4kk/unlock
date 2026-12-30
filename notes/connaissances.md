@@ -160,6 +160,15 @@
 - Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 0:22 et 18:50, bonus permanents qui montent avec le temps
 - Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
 
+**Fortitude rend 2,25 % de la vie maximale par seconde après 10 secondes sans dégât.**
+- Pourquoi : Il remplace un retour à la base.
+- Quand : Blessé, hors de combat : se cacher sans tirer jusqu'à la vie pleine.
+- Limites : Ne fait pas gagner plus que les autres objets du même prix. Rare sur Violet (3 %).
+- Preuve du 2026-12-30 : fiches du jeu (deadlock-api, items), délai de 10 s, 2,25 % par seconde, 375 points de vie
+- Preuve du 2026-12-30 : deadlock-api, Ascendant et plus, du 30/09 au 30/12/2026, Paradox : 36 % des parties, 49,8 % de victoires sur 13 247 achats, comme les autres objets du même prix achetés au même moment (écart -0,1, marge 0,9)
+- Preuve du 2026-12-30 : Helium sur Lomein (DvTj_lI8sRE), 11:41, caché dans une pièce, de 1 147 à 2 327 points de vie en 15 secondes
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+
 ## Probable
 
 **Le premier Unstable Rift arrive vers 12:00, à une minute près.**
@@ -301,12 +310,13 @@
 - Preuve du 2026-12-30 : Helium sur Lomein (IibNGGJN1eU), 25:07, « on ne gagne pas ce combat avec l'ult de Seven » ; Lomein reste et meurt
 - Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
 
-**Time Wall de Paradox arrête les tirs ennemis, mais pas les ennemis : ils passent, ralentis.**
+**Time Wall de Paradox arrête les tirs ennemis et rend les tirs alliés plus rapides et plus forts ; les ennemis, eux, passent, ralentis.**
 - Pourquoi : Il protège une équipe qui finit un objectif, sans fermer vraiment la porte.
-- Quand : En travers de l'entrée, pendant que l'équipe tire sur un Walker, le Mid Boss ou le Patron.
+- Quand : En lane, devant un Guardian sans défenseur. Plus tard, en travers de l'entrée pendant que l'équipe finit un objectif.
 - Limites : Le silence ne vient qu'avec la deuxième amélioration.
 - Preuve du 2026-12-30 : fiches du jeu (deadlock-api, items), arrête projectiles et balles, ralentit brièvement ceux qui le touchent ; amélioration 2 : silence de 2,3 s
 - Preuve du 2026-12-30 : Helium sur Lomein (IibNGGJN1eU), 17:52, 18:52 et 27:08, posé trois fois devant l'entrée d'un objectif
+- Preuve du 2026-12-30 : Helium sur Lomein (DvTj_lI8sRE), 3:54, tire sur le Guardian à travers son mur
 - Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
 
 ## Contesté

@@ -23,12 +23,15 @@ Après un combat gagné, pousse la wave, puis prends un objectif. Et ne lâche p
 
 Avant d'avancer sur une lane, regarde combien d'ennemis tu vois sur la carte. S'il en manque beaucoup, n'avance pas.
 
+**Détails :** Tu n'en vois qu'un ? Il n'est pas forcément seul. Lomein annonce « il est seul ici » : ils étaient quatre derrière l'angle.
+
 **Erreur fréquente :** Pousser alors que tes waves sont mauvaises et que personne n'est visible.
 
 **Corrige :** morts seul en zone ennemie, morts seul chez eux, contre plusieurs
 
 ▶ [How to Position (Midknight), 21:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1275s)  
 ▶ [How To Siege Walkers (AVG), 14:35](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=875s)  
+▶ [C9 Lomein, Paradox (Eternus), 12:26](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=746s)  
 
 ## 3. Attaque le côté où ils ne sont pas
 
@@ -80,6 +83,7 @@ Lance-le quand vous êtes plus nombreux et que les lanes avancent.
 ▶ [You Can't Just Farm (Midknight), 16:53](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1013s)  
 ▶ [How to Counter Permafighting (AVG), 56:47](https://www.youtube.com/watch?v=aH9CZWtbsQ4&t=3407s)  
 ▶ [Why Lomein's Paradox is FEARED, 18:36](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1116s)  
+▶ [C9 Lomein, Paradox (Eternus), 19:49](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1189s)  
 
 ## 6. Le boss va tomber ? Garde un stun pour le voleur
 
@@ -180,6 +184,7 @@ Frappe-la en passant, avant la grosse caisse ou le soin d'à côté. Son bonus d
 
 ▶ [How Pros Run Boxes (LordNM), 18:50](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=1130s)  
 ▶ [How Pros Run Boxes (LordNM), 0:22](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=22s)  
+▶ [C9 Lomein, Paradox (Eternus), 6:29](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=389s)  
 
 ## 13. Lane gagnée : va jouer chez eux
 
@@ -289,7 +294,7 @@ Entre tout de suite dans leur jungle, du côté du Walker tombé, et prends leur
 
 Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gagner ta lane ? Vas-y directement.
 
-**Détails :** Dans la partie analysée, un Rift s'ouvre à 30:15 et l'équipe n'est pas en place. Tu es trop loin pour venir ? C'est souvent le bon moment pour un Walker : presque tout le monde regarde ailleurs.
+**Détails :** Dans la partie analysée, un Rift s'ouvre à 30:15 et l'équipe n'est pas en place. Tu es trop loin pour venir ? C'est souvent le bon moment pour un Walker : presque tout le monde regarde ailleurs. En retard au score, joue au bord de la zone : Lomein tire de loin, annonce la cible presque morte, et son équipe prend le Rift à 100 contre 99. Plus tard, avec 22 000 souls de retard, la même équipe y gagne le combat 4 à 0, à couvert et sur une seule cible à la fois, puis part au Mid Boss.
 
 **Erreur fréquente :** Y aller seul, ou arriver quand le combat a déjà commencé.
 
@@ -299,6 +304,9 @@ Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gag
 ▶ [How To Siege Walkers (AVG), 4:45](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=285s)  
 ▶ [You Can't Just Farm (Midknight), 8:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=535s)  
 ▶ [COMPLETE Macro Guide (Paz), 18:02](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=1082s)  
+▶ [C9 Lomein, Paradox (Eternus), 13:38](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=818s)  
+▶ [C9 Lomein, Paradox (Eternus), 18:40](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1120s)  
+▶ [C9 Lomein, Paradox (Eternus), 19:12](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1152s)  
 
 ## 20. Tu es en avance ? Quitte tes camps du fond
 
@@ -370,11 +378,12 @@ Va vers un ennemi trop avancé ou fragile. S'il est au fond, collé à son Guard
 
 Il ne revient pas pour sa wave ? Dis-le tout de suite, au micro ou sur la carte. Il est peut-être parti attaquer une autre lane.
 
-**Détails :** Ça arrive surtout sur une lane calme, où il ne se passe rien.
+**Détails :** Ça arrive surtout sur une lane calme, où il ne se passe rien. Tends l'oreille : la zipline s'entend. Lomein entend des ennemis partir et prévient aussitôt la lane visée.
 
 **Erreur fréquente :** Le voir partir et ne rien dire.
 
 ▶ [How to Win Your Lane (Metro Deadlock), 12:06](https://www.youtube.com/watch?v=cvj2B44dt10&t=726s)  
+▶ [C9 Lomein, Paradox (Eternus), 5:23](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=323s)  
 
 ## 25. Milieu de partie : qui garde les side lanes ?
 

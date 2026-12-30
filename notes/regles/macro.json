@@ -16,11 +16,12 @@
   "quoi_faire": "Avant d'avancer sur une lane, regarde combien d'ennemis tu vois sur la carte. S'il en manque beaucoup, n'avance pas.",
   "erreur": "Pousser alors que tes waves sont mauvaises et que personne n'est visible.",
   "pour": ["isolee", "inferiorite"],
-  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1275, "quoi": "pousser sans savoir"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 875, "quoi": "ne pas avancer à l'aveugle"}],
+  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1275, "quoi": "pousser sans savoir"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 875, "quoi": "ne pas avancer à l'aveugle"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 746, "quoi": "un seul visible, quatre derrière"}],
   "groupe": "Attaquer",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu avances alors que 4 ennemis ont disparu.", "vue": [0.5, 0.42, 1.05], "pions": [["toi", 0.85, 0.4], ["ennemi", 0.17, 0.4], ["ennemi", 0.5, 0.36], ["?", 0.68, 0.34], ["?", 0.74, 0.26], ["?", 0.72, 0.44], ["?", 0.64, 0.24]], "fleches": [["toi", 0.84, 0.36, 0.81, 0.31]]}, {"ton": "bien", "legende": "Tu en vois 5, tous loin de toi : tu avances.", "vue": [0.5, 0.42, 1.05], "pions": [["toi", 0.85, 0.4], ["ennemi", 0.13, 0.44], ["ennemi", 0.2, 0.36], ["ennemi", 0.27, 0.42], ["ennemi", 0.44, 0.34], ["ennemi", 0.53, 0.42], ["?", 0.6, 0.22]], "fleches": [["toi", 0.84, 0.36, 0.81, 0.31]]}]},
-  "quand": [{"raison": ["renforts"], "chez_eux": true}, {"chez_eux": true, "allies": [0, 0], "ennemis": [1, 1], "minute": [9, null]}]
+  "quand": [{"raison": ["renforts"], "chez_eux": true}, {"chez_eux": true, "allies": [0, 0], "ennemis": [1, 1], "minute": [9, null]}],
+  "details": "Tu n'en vois qu'un ? Il n'est pas forcément seul. Lomein annonce « il est seul ici » : ils étaient quatre derrière l'angle."
  },
  {
   "titre": "Attaque le côté où ils ne sont pas",
@@ -50,7 +51,7 @@
   "quoi_faire": "Lance-le quand vous êtes plus nombreux et que les lanes avancent.",
   "erreur": "Le commencer seul ou sans avantage.",
   "pour": [],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1003, "quoi": "quand le lancer"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1535, "quoi": "jamais seul"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1013, "quoi": "lâcher le boss s'ils arrivent"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3407, "quoi": "deux morts, puis le Mid Boss"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1116, "quoi": "arrêter la poursuite"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1003, "quoi": "quand le lancer"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1535, "quoi": "jamais seul"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1013, "quoi": "lâcher le boss s'ils arrivent"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3407, "quoi": "deux morts, puis le Mid Boss"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1116, "quoi": "arrêter la poursuite"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1189, "quoi": "quatre morts, tous au Mid Boss"}],
   "details": "Mesuré dans 900 parties classées de décembre 2026, rang Ascendant et plus : quand le boss tombe, au moins deux ennemis étaient déjà morts 15 secondes plus tôt dans 85 % des cas. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple. Depuis le 26 novembre 2026, il a moins de vie, mais il frappe 30 % plus fort.",
   "groupe": "Objectifs",
   "niveau": "general",
@@ -130,7 +131,7 @@
   "pour": ["degats", "souls20"],
   "groupe": "Farmer et acheter",
   "niveau": "general",
-  "sources": [{"titre": "How Pros Run Boxes (LordNM)", "video": "y3iQ9s8FkKY", "seconde": 1130, "quoi": "n'oublie pas les statues"}, {"titre": "How Pros Run Boxes (LordNM)", "video": "y3iQ9s8FkKY", "seconde": 22, "quoi": "la liste des bonus"}],
+  "sources": [{"titre": "How Pros Run Boxes (LordNM)", "video": "y3iQ9s8FkKY", "seconde": 1130, "quoi": "n'oublie pas les statues"}, {"titre": "How Pros Run Boxes (LordNM)", "video": "y3iQ9s8FkKY", "seconde": 22, "quoi": "la liste des bonus"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 389, "quoi": "+3 Spirit Power en passant"}],
   "schema": {"type": "suite", "etapes": [["bonus", "La statue d'abord", "Un coup en passant"], ["caisse", "Puis la caisse", "Ou le soin d'à côté"], ["Extra Health", "Un bonus permanent", "Plus gros à 10 et 30 minutes"]]}
  },
  {
@@ -204,9 +205,9 @@
   "titre": "Rift : soyez tous là quand il s'ouvre",
   "quoi_faire": "Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gagner ta lane ? Vas-y directement.",
   "erreur": "Y aller seul, ou arriver quand le combat a déjà commencé.",
-  "details": "Dans la partie analysée, un Rift s'ouvre à 30:15 et l'équipe n'est pas en place. Tu es trop loin pour venir ? C'est souvent le bon moment pour un Walker : presque tout le monde regarde ailleurs.",
+  "details": "Dans la partie analysée, un Rift s'ouvre à 30:15 et l'équipe n'est pas en place. Tu es trop loin pour venir ? C'est souvent le bon moment pour un Walker : presque tout le monde regarde ailleurs. En retard au score, joue au bord de la zone : Lomein tire de loin, annonce la cible presque morte, et son équipe prend le Rift à 100 contre 99. Plus tard, avec 22 000 souls de retard, la même équipe y gagne le combat 4 à 0, à couvert et sur une seule cible à la fois, puis part au Mid Boss.",
   "pour": [],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1815, "quoi": "le Rift à 30:15"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 555, "quoi": "prévenir au micro"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1795, "quoi": "y aller dès la lane gagnée"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 285, "quoi": "un Walker pendant le Rift"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 535, "quoi": "prévenir au micro"}, {"titre": "COMPLETE Macro Guide (Paz)", "video": "2nnVJR_gCqM", "seconde": 1082, "quoi": "visible une minute avant"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1815, "quoi": "le Rift à 30:15"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 555, "quoi": "prévenir au micro"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1795, "quoi": "y aller dès la lane gagnée"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 285, "quoi": "un Walker pendant le Rift"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 535, "quoi": "prévenir au micro"}, {"titre": "COMPLETE Macro Guide (Paz)", "video": "2nnVJR_gCqM", "seconde": 1082, "quoi": "visible une minute avant"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 818, "quoi": "gagné depuis le bord de la zone"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1120, "quoi": "mené, le Rift relance la partie"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1152, "quoi": "à couvert, une seule cible"}],
   "groupe": "Objectifs",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["Dynamo", "Préviens ton équipe", "Au micro"], ["signe vitesse", "Pars avant l'ouverture", "Arrivez ensemble"], ["walker", "Trop loin ?", "Attaque un Walker mal gardé"]]}
@@ -260,9 +261,9 @@
   "titre": "Il a disparu de ta lane ? Préviens les autres",
   "quoi_faire": "Il ne revient pas pour sa wave ? Dis-le tout de suite, au micro ou sur la carte. Il est peut-être parti attaquer une autre lane.",
   "erreur": "Le voir partir et ne rien dire.",
-  "details": "Ça arrive surtout sur une lane calme, où il ne se passe rien.",
+  "details": "Ça arrive surtout sur une lane calme, où il ne se passe rien. Tends l'oreille : la zipline s'entend. Lomein entend des ennemis partir et prévient aussitôt la lane visée.",
   "pour": [],
-  "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 726, "quoi": "signaler son absence"}],
+  "sources": [{"titre": "How to Win Your Lane (Metro Deadlock)", "video": "cvj2B44dt10", "seconde": 726, "quoi": "signaler son absence"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 323, "quoi": "entendre la zipline"}],
   "groupe": "Aller aider",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Haze quitte ta lane et tu ne dis rien : ton allié est surpris.", "vue": [0.68, 0.5, 0.56], "pions": [["toi", 0.845, 0.52], ["allie", 0.505, 0.53, "Dynamo"], ["ennemi", 0.64, 0.47, "Haze"]], "fleches": [["ennemi", 0.85, 0.43, 0.675, 0.465], ["ennemi", 0.61, 0.48, 0.545, 0.51]]}, {"ton": "bien", "legende": "Tu préviens : ton allié recule à temps.", "vue": [0.68, 0.5, 0.56], "pions": [["toi", 0.845, 0.52], ["allie", 0.505, 0.54, "Dynamo"], ["ennemi", 0.64, 0.47, "Haze"]], "fleches": [["ennemi", 0.85, 0.43, 0.675, 0.465], ["allie", 0.48, 0.56, 0.468, 0.6, 0.455, 0.645]], "textes": [[0.79, 0.645, "« Haze a disparu »", "toi"]]}]}
