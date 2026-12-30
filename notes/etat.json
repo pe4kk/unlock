@@ -14,7 +14,11 @@
   },
   {
    "jour": "2026-12-29",
-   "secondes": 1880
+   "secondes": 3588
+  },
+  {
+   "jour": "2026-12-30",
+   "secondes": 3764
   }
  ],
  "videos": [
@@ -373,6 +377,20 @@
    "resumes": []
   },
   {
+   "id": "Bdme36cGRY8",
+   "titre": "NEW Deadlock Character Tier List | December Breakdown ",
+   "chaine": "DuckFilms",
+   "publiee": "2026-12-29",
+   "duree": null,
+   "vues": 6629,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "C6NU5dv6wrM",
    "titre": "How Did Cloud9 Win The Fastest Match In Pro Deadlock? | DLNS #69 Finals Highlights",
    "chaine": "Deadlock Night Shift",
@@ -435,12 +453,61 @@
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 2400,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-helium",
+     "resume": "Dans ces cinq premières minutes de partie (environ 0:22 à 5:22 en jeu), le joueur incarne Paradox sur la mid lane. Il privilégie une tenue de lane très propre et rythmée : il joue derrière les couverts latéraux, sécurise ses orbes et enchaîne trois denies dès la première minute, tout en achetant rapidement Restorative Shot (800 souls) puis Battle Vest (1600 souls) sans perdre de temps au shop. Entre chaque wave poussée, il gratte systématiquement le Guardian ennemi, notamment à 03:54 quand il profite du reset de son adversaire pour poser Time Wall et tirer à travers. Côté survie, il évite de dive quand il manque de stamina (01:49), recharge Kinetic Carbine pour dissuader les poursuites lors de ses replis, et s'appuie sur le rayon vert du sbire soigneur de sa propre wave pour remonter en vie sans devoir rentrer à la base. Son équipe subit le First Blood causé par Victor (Pain Battery) et surveille un Yamato en difficulté, mais le joueur maintient le moral en annonçant ses bons départs. Enfin, sur l'appel collectif de la buff wave juste avant 5:00, il nettoie sa wave, conteste et récupère le Bridge Buff doré à 5:00 de jeu avant de tourner aussitôt par le tunnel vers une side lane pour aider un coéquipier blessé."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de 5 minutes, un joueur jouant Paradox mène une partie très active autour de la transition fin de phase de lane / début de milieu de partie, avec une légère avance constante pour son équipe (20k à 20k au début, jusqu'à 54k contre 49k à 10:00). Il illustre de bonnes habitudes de pression sur le Guardian en utilisant les couverts de la rue, d'écoute sonore pour anticiper un gank sur la blue lane et de prise de bonus en passant (statues dorées, Curiosity Shop de terrain). Dès son ult débloqué et après l'achat de High-Velocity Rounds et Long Range, il enchaîne des rotations aériennes rapides par les toits et la zipline en pré-chargeant Kinetic Carbine. L'extrait montre toutefois aussi le coût de la gourmandise : rester sous la tour adverse après une escarmouche puis traîner côté ennemi avec seulement 617 HP lui vaut d'être rattrapé par Drifter et achevé par le Charged Shot et le Guided Owl de Grey Talon. On voit également un échec lié à une mauvaise estimation de sa portée de compétence dans une ruelle. À l'inverse, sa dernière séquence montre un meilleur réflexe de survie lorsqu'il appelle immédiatement à l'aide et utilise le relief pour s'échapper vivant à 545 HP."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de 5 minutes (10:00 à 15:00), le joueur suit Paradox dans une partie très serrée qui bascule de +4k d'avance (53k vs 49k puis 67k vs 65k) à 12k de retard (80k vs 92k). Il commence par sécuriser Fortitude (3 200 souls) au Curiosity Shop et démontre à plusieurs reprises la valeur de sa régénération hors combat en cassant des caisses/statues ou en se cachant en hauteur pour remonter à plein PV sans back base. En phase de combat, il survit à un dive 3 mid en posant un Time Wall dans un escalier étroit (bait low HP pour un assist) puis retourne un fight dans le couloir du Teleporter grâce à un Paradoxical Swap (+185 souls). Le tournant négatif survient à 12:12 : il peek une porte sans localiser Bebop, se fait hook et, malgré une pause pour lire le Tab (repérant Haze à 9k gold), il sous-estime le nombre d'ennemis derrière l'angle (4 au lieu d'1) et meurt, offrant la pression à l'adversaire. De retour en jeu, il se ressaisit en jouant proprement en périphérie lors de l'Unstable Rift (qu'il aide à sécuriser 100% – 99% en appelant Haze low), échappe à une nouvelle chasse grâce à sa mobilité et tourne finalement vers le Yellow Walker attaqué en passant par le couloir intérieur."
+    },
+    {
+     "debut": 900,
+     "fin": 1200,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de milieu et fin de partie avec Paradox (équipe Amber menée de 2k à 22k souls contre Sapphire), le joueur illustre comment rester discipliné et mentalement solide dans une partie qui semble perdue. Au début, il refuse les chases suicides contre Wraith ou le Victor à 1 PV sous ult, réclame de l'anti-heal à l'équipe, rentabilise ses temps morts dans une salle de Sinner's Sacrifice puis investit ses souls dans un objet de régénération hors combat (3 200 souls) et dans Compress Cooldown imbue sur Kinetic Carbine (amélioré ensuite en Superior Cooldown). Malgré une ambiance très toxique en vocal où des alliés réclament l'abandon, Paradox garde son calme, répond de façon constructive et continue de nettoyer des waves avec Express Shot et de surveiller la carte. Le tournant arrive à 18:39 à l'ouverture d'un Unstable Rift (comeback rift) : Paradox prend la hauteur via la zipline, place un Kinetic Carbine de 700 dégâts avec stun, puis joue proprement autour des couvertures sous le pont en ciblant Victor sans Infuser. L'équipe Amber remporte un teamfight décisif (4 morts ennemis), sécurise le rift, effectue des achats rapides et enchaîne immédiatement sur un appel Mid Boss pour convertir le retournement de situation."
+    },
+    {
+     "debut": 1200,
+     "fin": 1500,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de fin de partie (28:41 à 33:07 en jeu), le joueur sur Paradox et son équipe ambre sont légèrement derrière aux souls (118k contre 126k) mais parviennent à sécuriser le Mid-Boss et trois Rejuvenators après un combat dans le pit. En sortant, ils repèrent Bebop ennemi avec l'urne et mettent en pause pour définir un plan : chasser le porteur d'urne avec le jump pad de Holliday, laisser Yamato gérer Drifter seule et contrôler la jungle. Cependant, l'exécution déraille lorsqu'un allié se fait hook par Bebop devant un Walker ennemi, forçant l'équipe à s'engager sous les tourelles et l'Hyper Beam, ce qui gaspille tout l'avantage du Rejuvenator. Après un bref désaccord vocal, Paradox repart à la macro en enchaînant camps de jungle, vagues, caisses sur les toits et un Sinner's Sacrifice protégé par un Time Wall défensif. Elle complète ensuite Mystic Reverb (en vendant Restorative Shot) pour l'imbuer sur Kinetic Carbine, mais gâche son nouveau pic de puissance en plongeant sans vision dans un groupe ennemi où elle meurt instantanément sous Sleep et Curse pour 50 secondes. De retour en spectateur alors que les équipes sont à égalité (155k partout), le joueur conclut en appelant ses alliés à attendre son respawn et à se regrouper avant de reprendre un combat."
+    },
+    {
+     "debut": 1500,
+     "fin": 1800,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de fin de partie (entre 25:00 et 30:00 de vidéo), Paradox et son équipe renversent totalement un retard de 13k souls (152k contre 165k) pour passer à +17k (200k contre 183k) devant le Shrine ennemi. Au départ, après un respawn agressif près du Secret Shop contre Haze, Paradox survit grâce à la verticalité des toits puis réalise avec son équipe qu'il faut absolument cesser les combats isolés. Le retournement commence par une punition rapide de Victor isolé au camp du sous-sol, suivie de la prise de l'urne et d'un gros combat gagné autour de l'objectif/rift grâce à un Paradoxical Swap suivi de Warp Stone. Paradox commet ensuite une erreur macro en quittant un combat de son équipe pour courir livrer l'urne seul, ce qu'il regrette immédiatement à voix haute, même si le coup passe et coïncide avec la chute du dernier Walker ennemi (extra slot débloqué). S'ensuit une phase de domination propre : éliminations rapides de Victor trop avancé puis de Drifter coupé par l'intérieur, passage au shop avant de sécuriser le 2e étage contre Grey Talon, puis lancement du Mid Boss. Lorsque Celeste et Abrams contestent, Paradox arrête le boss, joue les portes avec Time Wall, Swap et Warp Stone pour punir les entrées, puis enchaîne directement le push final mid jusqu'à l'Enemy Shrine."
+    },
+    {
+     "debut": 1800,
+     "fin": 2100,
+     "modele": "gemini-helium",
+     "resume": "Entre 30:00 et 35:00 de vidéo (phase de fin de partie), Paradox mène d'abord un siège dans la base ennemie avec environ +23k souls d'avance (206k contre 183k). Après la chute du Shrine ennemi, il tente un Paradoxical Swap mais vérifie aussitôt le tableau des scores en constatant que l'adversaire a Debuff Reducer. L'équipe s'attarde malgré tous les ennemis vivants et un seul Rejuvenator, perd plusieurs membres et bat en retraite ; Paradox se fait attraper dans une rue étroite par Haze (Sleep Dagger) faute d'aide alliée, juste avant une pause. Il utilise ce temps mort pour réclamer qu'un allié nettoie la wave bleue et préparer Superior Duration et Weakening Headshot (5 651 souls), puis écope de 90 secondes de mort. L'ennemi envahit la base jaune et détruit le Shrine, réduisant presque totalement l'écart (216k contre 213k), mais les coéquipiers tiennent autour du Hidden King en identifiant Victor comme une cible tuable. Paradox relance aussitôt un contre-push en exploitant l'absence de l'ultime de Victor, joue les toits pour éviter Haze, valide l'achat de Curse contre Victor et demande de rester groupés contre les picks isolés. Enfin, à 34:56, alors que l'équipe campe devant l'Archmother ennemie, Paradox freine l'engage pour laisser un allié acheter son objet à 200 souls."
+    },
+    {
+     "debut": 2100,
+     "fin": 2400,
+     "modele": "gemini-helium",
+     "resume": "À 35 minutes de jeu (230k contre 226k souls), l'équipe de Paradox (Hidden King) tente de lire un appel d'Unstable Rift au bell tower que Paradox identifie comme un appât ennemi. Il pré-charge Kinetic Carbine sur les hauteurs pour ouvrir le combat, mais subit un disarm avant que ses alliés ne retournent le fight autour du Drug Store. Emporté par l'élan, Paradox fonce seul dans le subway ennemi où il est silenced et forcé de reculer, avant de revenir punir un ennemi en fuite près de Greenwich avec un combo Kinetic Carbine et Paradoxical Swap. L'équipe sécurise ensuite l'Unstable Rift (Power Increase), ce qui permet à Paradox de vendre Battle Vest pour libérer un slot et convertir ses 9 800 à 11 000 souls. Profitant d'un timing où un allié a Silencer et où Victor n'a pas son ult, le groupe force au mid et appelle le focus sur Victor après un Curse. Cependant, juste après, Paradox poursuit deux ennemis low HP sans soutien dans un couloir étroit : il se fait enchaîner Capacitor, Stun, Asleep et Curse pour 88 secondes de respawn. Le combat final dégénère en escarmouche complètement dispersée autour de Hidden King, ce qui offre la victoire aux ennemis à 38:44 malgré les 13 kills et 53k dégâts de Paradox (dont 40% via Kinetic Carbine)."
+    }
+   ]
   },
   {
    "id": "FLzp9VJbCdM",
@@ -533,12 +600,49 @@
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 1800,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait couvrant les 5 premières minutes d'une partie de Deadlock, on suit Paradox en lane sur York Ave (lane de gauche), où il montre une phase d'early game très disciplinée autour des couverts, du timing des ressources et de son build. Dès les premiers échanges, il se replie derrière les caisses et les sacs de sable après chaque poke et achète Restorative Shot dès 1:35 de jeu pour tenir sa lane tout en contestant les orbs. Il débloque ses compétences dans l'ordre Pulse Grenade, Kinetic Carbine puis Time Wall, ce qui lui permet de sécuriser des angles décalés et de faire de lourds dégâts au Guardian ennemi en tirant à travers son Time Wall. Sur le plan économique, il quitte immédiatement la lane dès 3:00 de jeu pour casser des caisses dans l'allée latérale, puis répète ce schéma en revenant de réapparition avant d'anticiper l'apparition du bridge buff de 5:00. En revanche, l'extrait met aussi en évidence deux erreurs coûteuses : un stun subi en s'avançant trop sur les escaliers (qui le fait tomber à 122 PV) et surtout une rotation trop agressive à 405 PV avec plus de 2 000 souls non dépensées qui entraîne sa mort face à Wraith et Ivy. À son retour, il complète son build logique avec Battle Vest puis High-Velocity Rounds pour consolider sa tenue de lane et ses denials."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-helium",
+     "resume": "Entre 05:00 et 10:00 dans la vidéo (05:23 à 10:23 en jeu), ce gameplay de Paradox montre comment transformer une partie équilibrée (21k contre 22k souls) en avance solide (51k contre 45k) grâce à une excellente alternance entre vagues, jungle et rotations. Plutôt que de forcer des duels risqués sur la Yellow lane dès son ultime débloqué, Paradox nettoie systématiquement ses vagues, surveille les ennemis disparus (Ivy) et envahit la jungle adverse dès qu'il a du temps libre. Son build (« Goober Paradox ») s'appuie sur une synergie claire de portée et d'ouverture (High-Velocity Rounds puis Sharpshooter à 06:44, Opening Rounds et Extra Health à 08:27). Ses rotations utilisent intelligemment la verticalité (toits) et le téléporteur (08:30), avec un très bon suivi des objectifs dès leur apparition (Sinner's Sacrifice et caisses à 08:07 juste après un kill, puis enchaînement Bridge Buff Survival à 10:00 en jeu et prise de l'urne dans la foulée à 10:12). Le seul vrai excès de confiance survient à 08:48 lorsqu'il frappe un double Sinner's Sacrifice ennemi seul avant l'arrivée d'Apollo : il perd beaucoup de vie sur la machine et se fait surprendre par Holliday, même si son repli et l'aide alliée transforment l'action en deux assists."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de 10:00 à 15:00 (heure de jeu 10:22 à 15:55), Paradox mène le tempo en milieu de partie avec son équipe devant au score (53k contre 47k au départ). Il commence par sécuriser la livraison de l'Urne en contournant par les toits face à quatre ennemis signalés, puis profite de The Broker sur place pour récupérer Charity Kettle et investir son boost économique sur Venator plutôt que sur Nurse Harrow. Il enchaîne avec un pickoff propre sur Seven dans l'église (Time Wall + Kinetic Carbine sans dépenser son ult), puis utilise le téléporteur pendant qu'il checke le scoreboard pour créer un surnombre vers l'Unstable Rift à droite après avoir demandé à un allié de split sur Seven. La principale erreur arrive à 12:08-12:35 : il reste trop longtemps sous un Walker ennemi actif malgré l'appel à reculer de ses alliés, meurt avec 39 secondes de respawn et laisse l'ennemi réduire l'écart de +10k à +4k souls. De retour, il se reconcentre sur le farm et la discipline : il nettoie les waves pour passer les paliers de 3 200 souls, réussit un Paradoxical Swap décisif à travers son Time Wall à 13:25, puis exécute une boucle de farm rentable combinant caisses et cadeaux (+500 souls en un couloir), buffs de pont et Sinner's Sacrifice avant d'acheter un objet à 3 200 souls (Hollow Point affiché) et de préparer Express Shot."
+    },
+    {
+     "debut": 900,
+     "fin": 1200,
+     "modele": "gemini-helium",
+     "resume": "De 15:56 à 20:55 en jeu, l'équipe bleue de Paradox maintient une nette avance (de +11k à +23k souls) grâce à un rythme soutenu entre farm de Sinner's Sacrifice, rotations rapides et conversions en objectifs. Paradox achète Express Shot puis Tankbuster (via Mystic Burst) au Curiosity Shop juste après un double Sinner's Sacrifice, ce qui optimise son tempo avant de rejoindre les combats. Après la chute du premier Walker ennemi (York), elle fait un excellent appel macro de reset car les waves sont tombées et les poches sont pleines, puis elle enchaîne plus tard sur une escarmouche gagnée qui débloque immédiatement le deuxième Walker. Elle n'est toutefois pas irréprochable : elle abandonne une wave mid en début d'extrait et accumule ensuite jusqu'à 9 502 souls non dépensées pendant la séquence du Mid-boss. Malgré ce risque, sa discipline dans les communications (« don't chase », avertissement sur l'ult de Victor, calme quand un allié panique) et le bon contrôle de la fosse avec Vyper qui garde Petrifying Bola pour bloquer Holliday permettent de sécuriser le Mid-boss, le Rejuvenator et un avantage décisif."
+    },
+    {
+     "debut": 1200,
+     "fin": 1500,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait de 20:00 à 25:00, le joueur contrôle Paradox et profite des mécaniques de l'événement du Broker pour récupérer des objets gratuits de Tier 3 (Nutcracker). Il optimise ses trajets en nettoyant les Sinner's Sacrifice et les cadeaux de souls. Après avoir aidé son équipe à détruire le Walker ennemi au milieu, un push trop agressif sous les Shrines sans vague de creeps se solde par sa mort. Après avoir réapparu, Paradox réorganise sa ferme, repasse au magasin Curiosity Shop et se repositionne stratégiquement en hauteur avec son équipe pour préparer la phase de jeu suivante."
+    },
+    {
+     "debut": 1500,
+     "fin": 1800,
+     "modele": "gemini-helium",
+     "resume": "Cet extrait de partie classée en Eternus VI (événement de Noël, horloge de jeu de 27:04 à 30:44) suit C9 Lomein sur Paradox dans un late game très agressif. Le premier combat sous l'arche centrale tourne mal malgré un Time Wall défensif et l'utilisation de Dispel Magic : l'équipe reste exposée sous l'ult de Seven, se disperse et Paradox meurt isolée sous l'Aura of Suffering de Victor (84 s de respawn). Après la coupure de montage, le joueur s'appuie sur la coordination des objets Tier 4 du Broker (Christmas Truce, Ghost of Christmas Past) et les zones de survie de l'événement pour tenir la ligne et protéger Nurse Harrow devant le Curiosity Shop. Une fois réapparue en seulement 3 secondes après une seconde mort, Paradox retourne immédiatement en jeu, temporise sous l'arche pour punir Holliday d'un gros burst (2 120) et convertit ce pick en un push immédiat sur l'Enemy Shrine. L'équipe enchaîne aussitôt sur le Hidden King, où un Time Wall placé en travers de l'entrée bloque le retour ennemi pour sécuriser la victoire. Le graphique final confirme que les dégâts de Paradox reposent avant tout sur Kinetic Carbine (19 536) et ses dégâts d'arme (18 239 avec crits), amplifiés par Mystic Reverb, Tankbuster, Toxic Bullets et Express Shot."
+    }
+   ]
   },
   {
    "id": "Jad3le25w-o",
@@ -1379,17 +1483,29 @@
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 300,
+   "vu_jusqua": 900,
    "resumes": [
     {
      "debut": 0,
      "fin": 300,
      "modele": "gemini-helium",
      "resume": "Cet extrait suit les neuf premières minutes de la partie de Shiv (Lomein) pour Cloud9 contre YFP, complétées par des replays et commentaires de crayon_fps et DeadlockNightShift. En début de lane, il joue très prudemment derrière le camion, le pilier et son Guardian allié, et achète vite Restorative Shot pour encaisser le poke adverse. Il transforme son avantage grâce à des parries décisifs au mid — notamment contre Abrams à 3:56, puis en plein combat à 5:28 et 7:51 — et sait se replier aussitôt très bas en PV par les couloirs intérieurs et la corde verticale. Après avoir acheté Close Quarters puis Battle Vest, il tente d'interrompre Abrams dans son camp de jungle mais refuse de sur-chasser après un stun. À 4:50, il anticipe parfaitement le timing du bridge buff par les toits pour le récupérer à 5:00 en même temps que son ultime, avant de retourner immédiatement au mid. En mid game, il ajoute Decay (3 200 souls) puis Cold Front (1 600 souls), utilise les air vents pour couper la route des ennemis en fuite et joue de manière agressive grâce à un allié soigneur collé à lui qui le maintient constamment en vie jusqu'à 5-0. Dès qu'un kill tombe après 8:00, il convertit l'avantage en camp de jungle et Sinner's Sacrifice au lieu d'errer sans objectif."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-helium",
+     "resume": "Cet extrait de match pro entre Cloud9 et YFP (suivi principalement sur la POV de C9 Lomein jouant Shiv, avec les commentaires de crayonfps et des casteurs de DeadlockNightShift) montre comment transformer un début de mid game favorable en victoire expéditive grâce à un effet boule de neige parfaitement géré. Vers 09:20-09:35 en jeu, Shiv profite de l'avance d'équipe et récupère un énorme sac d'1k souls non sécurisées sur Rem, ce qui fait définitivement basculer la partie selon les commentateurs. Il enchaîne alors des achats défensifs et de duel parfaitement adaptés : Dispel Magic juste avant les 10 minutes contre les contrôles de Rem et Mirage, Hunter's Aura pour écraser les cibles isolées, puis Rebuttal via un drop express par la trappe au-dessus de la boutique et Healbane. Sur le plan macro, chaque combat gagné débouche immédiatement sur un objectif : une livraison d'Urn qui se convertit en Walker détruit, une Rift sécurisée immédiatement suivie d'un Sinner's Sacrifice, puis le combat du Rejuvenator à 14 minutes qui mène C9 jusqu'au score de 15-0 sur Shiv. La synergie avec son allié qui le soigne en continu lui permet de survivre aux contrôles et de stat-check YFP, mais la fin montre aussi de la discipline : il esquive patiemment le Walker derrière des caisses, refuse de back avec 5 000 souls pour garder le tempo sur la dernière Shrine, et assiège le Hidden King depuis les escaliers extérieurs."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-helium",
+     "resume": "Cet extrait court (10:00 à 10:51) montre la conclusion du premier match de la finale Night Shift NA entre Cloud9 et YFP, puis la réaction post-match sur le stream de crayon_fps. À 16:48 en jeu, Cloud9 possède déjà près de 48k souls d'avance et termine directement le Patron ennemi malgré les 7,226 souls non dépensées de son Shiv (C9 Lomein). Pris dans STUNNED et CURSED! pendant le siège final, Shiv perd environ 600 PV mais recule sur les escaliers pour survivre jusqu'à l'écran Victory à 17:01. L'écran MVP récompense Shiv, et le tableau des scores confirme une domination écrasante : 28 kills à 6 et environ 50k souls d'écart grâce à une courbe de souls constamment croissante. Shiv termine à 15 kills et 0 mort avec le meilleur score de dégâts aux joueurs (33,750) et de très gros dégâts aux objectifs (25,135). Enfin, lorsque le chat demande de révéler le build du joueur, le streamer rappelle qu'avec une avance aussi écrasante et presque un kill par minute, le build n'explique pas la victoire."
     }
    ]
   },
@@ -1404,6 +1520,20 @@
    "essais": 0,
    "erreur": null,
    "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "jaT3iyauPrA",
+   "titre": "How to WIN through Teamfighting as POCKET | Combos & Mid/Late commentary",
+   "chaine": "Tangerine",
+   "publiee": "2026-12-29",
+   "duree": null,
+   "vues": 1340,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
    "vu_jusqua": 0,
    "resumes": []
   },
@@ -1814,6 +1944,20 @@
    "essais": 0,
    "erreur": null,
    "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "xE4Luczb7pM",
+   "titre": "\"Warmup game\" they said",
+   "chaine": "MikaelS",
+   "publiee": "2026-12-29",
+   "duree": null,
+   "vues": 31912,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
    "vu_jusqua": 0,
    "resumes": []
   },

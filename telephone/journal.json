@@ -9,12 +9,24 @@
   "file": 0,
   "jours": [
     {
+      "jour": "2026-12-30",
+      "resume": "Deux parties de Lomein sur Paradox, et 900 parties classées pour vérifier. Huit nouveaux conseils, et une vingtaine complétés.",
+      "points": [
+        ["Le Rejuvenator se fait voler une fois sur six", "mesuré dans 900 parties de haut niveau. Une fois sur trois quand aucun ennemi n'est mort, presque jamais quand quatre le sont. D'où un nouveau conseil : garder un stun pour le voleur."],
+        ["Pas de wave, pas de Shrine", "même Lomein perd un combat en entrant dans la base ennemie sans sbires."],
+        ["Bebop, Seven et Victor", "ne pas se montrer dans une porte face au hook, et passer derrière un mur quand un gros ult est lancé."],
+        ["Paradox : deux usages du mur", "tirer à travers sur un Guardian sans défenseur : tes balles font plus mal. Et fermer l'entrée pendant que ton équipe finit un objectif."],
+        ["Temps de retour après une mort, vérifiés", "8 secondes à 5 minutes, 18 à 10, 39 à 20 et 70 à 30. Et la chute du Patron ne les raccourcit pas, contrairement à ce que dit une vidéo."]
+      ]
+    },
+    {
       "jour": "2026-12-29",
       "resume": "Unlock lit maintenant le replay de tes parties récentes, pour dire ce qui t'a vraiment tué.",
       "points": [
         ["Sous le mid à 10 minutes", "six grosses caisses et deux petites : environ 600 souls en 10 secondes. Vérifié dans 11 parties Eternus, quelqu'un les prend à chaque fois."],
         ["La boucle de caisses du mid", "le petit trajet que les Eternus font entre deux waves, dessiné sur la carte : 200 souls en 12 secondes."],
         ["Quatre autres conseils de farm", "quand faire un tour court ou long, les grosses caisses, les statues dorées, et quand voler les caisses d'en face."],
+        ["La machine après un kill", "dès 8 minutes, un ennemi mort laisse le temps de frapper le Sinner's Sacrifice d'à côté. Vu dans deux parties de Lomein."],
         ["Valeur des caisses corrigée", "26 souls à 3 minutes, et pas 24 : mesuré dans les parties, pas seulement lu dans les notes de patch."],
         ["Le coup qui t'a tué", "quand tu ouvres une partie de moins d'un mois, Unlock lit son replay. Après quelques minutes, chaque mort dit le coup final et ce qui t'a fait le plus mal."],
         ["Ce que montrait ta minimap", "si trois ennemis arrivent d'un coup, la page dit combien d'ennemis ta minimap montrait dix secondes avant ta mort. C'est un fait, pas un reproche."]
@@ -125,9 +137,9 @@
     ["Un bilan de lane à 9 minutes", "souls, sbires et morts face à tes adversaires directs"]
   ],
   "nouveaux": [
-    ["À 10 minutes, descends sous le mid : 600 souls en 10 secondes", "Macro, vu dans 11 parties Eternus sur 11"],
-    ["Au mid : la boucle de caisses derrière ton Guardian", "Lane, dessinée sur la carte"],
-    ["Leur wave est sous leur Guardian ? Vole leurs caisses", "Lane, avancé"],
-    ["Statue dorée sur ton chemin ? Casse-la toujours", "Macro, un bonus pour toute la partie"]
+    ["Le boss va tomber ? Garde un stun pour le voleur", "Macro, mesuré dans 900 parties"],
+    ["Pas de wave avec vous ? N'entrez pas dans leur base", "Macro, avant d'attaquer les Shrines"],
+    ["Leur gros ult est lancé ? Sors, puis reviens", "Combats, contre Seven ou Victor"],
+    ["Guardian sans défenseur ? Tire à travers ton mur", "Paradox, en lane"]
   ]
 }

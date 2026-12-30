@@ -69,7 +69,7 @@
   "quoi_faire": "Regarde ce qui te tue le plus, puis achète l'objet qui y répond.",
   "erreur": "Suivre le même build à chaque partie.",
   "pour": ["morts"],
-  "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 93, "quoi": "contre les contrôles"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2285, "quoi": "contre les armes"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 321, "quoi": "contre les mobiles"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 2015, "quoi": "contre les saignements et silences"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2015, "quoi": "lire d'où viennent les dégâts"}],
+  "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 93, "quoi": "contre les contrôles"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2285, "quoi": "contre les armes"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 321, "quoi": "contre les mobiles"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 2015, "quoi": "contre les saignements et silences"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2015, "quoi": "lire d'où viennent les dégâts"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 943, "quoi": "Healbane contre les soins de Victor"}],
   "details": "Le bilan de chaque partie te le montre, dans « Ce qui t'a fait mal ».",
   "groupe": "Achats",
   "niveau": "general",
@@ -98,6 +98,17 @@
   "quand": [{"tueur": ["Ivy"], "minute": [8, null]}]
  },
  {
+  "titre": "Leur gros ult est lancé ? Sors, puis reviens",
+  "quoi_faire": "Seven ou Victor lance son ult : quitte la zone tout de suite, derrière un mur. Reprends le combat quand il est fini.",
+  "erreur": "Dire « on ne gagnera pas » et rester tirer quand même.",
+  "details": "L'ult de Seven ne touche que ceux qu'il voit : un mur suffit. Lomein montre les deux dans la même partie. Au Mid Boss, Victor arrive : un mur à l'entrée, tout le monde évite son ult, et le combat est gagné. Plus tard, Seven lance le sien : Lomein annonce que c'est perdu, mais reste au coin du mur, et meurt 20 secondes après, pour 84 secondes d'attente. Victor presque mort avec son ult prêt ? Ne le poursuis pas dans un couloir : son ult le ramène à la vie.",
+  "pour": ["morts"],
+  "groupe": "Pendant le combat",
+  "niveau": "general",
+  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1507, "quoi": "rester sous l'ult de Seven"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1132, "quoi": "éviter l'ult de Victor"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 939, "quoi": "Victor à 1 point de vie : non"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes échanger des tirs sous l'ult de Seven.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "zones": [["mal", 60, 42, 19, "Son ult"]], "pions": [["toi", 54, 56, null, null, 40], ["ennemi", 62, 38, "Seven"]], "fleches": [["tir toi", 56, 51, 60, 44]]}, {"ton": "bien", "legende": "Tu sors de la zone, et tu reviens quand c'est fini.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "zones": [["mal", 60, 42, 19, "Son ult"]], "pions": [["toi", 44, 73, null, null, 85], ["ennemi", 62, 38, "Seven"]], "fleches": [["toi", 50, 62, 46, 69]]}]}
+ },
+ {
   "titre": "Finis au tir, pas en mêlée",
   "quoi_faire": "Il lui reste très peu de vie ? Tire deux balles de plus.",
   "erreur": "Le coup de poing pour finir vite : il pare et c'est toi qui es étourdi.",
@@ -119,6 +130,18 @@
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu poursuis Haze pendant que Drifter te tire dessus.", "lane": "jaune", "petit": true, "zoom": 1.35, "autour": [44, 53], "pions": [["toi", 43, 52], ["ennemi", 50, 35, "Haze"], ["ennemi", 61, 46, "Drifter"]], "fleches": [["toi", 44.8, 45.5, 47.5, 41], ["tir ennemi", 57.3, 47, 47.5, 50.5]]}, {"ton": "bien", "legende": "Drifter apparaît : tu recules tout de suite chez toi.", "lane": "jaune", "petit": true, "zoom": 1.35, "autour": [44, 53], "pions": [["toi", 41, 58], ["ennemi", 50, 35, "Haze"], ["ennemi", 61, 46, "Drifter"]], "fleches": [["toi", 39.5, 64.5, 37.5, 74]]}], "film": {"lane": "jaune", "zoom": 1.35, "autour": [44, 53], "acteurs": {"toi": ["toi"], "haze": ["ennemi", "Haze"], "drifter": ["ennemi", "Drifter"]}, "versions": [{"ton": "mal", "depart": {"toi": [43, 57], "haze": [50, 36]}, "etapes": [{"dit": "Tu tiens ton duel contre Haze.", "tirs": [["toi", "haze"], ["haze", "toi"]], "vie": {"toi": 75, "haze": 65}}, {"dit": "Drifter apparaît, et te tire dessus aussi.", "saut": {"drifter": [76, 45]}, "va": {"drifter": [62, 46]}, "tirs": [["haze", "toi"], ["drifter", "toi", 0.7, 1]], "vie": {"toi": 60}}, {"dit": "Tu poursuis Haze sous les tirs des deux.", "va": {"haze": [53, 30], "toi": [47, 46]}, "tirs": [["haze", "toi"], ["drifter", "toi"]], "vie": {"toi": 0}}]}, {"ton": "bien", "depart": {"toi": [43, 57], "haze": [50, 36]}, "etapes": [{"dit": "Tu tiens ton duel contre Haze.", "tirs": [["toi", "haze"], ["haze", "toi"]], "vie": {"toi": 75, "haze": 65}}, {"dit": "Drifter apparaît, et te tire dessus aussi.", "saut": {"drifter": [76, 45]}, "va": {"drifter": [62, 46]}, "tirs": [["haze", "toi"], ["drifter", "toi", 0.7, 1]], "vie": {"toi": 60}}, {"dit": "Recule immédiatement, sans chercher à finir Haze.", "va": {"toi": [39.5, 65, 37.5, 73]}, "tirs": [["drifter", "toi", 0, 0.4]], "vie": {"toi": 50}}]}]}},
   "quand": [{"minute": [0, 9], "allies": [0, 0], "ennemis": [2, 2]}]
+ },
+ {
+  "titre": "Bebop en face ? Ne te montre pas dans une porte",
+  "quoi_faire": "Tu ne sais pas où il est ? Reste collé au mur, ou laisse passer un sbire ou un allié avant toi.",
+  "erreur": "Regarder la rue depuis le milieu de la porte : son hook t'attrape de l'autre côté.",
+  "details": "Même avec toute sa vie, Lomein se fait prendre ainsi : le hook l'amène au milieu de quatre ennemis, et la partie bascule.",
+  "sources": [{"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 731, "quoi": "attrapé dans la porte"}],
+  "pour": ["morts"],
+  "groupe": "Avant de te battre",
+  "niveau": "intermediaire",
+  "quand": [{"tueur": ["Bebop"]}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "En plein milieu de la porte, tu es sur sa ligne.", "decor": "dessus", "murs": [[0, 30, 40, 6], [60, 30, 40, 6]], "pions": [["toi", 50, 46], ["ennemi", 50, 9, "Bebop"]], "fleches": [["tir ennemi", 50, 16, 50, 39]]}, {"ton": "bien", "legende": "Derrière le mur, son hook ne passe pas.", "decor": "dessus", "murs": [[0, 30, 40, 6], [60, 30, 40, 6]], "pions": [["toi", 30, 48], ["ennemi", 50, 9, "Bebop"]], "fleches": [["tir ennemi", 50, 16, 50, 60]]}]}
  },
  {
   "titre": "Pour fuir, prends de la hauteur",
@@ -159,8 +182,8 @@
   "quoi_faire": "Bats-toi avec ton équipe, et laisse passer les combats incertains. Un objet de défense peut valoir mieux qu'un objet de dégâts.",
   "erreur": "Partir seul chez eux parce que tu es le plus fort.",
   "pour": ["morts", "isolee"],
-  "sources": [{"titre": "Why You Keep Losing Games (DuckFilms)", "video": "YUPVyxAro2Q", "seconde": 47, "quoi": "la règle des retours"}, {"titre": "Why You Keep Losing Games (DuckFilms)", "video": "YUPVyxAro2Q", "seconde": 260, "quoi": "acheter de la défense"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 415, "quoi": "presque toute l'équipe est concernée"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 597, "quoi": "protéger ta vie"}],
-  "details": "Depuis le 29 novembre 2026, tu reviens plus tard dès que tu es plus riche que la moyenne de leur équipe. La règle commence à 10 minutes et compte à plein à 25. À l'inverse, si vous êtes en retard, cherchez à isoler leur joueur le plus riche.",
+  "sources": [{"titre": "Why You Keep Losing Games (DuckFilms)", "video": "YUPVyxAro2Q", "seconde": 47, "quoi": "la règle des retours"}, {"titre": "Why You Keep Losing Games (DuckFilms)", "video": "YUPVyxAro2Q", "seconde": 260, "quoi": "acheter de la défense"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 415, "quoi": "presque toute l'équipe est concernée"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 597, "quoi": "protéger ta vie"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 2272, "quoi": "une poursuite seul, partie perdue"}],
+  "details": "Depuis le 29 novembre 2026, tu reviens plus tard dès que tu es plus riche que la moyenne de leur équipe. La règle commence à 10 minutes et compte à plein à 25. À l'inverse, si vous êtes en retard, cherchez à isoler leur joueur le plus riche. En fin de partie, c'est vrai pour tous : à 37 minutes, Lomein poursuit seul deux ennemis presque morts, meurt pour 88 secondes, et l'équipe perd la partie.",
   "groupe": "Avant de te battre",
   "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Le plus riche entre seul dans leur jungle.", "vue": [0.72, 0.4, 0.5], "pions": [["toi", 0.7, 0.35], ["ennemi", 0.62, 0.3], ["ennemi", 0.7, 0.26], ["ennemi", 0.79, 0.31]]}, {"ton": "bien", "legende": "Tu y entres avec ton équipe.", "vue": [0.72, 0.4, 0.5], "pions": [["toi", 0.7, 0.38], ["allie", 0.64, 0.4], ["allie", 0.76, 0.4], ["ennemi", 0.62, 0.3], ["ennemi", 0.7, 0.26]]}]}

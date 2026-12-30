@@ -48,11 +48,22 @@
   "quand": [{"ennemis": [3, null], "chez_eux": true, "minute": [9, null]}]
  },
  {
+  "titre": "Swap, puis Warp Stone : ramène-le et ressors",
+  "quoi_faire": "Annonce ta cible, fais Paradoxical Swap, puis active Warp Stone tout de suite : tu quittes leur groupe pendant que ton équipe finit l'ennemi.",
+  "erreur": "Échanger ta place et rester au milieu d'eux, sans sortie.",
+  "details": "Lomein le fait deux fois dans la même partie, au Rift puis au Mid Boss, et l'équipe gagne les deux combats. Warp Stone ne fait pas gagner plus que les autres objets du même prix, mais le Swap t'envoie chez l'ennemi : il te faut une sortie.",
+  "sources": [{"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1594, "quoi": "au Rift"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1752, "quoi": "au Mid Boss"}],
+  "pour": ["morts"],
+  "groupe": "Combo",
+  "niveau": "avance",
+  "schema": {"type": "suite", "etapes": [["Paradox", "Préviens", "« Je le swap »"], ["Paradoxical Swap", "Il arrive chez vous", "Et toi chez eux", "4"], ["Warp Stone", "Ressors", "Tout de suite"], ["mort Haze", "Vous le finissez", "Tous sur la même cible"]]}
+ },
+ {
   "titre": "Le combo principal : bombe, Swap, mur, Carbine",
   "quoi_faire": "Lance Pulse Grenade à tes pieds, fais Paradoxical Swap pour amener l'ennemi dedans, pose Time Wall tout de suite, puis finis avec Kinetic Carbine.",
   "erreur": "Attendre trop longtemps après la bombe, ou oublier le mur.",
   "pour": ["degats"],
-  "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 139, "quoi": "le combo entier"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2123, "quoi": "Swap puis mur"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1435, "quoi": "l'amener dans la bombe"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1447, "quoi": "l'envoyer dans ta bombe"}],
+  "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 139, "quoi": "le combo entier"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2123, "quoi": "Swap puis mur"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1435, "quoi": "l'amener dans la bombe"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1447, "quoi": "l'envoyer dans ta bombe"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 801, "quoi": "le mur, puis le Swap à travers"}],
   "details": "Pose le mur pendant que l'animation du Swap commence : ça ne ralentit rien. Place-le là où l'ennemi doit passer pour revenir.",
   "groupe": "Combo",
   "niveau": "general",
@@ -81,11 +92,22 @@
   "schema": {"type": "suite", "etapes": [["Haze", "Cible isolée", "En lane"], ["Kinetic Carbine", "Touche à la Carbine", "Recharge ton arme pendant ce temps", "3"], ["Pulse Grenade", "Bombe aussitôt", "Jamais la bombe seule", "1"]]}
  },
  {
+  "titre": "Guardian sans défenseur ? Tire à travers ton mur",
+  "quoi_faire": "Wave poussée et adversaire parti : pose Time Wall juste devant toi, puis vide ton chargeur sur le Guardian à travers.",
+  "erreur": "Rester quand ils reviennent : recule dès que ta vie descend.",
+  "details": "Tes balles qui passent dans le mur vont plus vite et font plus mal, et celles des ennemis s'arrêtent dedans. Lomein le fait à 4 minutes, quand l'adversaire rentre à la base, et repart en chargeant la Carbine.",
+  "pour": ["structures"],
+  "groupe": "Lane",
+  "niveau": "intermediaire",
+  "sources": [{"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 234, "quoi": "tirer sur le Guardian à travers"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 221, "quoi": "il vient de rentrer"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu tires à découvert : on te répond.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [50, 32], "pions": [["toi", 46, 43], ["sbires", 51, 30], ["ennemi", 60, 20, "Haze"]], "fleches": [["tir toi", 47, 37, 49.5, 15], ["tir ennemi", 57.5, 24, 48.5, 37]]}, {"ton": "bien", "legende": "Derrière ton mur, leurs balles s'arrêtent et les tiennes font plus mal.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [50, 32], "pions": [["toi", 49, 51], ["sbires", 52, 24]], "barres": [[42, 33, 57, 33]], "fleches": [["tir toi", 49.3, 42, 49.8, 15]], "textes": [[65, 34, "Ton mur"]]}]}
+ },
+ {
   "titre": "Sers-toi de la Carbine pour courir",
   "quoi_faire": "Pour fuir ou te replacer, active Kinetic Carbine et cours avec : elle donne 30 % de vitesse. Ne tire qu'au dernier moment.",
   "erreur": "Tirer tout de suite et perdre le bonus de vitesse.",
   "pour": ["morts"],
-  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 755, "quoi": "courir, tirer à la fin"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1190, "quoi": "dash, pas saut"}],
+  "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 755, "quoi": "courir, tirer à la fin"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1190, "quoi": "dash, pas saut"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 153, "quoi": "reculer avec la Carbine chargée"}],
   "details": "Fais un dash au moment où tu l'actives, plutôt qu'un saut : tu vas bien plus loin.",
   "groupe": "Survivre",
   "niveau": "intermediaire",
@@ -106,9 +128,9 @@
   "titre": "Charge ta Carbine cachée, sors pour tirer",
   "quoi_faire": "Commence à charger derrière un mur, puis décale-toi juste pour tirer.",
   "erreur": "Charger debout au milieu de la rue : tout le monde te tire dessus.",
-  "details": "Profite du temps de charge pour regarder la carte ou changer de place. Et ne tire pas trop vite : en fin de partie, une Carbine ratée laisse l'ennemi s'enfuir.",
+  "details": "Profite du temps de charge pour regarder la carte ou changer de place. Et ne tire pas trop vite : en fin de partie, une Carbine ratée laisse l'ennemi s'enfuir. Ça marche aussi sur la zipline : charge avant d'atterrir, et tire en arrivant sur le combat.",
   "pour": ["morts", "degats"],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 355, "quoi": "charger derrière un mur"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1245, "quoi": "bouger en chargeant"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1672, "quoi": "une Carbine ratée"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1730, "quoi": "finir les kills"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 355, "quoi": "charger derrière un mur"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1245, "quoi": "bouger en chargeant"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1672, "quoi": "une Carbine ratée"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1730, "quoi": "finir les kills"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 90, "quoi": "charger en bas des escaliers"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 150, "quoi": "changer d'angle, puis redescendre"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 434, "quoi": "charger sur l'arche, puis tirer"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 538, "quoi": "charger sur la zipline"}],
   "groupe": "Placement",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu charges en pleine route : il te voit et te tire dessus.", "lane": "bleue", "petit": true, "zoom": 1.7, "autour": [48, 56], "pions": [["toi", 53, 66], ["ennemi", 49, 42, "Haze"]], "fleches": [["tir ennemi", 49.8, 47.5, 52, 59.5]]}, {"ton": "bien", "legende": "Tu charges derrière le camion, puis tu sors et tu tires.", "lane": "bleue", "petit": true, "zoom": 1.7, "autour": [48, 56], "pions": [["toi", 45.7, 64.5], ["ennemi", 56, 43, "Haze"]], "fleches": [["toi", 48.5, 64.5, 52, 62], ["tir toi", 53, 59, 55.3, 49]], "textes": [[36, 57, "Camion", "bien"]]}], "film": {"lane": "bleue", "zoom": 1.7, "autour": [48, 56], "acteurs": {"toi": ["toi"], "haze": ["ennemi", "Haze"]}, "versions": [{"ton": "mal", "depart": {"toi": [53, 67], "haze": [49, 44]}, "etapes": [{"dit": "Tu charges ta Carbine au milieu de la rue.", "gestes": {"toi": "sort"}}, {"dit": "Haze te voit, et te tire dessus pendant que tu charges.", "tirs": [["haze", "toi"]], "vie": {"toi": 35}}]}, {"ton": "bien", "depart": {"toi": [48, 72], "haze": [56, 44]}, "etapes": [{"dit": "Passe derrière le camion et commence à charger.", "va": {"toi": [45.7, 65]}, "textes": [[36, 57, "Camion", "bien"]]}, {"dit": "Profite de la charge pour regarder la carte.", "gestes": {"toi": "sort"}, "textes": [[36, 57, "Camion", "bien"]]}, {"dit": "Décale-toi juste assez pour voir Haze.", "va": {"toi": [52, 63]}, "textes": [[36, 57, "Camion", "bien"]]}, {"dit": "Tire ta Carbine.", "tirs": [["toi", "haze", 0, 0.6]], "vie": {"haze": 45}, "textes": [[36, 57, "Camion", "bien"]]}]}]}}
@@ -175,8 +197,8 @@
   "quoi_faire": "Commence avec des objets d'arme pour la Carbine, puis passe aux bombes en fin de partie.",
   "erreur": "Rester sur la Carbine en fin de partie : l'ennemi la contre facilement avec Spellbreaker.",
   "pour": [],
-  "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 18, "quoi": "le début"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 43, "quoi": "le mid game"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 57, "quoi": "la fin"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 200, "quoi": "passer aux bombes"}],
-  "details": "Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando, et les chiffres ne le confirment pas. À partir du rang Ascendant, Echo Shard acheté entre 18 et 30 min gagne 49 % des parties (1 192 achats), contre 60 % avec les autres objets du même prix achetés au même moment. Pour les deux ensemble, 233 parties : trop peu pour conclure.",
+  "sources": [{"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 18, "quoi": "le début"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 43, "quoi": "le mid game"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 57, "quoi": "la fin"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 200, "quoi": "passer aux bombes"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1665, "quoi": "les dégâts en fin de partie"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 2341, "quoi": "les dégâts, partie perdue"}],
+  "details": "Conseil de décembre 2026 : un build peut changer au prochain patch. Les deux objets de fin sont le choix d'Ando, et les chiffres ne le confirment pas. À partir du rang Ascendant, Echo Shard acheté entre 18 et 30 min gagne 49 % des parties (1 192 achats), contre 60 % avec les autres objets du même prix achetés au même moment. Pour les deux ensemble, 233 parties : trop peu pour conclure. Lomein reste sur l'arme jusqu'au bout : dans deux parties de 30 et 37 minutes, une gagnée et une perdue, la Carbine fait 33 et 40 % de ses dégâts, le pistolet environ 30 %, la bombe moins de 10 %.",
   "groupe": "Objets",
   "niveau": "general",
   "schema": {"type": "paliers", "colonnes": [["Début de partie", ["Long Range", "Sharpshooter"], "Puis commence à bouger"], ["Milieu de partie", ["Express Shot", "Tankbuster"], "Pour la Carbine"], ["Fin de partie", ["Escalating Exposure", "Echo Shard"], "Pour les bombes"]]}
@@ -191,6 +213,28 @@
   "groupe": "Objets",
   "niveau": "general",
   "schema": {"type": "choix", "lignes": [["signe sortie", "Engager ou t’échapper", "Warp Stone", "Warp Stone"], ["signe vitesse", "Te déplacer tôt dans la partie", "Extra Stamina", "Extra Stamina"], ["signe balle", "Gros dégâts d’arme", "Metal Skin", "Metal Skin"]]}
+ },
+ {
+  "titre": "Fortitude : cache-toi 10 secondes, et ta vie remonte",
+  "quoi_faire": "Tu as Fortitude et tu es blessé : va dans une pièce en hauteur, sans tirer ni te montrer. Ressors quand ta vie est pleine.",
+  "erreur": "Continuer à jeter un œil dehors : le moindre dégât relance l'attente.",
+  "details": "Après 10 secondes sans dégât, l'objet rend un peu plus de 2 % de ta vie par seconde. Lomein passe de 1 147 à 2 327 points de vie en 15 secondes, sans rentrer à la base, ou casse des caisses pendant ce temps. À partir du rang Ascendant, 36 % des Paradox l'achètent, et gagnent autant qu'avec les autres objets du même prix achetés au même moment : un choix de confort.",
+  "sources": [{"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 701, "quoi": "caché, la vie remonte"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 648, "quoi": "des caisses en attendant"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 602, "quoi": "l'achat, à 10 minutes"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 686, "quoi": "en pleine rue : touché"}],
+  "pour": ["morts"],
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["couloir", "Cache-toi", "Hors de leur vue"], ["Fortitude", "Aucun dégât", "Pendant 10 secondes"], ["signe coeur", "Ta vie remonte", "Puis tu ressors"]]}
+ },
+ {
+  "titre": "Ton équipe finit l'objectif ? Ton mur à l'entrée",
+  "quoi_faire": "Walker, Mid Boss ou Patron presque tombé : pose Time Wall en travers du passage par où ils reviennent, puis continue de tirer.",
+  "erreur": "Garder ton mur pour attaquer, et laisser la porte ouverte.",
+  "details": "Le mur arrête leurs tirs. Un ennemi peut le traverser, mais il est ralenti, et réduit au silence dès la deuxième amélioration. Lomein le fait trois fois dans la même partie : devant un Walker, contre Victor au Mid Boss, puis à l'entrée du Patron pour finir la partie. Quand le Mid Boss est mort, le mur sert plutôt sur le Rejuvenator.",
+  "pour": ["structures"],
+  "groupe": "Objectifs",
+  "niveau": "intermediaire",
+  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1628, "quoi": "l'entrée du Patron fermée"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1132, "quoi": "contre Victor au Mid Boss"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1072, "quoi": "devant le Walker"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1752, "quoi": "la fosse tenue, deux kills"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1411, "quoi": "un mur avant de frapper la machine"}],
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ils reviennent par la porte pendant que vous tirez.", "decor": "dessus", "murs": [[0, 20, 36, 6], [64, 20, 36, 6]], "pions": [["image", 50, 56, "patron", 1.3], ["toi", 28, 42], ["allie", 72, 44, "Vyper"], ["ennemi", 42, 8, "Holliday"], ["ennemi", 58, 8, "Victor"]], "fleches": [["ennemi", 50, 14, 50, 40]]}, {"ton": "bien", "legende": "Ton mur arrête leurs tirs et les ralentit : vous finissez.", "decor": "dessus", "murs": [[0, 20, 36, 6], [64, 20, 36, 6]], "pions": [["image", 50, 56, "patron", 1.3], ["toi", 28, 42], ["allie", 72, 44, "Vyper"], ["ennemi", 42, 8, "Holliday"], ["ennemi", 58, 8, "Victor"]], "barres": [[37, 23, 63, 23, "Ton mur"]], "fleches": [["tir toi", 34, 46, 43, 52]]}]}
  },
  {
   "titre": "Au Mid Boss : mur sur le Rejuvenator, bombe dans la fosse",

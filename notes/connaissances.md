@@ -128,6 +128,23 @@
 - Preuve du 2026-11-01 : [Ghoul, 4:29](https://youtu.be/cf85nPXOSSQ?t=269), 125 % seul, 55 % à cinq
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : confirmé
 
+**Temps de retour après une mort : environ 8 s à 5 min, 18 s à 10, 39 s à 20 et 70 s à 30.**
+- Pourquoi : C'est la durée de la fenêtre pour prendre un objectif.
+- Quand : Après un combat gagné, compte ce temps avant de choisir.
+- Limites : C'est le milieu. Un joueur plus riche que l'équipe adverse attend plus longtemps : jusqu'à 57 s à 20 min et 90 s à 30 min pour un sur dix. Une partie de Lomein, de date inconnue, montre 50 s à 32 min : pas expliqué.
+- Preuve du 2026-11-11 : [Sport Guy, 2:11](https://youtu.be/gRLlR4H4g1A?t=131), 8, 18, 38 et 70 secondes
+- Preuve du 2026-12-30 : deadlock-api, 900 parties classées du 01/12 au 30/12/2026, Ascendant et plus, 8 s à 5 min (2 154 morts), 18 à 10 (2 276), 39 à 20 (2 357), 70 à 30 (1 296), 85 à 40 (180)
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+
+**Quand la première barre de vie du Patron tombe, ses défenseurs déjà morts reviennent 20 s plus tôt, mais jamais à moins de 10 s de la chute. Ceux qui meurent ensuite attendent le temps normal.**
+- Pourquoi : Les ennemis morts reviennent défendre plus vite que le chrono annoncé.
+- Quand : Fin de partie, plusieurs ennemis morts : enchaîne vite sur la deuxième barre, ou garde des forces pour leur retour.
+- Limites : Ne dit pas s'il vaut mieux prendre le Mid Boss avant : c'est l'avis d'une vidéo, pas une mesure. Ne pas reprocher d'avoir pris le Patron en premier.
+- Preuve du 2026-12-30 : notes de patch du 21/11/2024, lues par une recherche web, retours en cours réduits de 20 s, jamais sous 10 s
+- Preuve du 2026-12-30 : deadlock-api, 150 parties classées de décembre 2026, Ascendant et plus, vie seconde par seconde, 163 défenseurs morts à qui il restait 30 s ou plus : retour 19 à 20 s plus tôt que prévu ; ceux à qui il restait 12 à 30 s reviennent presque tous 10 à 13 s après la chute ; sans chute du Patron, retour à l'heure prévue
+- Preuve du 2026-12-15 : [DuckFilms, 12:44](https://youtu.be/AOprsvGL9Ag?t=764), Mid Boss d'abord, puis le Patron
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+
 **Une grosse caisse (Tough Crate) rapporte le double d'une petite, et revient 2 min 45 après.**
 - Pourquoi : Deux petites sur le chemin valent un détour vers une grosse.
 - Quand : À chaque trajet de caisses.
@@ -151,6 +168,15 @@
 - Preuve du 2026-12-29 : fiches du jeu (deadlock-api, generic-data), bonus « permanent_pickup », puis lv2 à 10 min et lv3 à 30 min
 - Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 0:22 et 18:50, bonus permanents qui montent avec le temps
 - Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
+
+**Fortitude rend 2,25 % de la vie maximale par seconde après 10 secondes sans dégât.**
+- Pourquoi : Il remplace un retour à la base.
+- Quand : Blessé, hors de combat : se cacher sans tirer jusqu'à la vie pleine.
+- Limites : Ne fait pas gagner plus que les autres objets du même prix. Rare sur Violet (3 %).
+- Preuve du 2026-12-30 : fiches du jeu (deadlock-api, items), délai de 10 s, 2,25 % par seconde, 375 points de vie
+- Preuve du 2026-12-30 : deadlock-api, Ascendant et plus, du 30/09 au 30/12/2026, Paradox : 36 % des parties, 49,8 % de victoires sur 13 247 achats, comme les autres objets du même prix achetés au même moment (écart -0,1, marge 0,9)
+- Preuve du 2026-12-30 : Helium sur Lomein (DvTj_lI8sRE), 11:41, caché dans une pièce, de 1 147 à 2 327 points de vie en 15 secondes
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
 
 ## Probable
 
@@ -222,6 +248,7 @@
 - Limites : Un joueur sur cinq l'achète à haut niveau.
 - Preuve du 2026-12-20 : [Ando, 4:31](https://youtu.be/OBudvZQlCpc?t=271), un des meilleurs objets sur elle
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 20,5 % des parties, en hausse depuis le 30/09 (12,5 %) ; du 31/10 au 28/12, acheté de 15 à 25 min : 48,6 % sur 2 654 achats, contre 50,2 % pour les autres objets du même prix achetés au même moment
+- Preuve du 2026-12-30 : Helium sur Lomein (DvTj_lI8sRE), 26:34 et 29:25, Swap puis Warp Stone aussitôt, pour sortir du groupe ennemi, deux fois
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
 
 **Metal Skin aide Paradox contre une équipe qui fait surtout des dégâts d'arme.**
@@ -246,20 +273,6 @@
 - Limites : Compté dix secondes avant la première mort, à moins de 40 m du combat : une approche. Les équipes et les adversaires ne sont pas les mêmes. Rien ne prouve que ces combats soient bons à prendre.
 - Preuve du 2026-12-28 : deadlock-api, parties classées depuis le 29/09/2026, Combats à moins nombreux par 10 min après la lane : 1,29 chez des pros reconnus (381 parties), 1,17 chez les autres joueurs de ces parties, 1,00 au niveau du joueur (150 parties). Gagnés : environ un sur trois chez les pros, un sur quatre au niveau du joueur, contre 69 % et 60 % quand on n'est pas moins nombreux
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
-
-**Temps de retour après une mort : environ 8 s à 5 min, 18 s à 10, 38 s à 20 et 70 s à 30.**
-- Pourquoi : C'est la durée de la fenêtre pour prendre un objectif.
-- Quand : Après un combat gagné, compte ce temps avant de choisir.
-- Limites : Une seule vidéo, d'avant les patchs de fin novembre. Les plus riches attendent plus longtemps.
-- Preuve du 2026-11-11 : [Sport Guy, 2:11](https://youtu.be/gRLlR4H4g1A?t=131), 8, 18, 38 et 70 secondes
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
-
-**Avant de faire tomber le Patron, prendre le Mid Boss s'il est disponible : la chute du Patron raccourcit les retours ennemis.**
-- Pourquoi : L'ennemi reviendrait plus vite pour un dernier combat.
-- Quand : Fin de partie, Mid Boss encore là.
-- Limites : Une seule vidéo ; la règle n'est pas vérifiée, donc pas de conseil sur le site.
-- Preuve du 2026-12-15 : [DuckFilms, 12:44](https://youtu.be/AOprsvGL9Ag?t=764), Mid Boss d'abord, puis le Patron
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
 
 **Très en retard, on peut laisser le premier Rift et prendre un Walker de l'autre côté ; le deuxième, presque jamais.**
 - Pourquoi : Le gagnant du deuxième Rift enchaîne souvent sur le Mid Boss.
@@ -298,6 +311,31 @@
 - Preuve du 2026-12-03 : [Average, 8:24](https://youtu.be/-lL1fJ9zhVw?t=504), wave poussée : le défenseur doit aller au Walker, sans savoir où tu es
 - Preuve du 2026-12-29 : deadlock-api, décembre 2026, 90 parties de Lomein, 1 933 choix entre wave et camp, contre 826 joueurs Emissary et Oracle sur les mêmes héros. Après une wave : camp 29 % contre 25, retour à la base 5 % contre 11. En retard de plus de 2 000 souls, leurs waves poussées sont dans la moitié ennemie 32 % du temps contre 20
 - Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : inchangé
+
+**L'équipe qui n'a pas tué le Mid Boss prend quand même 17 % des Rejuvenators, et moins souvent quand ses joueurs sont morts.**
+- Pourquoi : Le Rejuvenator descend après la mort du boss : un seul ennemi vivant peut sauter dessus.
+- Quand : Mid Boss : tuer d'abord, puis garder un stun pour l'entrée de la fosse.
+- Limites : Les équipes ne sont pas les mêmes d'un cas à l'autre : le lien avec le nombre de morts n'est pas la preuve d'une cause.
+- Preuve du 2026-12-30 : deadlock-api, 900 parties classées du 01/12 au 30/12/2026, Ascendant et plus, 1 837 Mid Boss, 314 Rejuvenators pris par l'autre équipe : 32 % quand aucun ennemi n'est mort (140 cas), 26 % avec un mort, 20 % avec deux, 12 % avec trois, 4 % avec quatre ou plus (408 cas)
+- Preuve du 2026-12-30 : Helium sur Lomein (IibNGGJN1eU), 19:26, Holliday saute pour le voler, Vyper avait gardé son ult pour elle
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+
+**L'ult de Seven (Storm Cloud) ne blesse pas un ennemi hors de sa vue.**
+- Pourquoi : Un mur ou un toit suffit à l'annuler.
+- Quand : Dès qu'il s'envole : derrière un mur, puis reprendre le combat.
+- Limites : Il grandit avec le temps et les améliorations : sortir de la zone peut prendre trop longtemps, le mur est plus sûr.
+- Preuve du 2026-12-30 : fiches du jeu (deadlock-api, items), aucun dégât hors de la ligne de vue
+- Preuve du 2026-12-30 : Helium sur Lomein (IibNGGJN1eU), 25:07, « on ne gagne pas ce combat avec l'ult de Seven » ; Lomein reste et meurt
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+
+**Time Wall de Paradox arrête les tirs ennemis et rend les tirs alliés plus rapides et plus forts ; les ennemis, eux, passent, ralentis.**
+- Pourquoi : Il protège une équipe qui finit un objectif, sans fermer vraiment la porte.
+- Quand : En lane, devant un Guardian sans défenseur. Plus tard, en travers de l'entrée pendant que l'équipe finit un objectif.
+- Limites : Le silence ne vient qu'avec la deuxième amélioration.
+- Preuve du 2026-12-30 : fiches du jeu (deadlock-api, items), arrête projectiles et balles, ralentit brièvement ceux qui le touchent ; amélioration 2 : silence de 2,3 s
+- Preuve du 2026-12-30 : Helium sur Lomein (IibNGGJN1eU), 17:52, 18:52 et 27:08, posé trois fois devant l'entrée d'un objectif
+- Preuve du 2026-12-30 : Helium sur Lomein (DvTj_lI8sRE), 3:54, tire sur le Guardian à travers son mur
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
 
 ## Déduit
 
