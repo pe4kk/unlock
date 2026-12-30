@@ -47,22 +47,33 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
   async function trouver(saisie) {
     const long = /\b(7656\d{13})\b/.exec(saisie)?.[1], court = /^\d{5,10}$/.test(saisie) ? Number(saisie) : null;
     if (long || court) return demander(`/players/steam?account_ids=${court ?? Number(BigInt(long) - 76561197960265728n)}`);
-    const nom = /\/id\/([^/?#]+)/.exec(saisie)?.[1] ?? saisie, pareil = j => j.personaname?.toLowerCase() === nom.toLowerCase();
-    return (await demander(`/players/steam-search?search_query=${encodeURIComponent(nom)}`)).sort((a, b) => pareil(b) - pareil(a)).slice(0, 8);
+    const nom = /\/id\/([^/?#]+)/.exec(saisie)?.[1] ?? saisie, bas = nom.toLowerCase();
+    const pareil = j => j.profileurl?.toLowerCase().split("/id/")[1]?.replace("/", "") === bas && nom !== saisie ? 2 : j.personaname?.toLowerCase() === bas ? 1 : 0;
+    // Sans ce 0, le service cache ceux qui ont joué moins de 5 parties en 30 jours. Il renvoie 100 joueurs, les plus actifs d'abord.
+    return (await demander(`/players/steam-search?min_matches_played_last_30d=0&search_query=${encodeURIComponent(nom)}`)).sort((a, b) => pareil(b) - pareil(a));
   }
-  // L'icône du rang de chaque joueur trouvé, à droite de son nom, et le chiffre de sa division en clair : celui dessiné sur l'icône est trop petit au téléphone. Elle vient de deadlock-api.com ; si elle manque, le nom du rang est écrit. Tout arrive après la liste ; s'il manque, la liste marche quand même.
+  // L'icône du rang de chaque joueur trouvé, à droite de son nom, avec sa division dessinée dessus. Elle vient de deadlock-api.com ; si elle manque, le rang est écrit. Il arrive après la liste ; s'il manque, la liste marche quand même.
   const RANGS = ["", "Initiate", "Seeker", "Acolyte", "Sentinel", "Mystic", "Ritualist", "Emissary", "Oracle", "Phantom", "Ascendant", "Eternus"];
   function iconeDuRang(rang, division) {
-    const nom = RANGS[rang], i = Object.assign(el("img", ""), {alt: nom, title: `${nom} ${division}`, width: 52, height: 52});
+    const nom = `${RANGS[rang]} ${division}`, i = Object.assign(el("img", ""), {alt: nom, title: nom, width: 52, height: 52});
     i.onerror = () => i.replaceWith(nom);
     i.src = `${API}/assets/ranks/${rang}/${division}/image?format=webp`;
-    return [i, el("b", "", String(division))];
+    return i;
   }
   async function mettreLesRangs(cases) {
     try {
       for (const {account_id, rank, subrank} of await demander(`/players/rank?account_ids=${[...cases.keys()].join(",")}`))
-        cases.get(account_id)?.append(...RANGS[rank] ? iconeDuRang(rank, subrank) : rank === 0 ? ["Sans rang"] : []);
+        cases.get(account_id)?.append(RANGS[rank] ? iconeDuRang(rank, subrank) : rank === 0 ? "Sans rang" : "");
     } catch { /* pas de rang : le nom et l'image suffisent */ }
+  }
+  // Huit joueurs à la fois : pour un pseudo courant, le bon peut être loin.
+  function ajouterDesJoueurs(liste, joueurs) {
+    const rangs = new Map(joueurs.slice(0, 8).map(j => [j.account_id, el("small", "rang-joueur")])), suite = joueurs.slice(8);
+    const lignes = joueurs.slice(0, 8).map(j => bouton("joueur", () => choisir({id: j.account_id, nom: j.personaname}), Object.assign(el("img", ""), {src: j.avatarmedium, alt: "", width: 48, height: 48}), el("span", "", j.personaname), rangs.get(j.account_id)));
+    liste.append(...lignes);
+    if (suite.length) { const plus = bouton("second", () => { plus.remove(); ajouterDesJoueurs(liste, suite)?.focus({preventScroll: true}); }, "Voir plus de joueurs"); liste.append(plus); }
+    if (lignes.length) mettreLesRangs(rangs);
+    return lignes[0];
   }
   function formulaire() {
     const champ = Object.assign(el("input", ""), {id: "pseudo", type: "search", placeholder: "Pseudo Steam", autocomplete: "off", autocapitalize: "off", spellcheck: false, enterKeyHint: "search"});
@@ -78,9 +89,7 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
       try {
         const joueurs = await trouver(saisie);
         dit.textContent = joueurs.length ? "Lequel es-tu ?" : "Personne avec ce pseudo. Vérifie les lettres, ou colle l'adresse de ton profil Steam.";
-        const rangs = new Map(joueurs.map(j => [j.account_id, el("small", "rang-joueur")]));
-        liste.replaceChildren(...joueurs.map(j => bouton("joueur", () => choisir({id: j.account_id, nom: j.personaname}), Object.assign(el("img", ""), {src: j.avatarmedium, alt: "", width: 48, height: 48}), el("span", "", j.personaname), rangs.get(j.account_id))));
-        if (joueurs.length) mettreLesRangs(rangs);
+        ajouterDesJoueurs(liste, joueurs);
       } catch (e) { dit.textContent = navigator.onLine === false || e instanceof TypeError ? "Pas de connexion. Vérifie ton Internet, puis réessaie." : "Le service qui cherche les joueurs est en panne. Ce n'est pas ton pseudo : réessaie dans un moment."; }
     };
     return el("section", "tuile large", el("h2", "grand", "Vois tes propres parties"), el("p", "", "Donne ton pseudo Steam une seule fois. Unlock lit tes 100 dernières parties et te dit lesquelles revoir."), f, dit, liste,
