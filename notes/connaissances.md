@@ -43,9 +43,10 @@
 **L'urne apparaît à 10:00, puis toutes les 5 minutes.**
 - Pourquoi : Elle rapporte 250 souls, plus 70 par minute, à celui qui la dépose.
 - Quand : Un allié peut t'accompagner sur tout le trajet.
-- Limites : Le « quand » est déduit.
+- Limites : Le « quand » est déduit. La première est toujours sur la lane jaune, puis elle alterne avec la verte : dit par un joueur et par un guide, pas encore vu dans des parties.
 - Preuve du 2026-10-12 : [Average, 19:38](https://youtu.be/gqufCrjMaOY?t=1178), urne à 10:00 (tableau lu à l'image)
 - Preuve du 2026-06-30 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/688635449342692003), apparition à 10, 15, 20, 25 minutes
+- Preuve du 2026-12-30 : [guide Mobalytics](https://mobalytics.gg/deadlock/guides/spirit-urn), la première côté jaune à 10:00, puis alternance avec la verte (guide d'octobre 2026, lu par une recherche web)
 - Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
 
 **Les camps de jungle moyens apparaissent à 5:00.**
