@@ -68,7 +68,7 @@ Si tu lui as pris la moitié de sa vie et que tu descends plus vite que lui, rec
 
 Pare quand l'ennemi est assez près pour te frapper, pas avant.
 
-**Détails :** Le parry sert surtout quand on te surprend dans une petite pièce, comme un shop.
+**Détails :** Pense aussi au parry quand on te surprend dans une petite pièce, comme un shop.
 
 **Erreur fréquente :** Parer trop tôt, ou juste après avoir éloigné l'ennemi.
 
@@ -132,7 +132,7 @@ Achète un objet contre ses dégâts et demande à ton équipe d'en faire autant
 
 Quand Seven ou Victor lance son ult, passe derrière un mur et reviens quand il est fini. Quand tu entends celui d'Ivy, entre dans un bâtiment.
 
-**Détails :** L'ult de Seven ne touche que ceux qu'il voit. Celui d'Ivy lui permet de lâcher quelqu'un sur toi. Ne poursuis pas Victor presque mort dans un couloir si son ult est prêt : il le ramène à la vie.
+**Détails :** L'ult de Seven ne touche que ceux qu'il voit. Celui d'Ivy lui permet de lâcher un allié sur toi. Ne poursuis pas Victor presque mort dans un couloir si son ult est prêt : il le ramène à la vie.
 
 **Erreur fréquente :** Rester au coin du mur pour continuer à tirer : Lomein y meurt sous l'ult de Seven, pour 84 secondes d'attente.
 

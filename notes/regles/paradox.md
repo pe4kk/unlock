@@ -109,7 +109,7 @@ Lance Pulse Grenade à tes pieds, fais Paradoxical Swap pour amener l'ennemi ded
 
 Garde Pulse Grenade pour nettoyer la wave d'un coup, et vise pour toucher un héros en même temps.
 
-**Détails :** Lance-la quand les sbires sont serrés contre un mur ou un angle.
+**Détails :** Lance-la quand les sbires sont serrés.
 
 **Erreur fréquente :** La lancer au hasard : elle est longue à revenir, et l'ennemi pousse pendant ce temps.
 
@@ -155,7 +155,7 @@ Quand ta wave est poussée et que l'adversaire est parti, pose Time Wall devant 
 
 Active Kinetic Carbine et cours avec : elle donne 25 % de vitesse. Ne tire qu'à la fin.
 
-**Détails :** Fais un dash au moment où tu l'actives, plutôt qu'un saut : tu vas plus loin.
+**Détails :** Attends qu'elle soit active pour faire ton dash, sinon tu n'as pas le bonus. Un dash au sol vaut mieux qu'un double saut.
 
 **Erreur fréquente :** Tirer tout de suite et perdre le bonus de vitesse.
 
@@ -171,7 +171,7 @@ Active Kinetic Carbine et cours avec : elle donne 25 % de vitesse. Ne tire qu'à
 
 Commence à charger derrière un mur, puis décale-toi pour tirer.
 
-**Détails :** Tu peux aussi charger sur la zipline avant d'arriver sur un combat. En fin de partie, prends le temps de viser : une Carbine ratée laisse l'ennemi s'enfuir.
+**Détails :** Tu peux aussi charger sur la zipline avant d'arriver sur un combat. Une Carbine ratée laisse souvent l'ennemi s'enfuir.
 
 **Erreur fréquente :** Charger debout au milieu de la rue.
 
@@ -231,7 +231,7 @@ Laisse un héros comme Drifter dépenser sa mobilité, puis lance ton combo.
 
 Quand un ennemi entre dans ta base et que tes alliés reviennent, reste dans ton spawn et prends-le au Swap.
 
-**Détails :** Il arrive au milieu de tes alliés, et ta base le blesse aussi.
+**Détails :** Il arrive au milieu de tes alliés.
 
 **Erreur fréquente :** Sortir l'affronter seul avant le retour de ton équipe.
 
