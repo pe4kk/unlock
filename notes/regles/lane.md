@@ -89,7 +89,7 @@ Avant un trade, cherche ce que tu as de plus que lui : vie, ult, objet, souls, o
 
 Au chargement, regarde les héros de ta lane et décide si tu gagnes de près ou de loin. Au départ, vérifie sur la carte qui va où, et dis-le à ton allié : les lanes changent parfois.
 
-**Détails :** Paradox tire de loin : garde tes distances, surtout contre un gros héros comme Billy, facile à toucher. Violet se bat de plus près, d'après Shotty.
+**Détails :** Paradox tire de loin : garde tes distances, surtout contre un gros héros comme Billy, facile à toucher.
 
 **Erreur fréquente :** T'approcher avec un héros qui tire de loin : tu perds ton avantage de portée.
 
@@ -120,9 +120,9 @@ Si vous perdez 100 PV chacun, celui qui récupère le plus vite y gagne. Répèt
 
 *Intermédiaire · Plusieurs sources*
 
-Tire sur Rat King de loin en début de partie : il y est faible. Recule quand il pose son ult, qui frappe à 16 m autour de son drapeau. Ne dispute pas un petit camp de près à Billy ou à Shiv.
+Tire sur Rat King en début de partie : il y est faible. Recule quand il pose son ult, qui frappe à 16 m autour de son drapeau. Ne dispute pas un petit camp de près à Billy ou à Shiv.
 
-**Détails :** Si les rats de Rat King te collent, un dash suffit pour t'en défaire. Ces vidéos datent d'octobre 2026.
+**Détails :** Si les rats de Rat King te collent, un dash t'aide à t'en défaire. Ces vidéos datent d'octobre 2026.
 
 **Erreur fréquente :** Jouer de la même façon contre tous les héros.
 
@@ -194,7 +194,7 @@ Une fois ta wave morte, passe derrière ton Guardian et casse les caisses d'un c
 
 **Détails :** Environ 200 souls en 12 secondes, mesuré sur 19 passages avant 10 minutes, dans 11 parties Eternus de décembre 2026. Certaines caisses sont en hauteur. Il n'y a pas de healing bat sur ce trajet : si tu es blessé, va plutôt vers une side lane.
 
-**Erreur fréquente :** Prendre les caisses du théâtre ou du tunnel de la lane voisine : elles reviennent à ton allié.
+**Erreur fréquente :** Prendre les caisses du théâtre de la lane voisine : elles reviennent à ton allié.
 
 **Corrige :** souls des caisses à 9 min, souls à 9 min
 
@@ -209,7 +209,7 @@ Une fois ta wave morte, passe derrière ton Guardian et casse les caisses d'un c
 
 Si tu as ta vie et la main sur la lane, prends deux ou trois caisses et reviens. Si tu es blessé et que ton allié peut tenir seul, fais un tour plus long par les healing bats. Préviens-le avant de partir.
 
-**Détails :** Avant 9 minutes, un passage rapporte le plus souvent une centaine de souls. Un tour de 300 souls ou plus prend autour de 40 secondes, plus d'une wave (11 parties Eternus). Avec Healing Rite ou de la régénération, ta vie remonte pendant le tour. Si les ennemis sont blessés et pas toi, reste et tire sur leur Guardian : pendant ton absence, ils se soignent.
+**Détails :** Avant 9 minutes, un passage rapporte le plus souvent une centaine de souls. Un tour de 300 souls ou plus prend autour de 40 secondes, plus d'une wave (11 parties Eternus). Avec Healing Rite ou de la régénération, ta vie remonte pendant le tour. Si les ennemis sont blessés et pas toi, reste et tire sur leur Guardian : il ne récupère pas sa vie.
 
 **Erreur fréquente :** Partir longtemps alors que tu pouvais mettre la pression.
 
@@ -249,7 +249,7 @@ Frappe la grosse d'un coup de poing chargé, et tire sur la petite d'à côté p
 
 Avant de partir vers une autre lane, tue leur wave pour que la tienne avance vers leur Guardian.
 
-**Détails :** Midknight conseille de tourner surtout avant 5 minutes. À 10 minutes, quitter ta lane sans prendre un Guardian en échange ne rapporte pas assez.
+**Détails :** Midknight conseille de tourner surtout avant 5 minutes. À 10 minutes, si les deux Guardians de ta lane tiennent encore, partir sans rien prendre en échange ne rapporte pas assez.
 
 **Erreur fréquente :** Partir en laissant leur wave arriver : tu perds ses souls et ton Guardian prend des dégâts.
 
@@ -372,7 +372,7 @@ Reste derrière ton Guardian et tue les sbires un par un, le plus vite possible.
 
 Dépense tes souls, tue la wave vers 4:50, et sois au pont à 5:00. Une fois le bonus pris, va aider la side lane d'à côté : ta wave est déjà loin.
 
-**Détails :** Ce bonus vaut à peu près un objet à 1 600 souls. Si tu arrives par le toit au-dessus du pont, saute juste après le bord : le conduit d'air s'entend de loin. S'ils l'ont pris, joue en retrait jusqu'à ce qu'il se termine.
+**Détails :** Ce bonus vaut à peu près un objet à 1 600 souls. Si tu arrives par le toit au-dessus du pont, saute juste après le bord au lieu de prendre le conduit d'air. S'ils l'ont pris, joue en retrait jusqu'à ce qu'il se termine.
 
 **Erreur fréquente :** Arriver après eux, ou avec beaucoup de souls en poche.
 
@@ -582,7 +582,7 @@ Pousse la wave, avance avec elle et tire sur le Guardian. Fais-le aussi chaque f
 
 Si tu ne peux ni les battre ni sauver ton Guardian, et que ton allié peut tenir seul sans mourir, pars attaquer une autre lane. Il prend toutes les souls de la wave.
 
-**Détails :** Repère d'AVG : si ton Guardian doit tomber dans les 2 minutes même avec toi, pars. Dans son exemple, l'allié resté seul finit avec 600 souls d'avance sur ses deux adversaires.
+**Détails :** Repère d'AVG : si ton Guardian doit tomber dans les 2 minutes même avec toi, pars. Dans son exemple, l'allié resté seul a 600 souls de plus que chaque adversaire au bout d'1 min 30, puis meurt et en perd une partie.
 
 **Erreur fréquente :** Attendre sous ton Guardian en perdant un peu plus à chaque wave.
 
@@ -656,7 +656,7 @@ Si l'un de vous peut vider la wave seul sans prendre trop de dégâts, il reste.
 
 Attends que trois ou quatre sbires soient serrés, puis lance-la au centre.
 
-**Détails :** Au mid, ils restent groupés. Sur les side lanes, ils s'écartent autour des piliers : attends un coin de mur où ils se serrent.
+**Détails :** Au mid, ils restent groupés. Sur les side lanes, ils s'écartent autour des piliers.
 
 **Erreur fréquente :** La lancer sur un sbire isolé, et finir toute la wave au tir.
 
@@ -703,7 +703,7 @@ Pousse ta wave pour les occuper, prends leurs caisses les plus proches, puis res
 
 *Général · Plusieurs sources*
 
-Dès 800 souls, pousse ta wave et passe au shop de ta lane. Choisis selon ce que tu veux faire : Monster Rounds pour les waves et le Guardian, Headshot Booster pour les headshots, Mystic Burst pour les compétences.
+Dès 800 souls, pousse ta wave et passe au shop de ta lane. Choisis selon ce que tu veux faire : Monster Rounds pour les waves et le Guardian, Headshot Booster pour les headshots, Mystic Burst pour les compétences. Si tu prends déjà beaucoup de dégâts, commence par Extra Regen ou Healing Rite.
 
 **Détails :** Plus tu achètes tôt, plus l'objet te sert longtemps. Rebuttal n'est utile que si tu réussis tes parrys. Tous coûtent 800 souls.
 
@@ -742,7 +742,7 @@ Vas-y seulement s'il est presque mort et si ton héros sait fuir ou encaisser. S
 
 S'ils laissent leurs sbires près de chez eux sans pousser, attends ton allié avant d'aller chercher tes souls.
 
-**Détails :** Ils le font souvent quand ton allié est parti aux caisses.
+**Détails :** Cela arrive par exemple quand ton allié est parti aux caisses.
 
 **Erreur fréquente :** T'avancer seul pour quelques sbires : tu es loin de ton Guardian, et ils sont deux.
 
