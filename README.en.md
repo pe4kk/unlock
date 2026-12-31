@@ -32,8 +32,8 @@ If something goes wrong: `donnees\journal.txt`.
 
 ## During the game: a pop-up at each death
 
-It says what went wrong between your previous death and this one: alone on their side, outnumbered, unspent souls, unused ult,
-farming too slowly, no structure hit. Two settings, only once:
+It says what went wrong between your previous death and this one: alone on their side, a lot of unspent souls, already
+low on health, farming too slowly, too far from your team's fights. Two settings, only once:
 
 1. Steam > right-click Deadlock > Properties > Launch options: type `-condebug`. The game then keeps a log, where Unlock reads
    your match number.
@@ -43,7 +43,7 @@ Good to know:
 
 - The pop-up arrives **about 35 seconds after the death**: that is the delay of the spectator broadcast.
 - It never takes the mouse or the keyboard, and goes away by itself. To turn it off or move it: the Settings.
-- **Many games aren't broadcast**: on 31 December 2026, about one in three was, out of 27 tried. Without a broadcast there is no
+- **Not every game is broadcast**: on 31 December 2026, 9 out of 14 were, sometimes after a one-minute wait. Without a broadcast there is no
   pop-up; the game is analysed afterwards, as usual.
 - It only talks about what has already happened to you, never about where enemies are now. Valve hasn't published a rule on
   this kind of tool for Deadlock (checked on 31 December 2026), and the Steam agreement lets it act against anything that gives an unfair

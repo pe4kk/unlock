@@ -616,7 +616,7 @@ class Compagnon:
                 "titre": f"{mort['temps']}, tué par {tueur}" if tueur else f"Mort à {mort['temps']}",
                 "sous_titre": (mort["lieu"] or "").capitalize(), "carte": mort["carte"], "sud": mort["sud"],
                 "points": mort["points"] or [RIEN.get(faits.get("verdict"), RIEN[None])], "rien": not mort["points"],
-                "pied": mort["conseil"]["titre"] if mort["conseil"] and self.deja.count(mort["conseil"]["titre"]) < 2 else "",  # le même conseil une seule fois par partie
+                "pied": mort["conseil"]["titre"] if mort["points"] and mort["conseil"] and self.deja.count(mort["conseil"]["titre"]) < 2 else "",  # rien à corriger, rien à lire ; et le même conseil une seule fois par partie
                 "duree": reglages.get("duree", 14)}
         if reglages.get("popup", True):
             try:

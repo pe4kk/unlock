@@ -116,12 +116,12 @@ class Morts(unittest.TestCase):
         self.assertEqual(self.titres(), ["Seul contre 2 chez eux", "1\u202f800 souls non dépensées"])
         self.assertLess(m["carte"][1], 0.5)  # moitié nord de la carte
 
-    def test_ultime_pret_et_vie_basse(self):
+    def test_vie_basse_et_ult_garde(self):
         self.p.etat[1] |= {"ultime_fin": 700, "vie": 300}
         self.p.metres[2] = (0, 100)
         self.p.avancer(700, 760)
         self.p.mourir(760)
-        self.assertEqual(self.titres(), ["Déjà à 30 % de vie", "Ton ult était prêt"])
+        self.assertEqual(self.titres(), ["Déjà à 30 % de vie"])
 
     def test_vie_au_dela_de_la_vie_de_base(self):
         """La vie maximale compte les objets et les niveaux : 300 sur 3000, c'est 10 %."""
@@ -151,8 +151,7 @@ class Morts(unittest.TestCase):
         self.p.avancer(780, 1100)
         self.p.mourir(1100)
         self.assertEqual(self.p.morts[1]["gains"], {"valeur": 500, "structures": 0, "kills": 0, "assists": 0})
-        self.assertEqual(self.titres(), ["92 souls par minute", "5 kills de ton équipe, 0 avec toi",
-                                         "Aucune structure frappée en 5 min"])
+        self.assertEqual(self.titres(), ["92 souls par minute", "5 kills de ton équipe, 0 avec toi"])
         self.p.etat[1] |= {"vivant": True, "vie": 1000}
         self.p.avancer(1112, 1120)
         self.p.mourir(1120)

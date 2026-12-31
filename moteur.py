@@ -107,12 +107,12 @@ def points(faits):
         elif allies == 0 and f.get("chez_eux") and (ennemis or verdict):
             dire("isolee", f"Seul contre {ennemis} chez eux" if ennemis > 1 else "Seul en zone ennemie",
                  "Compté 10 s avant ta mort. Avance seulement si un allié peut te rejoindre.")
-    if f.get("souls", 0) >= 1600 and f.get("part_souls", 0) >= 15:
+    # Un quart de ta richesse : après 10 min, ces morts sont à peu près deux fois plus rares à très haut niveau (5 parties contre 8, 31 décembre 2026). À 15 %, l'écart est faible.
+    if f.get("souls", 0) >= 1600 and f.get("part_souls", 0) >= 25:
         dire("souls20", f"{milliers(f['souls'])} souls non dépensées", "Achète avant de repartir te battre.")
     if duree > 15 and 0 < f.get("vie", 100) < 40 and f.get("verdict") != "echangee":  # rester avec peu de vie a payé cette fois
         dire("morts", f"Déjà à {round(f['vie'])} % de vie", "C'était 15 s avant ta mort. Recule plus tôt.")
-    if f.get("ultime"):
-        dire("participation", "Ton ult était prêt", "Tu ne l'as pas utilisé dans ce combat.")
+    # Ni l'ult gardé, ni l'absence de structure frappée : aussi fréquents à très haut niveau dans ces mêmes parties.
     if duree >= 180:
         if f.get("part_farm", 100) < 70:
             dire("souls20" if seconde > analyse.BILAN_DE_LANE else "souls9",
@@ -121,9 +121,6 @@ def points(faits):
         kills, avec_moi = f.get("kills_equipe", 0), f.get("kills_moi", 0)
         if kills >= 4 and avec_moi < 0.25 * kills:
             dire("participation", f"{kills} kills de ton équipe, {avec_moi} avec toi", "Rejoins les combats plus tôt.")
-        if f.get("structures", 1) <= 0 and seconde >= 12 * 60 and duree >= 240:
-            dire("structures", f"Aucune structure frappée en {round(duree / 60)} min",
-                 "Après un combat gagné, tape un Walker ou un Guardian.")
     return trouves[:POINTS]
 
 
