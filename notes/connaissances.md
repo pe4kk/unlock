@@ -66,6 +66,7 @@
 - Preuve du 2026-10-12 : [Average, 19:38](https://youtu.be/gqufCrjMaOY?t=1178), environ 12:00 (tableau lu à l'image)
 - Preuve du 2026-06-30 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/688635449342692003), départ variable d'une minute, annonce 25 secondes avant, puis toutes les 7 minutes environ
 - Preuve du 2026-12-31 : un replay classé du 29/12/2026 (deadlock-api), premier Rift à 11:38, les suivants à 17:47, 25:45 et 32:35, soit 6 à 8 minutes d'écart
+- Preuve du 2026-12-28 : [Nathan (Skill Capped), 12:55](https://youtu.be/PVwiEUFzBS0?t=775), premier Rift vers 11 minutes
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 **Les camps de jungle moyens apparaissent à 5:00.** [camps-moyens-5-min]
@@ -294,6 +295,16 @@
 - Preuve du 2026-12-31 : un replay classé du 29/12/2026 (deadlock-api), tué à 23:42, retour annoncé pour 30:42
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Les points de capacité arrivent à des souls fixes, comptées sur la richesse totale : le 8e à 6 600 (un sort au maximum), le 11e à 9 000 (un sort au maximum et deux améliorations d'un autre).** [points-capacite]
+- Sorte : règle, économie
+- Pourquoi : Un sort au maximum est souvent un gros saut de puissance.
+- Quand : Tout près d'un seuil : prendre une wave ou un camp, puis aller se battre.
+- Limites : Le « quand » vient de la vidéo, pas d'une mesure. Tous les seuils, du 1er au 12e point : 800, 1 500, 2 600, 3 200, 4 500, 5 200, 5 900, 6 600, 7 400, 8 200, 9 000, 9 800.
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api, heroes), seuils identiques pour tous les héros, à 600 souls près : les fiches ne comptent pas les 600 du départ
+- Preuve du 2026-12-31 : deadlock-api, 504 parties classées Eternus et 560 Emissary ou Oracle, du 01/12 au 20/12/2026, points de capacité prévus par ces seuils : exacts dans 98 % des 117 192 relevés, à un point près dans les autres
+- Preuve du 2026-12-28 : [Nathan (Skill Capped), 11:23](https://youtu.be/PVwiEUFzBS0?t=683), 8e point à 6,6k souls, 11 points à 9k
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Probable
 
 **Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond.** [melee-sbires]
@@ -515,6 +526,31 @@
 - Quand : Les 42 héros sont dans notes/fiche/heros.md.
 - Limites : Des achats, pas des dégâts. Une habitude, à refaire après un gros patch.
 - Preuve du 2026-12-31 : deadlock-api, Phantom et plus, du 01/12 au 21/12/2026, parts de 40 267 parties de Haze, 28 859 de Venator, 28 577 de Paradox et 11 764 de Violet
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Après 9 min, les Eternus gardent un peu moins de souls sans les dépenser que les Emissary et Oracle (14 % de leur richesse contre 16) et en perdent moins à chaque mort (238 contre 285).** [souls-non-depensees]
+- Sorte : mesuré, économie
+- Pourquoi : Des souls gardées ne rendent pas plus fort, et les fraîches tombent à la mort.
+- Quand : Assez de souls pour le prochain objet : passer au shop avant le combat.
+- Limites : Un petit écart, qui se voit sur beaucoup de parties et pas sur une seule. Rien ne prouve qu'il fait gagner. Relevés toutes les quelques minutes, entre 9 et 30 min. Les Eternus meurent plus souvent (2,2 fois par 10 min contre 1,8) : les parties ne se ressemblent pas.
+- Preuve du 2026-12-31 : deadlock-api, 504 parties classées Eternus et 560 Emissary ou Oracle, du 01/12 au 20/12/2026, à héros égal : part non dépensée plus basse chez les Eternus pour 42 héros sur 42 ; souls perdues par mort plus basses pour 39 sur 42 ; autant d'achats par 10 min (5,1 contre 5,0)
+- Preuve du 2026-12-28 : [Nathan (Skill Capped), 7:53](https://youtu.be/PVwiEUFzBS0?t=473), garder les souls non dépensées et les souls fraîches le plus près possible de zéro
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Pousser la wave dès qu'elle arrive laisse ensuite le choix : caisses, structure, combat ou camp ennemi.** [wave-des-son-arrivee]
+- Sorte : avis, lane
+- Pourquoi : Une wave tuée tard oblige à revenir pour la suivante.
+- Quand : Avant un trajet de caisses : tuer d'abord la wave qui arrive.
+- Limites : Une seule vidéo, qui compare une partie Eternus à une partie Sentinel. Le temps mis à tuer une wave n'est pas mesuré chez nous. Notre chiffre voisin : 13,5 s avant l'action suivante chez les Violet Eternus, 16,3 chez les Emissary et Oracle.
+- Preuve du 2026-12-28 : [Nathan (Skill Capped), 1:33](https://youtu.be/PVwiEUFzBS0?t=93), une wave poussée 10 secondes plus tard ferme des choix ; exemple d'un trajet de caisses coupé par la wave suivante
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Une fois la wave poussée, prendre le choix le plus agressif qui reste possible : le Guardian ou les caisses ennemies plutôt que son propre côté.** [option-agressive]
+- Sorte : avis, macro
+- Pourquoi : Un petit avantage, comme une wave sous le Guardian ennemi, disparaît vite.
+- Quand : Avantage de vie, de niveau ou de wave.
+- Limites : Un avis. Il va avec une mesure : Lomein et un autre très bon joueur prennent 30 à 32 % de leurs waves dans la moitié ennemie, contre 20 % aux rangs plus bas. Mais les Violet Eternus font les mêmes choix que les autres après une wave [decisions-simples].
+- Preuve du 2026-12-28 : [Nathan (Skill Capped), 5:38](https://youtu.be/PVwiEUFzBS0?t=338), les meilleurs prennent en général l'option la plus agressive disponible
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit

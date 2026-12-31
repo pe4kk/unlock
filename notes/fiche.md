@@ -31,6 +31,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Une créature rapporte 43 souls dans un petit camp, 85 dans un moyen et 189 dans un gros, plus 1,5 % par minute. [camps-souls]
 - Un sbire rapporte tout à un joueur seul, 54 % à chacun à deux, 36 % à chacun à trois. (probable) [sbires-partage]
 - Un Guardian vaut 1 375 souls, un Walker 3 675, un Guardian de base 1 000 et un Shrine 2 000. (probable) [objectifs-souls]
+- Les points de capacité arrivent à des souls fixes, comptées sur la richesse totale : le 8e à 6 600 (un sort au maximum), le 11e à 9 000 (un sort au maximum et deux améliorations d'un autre). [points-capacite]
 
 ### Lane
 
@@ -72,6 +73,10 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 
 ## Vu dans les parties
 
+### Économie
+
+- Après 9 min, les Eternus gardent un peu moins de souls sans les dépenser que les Emissary et Oracle (14 % de leur richesse contre 16) et en perdent moins à chaque mort (238 contre 285). (probable) [souls-non-depensees]
+
 ### Farm
 
 - Au mid, la boucle de caisses derrière son Guardian rapporte environ 200 souls en 12 secondes avant 10 minutes. (probable) [boucle-mid]
@@ -106,6 +111,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 
 - Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond. (probable) [melee-sbires]
 - Au mid, un joueur sur le pont et un dessous pendant les deux premières minutes. (probable) [mid-pont]
+- Pousser la wave dès qu'elle arrive laisse ensuite le choix : caisses, structure, combat ou camp ennemi. (probable) [wave-des-son-arrivee]
 
 ### Objectifs
 
@@ -114,6 +120,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 ### Macro
 
 - À moins de 40 % de vie et hors de danger, mieux vaut rentrer à la base que repartir se battre. (probable) [vie-basse-rentrer]
+- Une fois la wave poussée, prendre le choix le plus agressif qui reste possible : le Guardian ou les caisses ennemies plutôt que son propre côté. (probable) [option-agressive]
 
 ### Héros
 
