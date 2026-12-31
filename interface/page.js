@@ -166,9 +166,9 @@ function progres(d) {
   const pas = [1, 2, 2.5, 5].flatMap(x => [10, 100, 1000, 10000].map(k => x * k)).sort((a, b) => a - b).find(x => (max - min) / x <= 4);
   for (let v = Math.ceil(min / pas) * pas; v <= max; v += pas) s.append(trait("line", {x1: g, x2: W - r, y1: Y(v), y2: Y(v), class: "grille"}), texteSvg(nombre(v), g - 8, Y(v) + 4, {"text-anchor": "end", class: "axe"}));
   const niveau = (v, a, b, couleur, tirets) => trait("line", {x1: a, x2: b, y1: Y(v), y2: Y(v), stroke: couleur, "stroke-width": 2, ...(tirets ? {"stroke-dasharray": "6 5"} : {})});
-  s.append(trait("line", {x1: milieu, x2: milieu, y1: 20, y2: H - 28, class: "grille"}), niveau(o.depart, g, milieu, COULEURS.neutre), niveau(o.cible, milieu, W - r, COULEURS.toi, true));
-  if (apres.length) s.append(niveau(d.suivi.moyenne, milieu, X(avant.length + apres.length - 1) + 6, COULEURS.toi));
-  for (const [l, i0, couleur] of [[avant, 0, COULEURS.neutre], [apres, avant.length, COULEURS.toi]]) l.forEach(([quand, v], i) => {
+  s.append(trait("line", {x1: milieu, x2: milieu, y1: 20, y2: H - 28, class: "grille"}), niveau(o.depart, g, milieu, "var(--doux)"), niveau(o.cible, milieu, W - r, "var(--or)", true));
+  if (apres.length) s.append(niveau(d.suivi.moyenne, milieu, X(avant.length + apres.length - 1) + 6, "var(--or)"));
+  for (const [l, i0, couleur] of [[avant, 0, "var(--doux)"], [apres, avant.length, "var(--or)"]]) l.forEach(([quand, v], i) => {
     const c = trait("circle", {cx: X(i0 + i), cy: Y(v), r: 4, fill: couleur, ...(i0 ? {} : {"fill-opacity": .6})}); c.append(trait("title", {}, `${jour({date: quand})} : ${nombre(v)}`)); s.append(c); });
   s.append(texteSvg(`Cible ${nombre(o.cible)}`, W - r, Y(o.cible) - 8, {"text-anchor": "end", class: "axe fort"}), texteSvg(`Avant : ${nombre(o.depart)}`, g, 14, {"text-anchor": "start", class: "axe"}), texteSvg("Tes 20 parties", W - r, H - 8, {"text-anchor": "end", class: "axe"}), texteSvg("Tes parties d'avant", g, H - 8, {"text-anchor": "start", class: "axe"}));
   return el("section", "tuile large", el("h3", "", MESURES[o.axe]), el("p", "note", "Un point par partie. Je donne le bilan à la vingtième : avant, une ou deux bonnes parties suffiraient à te tromper."), el("div", "graphique", s));
@@ -178,7 +178,7 @@ const SENS = {"1": ["bien", "En hausse"], "0": ["", "Pas de vrai changement"], "
 function petiteCourbe(l) {
   const W = 200, H = 44, v = l.points.map(p => p[1]), min = Math.min(...v), max = Math.max(...v, min + 1), X = i => 5 + (W - 10) * i / (v.length - 1), Y = x => 6 + (H - 12) * (1 - (x - min) / (max - min));
   const s = trait("svg", {viewBox: `0 0 ${W} ${H}`, class: "petite-courbe", "aria-hidden": "true"});
-  s.append(trait("polyline", {points: v.map((x, i) => `${X(i)},${Y(x)}`).join(" "), fill: "none", stroke: COULEURS.toi, "stroke-width": 2, "stroke-linejoin": "round"}), trait("circle", {cx: X(v.length - 1), cy: Y(v.at(-1)), r: 4, fill: COULEURS.toi}));
+  s.append(trait("polyline", {points: v.map((x, i) => `${X(i)},${Y(x)}`).join(" "), fill: "none", stroke: "var(--or)", "stroke-width": 2, "stroke-linejoin": "round"}), trait("circle", {cx: X(v.length - 1), cy: Y(v.at(-1)), r: 4, fill: "var(--or)"}));
   return s;
 }
 function tendances(d) {
@@ -337,19 +337,19 @@ function courbe(p) {
   for (let v = 0; v < max; v += pas) s.append(trait("line", {x1: g, x2: W - d, y1: Y(v), y2: Y(v), class: "grille"}), texteSvg(v ? `${v / 1000}k` : "0", g - 8, Y(v) + 4, {"text-anchor": "end", class: "axe"}));
   for (let t = 0; t <= fin; t += W < 500 ? 1200 : 600) s.append(texteSvg(`${t / 60} min`, X(t), HT - 6, {class: "axe"}));
   const pts = [[0, 0, 0], ...p.courbe];
-  for (const [i, c] of [[2, COULEURS.allie], [1, COULEURS.toi]]) s.append(trait("polyline", {points: pts.map(q => `${X(q[0])},${Y(q[i])}`).join(" "), fill: "none", stroke: c, "stroke-width": 2, "stroke-linejoin": "round"}));
+  for (const [i, c] of [[2, "var(--allie)"], [1, "var(--or)"]]) s.append(trait("polyline", {points: pts.map(q => `${X(q[0])},${Y(q[i])}`).join(" "), fill: "none", stroke: c, "stroke-width": 2, "stroke-linejoin": "round"}));
   const a = t => { const i = Math.max(1, pts.findIndex(q => q[0] >= t)), [u, v] = [pts[i - 1], pts[i]], f = (t - u[0]) / (v[0] - u[0]); return [1, 2].map(k => u[k] + f * (v[k] - u[k])); };
   // Un point sur ta courbe à chaque mort, et son numéro en bas : le chiffre ne fausse pas la lecture.
   let place = -99;
   p.morts.forEach((m, i) => {
     const t = Math.min(m.seconde, fin), x = X(t), y = Y(a(t)[0]), bas = HT - 32;
     place = Math.max(x, place + 19);
-    s.append(trait("polyline", {points: `${x},${y} ${x},${bas - 16} ${place},${bas - 9}`, fill: "none", stroke: COULEURS.mal, "stroke-width": 1, opacity: .55}),
-      trait("circle", {cx: x, cy: y, r: 4.5, fill: COULEURS.mal, stroke: "#10171a", "stroke-width": 1.5}),
-      trait("circle", {cx: place, cy: bas, r: 8.5, fill: "var(--creux)", stroke: COULEURS.mal, "stroke-width": 2}), texteSvg(i + 1, place, bas + 4, {class: "axe fort"}));
+    s.append(trait("polyline", {points: `${x},${y} ${x},${bas - 16} ${place},${bas - 9}`, fill: "none", stroke: "var(--mal)", "stroke-width": 1, opacity: .55}),
+      trait("circle", {cx: x, cy: y, r: 4.5, fill: "var(--mal)", stroke: "#10171a", "stroke-width": 1.5}),
+      trait("circle", {cx: place, cy: bas, r: 8.5, fill: "var(--creux)", stroke: "var(--mal)", "stroke-width": 2}), texteSvg(i + 1, place, bas + 4, {class: "axe fort"}));
   });
-  const [moi, eux] = p.courbe.at(-1).slice(1), ecart = Math.abs(Y(moi) - Y(eux)) < 34 ? 17 - Math.abs(Y(moi) - Y(eux)) / 2 : 0, haut = moi >= eux ? -1 : 1;
-  for (const [mot, v, c, k] of [["Toi", moi, COULEURS.toi, haut], ["Coéquipiers", eux, COULEURS.allie, -haut]]) {
+  const [moi, eux] = p.courbe.at(-1).slice(1), ecart = Math.abs(Y(moi) - Y(eux)) < 44 ? 22 - Math.abs(Y(moi) - Y(eux)) / 2 : 0, haut = moi >= eux ? -1 : 1;
+  for (const [mot, v, c, k] of [["Toi", moi, "var(--or)", haut], ["Coéquipiers", eux, "var(--allie)", -haut]]) {
     const y = Y(v) + k * ecart;
     s.append(trait("circle", {cx: X(fin), cy: Y(v), r: 4.5, fill: c}), texteSvg(mot, X(fin) + 12, y, {"text-anchor": "start", class: "axe fort"}), texteSvg(nombre(v), X(fin) + 12, y + 15, {"text-anchor": "start", class: "axe"}));
   }
@@ -371,14 +371,14 @@ function avance(p) {
   const W = innerWidth < 700 ? 330 : 440, HT = innerWidth < 700 ? 190 : 285, g = 44, h = 12, b = 24, pts = [[0, 0], ...p.avances], fin = pts.at(-1)[0];
   const haut = Math.max(1000, ...pts.map(q => q[1])) * 1.12, bas = Math.min(-1000, ...pts.map(q => q[1])) * 1.12;
   const X = t => g + (W - g - 12) * t / fin, Y = v => h + (HT - h - b) * (haut - v) / (haut - bas), k = v => `${v > 0 ? "+" : "−"}${nombre(Math.abs(v) / 1000)}k`;
-  const q = p.recit.periode, ton = p.victoire ? COULEURS.bien : COULEURS.mal, [a, z] = [q.debut, q.fin], [min, max] = [Math.min(...pts.map(q => q[1])), Math.max(...pts.map(q => q[1]))];
+  const q = p.recit.periode, ton = p.victoire ? "var(--bien)" : "var(--mal)", [a, z] = [q.debut, q.fin], [min, max] = [Math.min(...pts.map(q => q[1])), Math.max(...pts.map(q => q[1]))];
   const s = trait("svg", {viewBox: `0 0 ${W} ${HT}`, class: "courbe", role: "img", "aria-label": `Avance de souls de ton équipe : au mieux ${nombre(max)}, à la fin ${nombre(pts.at(-1)[1])}`},
     trait("rect", {x: X(a), y: h, width: X(z) - X(a), height: HT - h - b, fill: ton, opacity: .2}),
     trait("line", {x1: g, x2: W - 12, y1: Y(0), y2: Y(0), class: "repere"}), texteSvg("0", g - 8, Y(0) + 4, {"text-anchor": "end", class: "axe"}));
   for (const v of [min, max]) if (Math.abs(v) >= 1000 && Math.abs(Y(v) - Y(0)) > 14) s.append(texteSvg(k(v), g - 8, Y(v) + 4, {"text-anchor": "end", class: "axe"}));
   for (let t = 600; t <= fin; t += 600) s.append(texteSvg(`${t / 60} min`, X(t), HT - 6, {class: "axe"}));
   s.append(trait("polyline", {points: pts.map(q => `${X(q[0])},${Y(q[1])}`).join(" "), fill: "none", stroke: "var(--texte)", "stroke-width": 2, "stroke-linejoin": "round"}));
-  for (const [t, v] of [[a, q.avant], [z, q.apres]]) s.append(trait("circle", {cx: X(t), cy: Y(v), r: 5, fill: v >= 0 ? COULEURS.bien : COULEURS.mal, stroke: "#192225", "stroke-width": 2}));
+  for (const [t, v] of [[a, q.avant], [z, q.apres]]) s.append(trait("circle", {cx: X(t), cy: Y(v), r: 5, fill: v >= 0 ? "var(--bien)" : "var(--mal)", stroke: "#192225", "stroke-width": 2}));
   const t = el("section", "tuile", el("h3", "", "L'avance de ton équipe"), el("p", "note", "Souls de ton équipe moins souls de la leur. En couleur, le tournant."), el("div", "graphique", s));
   t.dataset.preuve = "avance";
   return t;
@@ -477,6 +477,8 @@ function consigne(p, dit = "", avecScene = false) {
     if (!garderAvis() && v) texte += " Ce navigateur ne garde rien : ton avis sera oublié à la fermeture.";
     suiteAvis?.juge(p, jugee.phrase ? jugee : {...jugee, phrase: sujet === c?.sujet ? bloc.querySelector(".but").textContent : ""}, v);
     for (const b of document.querySelectorAll(`.consigne[data-partie="${p.id}"]`)) { const ici = b === bloc, neuf = consigne(b.partie, ici ? texte : "", b.avecScene); b.replaceWith(neuf); if (ici) neuf.querySelector(".avis button, .annuler")?.focus({preventScroll: true}); }
+    const liste = $("p-choix"), autre = liste && idPartie(ouvert) === String(p.id) && choix(p);  // la consigne a pu changer de scène
+    if (autre) { autre.open = liste.open; liste.replaceWith(autre); }
   };
   const refuses = Object.entries(AVIS[p.id] ?? {}).filter(([, v]) => v < 0).map(([s]) => s);
   const annuler = refuses.length ? Object.assign(bouton("lien annuler", () => juger(refuses.at(-1), 0, "Ton refus est annulé."), "Annuler mon refus")) : null;
@@ -487,7 +489,10 @@ function consigne(p, dit = "", avecScene = false) {
     scene = q?.carte && !carte ? bouton("lien", () => versLaScene(p, c.choix), "Voir la scène") : null;
   bloc.append(el("p", "but", c.phrase ?? lienPour(c.mesure, p.heros, undefined, etatDeLane(p))),
     el("p", "", ...(c.de === "choix" && q ? [`Ici, à ${horloge(q.heure)} : ${q.titre[0].toLowerCase()}${q.titre.slice(1)}. `, q.precis ? `${q.precis} ` : null, scene] : c.de === "mort" && m ? [`À ${m.temps} : ${m.points[0].titre[0].toLowerCase()}${m.points[0].titre.slice(1)}.`] : c.texte ? [`Ici, ${c.texte}`] : []).filter(Boolean)));
-  if (carte) { bloc.append(carte); if (c.choix != null) bloc.dataset.scene = c.choix; bloc.tabIndex = -1; }
+  if (carte) {
+    const mot = !etroit() && carte.querySelector("figcaption");  // sur grand écran, la légende passe sous le texte, à côté de la carte
+    if (mot) { mot.replaceWith(); bloc.append(el("p", "note", ...mot.childNodes)); }
+    bloc.append(carte); if (c.choix != null) bloc.dataset.scene = c.choix; bloc.tabIndex = -1; }
   if (total >= 3) bloc.append(el("p", "", n > 1 ? `Une erreur du même genre dans ${n} de tes ${total} dernières parties.` : `Une seule fois sur tes ${total} dernières parties : pas encore une habitude.`), eux == null ? "" : el("p", "", eux ? `Chez les meilleurs, ce serait environ ${eux} sur ${total}.` : `Chez les meilleurs, c'est rare : moins d'une sur ${total}.`));
   if (c.sujet) {
     const oui = bouton("", () => avis > 0 ? juger(c.sujet, 0, "") : juger(c.sujet, 1, "C'est noté."), "Utile"), non = bouton("", () => juger(c.sujet, -1, "C'est noté."), "Pas d'accord");
@@ -621,10 +626,11 @@ function rappel(p) {
 }
 function choix(p) {
   if (!p.choix?.length || !p.comptee) return null;
+  const dite = consigneDe(p).c, enHautDeLaPage = dite?.de === "choix" ? dite.choix : null;  // sa carte est déjà dans la consigne : elle n'est pas montrée deux fois
   const premier = p.essentiel?.choix ?? 0, ligne = i => {
     const c = p.choix[i], bouge = c.apres - c.avant, li = el("li", c.genre === "combat_gache" ? "" : c.bien ? "bien" : "mal", el("span", "heure", horloge(c.heure ?? c.t)), el("div", "", el("b", "", c.titre), el("p", "", ...riche(c.texte)), c.conseil ? el("p", "faire", ...riche(c.conseil)) : null,
       c.regle ? el("p", "", "Le conseil : ", versConseil(c.regle.onglet, c.regle.titre)) : null, c.mort != null && c.conseil ? el("small", "", `C'est ta mort n° ${c.mort + 1}.`) : null,
-      Math.abs(bouge) >= 5 && bouge > 0 === c.bien ? el("small", "", `Chances de gagner la partie : ${c.avant} %, puis ${c.apres} % trois minutes après. Toute l'équipe y joue.`) : null), c.carte ? carteDuChoix(p, c) : null);
+      Math.abs(bouge) >= 5 && bouge > 0 === c.bien ? el("small", "", `Chances de gagner la partie : ${c.avant} %, puis ${c.apres} % trois minutes après. Toute l'équipe y joue.`) : null), !c.carte ? null : enHautDeLaPage === i ? el("p", "suite-lien", bouton("lien", () => versChoix(i), "Voir la scène")) : carteDuChoix(p, c));
     li.dataset.choix = i; li.tabIndex = -1;
     return li;
   }, ordre = [premier, ...p.choix.map((_, i) => i).filter(i => i !== premier)];
@@ -688,7 +694,7 @@ function rangee(p) {
   const b = bouton("rangee", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, portrait(p.heros, 44), el("span", "", el("b", "", p.heros), el("small", "", p.classee ? "Ranked, " : "", jour(p))),
     el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", p.lecon ? `${p.lecon.mot[0].toUpperCase()}${p.lecon.mot.slice(1)} : ${p.lecon.texte[0].toLowerCase()}${p.lecon.texte.slice(1)}` : p.mot || "Voir les explications"));
   if (p.mots_cles?.length) b.append(motsCles(p.mots_cles));
-  if (p.pertinence && p.comptee) b.append(jauge(p.pertinence));
+  if (p.pertinence && p.comptee) { const j = jauge(p.pertinence); j.prepend(el("span", "quoi", "À apprendre")); b.append(j); }
   b.dataset.partie = p.id;
   return b;
 }
@@ -736,7 +742,7 @@ function pageDePartie(p) {
   const pas = () => el("nav", "pas-a-pas", ...(parUtilite() ? [vers(avant, "← Plus utile"), bouton("second", versListe, "Toutes"), vers(l[i + 1], "Suivante à revoir →")]
     : [vers(l[i + 1], "← Plus ancienne"), bouton("second", versListe, "Toutes"), vers(avant, "Plus récente →")]));
   const seule = l.length < 2;  // la page publique n'a qu'un exemple : pas de voisine
-  return [seule ? null : pas(), p.inventee ? el("p", "avis-exemple", "Partie inventée, pour te montrer. Les tiennes auront la même page.") : null, el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", p.heros), el("p", "note", p.classee ? "Ranked, " : "", jour(p))), bilan(p)), ...partie(p, l[i]), seule ? bouton("second", versListe, p.inventee ? "Voir mes parties" : "Toutes") : pas()].filter(Boolean);
+  return [seule ? null : pas(), p.inventee ? el("section", "demo", el("p", "", "Partie inventée, pour te montrer. Les tiennes auront la même page."), bouton("second", versListe, "Voir mes parties")) : null, el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", p.heros), el("p", "note", p.classee ? "Ranked, " : "", jour(p))), bilan(p)), ...partie(p, l[i]), seule ? bouton("second", versListe, p.inventee ? "Voir mes parties" : "Toutes") : pas()].filter(Boolean);
 }
 function versListe() {
   const id = idPartie(ouvert);

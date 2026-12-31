@@ -35,7 +35,7 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
   function choisir(joueur) {
     chezToi.compte = joueur; chezToi.etat = null; chezToi.lues = 0; demo = 0;
     try { localStorage.setItem(CLE, JSON.stringify(joueur)); } catch { /* le navigateur oubliera : tant pis */ }
-    chezToi.lire(); actualiser().then(() => { ouvrir("parties"); scrollTo({top: 0, behavior: "instant"}); });
+    chezToi.lire(); actualiser().then(() => { aller("parties"); scrollTo({top: 0, behavior: "instant"}); });
   }
   function oublier() {
     parler({faire: "oublier"});
@@ -86,7 +86,8 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
     if (lignes.length) mettreLesRangs(rangs);
     return lignes[0];
   }
-  function formulaire() {
+  // Le champ du pseudo, ce qu'il répond et les joueurs trouvés : sur l'accueil et dans « Parties ».
+  chezToi.champs = () => {
     const champ = Object.assign(el("input", ""), {id: "pseudo", type: "search", placeholder: "Pseudo Steam", autocomplete: "off", autocapitalize: "off", spellcheck: false, enterKeyHint: "search"});
     champ.setAttribute("aria-label", "Ton pseudo Steam");
     const dit = el("p", "note", "Tu peux aussi coller l'adresse de ton profil Steam."), liste = el("div", "joueurs"), f = el("form", "pseudo", champ, Object.assign(bouton("principal", null, "Chercher"), {type: "submit"}));
@@ -103,7 +104,10 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
         ajouterDesJoueurs(liste, joueurs);
       } catch (e) { dit.textContent = navigator.onLine === false || e instanceof TypeError ? "Pas de connexion. Vérifie ton Internet, puis réessaie." : "Le service qui cherche les joueurs est en panne. Ce n'est pas ton pseudo : réessaie dans un moment."; }
     };
-    return el("section", "tuile large", el("h2", "grand", "Vois tes propres parties"), el("p", "", "Donne ton pseudo Steam une seule fois. Unlock lit tes 100 dernières parties et te dit lesquelles revoir."), f, dit, liste,
+    return [f, dit, liste];
+  };
+  function formulaire() {
+    return el("section", "tuile large", el("h2", "grand", "Vois tes propres parties"), el("p", "", "Donne ton pseudo Steam une seule fois. Unlock lit tes 100 dernières parties et te dit lesquelles revoir."), ...chezToi.champs(),
       el("p", "note", "L'analyse se fait sur ton appareil et y reste. La première fois, elle télécharge environ 30 Mo : le Wi-Fi est préférable."),
       etat.toutes?.length ? el("div", "exemple-complet", el("h3", "", "Voir un exemple complet"), el("p", "", "Une partie inventée, avec le résumé, les choix sur la carte, les scènes à rejouer et les morts expliquées."), bouton("second", () => { retour = null; aller(`partie-${etat.toutes[0].id}`); enHaut(0); }, "Ouvrir l'exemple")) : null);
   }
