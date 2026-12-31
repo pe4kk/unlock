@@ -614,7 +614,7 @@ def profil(bilans):
 
 
 # Un seul point à la fois, suivi sur 20 parties. Ces quatre mesures sont celles qui séparent le mieux les joueurs Eternus des joueurs moins bien classés
-# (31 décembre 2026, 210 parties ranked Eternus et 175 de Seeker à Ritualist). Les morts, elles, sont aussi fréquentes à haut niveau : ce ne sont pas de bons points à suivre.
+# (31 décembre 2026, 210 parties ranked Eternus et 175 de Acolyte à Ritualist). Les morts, elles, sont aussi fréquentes à haut niveau : ce ne sont pas de bons points à suivre.
 SUIVIES = ("caisses9", "jungle9", "souls9", "souls20")
 SERIE, AVANT, DEPART = 20, 40, 10  # parties : la durée d'un suivi ; celles d'avant qui servent de repère, et le moins qu'il en faut.
 # 40 et pas 20 : le point suivi est choisi parce qu'il est bas, il remonte donc un peu tout seul. Avec 20 parties de repère, un « mieux » sur 15 était faux ; avec 40, un sur 25.
