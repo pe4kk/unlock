@@ -63,6 +63,31 @@ class Patchs(unittest.TestCase):
         o[0]["nom"] = "lane"
         self.assertEqual(self.titres(o, "- Guardians are weaker after 15m"), [])
 
+    def test_petits_changements_additionnes(self):
+        """Trois baisses de 10 % : la troisième fait signaler le conseil. Une hausse qui annule la baisse, non."""
+        def patchs_(*l):
+            return [{"title": f"11-{j}-2026 Update", "content": f"<p>{x}</p>"} for j, x in l]
+        o = self.onglets(conseil("Finir avec Sleep Dagger"))
+        baisses = patchs_(("01", "- Haze: Sleep Dagger - Damage reduced by 10%"), ("02", "- Haze: Sleep Dagger - Damage reduced by 10%"), ("03", "- Haze: Sleep Dagger - Damage reduced by 10%"))
+        self.assertEqual([[j for j, _, _ in l] for _, _, l in patchs.touches(o, baisses)], [["2026-11-03"]])
+        o[0]["regles"][0]["revu"] = "2026-11-02"  # déjà relu, mais jamais signalé : le total compte depuis la vidéo
+        self.assertEqual(len(patchs.touches(o, baisses)), 1)
+        self.assertEqual(patchs.touches(o, patchs_(("01", "- Haze: Sleep Dagger - Damage reduced from 100 to 85"), ("02", "- Haze: Sleep Dagger - Damage increased from 85 to 100"))), [])
+
+    def test_ult_sans_son_nom(self):
+        o = self.onglets(conseil("Garder ton ult pour un objectif"), conseil("Se cacher de l'ult de Seven, Haze ou Lash"), heros=True)
+        self.assertEqual(self.titres(o, "- Paradox: Paradoxical Swap - Now also heals"), ["Garder ton ult pour un objectif"])
+        self.assertEqual(self.titres(o, "- Haze: Bullet Dance - Now also heals"), ["Se cacher de l'ult de Seven, Haze ou Lash"])
+
+    def test_chiffre_sans_repeter_le_sujet(self):
+        o = self.onglets(conseil("Chercher un kill dès que ton Swap est prêt", details="Il revient en 78 secondes."), heros=True)
+        self.assertEqual(len(self.titres(o, "- Paradox: Paradoxical Swap - Cooldown reduced from 110s to 100s")), 1)
+
+    def test_ligne_reliee_a_rien(self):
+        o = self.onglets(conseil("Les caisses"))
+        p = [{"title": "11-29-2026", "content": "<p>- Comeback souls reduced by 5%<br>- Crates: less souls<br>- Wraith: Card Trick - Damage reduced by 1%</p>"}]
+        self.assertEqual(patchs.orphelines(o, p, patchs.touches(o, p)), [("2026-11-29", "- Comeback souls reduced by 5%")])
+
     def test_ancien_chiffre(self):
         ligne = "- Crates: Respawn time reduced from 200s to 100s"
         self.assertEqual(patchs.chiffre_perime(ligne, "Elles reviennent après 200 secondes."), "200")
