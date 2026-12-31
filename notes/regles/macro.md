@@ -646,3 +646,72 @@ Avant un Rift, compare en haut de l'écran les souls, les ults et la vie des deu
 ▶ [The Complete Violet Guide (Eskay), 18:55](https://www.youtube.com/watch?v=mOyPbucB8NI&t=1135s)  
 ▶ [The Complete Violet Guide (Eskay), 19:10](https://www.youtube.com/watch?v=mOyPbucB8NI&t=1150s)  
 ▶ [How I Think About Macro in Real Time (AndrewChicken), 14:48](https://www.youtube.com/watch?v=d1csS3QTzFU&t=888s)  
+
+## 40. Regarder la wave du mid avant d'entrer dans leur jungle
+
+*Intermédiaire · Plusieurs sources*
+
+Après avoir poussé ta wave, regarde celle du mid. Si elle avance vers eux, va prendre leurs camps. Si elle arrive chez vous, n'avance pas.
+
+**Détails :** Avec le mid poussé, quelqu'un en face doit s'en occuper, et vous passez partout plus vite. Repars quand ta wave meurt sous leur Walker : la suivante revient vers toi, et eux aussi. Si tes alliés farment au fond de votre jungle, personne ne pourra t'aider.
+
+**Erreur fréquente :** Pousser ta side lane, puis entrer chez eux alors que leur wave avance au mid.
+
+**Corrige :** morts seul en zone ennemie, souls de jungle à 9 min
+
+▶ [Mistakes Even Eternus Players Make (rangerns), 1:27](https://www.youtube.com/watch?v=zERLgyPkGMg&t=87s)  
+▶ [Mistakes Even Eternus Players Make (rangerns), 2:00](https://www.youtube.com/watch?v=zERLgyPkGMg&t=120s)  
+▶ [Mistakes Even Eternus Players Make (rangerns), 9:17](https://www.youtube.com/watch?v=zERLgyPkGMg&t=557s)  
+▶ [Fix Your Deadlock Macro in 30 Minutes (DuckFilms), 6:47](https://www.youtube.com/watch?v=gwEul-FAWUk&t=407s)  
+▶ [Stop Playing Deadlock Like a Pro (Shotty), 4:20](https://www.youtube.com/watch?v=I2PvsJe9kEE&t=260s)  
+
+## 41. Entre deux Walkers, prendre d'abord celui du mid
+
+*Intermédiaire · Plusieurs sources*
+
+Quand vous pouvez attaquer deux Walkers, commencez par celui du mid.
+
+**Détails :** Sans lui, leur wave recule jusqu'à la base et vous circulez plus facilement. Sur 3 969 parties de décembre 2026 à partir du rang Ascendant, l'équipe qui prend le premier Walker gagne 67 % du temps si c'est celui du mid, contre 61 % si c'est un autre, à la même minute. C'est un indice, pas une preuve : une équipe déjà plus forte prend peut-être plus facilement celui du mid.
+
+**Erreur fréquente :** Laisser le Walker du mid pour la fin.
+
+**Corrige :** dégâts aux structures
+
+▶ [Stop Playing Deadlock Like a Pro (Shotty), 4:34](https://www.youtube.com/watch?v=I2PvsJe9kEE&t=274s)  
+▶ [Mistakes Even Eternus Players Make (rangerns), 11:16](https://www.youtube.com/watch?v=zERLgyPkGMg&t=676s)  
+▶ [Fix Your Deadlock Macro in 30 Minutes (DuckFilms), 12:46](https://www.youtube.com/watch?v=gwEul-FAWUk&t=766s)  
+
+## 42. Avec le Rejuvenator, viser la base plutôt que leur dernier Walker
+
+*Avancé · Plusieurs sources*
+
+S'il leur reste un seul Walker, poussez les waves des autres lanes, puis entrez dans la base par là. Prenez un Shrine, et repartez si vous n'avez pas fait de kill.
+
+**Détails :** Le Walker rend plus résistants les ennemis qui le défendent, et il fait lui aussi beaucoup de dégâts. Tu peux faire semblant de l'attaquer pour les y attirer. Même à très haut niveau, peu d'équipes suivent ce conseil : dans deux cas sur trois, elles prennent ce Walker pendant le bonus (2 388 cas, décembre 2026).
+
+**Erreur fréquente :** Courir à six sous le dernier Walker et y perdre le bonus.
+
+**Corrige :** dégâts aux structures, morts
+
+▶ [Stop Using Your Rejuv on Walkers (Midknight), 14:16](https://www.youtube.com/watch?v=zT3dcwlxufE&t=856s)  
+▶ [Stop Using Your Rejuv on Walkers (Midknight), 14:34](https://www.youtube.com/watch?v=zT3dcwlxufE&t=874s)  
+▶ [Mistakes Even Eternus Players Make (rangerns), 11:24](https://www.youtube.com/watch?v=zERLgyPkGMg&t=684s)  
+▶ [Mistakes Even Eternus Players Make (rangerns), 12:40](https://www.youtube.com/watch?v=zERLgyPkGMg&t=760s)  
+▶ [Fix Your Deadlock Macro in 30 Minutes (DuckFilms), 24:52](https://www.youtube.com/watch?v=gwEul-FAWUk&t=1492s)  
+▶ [Your Midgame is SLOW (Midknight), 15:07](https://www.youtube.com/watch?v=x85HfpE1Xwo&t=907s)  
+
+## 43. Au Mid Boss, un tireur fragile reste au-dessus de la fosse
+
+*Intermédiaire · Plusieurs sources*
+
+Si ton héros a peu de vie, tire depuis le bord de la fosse quand l'ennemi arrive. Laisse les cristaux aux alliés plus solides.
+
+**Détails :** Leurs ults de zone, comme celui de Dynamo, servent surtout dans la fosse. D'en haut, tu les obliges à surveiller deux endroits. Même idée chez AShires : pendant que son équipe tue le boss, son Lash reste en haut et repousse leur wave pour qu'ils arrivent moins vite.
+
+**Erreur fréquente :** Descendre frapper un cristal alors que leurs gros ults sont prêts.
+
+**Corrige :** morts, dégâts aux héros
+
+▶ [Your Midgame is SLOW (Midknight), 12:34](https://www.youtube.com/watch?v=x85HfpE1Xwo&t=754s)  
+▶ [Your Midgame is SLOW (Midknight), 12:50](https://www.youtube.com/watch?v=x85HfpE1Xwo&t=770s)  
+▶ [Thinking like the Rank 1 Lash (AShires), 28:22](https://www.youtube.com/watch?v=8nSRvwvs8kU&t=1702s)  

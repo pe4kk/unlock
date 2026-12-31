@@ -491,6 +491,14 @@
 - Preuve du 2026-10-30 : Notes de patch Valve, attente de 2 à 3 s, annulation par Slowing Hex
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Haze : chaque point de spirit ajoute une demi-balle au chargeur.** [haze-spirit-balles]
+- Sorte : règle, héros
+- Pourquoi : Extra Spirit donne 10 spirit, donc 5 balles.
+- Quand : Choisir les premiers achats de Haze.
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), taille du chargeur : 0,5 par point de spirit
+- Preuve du 2026-12-01 : [Tinjus, 1:35](https://youtu.be/JRGoAIpMGVs?t=95), plus de spirit, plus de balles
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Probable
 
 **Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond.** [melee-sbires]
@@ -1030,10 +1038,14 @@
 
 **Avec un Rejuvenator, attaquer la base peut être plus facile que de prendre le dernier Walker.** [base-ou-dernier-walker]
 - Sorte : avis, macro
-- Pourquoi : Le dernier Walker a beaucoup de vie, et le Rejuvenator ne dure que 3 minutes.
+- Pourquoi : Le dernier Walker rend ses défenseurs plus résistants, et le Rejuvenator ne dure que 3 minutes.
 - Quand : Deux Walkers déjà détruits et un Rejuvenator actif.
-- Limites : Un seul joueur, au rang inconnu. Sa vie exacte n'a pas été mesurée.
+- Limites : Avis de quatre joueurs ou coachs. En pratique, même à très haut rang, deux équipes sur trois prennent quand même ce Walker.
 - Preuve du 2026-12-21 : [cosmetical, 24:17](https://youtu.be/8hl3X8unEZg?t=1457), beaucoup gaspillent le Rejuvenator sur le dernier Walker
+- Preuve du 2026-12-05 : [Midknight, 14:16](https://youtu.be/zT3dcwlxufE?t=856), courir sous le dernier Walker coûte le bonus
+- Preuve du 2026-12-09 : [rangerns, 11:24](https://youtu.be/zERLgyPkGMg?t=684), ignorer le troisième Walker, prendre un Shrine
+- Preuve du 2026-12-08 : [DuckFilms, 24:52](https://youtu.be/gwEul-FAWUk?t=1492), pas à six sous ce Walker
+- Preuve du 2026-12-21 : [Midknight, 15:07](https://youtu.be/x85HfpE1Xwo?t=907), les Guardians de base plutôt
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 **En lane, deux mêlées légères de suite passent souvent avant que l'adversaire pense à parer.** [deux-melees-legeres]
@@ -1289,6 +1301,83 @@
 - Quand : Pour juger une partie : ne pas reprocher de ne pas y être allé. Si le combat est perdu même avec toi, y aller coûte.
 - Limites : Moyenne de tous les héros. Un combat sans mort ne se voit pas. Rejoindre avant la première mort n'est pas mesuré.
 - Preuve du 2026-12-31 : deadlock-api, 1 715 parties du 24 au 30 décembre 2026, d'Initiate à Eternus, en deux lots, Combats jouables avec le joueur (40 % de chances ou plus) : y aller, 3 324 fois, contre ne pas y aller, 6 516 fois, à niveau, minute, avance, chances et distance proches : +0,04 kill net (marge -0,05 à +0,08), souls 3 min après sans écart, et 7 à 8 morts de plus sur 100. Même résultat dans les deux lots
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**La wave du mid décide si on peut entrer dans la jungle ennemie : poussée vers eux, on peut ; poussée vers soi, non.** [macro-wave-du-mid]
+- Sorte : avis, macro
+- Pourquoi : Quelqu'un en face doit s'occuper de cette wave, et le mid est le chemin le plus court entre les lanes.
+- Quand : Après avoir poussé une side lane.
+- Limites : Avis de trois coachs ou joueurs, pas mesuré par nous.
+- Preuve du 2026-12-09 : [rangerns, 2:00](https://youtu.be/zERLgyPkGMg?t=120), mid poussé chez toi : tu ne peux pas avancer
+- Preuve du 2026-12-08 : [DuckFilms, 6:47](https://youtu.be/gwEul-FAWUk?t=407), avec le mid, on se déplace librement
+- Preuve du 2026-12-21 : [Shotty, 4:20](https://youtu.be/I2PvsJe9kEE?t=260), tenir le mid permet d'aller partout
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**L'équipe qui prend le premier Walker de la partie gagne 67 % du temps si c'est celui du mid, 61 % si c'est un autre.** [macro-walker-du-mid]
+- Sorte : mesuré, macro
+- Pourquoi : Sans ce Walker, la wave du mid recule jusqu'à la base.
+- Quand : Choisir entre deux Walkers.
+- Limites : 3 969 parties à partir du rang Ascendant, à la même minute en moyenne. Pas une preuve : le mid tombe peut-être plus vite face à une équipe déjà dépassée. Aucun écart quand on regarde les deux premiers Walkers d'une équipe ensemble (57 % avec le mid, 58 % sans).
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, 1 489 premiers Walkers au mid, 2 480 ailleurs, du 6 au 21 décembre 2026
+- Preuve du 2026-12-21 : [Shotty, 4:34](https://youtu.be/I2PvsJe9kEE?t=274), pourquoi celui du mid compte
+- Preuve du 2026-12-09 : [rangerns, 11:16](https://youtu.be/zERLgyPkGMg?t=676), le mid parmi les deux premiers
+- Preuve du 2026-12-08 : [DuckFilms, 12:46](https://youtu.be/gwEul-FAWUk?t=766), le Walker le plus important
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**À très haut niveau, quand il reste un seul Walker à l'ennemi, l'équipe qui prend le Rejuvenator fait tomber ce Walker dans 66 % des cas pendant le bonus, et un Shrine dans 54 %.** [rejuvenator-ce-qui-tombe]
+- Sorte : mesuré, macro
+- Quand : Juger ce qu'une équipe tire d'un Rejuvenator.
+- Limites : 2 388 cas à partir du rang Ascendant. Ne dit pas lequel des deux choix est le meilleur : l'état de la partie n'est pas le même.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, 190 secondes après la mort du boss, du 6 au 21 décembre 2026
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**En avance mais avec le risque de se faire voler le Rejuvenator, on peut commencer le Mid Boss pour attirer l'ennemi, puis sortir de la fosse et attaquer le premier qui arrive.** [mid-boss-appat]
+- Sorte : avis, macro
+- Pourquoi : Ils accourent dispersés, et gardent parfois leurs ults pour la fin du boss.
+- Quand : Équipe en avance, ennemi avec de gros ults de zone.
+- Limites : Demande que toute l'équipe soit d'accord avant.
+- Preuve du 2026-12-21 : [Midknight, 11:37](https://youtu.be/x85HfpE1Xwo?t=697), commencer le boss, puis se jeter sur le premier venu
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Guardian perdu : le Sinner's Sacrifice et les camps les plus proches de l'ennemi sont à prendre en premier, car ce sont ceux qu'il vient voler.** [side-lane-souls-seul]
+- Sorte : avis, macro
+- Pourquoi : Sans Guardian, il entre plus facilement dans la jungle.
+- Quand : Après la perte d'un Guardian.
+- Limites : Un seul coach.
+- Preuve du 2026-12-21 : [Midknight, 5:28](https://youtu.be/x85HfpE1Xwo?t=328), prendre d'abord ce qui est près d'eux
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Haze : ceux qui achètent Extra Spirit gagnent un peu plus que ceux qui prennent un autre objet du même prix au même moment.** [haze-extra-spirit]
+- Sorte : mesuré, objets
+- Pourquoi : Cinq balles de plus et 22 dégâts de plus pour Sleep Dagger.
+- Quand : Premiers achats en lane.
+- Limites : Écart petit, pas une preuve.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, rangs 71 à 86 : 53,0 % contre 51,7 % (71 221 achats) ; très haut rang : 51,0 % contre 48,7 % (13 011)
+- Preuve du 2026-12-01 : [Tinjus, 1:16](https://youtu.be/JRGoAIpMGVs?t=76), pourquoi commencer par lui
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Haze : ceux qui achètent Silencer gagnent plus que ceux qui prennent un autre objet du même prix au même moment.** [haze-silencer]
+- Sorte : mesuré, objets
+- Pourquoi : Il fait taire les compétences ennemies.
+- Quand : Fin de partie, contre des héros à compétences.
+- Limites : Aucun spécialiste ne l'explique dans ce que nous avons lu, donc pas de conseil. Il est choisi contre certains ennemis, ce qui fausse peut-être la comparaison.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, 62,0 % contre 59,1 % aux rangs 71 à 86 (29 257 achats) ; 63,5 % contre 57,6 % à très haut rang (3 442)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**En avance, acheter plutôt de la défense ; en retard, plutôt des dégâts.** [defense-quand-devant]
+- Sorte : avis, objets
+- Pourquoi : En avance, les niveaux donnent déjà des dégâts et une mort coûte cher. En retard, sans dégâts, on ne peut plus rien tuer.
+- Quand : Choisir le prochain objet.
+- Limites : Une tendance, pas une règle : Parzelion fait l'inverse avec Haze en avance.
+- Preuve du 2026-12-01 : [Midknight, 0:15](https://youtu.be/3vrr5wzCAbQ?t=15), défense quand on est devant, dégâts quand on est derrière
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Un héros repéré reste affiché 2 secondes sur la minimap ennemie après avoir disparu de la vue.** [minimap-deux-secondes]
+- Sorte : règle, macro
+- Pourquoi : Changer de direction après ce délai cache où l'on va.
+- Quand : Fuir ou contourner.
+- Limites : Un seul joueur, au rang modeste. Pas vérifié dans les données du jeu.
+- Preuve du 2026-12-12 : [Ecoest, 4:30](https://youtu.be/Y6CbRmE2liI?t=270), détecté pendant 2 secondes
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Contesté
@@ -1695,6 +1784,16 @@
 - Preuve du 2026-11-18 : [connorDMG, 4:38](https://youtu.be/aPryf-SSzE4?t=278), Mystic Regeneration en premier
 - Preuve du 2026-12-30 : [connorDMG, 8:36](https://youtu.be/vi_2bEFsWgY?t=516), Enchanter's Emblem plutôt que Battle Vest
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Mystic Regeneration +0,8 et -3,0 ; Ricochet -5,4 et -4,8 ; Enchanter's Emblem +2,5 et -3,8
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Haze : Capacitor est très conseillé après Sleep Dagger, mais ceux qui l'achètent gagnent moins.** [haze-capacitor]
+- Sorte : avis, objets
+- Pourquoi : Il empêche d'utiliser la stamina.
+- Quand : Ne pas le présenter comme un objet gagnant.
+- Limites : À ce prix, il est comparé à d'autres objets chers.
+- Preuve du 2026-12-01 : [Tinjus, 20:33](https://youtu.be/JRGoAIpMGVs?t=1233), dague, Capacitor, puis ult
+- Preuve du 2026-12-21 : [MikeSwift, 4:50](https://youtu.be/J1exPLMQXWM?t=290), Capacitor sur une cible isolée
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, 56,2 % contre 60,7 % aux rangs 71 à 86 (39 842 achats) ; 54,3 % contre 62,0 % à très haut rang (6 669)
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit

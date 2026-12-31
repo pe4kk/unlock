@@ -537,5 +537,57 @@
   "phase": ["mid", "late"],
   "schema": {"type": "choix", "lignes": [["signe croix", "Vous êtes devant", "signe eclair", "Allez au Rift"], ["signe rate", "Vous êtes derrière", "walker", "Prenez un Walker ailleurs"]]},
   "revu": "2026-12-22"
+ },
+ {
+  "titre": "Regarder la wave du mid avant d'entrer dans leur jungle",
+  "quoi_faire": "Après avoir poussé ta wave, regarde celle du mid. Si elle avance vers eux, va prendre leurs camps. Si elle arrive chez vous, n'avance pas.",
+  "erreur": "Pousser ta side lane, puis entrer chez eux alors que leur wave avance au mid.",
+  "pour": ["isolee", "jungle9"],
+  "sources": [{"titre": "Mistakes Even Eternus Players Make (rangerns)", "video": "zERLgyPkGMg", "date": "2026-12-09", "seconde": 87, "quoi": "les deux waves poussées : tu peux entrer"}, {"titre": "Mistakes Even Eternus Players Make (rangerns)", "video": "zERLgyPkGMg", "date": "2026-12-09", "seconde": 120, "quoi": "le mid chez vous : n'avance pas"}, {"titre": "Mistakes Even Eternus Players Make (rangerns)", "video": "zERLgyPkGMg", "date": "2026-12-09", "seconde": 557, "quoi": "repartir quand la wave meurt"}, {"titre": "Fix Your Deadlock Macro in 30 Minutes (DuckFilms)", "video": "gwEul-FAWUk", "date": "2026-12-08", "seconde": 407, "quoi": "le mid ouvre toute la carte"}, {"titre": "Stop Playing Deadlock Like a Pro (Shotty)", "video": "I2PvsJe9kEE", "date": "2026-12-21", "seconde": 260, "quoi": "se déplacer partout grâce au mid"}],
+  "details": "Avec le mid poussé, quelqu'un en face doit s'en occuper, et vous passez partout plus vite. Repars quand ta wave meurt sous leur Walker : la suivante revient vers toi, et eux aussi. Si tes alliés farment au fond de votre jungle, personne ne pourra t'aider.",
+  "groupe": "Te déplacer",
+  "niveau": "intermediaire",
+  "phase": ["mid", "late"],
+  "schema": {"type": "choix", "lignes": [["signe croix", "Mid poussé vers eux", "camp", "Prends leurs camps"], ["signe rate", "Leur wave avance au mid", "signe sortie", "Reste de ton côté"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Entre deux Walkers, prendre d'abord celui du mid",
+  "quoi_faire": "Quand vous pouvez attaquer deux Walkers, commencez par celui du mid.",
+  "erreur": "Laisser le Walker du mid pour la fin.",
+  "pour": ["structures"],
+  "sources": [{"titre": "Stop Playing Deadlock Like a Pro (Shotty)", "video": "I2PvsJe9kEE", "date": "2026-12-21", "seconde": 274, "quoi": "la carte s'ouvre"}, {"titre": "Mistakes Even Eternus Players Make (rangerns)", "video": "zERLgyPkGMg", "date": "2026-12-09", "seconde": 676, "quoi": "parmi les deux premiers"}, {"titre": "Fix Your Deadlock Macro in 30 Minutes (DuckFilms)", "video": "gwEul-FAWUk", "date": "2026-12-08", "seconde": 766, "quoi": "le Walker le plus important"}],
+  "details": "Sans lui, leur wave recule jusqu'à la base et vous circulez plus facilement. Sur 3 969 parties de décembre 2026 à partir du rang Ascendant, l'équipe qui prend le premier Walker gagne 67 % du temps si c'est celui du mid, contre 61 % si c'est un autre, à la même minute. C'est un indice, pas une preuve : une équipe déjà plus forte prend peut-être plus facilement celui du mid.",
+  "groupe": "Objectifs",
+  "niveau": "intermediaire",
+  "phase": ["mid", "late"],
+  "schema": {"type": "suite", "etapes": [["walker", "Celui du mid d'abord", "Si vous avez le choix"], ["sbire", "Votre wave va plus loin", "Jusqu'à leur base"], ["camp", "Leur jungle s'ouvre", "Et vous circulez mieux"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Avec le Rejuvenator, viser la base plutôt que leur dernier Walker",
+  "quoi_faire": "S'il leur reste un seul Walker, poussez les waves des autres lanes, puis entrez dans la base par là. Prenez un Shrine, et repartez si vous n'avez pas fait de kill.",
+  "erreur": "Courir à six sous le dernier Walker et y perdre le bonus.",
+  "pour": ["structures", "morts"],
+  "sources": [{"titre": "Stop Using Your Rejuv on Walkers (Midknight)", "video": "zT3dcwlxufE", "date": "2026-12-05", "seconde": 856, "quoi": "tout le monde court sous le Walker"}, {"titre": "Stop Using Your Rejuv on Walkers (Midknight)", "video": "zT3dcwlxufE", "date": "2026-12-05", "seconde": 874, "quoi": "les waves d'abord, puis la base"}, {"titre": "Mistakes Even Eternus Players Make (rangerns)", "video": "zERLgyPkGMg", "date": "2026-12-09", "seconde": 684, "quoi": "ignorer le troisième Walker"}, {"titre": "Mistakes Even Eternus Players Make (rangerns)", "video": "zERLgyPkGMg", "date": "2026-12-09", "seconde": 760, "quoi": "un Shrine, puis repartir"}, {"titre": "Fix Your Deadlock Macro in 30 Minutes (DuckFilms)", "video": "gwEul-FAWUk", "date": "2026-12-08", "seconde": 1492, "quoi": "pas à six sous le Walker"}, {"titre": "Your Midgame is SLOW (Midknight)", "video": "x85HfpE1Xwo", "date": "2026-12-21", "seconde": 907, "quoi": "la base plutôt que le Walker"}],
+  "details": "Le Walker rend plus résistants les ennemis qui le défendent, et il fait lui aussi beaucoup de dégâts. Tu peux faire semblant de l'attaquer pour les y attirer. Même à très haut niveau, peu d'équipes suivent ce conseil : dans deux cas sur trois, elles prennent ce Walker pendant le bonus (2 388 cas, décembre 2026).",
+  "groupe": "Objectifs",
+  "niveau": "avance",
+  "phase": ["mid", "late"],
+  "schema": {"type": "choix", "lignes": [["signe rate", "Dernier Walker défendu", "walker", "Combat dur, bonus perdu"], ["signe croix", "Waves poussées ailleurs", "rejuvenator", "Entrez dans la base"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Au Mid Boss, un tireur fragile reste au-dessus de la fosse",
+  "quoi_faire": "Si ton héros a peu de vie, tire depuis le bord de la fosse quand l'ennemi arrive. Laisse les cristaux aux alliés plus solides.",
+  "erreur": "Descendre frapper un cristal alors que leurs gros ults sont prêts.",
+  "pour": ["morts", "degats"],
+  "sources": [{"titre": "Your Midgame is SLOW (Midknight)", "video": "x85HfpE1Xwo", "date": "2026-12-21", "seconde": 754, "quoi": "rester dehors et faire des dégâts"}, {"titre": "Your Midgame is SLOW (Midknight)", "video": "x85HfpE1Xwo", "date": "2026-12-21", "seconde": 770, "quoi": "les ults servent dans la fosse"}, {"titre": "Thinking like the Rank 1 Lash (AShires)", "video": "8nSRvwvs8kU", "date": "2026-12-06", "seconde": 1702, "quoi": "tenir la wave d'en haut"}],
+  "details": "Leurs ults de zone, comme celui de Dynamo, servent surtout dans la fosse. D'en haut, tu les obliges à surveiller deux endroits. Même idée chez AShires : pendant que son équipe tue le boss, son Lash reste en haut et repousse leur wave pour qu'ils arrivent moins vite.",
+  "groupe": "Objectifs",
+  "niveau": "intermediaire",
+  "phase": ["mid", "late"],
+  "schema": {"type": "choix", "lignes": [["signe rate", "Dans la fosse", "signe crane", "Leurs ults te touchent"], ["signe croix", "Sur le bord", "signe balle", "Tu tires à l'abri"]]},
+  "revu": "2026-12-22"
  }
 ]

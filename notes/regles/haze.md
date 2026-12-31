@@ -97,3 +97,48 @@ Place quelques balles sur l'ennemi dès que tu le vois, même de loin. Vise la t
 ▶ [Haze Full Gameplay Guide (BasimZB), 1:49](https://www.youtube.com/watch?v=8YlnN6sHtQQ&t=109s)  
 ▶ [How to Build & Play Haze (Midknight), 0:30](https://www.youtube.com/watch?v=eHUXpWUbk9g&t=30s)  
 ▶ [How to Build & Play Haze (Midknight), 1:37](https://www.youtube.com/watch?v=eHUXpWUbk9g&t=97s)  
+
+## 7. Prendre Extra Spirit tôt en lane
+
+*Général · Une seule source*
+
+Prends Extra Spirit dans tes premiers achats, même si tu joues l'arme.
+
+**Détails :** Le spirit agrandit le chargeur de Haze : une balle de plus tous les 2 points, donc 5 avec cet objet. Sleep Dagger fait aussi 22 dégâts de plus. Aux rangs Emissary et Oracle, ceux qui l'achètent gagnent 53,0 % (71 221 achats), contre 51,7 % avec les autres objets du même prix achetés au même moment ; à très haut rang, 51,0 % contre 48,7 % (13 011 achats).
+
+**Erreur fréquente :** Croire que le spirit ne sert à rien à une Haze qui tire.
+
+**Corrige :** souls à 9 min, dégâts aux héros
+
+▶ [Haze is Simply Too Strong (Tinjus), 1:16](https://www.youtube.com/watch?v=JRGoAIpMGVs&t=76s)  
+▶ [Haze is Simply Too Strong (Tinjus), 1:35](https://www.youtube.com/watch?v=JRGoAIpMGVs&t=95s)  
+
+## 8. Recharger pendant que la cible dort
+
+*Général · Une seule source*
+
+Après avoir touché avec Sleep Dagger, recharge tout de suite. Tire quand ton chargeur est plein, avant le réveil.
+
+**Détails :** La cible dort 2,75 secondes, et tes dégâts la réveillent. Si tu recharges d'abord, elle se réveille face à un chargeur plein.
+
+**Erreur fréquente :** Tirer tes dernières balles sur la cible, puis recharger quand elle est réveillée.
+
+**Corrige :** dégâts aux héros
+
+▶ [Haze is Simply Too Strong (Tinjus), 8:20](https://www.youtube.com/watch?v=JRGoAIpMGVs&t=500s)  
+
+## 9. Fuir avec Smoke Bomb en passant derrière un mur
+
+*Général · Une seule source*
+
+Lance Smoke Bomb, passe tout de suite derrière un mur, puis garde toujours un mur entre eux et toi.
+
+**Détails :** Il faut 1,5 seconde pour disparaître, chaque dégât reçu te montre de nouveau, et un ennemi à moins de 18 mètres te voit. Derrière un mur, ils ne peuvent plus te tirer dessus, et tu finis par les distancer.
+
+**Erreur fréquente :** Courir tout droit dans la rue en comptant sur l'invisibilité.
+
+**Corrige :** morts, morts seul en zone ennemie
+
+▶ [Haze is Simply Too Strong (Tinjus), 13:17](https://www.youtube.com/watch?v=JRGoAIpMGVs&t=797s)  
+▶ [Haze is Simply Too Strong (Tinjus), 13:24](https://www.youtube.com/watch?v=JRGoAIpMGVs&t=804s)  
+▶ [Haze is Simply Too Strong (Tinjus), 20:25](https://www.youtube.com/watch?v=JRGoAIpMGVs&t=1225s)  

@@ -59,6 +59,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 ### Macro
 
 - Après 10 minutes, un joueur plus riche que la moyenne de l'équipe ennemie met plus longtemps à revenir quand il meurt. [retour-plus-riche]
+- Un héros repéré reste affiché 2 secondes sur la minimap ennemie après avoir disparu de la vue. (probable) [minimap-deux-secondes]
 
 ### Héros
 
@@ -98,6 +99,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Paradox : Pulse Grenade ne fait que la moitié de ses dégâts aux objectifs. (probable) [paradox-bombe-objectifs]
 - Paradox : au troisième point, Paradoxical Swap prend tous les ennemis proches de la cible ; un lancer alternatif n'en prend qu'un. [paradox-swap-seul]
 - Mirage : Traveler est annulé par les dégâts, un stun, une immobilisation ou Slowing Hex ; au troisième point, les dégâts ne l'annulent plus. [mirage-traveler-annule]
+- Haze : chaque point de spirit ajoute une demi-balle au chargeur. [haze-spirit-balles]
 
 ### Objets
 
@@ -144,6 +146,8 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Avancer seul chez l'ennemi est aussi fréquent chez les Eternus que chez les débutants, mais ils y restent moins longtemps et avec un allié moins loin. (probable) [seul-chez-eux-duree]
 - Un combat contre des ennemis au moins 25 % plus riches se perd presque toujours, à tous les niveaux, même à nombre et à vies égaux. (probable) [combat-plus-riches]
 - Rejoindre un combat à 40-90 m, déjà commencé par la mort d'un allié, ne rapporte en moyenne ni kill ni souls de plus que ne pas y aller, même quand il est jouable. (probable) [combat-proche-rejoindre]
+- L'équipe qui prend le premier Walker de la partie gagne 67 % du temps si c'est celui du mid, 61 % si c'est un autre. (probable) [macro-walker-du-mid]
+- À très haut niveau, quand il reste un seul Walker à l'ennemi, l'équipe qui prend le Rejuvenator fait tomber ce Walker dans 66 % des cas pendant le bonus, et un Shrine dans 54 %. (probable) [rejuvenator-ce-qui-tombe]
 
 ### Héros
 
@@ -180,6 +184,8 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Vyper : les spécialistes prennent Stamina Mastery deux fois plus souvent. (probable) [vyper-stamina-mastery]
 - Bebop : à très haut rang, presque personne n'achète le spirit de base, et ces objets gagnent moins. (probable) [bebop-pas-spirit]
 - Abrams : Berserker gagne plus que les objets du même prix. (probable) [abrams-berserker]
+- Haze : ceux qui achètent Extra Spirit gagnent un peu plus que ceux qui prennent un autre objet du même prix au même moment. (probable) [haze-extra-spirit]
+- Haze : ceux qui achètent Silencer gagnent plus que ceux qui prennent un autre objet du même prix au même moment. (probable) [haze-silencer]
 
 ## Avis de bons joueurs et déductions
 
@@ -201,6 +207,9 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Avec un Rejuvenator, attaquer la base peut être plus facile que de prendre le dernier Walker. (probable) [base-ou-dernier-walker]
 - Un carry gagne plus à pousser les lanes de côté qu'à se battre au milieu, jusqu'à 18 à 25 min. (probable) [carry-lanes-de-cote]
 - Après être allé aider une autre lane, revenir vite à deux joueurs par lane. (probable) [macro-revenir-2-2-2]
+- La wave du mid décide si on peut entrer dans la jungle ennemie : poussée vers eux, on peut ; poussée vers soi, non. (probable) [macro-wave-du-mid]
+- En avance mais avec le risque de se faire voler le Rejuvenator, on peut commencer le Mid Boss pour attirer l'ennemi, puis sortir de la fosse et attaquer le premier qui arrive. (probable) [mid-boss-appat]
+- Guardian perdu : le Sinner's Sacrifice et les camps les plus proches de l'ennemi sont à prendre en premier, car ce sont ceux qu'il vient voler. (probable) [side-lane-souls-seul]
 
 ### Héros
 
@@ -270,3 +279,5 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Nurse Harrow : Titanic Magazine et Toxic Bullets sont conseillés, mais leurs chiffres sont un peu mauvais. (contesté) [harrow-objets-contestes]
 - Baba : Rapid Recharge est conseillé par Metro et Paz, mais ses chiffres sont mauvais. (contesté) [baba-objets-contestes]
 - Mirage : Mystic Regeneration, Ricochet et Enchanter's Emblem sont conseillés, sans que les chiffres le montrent. (contesté) [mirage-objets-contestes]
+- Haze : Capacitor est très conseillé après Sleep Dagger, mais ceux qui l'achètent gagnent moins. (contesté) [haze-capacitor]
+- En avance, acheter plutôt de la défense ; en retard, plutôt des dégâts. (probable) [defense-quand-devant]
