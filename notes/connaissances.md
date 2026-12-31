@@ -406,6 +406,49 @@
 - Preuve du 2026-12-31 : fiches du jeu (deadlock-api), DoorwayCloseCooldown 8, durée 15 s, distance 65 m
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Graves : pendant un dash en l'air, elle tire sans consommer de balles.** [graves-dash-air-balles]
+- Sorte : règle, héros
+- Pourquoi : Elle garde son chargeur plein en poursuivant un ennemi.
+- Quand : En combat, sauter puis dasher aussitôt.
+- Preuve du 2026-10-19 : [Farmingbip, 6:09](https://youtu.be/KTrfhCy_M-E?t=369), tirer sans perdre de balles pendant le dash en l'air
+- Preuve du 2026-10-07 : [Jamlex, 16:53](https://youtu.be/4mZ4rod4hn8?t=1013), pas de balles consommées en l'air
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Deadman Danny : sous Slowing Hex ou Silence Wave, il ne peut plus plonger et explose en l'air, étourdi.** [danny-slowing-hex]
+- Sorte : règle, héros
+- Pourquoi : Le jetpack vole encore, mais la surchauffe finit mal.
+- Quand : Avant de voler contre une équipe qui a ces objets.
+- Limites : Dispel Magic enlève l'effet.
+- Preuve du 2026-10-29 : [ftFades, 10:03](https://youtu.be/RSFDbQuUvac?t=603), Slowing Hex force l'explosion en l'air
+- Preuve du 2026-10-24 : [Rumple, 22:45](https://youtu.be/umwSkUSwotI?t=1365), Dispel Magic, puis plonger
+- Preuve du 2026-10-20 : [Paz, 6:30](https://youtu.be/ocgxpO3dR6Q?t=390), Slowing Hex bloque le plongeon
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Deadman Danny : au deuxième point de Chimera Mk1, toucher un héros le soigne au lieu de lui coûter 10 % de sa vie.** [danny-chimera-deux-points]
+- Sorte : règle, héros
+- Pourquoi : Avant, chaque plongeon coûte de la vie même s'il touche.
+- Quand : Choisir quand plonger souvent.
+- Limites : Le soin a baissé le 5 novembre 2026, de 150 à 125.
+- Preuve du 2026-10-24 : [Rumple, 4:43](https://youtu.be/umwSkUSwotI?t=283), deux points et plus de dégâts sur soi
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), MaxHealthSelfDamagePercent 10, HealOnHit 125 au deuxième point
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rem : chaque Pillow Toss qui touche enlève 5 secondes à la recharge des autres sorts, une fois par lancer.** [rem-oreiller-recharge]
+- Sorte : règle, héros
+- Pourquoi : Un sbire, un camp ou un objectif suffit.
+- Quand : Dès que le sort est prêt.
+- Preuve du 2026-11-14 : [CallMeKimbo, 4:02](https://youtu.be/xniXfHiazgI?t=242), 5 secondes, sur n'importe quel ennemi, sans cumul
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), CDReduceOnPillowHit 5
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rem : un Lil Helper reste 50 secondes sur un sbire et 8 secondes sur un héros.** [rem-helpers-duree]
+- Sorte : règle, héros
+- Pourquoi : Sur un sbire, Rem peut aussi s'y accrocher.
+- Quand : Choisir où envoyer un helper.
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), NPCInfestDuration 50, PlayerInfestDuration 8, repos 15,1 s ensuite
+- Preuve du 2026-11-14 : [CallMeKimbo, 5:33](https://youtu.be/xniXfHiazgI?t=333), bien plus longtemps sur un sbire
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Probable
 
 **Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond.** [melee-sbires]
@@ -1078,6 +1121,20 @@
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026, de Phantom à Eternus, 5 593 parties à très haut rang ; 68 % et 25 % de Phantom à Eternus (16 681 parties)
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Graves : depuis le 26 novembre 2026, les ghouls font 25 % de dégâts en moins aux objectifs.** [graves-ghouls-objectifs]
+- Sorte : règle, héros
+- Pourquoi : La pierre tombale prend un objectif moins vite qu'avant.
+- Quand : Avant de compter sur l'ultime pour un Walker.
+- Preuve du 2026-11-26 : Notes de patch Valve, les ghouls font 25 % de dégâts en moins aux objectifs
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Graves : la pierre tombale est toujours visible sur la minimap ennemie, et deux gros coups de poing la cassent.** [graves-pierre-minimap]
+- Sorte : règle, héros
+- Pourquoi : Une pierre à découvert dure peu.
+- Quand : Choisir où poser l'ultime.
+- Preuve du 2026-10-21 : [TheBrakeTrain, 1:31](https://youtu.be/LogzZ9V_t7Y?t=91), visible en permanence, deux gros coups
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Contesté
 
 **Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.** [haze-active-reload]
@@ -1404,6 +1461,38 @@
 - Pourquoi : Joechuck déconseille Fortitude, d'autres le prennent.
 - Quand : Ne rien conseiller pour l'instant.
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Vortex Web -7,7 et -9,2 ; Slowing Hex -1,7 et -1,1 ; Fortitude -0,5 et -1,5
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Graves : Echo Shard et Capacitor sont conseillés, mais leurs chiffres sont mauvais.** [graves-objets-contestes]
+- Sorte : avis, objets
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : On achète peut-être ces objets dans d'autres builds ou à d'autres moments.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Echo Shard -7,6 et -15,5 ; Capacitor -3,3 et -4,0
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Deadman Danny : Toxic Bullets divise les spécialistes.** [danny-toxic-bullets]
+- Sorte : avis, objets
+- Pourquoi : Paz et Rumple le prennent, ftFades le déconseille.
+- Quand : Ne rien conseiller pour l'instant.
+- Preuve du 2026-10-29 : [ftFades, 13:04](https://youtu.be/RSFDbQuUvac?t=784), trop peu de dégâts pour son prix
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -0,8 point aux rangs 71 à 86, -0,5 à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rem : Cursed Relic est conseillé, mais ses chiffres sont mauvais.** [rem-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : TheBrakeTrain le conseille pour couper un ennemi dangereux.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Il aide peut-être surtout une équipe déjà en difficulté.
+- Preuve du 2026-10-27 : [TheBrakeTrain, 2:35](https://youtu.be/X3yvgq8wylw?t=155), pour couper un ennemi dangereux
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -6,7 points aux rangs 71 à 86, -8,6 à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rem en build de tir : les avis diffèrent.** [rem-tir]
+- Sorte : avis, héros
+- Pourquoi : TheBrakeTrain le déconseille nettement, Zerggy le défend.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : La vidéo de Zerggy n'a pas été lue, seul son titre.
+- Preuve du 2026-10-27 : [TheBrakeTrain, 2:42](https://youtu.be/X3yvgq8wylw?t=162), ne pas jouer Rem au tir
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit
