@@ -406,6 +406,74 @@
 - Preuve du 2026-12-31 : fiches du jeu (deadlock-api), DoorwayCloseCooldown 8, durée 15 s, distance 65 m
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Graves : pendant un dash en l'air, elle tire sans consommer de balles.** [graves-dash-air-balles]
+- Sorte : règle, héros
+- Pourquoi : Elle garde son chargeur plein en poursuivant un ennemi.
+- Quand : En combat, sauter puis dasher aussitôt.
+- Preuve du 2026-10-19 : [Farmingbip, 6:09](https://youtu.be/KTrfhCy_M-E?t=369), tirer sans perdre de balles pendant le dash en l'air
+- Preuve du 2026-10-07 : [Jamlex, 16:53](https://youtu.be/4mZ4rod4hn8?t=1013), pas de balles consommées en l'air
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Deadman Danny : sous Slowing Hex ou Silence Wave, il ne peut plus plonger et explose en l'air, étourdi.** [danny-slowing-hex]
+- Sorte : règle, héros
+- Pourquoi : Le jetpack vole encore, mais la surchauffe finit mal.
+- Quand : Avant de voler contre une équipe qui a ces objets.
+- Limites : Dispel Magic enlève l'effet.
+- Preuve du 2026-10-29 : [ftFades, 10:03](https://youtu.be/RSFDbQuUvac?t=603), Slowing Hex force l'explosion en l'air
+- Preuve du 2026-10-24 : [Rumple, 22:45](https://youtu.be/umwSkUSwotI?t=1365), Dispel Magic, puis plonger
+- Preuve du 2026-10-20 : [Paz, 6:30](https://youtu.be/ocgxpO3dR6Q?t=390), Slowing Hex bloque le plongeon
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Deadman Danny : au deuxième point de Chimera Mk1, toucher un héros le soigne au lieu de lui coûter 10 % de sa vie.** [danny-chimera-deux-points]
+- Sorte : règle, héros
+- Pourquoi : Avant, chaque plongeon coûte de la vie même s'il touche.
+- Quand : Choisir quand plonger souvent.
+- Limites : Le soin a baissé le 5 novembre 2026, de 150 à 125.
+- Preuve du 2026-10-24 : [Rumple, 4:43](https://youtu.be/umwSkUSwotI?t=283), deux points et plus de dégâts sur soi
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), MaxHealthSelfDamagePercent 10, HealOnHit 125 au deuxième point
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rem : chaque Pillow Toss qui touche enlève 5 secondes à la recharge des autres sorts, une fois par lancer.** [rem-oreiller-recharge]
+- Sorte : règle, héros
+- Pourquoi : Un sbire, un camp ou un objectif suffit.
+- Quand : Dès que le sort est prêt.
+- Preuve du 2026-11-14 : [CallMeKimbo, 4:02](https://youtu.be/xniXfHiazgI?t=242), 5 secondes, sur n'importe quel ennemi, sans cumul
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), CDReduceOnPillowHit 5
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rem : un Lil Helper reste 50 secondes sur un sbire et 8 secondes sur un héros.** [rem-helpers-duree]
+- Sorte : règle, héros
+- Pourquoi : Sur un sbire, Rem peut aussi s'y accrocher.
+- Quand : Choisir où envoyer un helper.
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), NPCInfestDuration 50, PlayerInfestDuration 8, repos 15,1 s ensuite
+- Preuve du 2026-11-14 : [CallMeKimbo, 5:33](https://youtu.be/xniXfHiazgI?t=333), bien plus longtemps sur un sbire
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rat King : avec Royal Pestments au troisième point, aucun coup ne dépasse 250 dégâts tant que l'armure tient.** [ratking-250]
+- Sorte : règle, héros
+- Pourquoi : L'armure répond aux gros coups uniques, comme Ground Strike.
+- Quand : Avant de garder un gros coup pour Rat King, ou quand on le joue.
+- Preuve du 2026-12-29 : [Jaimz, 1:35](https://youtu.be/iOp7H03omtY?t=95), aucun coup au-dessus de 250
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), plafond de 250 dégâts au troisième point
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Nurse Harrow perd 25 % de ses leeches à chaque mort.** [harrow-leeches-mort]
+- Sorte : règle, héros
+- Pourquoi : Les leeches donnent de la cadence de tir, de la vie qui remonte et du spirit.
+- Quand : Juger une mort de Nurse Harrow.
+- Preuve du 2026-11-19 : [Laciaus, 21:16](https://youtu.be/tuU8xUBu8cY?t=1276), 25 % des leeches à chaque mort
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), 25 % des leeches perdues à la mort
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Nurse Harrow : depuis le 30 octobre 2026, Lurking Terrors au maximum réduit les dégâts de moitié au lieu de les annuler.** [harrow-ult-moitie]
+- Sorte : règle, héros
+- Pourquoi : Elle peut mourir pendant son ultime.
+- Quand : Avant de conseiller de lancer l'ultime avec peu de vie.
+- Limites : Les guides d'avant cette date la disent intouchable.
+- Preuve du 2026-10-30 : Notes de patch Valve, 50 % de dégâts en moins au lieu de l'immunité
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), 50 % de dégâts en moins au troisième point
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Probable
 
 **Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond.** [melee-sbires]
@@ -1078,6 +1146,49 @@
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026, de Phantom à Eternus, 5 593 parties à très haut rang ; 68 % et 25 % de Phantom à Eternus (16 681 parties)
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Graves : depuis le 26 novembre 2026, les ghouls font 25 % de dégâts en moins aux objectifs.** [graves-ghouls-objectifs]
+- Sorte : règle, héros
+- Pourquoi : La pierre tombale prend un objectif moins vite qu'avant.
+- Quand : Avant de compter sur l'ultime pour un Walker.
+- Preuve du 2026-11-26 : Notes de patch Valve, les ghouls font 25 % de dégâts en moins aux objectifs
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Graves : la pierre tombale est toujours visible sur la minimap ennemie, et deux gros coups de poing la cassent.** [graves-pierre-minimap]
+- Sorte : règle, héros
+- Pourquoi : Une pierre à découvert dure peu.
+- Quand : Choisir où poser l'ultime.
+- Preuve du 2026-10-21 : [TheBrakeTrain, 1:31](https://youtu.be/LogzZ9V_t7Y?t=91), visible en permanence, deux gros coups
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Contre Rat King : ne pas lui tirer dessus pendant que son armure est active.** [ratking-ne-pas-tirer]
+- Sorte : avis, héros
+- Pourquoi : L'armure renvoie des balles.
+- Quand : Quand Rat King avance avec son armure.
+- Limites : Dit pour un build précis, très résistant.
+- Preuve du 2026-12-29 : [Jaimz, 4:13](https://youtu.be/iOp7H03omtY?t=253), arrêter de tirer quand l'armure est active
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Solomon a du mal contre les héros qui volent, comme Mina, Grey Talon ou Celeste.** [solomon-heros-volants]
+- Sorte : avis, héros
+- Pourquoi : Ils ne marchent pas sur les cases et évitent les tours.
+- Quand : Choisir son héros, ou sa cible en combat.
+- Preuve du 2026-10-13 : [Piggy, 4:48](https://youtu.be/_nW1d4c-VrE?t=288), peu d'effet contre les héros volants
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Baba : depuis le 26 novembre 2026, une parade pendant Granny Long Legs l'étourdit comme les autres héros.** [baba-parade]
+- Sorte : règle, héros
+- Pourquoi : Écraser le sol en boucle est devenu risqué.
+- Quand : Avant de reprendre un conseil d'un guide d'avant cette date.
+- Preuve du 2026-11-26 : Notes de patch Valve, une parade l'étourdit désormais
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Baba : depuis le 29 novembre 2026, elle peut donner des coups de poing pendant Feed The Birds.** [baba-ult-poing]
+- Sorte : règle, héros
+- Pourquoi : Les guides d'octobre et de novembre disent le contraire.
+- Quand : Quand on décrit son ultime.
+- Preuve du 2026-11-29 : Notes de patch Valve, peut frapper au corps à corps pendant l'ultime
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 **Avancer seul chez l'ennemi est aussi fréquent chez les Eternus que chez les débutants, mais ils y restent moins longtemps et avec un allié moins loin.** [seul-chez-eux-duree]
 - Sorte : mesuré, macro
 - Pourquoi : Seul depuis longtemps et loin de tous, personne ne peut venir à temps.
@@ -1420,6 +1531,74 @@
 - Pourquoi : Joechuck déconseille Fortitude, d'autres le prennent.
 - Quand : Ne rien conseiller pour l'instant.
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Vortex Web -7,7 et -9,2 ; Slowing Hex -1,7 et -1,1 ; Fortitude -0,5 et -1,5
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Graves : Echo Shard et Capacitor sont conseillés, mais leurs chiffres sont mauvais.** [graves-objets-contestes]
+- Sorte : avis, objets
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : On achète peut-être ces objets dans d'autres builds ou à d'autres moments.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Echo Shard -7,6 et -15,5 ; Capacitor -3,3 et -4,0
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Deadman Danny : Toxic Bullets divise les spécialistes.** [danny-toxic-bullets]
+- Sorte : avis, objets
+- Pourquoi : Paz et Rumple le prennent, ftFades le déconseille.
+- Quand : Ne rien conseiller pour l'instant.
+- Preuve du 2026-10-29 : [ftFades, 13:04](https://youtu.be/RSFDbQuUvac?t=784), trop peu de dégâts pour son prix
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -0,8 point aux rangs 71 à 86, -0,5 à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rem : Cursed Relic est conseillé, mais ses chiffres sont mauvais.** [rem-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : TheBrakeTrain le conseille pour couper un ennemi dangereux.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Il aide peut-être surtout une équipe déjà en difficulté.
+- Preuve du 2026-10-27 : [TheBrakeTrain, 2:35](https://youtu.be/X3yvgq8wylw?t=155), pour couper un ennemi dangereux
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -6,7 points aux rangs 71 à 86, -8,6 à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rem en build de tir : les avis diffèrent.** [rem-tir]
+- Sorte : avis, héros
+- Pourquoi : TheBrakeTrain le déconseille nettement, Zerggy le défend.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : La vidéo de Zerggy n'a pas été lue, seul son titre.
+- Preuve du 2026-10-27 : [TheBrakeTrain, 2:42](https://youtu.be/X3yvgq8wylw?t=162), ne pas jouer Rem au tir
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rat King : Cultist Sacrifice est conseillé par Paz, mais ses chiffres sont mauvais.** [ratking-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : Paz le prend pour garder le rythme de l'équipe.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : On l'achète peut-être surtout quand on est en retard.
+- Preuve du 2026-10-09 : [Paz, 16:50](https://youtu.be/E-Na0EHyy2E?t=1010), pour garder le rythme même après un mauvais début
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, Cultist Sacrifice -4,3 points aux rangs 71 à 86 (9 820 achats), -12,4 à très haut rang (398)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Solomon : Superior Cooldown et Guardian Ward sont conseillés, sans que les chiffres le montrent.** [solomon-objets-contestes]
+- Sorte : avis, objets
+- Quand : Ne rien conseiller pour l'instant.
+- Preuve du 2026-10-13 : [Piggy, 10:45](https://youtu.be/_nW1d4c-VrE?t=645), Superior Cooldown pour la recharge des déplacements
+- Preuve du 2026-11-16 : [Grandmasterdl, 31:33](https://youtu.be/oYIzkvfWibc?t=1893), Guardian Ward tôt, pour un deuxième bouclier
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Superior Cooldown +0,4 et -0,3 ; Guardian Ward -2,6 et -1,1
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Nurse Harrow : Titanic Magazine et Toxic Bullets sont conseillés, mais leurs chiffres sont un peu mauvais.** [harrow-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : Plus de balles donne plus de soin par charge.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Presque tout le monde prend Titanic Magazine : la comparaison dit peu.
+- Preuve du 2026-11-19 : [Laciaus, 4:45](https://youtu.be/tuU8xUBu8cY?t=285), Titanic Magazine double les balles
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Titanic Magazine -1,5 et -1,0 ; Toxic Bullets -1,2 et -4,3
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Baba : Rapid Recharge est conseillé par Metro et Paz, mais ses chiffres sont mauvais.** [baba-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : Une charge de plus de Threadsap.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Il est peut-être acheté au mauvais moment ou dans d'autres builds.
+- Preuve du 2026-11-09 : [Metro, 2:19](https://youtu.be/svpaLjZroAU?t=139), presque toujours acheté en milieu de partie
+- Preuve du 2026-10-12 : [Paz, 24:38](https://youtu.be/kBnM7i_hoI4?t=1478), plus de Threadsap
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -7,0 points aux rangs 71 à 86 (4 640 achats), -3,7 à très haut rang (1 213)
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit

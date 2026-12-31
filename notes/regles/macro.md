@@ -206,7 +206,7 @@ Frappe-les en passant : leur bonus dure toute la partie. Prends aussi les bonus 
 
 Regarde la carte, puis entre dans leur jungle et vide les camps derrière la structure tombée. Ensuite, va aider la lane voisine.
 
-**Détails :** Ils n'ont plus d'endroit sûr de ce côté : c'est ce qui rapporte le plus, selon AVG. Garde de la stamina pour ressortir. Si leur Guardian résiste, pousse ta wave et va quand même aider ailleurs.
+**Détails :** Ils ont moins de place pour se défendre de ce côté, et leurs camps rapportent pas mal de souls. Garde de la stamina pour ressortir. Si leur Guardian résiste, pousse ta wave et va quand même aider ailleurs.
 
 **Erreur fréquente :** Rester sur la lane gagnée, ou repartir farmer ta propre jungle.
 
@@ -219,15 +219,15 @@ Regarde la carte, puis entre dans leur jungle et vide les camps derrière la str
 ▶ [How To Siege Walkers (AVG), 6:25](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=385s)  
 ▶ [How To Siege Walkers (AVG), 5:18](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=318s)  
 
-## 14. Attaquer un Walker en plusieurs fois
+## 14. Attaquer un Walker défendu
 
 *Avancé · Plusieurs sources*
 
-Pousse la wave jusqu'au Walker et frappe-le de loin 5 à 10 secondes, avant leur réponse. Puis recule, et recommence à la wave suivante.
+Vas-y avec un avantage : plus de souls, ton ult prêt ou un défenseur blessé. Laisse ta wave passer devant, puis touche le Walker et son défenseur depuis l'extérieur. Pour te battre dessous, fais d'abord partir le coup de pied du Walker et esquive-le : tu as ensuite environ 6 secondes.
 
-**Détails :** Un petit avantage suffit : ton ult prêt, ou un défenseur blessé. Les défenseurs se cachent souvent derrière ses jambes ou sur le rebord à sa gauche. S'il n'y a qu'un défenseur, tu peux aussi te battre avec lui ; sinon, pars aider ton équipe ailleurs, sans trop compter sur des inconnus pour te suivre. Au mid, attends-toi à voir toute leur équipe.
+**Détails :** Tu sais où est le défenseur, souvent derrière les jambes du Walker ou sur le rebord à sa gauche, et il ne sait pas où tu es : cela te donne 5 à 10 secondes d'initiative. Si le combat tourne mal, pars : les avoir affaiblis compte déjà. Au mid, attends-toi à voir toute leur équipe. Ne compte pas trop sur des inconnus pour te suivre.
 
-**Erreur fréquente :** Aller dessous sans ta wave pour le finir d'un coup.
+**Erreur fréquente :** Aller dessous sans ta wave, ou te faire bloquer par le coup de pied du Walker.
 
 **Corrige :** dégâts aux structures, participation aux kills
 
@@ -287,7 +287,7 @@ Préviens ton équipe et placez-vous avant qu'il s'ouvre. Si tu es trop loin, at
 
 Quand ton équipe a de l'avance, laisse les camps du fond de ta jungle. Va prendre les leurs, un Walker ou le Rift.
 
-**Détails :** À avance égale à 15 minutes, l'équipe qui a passé le plus de temps dans la moitié ennemie de 7 à 15 minutes gagne plus souvent (680 parties). Le Walker est souvent l'objectif le moins disputé. AVG assiège quand son équipe a environ 8 000 souls d'avance ; à égalité, il donne l'avantage au défenseur.
+**Détails :** À avance égale à 15 minutes, l'équipe qui a passé le plus de temps dans la moitié ennemie de 7 à 15 minutes gagne plus souvent (680 parties). Le Walker est souvent l'objectif le moins disputé. Dans l'exemple d'AVG, l'équipe a environ 8 000 souls d'avance quand elle attaque un Walker ; 2 000 à 3 000 peuvent suffire.
 
 **Erreur fréquente :** Farmer chez toi pendant que l'ennemi rattrape son retard.
 
@@ -488,7 +488,7 @@ Saute, lâche avancer et va vers le mur avec la touche de côté. Au contact, sa
 
 *Avancé · Une seule source*
 
-Coupe ton dash d'un coup très bref d'accroupi, puis saute aussitôt. Vise un rebord bas pour repartir vite.
+Coupe ton dash d'un coup très bref d'accroupi, puis saute aussitôt. Vise un rebord pour repartir vite.
 
 **Détails :** Mettre accroupi sur la molette de la souris aide beaucoup. AVG a mis 1 h 30 à le réussir.
 

@@ -187,7 +187,7 @@
  },
  {
   "quand": "2026-12-31",
-  "devenu": "Attaquer un Walker en plusieurs fois",
+  "devenu": "Attaquer un Walker défendu",
   "raison": "Disait la même chose qu’un autre conseil : réunis en un seul.",
   "conseil": {"titre": "Wave poussée jusqu'au Walker : décide tout de suite", "quoi_faire": "Tu as deux bons choix : partir aider ton équipe ailleurs, ou rester battre le défenseur s'il est seul. Choisis avant qu'ils réagissent.", "erreur": "Rester là sans but : tu perds les quelques secondes que tu viens de gagner.", "details": "Ne compte pas trop sur des inconnus pour te suivre. Et contre de très bons joueurs, ton départ se devine : ils te suivent, et vous vous retrouvez à six contre six.", "pour": ["structures", "participation"], "sources": [{"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 627, "quoi": "partir ou l'isoler"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 700, "quoi": "les bons joueurs te suivent"}, {"titre": "How To Siege Walkers (AVG)", "video": "-lL1fJ9zhVw", "seconde": 760, "quoi": "les alliés suivent rarement"}], "groupe": "Attaquer", "niveau": "avance", "schema": {"type": "scenes", "scenes": [{"legende": "1. Pars vers ton équipe. 2. Ou bats le défenseur, s'il est seul.", "vue": [0.68, 0.38, 0.6], "tombees": [[0.878, 0.4137]], "pions": [["toi", 0.85, 0.365], ["sbires", 0.822, 0.325], ["ennemi", 0.755, 0.235, "Haze"], ["allie", 0.54, 0.5, "Dynamo"], ["allie", 0.47, 0.52, "Ivy"]], "fleches": [["toi", 0.82, 0.39, 0.7, 0.47, 0.585, 0.49], ["toi", 0.845, 0.33, 0.845, 0.26, 0.795, 0.238]], "numeros": [[0.715, 0.425, "1"], [0.875, 0.265, "2"]]}]}}
  },
