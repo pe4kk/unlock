@@ -70,7 +70,7 @@ Good to know:
   cache (every 30 seconds, to find your finished games), your launch options and your Steam account number.
 - Unlock is a fan project, not affiliated with Valve. Its logo is inspired by Deadlock's.
 - On the online page, the Python code runs in the browser with [Pyodide](https://pyodide.org) (MPL 2.0 licence).
-- The images come from deadlock-api.com and belong to Valve. The fonts are free: Barlow, Limelight, Outfit and IBM Plex Sans (OFL licence), Special Elite (Apache 2.0 licence).
+- The images come from deadlock-api.com and belong to Valve. The fonts are free: Barlow, Limelight, Outfit, IBM Plex Sans and Trocchi (OFL licence).
 - The games come from <https://deadlock-api.com>, a community service independent of Valve: it receives your Steam account number,
   your match numbers and their download code. They are public there.
 - "Update" downloads and runs the code from this GitHub repository.

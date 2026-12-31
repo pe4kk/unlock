@@ -1,5 +1,5 @@
 /* Les polices et les couleurs au choix dans les Paramètres. « Actuelle » est décrite dans page.css. */
-@font-face{font-family:"Special Elite";font-weight:400;src:url(special-elite-400.woff2);font-display:swap}
+@font-face{font-family:Trocchi;font-weight:400;src:url(trocchi-400.woff2);font-display:swap}
 @font-face{font-family:"IBM Plex Sans";font-weight:400;src:url(plex-400.woff2);font-display:swap}
 @font-face{font-family:"IBM Plex Sans";font-weight:600;src:url(plex-600.woff2);font-display:swap}
 @font-face{font-family:Limelight;font-weight:400;src:url(limelight-400.woff2);font-display:swap}
@@ -11,12 +11,13 @@ svg.scene,.apercu svg,.survols svg,.case svg{--fond:#0f1618;--carte:#192225;--cr
 .lecteur{--texte:#f0eadc;--doux:#d0d8d4;color:#f0eadc}
 .tete>:nth-child(2){flex:1 1 0;min-width:0}
 
-[data-police=detective]{--titre:"Special Elite","Courier New",monospace;--corps:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;--e:.8}
+[data-police=detective]{--titre:Trocchi,Georgia,serif;--corps:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;--e:.8}
 [data-police=theatre]{--titre:Limelight,Georgia,serif;--corps:Outfit,"Segoe UI",system-ui,sans-serif;--e:.76}
 :is([data-police=detective],[data-police=theatre]) :is(h1,h2,h3,.but,#logo){font-weight:400}
 [data-police=theatre] :is(.bandeau,.retenir,.pourquoi,.rubrique,.tuile,.aller,.conseil,.projet,.demo,.second,.bascule button,.portrait,.apercu,.schema figure){border-radius:0}
 [data-police=detective] :is(.bandeau,.tuile,.aller,.conseil){border:1px solid var(--trait);box-shadow:2px 3px 0 #0002}
 [data-police=theatre] :is(.heure,.commandes output,.jauge b,.kda,.bilan b,.rang,.no,.numero){font-family:Outfit,sans-serif!important;font-weight:600}
+[data-police=detective] :is(.heure,.commandes output,.jauge b,.kda,.bilan b,.rang,.no,.numero){font-family:"IBM Plex Sans",sans-serif!important;font-weight:600}
 [data-police=theatre] .bandeau{outline:1px solid var(--or);outline-offset:-6px}
 [data-police=theatre] main h2:not(.tete h2){display:flex;align-items:center;gap:14px}
 [data-police=theatre] main h2:not(.tete h2)::after{content:"";flex:1;min-width:20px;height:5px;border:solid var(--or);border-width:1px 0}
