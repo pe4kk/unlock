@@ -90,6 +90,11 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Deadman Danny : au deuxième point de Chimera Mk1, toucher un héros le soigne au lieu de lui coûter 10 % de sa vie. [danny-chimera-deux-points]
 - Rem : chaque Pillow Toss qui touche enlève 5 secondes à la recharge des autres sorts, une fois par lancer. [rem-oreiller-recharge]
 - Rem : un Lil Helper reste 50 secondes sur un sbire et 8 secondes sur un héros. [rem-helpers-duree]
+- Rat King : avec Royal Pestments au troisième point, aucun coup ne dépasse 250 dégâts tant que l'armure tient. [ratking-250]
+- Nurse Harrow perd 25 % de ses leeches à chaque mort. [harrow-leeches-mort]
+- Nurse Harrow : depuis le 30 octobre 2026, Lurking Terrors au maximum réduit les dégâts de moitié au lieu de les annuler. [harrow-ult-moitie]
+- Baba : depuis le 26 novembre 2026, une parade pendant Granny Long Legs l'étourdit comme les autres héros. (probable) [baba-parade]
+- Baba : depuis le 29 novembre 2026, elle peut donner des coups de poing pendant Feed The Birds. (probable) [baba-ult-poing]
 
 ### Objets
 
@@ -195,6 +200,8 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Holliday : astro préfère le build spirit depuis les baisses de novembre, Lomein joue presque toujours le build de tir. (contesté) [holliday-spirit-ou-tir]
 - The Doorman : chariot puis porte, ou porte puis chariot, les avis diffèrent. (contesté) [doorman-chariot-ou-porte]
 - Rem en build de tir : les avis diffèrent. (contesté) [rem-tir]
+- Contre Rat King : ne pas lui tirer dessus pendant que son armure est active. (probable) [ratking-ne-pas-tirer]
+- Solomon a du mal contre les héros qui volent, comme Mina, Grey Talon ou Celeste. (probable) [solomon-heros-volants]
 
 ### Objets
 
@@ -245,3 +252,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Graves : Echo Shard et Capacitor sont conseillés, mais leurs chiffres sont mauvais. (contesté) [graves-objets-contestes]
 - Deadman Danny : Toxic Bullets divise les spécialistes. (contesté) [danny-toxic-bullets]
 - Rem : Cursed Relic est conseillé, mais ses chiffres sont mauvais. (contesté) [rem-objets-contestes]
+- Rat King : Cultist Sacrifice est conseillé par Paz, mais ses chiffres sont mauvais. (contesté) [ratking-objets-contestes]
+- Solomon : Superior Cooldown et Guardian Ward sont conseillés, sans que les chiffres le montrent. (contesté) [solomon-objets-contestes]
+- Nurse Harrow : Titanic Magazine et Toxic Bullets sont conseillés, mais leurs chiffres sont un peu mauvais. (contesté) [harrow-objets-contestes]
+- Baba : Rapid Recharge est conseillé par Metro et Paz, mais ses chiffres sont mauvais. (contesté) [baba-objets-contestes]
