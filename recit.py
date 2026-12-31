@@ -596,7 +596,7 @@ def carte_du_choix(m, sud, terrain):
     for x, y, nom, metres in cibles:
         zones.append(["toi", x, y, .04, f"{nom.capitalize()} à {metres} m" if metres is not None else f"{nom if nom == 'Mid Boss' else nom.capitalize()} pris"])
         if metres is not None:
-            legende.append(f"La structure la plus proche encore debout : un {nom.capitalize()}, à {metres} m.")
+            legende.append(f"Un {nom.capitalize()} à {metres} m : une de vos waves y arrive." if m.get("wave") else f"La structure la plus proche encore debout : un {nom.capitalize()}, à {metres} m.")
     return {"vue": vue, "zones": zones, "chemin": [v for q in p["chemin"] for v in q], "t": p["t"], "heure": m["heure"], "temps": horodatage(m["heure"]), "legende": " ".join(legende), "film": monter(p["film"], vue),
             "lieu": moteur.situer(moi[2:4], sud, terrain)[1] if moi and sud is not None else None,
             "pions": [[h, qui, x, y, vie if vies and compte else None, mort, not comptes or compte or qui == "toi"] for h, qui, x, y, vie, compte, mort in p["pions"]],

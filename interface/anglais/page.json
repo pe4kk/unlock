@@ -1269,5 +1269,7 @@
 "Vous n'aviez que {} % de chances de le gagner : vos vies étaient plus hautes ({} % contre {} %).": "You only had a {1}% chance of winning it: your health was higher ({2}% against {3}%).",
 "Un {} était à {} m, et une de vos waves y arrive à {}": "A {1} was {2} m away, and one of your waves gets there at {3}",
 "Les deux premiers ennemis morts revenaient dans {} s et {} s": "The first two dead enemies were due back in {1} s and {2} s",
-"Un {} était à {} m, et les deux premiers ennemis morts revenaient dans {} s et {} s": "A {1} was {2} m away, and the first two dead enemies were due back in {3} s and {4} s"
+"Un {} était à {} m, et les deux premiers ennemis morts revenaient dans {} s et {} s": "A {1} was {2} m away, and the first two dead enemies were due back in {3} s and {4} s",
+"Un {} à {} m : une de vos waves y arrive.": "A {1} {2} m away: one of your waves gets there.",
+"Les morts de {} à {}. En bleu les vôtres, en rouge les leurs.": "Deaths from {1} to {2}. Yours in blue, theirs in red."
 }
