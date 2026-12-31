@@ -1,14 +1,14 @@
 [
  {
   "titre": "Reculer en diagonale avec Disengaging Sigil",
-  "quoi_faire": "Tiens la touche de gauche ou de droite en lançant Disengaging Sigil : tu recules de ce côté au lieu de reculer tout droit. Lance-le près d'un mur ou d'un voile, puis cache-toi.",
+  "quoi_faire": "Tiens la touche de gauche ou de droite en lançant Disengaging Sigil : tu recules de ce côté au lieu de reculer tout droit. Avec la touche arrière, tu recules un peu plus loin.",
   "erreur": "Reculer toujours en ligne droite, face à celui qui tire.",
   "pour": ["morts9", "degats"],
   "sources": [{"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 65, "quoi": "gauche, droite ou arrière"}, {"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 85, "quoi": "plus de distance"}, {"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 101, "quoi": "parer ou frapper pendant"}],
   "details": "Tu peux aussi donner une mêlée légère ou parer pendant la compétence : l'ennemi qui saute sur toi pour te frapper ne s'y attend pas.",
   "groupe": "Trades",
   "niveau": "general",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu recules tout droit : Haze te touche encore.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 56, 62], ["ennemi", 56, 46, "Haze"]], "fleches": [["toi", 56, 54, 56, 59], ["tir ennemi", 56, 48.5, 56, 59]]}, {"ton": "bien", "legende": "Tu recules de côté, derrière l'abri.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 47, 63], ["ennemi", 56, 46, "Haze"], ["repere", 51, 58, "mur", 1.4]], "fleches": [["toi", 56, 54, 48.5, 61]]}]},
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu recules tout droit : Haze te touche encore.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 56, 62], ["ennemi", 56, 46, "Haze"]], "fleches": [["toi", 56, 54, 56, 59], ["tir ennemi", 56, 48.5, 56, 59]]}, {"ton": "bien", "legende": "Tu recules de côté : elle doit te suivre.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 47, 63], ["ennemi", 56, 46, "Haze"]], "fleches": [["toi", 56, 54, 48.5, 61], ["tir ennemi", 55.5, 48.5, 55.5, 58]]}]},
   "revu": "2026-12-22"
  },
  {
@@ -92,7 +92,7 @@
   "erreur": "Changer de cible juste après l'avoir déclenché.",
   "pour": ["degats", "participation"],
   "sources": [{"titre": "Rank #1 Apollo guide, items (Cac)", "video": "a_HQWMu8GAY", "date": "2026-11-15", "seconde": 1036, "quoi": "avec Escalating Exposure"}, {"titre": "Rank #1 Apollo guide, items (Cac)", "video": "a_HQWMu8GAY", "date": "2026-11-15", "seconde": 914, "quoi": "ce qui gêne le plus Apollo aussi"}],
-  "details": "ziitex, 2e en Amérique, dit qu'elle permet de tuer n'importe qui pendant sept secondes. Face aux objets du même prix achetés au même moment, en décembre 2026 : 57,7 % contre 55,1 % aux rangs Emissary et Oracle (12 640 achats), 62,2 % contre 52,1 % à très haut rang (1 694). Le second écart est grand pour peu d'achats : on l'achète peut-être quand on gagne déjà. Elle marche aussi contre toi : garde Dispel Magic.",
+  "details": "ziitex, 2e en Amérique, dit qu'elle permet de tuer n'importe qui pendant sept secondes. Face aux objets du même prix achetés au même moment, en décembre 2026 : 57,7 % contre 55,1 % aux rangs Emissary et Oracle (12 640 achats), 62,2 % contre 52,1 % à très haut rang (1 694). Le second écart est grand pour peu d'achats : on l'achète peut-être quand on gagne déjà. Dans un build spirit, il fait aussi monter les charges d'Escalating Exposure. Il gêne autant Apollo : si l'ennemi l'a, ziitex achète Dispel Magic.",
   "groupe": "Objets",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["Disengaging Sigil", "Touche une cible", "Avec tes compétences"], ["Spirit Burn", "Elle brûle", "Elle ne se soigne presque plus"], ["Flawless Advance", "Finis-la", "Ne change pas de cible"]]},

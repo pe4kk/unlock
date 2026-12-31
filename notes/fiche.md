@@ -208,3 +208,4 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Grey Talon : Boundless Spirit est pris dans 7 parties sur 10, mais il perd face aux objets du même prix. (contesté) [grey-talon-boundless]
 - Lady Geist : Mystic Reverb est pris dans 3 parties sur 4, mais il perd face aux objets du même prix. (contesté) [geist-mystic-reverb]
 - Lady Geist : Arcane Surge est conseillé tôt, mais ses chiffres sont mauvais. (contesté) [geist-arcane-surge]
+- Lady Geist : Warp Stone sert à s'approcher pour Soul Exchange ou à fuir, mais les mesures ne sont pas d'accord à très haut rang. (contesté) [geist-warp-stone]

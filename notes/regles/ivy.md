@@ -16,6 +16,7 @@ Contre Seven, Dynamo, Haze ou Bebop, place-toi sur le côté et attends leur ult
 ▶ [The Only Spirit Ivy Guide (Dreamer), 2:46](https://www.youtube.com/watch?v=QpUUlNRkZMM&t=166s)  
 ▶ [The Only Spirit Ivy Guide (Dreamer), 3:08](https://www.youtube.com/watch?v=QpUUlNRkZMM&t=188s)  
 ▶ [How to Play Ivy (TheBrakeTrain), 1:06](https://www.youtube.com/watch?v=N1V8s6eLJFw&t=66s)  
+▶ [Explaining EVERYTHING on Spirit Ivy (Dreamer), 17:32](https://www.youtube.com/watch?v=pC-Eng6K_k0&t=1052s)  
 
 ## 2. Tenter un parry quand Stone Form est prêt
 
@@ -101,7 +102,7 @@ Quand le Mid Boss va mourir, garde au moins une charge d'Entangling Thorns et la
 
 *Intermédiaire · Mesuré dans des parties*
 
-Vers 27 minutes, si ton équipe a un bon tireur, achète Healing Tempo : chaque soin lui donne 35 % de cadence et de la vitesse pendant 7 secondes.
+Vers 27 minutes, si ton équipe a un bon tireur, achète Healing Tempo. Kudzu Connection suffit à le déclencher : ton allié gagne 35 % de cadence et de la vitesse pendant 7 secondes. Passe vite d'un allié à l'autre, puis reviens au tireur.
 
 **Détails :** MemeFrug (2e en Océanie) et wander (1er en Amérique) l'ont en option. Face aux objets du même prix achetés au même moment, en décembre 2026 : 58,9 % contre 55,6 % aux rangs Emissary et Oracle (7 365 achats), 61,9 % contre 55,6 % à très haut rang (616). On l'achète surtout quand l'équipe va bien : c'est un indice, pas une preuve.
 
@@ -110,3 +111,4 @@ Vers 27 minutes, si ton équipe a un bon tireur, achète Healing Tempo : chaque 
 **Corrige :** participation aux kills
 
 ▶ [The Only Spirit Ivy Guide (Dreamer), 13:17](https://www.youtube.com/watch?v=QpUUlNRkZMM&t=797s)  
+▶ [The Only Spirit Ivy Guide (Dreamer), 44:14](https://www.youtube.com/watch?v=QpUUlNRkZMM&t=2654s)  

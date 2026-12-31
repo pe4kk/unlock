@@ -99,7 +99,7 @@ Reste près de ta tour et mets le piège dessus. L'ennemi qui vient la frapper n
 
 Avec un build spirit, achète Mystic Reverb en fin de partie et mets-le sur Charged Shot : 3 secondes après, une partie des dégâts revient autour de la cible.
 
-**Détails :** PrizrakCFG (9e en Europe) et CoolFly (10e) l'ont dans leurs builds. Face aux objets du même prix achetés au même moment, en décembre 2026 : 55,5 % contre 50,8 % aux rangs Emissary et Oracle (10 938 achats), 56,8 % contre 46,3 % à très haut rang (940). C'est un indice, pas une preuve.
+**Détails :** PrizrakCFG (9e en Europe) et CoolFly (10e) le mettent sur Charged Shot dans leurs builds. Face aux objets du même prix achetés au même moment, en décembre 2026 : 55,5 % contre 50,8 % aux rangs Emissary et Oracle (10 938 achats), 56,8 % contre 46,3 % à très haut rang (940). C'est un indice, pas une preuve.
 
 **Erreur fréquente :** Le prendre dans un build de tir, où Charged Shot compte moins.
 

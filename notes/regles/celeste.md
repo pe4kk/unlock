@@ -37,7 +37,7 @@ Touche avec Light Eater avant de t'engager. Pendant 8 secondes, tes balles et te
 
 *Général · Plusieurs sources*
 
-Tes balles rebondissent vers lui. Vise le sol devant ses pieds quand il bouge beaucoup : c'est plus facile que sa tête.
+Tes balles rebondissent vers lui. Vise le sol devant ses pieds : tu touches plus régulièrement.
 
 **Détails :** pot_dl, 18e en Amérique avec Celeste, dit viser souvent le sol plutôt que l'ennemi.
 
@@ -84,7 +84,7 @@ Avant le maximum de Light Eater, pousse la wave plutôt que de faire un camp moy
 
 *Intermédiaire · Une seule source*
 
-Avant 25 minutes, si quatre alliés sont déjà sur un kill loin d'un objectif, reste farmer. Tu arriverais pour une petite part des souls.
+En début et en milieu de partie, si quatre alliés sont déjà sur un kill sans objectif à prendre, reste farmer. Tu arriverais pour une petite part des souls.
 
 **Détails :** Un kill seul rapporte 125 % des souls, et la part de chacun baisse avec le nombre d'alliés. Pour un objectif, va avec ton équipe.
 
@@ -101,7 +101,7 @@ Avant 25 minutes, si quatre alliés sont déjà sur un kill loin d'un objectif, 
 
 Pour 800 souls, tu gagnes un barrier de 200 toutes les 60 secondes. Lance-le quand tu entres dans un échange long.
 
-**Détails :** pot_dl et pinnkpawz (2e en Amérique) l'ont dans leurs builds. Face aux objets du même prix achetés au même moment, en décembre 2026 : 51,1 % contre 49,0 % aux rangs Emissary et Oracle (22 758 achats), 52,4 % contre 49,6 % à très haut rang (4 563). C'est un indice, pas une preuve.
+**Détails :** Pour pot_dl, Grit est bon en lane sur n'importe quel héros. pot_dl et pinnkpawz (2e en Amérique) l'ont dans leurs builds. Face aux objets du même prix achetés au même moment, en décembre 2026 : 51,1 % contre 49,0 % aux rangs Emissary et Oracle (22 758 achats), 52,4 % contre 49,6 % à très haut rang (4 563). C'est un indice, pas une preuve.
 
 **Erreur fréquente :** Attendre d'être presque mort pour le lancer : il ne dure que 4 secondes.
 

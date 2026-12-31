@@ -54,7 +54,7 @@ Tes balles traversent les ennemis. Place-toi dans l'axe de la wave pour toucher 
 
 *Intermédiaire · Plusieurs sources*
 
-Reste hors de vue près d'un allié exposé. Quand un ennemi avance pour le finir, lance Plot Armor puis Captivating Read : c'est lui qui est trop loin de son équipe.
+Reste hors de vue près d'un allié exposé. Quand un ennemi avance trop pour le finir, lance Plot Armor sur ton allié. Si l'ennemi n'a plus de stamina pour repartir, ajoute Captivating Read.
 
 **Détails :** Ne tarde pas trop : ton allié doit survivre. Dis-lui que ton barrier est prêt.
 
@@ -91,7 +91,7 @@ Vers 24 minutes, achète Greater Expansion et mets-le sur Bookwyrm : le dragon v
 
 **Détails :** Face aux objets du même prix achetés au même moment, en décembre 2026 : 56,6 % contre 55,2 % aux rangs Emissary et Oracle (36 926 achats), 53,3 % contre 52,7 % à très haut rang (4 236). L'écart est petit, et à très haut rang il peut être dû au hasard.
 
-**Erreur fréquente :** Choisir Knockdown par habitude quand personne ne vole en face.
+**Erreur fréquente :** Le prendre si tu lances rarement Bookwyrm.
 
 **Corrige :** dégâts aux héros, participation aux kills
 

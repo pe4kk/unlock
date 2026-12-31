@@ -71,9 +71,9 @@ Accélère seulement pour arriver ou pour rejoindre un mur. Au contact, lâche l
 
 Lance-le sur toi ou sur un allié visé par un ult ou un enchaînement : il bloque les dégâts pendant 3 secondes.
 
-**Détails :** Il arrête les balles et les projectiles, pas les effets de zone : le stun d'Infernus passe. Ton allié ne peut rien faire dedans, donc évite de l'enfermer quand il est en train de gagner.
+**Détails :** Il arrête les balles et les projectiles, pas les effets de zone : le stun d'Infernus et Affliction passent.
 
-**Erreur fréquente :** L'utiliser dès le premier coup reçu, puis ne plus l'avoir pour l'ult.
+**Erreur fréquente :** Compter dessus contre un effet de zone.
 
 **Corrige :** participation aux kills, morts
 
@@ -105,7 +105,7 @@ Mets-le quand tu joues surtout Splatter et Puddle Punch : les zones sont plus la
 
 **Détails :** VeMi, 19e en Europe, l'a dans ses builds du 1er au 7 décembre. Face aux objets du même prix achetés au même moment, en décembre 2026 : 50,4 % contre 47,6 % aux rangs Emissary et Oracle (12 876 achats), 53,4 % contre 49,0 % à très haut rang (1 820). C'est un indice, pas une preuve.
 
-**Erreur fréquente :** Acheter Rescue Beam à la place par habitude.
+**Erreur fréquente :** Compter seulement sur l'objet : il faut toujours chercher un mur ou le sol pour le rebond.
 
 **Corrige :** dégâts aux héros, participation aux kills
 

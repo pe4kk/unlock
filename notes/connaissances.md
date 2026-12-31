@@ -1186,6 +1186,15 @@
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -2,4 points (±0,8, 16 587 achats) aux rangs 71 à 86, -3,9 (±1,9) à très haut rang
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Lady Geist : Warp Stone sert à s'approcher pour Soul Exchange ou à fuir, mais les mesures ne sont pas d'accord à très haut rang.** [geist-warp-stone]
+- Sorte : avis, objets
+- Pourquoi : La portée de Soul Exchange est très courte.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : L'écart est net aux rangs Emissary et Oracle seulement.
+- Preuve du 2026-11-29 : [TheBrakeTrain, 2:41](https://youtu.be/vvAqKE_ApUQ?t=161), s'approcher pour l'échange, ou sortir d'un danger
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, face aux objets du même prix : 55,0 % contre 52,1 (20 035 achats) aux rangs 71 à 86, 52,9 contre 52,8 à très haut rang ; valeur ajoutée +2,0 (±0,8) et +3,0 (±2,3)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Déduit
 
 **Après une wave, un camp ou un combat, les Violet Eternus font les mêmes choix que les Emissary et Oracle, mais elles vont plus vite.** [decisions-simples]

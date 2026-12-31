@@ -34,9 +34,9 @@ Quand tu ramènes quelqu'un, retourne-toi, pose Sticky Bomb, puis envoie-le avec
 
 *Général · Une seule source*
 
-Place-toi dans une lane où deux ou trois alliés sont prêts, puis lance Grapple Arm. Leurs ennemis vont d'abord te viser : toi, tu encaisses, ton équipe tue.
+Avec un build résistant, va dans une lane où ton équipe est prête juste à côté, puis lance Grapple Arm. Leurs ennemis te visent d'abord : toi, tu encaisses, ton équipe tue.
 
-**Détails :** C'est le jeu du Bebop résistant, utile quand personne d'autre ne va devant. Pour un Bebop fragile, attends surtout un ennemi seul.
+**Détails :** C'est le jeu du Bebop résistant. Sans résistances, tu meurs tout de suite et le hook n'a servi à rien.
 
 **Erreur fréquente :** Attraper quelqu'un seul et sans résistances : tu meurs avant lui.
 
@@ -52,9 +52,9 @@ Place-toi dans une lane où deux ou trois alliés sont prêts, puis lance Grappl
 
 Chaque Sticky Bomb qui touche ou tue un héros la rend plus forte pour toute la partie. Cherche ces dégâts tôt, sur des héros fragiles, tant qu'ils n'ont pas d'objet contre.
 
-**Détails :** S'ils ont ces objets, pose-la sur toi et avance vers eux. Contre plusieurs héros très résistants, ce build marche moins bien.
+**Détails :** S'ils ont ces objets, pose-la sur toi et avance vers eux. Contre des héros très mobiles, la vidéo conseille Slowing Hex. Contre plusieurs héros très résistants, ce build marche moins bien.
 
-**Erreur fréquente :** Commencer à empiler vers 20 minutes, quand ils ont Counterspell ou Dispel Magic.
+**Erreur fréquente :** Attendre le milieu de partie pour empiler, quand ils ont Counterspell ou Spirit Resilience.
 
 **Corrige :** dégâts aux héros, participation aux kills
 
@@ -67,7 +67,7 @@ Chaque Sticky Bomb qui touche ou tue un héros la rend plus forte pour toute la 
 
 *Général · Mesuré dans des parties*
 
-Garde tes souls pour des objets qui servent tout le temps : résistance, tir et mêlée. Hyper Beam reste utile pour un Rift ou une tour, sans objets pour lui.
+Garde tes souls pour des objets qui servent tout le temps : résistance, tir et mêlée. Hyper Beam reste utile sur une tour ou un gros camp, sans objets pour lui.
 
 **Détails :** Hyper Beam fait 7 % des dégâts chez les Bebop de très haut rang, contre 15 % aux rangs Emissary et Oracle. Boundless Spirit : 1 % des parties contre 24 % (décembre 2026, 180 et 160 joueurs). L'écart est net, mais il dit ce que font les meilleurs, pas pourquoi ils gagnent.
 
@@ -76,22 +76,9 @@ Garde tes souls pour des objets qui servent tout le temps : résistance, tir et 
 **Corrige :** dégâts aux héros, participation aux kills
 
 ▶ [Every Bebop build explained (SadAlcoholic7000bc), 2:29](https://www.youtube.com/watch?v=C3GkUfl98DE&t=149s)  
+▶ [How to Play Bebop (TheBrakeTrain), 1:39](https://www.youtube.com/watch?v=KyvbkfV5WDI&t=99s)  
 
-## 6. Prendre Spirit Resilience vers 22 minutes
-
-*Intermédiaire · Mesuré dans des parties*
-
-Si l'équipe d'en face a plusieurs héros à compétences, achète Spirit Resilience en milieu de partie. Tu vas au contact après chaque hook, et tu y restes plus longtemps.
-
-**Détails :** playa, 6e en Europe, la dit très bonne dans son build du 1er décembre. Face aux objets du même prix achetés au même moment, en décembre 2026 : 49,1 % contre 46,5 % aux rangs Emissary et Oracle (40 454 achats), 51,9 % contre 49,9 % à très haut rang (8 382). C'est un indice, pas une preuve.
-
-**Erreur fréquente :** Acheter Tankbuster ou Tesla Bullets à la place sans raison précise.
-
-**Corrige :** morts, participation aux kills
-
-▶ [Every Bebop build explained (SadAlcoholic7000bc), 5:06](https://www.youtube.com/watch?v=C3GkUfl98DE&t=306s)  
-
-## 7. Avec Spirit Snatch, frapper avec le hook et l'uppercut
+## 6. Avec Spirit Snatch, frapper avec le hook et l'uppercut
 
 *Intermédiaire · Une seule source*
 

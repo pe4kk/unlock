@@ -4,7 +4,7 @@
   "quoi_faire": "Contre Seven, Dynamo, Haze ou Bebop, place-toi sur le côté et attends leur ult. Atterris dessus avec Stone Form : le stun l'arrête.",
   "erreur": "Lancer Stone Form au début du combat pour faire des dégâts.",
   "pour": ["participation", "morts"],
-  "sources": [{"titre": "The Only Spirit Ivy Guide (Dreamer)", "video": "QpUUlNRkZMM", "date": "2026-11-11", "seconde": 158, "quoi": "les ults qu'il arrête"}, {"titre": "The Only Spirit Ivy Guide (Dreamer)", "video": "QpUUlNRkZMM", "date": "2026-11-11", "seconde": 166, "quoi": "prévoir, pas réagir"}, {"titre": "The Only Spirit Ivy Guide (Dreamer)", "video": "QpUUlNRkZMM", "date": "2026-11-11", "seconde": 188, "quoi": "attendre leur ult"}, {"titre": "How to Play Ivy (TheBrakeTrain)", "video": "N1V8s6eLJFw", "date": "2026-11-21", "seconde": 66, "quoi": "tu ne prends aucun dégât"}],
+  "sources": [{"titre": "The Only Spirit Ivy Guide (Dreamer)", "video": "QpUUlNRkZMM", "date": "2026-11-11", "seconde": 158, "quoi": "les ults qu'il arrête"}, {"titre": "The Only Spirit Ivy Guide (Dreamer)", "video": "QpUUlNRkZMM", "date": "2026-11-11", "seconde": 166, "quoi": "prévoir, pas réagir"}, {"titre": "The Only Spirit Ivy Guide (Dreamer)", "video": "QpUUlNRkZMM", "date": "2026-11-11", "seconde": 188, "quoi": "attendre leur ult"}, {"titre": "How to Play Ivy (TheBrakeTrain)", "video": "N1V8s6eLJFw", "date": "2026-11-21", "seconde": 66, "quoi": "tu ne prends aucun dégât"}, {"titre": "Explaining EVERYTHING on Spirit Ivy (Dreamer)", "video": "pC-Eng6K_k0", "date": "2026-12-29", "seconde": 1052, "quoi": "l'ult de Bebop arrêté"}],
   "details": "Prévois plutôt que de réagir : repère d'où ils vont le lancer. Pendant Stone Form, tu ne prends aucun dégât : il évite aussi l'ult de Lash ou de Pocket.",
   "groupe": "Combat",
   "niveau": "general",
@@ -79,15 +79,15 @@
  {
   "titre": "Prendre Healing Tempo si tu soignes un carry",
   "certitude": "mesure",
-  "quoi_faire": "Vers 27 minutes, si ton équipe a un bon tireur, achète Healing Tempo : chaque soin lui donne 35 % de cadence et de la vitesse pendant 7 secondes.",
+  "quoi_faire": "Vers 27 minutes, si ton équipe a un bon tireur, achète Healing Tempo. Kudzu Connection suffit à le déclencher : ton allié gagne 35 % de cadence et de la vitesse pendant 7 secondes. Passe vite d'un allié à l'autre, puis reviens au tireur.",
   "erreur": "L'acheter alors que tu joues loin de ton équipe.",
   "pour": ["participation"],
-  "sources": [{"titre": "The Only Spirit Ivy Guide (Dreamer)", "video": "QpUUlNRkZMM", "date": "2026-11-11", "seconde": 797, "quoi": "rendre un carry plus fort"}],
+  "sources": [{"titre": "The Only Spirit Ivy Guide (Dreamer)", "video": "QpUUlNRkZMM", "date": "2026-11-11", "seconde": 797, "quoi": "rendre un carry plus fort"}, {"titre": "The Only Spirit Ivy Guide (Dreamer)", "video": "QpUUlNRkZMM", "date": "2026-11-11", "seconde": 2654, "quoi": "le lien suffit à le déclencher"}],
   "details": "MemeFrug (2e en Océanie) et wander (1er en Amérique) l'ont en option. Face aux objets du même prix achetés au même moment, en décembre 2026 : 58,9 % contre 55,6 % aux rangs Emissary et Oracle (7 365 achats), 61,9 % contre 55,6 % à très haut rang (616). On l'achète surtout quand l'équipe va bien : c'est un indice, pas une preuve.",
   "groupe": "Objets",
   "niveau": "intermediaire",
   "phase": ["late"],
-  "schema": {"type": "suite", "etapes": [["Kudzu Connection", "Lie-toi à ton carry", "Il reçoit tes soins"], ["Stone Form", "Il te soigne", "Une part va à ton allié"], ["Healing Tempo", "Il tire plus vite", "35 % pendant 7 secondes"]]},
+  "schema": {"type": "suite", "etapes": [["Kudzu Connection", "Lie-toi à un allié", "Le lien suffit"], ["Healing Tempo", "Il tire plus vite", "35 % pendant 7 secondes"], ["Kudzu Connection", "Passe aux autres", "Puis reviens au tireur"]]},
   "revu": "2026-12-22"
  }
 ]

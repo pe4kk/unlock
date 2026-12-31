@@ -54,7 +54,7 @@ Après la lane, nettoie la wave avec Essence Bomb, frappe leur Walker, puis va d
 
 Quand ta vie est basse et qu'un ennemi en bonne santé est à moins de 5 mètres, échange vos vies, puis finis-le avec la bombe.
 
-**Détails :** Un silence t'empêche de le lancer : contre un héros qui en a un, échange plus tôt. La portée est très courte.
+**Détails :** Un silence t'empêche de le lancer, et la portée est très courte : si tu le rates, tu meurs souvent.
 
 **Erreur fréquente :** Avancer vers cinq ennemis en comptant sur l'échange.
 
@@ -71,7 +71,7 @@ Quand ta vie est basse et qu'un ennemi en bonne santé est à moins de 5 mètres
 
 En combat d'équipe, reste derrière tes alliés et lance Essence Bomb là où plusieurs ennemis passent. Approche seulement pour Life Drain ou Soul Exchange.
 
-**Détails :** La flaque fait 30 % des dégâts de la bombe par seconde : dans un couloir ou au Mid Boss, ils doivent la traverser.
+**Détails :** Au maximum, la bombe laisse une flaque qui fait 30 % de ses dégâts par seconde : ils doivent la traverser ou attendre.
 
 **Erreur fréquente :** Être devant avec la moitié de ta vie déjà dépensée.
 
@@ -93,17 +93,3 @@ En milieu puis fin de partie, élargis ta bombe avec Greater Expansion. Ajoute S
 **Corrige :** dégâts aux héros
 
 ▶ [How to Play Lady Geist (TheBrakeTrain), 2:33](https://www.youtube.com/watch?v=vvAqKE_ApUQ&t=153s)  
-
-## 7. Prendre Warp Stone vers 20 minutes
-
-*Intermédiaire · Mesuré dans des parties*
-
-Sers-toi du bond de 11 mètres pour arriver à portée de Soul Exchange, ou pour sortir quand tes sorts rechargent.
-
-**Détails :** Jitzim, 2e en Europe, le prend tôt. En valeur ajoutée par objet, décembre 2026 : +2,0 points (±0,8) aux rangs Emissary et Oracle, +3,0 (±2,3) à très haut rang. Face aux objets du même prix, l'avantage est net aux rangs Emissary et Oracle (55,0 % contre 52,1 %, 20 035 achats), nul à très haut rang (52,9 % contre 52,8 %). C'est un indice, pas une preuve.
-
-**Erreur fréquente :** L'utiliser pour avancer, puis rester sans moyen de repartir.
-
-**Corrige :** morts, participation aux kills
-
-▶ [How to Play Lady Geist (TheBrakeTrain), 2:41](https://www.youtube.com/watch?v=vvAqKE_ApUQ&t=161s)  

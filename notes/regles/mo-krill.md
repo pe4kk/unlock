@@ -85,9 +85,9 @@ Une roulade retourne ton personnage. Lance Combo aussitôt : l'ennemi arrive der
 
 *Général · Une seule source*
 
-Lance Slowing Hex, attends qu'il se termine, puis Sand Blast, puis Burrow ou Combo. S'ils ont Dispel Magic, ils ne peuvent en retirer qu'un seul.
+Choisis un ennemi et lance tes contrôles l'un après l'autre, sans qu'ils se recouvrent : Slowing Hex, Sand Blast, Burrow, Combo. S'ils ont Dispel Magic, ils ne peuvent en retirer qu'un seul.
 
-**Détails :** Choisis leur meilleur joueur, même si tu meurs ensuite. Slowing Hex n'a pas de meilleurs chiffres que les objets du même prix sur Mo et Krill : prends-le pour cet enchaînement, pas pour lui-même.
+**Détails :** La vidéo ne donne pas d'ordre précis. Choisis leur meilleur joueur, même si tu meurs ensuite. Slowing Hex n'a pas de meilleurs chiffres que les objets du même prix sur Mo et Krill : prends-le pour cet enchaînement, pas pour lui-même.
 
 **Erreur fréquente :** Tout lancer en même temps : un seul objet enlève tout.
 

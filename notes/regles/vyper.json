@@ -65,7 +65,7 @@
   "erreur": "Tirer sur Bebop et prendre tout l'enchaînement.",
   "pour": ["morts"],
   "sources": [{"titre": "Vyper for Dummies (bricks)", "video": "Lx7yt_fGDR8", "date": "2026-12-26", "seconde": 304, "quoi": "juste après le hook"}],
-  "details": "Le même geste sert contre les autres héros qui t'attirent à eux, si ton ult est prêt.",
+  "details": "Il faut que ton ult soit prêt au moment du hook.",
   "groupe": "Survivre",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["Grapple Arm", "Bebop t'attrape", "Il va se retourner"], ["Petrifying Bola", "Pétrifie-le", "Avant son uppercut"], ["Slither", "Pars en slide", "Vers ton équipe"]]},
@@ -98,7 +98,7 @@
  {
   "titre": "Prendre Unstoppable vers 26 minutes s'ils ont des stuns",
   "certitude": "mesure",
-  "quoi_faire": "Vyper meurt surtout quand on la bloque. Si leur équipe a des stuns ou des hooks, achète Unstoppable et active-le juste avant d'entrer dans le combat.",
+  "quoi_faire": "Vyper a peu de vie et un contrôle suffit à l'arrêter. Si leur équipe a des stuns ou des hooks dangereux, achète Unstoppable et active-le avant qu'ils te touchent.",
   "erreur": "L'activer une fois stun : c'est trop tard.",
   "pour": ["morts", "participation"],
   "sources": [{"titre": "How to Play Vyper (TheBrakeTrain)", "video": "9hCHpMeRMh4", "date": "2026-11-10", "seconde": 177, "quoi": "contre les stuns dangereux"}, {"titre": "How to Play Vyper (TheBrakeTrain)", "video": "9hCHpMeRMh4", "date": "2026-11-10", "seconde": 216, "quoi": "attendre leurs compétences"}],

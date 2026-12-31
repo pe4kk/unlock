@@ -4,7 +4,7 @@
 
 *Général · Une seule source*
 
-Tiens la touche de gauche ou de droite en lançant Disengaging Sigil : tu recules de ce côté au lieu de reculer tout droit. Lance-le près d'un mur ou d'un voile, puis cache-toi.
+Tiens la touche de gauche ou de droite en lançant Disengaging Sigil : tu recules de ce côté au lieu de reculer tout droit. Avec la touche arrière, tu recules un peu plus loin.
 
 **Détails :** Tu peux aussi donner une mêlée légère ou parer pendant la compétence : l'ennemi qui saute sur toi pour te frapper ne s'y attend pas.
 
@@ -117,7 +117,7 @@ Après tes premiers objets de dégâts, achète Enchanter's Emblem : du spirit p
 
 Quand un ennemi se soigne trop vite, touche-le avec tes compétences puis concentre-toi sur lui : Spirit Burn réduit beaucoup ses soins pendant quelques secondes. Dis à ton équipe qui est touché.
 
-**Détails :** ziitex, 2e en Amérique, dit qu'elle permet de tuer n'importe qui pendant sept secondes. Face aux objets du même prix achetés au même moment, en décembre 2026 : 57,7 % contre 55,1 % aux rangs Emissary et Oracle (12 640 achats), 62,2 % contre 52,1 % à très haut rang (1 694). Le second écart est grand pour peu d'achats : on l'achète peut-être quand on gagne déjà. Elle marche aussi contre toi : garde Dispel Magic.
+**Détails :** ziitex, 2e en Amérique, dit qu'elle permet de tuer n'importe qui pendant sept secondes. Face aux objets du même prix achetés au même moment, en décembre 2026 : 57,7 % contre 55,1 % aux rangs Emissary et Oracle (12 640 achats), 62,2 % contre 52,1 % à très haut rang (1 694). Le second écart est grand pour peu d'achats : on l'achète peut-être quand on gagne déjà. Dans un build spirit, il fait aussi monter les charges d'Escalating Exposure. Il gêne autant Apollo : si l'ennemi l'a, ziitex achète Dispel Magic.
 
 **Erreur fréquente :** Changer de cible juste après l'avoir déclenché.
 

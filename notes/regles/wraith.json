@@ -13,17 +13,18 @@
   "revu": "2026-12-22"
  },
  {
-  "titre": "Lancer Telekinesis vers ton équipe",
-  "quoi_faire": "Jette l'ennemi vers toi, tes alliés ou ton Walker, puis reste à portée pour lui tirer dessus pendant qu'il ne peut pas bouger.",
+  "titre": "Lancer Telekinesis vers toi ou sur le côté",
+  "quoi_faire": "Jette l'ennemi vers toi ou sur le côté, puis reste à portée pour lui tirer dessus : il ne peut pas utiliser sa stamina, et tes alliés ont le temps d'arriver.",
   "erreur": "Le lancer loin de toi, puis courir pour le rattraper.",
   "pour": ["participation", "degats"],
-  "sources": [{"titre": "Coaching a Mystic Wraith (Midknight)", "video": "qkZ5V9IvM2E", "date": "2026-10-05", "seconde": 449, "quoi": "lancé trop loin"}, {"titre": "How to build & Play Wraith (Midknight)", "video": "6D0Oj0B19ls", "date": "2026-11-01", "seconde": 91, "quoi": "un kill presque sûr avec des cartes"}],
+  "sources": [{"titre": "Coaching a Mystic Wraith (Midknight)", "video": "qkZ5V9IvM2E", "date": "2026-10-05", "seconde": 449, "quoi": "lancé trop loin"}, {"titre": "How to build & Play Wraith (Midknight)", "video": "6D0Oj0B19ls", "date": "2026-11-01", "seconde": 91, "quoi": "un kill presque sûr avec des cartes"}, {"titre": "How to Play Wraith (TheBrakeTrain)", "video": "P24iRKFAjOU", "date": "2026-11-01", "seconde": 97, "quoi": "le temps que ton équipe arrive"}],
   "details": "Garde Project Mind pour repartir s'il se retourne contre toi.",
   "groupe": "Attaquer",
   "niveau": "general",
   "phase": ["mid", "late"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Haze repart vers son équipe.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 62], ["ennemi", 50, 50, "Haze"], ["ennemi", 50, 34, "Seven"], ["allie", 49, 76, "Dynamo"]], "fleches": [["toi", 50, 48, 50, 39]]}, {"ton": "bien", "legende": "Haze tombe entre toi et ton allié.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 46, 60], ["ennemi", 51, 66, "Haze"], ["ennemi", 50, 34, "Seven"], ["allie", 49, 76, "Dynamo"]], "fleches": [["toi", 50, 49, 51, 62]]}]},
-  "revu": "2026-12-22"
+  "revu": "2026-12-22",
+  "anciens": ["Lancer Telekinesis vers ton équipe"]
  },
  {
   "titre": "Chercher un kill quand Card Trick s'améliore",
@@ -57,7 +58,7 @@
   "erreur": "Attendre au Rift avec ton équipe, sans rien farmer.",
   "pour": ["souls20", "structures"],
   "sources": [{"titre": "How to build & Play Wraith (Midknight)", "video": "6D0Oj0B19ls", "date": "2026-11-01", "seconde": 121, "quoi": "être du côté opposé"}, {"titre": "How to build & Play Wraith (Midknight)", "video": "6D0Oj0B19ls", "date": "2026-11-01", "seconde": 135, "quoi": "viser leur Walker pendant le Rift"}, {"titre": "How to play Wraith like a pro (POSHYPOP)", "video": "alPBaXuNfnk", "date": "2026-11-09", "seconde": 2282, "quoi": "se répartir sur la carte"}],
-  "details": "Ça demande que ton équipe tienne sans toi. Rejoins-la vers 20 minutes, quand le Mid Boss devient possible.",
+  "details": "Cela vaut jusqu'à 20 minutes environ. Ensuite, reste plutôt avec ton équipe : le Mid Boss devient possible.",
   "groupe": "Farmer",
   "niveau": "general",
   "phase": ["mid"],
@@ -81,9 +82,9 @@
   "titre": "Prendre Spiritual Overflow en fin de partie",
   "certitude": "mesure",
   "quoi_faire": "Vers 28 minutes, après Spirit Shredder, prends Spiritual Overflow. Contre des ennemis qui ont acheté de la résistance spirit, passe plutôt par Spirit Rend.",
-  "erreur": "Ne prendre que des objets d'arme : une grande part de tes dégâts est spirit.",
+  "erreur": "Prendre Spirit Rend alors que personne en face n'a de résistance spirit.",
   "pour": ["degats"],
-  "sources": [{"titre": "How to Play Wraith (TheBrakeTrain)", "video": "P24iRKFAjOU", "date": "2026-11-01", "seconde": 199, "quoi": "Full Auto profite du spirit"}],
+  "sources": [{"titre": "How to play Wraith like a pro (POSHYPOP)", "video": "alPBaXuNfnk", "date": "2026-11-09", "seconde": 1338, "quoi": "beaucoup de spirit en fin de partie"}],
   "details": "Strenngth, 2e en Amérique, l'écrit dans son build du 26 décembre. Face aux objets du même prix achetés au même moment, en décembre 2026, Spiritual Overflow : 56,8 % contre 53,8 % aux rangs Emissary et Oracle (12 144 achats), 61,4 % contre 53,4 % à très haut rang (880). Spirit Rend : 53,1 % contre 46,6 % (7 403). C'est un indice, pas une preuve.",
   "groupe": "Objets",
   "niveau": "intermediaire",

@@ -61,11 +61,11 @@
  },
  {
   "titre": "Utiliser tes stuns l'un après l'autre",
-  "quoi_faire": "Lance Slowing Hex, attends qu'il se termine, puis Sand Blast, puis Burrow ou Combo. S'ils ont Dispel Magic, ils ne peuvent en retirer qu'un seul.",
+  "quoi_faire": "Choisis un ennemi et lance tes contrôles l'un après l'autre, sans qu'ils se recouvrent : Slowing Hex, Sand Blast, Burrow, Combo. S'ils ont Dispel Magic, ils ne peuvent en retirer qu'un seul.",
   "erreur": "Tout lancer en même temps : un seul objet enlève tout.",
   "pour": ["participation"],
   "sources": [{"titre": "Permastun Mo & Krill (Jimmymacawoo)", "video": "4mHoZsW4IPk", "date": "2026-12-19", "seconde": 226, "quoi": "l'un après l'autre"}, {"titre": "Permastun Mo & Krill (Jimmymacawoo)", "video": "4mHoZsW4IPk", "date": "2026-12-19", "seconde": 233, "quoi": "un seul peut être retiré"}, {"titre": "Permastun Mo & Krill (Jimmymacawoo)", "video": "4mHoZsW4IPk", "date": "2026-12-19", "seconde": 360, "quoi": "viser leur meilleur joueur"}],
-  "details": "Choisis leur meilleur joueur, même si tu meurs ensuite. Slowing Hex n'a pas de meilleurs chiffres que les objets du même prix sur Mo et Krill : prends-le pour cet enchaînement, pas pour lui-même.",
+  "details": "La vidéo ne donne pas d'ordre précis. Choisis leur meilleur joueur, même si tu meurs ensuite. Slowing Hex n'a pas de meilleurs chiffres que les objets du même prix sur Mo et Krill : prends-le pour cet enchaînement, pas pour lui-même.",
   "groupe": "Combat",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["Slowing Hex", "D'abord l'objet", "Attends qu'il finisse"], ["Sand Blast", "Puis Sand Blast", "Il ne peut plus tirer"], ["Combo", "Puis Combo", "Ton équipe a eu le temps d'arriver"]]},

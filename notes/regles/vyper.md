@@ -85,7 +85,7 @@ Un ennemi pétrifié ne prend presque plus de dégâts. Choisis plutôt un deuxi
 
 Dès que Bebop t'attrape, il se retourne pour te donner un uppercut. Lance Petrifying Bola à ce moment : il ne peut plus rien faire, et tu pars en slide.
 
-**Détails :** Le même geste sert contre les autres héros qui t'attirent à eux, si ton ult est prêt.
+**Détails :** Il faut que ton ult soit prêt au moment du hook.
 
 **Erreur fréquente :** Tirer sur Bebop et prendre tout l'enchaînement.
 
@@ -128,7 +128,7 @@ Poursuivi, glisse dans une descente, fais demi-tour et remonte en slide. Les aut
 
 *Intermédiaire · Mesuré dans des parties*
 
-Vyper meurt surtout quand on la bloque. Si leur équipe a des stuns ou des hooks, achète Unstoppable et active-le juste avant d'entrer dans le combat.
+Vyper a peu de vie et un contrôle suffit à l'arrêter. Si leur équipe a des stuns ou des hooks dangereux, achète Unstoppable et active-le avant qu'ils te touchent.
 
 **Détails :** verno, 1er en Amérique, l'achète à chaque partie ; sc129, 2e en Europe, s'en passe sans stun en face. Face aux objets du même prix achetés au même moment, en décembre 2026 : 59,1 % contre 57,3 % aux rangs Emissary et Oracle (7 789 achats), 60,5 % contre 59,1 % à très haut rang (2 754). L'écart est petit.
 

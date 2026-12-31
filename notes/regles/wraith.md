@@ -16,11 +16,11 @@ Ne lance pas chaque carte dès que tu l'as. Garde deux piques et un carreau, ou 
 ▶ [Coaching a Mystic Wraith (Midknight), 6:07](https://www.youtube.com/watch?v=qkZ5V9IvM2E&t=367s)  
 ▶ [How to Play Wraith (TheBrakeTrain), 0:49](https://www.youtube.com/watch?v=P24iRKFAjOU&t=49s)  
 
-## 2. Lancer Telekinesis vers ton équipe
+## 2. Lancer Telekinesis vers toi ou sur le côté
 
-*Général · Une seule source*
+*Général · Plusieurs sources*
 
-Jette l'ennemi vers toi, tes alliés ou ton Walker, puis reste à portée pour lui tirer dessus pendant qu'il ne peut pas bouger.
+Jette l'ennemi vers toi ou sur le côté, puis reste à portée pour lui tirer dessus : il ne peut pas utiliser sa stamina, et tes alliés ont le temps d'arriver.
 
 **Détails :** Garde Project Mind pour repartir s'il se retourne contre toi.
 
@@ -30,6 +30,7 @@ Jette l'ennemi vers toi, tes alliés ou ton Walker, puis reste à portée pour l
 
 ▶ [Coaching a Mystic Wraith (Midknight), 7:29](https://www.youtube.com/watch?v=qkZ5V9IvM2E&t=449s)  
 ▶ [How to build & Play Wraith (Midknight), 1:31](https://www.youtube.com/watch?v=6D0Oj0B19ls&t=91s)  
+▶ [How to Play Wraith (TheBrakeTrain), 1:37](https://www.youtube.com/watch?v=P24iRKFAjOU&t=97s)  
 
 ## 3. Chercher un kill quand Card Trick s'améliore
 
@@ -69,7 +70,7 @@ Si l'ennemi se soigne ou encaisse trop, mets tes points dans Full Auto : pousse 
 
 Après la lane, prends une lane sur le côté. Quand le Rift arrive d'un côté, va de l'autre : prends la wave, les camps, puis mets la pression sur leur Walker.
 
-**Détails :** Ça demande que ton équipe tienne sans toi. Rejoins-la vers 20 minutes, quand le Mid Boss devient possible.
+**Détails :** Cela vaut jusqu'à 20 minutes environ. Ensuite, reste plutôt avec ton équipe : le Mid Boss devient possible.
 
 **Erreur fréquente :** Attendre au Rift avec ton équipe, sans rien farmer.
 
@@ -103,8 +104,8 @@ Vers 28 minutes, après Spirit Shredder, prends Spiritual Overflow. Contre des e
 
 **Détails :** Strenngth, 2e en Amérique, l'écrit dans son build du 26 décembre. Face aux objets du même prix achetés au même moment, en décembre 2026, Spiritual Overflow : 56,8 % contre 53,8 % aux rangs Emissary et Oracle (12 144 achats), 61,4 % contre 53,4 % à très haut rang (880). Spirit Rend : 53,1 % contre 46,6 % (7 403). C'est un indice, pas une preuve.
 
-**Erreur fréquente :** Ne prendre que des objets d'arme : une grande part de tes dégâts est spirit.
+**Erreur fréquente :** Prendre Spirit Rend alors que personne en face n'a de résistance spirit.
 
 **Corrige :** dégâts aux héros
 
-▶ [How to Play Wraith (TheBrakeTrain), 3:19](https://www.youtube.com/watch?v=P24iRKFAjOU&t=199s)  
+▶ [How to play Wraith like a pro (POSHYPOP), 22:18](https://www.youtube.com/watch?v=alPBaXuNfnk&t=1338s)  
