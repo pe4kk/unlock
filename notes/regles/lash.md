@@ -1,8 +1,8 @@
 # Lash
 
-## 1. Garde deux stamina pour ressortir
+## 1. Garder deux stamina pour ressortir
 
-*Général*
+*Général · Une seule source*
 
 Avant d'attaquer, compte ce qu'il te faut pour te mettre à l'abri. AShires garde toujours deux stamina, ou un Grapple. Rebondis sur un mur plutôt que de faire un double saut : tu gagnes de la hauteur gratuitement.
 
@@ -17,9 +17,9 @@ Avant d'attaquer, compte ce qu'il te faut pour te mettre à l'abri. AShires gard
 ▶ [Think like the Rank 1 Eternus Lash (AShires), 27:35](https://www.youtube.com/watch?v=tqdUnJ0W9s4&t=1655s)  
 ▶ [Think like the Rank 1 Eternus Lash (AShires), 31:30](https://www.youtube.com/watch?v=tqdUnJ0W9s4&t=1890s)  
 
-## 2. Poursuivi ? Recule vers lui et passe avec Grapple
+## 2. Passer derrière un poursuivant avec Grapple
 
-*Intermédiaire*
+*Intermédiaire · Une seule source*
 
 Quand un ennemi te colle, laisse-le utiliser sa charge ou son dash. Accroche-toi à lui avec Grapple : tu passes de l'autre côté et tu es loin.
 
@@ -33,9 +33,9 @@ Quand un ennemi te colle, laisse-le utiliser sa charge ou son dash. Accroche-toi
 ▶ [Thinking like the Rank 1 Lash (AShires), 10:48](https://www.youtube.com/watch?v=8nSRvwvs8kU&t=648s)  
 ▶ [Thinking like the Rank 1 Lash (AShires), 40:13](https://www.youtube.com/watch?v=8nSRvwvs8kU&t=2413s)  
 
-## 3. Frappe un camp, puis sers-t'en pour partir
+## 3. Frapper un camp, puis s'en servir pour partir
 
-*Intermédiaire*
+*Intermédiaire · Une seule source*
 
 Sans rien pour t'accrocher, lance Ground Strike sur un camp de monstres, puis Grapple sur un des monstres dans la direction où tu veux fuir.
 
@@ -49,9 +49,9 @@ Sans rien pour t'accrocher, lance Ground Strike sur un camp de monstres, puis Gr
 ▶ [Rollouts, Camp slams, and how to Itemize (AShires), 8:13](https://www.youtube.com/watch?v=Rk6RZUyQg0Q&t=493s)  
 ▶ [Thinking like the Rank 1 Lash (AShires), 35:18](https://www.youtube.com/watch?v=8nSRvwvs8kU&t=2118s)  
 
-## 4. Build spirit : garde Boundless Spirit pour plus tard
+## 4. Build spirit : Boundless Spirit après Magic Carpet ou Spirit Burn
 
-*Intermédiaire*
+*Intermédiaire · Mesuré dans des parties*
 
 Pour ton premier objet à 6 400, prends Magic Carpet si tu joues pour ton ult, ou Spirit Burn si tu joues les dégâts. Boundless Spirit vient ensuite.
 
@@ -66,9 +66,9 @@ Pour ton premier objet à 6 400, prends Magic Carpet si tu joues pour ton ult, o
 ▶ [Rollouts, Camp slams, and how to Itemize (AShires), 47:40](https://www.youtube.com/watch?v=Rk6RZUyQg0Q&t=2860s)  
 ▶ [Thinking like the Rank 1 Lash (AShires), 11:52](https://www.youtube.com/watch?v=8nSRvwvs8kU&t=712s)  
 
-## 5. Build spirit : vends Quicksilver Reload en premier
+## 5. Build spirit : vendre Quicksilver Reload en premier
 
-*Intermédiaire*
+*Intermédiaire · Une seule source*
 
 Quand tes places sont pleines, vers 23 000 souls, vends d'abord Quicksilver Reload. Il aide en lane, mais son bonus n'augmente pas ensuite.
 
@@ -79,9 +79,9 @@ Quand tes places sont pleines, vers 23 000 souls, vends d'abord Quicksilver Relo
 ▶ [Rollouts, Camp slams, and how to Itemize (AShires), 48:32](https://www.youtube.com/watch?v=Rk6RZUyQg0Q&t=2912s)  
 ▶ [Thinking like the Rank 1 Lash (AShires), 35:44](https://www.youtube.com/watch?v=8nSRvwvs8kU&t=2144s)  
 
-## 6. En défense de base, garde ton ult le plus longtemps possible
+## 6. En défense de base, garder son ult pour sauver une structure
 
-*Avancé*
+*Avancé · Une seule source*
 
 Tant que ton ult est prêt, ils hésitent à avancer. Utilise-le quand il sauve une structure ou vous donne un objectif.
 

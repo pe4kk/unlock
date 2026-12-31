@@ -20,7 +20,7 @@
     "deroule": [
      {
       "minute": "0:00",
-      "quoi": "Eternus introduit un tutoriel avancé sur la phase de lane avec Paradox."
+      "quoi": "Eternus introduit un tutoriel avancé sur la phase de lane."
      },
      {
       "minute": "0:15",
@@ -584,7 +584,7 @@
      },
      {
       "minute": "37:45",
-      "quoi": "Distinction entre les héros de dive (Yamato, Apollo) et les autres (Bebop)."
+      "quoi": "Distinction entre les héros de dive (Yamato, Apollo) et les autres (Rat King)."
      },
      {
       "minute": "38:15",
@@ -818,16 +818,16 @@
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Tu as utilisé ton boost de zipline et il est disponible alors que celui de l'ennemi est en cooldown.",
-   "conseil": "Utilise ton avantage de Zip boost pour revenir plus vite sur la lane ou pour effectuer une rotation agressive.",
-   "erreur": "Gaspiller son Zip boost sans raison tactique valable.",
+   "situation": "L'ennemi vient d'utiliser son zip boost pour revenir en lane.",
+   "conseil": "Compte cela comme un avantage pour toi : il ne peut plus rentrer se soigner et revenir vite.",
+   "erreur": "",
    "passage": "Zip boost advantage",
    "seconde": 262,
    "vu": null,
    "theme": "mouvement",
    "importance": 1,
-   "details": "Le Zip boost est listé comme une ressource tactique à surveiller pour gagner sa lane.",
-   "pourquoi": "Arriver plus vite sur une wave permet de maintenir la pression et d'éviter de perdre des souls sous tour.",
+   "details": "Le coach dit que beaucoup de joueurs n'y font pas attention.",
+   "pourquoi": "",
    "phase": "lane",
    "etat": "peu_importe"
   },
@@ -1194,7 +1194,7 @@
    "vu": "Le joueur change de rythme et de position pour réduire la pression subie en début de partie, illustrant parfaitement la stratégie de temporisation conseillée.",
    "theme": "lane",
    "importance": 2,
-   "details": "L'exemple montré est un passage de Shiv à Drifter où l'early game se passe mal.",
+   "details": "Exemple tiré d'une autre partie, sur Drifter : à 2 minutes, le coach juge qu'il ne pourra jamais gagner cette lane, prend son camp et part ailleurs.",
    "pourquoi": "Continuer sur la même lancée ne fera qu'aggraver ton retard.",
    "phase": "lane",
    "etat": "derriere"
@@ -1210,7 +1210,7 @@
    "vu": null,
    "theme": "mouvement",
    "importance": 2,
-   "details": "On voit le joueur prendre le camp et s'éloigner instantanément avec la zipline.",
+   "details": "Le coach précise que cette décision demande de bien lire la partie : il ne la conseille pas aux débutants.",
    "pourquoi": "Cela permet de sécuriser des ressources minimales avant de quitter une zone devenue trop dangereuse.",
    "phase": "lane",
    "etat": "derriere"
@@ -2243,15 +2243,15 @@
    "heros": "general",
    "type": "mecanique",
    "situation": "Tu envisages de dive un ennemi sous son Guardian.",
-   "conseil": "Identifie si ton héros possède un kit adapté au dive (Yamato, Apollo) ou s'il doit rester prudent (Bebop).",
+   "conseil": "Demande-toi si ton héros sait tuer sous un Guardian, comme Yamato ou Apollo.",
    "erreur": "Dive avec un héros lent et imposant sans certitude de kill immédiat.",
    "passage": "Diving characters are like Yamato... non-diving characters like the fat rat.",
    "seconde": 2265,
    "vu": null,
    "theme": "matchup",
    "importance": 2,
-   "details": "Yamato et Apollo peuvent tanker ou esquiver les tirs de tour. Un héros comme Bebop ne doit dive que si l'ennemi est à 1 PV.",
-   "pourquoi": "La mobilité et les capacités de survie varient énormément d'un héros à l'autre face aux structures.",
+   "details": "Avec Rat King, gros et sans quatrième charge de stamina, le coach ne dive que si l'ennemi est presque mort. Sinon il tire sur le Guardian.",
+   "pourquoi": "",
    "phase": "lane",
    "etat": "peu_importe"
   },
@@ -2306,15 +2306,15 @@
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Le Guardian adverse est à 1 PV et des renforts ennemis arrivent.",
-   "conseil": "Recule immédiatement et laisse les creeps ou un tir à longue distance sécurisé finir le travail.",
+   "situation": "Le Guardian adverse n'a presque plus de vie et tu risques de mourir pour le finir.",
+   "conseil": "Recule et reviens avec la prochaine wave.",
    "erreur": "Prendre des dégâts inutiles ou mourir pour 'finir' une tour à 1 PV.",
    "passage": "The tower is 1 HP... we back up from the tower.",
    "seconde": 2325,
    "vu": null,
    "theme": "objectifs",
    "importance": 1,
-   "details": "Ne reste pas exposé inutilement sous la tour pour un dernier coup de feu si la situation devient dangereuse.",
+   "details": "",
    "pourquoi": "La tour est déjà virtuellement détruite, ta survie est plus importante que le timing exact de sa chute.",
    "phase": "lane",
    "etat": "devant"
@@ -2330,7 +2330,7 @@
    "vu": null,
    "theme": "macro",
    "importance": 3,
-   "details": "Si la tour est condamnée, elle tombera de toute façon. Mourir pour elle offre un 'comeback' inutile à l'ennemi.",
+   "details": "Le coach donne une exception : mourir se défend si ce Guardian sera très difficile à détruire plus tard.",
    "pourquoi": "La mort de la tour est certaine, mais ta mort donne des souls et du temps à l'adversaire.",
    "phase": "toute_la_partie",
    "etat": "peu_importe"

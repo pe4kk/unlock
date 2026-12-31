@@ -138,7 +138,7 @@ def semble_francais(x):
 
 
 # Les champs d'un conseil qui ne s'affichent pas, ou pas tels quels.
-CACHES = {"heros", "niveau", "pour", "quand", "lane", "date", "video", "type", "objets", "icones", "photo", "decor", "calques", "zones", "pions", "fleches", "vue", "statut", "jour", "tombees", "signe"}
+CACHES = {"anciens", "certitude", "revu", "heros", "niveau", "pour", "quand", "lane", "date", "video", "type", "objets", "icones", "photo", "decor", "calques", "zones", "pions", "fleches", "vue", "statut", "jour", "tombees", "signe"}
 
 
 def textes_des_donnees(x, champ=""):

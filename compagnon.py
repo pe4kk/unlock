@@ -113,6 +113,22 @@ def parties_du_cache(dossier, depuis):
 NIVEAUX = ("general", "intermediaire", "avance")
 
 
+def auteur(source):
+    """Qui parle : le nom entre parenthèses à la fin du titre. Les vidéos qui montrent Lomein comptent pour un seul joueur."""
+    titre = source["titre"]
+    if "Lomein" in titre:
+        return "Lomein"
+    m = re.search(r"\(([^()]+)\)\s*$", titre)
+    return m[1] if m else titre
+
+
+def certitude(regle):
+    """« mesure » : vérifié sur des parties, écrit à la main. Sinon, on compte les auteurs différents."""
+    if regle.get("certitude") == "mesure":
+        return "mesure"
+    return "plusieurs" if len({auteur(s) for s in regle["sources"]}) > 1 else "un"
+
+
 def regles_valides(brut):
     """Les règles, réduites aux champs attendus. Lève ValueError si quoi que ce soit cloche."""
     def texte(objet, champ, maximum):
@@ -158,13 +174,22 @@ def regles_valides(brut):
             raise ValueError("schéma invalide")
         return r["schema"]
 
-    return [{**{k: texte(r, k, 3000) for k in ("titre", "quoi_faire", "erreur")},
+    def anciens(r):  # les titres d'avant : une review déjà faite retrouve son conseil
+        if not isinstance(r["anciens"], list) or len(r["anciens"]) > 30:
+            raise ValueError("champ anciens invalide")
+        return [texte({"titre": t}, "titre", 3000) for t in r["anciens"]]
+
+    regles = [{**{k: texte(r, k, 3000) for k in ("titre", "quoi_faire", "erreur")},
              **{k: texte(r, k, 3000) for k in ("details", "groupe") if r.get(k)}, "pour": erreurs(r),
              **({"niveau": r["niveau"]} if r.get("niveau") in NIVEAUX else {}),
              **({"lane": r["lane"]} if r.get("lane") in ("gagnee", "perdue") else {}),  # le conseil ne vaut que dans cet état de la lane
              **({"schema": schema(r)} if r.get("schema") else {}),
              **({"quand": r["quand"]} if compris(r.get("quand")) else {}),
+             **({"anciens": anciens(r)} if r.get("anciens") else {}),
+             **({"revu": r["revu"]} if re.fullmatch(r"\d{4}-\d\d-\d\d", str(r.get("revu") or "")) else {}),  # relu avec les notes de patch jusqu'à ce jour
+             **({"certitude": "mesure"} if r.get("certitude") == "mesure" else {}),
              "sources": [source(s) for s in liste(r.get("sources"), 20)]} for r in liste(json.loads(brut), 90)]
+    return [{**r, "certitude": certitude(r)} for r in regles]
 
 
 AUTRES_HEROS = ("Haze", "Lash", "Shiv")  # leurs conseils sont montrés à tous ; Gemini, lui, ne cherche que les héros de config.toml
@@ -296,7 +321,7 @@ def onglets(dossier, heros, objets=None):
         except (OSError, ValueError):
             continue
         trouves.append({"nom": nom, "titre": titre, "heros": titre in tous, **({"autre": True} if titre in tous and titre not in heros else {}),
-                        "regles": [{**r, **({"date": d} if (d := max((s.get("date") or dates.get(s["video"], "") for s in r["sources"]), default="")) else {}), "objets": cites(r, objets or {}), "icones": icones(r.get("schema"), objets or {})}
+                        "regles": [{**r, "certitude": certitude(r), **({"date": d} if (d := max((s.get("date") or dates.get(s["video"], "") for s in r["sources"]), default="")) else {}), "objets": cites(r, objets or {}), "icones": icones(r.get("schema"), objets or {})}
                                    for r in regles]})
     return trouves
 

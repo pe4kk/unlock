@@ -5,7 +5,7 @@
 - Analyse automatique de chaque partie, profil, objectif sur 5 parties.
 - Un bilan de dix lignes par partie : le tournant sur la mini-map, le point fort, deux choses à travailler (`recit.py`).
 - Pop-up à chaque mort, environ 35 secondes après.
-- 61 conseils tirés de vidéos, chacun avec un schéma sur la vraie carte ou avec de vraies images du jeu.
+- 125 conseils tirés de vidéos (158 avant la fusion des doublons, trace dans `notes/conseils-retires.json`), chacun avec un schéma sur la vraie carte ou avec de vraies images du jeu.
 - Pour chaque mort : l'endroit, qui était autour, la cause principale, le conseil qui y répond.
 - Après la partie : ce qui a fait mal, d'où viennent les souls, courbe comparée aux coéquipiers, avance de l'équipe.
 - Page Violet : ses compétences, tes chiffres avec Violet, deux conseils tirés d’un guide vidéo, un enchaînement à essayer et trois conseils généraux.

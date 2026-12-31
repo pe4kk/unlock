@@ -1,6 +1,6 @@
 [
  {
-  "titre": "Garde deux stamina pour ressortir",
+  "titre": "Garder deux stamina pour ressortir",
   "quoi_faire": "Avant d'attaquer, compte ce qu'il te faut pour te mettre à l'abri. AShires garde toujours deux stamina, ou un Grapple. Rebondis sur un mur plutôt que de faire un double saut : tu gagnes de la hauteur gratuitement.",
   "erreur": "Dépenser ta dernière stamina et ton dernier Grapple pour un Ground Strike qui ne tue personne.",
   "pour": ["morts"],
@@ -8,10 +8,11 @@
   "details": "La même vidéo montre l'erreur : 200 dégâts, puis plus rien pour fuir, et la mort juste après.",
   "groupe": "Survivre",
   "niveau": "general",
-  "schema": {"type": "jauge", "scenes": [{"ton": "mal", "total": 3, "plein": 0, "legende": "Tu as tout dépensé pour entrer : tu ne peux plus sortir."}, {"ton": "bien", "total": 3, "plein": 2, "legende": "Il t’en reste deux : tu frappes, puis tu ressors."}]}
+  "schema": {"type": "jauge", "scenes": [{"ton": "mal", "total": 3, "plein": 0, "legende": "Tu as tout dépensé pour entrer : tu ne peux plus sortir."}, {"ton": "bien", "total": 3, "plein": 2, "legende": "Il t’en reste deux : tu frappes, puis tu ressors."}]},
+  "revu": "2026-12-22"
  },
  {
-  "titre": "Poursuivi ? Recule vers lui et passe avec Grapple",
+  "titre": "Passer derrière un poursuivant avec Grapple",
   "quoi_faire": "Quand un ennemi te colle, laisse-le utiliser sa charge ou son dash. Accroche-toi à lui avec Grapple : tu passes de l'autre côté et tu es loin.",
   "erreur": "Courir tout droit vers ton Guardian : il te rattrape.",
   "pour": ["morts", "isolee"],
@@ -19,10 +20,11 @@
   "details": "AShires le fait contre Billy et contre Shiv. Tu peux aussi t'accrocher à un sbire ou à un monstre.",
   "groupe": "Survivre",
   "niveau": "intermediaire",
-  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu cours tout droit : il te rattrape.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 68, null, null, 25], ["ennemi", 55, 53, "Billy"]], "fleches": [["toi", 48.8, 74, 47.5, 79], ["ennemi", 53.5, 58.5, 51.8, 62.5]]}, {"ton": "bien", "legende": "Il a raté sa charge : Grapple t'emmène derrière lui.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 70, null, null, 70], ["ennemi", 55, 55, "Billy"]], "fleches": [["toi", 54, 68, 66, 58, 66, 42]]}]}
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu cours tout droit : il te rattrape.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 68, null, null, 25], ["ennemi", 55, 53, "Billy"]], "fleches": [["toi", 48.8, 74, 47.5, 79], ["ennemi", 53.5, 58.5, 51.8, 62.5]]}, {"ton": "bien", "legende": "Il a raté sa charge : Grapple t'emmène derrière lui.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 70, null, null, 70], ["ennemi", 55, 55, "Billy"]], "fleches": [["toi", 54, 68, 66, 58, 66, 42]]}]},
+  "revu": "2026-12-22"
  },
  {
-  "titre": "Frappe un camp, puis sers-t'en pour partir",
+  "titre": "Frapper un camp, puis s'en servir pour partir",
   "quoi_faire": "Sans rien pour t'accrocher, lance Ground Strike sur un camp de monstres, puis Grapple sur un des monstres dans la direction où tu veux fuir.",
   "erreur": "Garder Grapple pour un ennemi alors qu'il y a un camp juste à côté.",
   "pour": ["morts"],
@@ -30,10 +32,12 @@
   "details": "Ça marche aussi avec le dernier sbire d'une wave. AShires trouve que les joueurs de Lash n'y pensent pas assez.",
   "groupe": "Te déplacer",
   "niveau": "intermediaire",
-  "schema": {"type": "suite", "etapes": [["camp", "Un camp est proche", "Ou une wave"], ["Ground Strike", "Frappe-le", "Tu descends vite dessus"], ["Grapple", "Accroche un monstre", "Choisis celui qui est du bon côté"]]}
+  "schema": {"type": "suite", "etapes": [["camp", "Un camp est proche", "Ou une wave"], ["Ground Strike", "Frappe-le", "Tu descends vite dessus"], ["Grapple", "Accroche un monstre", "Choisis celui qui est du bon côté"]]},
+  "revu": "2026-12-22"
  },
  {
-  "titre": "Build spirit : garde Boundless Spirit pour plus tard",
+  "titre": "Build spirit : Boundless Spirit après Magic Carpet ou Spirit Burn",
+  "certitude": "mesure",
   "quoi_faire": "Pour ton premier objet à 6 400, prends Magic Carpet si tu joues pour ton ult, ou Spirit Burn si tu joues les dégâts. Boundless Spirit vient ensuite.",
   "erreur": "Acheter Boundless Spirit en premier : les compétences de Lash profitent peu du spirit.",
   "pour": ["participation"],
@@ -41,10 +45,11 @@
   "details": "Pour le build spirit seulement, en décembre 2026. Aux rangs Emissary et Oracle, face aux objets du même prix achetés au même moment : Magic Carpet 64 % contre 59 % (11 665 achats), Spirit Burn 60 % contre 56 % (19 010), Boundless Spirit 56 % contre 59 % (29 766). C'est un indice, pas une preuve. Si toutes tes places sont prises, AShires prend quand même Boundless Spirit.",
   "groupe": "Objets",
   "niveau": "intermediaire",
-  "schema": {"type": "choix", "lignes": [["signe sortie", "Tu joues pour ton ult", "Magic Carpet", "Magic Carpet"], ["signe flamme", "Tu joues les dégâts", "Spirit Burn", "Spirit Burn"], ["signe eclair", "Tu as déjà l’un des deux", "Boundless Spirit", "Boundless Spirit"]]}
+  "schema": {"type": "choix", "lignes": [["signe sortie", "Tu joues pour ton ult", "Magic Carpet", "Magic Carpet"], ["signe flamme", "Tu joues les dégâts", "Spirit Burn", "Spirit Burn"], ["signe eclair", "Tu as déjà l’un des deux", "Boundless Spirit", "Boundless Spirit"]]},
+  "revu": "2026-12-22"
  },
  {
-  "titre": "Build spirit : vends Quicksilver Reload en premier",
+  "titre": "Build spirit : vendre Quicksilver Reload en premier",
   "quoi_faire": "Quand tes places sont pleines, vers 23 000 souls, vends d'abord Quicksilver Reload. Il aide en lane, mais son bonus n'augmente pas ensuite.",
   "erreur": "Vendre un objet encore utile et garder Quicksilver Reload jusqu'à la fin.",
   "pour": [],
@@ -52,10 +57,11 @@
   "details": "Pour le build spirit : tu ne tires presque plus après la lane, donc sa cadence de tir et sa recharge ne servent à rien. Avec un build d'arme, ce conseil ne vaut pas.",
   "groupe": "Objets",
   "niveau": "intermediaire",
-  "schema": {"type": "suite", "etapes": [["Quicksilver Reload", "En lane", "Flog fait plus de dégâts et te soigne plus"], ["boutique", "Tes places sont pleines", "Vers 23 000 souls"], ["Unstoppable", "Remplace-le", "Par Unstoppable, par exemple"]]}
+  "schema": {"type": "suite", "etapes": [["Quicksilver Reload", "En lane", "Flog fait plus de dégâts et te soigne plus"], ["boutique", "Tes places sont pleines", "Vers 23 000 souls"], ["Unstoppable", "Remplace-le", "Par Unstoppable, par exemple"]]},
+  "revu": "2026-12-22"
  },
  {
-  "titre": "En défense de base, garde ton ult le plus longtemps possible",
+  "titre": "En défense de base, garder son ult pour sauver une structure",
   "quoi_faire": "Tant que ton ult est prêt, ils hésitent à avancer. Utilise-le quand il sauve une structure ou vous donne un objectif.",
   "erreur": "Le lancer dès que tu peux toucher trois ennemis, alors que ça ne vous rapporte rien.",
   "pour": ["structures"],
@@ -63,6 +69,7 @@
   "details": "AShires montre sa propre erreur : ult et Refresher lancés trop tôt, puis leurs deux Shrines perdus. À haut niveau, l'ult sert surtout quand on se bat pour un objectif.",
   "groupe": "Objectifs",
   "niveau": "avance",
-  "schema": {"type": "suite", "etapes": [["shrine", "Ils arrivent", "Reste en hauteur, ult prêt"], ["Death Slam", "Fais-les hésiter", "Ne le lance pas tout de suite", "4"], ["mort Haze", "Un vrai gain", "Ils s’engagent, ou une structure va tomber"]]}
+  "schema": {"type": "suite", "etapes": [["shrine", "Ils arrivent", "Reste en hauteur, ult prêt"], ["Death Slam", "Fais-les hésiter", "Ne le lance pas tout de suite", "4"], ["mort Haze", "Un vrai gain", "Ils s’engagent, ou une structure va tomber"]]},
+  "revu": "2026-12-22"
  }
 ]

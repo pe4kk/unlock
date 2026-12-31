@@ -8,6 +8,27 @@ Chaque conseil de `notes/regles/*.json` a, en plus du texte, ces champs. Aucun n
 - `quand` (facultatif) : les morts auxquelles il répond. La liste des faits est dans `FAITS`, en haut de `moteur.py`.
 - `schema` : le dessin. Il doit montrer ce que dit le texte, et rien de plus.
 
+- `certitude` : `"mesure"` si le conseil cite des chiffres de vraies parties. Sinon ne mets rien : Unlock compte les auteurs des sources
+  (« Plusieurs sources » ou « Une source »). Deux vidéos du même joueur comptent pour une.
+- `revu` : le dernier patch avec lequel il a été relu, écrit par `python3 patchs.py --relu <jour>`.
+- `anciens` : ses titres d'avant. Un titre change ou deux conseils fusionnent ? Garde l'ancien titre ici : les reviews déjà faites retrouvent le conseil.
+
+## Le ton
+
+- Le titre dit l'action, simplement : « Les caisses de 3 à 6 minutes ». Pas de question, d'ordre sec, de formule ni d'accroche.
+- Le texte dit quand, quoi faire et ce que ça rapporte. Pas de leçon (« sache que », « ne cherche jamais »), pas de phrase de fin qui résume.
+- Une condition de la source reste écrite : rôle, minute, avance, héros.
+- Une règle du jeu que tout le monde connaît n'est pas un conseil : elle va dans `notes/connaissances.json`.
+- Avant d'écrire un conseil, chercher s'il existe déjà : compléter celui-là plutôt qu'en ajouter un voisin.
+- Un conseil retiré ou fusionné entre dans `notes/conseils-retires.json`, avec la raison.
+
+## Après un patch
+
+`python3 patchs.py` liste les conseils que les nouvelles lignes de patch concernent, depuis leur dernière relecture. Les lire, corriger,
+puis `python3 patchs.py --relu <jour du patch>`. « dit encore 200 » signale un ancien chiffre, à vérifier : ce peut être un autre 200.
+
+## Les sources
+
 Dans `sources`, ajoute `quoi` à chaque passage : ce qu'on y voit, en deux à cinq mots, sans majuscule ni point
 (`{"titre": …, "video": …, "seconde": 520, "quoi": "un part, l'autre tient"}`). La page l'affiche à côté du minutage.
 

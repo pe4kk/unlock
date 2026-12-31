@@ -13,7 +13,7 @@
    "economie",
    "matchup"
   ],
-  "empreinte": "17ce52b5b0b5"
+  "empreinte": "8b5a24075956"
  },
  {
   "id": "19gKDmxn0Gc",
@@ -23,13 +23,13 @@
   "duree": null,
   "vu": 2400,
   "statut": "vue",
-  "notes": 108,
+  "notes": 102,
   "themes": [
    "combat",
    "macro",
    "economie"
   ],
-  "empreinte": "98e1339d9d74"
+  "empreinte": "fb4db78a2276"
  },
  {
   "id": "DvTj_lI8sRE",
@@ -77,7 +77,7 @@
    "combat",
    "macro"
   ],
-  "empreinte": "04b835128ced"
+  "empreinte": "45ecf1492661"
  },
  {
   "id": "SNmByf4pHHs",
@@ -87,13 +87,13 @@
   "duree": null,
   "vu": 1500,
   "statut": "vue",
-  "notes": 55,
+  "notes": 54,
   "themes": [
    "macro",
    "lane",
    "combat"
   ],
-  "empreinte": "531024bfe0bd"
+  "empreinte": "b137909cb15d"
  },
  {
   "id": "WXtUARTbHW8",
@@ -109,7 +109,7 @@
    "combat",
    "positionnement"
   ],
-  "empreinte": "261448878b7c"
+  "empreinte": "2f1cdf54d6d1"
  },
  {
   "id": "c32x_V3a6qk",
@@ -119,13 +119,13 @@
   "duree": null,
   "vu": 2400,
   "statut": "vue",
-  "notes": 81,
+  "notes": 80,
   "themes": [
    "combat",
    "macro",
    "objectifs"
   ],
-  "empreinte": "9c45c11d99f9"
+  "empreinte": "64b8102f3dab"
  },
  {
   "id": "cvj2B44dt10",
@@ -141,7 +141,7 @@
    "macro",
    "economie"
   ],
-  "empreinte": "2f6c11987ae2"
+  "empreinte": "8c5ade4ca4e2"
  },
  {
   "id": "gqufCrjMaOY",
@@ -157,7 +157,7 @@
    "macro",
    "combat"
   ],
-  "empreinte": "434e2dbfd0f1"
+  "empreinte": "ec7056263110"
  },
  {
   "id": "iS4OcsMWOZ0",
@@ -231,13 +231,13 @@
   "duree": null,
   "vu": 3000,
   "statut": "vue",
-  "notes": 111,
+  "notes": 106,
   "themes": [
    "mouvement",
    "etat_d_esprit",
    "mecanique"
   ],
-  "empreinte": "c6210262ff48"
+  "empreinte": "fdbdd6543e21"
  },
  {
   "id": "y3iQ9s8FkKY",
@@ -269,6 +269,6 @@
    "lane",
    "macro"
   ],
-  "empreinte": "2545961bdbd9"
+  "empreinte": "02a5393485f2"
  }
 ]

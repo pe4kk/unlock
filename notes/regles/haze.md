@@ -1,8 +1,8 @@
 # Haze
 
-## 1. Choisis ta cible avant d'entrer dans le combat
+## 1. Choisir sa cible avant d'entrer dans le combat
 
-*Général*
+*Général · Plusieurs sources*
 
 Avant d'arriver, décide qui tu veux tuer. Souvent, c'est le héros qui soigne ou protège les autres. Fais le tour et attends qu'il soit à découvert.
 
@@ -16,9 +16,9 @@ Avant d'arriver, décide qui tu veux tuer. Souvent, c'est le héros qui soigne o
 ▶ [Target Priority is KEY on Haze (Parzelion), 0:12](https://www.youtube.com/watch?v=hRm54hB7aWU&t=12s)  
 ▶ [How to Build & Play Haze (Midknight), 2:07](https://www.youtube.com/watch?v=eHUXpWUbk9g&t=127s)  
 
-## 2. Dans un combat d'équipe, tire derrière tes alliés
+## 2. Tirer derrière ses alliés dans un combat d'équipe
 
-*Général*
+*Général · Plusieurs sources*
 
 Place-toi derrière celui qui encaisse, assez près pour qu'on puisse t'aider, et vise la tête.
 
@@ -32,9 +32,9 @@ Place-toi derrière celui qui encaisse, assez près pour qu'on puisse t'aider, e
 ▶ [Haze Full Gameplay Guide (BasimZB), 12:02](https://www.youtube.com/watch?v=8YlnN6sHtQQ&t=722s)  
 ▶ [Haze Full Gameplay Guide (BasimZB), 24:55](https://www.youtube.com/watch?v=8YlnN6sHtQQ&t=1495s)  
 
-## 3. Bullet Dance : empêche d'abord ta cible de partir
+## 3. Empêcher la cible de partir avant Bullet Dance
 
-*Intermédiaire*
+*Intermédiaire · Plusieurs sources*
 
 Endors-la avec Sleep Dagger, approche-toi, puis lance Bullet Dance. S'il lui reste un dash, ralentis-la avec Slowing Hex. Si elle peut t'interrompre, ajoute Silence Wave.
 
@@ -49,9 +49,9 @@ Endors-la avec Sleep Dagger, approche-toi, puis lance Bullet Dance. S'il lui res
 ▶ [Haze Full Gameplay Guide (BasimZB), 14:15](https://www.youtube.com/watch?v=8YlnN6sHtQQ&t=855s)  
 ▶ [Haze Full Gameplay Guide (BasimZB), 23:45](https://www.youtube.com/watch?v=8YlnN6sHtQQ&t=1425s)  
 
-## 4. Ricochet tôt : seulement si tu pars farmer
+## 4. Acheter Ricochet tôt seulement pour farmer
 
-*Intermédiaire*
+*Intermédiaire · Mesuré dans des parties*
 
 Choisis ta façon de jouer. Si tu farmes les camps jusqu'à 20 ou 22 min, Ricochet tôt a du sens. Si tu cherches des kills, achète d'abord de quoi tuer une seule cible.
 
@@ -65,9 +65,9 @@ Choisis ta façon de jouer. Si tu farmes les camps jusqu'à 20 ou 22 min, Ricoch
 ▶ [Target Priority is KEY on Haze (Parzelion), 21:53](https://www.youtube.com/watch?v=hRm54hB7aWU&t=1313s)  
 ▶ [Haze Full Gameplay Guide (BasimZB), 10:29](https://www.youtube.com/watch?v=8YlnN6sHtQQ&t=629s)  
 
-## 5. Tu gagnes ? Tes objets verts peuvent attendre
+## 5. Retarder les objets verts quand Haze est en avance
 
-*Avancé*
+*Avancé · Mesuré dans des parties*
 
 Si tu as de l'avance et que tu tues avec Smoke Bomb, continue d'acheter des dégâts. Reviens aux objets verts dès que tu manques de vie.
 
@@ -82,9 +82,9 @@ Si tu as de l'avance et que tu tues avec Smoke Bomb, continue d'acheter des dég
 ▶ [Why I Delay My Green Spike on Haze (Parzelion), 23:48](https://www.youtube.com/watch?v=sec0CEwzKOE&t=1428s)  
 ▶ [Why I Delay My Green Spike on Haze (Parzelion), 24:32](https://www.youtube.com/watch?v=sec0CEwzKOE&t=1472s)  
 
-## 6. En lane, tire même de loin pour garder Fixation
+## 6. Tirer de loin en lane pour garder Fixation
 
-*Général*
+*Général · Plusieurs sources*
 
 Place quelques balles sur l'ennemi dès que tu le vois, même de loin. Vise la tête : un headshot donne trois charges de Fixation.
 

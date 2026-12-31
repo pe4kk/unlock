@@ -540,7 +540,7 @@
     "debut": 2700,
     "fin": 3000,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cet extrait conclut un guide avancé sur le mouvement dans Deadlock en insistant sur la discipline de l'entraînement. L'auteur présente une liste de huit techniques essentielles, dont le Wallbounce, l'Edgeboost et le Short hop, tout en prévenant que leur maîtrise est frustrante et chronophage. Il recommande de consacrer 15 à 30 minutes quotidiennes au mode Sandbox, suggérant même de sacrifier une partie de matchmaking pour s'exercer. À travers l'exemple de Paradox, la vidéo montre comment ces mécaniques permettent des rotations ultra-rapides et une verticalité accrue. Le message clé est que la fluidité du mouvement ne s'acquiert pas par hasard, mais par une répétition méthodique des timings et des angles de rebond sur le décor.",
+    "resume": "Cet extrait conclut un guide avancé sur le mouvement dans Deadlock en insistant sur la discipline de l'entraînement. L'auteur présente une liste de huit techniques essentielles, dont le Wallbounce, l'Edgeboost et le Short hop, tout en prévenant que leur maîtrise est frustrante et chronophage. Il recommande de consacrer 15 à 30 minutes quotidiennes au mode Sandbox, suggérant même de sacrifier une partie de matchmaking pour s'exercer. Le message clé est que la fluidité du mouvement ne s'acquiert pas par hasard, mais par une répétition méthodique des timings et des angles de rebond sur le décor.",
     "deroule": [
      {
       "minute": "45:00",
@@ -569,58 +569,6 @@
      {
       "minute": "46:30",
       "quoi": "Recommandation de pratiquer 15 à 30 minutes par jour en Sandbox, en remplaçant une partie de matchmaking par cet entraînement."
-     },
-     {
-      "minute": "46:45",
-      "quoi": "Paradox effectue des rotations rapides sur la carte en utilisant des enchaînements de dash et de sauts sur les toits."
-     },
-     {
-      "minute": "47:00",
-      "quoi": "Visualisation de l'utilisation de l'endurance lors des sauts et importance de la gestion des barres blanches."
-     },
-     {
-      "minute": "47:15",
-      "quoi": "Démonstration de la verticalité : utiliser les rebords de fenêtres pour monter plus vite sans utiliser de capacités."
-     },
-     {
-      "minute": "47:30",
-      "quoi": "Enchaînement de glissades et de sauts pour maintenir l'élan après une descente de toit."
-     },
-     {
-      "minute": "47:45",
-      "quoi": "Utilisation du dash aérien pour franchir des espaces entre deux bâtiments sans tomber dans la rue."
-     },
-     {
-      "minute": "48:00",
-      "quoi": "Observation du placement de la caméra lors des wallbounces pour maximiser l'angle de rebond."
-     },
-     {
-      "minute": "48:15",
-      "quoi": "Répétition de mouvements de base combinés à des attaques de mêlée pour annuler certaines animations."
-     },
-     {
-      "minute": "48:30",
-      "quoi": "Focus sur la fluidité des transitions entre le sol et les structures en hauteur."
-     },
-     {
-      "minute": "48:45",
-      "quoi": "Démonstration de l'esquive latérale combinée au saut pour rester une cible difficile."
-     },
-     {
-      "minute": "49:00",
-      "quoi": "Utilisation des éléments du décor (caisses, poteaux) pour déclencher des petits boosts de vitesse."
-     },
-     {
-      "minute": "49:15",
-      "quoi": "Analyse visuelle de la trajectoire de Paradox lors d'un saut complexe depuis un pont."
-     },
-     {
-      "minute": "49:30",
-      "quoi": "Importance de regarder vers le haut lors de certains mantles pour accélérer l'animation."
-     },
-     {
-      "minute": "49:45",
-      "quoi": "Conclusion sur l'aspect cumulatif de l'entraînement : chaque minute passée en Sandbox paie en partie réelle."
      }
     ]
    }
@@ -2320,86 +2268,6 @@
    "importance": 3,
    "details": "C'est un investissement en temps qui sera rentabilisé dans toutes tes futures parties.",
    "pourquoi": "La régularité (un peu chaque jour) est plus efficace qu'une grosse session mensuelle.",
-   "phase": "toute_la_partie",
-   "etat": "peu_importe"
-  },
-  {
-   "heros": "Paradox",
-   "type": "mecanique",
-   "situation": "Tu te déplaces sur les toits avec Paradox.",
-   "conseil": "Utilise les rebords des bâtiments pour enchaîner des dash-jumps et rester en hauteur.",
-   "erreur": "Redescendre au niveau de la rue pour traverser la carte.",
-   "passage": "Visualisation de Paradox sur les toits.",
-   "seconde": 2805,
-   "vu": null,
-   "theme": "mouvement",
-   "importance": 2,
-   "details": "On voit Paradox sauter de toit en toit en utilisant les angles pour maintenir sa vitesse.",
-   "pourquoi": "Rester en hauteur offre une meilleure vision de jeu et plus d'options de gank.",
-   "phase": "toute_la_partie",
-   "etat": "peu_importe"
-  },
-  {
-   "heros": "general",
-   "type": "mecanique",
-   "situation": "Tu veux monter sur un bâtiment sans utiliser d'escalier ni de capacité.",
-   "conseil": "Cherche les petits rebords (fenêtres, climatiseurs) pour effectuer des mantles successifs.",
-   "erreur": "Penser que seuls les murs lisses sont escaladables.",
-   "passage": "Utilisation des rebords de fenêtres pour monter.",
-   "seconde": 2835,
-   "vu": null,
-   "theme": "mouvement",
-   "importance": 2,
-   "details": "Chaque petit élément du décor peut servir de point d'appui pour grimper plus haut.",
-   "pourquoi": "Cela permet d'économiser de l'endurance et de surprendre l'adversaire par un angle inattendu.",
-   "phase": "toute_la_partie",
-   "etat": "peu_importe"
-  },
-  {
-   "heros": "general",
-   "type": "mecanique",
-   "situation": "Tu effectues un wallbounce.",
-   "conseil": "Oriente ta caméra vers la direction où tu souhaites rebondir juste avant l'impact.",
-   "erreur": "Garder la caméra fixe pendant le rebond.",
-   "passage": "Mouvement de caméra lors des wallbounces.",
-   "seconde": 2880,
-   "vu": null,
-   "theme": "mouvement",
-   "importance": 2,
-   "details": "La direction du regard influence l'angle de sortie du rebond sur le mur.",
-   "pourquoi": "Un mauvais angle de caméra peut annuler ton élan ou t'envoyer dans la mauvaise direction.",
-   "phase": "toute_la_partie",
-   "etat": "peu_importe"
-  },
-  {
-   "heros": "general",
-   "type": "mecanique",
-   "situation": "Tu es sous le feu ennemi en terrain découvert.",
-   "conseil": "Combine des esquives latérales (dash) avec des sauts immédiats pour briser ta trajectoire.",
-   "erreur": "Dasher uniquement en ligne droite vers l'arrière.",
-   "passage": "Démonstration d'esquive latérale combinée au saut.",
-   "seconde": 2925,
-   "vu": null,
-   "theme": "combat",
-   "importance": 2,
-   "details": "Le dash-jump latéral est beaucoup plus difficile à suivre pour un tireur adverse.",
-   "pourquoi": "Cela rend tes mouvements imprévisibles et augmente tes chances de survie.",
-   "phase": "toute_la_partie",
-   "etat": "peu_importe"
-  },
-  {
-   "heros": "general",
-   "type": "mecanique",
-   "situation": "Tu es en train de grimper un rebord (mantle).",
-   "conseil": "Regarde vers le haut pendant l'animation pour faciliter l'enchaînement avec un saut ou un glide.",
-   "erreur": "Regarder le mur pendant qu'on le grimpe.",
-   "passage": "Orientation du regard lors du mantle.",
-   "seconde": 2970,
-   "vu": null,
-   "theme": "mouvement",
-   "importance": 1,
-   "details": "L'orientation du regard aide à sortir plus proprement de l'animation d'escalade.",
-   "pourquoi": "Cela permet de gagner quelques frames précieuses pour la suite du mouvement.",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
   }

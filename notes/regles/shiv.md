@@ -1,8 +1,8 @@
 # Shiv
 
-## 1. Monte Serrated Knives au maximum avant de chercher des kills
+## 1. Monter Serrated Knives au maximum avant de chercher des kills
 
-*Général*
+*Général · Mesuré dans des parties*
 
 Mets tes points dans Serrated Knives dès que tu peux, et reste près de ta lane pour les gagner vite. Une fois au maximum, pousse les waves et attaque ceux qui viennent t'arrêter.
 
@@ -17,9 +17,9 @@ Mets tes points dans Serrated Knives dès que tu peux, et reste près de ta lane
 ▶ [How I review your Shiv games (arkii), 13:17](https://www.youtube.com/watch?v=3BJCQ_r3hJo&t=797s)  
 ▶ [How I review your Shiv games (arkii), 40:07](https://www.youtube.com/watch?v=3BJCQ_r3hJo&t=2407s)  
 
-## 2. 4 800 souls en spirit quand tes couteaux sont au maximum
+## 2. Avoir 4 800 souls en spirit quand les couteaux sont au maximum
 
-*Intermédiaire*
+*Intermédiaire · Une seule source*
 
 Prévois tes premiers achats pour atteindre 4 800 souls d'objets spirit au moment où Serrated Knives arrive au maximum. Tes couteaux et Slice and Dice font alors bien plus mal.
 
@@ -33,9 +33,9 @@ Prévois tes premiers achats pour atteindre 4 800 souls d'objets spirit au momen
 ▶ [How I review your Shiv games (arkii), 18:08](https://www.youtube.com/watch?v=3BJCQ_r3hJo&t=1088s)  
 ▶ [How I review your Shiv games (arkii), 30:59](https://www.youtube.com/watch?v=3BJCQ_r3hJo&t=1859s)  
 
-## 3. Ajoute une mêlée légère juste après Slice and Dice
+## 3. Ajouter une mêlée légère juste après Slice and Dice
 
-*Général*
+*Général · Une seule source*
 
 Dès que Slice and Dice se termine sur l'ennemi, donne un coup de mêlée léger. Fais pareil juste après ton ult.
 
@@ -49,9 +49,9 @@ Dès que Slice and Dice se termine sur l'ennemi, donne un coup de mêlée léger
 ▶ [How I review your Shiv games (arkii), 57:38](https://www.youtube.com/watch?v=3BJCQ_r3hJo&t=3458s)  
 ▶ [How the rank 2 Shiv goes 21-2 (arkii), 6:35](https://www.youtube.com/watch?v=3Ewf2CZHSqM&t=395s)  
 
-## 4. Termine Slice and Dice là où tu peux te cacher
+## 4. Terminer Slice and Dice là où on peut se cacher
 
-*Intermédiaire*
+*Intermédiaire · Une seule source*
 
 Avant de lancer Slice and Dice, regarde où tu vas arriver. Vise une porte, un escalier ou un coin, pour que les autres soient obligés de venir te chercher.
 
@@ -65,9 +65,9 @@ Avant de lancer Slice and Dice, regarde où tu vas arriver. Vise une porte, un e
 ▶ [How to stop throwing winnable games on Shiv (arkii), 21:30](https://www.youtube.com/watch?v=ZeYOLmcySuE&t=1290s)  
 ▶ [How I review your Shiv games (arkii), 1:04:21](https://www.youtube.com/watch?v=3BJCQ_r3hJo&t=3861s)  
 
-## 5. Avant le Rift, reste caché et garde ta vie
+## 5. Rester caché avant le Rift et garder sa vie
 
-*Intermédiaire*
+*Intermédiaire · Une seule source*
 
 Attends à l'abri, sans gaspiller tes couteaux. Laisse un allié plus solide prendre le Rift, puis entre avec ton ult quand les ennemis sont blessés.
 
@@ -82,9 +82,9 @@ Attends à l'abri, sans gaspiller tes couteaux. Laisse un allié plus solide pre
 ▶ [How I review your Shiv games (arkii), 25:32](https://www.youtube.com/watch?v=3BJCQ_r3hJo&t=1532s)  
 ▶ [How to stop throwing winnable games on Shiv (arkii), 11:21](https://www.youtube.com/watch?v=ZeYOLmcySuE&t=681s)  
 
-## 6. Prends le bonus de vie dès qu'il apparaît
+## 6. Prendre le bonus de vie dès qu'il apparaît
 
-*Général*
+*Général · Une seule source*
 
 Quand le bonus temporaire de vie est libre, fais le détour avant qu'un allié le prenne.
 
@@ -98,9 +98,9 @@ Quand le bonus temporaire de vie est libre, fais le détour avant qu'un allié l
 ▶ [How to stop throwing winnable games on Shiv (arkii), 28:38](https://www.youtube.com/watch?v=ZeYOLmcySuE&t=1718s)  
 ▶ [How I review your Shiv games (arkii), 51:06](https://www.youtube.com/watch?v=3BJCQ_r3hJo&t=3066s)  
 
-## 7. Tu marches beaucoup ? Achète Enduring Speed
+## 7. Acheter Enduring Speed tôt quand on se déplace surtout à pied
 
-*Général*
+*Général · Mesuré dans des parties*
 
 Si tu ne maîtrises pas encore les déplacements de Shiv, prends Enduring Speed tôt. Plus tard, transforme-le en Juggernaut.
 

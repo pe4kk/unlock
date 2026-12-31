@@ -13,13 +13,14 @@ MESURES = {
     "sbires9": "sbires tués à 9 min", "caisses9": "souls des caisses à 9 min",
     "jungle9": "souls de jungle à 9 min", "structures9": "dégâts aux structures à 9 min", "morts9": "morts avant 9 min"}
 
+CERTITUDES = {"mesure": "Mesuré dans des parties", "plusieurs": "Plusieurs sources", "un": "Une seule source"}
 NIVEAUX = {"general": "Général", "intermediaire": "Intermédiaire", "avance": "Avancé"}
 
 
 def page(titre, regles):
     lignes = [f"# {titre}", ""]
     for n, r in enumerate(regles, 1):
-        lignes += [f"## {n}. {r['titre']}", "", *([f"*{NIVEAUX[r['niveau']]}*", ""] if r.get("niveau") else []), r["quoi_faire"], ""]
+        lignes += [f"## {n}. {r['titre']}", "", f"*{' · '.join([NIVEAUX[r['niveau']]] * bool(r.get('niveau')) + [CERTITUDES[r['certitude']]])}*", "", r["quoi_faire"], ""]
         if r.get("details"):
             lignes += [f"**Détails :** {r['details']}", ""]
         lignes += [f"**Erreur fréquente :** {r['erreur']}", ""]

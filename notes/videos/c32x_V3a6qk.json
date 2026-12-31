@@ -34,7 +34,7 @@
     "debut": 900,
     "fin": 1200,
     "modele": "gemini-3-flash-preview",
-    "resume": "L'extrait se concentre sur le positionnement stratégique de Paradox en milieu de partie. Le coach insiste sur le fait que Paradox doit rester au centre de la carte pour chercher des éliminations (\"picks\") plutôt que de s'isoler sur les lignes latérales. Il souligne l'importance de l'agressivité dès qu'un avantage est obtenu et encourage l'utilisation fréquente de l'Ultimate grâce à son court temps de recharge. L'analyse montre également les dangers de l'isolement, illustrés par une mort suite à un regroupement ennemi. Enfin, le coach rappelle que la défense des objectifs (Walkers) prime sur la simple recherche de kills, surtout si l'échange est défavorable en termes de structures perdues."
+    "resume": "L'extrait se concentre sur le positionnement stratégique de Paradox en milieu de partie. Le coach préfère voir Paradox près d'une side lane tenue par un allié, prête à arriver à plusieurs, plutôt que seule sur un côté. Il souligne l'importance de l'agressivité dès qu'un avantage est obtenu et encourage l'utilisation fréquente de l'Ultimate. L'analyse montre également les dangers de l'isolement, illustrés par une mort suite à un regroupement ennemi. Enfin, le coach rappelle que la défense des objectifs (Walkers) prime sur la simple recherche de kills, surtout si l'échange est défavorable en termes de structures perdues."
    },
    {
     "debut": 1200,
@@ -52,13 +52,13 @@
     "debut": 1800,
     "fin": 2100,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cet extrait se concentre sur les erreurs de positionnement de Paradox en fin de partie, soulignant qu'elle joue trop souvent au corps à corps au lieu d'utiliser sa portée. Le coach critique l'agressivité excessive, notamment après avoir sécurisé l'Urne ou lorsque l'ennemi possède le Rejuvenator. Des conseils sur le build sont donnés, suggérant Metal Skin pour contrer les dégâts d'armes importants et Curse pour neutraliser des cibles comme Mo & Krill. Enfin, l'importance de la verticalité pour la fuite et de la hauteur pour la défense est rappelée, tout comme une meilleure gestion de la stamina et de la priorité des vagues en lane avec Monster Rounds."
+    "resume": "Cet extrait se concentre sur les erreurs de positionnement de Paradox en fin de partie, soulignant qu'elle joue trop souvent au corps à corps au lieu d'utiliser sa portée. Le coach critique l'agressivité excessive, notamment après avoir sécurisé l'Urne ou lorsque l'ennemi possède le Rejuvenator. Des conseils sur le build sont donnés, suggérant Metal Skin pour contrer les dégâts d'armes importants et Curse pour neutraliser des cibles comme Mina. Enfin, l'importance de la verticalité pour la fuite et de la hauteur pour la défense est rappelée, tout comme une meilleure gestion de la stamina et de la priorité des vagues en lane avec Monster Rounds."
    },
    {
     "debut": 2100,
     "fin": 2400,
     "modele": "gemini-3-flash-preview",
-    "resume": "Le coach analyse le gameplay de Paradox, mettant l'accent sur l'optimisation des capacités et la macro-gestion. Il recommande d'utiliser la Pulse Grenade pour toucher simultanément les héros et les sbires en lane, et d'intégrer systématiquement le Time Wall après un Paradoxical Swap pour un combo dévastateur. Un point crucial est abordé sur la visibilité : en tant que héros de pick, Paradox doit rester caché pour maintenir une pression constante sur la carte. Le coach déconseille les duels 1v1 isolés, préférant un jeu coordonné avec l'équipe. Enfin, l'importance de la hauteur et l'achat de Metal Skin contre les gros DPS physiques comme Shiv sont soulignés pour améliorer la survie."
+    "resume": "Le coach analyse le gameplay de Paradox, mettant l'accent sur l'optimisation des capacités et la macro-gestion. Il recommande d'utiliser la Pulse Grenade pour toucher simultanément les héros et les sbires en lane, et d'intégrer systématiquement le Time Wall après un Paradoxical Swap pour un combo dévastateur. Un point crucial est abordé sur la visibilité : en tant que héros de pick, Paradox doit rester caché pour maintenir une pression constante sur la carte. Le coach déconseille les duels 1v1 isolés, préférant un jeu coordonné avec l'équipe. Enfin, l'importance de la hauteur et l'achat de Metal Skin contre les gros DPS physiques comme Drifter ou Silver sont soulignés pour améliorer la survie."
    }
   ]
  },
@@ -386,16 +386,16 @@
   {
    "heros": "Paradox",
    "type": "principe",
-   "situation": "Choix du positionnement sur la carte en milieu de partie.",
-   "conseil": "Privilégier la ligne centrale (mid) plutôt que de rester seul sur une ligne latérale.",
-   "erreur": "S'isoler sur une side lane pour farm.",
+   "situation": "Tu joues Paradox et tu ne sais pas où te placer.",
+   "conseil": "Reste près d'une side lane tenue par un allié, sans la farmer toi-même.",
+   "erreur": "Chercher ton kill au milieu, ou farmer seul sur un côté.",
    "passage": "I like you being in mid more than I like you being in a side lane alone",
    "seconde": 920,
    "vu": null,
    "theme": "macro",
    "importance": 3,
-   "details": "Paradox est plus utile au milieu pour créer des opportunités de pick ou aider ses alliés rapidement.",
-   "pourquoi": "Sa mobilité et son kit sont gâchés s'il est isolé loin des combats.",
+   "details": "Le coach préfère te voir au milieu plutôt que seul sur une side lane. Mais pour attraper quelqu'un, il conseille de rôder près d'une side lane et d'arriver à plusieurs quand l'ennemi avance.",
+   "pourquoi": "",
    "phase": null,
    "etat": null
   },
@@ -458,7 +458,7 @@
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Avec certains builds, le temps de recharge peut descendre aux alentours de 10 secondes.",
+   "details": "Le coach dit en plaisantant qu'il ne met que 10 secondes à revenir : l'idée est de l'utiliser trop souvent plutôt que pas assez.",
    "pourquoi": "Il vaut mieux l'utiliser trop souvent que pas assez (\"over-burning it than under-using it\").",
    "phase": null,
    "etat": null
@@ -530,31 +530,31 @@
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Combat contre un ennemi possédant des objets de contrôle.",
-   "conseil": "Identifier et jouer autour des effets de \"Disarm\" (désarmement).",
+   "situation": "Tu te bats contre Silver.",
+   "conseil": "Attends-toi à être désarmé : tu ne peux plus tirer pendant un moment.",
    "erreur": "",
    "passage": "Silver has disarm hex",
    "seconde": 1155,
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Paradox est incapable de tirer pendant plusieurs secondes à cause d'un objet ennemi (Disarm Hex ou Silken Fury).",
-   "pourquoi": "Le désarmement empêche toute riposte basée sur les tirs.",
+   "details": "Le coach est surpris de voir Paradox désarmée, puis se rend compte que cela vient de Silver.",
+   "pourquoi": "",
    "phase": null,
    "etat": null
   },
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Échange de ressources entre éliminations et structures.",
-   "conseil": "Prioriser la défense des Walkers sur la poursuite des ennemis.",
+   "situation": "Vous poursuivez des kills pendant que vos Walkers sont attaqués.",
+   "conseil": "Ne laisse pas tomber deux Walkers pour deux kills.",
    "erreur": "Chasser des kills au lieu de défendre les objectifs principaux.",
    "passage": "you lost two walkers for it... that was not worth at all",
    "seconde": 1185,
    "vu": null,
    "theme": "objectifs",
    "importance": 3,
-   "details": "Perdre deux Walkers pour obtenir deux éliminations n'est pas rentable pour l'équipe.",
+   "details": "Pour le coach, deux kills contre un seul Walker peuvent se défendre. Contre deux Walkers, non.",
    "pourquoi": "Les structures sont plus importantes pour le contrôle de la carte que de simples éliminations.",
    "phase": null,
    "etat": null
@@ -674,22 +674,6 @@
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Contre une Celeste très mobile",
-   "conseil": "Utiliser Slowing Hex pour contrer la mobilité de Celeste.",
-   "erreur": "",
-   "passage": "Slowing hex turns off her grab scale",
-   "seconde": 1515,
-   "vu": null,
-   "theme": "matchup",
-   "importance": 1,
-   "details": "Le coach suggère que Slowing Hex devrait désactiver le 'grab scale' de Celeste pour lui donner un contre efficace.",
-   "pourquoi": "Le mouvement de Celeste est actuellement très fort et difficile à contrer.",
-   "phase": null,
-   "etat": null
-  },
-  {
-   "heros": "general",
-   "type": "principe",
    "situation": "Devant le Mid-Boss",
    "conseil": "Ne pas commencer le Mid-Boss seul.",
    "erreur": "Tenter de solo le Mid-Boss.",
@@ -739,14 +723,14 @@
    "heros": "Paradox",
    "type": "mecanique",
    "situation": "Après la mort du Mid-Boss, pour sécuriser le Rejuvenator",
-   "conseil": "Placer le Kinetic Wall directement sur le Rejuvenator.",
+   "conseil": "Placer Time Wall directement sur le Rejuvenator.",
    "erreur": "Placer le mur trop haut ou loin de l'objectif.",
    "passage": "Better to just put your wall on Rejuv",
    "seconde": 1585,
    "vu": null,
    "theme": "objectifs",
    "importance": 2,
-   "details": "Au lieu de le mettre en hauteur, il vaut mieux le poser dans la fosse pour bloquer les ennemis qui tentent de contester l'objet au sol.",
+   "details": "Le coach le préfère dans la fosse plutôt qu'en hauteur, même si quelqu'un arrive d'en haut.",
    "pourquoi": "Cela crée une barrière physique immédiate sur l'objectif.",
    "phase": null,
    "etat": null
@@ -858,7 +842,7 @@
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Paradox saute sur Ivy et se fait désarmer/contrer. Elle aurait dû rester à distance pour charger son tir.",
+   "details": "Paradox saute sur Ivy. Le coach aurait tiré la Carbine de loin, puis utilisé le Swap pour la ramener vers l'équipe.",
    "pourquoi": "Paradox est un héros de moyenne/longue distance, pas un duelliste de corps à corps.",
    "phase": null,
    "etat": null
@@ -962,16 +946,16 @@
   {
    "heros": "general",
    "type": "build",
-   "situation": "Contre des héros comme Mina ou Infernus",
-   "conseil": "Utilisez l'objet Curse pour neutraliser les cibles prioritaires.",
-   "erreur": "Ne pas avoir d'interruption contre des héros dépendants de leurs capacités.",
-   "passage": "Curse is pretty valuable too... Mo & Krill is just curse bait in general.",
+   "situation": "Mina ou Infernus est dans l'équipe adverse.",
+   "conseil": "Curse est un bon choix d'objet.",
+   "erreur": "",
+   "passage": "",
    "seconde": 1975,
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Mina est décrit comme une cible idéale pour Curse. Infernus peut aussi être contré s'il utilise Infuser.",
-   "pourquoi": "Curse empêche l'utilisation de compétences cruciales et de buffs de survie.",
+   "details": "Mina est la cible idéale, d'après le coach. Contre Infernus, il cite Infuser.",
+   "pourquoi": "",
    "phase": null,
    "etat": null
   },
@@ -1258,7 +1242,7 @@
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Même si Paradox peut gagner des 1v1 tôt dans la partie, sa force réside dans la coordination.",
+   "details": "Paradox peut gagner un un contre un en début de partie. S'il se présente et que tu ne peux pas l'éviter, prends-le ; ne le cherche pas.",
    "pourquoi": "Maximiser l'impact des capacités de contrôle en équipe.",
    "phase": null,
    "etat": null

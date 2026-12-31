@@ -46,7 +46,7 @@
    ],
    "conseil": {
     "onglet": "lane",
-    "titre": "Trop bas en PV : rentre"
+    "titre": "Blessé en lane : aller te soigner et laisser la wave"
    },
    "tot": true
   },
@@ -95,7 +95,7 @@
    ],
    "conseil": {
     "onglet": "paradox",
-    "titre": "Ne tiens pas une side lane tout seul"
+    "titre": "Rester près d'un allié plutôt que seul sur une side lane"
    },
    "tot": false
   },
@@ -148,7 +148,7 @@
    ],
    "conseil": {
     "onglet": "macro",
-    "titre": "Pas d'information, pas de push"
+    "titre": "Compter les ennemis visibles avant de pousser"
    },
    "tot": false
   },
@@ -200,7 +200,7 @@
    ],
    "conseil": {
     "onglet": "macro",
-    "titre": "Une structure vaut plus qu'un kill"
+    "titre": "Après un combat gagné, prendre une structure"
    },
    "tot": false
   }
