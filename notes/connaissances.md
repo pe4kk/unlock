@@ -1197,12 +1197,12 @@
 - Preuve du 2026-12-31 : deadlock-api, 1 715 parties du 24 au 30 décembre 2026, d'Initiate à Eternus, en deux lots, Niveau moyen = 1. Temps passé seul chez eux : débutants 1,07, Eternus 1,04. Seul depuis plus de 20 s : 1,35 contre 0,83 puis 0,79. Morts après 10 s seul, sans allié à 90 m : 1,40 contre 0,67, puis 1,36 contre 0,78
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
-**Perdre un combat contre des ennemis plus riches est aussi fréquent chez les Eternus que chez les débutants.** [combat-plus-riches]
+**Un combat contre des ennemis au moins 25 % plus riches se perd presque toujours, à tous les niveaux, même à nombre et à vies égaux.** [combat-plus-riches]
 - Sorte : mesuré, macro
-- Pourquoi : Une équipe en retard doit quand même se battre.
-- Quand : Pour juger une partie : ce n'est pas un reproche, quel que soit l'écart de souls.
-- Limites : Le niveau est celui de la partie, pas du joueur. Ramené au même héros, à la même période de la partie et à la même avance. Rien ne prouve que changer cela fasse gagner. Les combats sans mort ne se voient pas.
-- Preuve du 2026-12-31 : deadlock-api, 1 715 parties du 24 au 30 décembre 2026, d'Initiate à Eternus, en deux lots, Combats perdus de ce genre où le joueur meurt, niveau moyen = 1 : débutants 1,03 et 0,99, Eternus 1,12 et 1,22. Avec un ennemi au moins 1,5 fois plus riche : 0,97 et 1,02 contre 1,27 et 1,35
+- Pourquoi : Plus de souls, c'est plus d'objets et de niveaux.
+- Quand : Pour juger un combat : comparer les souls de ceux qui y sont, pas celles des équipes. Ne pas se fier à la fréquence chez les Eternus : ils affrontent des Eternus.
+- Limites : Les Eternus vont autant que les autres vers un ennemi plus riche. Pour une équipe déjà derrière, ne pas se battre ne fait pas gagner plus de parties, d'après ces données. Les combats sans mort ne se voient pas. Les plus riches jouent peut-être aussi mieux ce jour-là. Les souls datent du dernier relevé, 3 à 5 minutes avant.
+- Preuve du 2026-12-31 : deadlock-api, 1 715 parties du 24 au 30 décembre 2026, d'Initiate à Eternus, en deux lots, À nombre égal et vies proches : 32 % de combats gagnés quand les ennemis sont 11 à 22 % plus riches, 26 % de 22 à 35 %, 16 % de 35 à 65 %, contre 50 % à souls égales ; même baisse à chaque niveau et dans les deux lots. Trois minutes après, une équipe derrière a creusé son retard d'environ 900 souls de plus, vers la 20e minute, qu'en ne se battant pas (net dans un lot sur deux)
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Contesté

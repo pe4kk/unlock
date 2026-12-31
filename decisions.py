@@ -186,7 +186,7 @@ def cote(f, t, autour, lieu, avec_toi=False):
          f.avance(t) / (3000 + 900 * m), -f.avancee(lieu), f.elan(t) / 3)
     p = [c * v for c, v in zip(MEILLEURS["duel"], x)]
     raisons = {"nombre": p[0] + p[1], "renforts": p[2], "vies": p[4], "souls": p[5] + p[6], "terrain": p[7]}
-    return {"p": sigmoide(sum(p)), "raisons": raisons, "nous": a[0], "eux": b[0], "vies": (round(a[3]), round(b[3]))}
+    return {"p": sigmoide(sum(p)), "raisons": raisons, "nous": a[0], "eux": b[0], "vies": (round(a[3]), round(b[3])), "souls": (round(a[4]), round(b[4]))}
 
 
 def combats(f):
@@ -380,12 +380,16 @@ def detailler(f, m, chutes=()):
 RISQUES = ("nombre", "renforts")  # se battre à moins nombreux : les meilleurs le font autant ou plus. Une faute seulement si tu étais isolé
 
 
-def reprocher(raisons, isole):
-    """Les raisons d'un combat mal engagé, celle à corriger d'abord, ou None si ce n'est pas une faute : les Eternus le perdent autant.
-    Ils étaient plus riches : aussi fréquent à tous les niveaux, quel que soit l'écart. Reste la vie, si elle comptait aussi.
-    Relevé le 31 décembre 2026 sur 1 715 parties en deux lots, à héros, minute et avance égaux (notes/connaissances.json)."""
+PLUS_RICHES = 1.25  # en moyenne, ceux qui sont dans le combat
+
+
+def reprocher(raisons, isole, souls):
+    """Les raisons d'un combat mal engagé, celle à corriger d'abord, ou None si ce n'est pas une faute.
+    souls : la richesse moyenne des présents, (nous, eux). La vie passe devant, si elle comptait aussi : c'est elle qu'on peut corriger tout de suite.
+    Être derrière n'est pas un choix : seul compte l'écart avec ceux qu'on attaque. À 25 % de plus chez eux, une fois sur cinq gagné, à tous les niveaux ;
+    les Eternus y vont autant, mais ils affrontent des Eternus : leur fréquence ne dit pas si c'est bon (31 décembre 2026, 1 715 parties, notes/connaissances.json)."""
     if raisons[:1] == ["souls"]:
-        return ["vies", "souls"] if "vies" in raisons else None
+        return ["vies", "souls"] if "vies" in raisons else raisons if souls[1] >= PLUS_RICHES * max(1, souls[0]) else None
     return None if raisons and raisons[0] in RISQUES and not isole else raisons
 
 
@@ -425,7 +429,7 @@ def trouver(f):
         poids = expliquer(c)
         def raisons(l):  # les deux qui pèsent le plus, et au moins une : un pourcentage n'est jamais donné sans explication
             return [k for i, (k, x) in enumerate(l) if abs(x) > (.15 if i else .02)][:2]
-        faits = {"autour": autour, "chutes": g, "cote": round(100 * c["p"]), "nous": c["nous"], "eux": c["eux"], "vies": c["vies"], "tues": tues, "perdus": perdus,
+        faits = {"autour": autour, "chutes": g, "cote": round(100 * c["p"]), "nous": c["nous"], "eux": c["eux"], "vies": c["vies"], "souls": c["souls"], "tues": tues, "perdus": perdus,
                  "total": presents(f, t, fin, ici, g), "raisons": raisons([q for q in poids if q[1] < 0]), "atouts": raisons([q for q in poids[::-1] if q[1] > 0]), "heure": t0, "fin": fin}
         if loin := max((o for o in tous if o is not g and len(o) >= 3 and abs(o[-1][0] - t0) <= 20), key=len, default=None):  # deux combats en même temps : le dire, pour que les comptes se comprennent
             faits["ailleurs"] = [sum(q[1] in f.nous for q in loin), sum(q[1] in f.eux for q in loin), round(min(distance(q[2], ici) for q in loin), -1)]
@@ -435,7 +439,7 @@ def trouver(f):
         ta_mort = next((q for q in g if q[1] == moi), None)
         chasse = poursuivi(f, ta_mort) if ta_mort and dedans and perdus > tues and c["p"] <= .4 else None
         def mal_engage(la, note, faits):
-            if (r := reprocher(faits["raisons"], f.isole(la))) is not None:
+            if (r := reprocher(faits["raisons"], f.isole(la), faits["souls"])) is not None:
                 garder("mauvais_combat", False, la, note, **faits | {"raisons": r, "seul_depuis": f.seul_depuis(la)})
             elif faits["raisons"][0] in RISQUES and faits["nous"] < faits["eux"]:  # un risque normal, perdu cette fois : relecture.rappel en parle de temps en temps
                 risques.append([t0, faits["nous"], faits["eux"]])
@@ -451,7 +455,7 @@ def trouver(f):
             elif chasse["vers"]:
                 pires = [q for q in expliquer(avant) if q[1] < 0]
                 mal_engage(la, 1.3 * gros * (1 - avant["p"]), faits | {"autour": place, "cote": round(100 * avant["p"]), "arrive": True,
-                           "nous": avant["nous"], "eux": avant["eux"], "vies": avant["vies"], "raisons": raisons(pires)})
+                           "nous": avant["nous"], "eux": avant["eux"], "vies": avant["vies"], "souls": avant["souls"], "raisons": raisons(pires)})
             elif f.seul(la):
                 garder("poursuite", False, la, 1.3 * gros * (1 - avant["p"]), cause="seul", **suite)
         elif dedans and perdus > tues and c["p"] <= .4 and ta_mort is None:

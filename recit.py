@@ -390,10 +390,10 @@ def a_travailler(b, c, dits, ou, dans):
 # ---------------------------------------------------------------- les choix, écrits à partir de decisions.py
 
 MANQUE = {"nombre": "Attends un allié, ou lâche ce combat.", "renforts": "Frappe vite et repars, ou n'y va pas.", "vies": "Va te soigner avant.",
-          "terrain": "Recule pour les faire venir."}
+          "souls": "Évite le combat de face, prends des souls ailleurs.", "terrain": "Recule pour les faire venir."}
 CONTRE = {"nombre": "vous étiez moins nombreux", "renforts": "leurs renforts étaient plus près", "vies": "vos vies étaient plus basses", "souls": "ils étaient plus riches", "terrain": "c'était chez eux"}
 POUR = {"nombre": "vous étiez plus nombreux", "renforts": "vos renforts étaient plus près", "vies": "vos vies étaient plus hautes", "souls": "vous étiez plus riches", "terrain": "c'était chez vous"}
-SUJET = {"nombre": "inferiorite", "renforts": "inferiorite", "vies": "morts", "terrain": "isolee",  # la mesure qui choisit le conseil vidéo
+SUJET = {"nombre": "inferiorite", "renforts": "inferiorite", "vies": "morts", "souls": "souls20", "terrain": "isolee",  # la mesure qui choisit le conseil vidéo
          "seul_a_moins": "isolee", "blesse": "morts", "seul": "isolee"}
 
 
@@ -403,6 +403,7 @@ CONSIGNES = {"vies": "Soigne-toi avant de te battre quand vos vies sont plus bas
              "patience": "Quand rien ne vous donne l'avantage, recule et attends un meilleur moment.",
              "structure": "Quand ils sont moins nombreux, prends une structure, ou pousse la wave si aucune n'est prenable.",
              "rejoindre": "Quand un combat commence près de toi, pars tout de suite aider ton équipe.",
+             "souls": "Quand ils sont bien plus riches, prends des souls ailleurs au lieu de les combattre de face.",
              "seul": "Quand tu es seul chez eux, n'y reste que quelques secondes, ou attends un allié.",
              "tard": "En fin de partie, avance avec un allié près de toi : une mort y dure plus longtemps.",
              "execution": "Revois ce combat : ta cible, tes sorts et ta place."}
@@ -447,6 +448,8 @@ def preciser(m):
             return {"precis": f"Tu y vas avec {s['vie']} % de ta vie.", "conseil": "Soigne-toi avant d'y aller.", "variante": "toi_bas"}
         if bas and bas[0] <= 40:
             return {"precis": f"{bas[1]} n'avait plus que {bas[0]} % de sa vie.", "conseil": f"Attends que {bas[1]} se soigne, ou recule ensemble.", "variante": "allie_bas"}
+    if g == "mauvais_combat" and sujet == "souls" and m.get("souls"):  # le dernier relevé de Valve a 3 à 5 minutes : « environ »
+        return {"precis": f"Ils avaient environ {rond(m['souls'][1])} souls chacun, contre {rond(m['souls'][0])} chez vous."}
     n = m.get("seul_depuis")
     depuis = [f"Tu étais seul chez eux depuis {n} s."] if n and n < 60 else ["Tu étais seul chez eux depuis plus d'une minute."] if n else []
     if g == "mauvais_combat" and sujet == "seul":

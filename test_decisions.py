@@ -253,6 +253,7 @@ class Page(unittest.TestCase):
             return recit.raconter_choix({**combat, "raisons": [raison], "scene": {**scene, **autres}, "plan": plan})
         self.assertIn("Haze et Seven. L'allié le plus proche, Lash, était à 177 m", dire("nombre")["texte"])
         self.assertIn("30 % de ta vie", dire("vies")["texte"])
+        self.assertIn(f"Ils avaient environ {recit.rond(14000)} souls chacun, contre {recit.rond(10000)} chez vous.", recit.raconter_choix({**combat, "raisons": ["souls"], "scene": scene, "plan": plan, "souls": (10000, 14000)})["texte"])
         for n, dit in ((14, "depuis 14 s."), (60, "depuis plus d'une minute.")):
             self.assertIn(f"Tu étais seul chez eux {dit}", recit.raconter_choix({**combat, "raisons": ["nombre"], "scene": scene, "plan": plan, "seul_depuis": n})["texte"])
         self.assertNotIn("precis", dire("vies", vie=80))

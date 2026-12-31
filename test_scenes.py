@@ -55,9 +55,14 @@ def seul_longtemps_chez_eux():
     return scene({0: lambda t: 40, **{k: lambda t: 50 for k in range(6, 9)}}, {}, {0: (1000, 30, 40, 6)})
 
 
-def seulement_plus_riches():
-    """31/12/2026 : à deux contre deux, la seule chose contre vous est leur richesse. Les Eternus perdent ces combats autant que les autres."""
-    return scene({0: lambda t: 0, 1: lambda t: 3, 6: lambda t: 5, 7: lambda t: 5}, {}, {0: (1000, 30, 0, 6)}, souls={k: 14 for k in range(6, 12)})
+def seulement_plus_riches(eux=14):
+    """31/12/2026 : à deux contre deux, ils sont 40 % plus riches. À tous les niveaux, un combat pareil ne se gagne qu'une fois sur cinq."""
+    return scene({0: lambda t: 0, 1: lambda t: 3, 6: lambda t: 5, 7: lambda t: 5}, {}, {0: (1000, 30, 0, 6)}, souls={k: eux for k in range(6, 12)})
+
+
+def a_peine_plus_riches():
+    """31/12/2026 : le même combat, contre des ennemis 20 % plus riches. Trop peu pour en faire un reproche."""
+    return seulement_plus_riches(12)
 
 
 def plus_riches_et_blesses():
@@ -75,7 +80,7 @@ def walker_sans_wave():
 
 
 SCENES = ((poursuivi_apres_un_combat, ["Resté avec peu de vie"]), (perdu_a_deux_contre_quatre, []), (rattrape_en_pleine_forme_chez_soi, []),
-          (a_peine_seul_chez_eux, []), (seul_longtemps_chez_eux, ["Combat mal engagé"]), (seulement_plus_riches, []), (plus_riches_et_blesses, ["Combat mal engagé"]))
+          (a_peine_seul_chez_eux, []), (seul_longtemps_chez_eux, ["Combat mal engagé"]), (seulement_plus_riches, ["Combat mal engagé"]), (a_peine_plus_riches, []), (plus_riches_et_blesses, ["Combat mal engagé"]))
 
 
 class Choix(unittest.TestCase):

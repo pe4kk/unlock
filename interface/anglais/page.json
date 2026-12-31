@@ -1600,5 +1600,8 @@
 "Parties jusqu'au {} septembre": "Games up to {1} September",
 "Parties jusqu'au {} octobre": "Games up to {1} October",
 "Parties jusqu'au {} novembre": "Games up to {1} November",
-"Parties jusqu'au {} décembre": "Games up to {1} December"
+"Parties jusqu'au {} décembre": "Games up to {1} December",
+"Évite le combat de face, prends des souls ailleurs.": "Avoid the head-on fight, get souls elsewhere.",
+"Quand ils sont bien plus riches, prends des souls ailleurs au lieu de les combattre de face.": "When they are much richer, take souls elsewhere instead of fighting them head-on.",
+"Ils avaient environ {} souls chacun, contre {} chez vous.": "They had about {1} souls each, against {2} on your side."
 }
