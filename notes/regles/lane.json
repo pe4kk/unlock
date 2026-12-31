@@ -584,6 +584,7 @@
   "quoi_faire": "Quand ton allié rentre à la base ou va aux caisses, casse des caisses toi aussi, ou prends tes sbires sans dépasser ta wave.",
   "erreur": "Avancer sur les deux ennemis comme si ton allié était encore là.",
   "pour": ["morts9", "inferiorite"],
+  "quand": [{"allies": [0, 0], "ennemis": [2, null], "lieu": ["lane"], "minute": [0, 9]}],
   "sources": [{"titre": "What the Best Laner in Deadlock Does Differently (ddkextra)", "video": "VoJ7Fc_k6YU", "date": "2026-12-22", "seconde": 188, "quoi": "six fois plus de risque"}, {"titre": "What the Best Laner in Deadlock Does Differently (ddkextra)", "video": "VoJ7Fc_k6YU", "date": "2026-12-22", "seconde": 196, "quoi": "aller aux caisses ou se mettre à l'abri"}, {"titre": "What the Best Laner in Deadlock Does Differently (ddkextra)", "video": "VoJ7Fc_k6YU", "date": "2026-12-22", "seconde": 271, "quoi": "trois fois plus après sa wave"}],
   "details": "Sur environ 3 000 parties classées, le risque de mourir face à un ennemi de plus est six fois plus grand en combat sans ton allié, et trois fois plus grand quand tu as largement dépassé ta wave. C'est un lien, pas une preuve.",
   "groupe": "Lire ta lane",
