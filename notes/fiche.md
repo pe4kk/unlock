@@ -77,10 +77,15 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 
 - Après 9 min, les Eternus gardent un peu moins de souls sans les dépenser que les Emissary et Oracle (14 % de leur richesse contre 16) et en perdent moins à chaque mort (238 contre 285). (probable) [souls-non-depensees]
 
+### Lane
+
+- À 9 min, les duos qui affrontent Pocket, Venator ou Silver ont le plus de retard ; ceux qui affrontent Kelvin ou Lady Geist ont le plus d'avance. (probable) [duels-de-lane]
+
 ### Farm
 
 - Au mid, la boucle de caisses derrière son Guardian rapporte environ 200 souls en 12 secondes avant 10 minutes. (probable) [boucle-mid]
 - De 3 à 10 minutes, Hidden King prend plus de caisses chez l'ennemi qu'Archmother : 17 % de ses souls de caisses contre 11 %. (probable) [vol-de-caisses]
+- Les Eternus prennent d'abord le petit camp de leur lane : de 2 à 5 min, un joueur de mid sur trois ne le prend pas, contre 45 à 76 % sur les side lanes. De 5 à 9 min, ils prennent environ 2 camps, surtout après une wave. (probable) [camps-eternus]
 
 ### Objectifs
 
@@ -104,6 +109,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Infernus : aucun ordre de compétences ne s'impose après le premier point dans Afterburn. (contesté) [infernus-ordre-competences]
 - Mina : Rake se monte au maximum en premier. (probable) [mina-rake-max]
 - Mina : ceux qui gagnent le plus prennent plus de camps chez l'ennemi et rentrent moins à la base. (probable) [mina-camps-ennemis]
+- Violet : autour de Still Life, les Eternus lancent Living Ink avant et après. Flow State avant puis après Still Life ne se voit presque jamais. (probable) [violet-enchainement]
 
 ### Objets
 
@@ -119,6 +125,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Abrams : Superior Duration gagne plus que les objets du même prix. (probable) [abrams-superior-duration]
 - Warden : Spiritual Overflow gagne un peu plus que les objets à 6 400 achetés au même moment. (probable) [warden-spiritual-overflow]
 - Venator : Berserker gagne plus que les objets du même prix. (probable) [venator-berserker]
+- Peu d'objets changent vraiment de valeur selon l'ennemi : 24 couples nets sur 6 459. Metal Skin gagne 2 à 3 points contre Haze et Silver, et en perd autant contre Pocket et Lady Geist ; Debuff Reducer gagne 1 point contre Lash, Seven, Apollo et Lady Geist, et en perd 1 contre Wraith, Mina, Victor et Grey Talon. (probable) [objets-selon-ennemi]
 
 ## Avis de bons joueurs et déductions
 

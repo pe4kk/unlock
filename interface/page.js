@@ -1220,10 +1220,10 @@ function competences(heros) {
   const liste = etat.images?.competences?.[heros] ?? [];
   return liste.length ? [el("h2", "", "Ses 4 compétences"), el("ol", "competences", ...liste.map(([nom, adresse], i) => el("li", "tuile", el("span", "case", image(adresse, 60, "icone") ?? ""), el("div", "", el("b", "", nom, " "), el("kbd", "", String(i + 1)), COMPETENCES[heros]?.[i] ? el("p", "", COMPETENCES[heros][i]) : null))))] : [];
 }
-// Ce que les descriptions du jeu permettent d'enchaîner, en attendant qu'une vidéo le confirme.
+// L'ordre que jouent vraiment les meilleurs, compté dans des replays.
 const ENCHAINEMENTS = {
-  Violet: {note: "Déduit des descriptions du jeu : lancer une autre compétence recharge Flow State, donc tu l'as deux fois. À essayer à l'entraînement.",
-    etapes: [["Flow State", "Ralentis-le", "Flow State : le pinceau passe sur lui", "2"], ["Still Life", "Étourdis-le", "Still Life : garde-le en vue jusqu'au bout", "3"], ["Flow State", "Encore", "Flow State vient de se recharger", "2"], ["Living Ink", "Finis", "Living Ink : tes 3 balles renforcées", "1"]]},
+  Violet: {note: "Vu dans 19 parties d'Eternus de décembre 2026, lues dans les replays. Autour de Still Life, Living Ink sert avant 6 fois sur 10 et après 6 fois sur 10. C'est leur habitude, pas la preuve que cet ordre fait gagner. Leur ult part le plus souvent une fois le combat commencé, 6 fois sur 10.",
+    etapes: [["Living Ink", "Touche-le", "Living Ink : tes 3 balles renforcées rechargent un peu le reste", "1"], ["Still Life", "Étourdis-le", "Still Life : garde-le en vue jusqu'au bout", "3"], ["Living Ink", "Recommence", "Living Ink de nouveau, pendant qu'il est étourdi ou juste après", "1"]]},
 };
 function enPreparation(nom, siens = []) {
   const jouees = etat.parties.filter(p => p.heros === nom && p.comptee), {poids, pourquoi} = classer(etat);
@@ -1241,7 +1241,7 @@ function enPreparation(nom, siens = []) {
 
 // ---------------------------------------------------------------- le farm, dans Macro et dans chaque héros
 
-const siFarm = nom => /^(.+)-farm$|^(lane)-routes$/.exec(nom)?.slice(1).find(Boolean);  // une page à côté des conseils : « Farm », ou « Box routes » en lane
+const siFarm = nom => /^(.+)-farm$|^(lane)-(?:routes|adversaires)$/.exec(nom)?.slice(1).find(Boolean);  // une page à côté des conseils : « Farm », ou « Box routes » et « Adversaires » en lane
 const MOMENTS_FARM = ["Avant 9 min", "9 à 15 min", "15 à 25 min", "25 à 35 min"], DEUX = v => v.toLocaleString(LOCALE, {maximumFractionDigits: 2});
 const LIGNES_FARM = [["souls", "Souls par minute", nombre], ["sbires", "Souls des sbires, par minute", nombre], ["jungle", "Souls de la jungle, par minute", nombre], ["caisses", "Souls des caisses, par minute", nombre],
   ["camps", "Camps par minute", DEUX], ["camps_eux", "dont camps chez eux", DEUX], ["trou", "Temps entre deux farms", v => `${Math.round(v)} s`], ["apres_jungle", "En jungle après une wave", v => `${Math.round(v)} %`]];
@@ -1298,6 +1298,7 @@ function pageFarm(o) {
   const {poids, pourquoi} = classer(etat), liste = siens.sort((a, b) => (b.x.heros ? 9 : 0) - (a.x.heros ? 9 : 0) || poids(b.r) - poids(a.r)).slice(0, heros ? 6 : 20), grille = l => el("div", "grille", ...l.map(({r}) => pliable(r, heros ?? monHeros(), pourquoi(r))));
   return [tete, versFarm(o),
     mots.length ? el("section", "retenir", el("p", "sur", "À retenir"), mots.titre ? el("p", "but", mots.titre) : null, ...mots.map(([nom, texte]) => el("p", "", nom ? el("b", "", `${nom} : `) : null, texte))) : null,
+    heros ? null : carteDesCamps(),
     rubrique("chiffres-farm", "Les chiffres, moment par moment", 0, mesures), heros ? null : situations,
     liste.length ? el("h2", "", "Les conseils pour farmer") : null, liste.length ? grille(liste.slice(0, 4)) : null, liste.length > 4 ? rubrique("autres-farm", "Les autres conseils pour farmer", liste.length - 4, grille(liste.slice(4))) : null,
     el("p", "note", `Les meilleurs : ${pros ? "joueurs de Cloud9, Leviathan et Buff Enjoyers, et têtes de classement" + (heros ? ", complétés par YFP et NTMR" : "") + ", dans leurs parties classées seulement" : "joueurs Eternus, le plus haut rang du jeu"}${heros ? "" : ". Sentinel : un rang un peu au-dessus de la moyenne"}. Ces chiffres décrivent ce qu'ils font : ils ne prouvent pas que c'est ce qui fait gagner.${moi ? ` Toi : moyenne de ${toi.nombre} parties.` : ""}`)].filter(Boolean);
@@ -1383,7 +1384,7 @@ let adresseInconnue = nom => idPartie(nom) ? "Cette partie n'est pas dans ta lis
 function ouvrir(nom) {
   // Une vidéo du carnet n'a pas son propre onglet : c'est celui du carnet qui reste allumé.
   const noms = rubriques(), connue = noms.find(o => o.nom === nom), leFarm = siFarm(nom) && noms.find(o => o.nom === siFarm(nom));
-  const o = connue ?? (leFarm ? {...leFarm, nom, [nom === "lane-routes" ? "routes" : "farm"]: true} : idCarnet(nom) ? {nom, titre: "Carnet"} : nom === "profil" && etat.parties?.length ? {nom, titre: "Parties"} : etat.toutes?.some(p => String(p.id) === idPartie(nom)) ? {nom, titre: "Parties"} : noms[0]);
+  const o = connue ?? (leFarm ? {...leFarm, nom, [{"lane-routes": "routes", "lane-adversaires": "adversaires"}[nom] ?? "farm"]: true} : idCarnet(nom) ? {nom, titre: "Carnet"} : nom === "profil" && etat.parties?.length ? {nom, titre: "Parties"} : etat.toutes?.some(p => String(p.id) === idPartie(nom)) ? {nom, titre: "Parties"} : noms[0]);
   if (o.nom !== nom) perdu = adresseInconnue(nom);
   $("avis").hidden = !perdu; $("avis").textContent = perdu;
   ouvert = o.nom;
@@ -1410,9 +1411,9 @@ function ouvrir(nom) {
   for (const b of document.querySelectorAll("#raccourcis [data-page]")) b.toggleAttribute("aria-current", b.dataset.page === ouvert);
   if (idPartie(ouvert)) montrerPartie(idPartie(ouvert));
   if (allume === "recherche") $("conseils").setAttribute("aria-label", "Chercher"); else $("conseils").setAttribute("aria-labelledby", `onglet-${allume}`);
-  const contenu = desParties ? [] : o.farm ? pageFarm(o) : o.routes ? pageRoutes(o) : o.attendu || o.heros && o.regles.length < 5 ? enPreparation(o.titre, o.regles) : conseils(etat, o);
+  const contenu = desParties ? [] : o.farm ? pageFarm(o) : o.routes ? pageRoutes(o) : o.adversaires ? pageAdversaires(o) : o.attendu || o.heros && o.regles.length < 5 ? enPreparation(o.titre, o.regles) : conseils(etat, o);
   if (!o.farm && (o.nom === "macro" || o.heros)) contenu.splice(1, 0, versFarm(o));
-  if (o.nom === "lane") contenu.splice(1, 0, versRoutes(false));
+  if (o.nom === "lane") contenu.splice(1, 0, versRoutes("lane"));
   if (ici && heros.length > 1) contenu.unshift(el("nav", "bascule", ...[...heros].sort((a, b) => (b.titre === monHeros()) - (a.titre === monHeros())).map(h => {
     const b = bouton("", () => { retour = null; aller(siFarm(ouvert) ? `${h.nom}-farm` : h.nom); enHaut(0); }, portrait(h.titre, 30), h.titre);
     if (h === ici) b.setAttribute("aria-current", "page");

@@ -290,5 +290,13 @@
 "Une panne ne vide plus la page": "An outage no longer empties the page",
 "si le service qui donne les parties tombe, celles déjà lues restent là, et Unlock réessaie tout seul.": "if the service that provides matches goes down, the ones already read stay there, and Unlock keeps retrying on its own.",
 "Les reviews sont écrites plus simplement": "Reviews are written more simply",
-"les consignes sont des phrases ordinaires, sans question suivie de sa réponse.": "the focus of each match is now a plain sentence, no more question followed by its answer."
+"les consignes sont des phrases ordinaires, sans question suivie de sa réponse.": "the focus of each match is now a plain sentence, no more question followed by its answer.",
+"Une page « Adversaires » dans Lane": "An “Opponents” page in Lane",
+"choisis le héros d'en face : son danger, quand avancer, quoi acheter, et si ton duel est plus dur que d'habitude. Pour les 44 héros.": "pick the hero across from you: the danger, when to move in, what to buy, and whether your matchup is harder than usual. For all 44 heroes.",
+"Tes objets contre leur équipe": "Your items against their team",
+"choisis jusqu'à six ennemis : la page montre les objets qui font mieux ou moins bien contre eux. Peu d'écarts sont nets, et elle le dit.": "pick up to six enemies: the page shows the items that do better or worse against them. Few differences are clear, and it says so.",
+"La carte des camps": "The camp map",
+"dans Macro, page Farm : les camps que prennent les Eternus, par équipe, par lane et par moment.": "in Macro, Farm page: the camps Eternus players take, by team, by lane and by moment.",
+"L'enchaînement de Violet est corrigé": "Violet's combo is corrected",
+"l'ancien était déduit et les Eternus ne le jouent presque jamais. Le nouveau vient de leurs replays.": "the old one was deduced, and Eternus players almost never play it. The new one comes from their replays."
 }

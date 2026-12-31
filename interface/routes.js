@@ -98,15 +98,15 @@ function pageRoutes(o) {
   };
   dessiner();
   const [tunnel, mid] = TRAJETS.filter(t => t.ou === "tous-tunnel");
-  return [bandeau({...o, titre: "Box routes", sous: "Casser des caisses entre deux waves, et prendre les healing bats en chemin."}), versRoutes(true), contenu,
+  return [bandeau({...o, titre: "Box routes", sous: "Casser des caisses entre deux waves, et prendre les healing bats en chemin."}), versRoutes("lane-routes"), contenu,
     el("h2", "", "Quand y aller"), el("div", "liens-route", ...["Entre deux waves : 15 à 20 secondes de caisses", "Tour de caisses court ou long", "Les caisses de 3 à 6 minutes"].filter(titre => trouver({onglet: "lane", titre})).map(titre => versConseil("lane", titre))),
     rubrique("routes-sous-terre", "Plus tard, sous terre", 0, el("p", "", "Pour les deux équipes. Sur ces deux cartes, Hidden King est en bas."), el("div", "tuiles", uneRoute(tunnel, "Le tunnel à gauche du mid", "hk"), uneRoute(mid, "Sous le mid, à partir de 10 min", "hk"))),
     rubrique("routes-limites", "D'où viennent ces chiffres", 0, el("ul", "", el("li", "", "12 parties de décembre 2026 où joue une Violet Eternus, tous héros confondus."), el("li", "", "C'est ce que font de bons joueurs, pas la preuve que ces passages font gagner."), el("li", "", "Les souls sont une moyenne : une caisse rapporte plus quand la partie avance."),
       el("li", "", "Dans 215 prises de bat sur 248, le joueur n'avait échangé aucun dégât pendant les 5 secondes d'avant.")))];
 }
 function versRoutes(ici) {
-  const b = (nom, titre, actif) => { const x = bouton("", () => { retour = null; aller(nom); enHaut(0); }, titre); if (actif) x.setAttribute("aria-current", "page"); return x; };
-  const n = el("nav", "deux-pages", b("lane", "Conseils", !ici), b("lane-routes", "Box routes", ici));
+  const b = (nom, titre) => { const x = bouton("", () => { retour = null; aller(nom); enHaut(0); }, titre); if (nom === ici) x.setAttribute("aria-current", "page"); return x; };
+  const n = el("nav", "deux-pages", b("lane", "Conseils"), b("lane-routes", "Box routes"), b("lane-adversaires", "Adversaires"));
   n.setAttribute("aria-label", "Lane");
   return n;
 }

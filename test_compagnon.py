@@ -861,6 +861,24 @@ class Images3D(unittest.TestCase):
             for forme in (f'"{cle}": [[', f'ou: "{cle}"', f'  ["{cle}", '):
                 self.assertIn(forme, js)
 
+    def test_adversaires_et_camps(self):
+        js = (coach.ICI / "interface/adversaires.js").read_text("utf-8")
+        noms = re.findall(r'^  \{nom: "([^"]+)"', js, re.M)
+        self.assertEqual(44, len(noms))
+        duels = {n: v.split(",") for n, v in re.findall(r'^  "([^"]+)": \[([-\d,nul]+)\],$', js, re.M)}
+        self.assertEqual(noms, list(duels))  # même ordre : la page lit une colonne par sa place
+        self.assertEqual({len(noms)}, {len(v) for v in duels.values()})
+        icones = json.loads(re.search(r"ICONES_OBJETS = (\{.*?\});", js)[1])
+        cites = {o for l in re.findall(r"(?:mesures|habitude|lane): (\[\[.*?\]\])", js) for o, _ in json.loads(l)}
+        self.assertEqual(cites, set(icones))
+        lieux = json.loads(re.search(r"LIEUX_CAMPS = (\[.*?\]);", js)[1])
+        for cle in (f"{e}-{l}" for e in ("hk", "ar") for l in ("jaune", "bleue", "verte")):
+            moments = json.loads(re.search(f'"{cle}": (.*),\n', js)[1])
+            self.assertEqual(4, len(moments))
+            for _, *places in moments:
+                self.assertTrue(places)
+                self.assertTrue(all(k < len(lieux) and 0 < part <= 100 for k, part in places))
+
     def test_les_images_existent_et_ont_la_taille_annoncee(self):
         import struct
         dossier = coach.ICI / "interface"; js = (dossier / "schemas.js").read_text("utf-8")
