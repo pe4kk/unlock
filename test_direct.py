@@ -79,14 +79,14 @@ class UnePartie:
         self.morts = []
         self.metres = {1: (0, 100), 2: (0, -100), 3: (0, 110), 4: (0, 105)}
         self.etat = {i: {"valeur": 5000, "structures": 0, "kills": 0, "assists": 0, "vivant": True, "souls": 0,
-                         "ultime": True, "ultime_fin": 9e9, "vie": 1000} for i in self.metres}
+                         "ultime": True, "ultime_fin": 9e9, "vie": 1000, "vie_max": 1000} for i in self.metres}
 
     def avancer(self, de, a):
         for t in range(de, a):
             for i, e in sorted(self.etat.items(), reverse=True):  # moi en dernier
                 x, y = (32768 + m * 39.37 for m in self.metres[i])
                 self.s.recevoir("pions", {"tick": t * 64, "id": 100 + i, "cx": int(x // 512), "x": x % 512,
-                                          "cy": int(y // 512), "y": y % 512, "vie": e["vie"], "vie_max": 1000,
+                                          "cy": int(y // 512), "y": y % 512, "vie": e["vie"],
                                           "mort": e.get("mort", 0)})
                 self.s.recevoir("joueurs", {"tick": t * 64, "id": i, "steam": direct.STEAM64 + (MOI if i == 1 else i),
                                             "equipe": 2 if i < 3 else 3, "pion": (7 << 14) + 100 + i, "heros": i, **e})
@@ -116,12 +116,19 @@ class Morts(unittest.TestCase):
         self.assertEqual(self.titres(), ["Seul contre 2 chez eux", "1\u202f800 souls non dépensées"])
         self.assertLess(m["carte"][1], 0.5)  # moitié nord de la carte
 
-    def test_ultime_pret_et_vie_basse(self):
+    def test_vie_basse_et_ult_garde(self):
         self.p.etat[1] |= {"ultime_fin": 700, "vie": 300}
         self.p.metres[2] = (0, 100)
         self.p.avancer(700, 760)
         self.p.mourir(760)
-        self.assertEqual(self.titres(), ["Déjà à 30 % de vie", "Ton ult était prêt"])
+        self.assertEqual(self.titres(), ["Déjà à 30 % de vie"])
+
+    def test_vie_au_dela_de_la_vie_de_base(self):
+        """La vie maximale compte les objets et les niveaux : 300 sur 3000, c'est 10 %."""
+        self.p.etat[1] |= {"vie": 300, "vie_max": 3000}
+        self.p.avancer(700, 760)
+        self.p.mourir(760)
+        self.assertIn("Déjà à 10 % de vie", self.titres())
 
     def test_renaissance_et_fin_de_partie_ne_comptent_pas(self):
         self.p.avancer(700, 760)
@@ -144,8 +151,7 @@ class Morts(unittest.TestCase):
         self.p.avancer(780, 1100)
         self.p.mourir(1100)
         self.assertEqual(self.p.morts[1]["gains"], {"valeur": 500, "structures": 0, "kills": 0, "assists": 0})
-        self.assertEqual(self.titres(), ["92 souls par minute", "5 kills de ton équipe, 0 avec toi",
-                                         "Aucune structure frappée en 5 min"])
+        self.assertEqual(self.titres(), ["92 souls par minute", "5 kills de ton équipe, 0 avec toi"])
         self.p.etat[1] |= {"vivant": True, "vie": 1000}
         self.p.avancer(1112, 1120)
         self.p.mourir(1120)
@@ -255,7 +261,11 @@ class Orchestre(Fichiers):
         with mock.patch.object(coach, "DONNEES", self.d), mock.patch.object(direct, "montrer") as montrer:
             m = c.prevenir(p.morts[0])
             c.prevenir(None)
-        affiche = montrer.call_args_list[0].args[0]
+            c.prevenir({**p.morts[0], "numero": 2})
+            c.prevenir({**p.morts[0], "numero": 3, "faits": {**p.morts[0]["faits"], "verdict": "echangee", "vie": 100, "ultime": False}})
+        affiche, _, encore, echangee = (a.args[0] for a in montrer.call_args_list)
+        self.assertEqual((affiche["rien"], encore["pied"]), (False, ""))  # le même conseil une seule fois par partie
+        self.assertEqual((echangee["rien"], echangee["points"][0]["titre"]), (True, "Mort échangée"))
         self.assertEqual(affiche["titre"], "11:39, tué par Haze")
         self.assertEqual(affiche["pied"], "Reste groupé")
         self.assertEqual((m["tueur"], m["conseil"]["onglet"]), ("Haze", "macro"))

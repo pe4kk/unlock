@@ -30,8 +30,8 @@ Tout est dans `C:\Users\<toi>\DeadlockCoach` : `programme` est remplacé à chaq
 
 ## Pendant la partie : une pop-up à chaque mort
 
-Elle dit ce qui n'allait pas entre ta mort précédente et celle-ci : seul chez eux, en infériorité, souls
-non dépensées, ultime gardé, farm trop lent, aucune structure frappée. Deux réglages, une seule fois :
+Elle dit ce qui n'allait pas entre ta mort précédente et celle-ci : seul chez eux, beaucoup de souls
+non dépensées, déjà peu de vie, farm trop lent, trop loin des combats de ton équipe. Deux réglages, une seule fois :
 
 1. Steam > clic droit sur Deadlock > Propriétés > Options de lancement : écris `-condebug`. Le jeu tient
    alors un journal, où Unlock lit le numéro de ta partie.
@@ -44,9 +44,11 @@ non dépensées, ultime gardé, farm trop lent, aucune structure frappée. Deux 
   début de partie tu auras déjà réapparu ; en fin de partie tu seras encore mort.
 - Elle ne prend jamais la souris ni le clavier, et disparaît seule. Pour la couper ou la déplacer :
   les Paramètres.
-- Une partie peut ne pas être diffusée. Elle est alors analysée après coup, comme d'habitude.
+- **Toutes les parties ne sont pas diffusées** : le 31 décembre 2026, 9 sur 14 l'étaient, parfois après une minute d'attente. Sans
+  diffusion, aucune pop-up ; la partie est analysée après coup, comme d'habitude.
 - Elle ne parle que de ce qui t'est déjà arrivé, jamais de la position actuelle des ennemis. Valve n'a pas
-  publié de règle claire sur ce genre d'outil : à toi de voir si tu l'utilises en partie classée.
+  publié de règle sur ce genre d'outil pour Deadlock (vérifié le 31 décembre 2026), et son accord Steam lui laisse le droit de sanctionner
+  ce qui donne un avantage injuste. Personne ne peut promettre un risque nul : à toi de voir, surtout en partie classée.
 
 ## Ce qu'il fait
 
