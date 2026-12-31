@@ -5,7 +5,7 @@
   "erreur": "Garder Plot Armor pour quand tu n'as presque plus de vie.",
   "pour": ["souls9", "degats"],
   "sources": [{"titre": "Dominate lanes and 3v3s on Paige (bW Gaming)", "video": "4o2MeOAbWzQ", "date": "2026-11-14", "seconde": 32, "quoi": "prendre toute la première wave"}, {"titre": "Dominate lanes and 3v3s on Paige (bW Gaming)", "video": "4o2MeOAbWzQ", "date": "2026-11-14", "seconde": 48, "quoi": "le barrier et ses bonus"}, {"titre": "Dominate lanes and 3v3s on Paige (bW Gaming)", "video": "4o2MeOAbWzQ", "date": "2026-11-14", "seconde": 64, "quoi": "des tirs plus rapides"}, {"titre": "How to Play Paige (TheBrakeTrain)", "video": "bVMp0J0R6m4", "date": "2026-10-25", "seconde": 159, "quoi": "attaquer avec le barrier"}],
-  "details": "bW Gaming le conseille sauf si la lane adverse est trop forte. À très haut rang, 95 % des Paige commencent par Plot Armor et 95 % achètent High-Velocity Rounds (décembre 2026).",
+  "details": "bW Gaming le conseille sauf si la lane adverse est trop forte. À très haut rang, 95 % des Paige commencent par Plot Armor et 95 % achètent High-Velocity Rounds (décembre 2026). Ces deux premiers points sont les mêmes dans les builds que nous avons regardés. Le sort monté au maximum ensuite dépend du build : plutôt Plot Armor avec Express Shot, plutôt Captivating Read avec Heroic Aura.",
   "groupe": "Trades",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["vague", "Toute la première wave", "Ne laisse aucune soul"], ["Plot Armor", "Deux points", "Un barrier et plus de dégâts"], ["signe balle", "Avance et tire", "Tant que le barrier tient"]]},

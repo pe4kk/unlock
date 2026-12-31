@@ -55,7 +55,7 @@ En lane, attaque juste après la première amélioration, avec quatre cartes en 
 
 Si l'ennemi se soigne ou encaisse trop, mets tes points dans Full Auto : pousse la wave plus vite et tire sur leur Guardian.
 
-**Détails :** À très haut rang, 57 % des Wraith montent Full Auto au maximum en premier, 42 % Card Trick (décembre 2026). Les deux se valent en victoires.
+**Détails :** À très haut rang, 57 % des Wraith montent Full Auto au maximum en premier, 42 % Card Trick (décembre 2026). Les deux se valent en victoires. Le build compte un peu : Full Auto en premier pour 61 % avec Ricochet, Card Trick pour 55 % avec Capacitor.
 
 **Erreur fréquente :** Continuer à lancer tes cartes sur une Rem qui soigne tout.
 

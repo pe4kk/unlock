@@ -77,7 +77,7 @@
   "erreur": "Tirer debout, à découvert, puis recharger.",
   "pour": ["degats", "souls20"],
   "sources": [{"titre": "How to Play Vyper (TheBrakeTrain)", "video": "9hCHpMeRMh4", "date": "2026-11-10", "seconde": 83, "quoi": "munitions infinies en slide"}, {"titre": "Vyper for Dummies (bricks)", "video": "Lx7yt_fGDR8", "date": "2026-12-26", "seconde": 327, "quoi": "les pentes, aussi pour farmer"}, {"titre": "For the love of learning: Vyper (Kimbo)", "video": "Fnb3igNJ5H4", "date": "2026-12-26", "seconde": 224, "quoi": "garder l'élan en montée"}],
-  "details": "Sur terrain plat, un dash au sol lance le slide. À très haut rang, 88 % des Vyper montent Slither au maximum en premier, et ces parties sont gagnées à 53,8 %, contre 52,7 % avec Lethal Venom d'abord (décembre 2026). L'écart est petit.",
+  "details": "Sur terrain plat, un dash au sol lance le slide. À très haut rang, 88 % des Vyper montent Slither au maximum en premier, et ces parties sont gagnées à 53,8 %, contre 52,7 % avec Lethal Venom d'abord (décembre 2026). L'écart est petit. C'est l'ordre du build de tir, de loin le plus joué.",
   "groupe": "Combat",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["signe dash", "Lance un slide", "Dash vers le sol ou pente"], ["Slither", "Tourne sur la pente", "Même en montée"], ["signe balle", "Tire tout du long", "Sans recharger"]]},

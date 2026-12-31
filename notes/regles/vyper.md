@@ -99,7 +99,7 @@ Dès que Bebop t'attrape, il se retourne pour te donner un uppercut. Lance Petri
 
 Tes munitions ne baissent pas pendant un slide, et Slither te fait aussi glisser en montée. Cherche une petite pente, tourne autour de l'ennemi ou du camp, et tire sans t'arrêter.
 
-**Détails :** Sur terrain plat, un dash au sol lance le slide. À très haut rang, 88 % des Vyper montent Slither au maximum en premier, et ces parties sont gagnées à 53,8 %, contre 52,7 % avec Lethal Venom d'abord (décembre 2026). L'écart est petit.
+**Détails :** Sur terrain plat, un dash au sol lance le slide. À très haut rang, 88 % des Vyper montent Slither au maximum en premier, et ces parties sont gagnées à 53,8 %, contre 52,7 % avec Lethal Venom d'abord (décembre 2026). L'écart est petit. C'est l'ordre du build de tir, de loin le plus joué.
 
 **Erreur fréquente :** Tirer debout, à découvert, puis recharger.
 

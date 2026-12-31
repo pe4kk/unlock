@@ -23,7 +23,7 @@ Au dernier point, Ice Path te donne 30 % de spirit et 20 de plus tant que tu es 
 
 La même grenade blesse l'ennemi et te soigne, toi et ton allié : 60 de vie dès le premier point. Vise le sol entre vous pour toucher tout le monde.
 
-**Détails :** À très haut rang, environ trois Kelvin sur quatre montent Frost Grenade au maximum en premier (décembre 2026). Avec le deuxième point, elle empêche aussi l'ennemi de récupérer son endurance.
+**Détails :** À très haut rang, environ trois Kelvin sur quatre montent Frost Grenade au maximum en premier (décembre 2026) : 69 à 87 % selon les objets achetés. Avec le deuxième point, elle empêche aussi l'ennemi de récupérer son endurance.
 
 **Erreur fréquente :** La lancer loin sur l'ennemi seul, alors que ton allié est blessé à côté.
 

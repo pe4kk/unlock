@@ -6,7 +6,7 @@
 
 Avec deux améliorations, toucher un héros avec Exploding Uppercut double ta portée de tir et ajoute 30 % de dégâts pendant 9 secondes. Uppercut d'abord, tir ensuite.
 
-**Détails :** L'arme tire aussi à pleine cadence tout de suite, sans temps de démarrage. À très haut rang, 92 % des Bebop montent cette compétence au maximum en premier (décembre 2026).
+**Détails :** L'arme tire aussi à pleine cadence tout de suite, sans temps de démarrage. À très haut rang, 92 % des Bebop montent cette compétence au maximum en premier (décembre 2026). C'est l'ordre du build de tir : 96 % avec Headhunter. Avec Boundless Spirit, un objet spirit, c'est 46 %, et 42 % montent Grapple Arm (de Phantom à Eternus).
 
 **Erreur fréquente :** Vider son chargeur, puis utiliser l'uppercut à la fin du combat.
 

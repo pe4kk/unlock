@@ -1054,15 +1054,6 @@
 - Preuve du 2026-12-31 : fiches du jeu (deadlock-api), 35 % de cadence de tir pendant 7 s
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
-**Holliday : astro préfère le build spirit depuis les baisses de novembre.** [holliday-spirit-ou-tir]
-- Sorte : avis, héros
-- Pourquoi : Le tir a perdu 2 balles et des dégâts, et les parties durent moins longtemps.
-- Quand : Choisir son build.
-- Limites : astro joue surtout spirit.
-- Preuve du 2026-12-05 : [astro, 2:00](https://youtu.be/9CRLp4oMc3I?t=120), le spirit en ce moment
-- Preuve du 2026-11-26 : Notes de patch Valve, Ammo reduced from 10 to 8 ; Bullet damage per boon reduced from 1.144 to 1.05
-- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
-
 **Kelvin : les ults de Dynamo, Seven, Rem et Paige touchent à l'intérieur de son dôme.** [kelvin-dome-traverse]
 - Sorte : règle, héros
 - Pourquoi : Elles passent à travers les murs ou agissent dans une zone.
@@ -1070,6 +1061,21 @@
 - Limites : Testé près du bord du dôme ; un patch peut le changer. Celle de Venator ne passe plus.
 - Preuve du 2026-11-30 : [Remmy-, 1:42](https://youtu.be/YKnEZn0NZew?t=102), l'ult de Dynamo traverse
 - Preuve du 2026-12-01 : [Kmagne, 8:20](https://youtu.be/LUV3wOr4kx4?t=500), l'ult de Dynamo dans son dôme
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**L'ordre des sorts dépend du build : toujours dire pour quel build il vaut.** [ordre-sorts-build]
+- Sorte : mesuré, héros
+- Pourquoi : Un build de tir et un build spirit ne profitent pas des mêmes améliorations.
+- Quand : Avant d'écrire un ordre de sorts.
+- Limites : Le premier sort au maximum change peu chez Seven, Shiv, Silver, Apollo, Vyper et Violet ; le deuxième, lui, peut changer.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026, de Phantom à Eternus, Holliday, deuxième sort : Crackshot 91 % avec Spellslinger, Spirit Lasso 72 % avec Tankbuster ; Victor, premier sort : ult 94 % avec Toxic Bullets, Pain Battery 79 % avec Torment Pulse ; Venator : Ira Domini 91 % avec Hollow Point, Gutshot 70 % avec Greater Expansion
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Violet : à très haut rang, 76 % débloquent Living Ink en premier, 16 % Still Life.** [violet-premier-sort]
+- Sorte : mesuré, héros
+- Quand : Pour l'ordre des compétences.
+- Limites : Les victoires sont proches : 51,0 et 52,3 %.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026, de Phantom à Eternus, 5 593 parties à très haut rang ; 68 % et 25 % de Phantom à Eternus (16 681 parties)
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Contesté
@@ -1340,6 +1346,16 @@
 - Limites : Peu d'achats à très haut rang (46).
 - Preuve du 2026-12-26 : [RosaliaDL, 2:26](https://youtu.be/4gm274hf65o?t=146), garder des balles après la wave
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -5,8 points (±3,0, 1 070 achats) aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Holliday : astro préfère le build spirit depuis les baisses de novembre, Lomein joue presque toujours le build de tir.** [holliday-spirit-ou-tir]
+- Sorte : avis, héros
+- Pourquoi : astro trouve que le tir a trop perdu ; Lomein dit que le spirit demande beaucoup plus d'effort.
+- Quand : Dire pour quel build vaut chaque conseil.
+- Limites : Lomein gagne 35 de ses 41 parties de tir depuis le 26 novembre, mais gagne beaucoup avec tous ses héros.
+- Preuve du 2026-12-05 : [astro, 2:00](https://youtu.be/9CRLp4oMc3I?t=120), le spirit en ce moment
+- Preuve du 2026-11-26 : Notes de patch Valve, Ammo reduced from 10 to 8 ; Bullet damage per boon reduced from 1.144 to 1.05
+- Preuve du 2026-12-26 : [Lomein, 18:49](https://youtu.be/9l2BHVbkjZk?t=1129), le spirit, beaucoup plus d'effort
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 **Holliday : Slowing Hex, Counterspell, Sharpshooter et Stamina Mastery sont conseillés, mais leurs chiffres sont mauvais ou nuls.** [holliday-objets-contestes]

@@ -6,7 +6,7 @@
 
 Mets tes points dans Lycan Curse dès que tu peux. Au maximum, tuer un héros en loup te rend tes compétences et toute la durée de la transformation.
 
-**Détails :** En décembre 2026, c'est le premier sort au maximum dans 85 % des parties de Silver à très haut rang, et 83 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux.
+**Détails :** En décembre 2026, c'est le premier sort au maximum dans 85 % des parties de Silver à très haut rang, et 83 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux. Le build y change peu : 85 à 92 % selon les objets achetés.
 
 **Erreur fréquente :** Répartir les points dans tes compétences humaines et rater cet effet en milieu de partie.
 

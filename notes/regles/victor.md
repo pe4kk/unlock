@@ -71,7 +71,7 @@ Avant un Rift, évite de mourir sur le côté : sans ta deuxième vie, tu ne peu
 
 Au deuxième point, tu reviens avec toute ta vie au lieu de la moitié. À partir de là, quand elle est prête, va attaquer un walker ou un ennemi seul.
 
-**Détails :** Le dernier point enlève 95 secondes de recharge. Sans ult, joue plus prudemment.
+**Détails :** Le dernier point enlève 95 secondes de recharge. Sans ult, joue plus prudemment. L'ordre dépend du build : avec Toxic Bullets, un objet de tir, 94 % montent même l'ult au maximum en premier ; avec Torment Pulse, un objet spirit, 79 % montent Pain Battery d'abord (de Phantom à Eternus).
 
 **Erreur fréquente :** Continuer à farmer avec l'ult prête pendant que ton équipe perd ses walkers.
 

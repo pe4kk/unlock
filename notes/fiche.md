@@ -136,6 +136,8 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Violet : autour de Still Life, les Eternus lancent Living Ink avant et après. Flow State avant puis après Still Life ne se voit presque jamais. (probable) [violet-enchainement]
 - Pocket : les parties où Barrage est monté au maximum en premier sont plus souvent gagnées que celles avec Flying Cloak. (probable) [pocket-barrage-max]
 - Mo & Krill : ceux qui gagnent le plus meurent moins et restent dans les combats qui s'enchaînent. (probable) [mo-krill-moins-de-morts]
+- L'ordre des sorts dépend du build : toujours dire pour quel build il vaut. (probable) [ordre-sorts-build]
+- Violet : à très haut rang, 76 % débloquent Living Ink en premier, 16 % Still Life. (probable) [violet-premier-sort]
 
 ### Objets
 
@@ -183,7 +185,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Venator : le Guardian ne compterait pas comme un mur pour le stun de Gutshot. (contesté) [venator-guardian-mur]
 - Venator : les joueurs ne sont pas d'accord sur Hex-Lined Snap Trap. (contesté) [venator-piege]
 - Yamato : les bons joueurs ne sont pas d'accord sur le build Power Slash. (contesté) [yamato-build]
-- Holliday : astro préfère le build spirit depuis les baisses de novembre. (probable) [holliday-spirit-ou-tir]
+- Holliday : astro préfère le build spirit depuis les baisses de novembre, Lomein joue presque toujours le build de tir. (contesté) [holliday-spirit-ou-tir]
 - The Doorman : chariot puis porte, ou porte puis chariot, les avis diffèrent. (contesté) [doorman-chariot-ou-porte]
 
 ### Objets

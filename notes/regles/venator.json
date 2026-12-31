@@ -103,7 +103,7 @@
   "erreur": "Garder l'ult plusieurs minutes en attendant quelqu'un de très bas.",
   "pour": ["participation", "degats"],
   "sources": [{"titre": "MoistCr1TiKaL plays my Venator build (Parzelion)", "video": "ydow_9F5xsM", "date": "2026-10-29", "seconde": 1710, "quoi": "même sur un ennemi plein de vie"}, {"titre": "Venator SUCKS: a constructive response (ftFades)", "video": "qebYPKpSktI", "date": "2026-12-22", "seconde": 728, "quoi": "un ult capable de tuer de loin"}],
-  "details": "À très haut rang, 74 % des Venator montent Ira Domini au maximum en premier (décembre 2026). Contre quelqu'un qui a beaucoup d'objets verts, cela peut ne pas suffire.",
+  "details": "À très haut rang, 74 % des Venator montent Ira Domini au maximum en premier (décembre 2026). Contre quelqu'un qui a beaucoup d'objets verts, cela peut ne pas suffire. C'est surtout l'ordre du build de tir : 91 % avec Hollow Point. Avec Greater Expansion, un objet spirit, 70 % montent Gutshot d'abord (de Phantom à Eternus).",
   "groupe": "Attaquer",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["Haze", "Un ennemi seul", "Même plein de vie"], ["Ira Domini", "Trois pieux", "Un par seconde environ"], ["Gutshot", "Finis-le", "S'il lui reste un peu de vie"]]},

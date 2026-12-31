@@ -41,7 +41,7 @@
   "erreur": "Utiliser les trois coups d'un trait, sans les charger.",
   "pour": ["degats"],
   "sources": [{"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 574, "quoi": "le coup parfait"}, {"titre": "How to play Apollo early game (pot_dl)", "video": "hpkTZGcqvT8", "date": "2026-12-03", "seconde": 943, "quoi": "l'attente part au premier coup"}, {"titre": "How to play Apollo early game (pot_dl)", "video": "hpkTZGcqvT8", "date": "2026-12-03", "seconde": 957, "quoi": "tirer et parer entre deux"}],
-  "details": "À très haut rang, 99 % des Apollo la montent au maximum en premier (décembre 2026). Si tu ouvres le combat avec elle, pars de toute ta vie : Enchanter's Emblem donne plus dans ce cas.",
+  "details": "À très haut rang, 99 % des Apollo la montent au maximum en premier (décembre 2026). C'est l'ordre du build spirit, presque le seul joué. Si tu ouvres le combat avec elle, pars de toute ta vie : Enchanter's Emblem donne plus dans ce cas.",
   "groupe": "Combo",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["Flawless Advance", "Premier coup, chargé", "L'attente commence"], ["signe balle", "Tire ou pare", "Regarde ce qu'il fait"], ["Flawless Advance", "Deuxième, puis troisième", "Le premier revient bientôt"]]},

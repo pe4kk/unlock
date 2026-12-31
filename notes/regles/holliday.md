@@ -38,9 +38,9 @@ Après Bounce Pad, attrape une zipline verticale en l'air. Tu gardes le bonus du
 
 Reste en hauteur et lance Powder Keg vers le bas : c'est plus facile pour toi que de viser vers le haut. Laisse ton allié s'occuper de la wave.
 
-**Détails :** Un ennemi qui pousse vite la wave viendra te disputer le pont. Dans ce cas, garde un Bounce Pad pour partir.
+**Détails :** Un ennemi qui pousse vite la wave viendra te disputer le pont. Dans ce cas, garde un Bounce Pad pour partir. Même avec un build de tir, Lomein n'achète de quoi tirer plus longtemps (Extended Magazine, Titanic Magazine) que vers 15 à 17 minutes.
 
-**Erreur fréquente :** Descendre vider la wave au pistolet : tu n'as que 8 balles depuis le 26 novembre.
+**Erreur fréquente :** Descendre vider la wave au pistolet : tu n'as que 8 balles au départ.
 
 **Corrige :** souls à 9 min, dégâts aux héros
 
@@ -114,16 +114,46 @@ Beaucoup de Holliday sautent, donnent un coup de mêlée rapide puis lancent un 
 ▶ [The OFFICIAL Deadlock Counter Guide (Paz), 36:55](https://www.youtube.com/watch?v=X5KmzW3tbYI&t=2215s)  
 ▶ [The OFFICIAL Deadlock Counter Guide (Paz), 37:10](https://www.youtube.com/watch?v=X5KmzW3tbYI&t=2230s)  
 
-## 8. Prendre Superior Duration vers 24 minutes
+## 8. Prendre Superior Duration avec un build spirit
 
 *Général · Mesuré dans des parties*
 
 Il allonge de 28 % presque tout ce que tu fais : Spirit Lasso, le stun de Bounce Pad, le pad au sol et le feu de Powder Keg.
 
-**Détails :** Face aux objets du même prix achetés au même moment, en décembre 2026 : 50,8 % contre 48,5 % aux rangs Emissary et Oracle (16 379 achats), 52,7 % contre 49,7 % à très haut rang (2 674).
+**Détails :** Face aux objets du même prix achetés au même moment, en décembre 2026 : 50,8 % contre 48,5 % aux rangs Emissary et Oracle (16 379 achats), 52,7 % contre 49,7 % à très haut rang (2 674). C'est un objet du build spirit : Lomein ne l'achète dans aucune de ses 41 parties de tir depuis le 26 novembre.
 
 **Erreur fréquente :** Le prendre avant Rapid Recharge, que presque tous les Holliday achètent vers 9 minutes.
 
 **Corrige :** participation aux kills, dégâts aux héros
 
 ▶ [Advanced Holliday Guide (astro), 14:19](https://www.youtube.com/watch?v=z343Z69eR38&t=859s)  
+
+## 9. Choisir ton build avant l'ordre de tes sorts
+
+*Général · Mesuré dans des parties*
+
+Monte Powder Keg au maximum dans tous les cas. Ensuite, avec un build de tir, monte Crackshot. Avec un build spirit, monte Spirit Lasso ou Bounce Pad.
+
+**Détails :** De Phantom à Eternus, en décembre 2026, le deuxième sort au maximum est Crackshot pour 91 % de ceux qui ont Spellslinger, un objet de tir. Avec Tankbuster, un objet spirit, c'est Spirit Lasso pour 72 % et Bounce Pad pour 25 %. Lomein fait la même différence : Crackshot dans ses parties de tir, Bounce Pad dans ses rares parties spirit. C'est ce que font les joueurs, pas une preuve que c'est mieux.
+
+**Erreur fréquente :** Copier l'ordre d'un joueur qui n'a pas le même build que toi.
+
+**Corrige :** dégâts aux héros, participation aux kills
+
+▶ [cloud 9 Lomein ranked today (Lomein), 18:49](https://www.youtube.com/watch?v=9l2BHVbkjZk&t=1129s)  
+▶ [cloud 9 Lomein ranked today (Lomein), 32:58](https://www.youtube.com/watch?v=9l2BHVbkjZk&t=1978s)  
+
+## 10. Commencer le build de tir par quatre objets
+
+*Général · Une seule source*
+
+Achète Restorative Shot, Battle Vest et Extra Charge, puis Rapid Recharge avant 9 minutes environ. Continue avec Recharging Rush, puis Swift Striker et Titanic Magazine vers 14 à 17 minutes.
+
+**Détails :** Ce sont les premiers achats de Lomein, l'un des tout premiers joueurs d'Amérique, dans 38 de ses 41 parties de tir depuis le 26 novembre (35 gagnées). Lomein gagne beaucoup avec tous ses héros : cela ne prouve pas que ces objets sont meilleurs. Dans nos chiffres, seul Restorative Shot fait un peu mieux que les autres objets de son prix à très haut rang : 51,2 % contre 48,9 % (4 217 achats).
+
+**Erreur fréquente :** Mélanger ces achats avec ceux du build spirit : les deux ne montent pas les mêmes sorts.
+
+**Corrige :** souls à 9 min, dégâts aux héros
+
+▶ [This Build NEEDS A Nerf! (Lomein), 3:45](https://www.youtube.com/watch?v=y0vlJHeMUI8&t=225s)  
+▶ [cloud 9 Lomein ranked today (Lomein), 18:49](https://www.youtube.com/watch?v=9l2BHVbkjZk&t=1129s)  

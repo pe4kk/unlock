@@ -6,7 +6,7 @@
 
 Récupère toute la première wave, améliore Plot Armor et prends High-Velocity Rounds. Vers 30 secondes, ton barrier donne aussi des dégâts et de la cadence : utilise-le pour attaquer.
 
-**Détails :** bW Gaming le conseille sauf si la lane adverse est trop forte. À très haut rang, 95 % des Paige commencent par Plot Armor et 95 % achètent High-Velocity Rounds (décembre 2026).
+**Détails :** bW Gaming le conseille sauf si la lane adverse est trop forte. À très haut rang, 95 % des Paige commencent par Plot Armor et 95 % achètent High-Velocity Rounds (décembre 2026). Ces deux premiers points sont les mêmes dans les builds que nous avons regardés. Le sort monté au maximum ensuite dépend du build : plutôt Plot Armor avec Express Shot, plutôt Captivating Read avec Heroic Aura.
 
 **Erreur fréquente :** Garder Plot Armor pour quand tu n'as presque plus de vie.
 

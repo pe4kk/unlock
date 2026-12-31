@@ -6,7 +6,7 @@
   "erreur": "Répartir les points dans tes compétences humaines et rater cet effet en milieu de partie.",
   "pour": ["participation", "degats"],
   "sources": [{"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 683, "quoi": "au maximum pour les resets"}, {"titre": "How to Play Silver (TheBrakeTrain)", "video": "1xrMaAUfIVA", "date": "2026-11-09", "seconde": 129, "quoi": "l'effet du dernier point"}],
-  "details": "En décembre 2026, c'est le premier sort au maximum dans 85 % des parties de Silver à très haut rang, et 83 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux.",
+  "details": "En décembre 2026, c'est le premier sort au maximum dans 85 % des parties de Silver à très haut rang, et 83 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux. Le build y change peu : 85 à 92 % selon les objets achetés.",
   "groupe": "Compétences",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["Boot Kick", "Un point dans chaque", "Pendant la lane"], ["Lycan Curse", "Puis tout dans Lycan Curse", "Jusqu'au maximum"], ["Slam Fire", "Le reste ensuite", "Selon la partie"]]},

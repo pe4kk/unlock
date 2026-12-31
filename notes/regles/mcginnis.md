@@ -37,7 +37,7 @@ Quand une tourelle tombe, des souls flottent au-dessus. Prends-les si c'est sans
 
 Avec le premier point, un ennemi touché par le mur reçoit 20 % de dégâts en plus de ta part pendant 7 secondes, tourelles comprises. Mur d'abord, puis tout sur lui.
 
-**Détails :** À très haut rang, environ deux McGinnis sur trois débloquent le mur en premier (décembre 2026). hello Tomi le prend tôt pour attaquer en lane.
+**Détails :** À très haut rang, environ deux McGinnis sur trois débloquent le mur en premier (décembre 2026). hello Tomi le prend tôt pour attaquer en lane. Avec un build de tir qui contient Berserker, trois sur quatre commencent plutôt par les tourelles.
 
 **Erreur fréquente :** Le garder seulement pour fuir.
 

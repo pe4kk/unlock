@@ -6,7 +6,7 @@
   "erreur": "Monter Storm Cloud d'abord, alors que tu ne le lances que de temps en temps.",
   "pour": ["degats", "souls9"],
   "sources": [{"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 67, "quoi": "la compétence la plus importante"}, {"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 98, "quoi": "ce que donnent les points"}],
-  "details": "En décembre 2026, c'est le premier sort au maximum dans 92 % des parties de Seven à très haut rang, et 86 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux. Lightning Ball vient ensuite chez Sensu, 1er en Océanie.",
+  "details": "En décembre 2026, c'est le premier sort au maximum dans 92 % des parties de Seven à très haut rang, et 86 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux. Lightning Ball vient ensuite chez Sensu, 1er en Océanie. Le build y change peu : 84 à 97 % selon les objets achetés.",
   "groupe": "Compétences",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["Power Surge", "Au maximum d'abord", "Waves, camps et combats"], ["Lightning Ball", "Puis Lightning Ball", "Plus de dégâts et de zone"], ["Storm Cloud", "Storm Cloud ensuite", "Tu le lances moins souvent"]]},

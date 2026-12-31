@@ -6,7 +6,7 @@
   "erreur": "Quitter ta lane pour aider ailleurs alors que tes couteaux sont encore faibles.",
   "pour": ["souls9", "souls20"],
   "sources": [{"titre": "How to stop throwing winnable games on Shiv (arkii)", "video": "ZeYOLmcySuE", "date": "2026-12-15", "seconde": 257, "quoi": "rester en lane d'abord"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 1851, "quoi": "tous les points dans les couteaux"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 797, "quoi": "puis attaquer"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 2407, "quoi": "pousser les waves ensuite"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 2049, "quoi": "un peu plus fort en fin de partie"}],
-  "details": "C'est le moment où Shiv est le plus fort, et ça ne dure pas : il ralentit en milieu de partie, puis redevient un peu plus fort vers 30 à 40 min, grâce à son ult. À très haut rang, 95 % des Shiv montent cette compétence au maximum en premier.",
+  "details": "C'est le moment où Shiv est le plus fort, et ça ne dure pas : il ralentit en milieu de partie, puis redevient un peu plus fort vers 30 à 40 min, grâce à son ult. À très haut rang, 95 % des Shiv montent cette compétence au maximum en premier. Le build y change peu : 92 à 97 % selon les objets achetés.",
   "groupe": "Début de partie",
   "niveau": "general",
   "phase": ["lane"],

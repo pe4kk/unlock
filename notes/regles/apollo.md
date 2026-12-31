@@ -54,7 +54,7 @@ Les objets comptent aussi. Torment Pulse touche tout seul à intervalles réguli
 
 L'attente commence dès le premier coup. Donne un coup, tire, pare ou frappe, puis utilise le suivant. Relâche au bon moment, quand le son te le dit : le coup parfait fait bien plus de dégâts.
 
-**Détails :** À très haut rang, 99 % des Apollo la montent au maximum en premier (décembre 2026). Si tu ouvres le combat avec elle, pars de toute ta vie : Enchanter's Emblem donne plus dans ce cas.
+**Détails :** À très haut rang, 99 % des Apollo la montent au maximum en premier (décembre 2026). C'est l'ordre du build spirit, presque le seul joué. Si tu ouvres le combat avec elle, pars de toute ta vie : Enchanter's Emblem donne plus dans ce cas.
 
 **Erreur fréquente :** Utiliser les trois coups d'un trait, sans les charger.
 

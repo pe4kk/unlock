@@ -6,7 +6,7 @@
 
 Mets tes points dans Power Surge avant tout le reste. Au maximum, il dure 10 secondes de plus et baisse la résistance spirit de ceux que tu touches.
 
-**Détails :** En décembre 2026, c'est le premier sort au maximum dans 92 % des parties de Seven à très haut rang, et 86 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux. Lightning Ball vient ensuite chez Sensu, 1er en Océanie.
+**Détails :** En décembre 2026, c'est le premier sort au maximum dans 92 % des parties de Seven à très haut rang, et 86 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux. Lightning Ball vient ensuite chez Sensu, 1er en Océanie. Le build y change peu : 84 à 97 % selon les objets achetés.
 
 **Erreur fréquente :** Monter Storm Cloud d'abord, alors que tu ne le lances que de temps en temps.
 

@@ -77,7 +77,7 @@
   "erreur": "Prendre les camps dont ton carry a besoin.",
   "pour": ["souls20"],
   "sources": [{"titre": "Mo & Krill secret farm (Incon)", "video": "6g94tkUJqmQ", "date": "2026-12-12", "seconde": 0, "quoi": "sous la carte, plus vite"}, {"titre": "Mo & Krill secret farm (Incon)", "video": "6g94tkUJqmQ", "date": "2026-12-12", "seconde": 533, "quoi": "les rats font des dégâts"}, {"titre": "Mo & Krill secret farm (Incon)", "video": "6g94tkUJqmQ", "date": "2026-12-12", "seconde": 783, "quoi": "sans prendre le farm des autres"}],
-  "details": "Les rats font des dégâts : sors s'ils sont trop nombreux. À très haut rang, 81 % des Mo et Krill montent Burrow au maximum en premier (décembre 2026). Le gain exact en souls n'est pas mesuré.",
+  "details": "Les rats font des dégâts : sors s'ils sont trop nombreux. À très haut rang, 81 % des Mo et Krill montent Burrow au maximum en premier (décembre 2026). C'est l'ordre du build spirit, de loin le plus joué. Le gain exact en souls n'est pas mesuré.",
   "groupe": "Farmer",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["vague", "Pousse ta wave", "La suivante arrive dans 30 secondes"], ["Burrow", "Descends et traverse", "Caisses et rats"], ["signe sortie", "Ressors près d'une lane", "Pour la wave suivante"]]},

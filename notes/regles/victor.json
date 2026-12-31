@@ -55,7 +55,7 @@
   "erreur": "Continuer à farmer avec l'ult prête pendant que ton équipe perd ses walkers.",
   "pour": ["structures", "participation"],
   "sources": [{"titre": "4 Minute Victor Guide (LukieVibin)", "video": "uCGkZ2MMonU", "date": "2026-12-21", "seconde": 184, "quoi": "les points de l'ult décident"}, {"titre": "4 Minute Victor Guide (LukieVibin)", "video": "uCGkZ2MMonU", "date": "2026-12-21", "seconde": 192, "quoi": "deux points, puis chercher les duels"}, {"titre": "NA'S MOST EXCITING SPIRIT VICTOR (FrankyDL)", "video": "15gJ6SAMG8I", "date": "2026-12-05", "seconde": 361, "quoi": "ult prête : aller au walker"}, {"titre": "For The Love Of Learning: Victor (CallMeKimbo)", "video": "lgbzsqXoEbw", "date": "2026-10-31", "seconde": 592, "quoi": "farmer sans rien prendre"}],
-  "details": "Le dernier point enlève 95 secondes de recharge. Sans ult, joue plus prudemment.",
+  "details": "Le dernier point enlève 95 secondes de recharge. Sans ult, joue plus prudemment. L'ordre dépend du build : avec Toxic Bullets, un objet de tir, 94 % montent même l'ult au maximum en premier ; avec Torment Pulse, un objet spirit, 79 % montent Pain Battery d'abord (de Phantom à Eternus).",
   "groupe": "Attaquer",
   "niveau": "general",
   "phase": ["mid", "late"],

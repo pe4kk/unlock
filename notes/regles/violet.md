@@ -1,10 +1,12 @@
 # Violet
 
-## 1. Ordre des compétences : Still Life, Living Ink, Flow State
+## 1. Ordre des compétences : Living Ink, Still Life, Flow State
 
 *Général · Une seule source*
 
 Débloque-les dans cet ordre, puis améliore Living Ink au maximum avant les autres.
+
+**Détails :** À très haut rang, 76 % des Violet débloquent Living Ink en premier et 16 % Still Life, avec presque autant de victoires (51,0 et 52,3 %, décembre 2026). La vidéo commence par Still Life : les deux se jouent. Living Ink au maximum en premier vaut pour tous les builds regardés : 90 % ou plus.
 
 **Erreur fréquente :** Améliorer autre chose avant Living Ink une fois les trois débloquées.
 

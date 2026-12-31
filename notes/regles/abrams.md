@@ -6,7 +6,7 @@
 
 Monte Shoulder Charge en premier. Avec deux améliorations, le stun contre un mur dure assez longtemps pour une mêlée lourde. Avant, contente-toi de tirer et d'une mêlée légère.
 
-**Détails :** C'est le premier sort au maximum dans 96 % des parties d'Abrams à très haut rang, et 93 % aux rangs Emissary et Oracle (décembre 2026). Ta première compétence, elle, reste Infernal Resilience, pour tenir en lane.
+**Détails :** C'est le premier sort au maximum dans 96 % des parties d'Abrams à très haut rang, et 93 % aux rangs Emissary et Oracle (décembre 2026). Ta première compétence, elle, reste Infernal Resilience, pour tenir en lane. Avec des objets spirit comme Torment Pulse, c'est moins net : 62 %, et 36 % montent Siphon Life (de Phantom à Eternus).
 
 **Erreur fréquente :** Tenter la mêlée lourde avec un seul point : l'ennemi a le temps de parer.
 

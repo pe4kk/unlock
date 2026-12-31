@@ -22,7 +22,7 @@ Lance Vexing Bolt, compte deux secondes, puis appuie encore pour l'envoyer sur t
 
 Pose Spectral Assistant, puis lance Vexing Bolt : l'assistant en lance un aussi. En lane, garde tes bolts s'il n'est pas prêt, sauf besoin urgent.
 
-**Détails :** Le bolt de l'assistant fait 50 % des dégâts du tien, et 100 % au dernier point de Vexing Bolt. En décembre 2026, environ trois Sinclair sur quatre montent Vexing Bolt au maximum en premier.
+**Détails :** Le bolt de l'assistant fait 50 % des dégâts du tien, et 100 % au dernier point de Vexing Bolt. C'est le build de bolts : 93 % de ceux qui achètent Rapid Recharge montent Vexing Bolt au maximum en premier. Avec Alchemical Fire, 63 % montent plutôt l'ult (de Phantom à Eternus, décembre 2026).
 
 **Erreur fréquente :** Tout dépenser juste avant le retour de l'assistant.
 
@@ -104,7 +104,7 @@ Avant le combat, repère une ult qui n'a besoin d'aucun autre sort, comme celle 
 
 L'ult copiée utilise tes points, pas ceux de l'ennemi. Regarde quel point la rend vraiment utile, et monte la tienne jusque-là si tu la copies à chaque combat.
 
-**Détails :** Exemples : celle de Celeste fait bien plus de dégâts au deuxième point, celle de Calico rend tes autres sorts seulement au dernier. Sinon, les points vont d'abord dans Vexing Bolt.
+**Détails :** Exemples : celle de Celeste fait bien plus de dégâts au deuxième point, celle de Calico rend tes autres sorts seulement au dernier. Sinon, avec le build de bolts, les points vont d'abord dans Vexing Bolt.
 
 **Erreur fréquente :** Attendre d'une ult copiée un effet que tu n'as pas débloqué.
 

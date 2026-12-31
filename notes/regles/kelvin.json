@@ -18,7 +18,7 @@
   "erreur": "La lancer loin sur l'ennemi seul, alors que ton allié est blessé à côté.",
   "pour": ["morts9", "degats", "souls9"],
   "sources": [{"titre": "Why I Max Nades on Kelvin (Kmagne)", "video": "LUV3wOr4kx4", "date": "2026-12-01", "seconde": 130, "quoi": "au sol, soin et dégâts"}, {"titre": "Kelvin is Amazing (earplug)", "video": "bR2vPGWmyYA", "date": "2026-12-26", "seconde": 153, "quoi": "soigner et blesser en même temps"}, {"titre": "Kelvin is Amazing (earplug)", "video": "bR2vPGWmyYA", "date": "2026-12-26", "seconde": 129, "quoi": "60 de vie dès le début"}],
-  "details": "À très haut rang, environ trois Kelvin sur quatre montent Frost Grenade au maximum en premier (décembre 2026). Avec le deuxième point, elle empêche aussi l'ennemi de récupérer son endurance.",
+  "details": "À très haut rang, environ trois Kelvin sur quatre montent Frost Grenade au maximum en premier (décembre 2026) : 69 à 87 % selon les objets achetés. Avec le deuxième point, elle empêche aussi l'ennemi de récupérer son endurance.",
   "groupe": "Trades",
   "niveau": "general",
   "phase": ["lane"],
