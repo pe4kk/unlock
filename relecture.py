@@ -205,7 +205,8 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
     """Tout ce que la page montre d'une partie finie. Ce qui a été vu en direct est plus précis : on s'en sert. bilans : ses autres parties, pour savoir ce qui revient."""
     classes = images.get("classes", {})
     bilan = avec_la_minimap(avec_les_sorts(avec_les_waves(bilan), classes))
-    achetes = achats.raconter(bilan, {replay.numero(c): v for c, v in classes.items() if c.startswith("upgrade_")}) if bilan.get("comptee") else None
+    noms_des_objets, pouvoirs = {replay.numero(c): v for c, v in classes.items() if c.startswith("upgrade_")}, bilan.get("pouvoirs") or []
+    achetes = achats.raconter(bilan, noms_des_objets) if bilan.get("comptee") else None
     a_montrer = {o[0] for o in achetes["manquent"]} | {o[1] for o in achetes["liste"]} if achetes else set()
     utilises = {n for *_, n in bilan.get("sorts") or ()}
     icones = {v[0]: v[1] for c, v in classes.items() if v[1] and (c in utilises or v[0] in a_montrer and c.startswith("upgrade_"))}
@@ -214,7 +215,8 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
     for rang, m in enumerate(bilan["morts"]):
         vus = next((d for d in direct_vu if abs(d["seconde"] - m["seconde"]) <= 4), {})
         faits = {**m["faits"], **{k: v for k, v in vus.items() if v is not None and not (m["faits"].get("verdict") and k in ("verdict", "allies", "ennemis", "chez_eux"))}, "heros": bilan["heros"],
-                 "tueur": m["tueur"]}
+                 "tueur": m["tueur"], **(pouvoirs[rang] if rang < len(pouvoirs) else {}),
+                 "objets": [noms_des_objets[n][0] for t, n, vendu in (bilan.get("achats") or {}).get("liste") or () if n in noms_des_objets and t <= m["seconde"] and not (vendu and vendu < m["seconde"])]}
         cadre = [*(min(1.02 - .15, max(.15 - .02, v)) for v in m["carte"]), .3] if m["carte"] else None
         faute = choix[m["choix"]] if m.get("choix") is not None and not choix[m["choix"]]["bien"] else None
         morts.append({k: v for k, v in m.items() if k not in ("faits", "film", "coup", "arrivee")} | ({"cadre": cadre, "film": recit.monter(m.get("film"), cadre)} if cadre else {})
@@ -231,7 +233,7 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
     if histoire and bilan.get("fautes") is not None and not rates:  # aucun choix raté : rien à corriger, sauf une phase vraiment en retard
         histoire["lignes"] = [l for l in histoire["lignes"] if l["nom"] != "À travailler"]
         pistes = {"lignes": [{"nom": "À travailler", **l} for f in phases for l in f["moins"] if l.get("mesure")]}
-    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "farm", "replay", "waves", "sorts", "minimap", "achats", "equipe")}, "occasions": len(bilan.get("occasions") or ()), "replay": True if "replay" in bilan else None, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
+    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "farm", "replay", "waves", "sorts", "pouvoirs", "minimap", "achats", "equipe")}, "occasions": len(bilan.get("occasions") or ()), "replay": True if "replay" in bilan else None, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
             "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "phases": phases, "rappel": rappel(bilan, bilans) if bilan.get("comptee") else None, "essentiel": essentiel(choix, morts, pistes, habitudes(bilan, bilans), achats.consigne(bilan) if bilan.get("comptee") else None), "farm_lu": recit.raconter_farm(bilan), "achats_lus": achetes, "icones": icones}
 
 

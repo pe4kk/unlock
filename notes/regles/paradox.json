@@ -130,11 +130,11 @@
   "erreur": "Tirer tout de suite et perdre le bonus de vitesse.",
   "details": "Fais un dash au moment où tu l'actives, plutôt qu'un saut : tu vas plus loin.",
   "pour": ["morts"],
+  "quand": [{"vie": [0, 40], "duree": [15, null], "minute": [2, null]}, {"pret": ["Kinetic Carbine"]}],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 755, "quoi": "courir, tirer à la fin"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1190, "quoi": "dash, pas saut"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 153, "quoi": "reculer avec la Carbine chargée"}],
   "groupe": "Survivre",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["Kinetic Carbine", "Active la Carbine", "", "3"], ["signe vitesse", "Dash au même moment", "Plus loin qu’un saut"], ["Kinetic Carbine", "Cours", "25 % plus vite"], ["Haze", "Tire à la fin", "Le tir coupe la vitesse"]]},
-  "quand": [{"vie": [0, 40], "duree": [15, null], "minute": [2, null]}],
   "anciens": ["Sers-toi de la Carbine pour courir"],
   "revu": "2026-12-22"
  },

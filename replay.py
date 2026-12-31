@@ -15,6 +15,8 @@ CADENCE = 64              # tops par seconde du jeu
 ENTITE = 0x3FFF           # le numéro d'un personnage, dans les identifiants du replay
 FENETRE = 10              # secondes avant la mort où l'on compte les dégâts
 CARTE = ("m_nEntIndex", "m_bVisibleOnMap")
+REAGIR = 2.5              # secondes touché avant de mourir : en dessous, on n'a pas le temps de lancer un sort
+MARGE, RECENT = 2, 30     # secondes : une recharge comptée un peu plus longue, pour être sûr ; un lancer plus ancien ne dit plus rien de ta mort
 RETARD = 1                # seconde : le replay date tout une à deux secondes plus tard
 LANES = (1, 4, 6)         # les numéros des lanes jaune, bleue et verte pour les sbires
 ARRIVEE, SBIRES = 30, 2   # mètres, nombre : 34 Walkers sur 39 et 15 Guardians sur 20 sont tombés avec un sbire allié aussi près (8 replays Eternus, 31 décembre 2026)
@@ -70,13 +72,6 @@ def demande(bilan):
     waves = [str(horloge(bilan, s)[0] * CADENCE) for s in secondes_des_waves(bilan)]
     avant = sorted({s - analyse.RECUL + k for m, s, ecart in secondes if m.get("arrivee") for k in range(ecart)} | {horloge(bilan, s)[0] + RETARD for s in secondes_de_la_minimap(bilan)}) or [0]
     camp = f'"m_iTeamNum"={bilan["equipe"] + 2}'
-    sorts = []  # les scènes se recouvrent souvent : une seule fenêtre
-    for a, z in sorted(map(etendue, films(bilan))):
-        a, z = horloge(bilan, a)[0], sum(horloge(bilan, z))
-        if sorts and a <= sorts[-1][1]:
-            sorts[-1][1] = max(z, sorts[-1][1])
-        else:
-            sorts.append([a, z])
     champs = ",".join(f'"m_vecFOWEntities__{c}" {c}' for c in CARTE)
     return {"match_id": bilan["id"], "format": "ndjson", "queries": [
         'select distinct "m_hHeroPawn" p,"m_PlayerDataGlobal__m_nHeroID" h,"m_iTeamNum" t from CCitadelPlayerController',
@@ -84,7 +79,7 @@ def demande(bilan):
         f"select tick,entindex_victim v,entindex_attacker a,ability_id k,health_lost d,victim_health_max m from DamageEvent where victim_class=1 and health_lost>0 and ({pres})",
         f"select tick,{champs} from CCitadelTeam where {camp} and tick in (select max(tick) from CCitadelTeam where {camp} and tick/{CADENCE} in ({','.join(map(str, avant))}) group by tick/{CADENCE})",
         *([f'select tick,"m_iTeamNum" t,"m_iLane" l,"CBodyComponent__m_cellX" cx,"CBodyComponent__m_cellY" cy,"CBodyComponent__m_vecX" x,"CBodyComponent__m_vecY" y from CNPC_Trooper where "m_iHealth">0 and tick in ({",".join(waves)})'] if waves else []),
-        *([f"select tick,player p,ability_name n from ImportantAbilityUsedEvent where {' or '.join(f'tick between {a * CADENCE} and {z * CADENCE}' for a, z in sorts)}"] if sorts else [])]}
+        *(["select tick,player p,ability_name n from ImportantAbilityUsedEvent"] if films(bilan) else [])]}  # toute la partie, environ 2 000 lignes : il faut savoir quand chaque sort a servi avant ta mort
 
 
 def lire_waves(bilan, sbires):
@@ -125,13 +120,50 @@ def lire_minimap(bilan, joueurs, cartes, noms):
     return sortie
 
 
-def completer(bilan, fichiers, noms, classes):
+def completer(bilan, fichiers, noms, classes, recharges=None):
     """Ce que le replay ajoute au bilan : une ligne par mort, ce que ta minimap montrait, les waves s'il fallait les lire, et les sorts lancés pendant les scènes."""
-    joueurs, cartes = ([json.loads(l) for l in decompresser(fichiers[i]).decode().splitlines()] for i in (0, 3))
+    joueurs, tues, coups, cartes = ([json.loads(l) for l in decompresser(f).decode().splitlines()] for f in fichiers[:4])
     reste = [[json.loads(l) for l in decompresser(f).decode().splitlines()] for f in fichiers[4:]]
     return {"replay": lire(bilan, fichiers[:4], noms, classes), "minimap": lire_minimap(bilan, joueurs, cartes, noms),
             **({"waves": lire_waves(bilan, reste.pop(0))} if reste and secondes_des_waves(bilan) else {}),
-            **({"sorts": lire_sorts(bilan, reste[0], *([json.loads(l) for l in decompresser(f).decode().splitlines()] for f in fichiers[:2]), noms, classes)} if reste else {})}
+            **(garder_les_sorts(bilan, lire_sorts(bilan, reste[0], joueurs, tues, noms, classes), sous_le_feu(bilan, joueurs, tues, coups, noms), classes, recharges) if reste else {})}
+
+
+def sous_le_feu(bilan, joueurs, tues, coups, noms):
+    """Pour chaque mort, depuis combien de secondes un héros ennemi te touchait, sans pause de plus de quatre secondes ; None si on ne sait pas. Tué d'un coup, personne n'a le temps de lancer un sort."""
+    heros, sortie = les_heros(joueurs, noms), []
+    moi = next((e for e, h in heros.items() if h == (bilan["heros"], bilan["equipe"] + 2)), None)
+    miens = sorted(c["tick"] for c in coups if c["v"] == moi and heros.get((c.get("a") or 0) & ENTITE, (None, bilan["equipe"] + 2))[1] != bilan["equipe"] + 2)
+    for m in bilan["morts"]:
+        s, ecart = horloge(bilan, m["seconde"])
+        t = next((t["tick"] for t in tues if t["v"] == moi and -1 <= t["tick"] / CADENCE - s <= ecart), None)
+        debut = t
+        for c in reversed([c for c in miens if t and t - FENETRE * CADENCE <= c <= t]):
+            if debut - c > 4 * CADENCE:
+                break
+            debut = c
+        sortie.append(round((t - debut) / CADENCE, 1) if t else None)
+    return sortie
+
+
+def garder_les_sorts(bilan, lances, feu, classes, recharges=None):
+    """{sorts: ceux des scènes, à dessiner ; pouvoirs: ce qu'ils disent de chaque mort}. Le reste de la partie n'est pas gardé."""
+    vues = [etendue(f) for f in films(bilan)]
+    return {"sorts": [l for l in lances if any(a <= l[0] <= z for a, z in vues)], **({"pouvoirs": [pouvoirs(bilan, m, lances, f, classes, recharges) for m, f in zip(bilan["morts"], feu)]} if recharges else {})}
+
+
+def pouvoirs(bilan, m, lances, feu, classes, recharges):
+    """Tes sorts et les leurs, juste avant une mort. pret : pas lancé depuis plus longtemps que sa recharge de base, donc sûrement disponible ; un sort jamais lancé n'y est pas, on ne sait pas s'il était appris.
+    Rien n'y est si tu es mort trop vite pour réagir.
+    lance : {sort: secondes entre son lancer et ta mort}. subi : ce que les ennemis proches ont lancé dans les dix dernières secondes."""
+    t, derniers = m["seconde"], {}
+    pres = {h for h, allie, *_ in m.get("autour") or () if not allie} | {m.get("tueur")}
+    for s, qui, nom in lances:
+        if qui == bilan["heros"] and s <= t:
+            derniers[nom] = t - s
+    return {"pret": sorted(classes[n][0] for n, il_y_a in derniers.items() if (feu or 0) >= REAGIR and recharges.get(n) and il_y_a >= max(FENETRE, recharges[n] + MARGE)),
+            "lance": {classes[n][0]: round(il_y_a, 1) for n, il_y_a in derniers.items() if il_y_a <= RECENT},
+            "subi": sorted({classes[n][0] for s, qui, n in lances if qui in pres and t - FENETRE <= s <= t})}
 
 
 def les_heros(joueurs, noms):

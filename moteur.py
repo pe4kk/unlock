@@ -17,7 +17,8 @@ import math
 
 import analyse
 
-NOMBRE, OUI_NON, TEXTE = "nombre", "oui ou non", "texte"
+NOMBRE, OUI_NON, TEXTE, LISTE, DELAIS = "nombre", "oui ou non", "texte", "liste", "délais"
+PRECIS = {"pret", "lance", "subi"}  # ce que seul le replay sait : ces conseils parlent de cette mort-là, quelle que soit l'erreur affichée
 FAITS = {  # tout ce qu'une règle peut demander. Un fait inconnu dans une partie ne correspond jamais.
     "minute": (NOMBRE, "minute de la mort"),
     "heros": (TEXTE, "ton héros"),
@@ -41,6 +42,11 @@ FAITS = {  # tout ce qu'une règle peut demander. Un fait inconnu dans une parti
     "kills_equipe": (NOMBRE, "kills de ton équipe pendant cette vie"),
     "kills_moi": (NOMBRE, "ceux auxquels tu as participé"),
     "structures": (NOMBRE, "dégâts aux structures pendant cette vie"),
+    "objets": (LISTE, "un de tes objets à ta mort"),
+    "sans": (LISTE, "aucun de ces objets à ta mort"),
+    "pret": (LISTE, "un de tes sorts, prêt et pas lancé dans les dix dernières secondes (replay)"),
+    "lance": (DELAIS, "un de tes sorts, et combien de secondes avant ta mort tu l'as lancé, 30 au plus (replay)"),
+    "subi": (LISTE, "un sort ou un objet lancé par un ennemi proche dans les dix dernières secondes (replay)"),
 }
 LANES = {"jaune": "lane jaune", "bleue": "lane bleue", "verte": "lane verte"}
 POINTS = 3  # pas plus d'erreurs à la fois : au-delà, on n'en corrige aucune
@@ -140,22 +146,33 @@ def verifier(quand):
             juste = {NOMBRE: isinstance(attendu, list) and len(attendu) == 2 and all(map(nombre, attendu))
                      and attendu != [None, None],
                      OUI_NON: isinstance(attendu, bool),
-                     TEXTE: isinstance(attendu, list) and 1 <= len(attendu) <= 40
-                     and all(isinstance(t, str) and t for t in attendu)}.get(genre)
+                     DELAIS: isinstance(attendu, dict) and 1 <= len(attendu) <= 40 and all(isinstance(v, list) and len(v) == 2 and all(map(nombre, v)) and v != [None, None] for v in attendu.values())
+                     }.get(genre, genre in (TEXTE, LISTE) and isinstance(attendu, list) and 1 <= len(attendu) <= 40
+                           and all(isinstance(t, str) and t for t in attendu))
             if not juste:
                 raise ValueError(f"« quand » : {nom} est inconnu ou mal écrit")
     return quand
 
 
+def entre(v, bornes):
+    return (bornes[0] is None or v >= bornes[0]) and (bornes[1] is None or v <= bornes[1])
+
+
 def correspond(cas, faits):
     for nom, attendu in cas.items():
+        if nom == "sans":
+            if faits.get("objets") is None or set(attendu) & set(faits["objets"]):
+                return False
+            continue
         v = faits.get(nom)
         if v is None:
             return False
         genre = FAITS[nom][0]
         if genre == OUI_NON and v != attendu or genre == TEXTE and v not in attendu:
             return False
-        if genre == NOMBRE and not (attendu[0] is None or v >= attendu[0]) & (attendu[1] is None or v <= attendu[1]):
+        if genre == LISTE and not set(attendu) & set(v) or genre == DELAIS and not any(n in v and entre(v[n], b) for n, b in attendu.items()):
+            return False
+        if genre == NOMBRE and not entre(v, attendu):
             return False
     return True
 
@@ -169,8 +186,11 @@ def choisir(onglets, faits, erreurs, deja=()):
         if o["heros"] and o["titre"] != f.get("heros"):
             continue
         for n, r in enumerate(o["regles"]):
-            justes = [len(cas) for cas in r.get("quand", []) if correspond(cas, f)]
+            cas_vrais = [cas for cas in r.get("quand", []) if correspond(cas, f)]
+            justes = [len(cas) for cas in cas_vrais]
             rangs = [i for i, p in enumerate(erreurs) if p["mesure"] in r.get("pour", [])]
+            if any(PRECIS & set(cas) for cas in cas_vrais) and (not erreurs or erreurs[0]["mesure"] in ("isolee", "inferiorite", "morts")):
+                rangs = [0, *rangs]
             if o["nom"] == "lane" and f.get("minute", 0) > 12:
                 continue  # un conseil de lane n'aide plus à 30 minutes
             if erreurs and 0 not in rangs and r.get("pour"):
@@ -178,8 +198,16 @@ def choisir(onglets, faits, erreurs, deja=()):
             if not justes:  # rien ne dit que cette mort est son sujet
                 continue
             note = 10 * max(justes) + 4 * o["heros"] + sum((0, 8, 4)[i] for i in rangs)
-            notes.append((0 not in rangs, 15 * deja.count(r["titre"]) - note, n, o["nom"], r["titre"]))
+            notes.append((0 not in rangs, 15 * deja.count(r["titre"]) - note, n, o["nom"], r["titre"], pourquoi(max(cas_vrais, key=len), f)))
     if not notes:
         return None
-    *_, onglet, titre = min(notes)
-    return {"onglet": onglet, "titre": titre}
+    *_, onglet, titre, raison = min(notes, key=lambda n: n[:5])
+    return {"onglet": onglet, "titre": titre, **({"pourquoi": raison} if raison else {})}
+
+
+def pourquoi(cas, f):
+    """Ce que le replay a vu et qui amène ce conseil, en phrases entières ; vide sans lui. Un fait, pas un reproche : on ne sait pas si un stun empêchait de lancer le sort."""
+    l = [f"Un ennemi proche venait d'utiliser {n}." for n in f.get("subi", ()) if n in cas.get("subi", ())][:1]
+    l += [f"Tu avais lancé {n} {max(1, round(f['lance'][n]))} s avant ta mort." for n, b in cas.get("lance", {}).items() if n in f["lance"] and entre(f["lance"][n], b)][:1]
+    l += [f"{n} était prêt et n'a pas servi." for n in f.get("pret", ()) if n in cas.get("pret", ())][:1]
+    return " ".join(l)

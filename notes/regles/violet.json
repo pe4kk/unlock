@@ -60,11 +60,11 @@
   "erreur": "Courir tout droit en restant visible.",
   "details": "Ces ults ont besoin de te voir. Lash est en l'air : contre lui, peins au-dessus de ta tête.",
   "pour": ["morts"],
+  "quand": [{"tueur": ["Haze", "Bebop", "Lash"]}, {"pret": ["Living Ink"], "subi": ["Bullet Dance", "Hyper Beam", "Death Slam"]}],
   "sources": [{"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 450, "quoi": "bloquer l'ult de Haze"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 465, "quoi": "se cacher de Lash"}],
   "groupe": "Survivre",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu cours : son ult te touche quand même.", "decor": "facade", "pions": [["toi", 72, 56, null, null, 30], ["ennemi", 28, 56, "Haze"]], "fleches": [["toi", 79, 56, 92, 56], ["tir ennemi", 35, 56, 64, 56]], "murs": [[0, 63, 100, 7, ""]]}, {"ton": "bien", "legende": "Un mur de peinture entre vous : elle ne te touche plus.", "decor": "facade", "pions": [["toi", 72, 56, null, null, 85], ["ennemi", 28, 56, "Haze"]], "fleches": [["tir ennemi", 35, 56, 49, 56]], "murs": [[0, 63, 100, 7, ""]], "barres": [[53, 30, 53, 63, "Living Ink"]]}]},
-  "quand": [{"tueur": ["Haze", "Bebop", "Lash"]}],
   "anciens": ["Cache-toi de leur ult derrière ta peinture"],
   "revu": "2026-12-22"
  },

@@ -39,6 +39,35 @@ class Points(unittest.TestCase):
                                          souls=5000, valeur=20000, ultime=True)), 3)
 
 
+class CeQueDitLeReplay(unittest.TestCase):
+    FEU = regle("Garder Flame Dash", ["degats"], [{"pret": ["Flame Dash"], "allies": [0, 0]}])
+
+    def choix(self, regles, erreurs=(), **faits):
+        return moteur.choisir([onglet(*regles)], {"seconde": 900, "allies": 0, **faits}, [{"mesure": e} for e in erreurs])
+
+    def test_un_sort_pret(self):
+        """Le conseil sort avec la raison que le replay a vue, même quand l'erreur affichée est une question de place."""
+        attendu = {"onglet": "combat", "titre": "Garder Flame Dash", "pourquoi": "Flame Dash était prêt et n'a pas servi."}
+        self.assertEqual({**self.choix([self.FEU], ["isolee"], pret=["Flame Dash", "Napalm"]), "onglet": "combat"}, attendu)
+        self.assertIsNone(self.choix([self.FEU], pret=["Napalm"]))
+        self.assertIsNone(self.choix([self.FEU]))  # replay pas encore lu
+        self.assertIsNone(self.choix([self.FEU], ["souls20"], pret=["Flame Dash"]))
+
+    def test_lance_subi_et_objets(self):
+        vol = regle("Atterrir", quand=[{"lance": {"Flight": [10, 18]}}])
+        self.assertEqual(self.choix([vol], lance={"Flight": 12.4})["pourquoi"], "Tu avais lancé Flight 12 s avant ta mort.")
+        self.assertIsNone(self.choix([vol], lance={"Flight": 3, "Stake": 12}))
+        hex_ = regle("Prendre Dispel Magic", quand=[{"subi": ["Slowing Hex"], "sans": ["Dispel Magic"]}])
+        self.assertEqual(self.choix([hex_], subi=["Slowing Hex"], objets=[])["pourquoi"], "Un ennemi proche venait d'utiliser Slowing Hex.")
+        self.assertIsNone(self.choix([hex_], subi=["Slowing Hex"], objets=["Dispel Magic"]))
+        self.assertIsNone(self.choix([hex_], subi=["Slowing Hex"]))
+
+    def test_conditions_mal_ecrites(self):
+        for cas in ({"lance": ["Flight"]}, {"lance": {"Flight": [None, None]}}, {"pret": []}, {"pret": "Flight"}, {"inconnu": ["x"]}):
+            with self.assertRaises(ValueError):
+                moteur.verifier([cas])
+
+
 class Situer(unittest.TestCase):
     def test_lieux(self):
         def ou(x, y, sud=True):
@@ -95,6 +124,7 @@ class Choisir(unittest.TestCase):
 
     def test_regles_livrees(self):
         """Chaque conseil publié a un schéma, et ses conditions sont valides."""
+        connus = {v[0] for v in json.loads((ICI / "telephone" / "atelier.json").read_text(encoding="utf-8"))["classes"].values()}
         for f in (ICI / "notes" / "regles").glob("*.json"):
             for r in compagnon.regles_valides(f.read_bytes()):
                 self.assertTrue(r.get("schema") and r.get("groupe") and r.get("niveau"), r["titre"])
@@ -104,6 +134,8 @@ class Choisir(unittest.TestCase):
             for r in json.loads(f.read_text(encoding="utf-8")):
                 if "quand" in r:
                     moteur.verifier(r["quand"])
+                    for nom in (n for cas in r["quand"] for c in ("pret", "lance", "subi", "objets", "sans") for n in cas.get(c, ())):  # une faute dans un nom, et le conseil ne sortirait jamais
+                        self.assertIn(nom, connus, r["titre"])
 
     def test_films(self):
         """Un conseil étape par étape : chaque nom existe, et personne n'agit avant d'être arrivé."""

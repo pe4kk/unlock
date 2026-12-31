@@ -98,8 +98,7 @@ class Replay(unittest.TestCase):
         bilan = {**self.bilan, "pauses": [[700, 30]], "morts": [{"seconde": 600, "arrivee": None, "film": film}, {"seconde": 900, "arrivee": None, "film": {**film, "t": 894}}]}
         demande = replay.demande(bilan)["queries"]
         self.assertEqual(len(demande), 5)
-        self.assertIn(f"between {590 * 64} and ", demande[4])
-        self.assertIn(f"between {924 * 64} and ", demande[4])
+        self.assertNotIn("where", demande[4])  # toute la partie : la recharge d'un sort se compte depuis son dernier lancer
         joueurs = [{"p": 0x4000 + 70 + h, "h": h, "t": 2 if h == 1 else 3} for h in self.NOMS]
         lances = [{"tick": 596 * 64, "p": 0x4000 + 72, "n": "ability_power_surge"}, {"tick": 929 * 64, "p": 0x4000 + 73, "n": "citadel_weapon_haze_set"},
                   {"tick": 597 * 64, "p": 0x4000 + 72, "n": "inconnu"}, {"tick": 597 * 64, "p": None, "n": "ability_power_surge"}]
@@ -110,6 +109,22 @@ class Replay(unittest.TestCase):
         self.assertEqual((une["film"]["sorts"], deux["film"]["sorts"]), ([[595, "Seven", "Power Surge"]], [[898, "Haze", "Censure"]]))
         monte = recit.monter({**une["film"], "morts": [], "prises": []}, [0, 0, 1, 1])
         self.assertEqual(monte["sorts"], [[595, 1, "Power Surge"]])
+
+    def test_pouvoirs(self):
+        """Ce que tes sorts et les leurs disaient juste avant ta mort : prêt sans avoir servi, lancé peu avant, subi. Un sort jamais lancé ou une mort trop rapide ne disent rien."""
+        bilan = {**self.bilan, "pauses": [], "morts": [{"seconde": 600, "arrivee": None, "tueur": "Seven", "autour": [["Seven", False, .5, .5]]}]}
+        joueurs = [{"p": 0x4000 + 70 + h, "h": h, "t": 2 if h == 1 else 3} for h in self.NOMS]
+        noms = {"encre": ["Living Ink", None], "vague": ["Flow State", None], "toile": ["Still Life", None], "ability_power_surge": ["Power Surge", None], "couteau": ["Dagger", None]}
+        lance = lambda s, h, n: {"tick": (s + 1) * 64, "p": 0x4000 + 70 + h, "n": n}
+        lances = replay.lire_sorts(bilan, [lance(500, 1, "encre"), lance(585, 1, "vague"), lance(594, 2, "ability_power_surge"), lance(596, 3, "couteau"), lance(599, 1, "vague")], joueurs, [{"tick": 601 * 64, "v": 71}], self.NOMS, noms)
+        coup = lambda s: {"tick": (s + 1) * 64, "v": 71, "a": 72}
+        def lu(*coups):
+            feu = replay.sous_le_feu(bilan, joueurs, [{"tick": 601 * 64, "v": 71}], [coup(s) for s in coups], self.NOMS)
+            return feu[0], replay.pouvoirs(bilan, bilan["morts"][0], lances, feu[0], noms, {"encre": 22, "vague": 23, "toile": 35})
+        self.assertEqual(lu(596, 598, 600), (4, {"pret": ["Living Ink"], "lance": {"Flow State": 1}, "subi": ["Power Surge"]}))  # Haze est loin ; Still Life n'a jamais servi
+        self.assertEqual(lu(590, 599)[1]["pret"], [])  # touché il y a longtemps, puis tué en une seconde
+        self.assertEqual(lu(599)[0], 1)
+        self.assertNotIn("pouvoirs", replay.garder_les_sorts(bilan, lances, [None], noms))
 
     def test_minimap(self):
         """Ce que ta minimap montrait pendant tes scènes : qui est caché, image par image, et combien de ceux qui sont venus on voyait au moment du choix."""

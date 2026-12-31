@@ -163,10 +163,10 @@ def regles_valides(brut):
 
     if len(brut) > TAILLE_REGLES:
         raise ValueError("fichier trop gros")
-    def erreurs(r):  # mesures que la règle aide à corriger
-        noms = r.get("pour", [])
+    def erreurs(r, champ="pour"):  # mesures que la règle aide à corriger
+        noms = r.get(champ, [])
         if not isinstance(noms, list) or not all(isinstance(n, str) and n in analyse.MESURES for n in noms):
-            raise ValueError("champ pour invalide")
+            raise ValueError(f"champ {champ} invalide")
         return noms
 
     def compris(quand):  # écrit pour une version plus récente d'Unlock ? Le conseil reste, sans ses conditions.
@@ -197,6 +197,7 @@ def regles_valides(brut):
              **({"lane": r["lane"]} if r.get("lane") in ("gagnee", "perdue") else {}),  # le conseil ne vaut que dans cet état de la lane
              **({"phase": phases(r)} if phases(r) else {}),
              **({"schema": schema(r)} if r.get("schema") else {}),
+             **({"corrige": erreurs(r, "corrige")} if r.get("corrige") else {}),
              **({"quand": r["quand"]} if compris(r.get("quand")) else {}),
              **({"anciens": anciens(r)} if r.get("anciens") else {}),
              **({"revu": r["revu"]} if re.fullmatch(r"\d{4}-\d\d-\d\d", str(r.get("revu") or "")) else {}),  # relu avec les notes de patch jusqu'à ce jour
@@ -270,6 +271,14 @@ def lire_terrain(carte):
             "urne": lieux(e.get("soul_urn_pads") or [])}
 
 
+def secondes(sort):
+    """La recharge de base d'un sort, sans aucun point ni objet."""
+    try:
+        return float(sort["properties"]["AbilityCooldown"]["value"])
+    except (KeyError, TypeError, ValueError):
+        return 0
+
+
 def illustrations():
     """Noms et images des héros, des objets et des compétences, tels que le jeu les fournit."""
     heros, objets = api("/assets/heroes"), api("/assets/items")
@@ -286,6 +295,7 @@ def illustrations():
         "cartes": {h["name"]: a for h in heros if (a := adresse(h.get("images") or {}, "icon_hero_card_webp"))},
         "classes": {o["class_name"]: [o["name"], adresse(o, "shop_image_webp", "image_webp", "shop_image", "image")]
                     for o in objets if o.get("name") and o["name"] != o["class_name"]},
+        "recharges": {o["class_name"]: s for o in objets if o.get("type") == "ability" and o.get("heroes") and (s := secondes(o)) >= 5},
         "competences": {h["name"]: [par_classe[c] for n in range(1, 5)
                                     if (c := (h.get("items") or {}).get(f"signature{n}")) in par_classe]
                         for h in heros},
@@ -547,7 +557,7 @@ class Compagnon:
                 time.sleep(5 if n < 6 else 15) if n else None
                 suivi |= api(f"/matches/demo/query/{suivi['job_id']}")
             if suivi.get("result_urls"):
-                bilan |= replay.completer(bilan, [telecharger(u) for u in suivi["result_urls"]], self.noms, self.images.get("classes", {}))
+                bilan |= replay.completer(bilan, [telecharger(u) for u in suivi["result_urls"]], self.noms, self.images.get("classes", {}), self.images.get("recharges"))
                 fini = True
                 memoire = Memoire(coach.DONNEES / "coach.db")  # ce fil a besoin de sa propre connexion
                 memoire.ajouter(compte, bilan)

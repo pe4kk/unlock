@@ -1587,5 +1587,9 @@
 "À {}, ta minimap montrait les {} ennemis venus dans ce combat.": "At {1}, your minimap showed the {2} enemies who came to this fight.",
 "À {}, ta minimap montrait {} des {} ennemis venus dans ce combat.": "At {1}, your minimap showed {2} of the {3} enemies who came to this fight.",
 "Ce qui t'a tué : {}.": "What killed you: {1}.",
-"C'est aussi ce qui t'a fait le plus mal : {} dégâts dans tes 10 dernières secondes, soit {} % de ta vie.": "It also hurt you the most: {1} damage in your last 10 seconds, or {2}% of your health."
+"C'est aussi ce qui t'a fait le plus mal : {} dégâts dans tes 10 dernières secondes, soit {} % de ta vie.": "It also hurt you the most: {1} damage in your last 10 seconds, or {2}% of your health.",
+"délais": "delays",
+"Un ennemi proche venait d'utiliser {}.": "A nearby enemy had just used {1}.",
+"Tu avais lancé {} {} s avant ta mort.": "You had cast {1} {2}s before you died.",
+"{} était prêt et n'a pas servi.": "{1} was ready and went unused."
 }

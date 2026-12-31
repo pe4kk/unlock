@@ -12,6 +12,7 @@
       "jour": "2026-12-31",
       "resume": "Deux parties de MikaelS sur Paradox, les patchs de décembre, et une quinzaine de conseils complétés ou corrigés. Les reviews ont été vérifiées sur 268 parties, puis corrigées.",
       "points": [
+        ["Des conseils de ton héros après une mort", "une fois le replay lu, la review sait si un sort était prêt et n'a pas servi, ou s'il venait de partir. Elle donne alors le conseil qui en parle, pour 29 héros."],
         ["Ta minimap dans les scènes", "une fois le replay lu, les ennemis qu'elle ne montrait pas sont en pâle, et le texte dit combien de ceux qui sont venus tu pouvais voir. C'est une information, pas un reproche : les très bonnes Violet en ont autant de cachés."],
         ["Tes achats dans la review", "l'ordre de tes objets, à côté de ce qu'achètent les Eternus avec le même héros, et tes morts avec trop de souls en poche."],
         ["Les sorts se voient dans les scènes rejouées", "quand le replay a été lu : l'image du sort à côté du héros, et son nom sous la carte."],
