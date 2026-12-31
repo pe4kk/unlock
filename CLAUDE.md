@@ -36,6 +36,7 @@ En français, simplement et court : il ne code pas. Dire la vraie note, ce qui r
 ## Juger une partie
 - Une scène mal jugée, signalée par un joueur et vérifiée, entre dans `test_scenes.py`, reconstruite avec des valeurs inventées.
 - Les repères viennent de joueurs reconnus ou du plus haut niveau. Les matchs entre équipes pros ne servent qu'à la mécanique.
+- Avant toute analyse, lire `notes/fiche.md`, au moins le thème concerné (règles d'un côté, habitudes et avis de l'autre), et les tableaux de `notes/fiche/`. Après un patch : `python3 fiche.py`.
 - Ce qu'on sait du jeu, avec ses preuves : `notes/connaissances.json` (à lire : `.md`). À compléter à chaque fait vérifié, puis `python3 connaissances.py`. Une note de Helium y entre comme « probable » ; pour devenir « sûre », il lui faut une autre preuve : vérifier par les sous-titres, puis les chiffres publics. Seuls les faits « sûrs » partent dans la demande faite à Gemini.
 - Une note prise par les sous-titres se relit avant d'entrer sur le site : rouvrir le passage exact, une minute avant et après. Chercher la négation, le mot mal transcrit, pour qui et quand le conseil vaut (rôle, avance, minute), de quelle équipe et de quel patch il parle, et ce que nous avons ajouté nous-mêmes. Un doute que l'image peut trancher : la regarder. Un doute qui reste : pas de conseil.
 - Nouveau patch : `python3 patchs.py` donne les conseils à relire (`notes/SCHEMAS.md`, « Après un patch »). Le ton des conseils y est aussi.
