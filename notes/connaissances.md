@@ -431,7 +431,7 @@
 **Shiv : pour se soigner en lane, Restorative Shot plutôt que Mystic Regeneration.**
 - Pourquoi : Une balle qui touche un héros rend 50 de vie.
 - Quand : Premier objet de la partie.
-- Limites : Il faut toucher : arkii garde Extra Regen pour les lanes très difficiles.
+- Limites : Il faut toucher : arkii garde Extra Regen pour les lanes très difficiles. Dans sa vidéo du 27 décembre (3Ewf2CZHSqM à 8:32), il dit pourtant acheter d'habitude Spirit Strike et Mystic Regeneration : le désaccord porte sur Mystic Regeneration, pas sur Restorative Shot.
 - Preuve du 2026-12-26 : build commenté d'arkii (Shiv), Restorative Shot est meilleur si tu touches
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, Restorative Shot chez 97 % des spécialistes et +1,7 point (±0,4) aux rangs 71 à 86 ; Mystic Regeneration chez 4 % des spécialistes contre 21 % aux rangs 71 à 86, et -2,0 points (±0,7)
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
@@ -439,7 +439,7 @@
 **Shiv : Radiant Regeneration n'est plus un bon achat depuis le patch du 30 octobre 2026.**
 - Pourquoi : Son soin par compétence est passé de 65 à 40 et ne marche plus qu'en combat.
 - Quand : À 3200 souls, les spécialistes prennent plutôt Decay puis Dispel Magic.
-- Limites : Statistique et patch vont dans le même sens ; aucun joueur ne l'explique encore.
+- Limites : Statistique et patch vont dans le même sens. arkii le citait encore dans son build mi-décembre (ZeYOLmcySuE à 37:32), puis a publié un build « no radiant ».
 - Preuve du 2026-10-30 : notes de Valve, soin par compétence de 65 à 40, seulement en combat ; régénération moins liée au spirit
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, acheté par 4 % des spécialistes contre 19 % aux rangs 71 à 86 ; -4,4 points (±0,8) sur 16 142 achats face aux objets du même prix au même moment
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
@@ -452,6 +452,49 @@
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, Close Quarters 84 % et Battle Vest 83 % chez les spécialistes, contre 62 et 65 % aux rangs 71 à 86
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Haze : Ricochet acheté tôt sert à farmer, pas à chercher des kills.**
+- Pourquoi : Les balles rebondissent sur les ennemis proches : utile sur un camp, peu sur une cible seule.
+- Quand : Premier objet à 6400, selon la façon de jouer.
+- Limites : -5,3 points face aux objets du même prix achetés au même moment, mais ceux qui l'achètent jouent autrement : une statistique n'est pas une preuve.
+- Preuve du 2026-12-17 : [Parzelion, 21:53](https://youtu.be/hRm54hB7aWU?t=1313), Ricochet en premier, c'est pour qui farme sans jouer la partie
+- Preuve du 2026-11-07 : [Midknight, 1:45](https://youtu.be/eHUXpWUbk9g?t=105), deux façons de jouer : Ricochet et farm jusqu'à 20-22 min, ou chercher des kills
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -5,3 points (±0,5, 41 990 achats) aux rangs 71 à 86, -5,3 (±1,5) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Haze en avance peut retarder ses objets verts, et souvent se passer de Fortitude.**
+- Pourquoi : Invisible, elle choisit ses combats ; prise au milieu d'une équipe, elle meurt avec ou sans ces objets.
+- Quand : En avance, avec de l'expérience sur Haze. Sinon, les garder.
+- Limites : Un seul spécialiste le dit.
+- Preuve du 2026-12-21 : [Parzelion, 0:00](https://youtu.be/sec0CEwzKOE?t=0), il retarde les objets verts quand il a de l'avance
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, Fortitude : -2,3 points (±0,5, 43 597 achats) aux rangs 71 à 86, -2,7 (±1,2) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Lash en build spirit : Spirit Burn passe avant Boundless Spirit.**
+- Pourquoi : Les compétences de Lash profitent peu du spirit ; Spirit Burn ajoute ses propres dégâts.
+- Quand : Au premier objet à 6400, pour jouer les dégâts.
+- Limites : Si toutes les places sont prises, AShires prend quand même Boundless Spirit.
+- Preuve du 2026-12-12 : [AShires, 26:47](https://youtu.be/Rk6RZUyQg0Q?t=1607), d'abord un objet de dégâts, puis Boundless Spirit
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, Spirit Burn +4,0 points (±0,7, 19 010 achats), Boundless Spirit -3,1 (±0,6, 29 766) aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Shiv : Serrated Knives se monte au maximum en premier, puis c'est son moment le plus fort.**
+- Pourquoi : Les dégâts des couteaux s'ajoutent à chaque coup touché.
+- Quand : Rester près de la lane jusque-là, puis pousser les waves et attaquer.
+- Limites : Le moment fort est l'avis d'arkii ; il dit que Shiv faiblit ensuite, jusque vers 30 à 40 min.
+- Preuve du 2026-11-30 : [arkii, 30:51](https://youtu.be/3BJCQ_r3hJo?t=1851), tous les points dans les couteaux, avec 4 800 souls en spirit au même moment
+- Preuve du 2026-12-15 : [arkii, 4:17](https://youtu.be/ZeYOLmcySuE?t=257), rester en lane jusqu'aux couteaux au maximum
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026, premier au maximum dans 95 % des parties à très haut rang, 92 % aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Shiv : Enduring Speed tôt, puis Juggernaut, pour qui se déplace surtout à pied.**
+- Pourquoi : Il fait courir plus vite et sert à fabriquer Juggernaut.
+- Quand : Tant que les déplacements de Shiv ne sont pas maîtrisés.
+- Limites : Ceux qui l'achètent jouent peut-être autrement.
+- Preuve du 2026-12-15 : [arkii, 37:12](https://youtu.be/ZeYOLmcySuE?t=2232), le conseil est donné à deux joueurs
+- Preuve du 2026-11-30 : [arkii, 85:03](https://youtu.be/3BJCQ_r3hJo?t=5103), le conseil est donné à deux joueurs
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +2,9 points (±1,0, 9 558 achats) aux rangs 71 à 86 ; Juggernaut +0,9 (±1,0)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Contesté
 
 **Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.**
@@ -460,6 +503,14 @@
 - Limites : Il l'achète dans toutes ses parties et en gagne 73 % (30 parties) : l'objet dépend peut-être de la façon de jouer.
 - Preuve du 2026-12-18 : build commenté de Parzelion (Haze, 1er du classement américain), très bon pour les trades en lane et pour les camps
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -2,9 points (±0,4) aux rangs 71 à 86 et -2,4 (±1,0) à très haut rang, face aux objets du même prix achetés au même moment
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Lash : Rapid Recharge est déconseillé en build spirit par AShires, mais ceux qui l'achètent gagnent plus.**
+- Pourquoi : Au spirit, Grapple a déjà assez de charges ; à l'arme, chaque Grapple donne des dégâts.
+- Quand : Ne rien conseiller tant que les deux builds ne sont pas séparés dans les chiffres.
+- Limites : Les chiffres mélangent builds spirit et arme.
+- Preuve du 2026-12-12 : [AShires, 36:29](https://youtu.be/Rk6RZUyQg0Q?t=2189), inutile au spirit, bon à l'arme
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +3,5 points (±0,8, 13 615 achats) aux rangs 71 à 86, +9,7 (±2,4) à très haut rang
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit

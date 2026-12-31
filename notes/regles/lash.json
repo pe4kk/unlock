@@ -1,0 +1,68 @@
+[
+ {
+  "titre": "Garde deux stamina pour ressortir",
+  "quoi_faire": "Avant d'attaquer, compte ce qu'il te faut pour te mettre à l'abri. AShires garde toujours deux stamina, ou un Grapple. Rebondis sur un mur plutôt que de faire un double saut : tu gagnes de la hauteur gratuitement.",
+  "erreur": "Dépenser ta dernière stamina et ton dernier Grapple pour un Ground Strike qui ne tue personne.",
+  "pour": ["morts"],
+  "sources": [{"titre": "Think like the Rank 1 Eternus Lash (AShires)", "video": "tqdUnJ0W9s4", "date": "2026-11-24", "seconde": 472, "quoi": "jamais sans deux stamina"}, {"titre": "Think like the Rank 1 Eternus Lash (AShires)", "video": "tqdUnJ0W9s4", "date": "2026-11-24", "seconde": 670, "quoi": "sa règle"}, {"titre": "Think like the Rank 1 Eternus Lash (AShires)", "video": "tqdUnJ0W9s4", "date": "2026-11-24", "seconde": 1655, "quoi": "presque plein avant un combat"}, {"titre": "Think like the Rank 1 Eternus Lash (AShires)", "video": "tqdUnJ0W9s4", "date": "2026-11-24", "seconde": 1890, "quoi": "l'erreur : plus rien"}],
+  "details": "La même vidéo montre l'erreur : 200 dégâts, puis plus rien pour fuir, et la mort juste après.",
+  "groupe": "Survivre",
+  "niveau": "general",
+  "schema": {"type": "jauge", "scenes": [{"ton": "mal", "total": 3, "plein": 0, "legende": "Tu as tout dépensé pour entrer : tu ne peux plus sortir."}, {"ton": "bien", "total": 3, "plein": 2, "legende": "Il t’en reste deux : tu frappes, puis tu ressors."}]}
+ },
+ {
+  "titre": "Poursuivi ? Recule vers lui et passe avec Grapple",
+  "quoi_faire": "Quand un ennemi te colle, laisse-le utiliser sa charge ou son dash. Accroche-toi à lui avec Grapple : tu passes de l'autre côté et tu es loin.",
+  "erreur": "Courir tout droit vers ton Guardian : il te rattrape.",
+  "pour": ["morts", "isolee"],
+  "sources": [{"titre": "Thinking like the Rank 1 Lash (AShires)", "video": "8nSRvwvs8kU", "date": "2026-12-06", "seconde": 199, "quoi": "reculer, puis Grapple sur Billy"}, {"titre": "Thinking like the Rank 1 Lash (AShires)", "video": "8nSRvwvs8kU", "date": "2026-12-06", "seconde": 648, "quoi": "le même geste contre Shiv"}, {"titre": "Thinking like the Rank 1 Lash (AShires)", "video": "8nSRvwvs8kU", "date": "2026-12-06", "seconde": 2413, "quoi": "repasser à travers lui"}],
+  "details": "AShires le fait contre Billy et contre Shiv. Tu peux aussi t'accrocher à un sbire ou à un monstre.",
+  "groupe": "Survivre",
+  "niveau": "intermediaire",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu cours tout droit : il te rattrape.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 68, null, null, 25], ["ennemi", 55, 53, "Billy"]], "fleches": [["toi", 48.8, 74, 47.5, 79], ["ennemi", 53.5, 58.5, 51.8, 62.5]]}, {"ton": "bien", "legende": "Il a raté sa charge : Grapple t'emmène derrière lui.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 70, null, null, 70], ["ennemi", 55, 55, "Billy"]], "fleches": [["toi", 54, 68, 66, 58, 66, 42]]}]}
+ },
+ {
+  "titre": "Frappe un camp, puis sers-t'en pour partir",
+  "quoi_faire": "Sans rien pour t'accrocher, lance Ground Strike sur un camp de monstres, puis Grapple sur un des monstres dans la direction où tu veux fuir.",
+  "erreur": "Garder Grapple pour un ennemi alors qu'il y a un camp juste à côté.",
+  "pour": ["morts"],
+  "sources": [{"titre": "Rollouts, Camp slams, and how to Itemize (AShires)", "video": "Rk6RZUyQg0Q", "date": "2026-12-12", "seconde": 127, "quoi": "fuir grâce à un camp"}, {"titre": "Rollouts, Camp slams, and how to Itemize (AShires)", "video": "Rk6RZUyQg0Q", "date": "2026-12-12", "seconde": 493, "quoi": "s'accrocher à tout"}, {"titre": "Thinking like the Rank 1 Lash (AShires)", "video": "8nSRvwvs8kU", "date": "2026-12-06", "seconde": 2118, "quoi": "avec le dernier sbire"}],
+  "details": "Ça marche aussi avec le dernier sbire d'une wave. AShires trouve que les joueurs de Lash n'y pensent pas assez.",
+  "groupe": "Te déplacer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["camp", "Un camp est proche", "Ou une wave"], ["Ground Strike", "Frappe-le", "Tu descends vite dessus"], ["Grapple", "Accroche un monstre", "Choisis celui qui est du bon côté"]]}
+ },
+ {
+  "titre": "Build spirit : garde Boundless Spirit pour plus tard",
+  "quoi_faire": "Pour ton premier objet à 6 400, prends Magic Carpet si tu joues pour ton ult, ou Spirit Burn si tu joues les dégâts. Boundless Spirit vient ensuite.",
+  "erreur": "Acheter Boundless Spirit en premier : les compétences de Lash profitent peu du spirit.",
+  "pour": ["participation"],
+  "sources": [{"titre": "Rollouts, Camp slams, and how to Itemize (AShires)", "video": "Rk6RZUyQg0Q", "date": "2026-12-12", "seconde": 1616, "quoi": "Lash profite peu du spirit"}, {"titre": "Rollouts, Camp slams, and how to Itemize (AShires)", "video": "Rk6RZUyQg0Q", "date": "2026-12-12", "seconde": 1628, "quoi": "d'abord un autre objet"}, {"titre": "Rollouts, Camp slams, and how to Itemize (AShires)", "video": "Rk6RZUyQg0Q", "date": "2026-12-12", "seconde": 2860, "quoi": "Magic Carpet presque toujours"}, {"titre": "Thinking like the Rank 1 Lash (AShires)", "video": "8nSRvwvs8kU", "date": "2026-12-06", "seconde": 712, "quoi": "acheté en pleine partie"}],
+  "details": "Pour le build spirit seulement, en décembre 2026. Aux rangs Emissary et Oracle, face aux objets du même prix achetés au même moment : Magic Carpet 64 % contre 59 % (11 665 achats), Spirit Burn 60 % contre 56 % (19 010), Boundless Spirit 56 % contre 59 % (29 766). C'est un indice, pas une preuve. Si toutes tes places sont prises, AShires prend quand même Boundless Spirit.",
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "schema": {"type": "choix", "lignes": [["signe sortie", "Tu joues pour ton ult", "Magic Carpet", "Magic Carpet"], ["signe flamme", "Tu joues les dégâts", "Spirit Burn", "Spirit Burn"], ["signe eclair", "Tu as déjà l’un des deux", "Boundless Spirit", "Boundless Spirit"]]}
+ },
+ {
+  "titre": "Build spirit : vends Quicksilver Reload en premier",
+  "quoi_faire": "Quand tes places sont pleines, vers 23 000 souls, vends d'abord Quicksilver Reload. Il aide en lane, mais son bonus n'augmente pas ensuite.",
+  "erreur": "Vendre un objet encore utile et garder Quicksilver Reload jusqu'à la fin.",
+  "pour": [],
+  "sources": [{"titre": "Rollouts, Camp slams, and how to Itemize (AShires)", "video": "Rk6RZUyQg0Q", "date": "2026-12-12", "seconde": 2912, "quoi": "le premier à vendre"}, {"titre": "Thinking like the Rank 1 Lash (AShires)", "video": "8nSRvwvs8kU", "date": "2026-12-06", "seconde": 2144, "quoi": "vendu en pleine partie"}],
+  "details": "Pour le build spirit : tu ne tires presque plus après la lane, donc sa cadence de tir et sa recharge ne servent à rien. Avec un build d'arme, ce conseil ne vaut pas.",
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Quicksilver Reload", "En lane", "Flog fait plus de dégâts et te soigne plus"], ["boutique", "Tes places sont pleines", "Vers 23 000 souls"], ["Unstoppable", "Remplace-le", "Par Unstoppable, par exemple"]]}
+ },
+ {
+  "titre": "En défense de base, garde ton ult le plus longtemps possible",
+  "quoi_faire": "Tant que ton ult est prêt, ils hésitent à avancer. Utilise-le quand il sauve une structure ou vous donne un objectif.",
+  "erreur": "Le lancer dès que tu peux toucher trois ennemis, alors que ça ne vous rapporte rien.",
+  "pour": ["structures"],
+  "sources": [{"titre": "Thinking like the Rank 1 Lash (AShires)", "video": "8nSRvwvs8kU", "date": "2026-12-06", "seconde": 2469, "quoi": "la menace compte plus"}, {"titre": "Thinking like the Rank 1 Lash (AShires)", "video": "8nSRvwvs8kU", "date": "2026-12-06", "seconde": 2501, "quoi": "lancé trop tôt"}, {"titre": "Thinking like the Rank 1 Lash (AShires)", "video": "8nSRvwvs8kU", "date": "2026-12-06", "seconde": 2525, "quoi": "les deux Shrines perdus"}, {"titre": "Rollouts, Camp slams, and how to Itemize (AShires)", "video": "Rk6RZUyQg0Q", "date": "2026-12-12", "seconde": 1988, "quoi": "garder l'ult pour les objectifs"}],
+  "details": "AShires montre sa propre erreur : ult et Refresher lancés trop tôt, puis leurs deux Shrines perdus. À haut niveau, l'ult sert surtout quand on se bat pour un objectif.",
+  "groupe": "Objectifs",
+  "niveau": "avance",
+  "schema": {"type": "suite", "etapes": [["shrine", "Ils arrivent", "Reste en hauteur, ult prêt"], ["Death Slam", "Fais-les hésiter", "Ne le lance pas tout de suite", "4"], ["mort Haze", "Un vrai gain", "Ils s’engagent, ou une structure va tomber"]]}
+ }
+]

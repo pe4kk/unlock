@@ -21,7 +21,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import webbrowser
-from datetime import datetime
+from datetime import date, datetime
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -134,6 +134,9 @@ def regles_valides(brut):
             raise ValueError("seconde invalide")
         if s.get("quoi"):  # ce qu'on voit à ce moment de la vidéo
             propre["quoi"] = texte(s, "quoi", 80)
+        if s.get("date"):  # sortie de la vidéo, pour celles que le carnet ne connaît pas
+            propre["date"] = texte(s, "date", 10)
+            date.fromisoformat(propre["date"])
         return propre
 
     if len(brut) > TAILLE_REGLES:
@@ -164,10 +167,13 @@ def regles_valides(brut):
              "sources": [source(s) for s in liste(r.get("sources"), 20)]} for r in liste(json.loads(brut), 90)]
 
 
+AUTRES_HEROS = ("Haze", "Lash", "Shiv")  # leurs conseils sont montrés à tous ; Gemini, lui, ne cherche que les héros de config.toml
+
+
 def telecharger_regles(heros, dossier):
     """Renvoie (règles reçues ?, service joignable ?). Au moindre doute, les règles en place restent."""
     recues = False
-    for nom in dict.fromkeys([*THEMES, *map(coach.slug, heros), "general"]):
+    for nom in dict.fromkeys([*THEMES, *map(coach.slug, [*heros, *AUTRES_HEROS]), "general"]):
         try:
             with urllib.request.urlopen(REGLES_EN_LIGNE + urllib.parse.quote(nom) + ".json", timeout=20) as r:
                 regles = regles_valides(r.read(TAILLE_REGLES + 1))
@@ -281,15 +287,16 @@ def dates_des_videos(dossier):
 
 def onglets(dossier, heros, objets=None):
     """Un onglet par fichier de règles présent : d'abord les thèmes, puis les héros."""
-    noms = {**THEMES, **{coach.slug(h): h for h in heros}, "general": "Autres conseils"}
+    tous = list(dict.fromkeys([*heros, *AUTRES_HEROS]))
+    noms = {**THEMES, **{coach.slug(h): h for h in tous}, "general": "Autres conseils"}
     trouves, dates = [], dates_des_videos(dossier)
     for nom, titre in noms.items():
         try:
             regles = json.loads((dossier / f"{nom}.json").read_text(encoding="utf-8"))
         except (OSError, ValueError):
             continue
-        trouves.append({"nom": nom, "titre": titre, "heros": titre in heros,
-                        "regles": [{**r, **({"date": d} if (d := max((dates.get(s["video"], "") for s in r["sources"]), default="")) else {}), "objets": cites(r, objets or {}), "icones": icones(r.get("schema"), objets or {})}
+        trouves.append({"nom": nom, "titre": titre, "heros": titre in tous, **({"autre": True} if titre in tous and titre not in heros else {}),
+                        "regles": [{**r, **({"date": d} if (d := max((s.get("date") or dates.get(s["video"], "") for s in r["sources"]), default="")) else {}), "objets": cites(r, objets or {}), "icones": icones(r.get("schema"), objets or {})}
                                    for r in regles]})
     return trouves
 

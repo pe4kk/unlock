@@ -669,7 +669,7 @@ function jauge(q) {
   return s;
 }
 const motsCles = mots => el("span", "mots-cles", ...(mots ?? []).map(([mot, ton, sens]) => Object.assign(el("span", ton, mot), {title: sens})));
-const travaille = h => (etat.profil_de?.length ? etat.profil_de : etat.onglets.filter(o => o.heros).map(o => o.titre)).includes(h);  // les héros que tu travailles d'abord
+const travaille = h => (etat.profil_de?.length ? etat.profil_de : etat.onglets.filter(o => o.heros && !o.autre).map(o => o.titre)).includes(h);  // les héros que tu travailles d'abord
 function rangee(p) {
   const b = bouton("rangee", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, portrait(p.heros, 44), el("span", "", el("b", "", p.heros), el("small", "", p.classee ? "Ranked, " : "", jour(p))),
     el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", p.lecon ? `${p.lecon.mot[0].toUpperCase()}${p.lecon.mot.slice(1)} : ${p.lecon.texte[0].toLowerCase()}${p.lecon.texte.slice(1)}` : p.mot || "Voir les explications"));
@@ -766,7 +766,7 @@ function profil(d) {
     const q = P[k], [classe, mot] = AVIS[q.avis];
     return el("tr", "", el("td", "", MESURES[k]), el("td", "", valeur(k, q.moi)), el("td", "", valeur(k, q.equipe)), el("td", classe, k === but ? `${mot}, ton objectif` : mot));
   })));
-  const suivi = h => d.onglets.some(o => o.heros && o.titre === h);  // les héros que tu travailles d'abord
+  const suivi = h => d.onglets.some(o => o.heros && !o.autre && o.titre === h);  // les héros que tu travailles d'abord
   const pas = Object.entries(d.pas ?? {}).filter(([h]) => d.reperes?.[h]).sort((a, b) => (b[0] === monHeros()) - (a[0] === monHeros()) || suivi(b[0]) - suivi(a[0]) || b[1].parties - a[1].parties).slice(0, 2);
   return [el("h2", "", "Ton profil"), progres(d),
     tous.length > 1 ? el("div", "tri-heros", ...tous.map((g, i) => choisir("qui", i, d.images?.heros?.[g.nom] ? portrait(g.nom, 30) : null, g.nom, el("small", "", String(g.periodes[0].nombre))))) : null,

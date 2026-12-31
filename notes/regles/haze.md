@@ -1,0 +1,99 @@
+# Haze
+
+## 1. Choisis ta cible avant d'entrer dans le combat
+
+*Général*
+
+Avant d'arriver, décide qui tu veux tuer. Souvent, c'est le héros qui soigne ou protège les autres. Fais le tour et attends qu'il soit à découvert.
+
+**Détails :** Haze tue vite une cible isolée : enlever leur soutien au début aide toute ton équipe. En fin de partie, Midknight fait pareil avec leur joueur le plus dangereux, avant le combat d'équipe.
+
+**Erreur fréquente :** Tirer sur le premier ennemi que tu vois.
+
+**Corrige :** participation aux kills, dégâts aux héros
+
+▶ [Target Priority is KEY on Haze (Parzelion), 0:00](https://www.youtube.com/watch?v=hRm54hB7aWU&t=0s)  
+▶ [Target Priority is KEY on Haze (Parzelion), 0:12](https://www.youtube.com/watch?v=hRm54hB7aWU&t=12s)  
+▶ [How to Build & Play Haze (Midknight), 2:07](https://www.youtube.com/watch?v=eHUXpWUbk9g&t=127s)  
+
+## 2. Dans un combat d'équipe, tire derrière tes alliés
+
+*Général*
+
+Place-toi derrière celui qui encaisse, assez près pour qu'on puisse t'aider, et vise la tête.
+
+**Détails :** Fixation monte aussi de loin : BasimZB fait des milliers de dégâts sans s'approcher. Va au contact pour une cible isolée, pas au milieu de leur équipe.
+
+**Erreur fréquente :** Te mettre au contact d'un héros comme Abrams, alors que Haze a peu de vie.
+
+**Corrige :** morts, morts seul chez eux, contre plusieurs
+
+▶ [How to Build & Play Haze (Midknight), 2:14](https://www.youtube.com/watch?v=eHUXpWUbk9g&t=134s)  
+▶ [Haze Full Gameplay Guide (BasimZB), 12:02](https://www.youtube.com/watch?v=8YlnN6sHtQQ&t=722s)  
+▶ [Haze Full Gameplay Guide (BasimZB), 24:55](https://www.youtube.com/watch?v=8YlnN6sHtQQ&t=1495s)  
+
+## 3. Bullet Dance : empêche d'abord ta cible de partir
+
+*Intermédiaire*
+
+Endors-la avec Sleep Dagger, approche-toi, puis lance Bullet Dance. S'il lui reste un dash, ralentis-la avec Slowing Hex. Si elle peut t'interrompre, ajoute Silence Wave.
+
+**Détails :** Pour Silence Wave, les deux joueurs n'ont pas le même ordre. BasimZB la lance avant l'ult. Midknight la lance juste après, car la cible met un moment à se réveiller. Essaie les deux.
+
+**Erreur fréquente :** Lancer ton ult sur un ennemi qui peut encore dasher, ou te charger comme Abrams.
+
+**Corrige :** dégâts aux héros, participation aux kills
+
+▶ [How to Build & Play Haze (Midknight), 0:37](https://www.youtube.com/watch?v=eHUXpWUbk9g&t=37s)  
+▶ [How to Build & Play Haze (Midknight), 2:49](https://www.youtube.com/watch?v=eHUXpWUbk9g&t=169s)  
+▶ [Haze Full Gameplay Guide (BasimZB), 14:15](https://www.youtube.com/watch?v=8YlnN6sHtQQ&t=855s)  
+▶ [Haze Full Gameplay Guide (BasimZB), 23:45](https://www.youtube.com/watch?v=8YlnN6sHtQQ&t=1425s)  
+
+## 4. Ricochet tôt : seulement si tu pars farmer
+
+*Intermédiaire*
+
+Choisis ta façon de jouer. Si tu farmes les camps jusqu'à 20 ou 22 min, Ricochet tôt a du sens. Si tu cherches des kills, achète d'abord de quoi tuer une seule cible.
+
+**Détails :** Conseil de décembre 2026. Aux rangs Emissary et Oracle, Haze gagne 56 % de ses parties quand elle achète Ricochet (41 990 achats), contre 61 % avec les autres objets du même prix achetés au même moment. C'est un indice, pas une preuve : celles qui l'achètent jouent peut-être autrement.
+
+**Erreur fréquente :** Acheter Ricochet en premier, puis te promener à la recherche de kills.
+
+**Corrige :** participation aux kills, souls à 20 min
+
+▶ [How to Build & Play Haze (Midknight), 1:45](https://www.youtube.com/watch?v=eHUXpWUbk9g&t=105s)  
+▶ [Target Priority is KEY on Haze (Parzelion), 21:53](https://www.youtube.com/watch?v=hRm54hB7aWU&t=1313s)  
+▶ [Haze Full Gameplay Guide (BasimZB), 10:29](https://www.youtube.com/watch?v=8YlnN6sHtQQ&t=629s)  
+
+## 5. Tu gagnes ? Tes objets verts peuvent attendre
+
+*Avancé*
+
+Si tu as de l'avance et que tu tues avec Smoke Bomb, continue d'acheter des dégâts. Reviens aux objets verts dès que tu manques de vie.
+
+**Détails :** Parzelion réserve ça aux joueurs qui connaissent bien Haze et choisissent des combats gagnés d'avance, et saute Fortitude dans la plupart de ses parties. Aux rangs Emissary et Oracle, ceux qui l'achètent gagnent 53 % (43 597 achats), contre 55 % avec les autres objets du même prix achetés au même moment.
+
+**Erreur fréquente :** Copier ce choix quand tu perds, ou si tu débutes avec Haze : garde alors tes objets verts.
+
+**Corrige :** participation aux kills
+
+▶ [Why I Delay My Green Spike on Haze (Parzelion), 0:00](https://www.youtube.com/watch?v=sec0CEwzKOE&t=0s)  
+▶ [Why I Delay My Green Spike on Haze (Parzelion), 0:16](https://www.youtube.com/watch?v=sec0CEwzKOE&t=16s)  
+▶ [Why I Delay My Green Spike on Haze (Parzelion), 23:48](https://www.youtube.com/watch?v=sec0CEwzKOE&t=1428s)  
+▶ [Why I Delay My Green Spike on Haze (Parzelion), 24:32](https://www.youtube.com/watch?v=sec0CEwzKOE&t=1472s)  
+
+## 6. En lane, tire même de loin pour garder Fixation
+
+*Général*
+
+Place quelques balles sur l'ennemi dès que tu le vois, même de loin. Vise la tête : un headshot donne trois charges de Fixation.
+
+**Détails :** Chaque charge augmente les dégâts des balles suivantes. Si la lane est trop dure, arrête de forcer et farme les camps et les caisses.
+
+**Erreur fréquente :** Attendre d'être tout près pour tirer, et repartir de zéro à chaque trade.
+
+**Corrige :** souls à 9 min
+
+▶ [Haze Full Gameplay Guide (BasimZB), 1:49](https://www.youtube.com/watch?v=8YlnN6sHtQQ&t=109s)  
+▶ [How to Build & Play Haze (Midknight), 0:30](https://www.youtube.com/watch?v=eHUXpWUbk9g&t=30s)  
+▶ [How to Build & Play Haze (Midknight), 1:37](https://www.youtube.com/watch?v=eHUXpWUbk9g&t=97s)  

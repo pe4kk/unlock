@@ -1,0 +1,79 @@
+[
+ {
+  "titre": "Monte Serrated Knives au maximum avant de chercher des kills",
+  "quoi_faire": "Mets tes points dans Serrated Knives dès que tu peux, et reste près de ta lane pour les gagner vite. Une fois au maximum, pousse les waves et attaque ceux qui viennent t'arrêter.",
+  "erreur": "Quitter ta lane pour aider ailleurs alors que tes couteaux sont encore faibles.",
+  "pour": ["souls9", "souls20"],
+  "sources": [{"titre": "How to stop throwing winnable games on Shiv (arkii)", "video": "ZeYOLmcySuE", "date": "2026-12-15", "seconde": 257, "quoi": "rester en lane d'abord"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 1851, "quoi": "tous les points dans les couteaux"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 797, "quoi": "puis attaquer"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 2407, "quoi": "pousser les waves ensuite"}],
+  "details": "C'est le moment où Shiv est le plus fort, et ça ne dure pas : il ralentit en milieu de partie, puis revient vers 30 à 40 min grâce à son ult. À très haut rang, 95 % des Shiv montent cette compétence au maximum en premier.",
+  "groupe": "Début de partie",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Serrated Knives", "Tes points ici d’abord", "", "1"], ["vague", "Reste près de ta lane", "Waves, caisses et petits camps"], ["Haze", "Couteaux au maximum", "Attaque ceux qui viennent"]]}
+ },
+ {
+  "titre": "4 800 souls en spirit quand tes couteaux sont au maximum",
+  "quoi_faire": "Prévois tes premiers achats pour atteindre 4 800 souls d'objets spirit au moment où Serrated Knives arrive au maximum. Tes couteaux et Slice and Dice font alors bien plus mal.",
+  "erreur": "Avoir l'argent sur toi et te battre sans l'avoir dépensé.",
+  "pour": ["degats"],
+  "sources": [{"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 1046, "quoi": "les deux en même temps"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 1088, "quoi": "même avec un build d'arme"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 1859, "quoi": "le plan de jeu"}],
+  "details": "À 4 800 souls dans une catégorie, la boutique donne un gros bonus. Même avec un build d'arme, arkii trouve ce palier spirit très fort en début de partie.",
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Serrated Knives", "Couteaux au maximum", "", "1"], ["Improved Spirit", "4 800 souls en spirit", "Tous tes objets violets comptent"], ["Slice and Dice", "Attaque", "C’est ton moment fort", "2"]]}
+ },
+ {
+  "titre": "Ajoute une mêlée légère juste après Slice and Dice",
+  "quoi_faire": "Dès que Slice and Dice se termine sur l'ennemi, donne un coup de mêlée léger. Fais pareil juste après ton ult.",
+  "erreur": "Reculer ou reprendre tout de suite les couteaux après ton dash.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "How to stop throwing winnable games on Shiv (arkii)", "video": "ZeYOLmcySuE", "date": "2026-12-15", "seconde": 1006, "quoi": "le coup après le dash"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 3458, "quoi": "le même conseil à un autre joueur"}, {"titre": "How the rank 2 Shiv goes 21-2 (arkii)", "video": "3Ewf2CZHSqM", "date": "2026-12-27", "seconde": 395, "quoi": "aussi après l'ult"}],
+  "details": "Presque personne ne le pare, même à très haut niveau, selon arkii. Le coup remplit aussi ta barre de rage. Il est encore meilleur avec Spirit Strike.",
+  "groupe": "Combat",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Slice and Dice", "Traverse l'ennemi", "", "2"], ["Spirit Strike", "Mêlée légère tout de suite", "Spirit Strike la rend plus forte"], ["Serrated Knives", "Puis tes couteaux", "De près, ils touchent mieux", "1"]]}
+ },
+ {
+  "titre": "Termine Slice and Dice là où tu peux te cacher",
+  "quoi_faire": "Avant de lancer Slice and Dice, regarde où tu vas arriver. Vise une porte, un escalier ou un coin, pour que les autres soient obligés de venir te chercher.",
+  "erreur": "Finir ton dash au milieu de la rue, devant toute leur équipe.",
+  "pour": ["morts", "inferiorite"],
+  "sources": [{"titre": "How to stop throwing winnable games on Shiv (arkii)", "video": "ZeYOLmcySuE", "date": "2026-12-15", "seconde": 1047, "quoi": "descendre l'escalier"}, {"titre": "How to stop throwing winnable games on Shiv (arkii)", "video": "ZeYOLmcySuE", "date": "2026-12-15", "seconde": 1290, "quoi": "la mauvaise direction"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 3861, "quoi": "vers les healing bats"}],
+  "details": "Tu peux aussi dasher vers le haut pour attraper une healing bat, puis te mettre à l'abri.",
+  "groupe": "Survivre",
+  "niveau": "intermediaire",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu finis en pleine rue : tout le monde te tire dessus.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 59, 45, null, null, 20], ["ennemi", 52, 58, "Haze"], ["ennemi", 67, 32, "Seven"]], "fleches": [["tir ennemi", 54, 53, 57, 49], ["tir ennemi", 65, 36, 61, 41]]}, {"ton": "bien", "legende": "Tu traverses Haze et tu finis à l'abri du bâtiment.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 52, null, null, 75], ["ennemi", 57, 61, "Haze", null, 50], ["ennemi", 65, 33, "Seven"]], "fleches": [["toi", 52, 55, 65, 70]], "zones": [["bien", 67, 71, 6]]}]}
+ },
+ {
+  "titre": "Avant le Rift, reste caché et garde ta vie",
+  "quoi_faire": "Attends à l'abri, sans gaspiller tes couteaux. Laisse un allié plus solide prendre le Rift, puis entre avec ton ult quand les ennemis sont blessés.",
+  "erreur": "Rester à découvert avant le combat : tu perds ta vie et tu ne peux plus entrer.",
+  "pour": ["morts", "participation"],
+  "sources": [{"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 1389, "quoi": "rester caché avant"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 1451, "quoi": "entrer quand ils sont blessés"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 1532, "quoi": "sans ult, inutile"}, {"titre": "How to stop throwing winnable games on Shiv (arkii)", "video": "ZeYOLmcySuE", "date": "2026-12-15", "seconde": 681, "quoi": "pas à découvert"}],
+  "details": "Sans ton ult, Shiv sert à peu de chose au Rift, selon arkii. Il encaisse bien, mais il n'est pas fait pour rester devant.",
+  "groupe": "Combat",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["signe coeur", "Attends à l’abri", "Vie pleine, couteaux prêts"], ["Abrams", "Un allié prend le Rift", "Quelqu’un de solide"], ["Killing Blow", "Entre pour finir", "Quand ils sont blessés", "4"]]}
+ },
+ {
+  "titre": "Prends le bonus de vie dès qu'il apparaît",
+  "quoi_faire": "Quand le bonus temporaire de vie est libre, fais le détour avant qu'un allié le prenne.",
+  "erreur": "Le laisser à un allié à qui il sert moins.",
+  "pour": ["morts"],
+  "sources": [{"titre": "How to stop throwing winnable games on Shiv (arkii)", "video": "ZeYOLmcySuE", "date": "2026-12-15", "seconde": 1366, "quoi": "fonce sur ce bonus"}, {"titre": "How to stop throwing winnable games on Shiv (arkii)", "video": "ZeYOLmcySuE", "date": "2026-12-15", "seconde": 1718, "quoi": "pourquoi il est si bon"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 3066, "quoi": "dans une autre partie"}],
+  "details": "Il donne plus de vie et de la régénération. Bloodletting repousse les dégâts à plus tard : la régénération t'aide à y survivre.",
+  "groupe": "Te déplacer",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["bonus", "Le bonus est là", "Celui de la vie"], ["signe vitesse", "Prends-le le premier", "Dis-le à ton équipe"], ["Bloodletting", "Tiens plus longtemps", "Tu te soignes pendant que les dégâts arrivent", "3"]]}
+ },
+ {
+  "titre": "Tu marches beaucoup ? Achète Enduring Speed",
+  "quoi_faire": "Si tu ne maîtrises pas encore les déplacements de Shiv, prends Enduring Speed tôt. Plus tard, transforme-le en Juggernaut.",
+  "erreur": "Traverser la carte à pied, sans objet de vitesse, et arriver après les combats.",
+  "pour": ["participation", "souls20"],
+  "sources": [{"titre": "How to stop throwing winnable games on Shiv (arkii)", "video": "ZeYOLmcySuE", "date": "2026-12-15", "seconde": 2232, "quoi": "si tu marches beaucoup"}, {"titre": "How to stop throwing winnable games on Shiv (arkii)", "video": "ZeYOLmcySuE", "date": "2026-12-15", "seconde": 2269, "quoi": "puis Juggernaut"}, {"titre": "How I review your Shiv games (arkii)", "video": "3BJCQ_r3hJo", "date": "2026-11-30", "seconde": 5103, "quoi": "le même conseil à un autre joueur"}],
+  "details": "Conseil de décembre 2026. Aux rangs Emissary et Oracle, Shiv gagne 52 % de ses parties avec Enduring Speed (9 558 achats), contre 49 % avec les autres objets du même prix achetés au même moment. C'est un indice, pas une preuve.",
+  "groupe": "Objets",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["signe vitesse", "Tu arrives trop tard", "Tu te déplaces surtout à pied"], ["Enduring Speed", "En début de partie", "Il te fait courir plus vite"], ["Juggernaut", "Plus tard", "Enduring Speed sert à le fabriquer"]]}
+ }
+]

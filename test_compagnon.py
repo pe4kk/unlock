@@ -515,6 +515,18 @@ class Replay(unittest.TestCase):
             self.assertIsNone(comp.lire_replay(7))
 
 
+class AutresHeros(unittest.TestCase):
+    def test_leurs_conseils_sans_toucher_aux_heros_de_gemini(self):
+        config, _ = coach.lire_config()
+        onglets = {o["titre"]: o for o in c.onglets(coach.ICI / "notes" / "regles", config["heros"])}
+        for h in c.AUTRES_HEROS:
+            self.assertNotIn(h, config["heros"])  # Gemini cherche pour chaque héros de cette liste
+            self.assertTrue(onglets[h]["heros"] and onglets[h]["autre"])
+            self.assertGreaterEqual(len(onglets[h]["regles"]), 5)  # en dessous, la page dit « en préparation »
+        self.assertNotIn("autre", onglets[config["heros"][0]])
+        self.assertNotIn("autre", {o["titre"]: o for o in c.onglets(coach.ICI / "notes" / "regles", ["Haze"])}["Haze"])  # choisi dans les Paramètres
+
+
 class ReglesEnLigne(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
@@ -548,7 +560,7 @@ class ReglesEnLigne(unittest.TestCase):
         self.reponses = {"paradox.json": [{**REGLE, "en_trop": 1}], "general.json": [REGLE]}
         self.comp.actualiser_regles()
         self.comp.actualiser_regles()  # trop tôt : pas de nouvelle demande
-        self.assertEqual(self.demandes, ["lane.json", "macro.json", "combat.json", "paradox.json", "general.json", "conseils.json"])
+        self.assertEqual(self.demandes, ["lane.json", "macro.json", "combat.json", "paradox.json", *(f"{h.lower()}.json" for h in c.AUTRES_HEROS), "general.json", "conseils.json"])
         attendu = {"paradox.json": [REGLE], "general.json": [REGLE]}
         self.assertEqual(self.en_place(), attendu)
         for r in (urllib.error.HTTPError("u", 404, "r", {}, None), urllib.error.URLError("x"),
@@ -570,7 +582,7 @@ class ReglesEnLigne(unittest.TestCase):
                      [{k: v for k, v in REGLE.items() if k != "erreur"}], [REGLE, {**REGLE, "sources": [1]}]]
         mauvaises += [[{**REGLE, "sources": [{**source, **k}]}] for k in (
             {"video": "court"}, {"video": "abcdefghij\n"}, {"video": "a&b=cdefghi"}, {"seconde": "12"},
-            {"seconde": 1.5}, {"seconde": True}, {"seconde": -1}, {"titre": None})]
+            {"seconde": 1.5}, {"seconde": True}, {"seconde": -1}, {"titre": None}, {"date": "décembre"})]
         for m in mauvaises:
             with self.assertRaises(ValueError, msg=m):
                 c.regles_valides(json.dumps(m).encode())
