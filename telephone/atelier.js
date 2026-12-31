@@ -19,7 +19,7 @@ def choisir(historique):
     return json.dumps(relecture.a_analyser(json.loads(historique)))
 def lire(texte, compte):
     return json.dumps(analyse.analyser(json.loads(texte), compte, NOMS))
-def publier(bilans, garde):
+def publier(bilans, garde, voulu=None):
     global BILANS
     l = sorted(json.loads(bilans), key=lambda b: b["date"])
     BILANS = {b["id"]: b | REPLAYS.get(b["id"], {}) for b in l}
@@ -28,8 +28,10 @@ def publier(bilans, garde):
     objectif, dernier = json.loads(garde)
     suivis = [h for h, _ in collections.Counter(b["heros"] for b in l[-20:]).most_common(2)]
     if comptees:
-        objectif, dernier = analyse.mettre_a_jour(comptees, objectif, dernier, suivis)
+        objectif, dernier = analyse.mettre_a_jour(comptees, objectif, dernier, voulu)
     return json.dumps([{**relecture.parties(l, REGLES, IMAGES, suivis, objectif, dernier), "attendus": suivis}, [objectif, dernier]])
+def suivre(garde, axe):
+    return publier(json.dumps(list(BILANS.values())), garde, axe)
 def detail(numero):
     b = BILANS.get(numero)
     return json.dumps(b and relecture.relire(b, REGLES, IMAGES, (), BILANS.values()))
@@ -79,14 +81,17 @@ let tour = 0;
 let lues = null, prevenir = null;  // une partie demandée trop tôt attend que les bilans soient en mémoire
 const repartir = () => { lues = new Promise(ok => { prevenir = ok; }); };
 repartir();
+// Relu à chaque fois : le joueur a pu choisir un autre point pendant la lecture.
+const objectifGarde = compte => memoire("readonly", async s => await promesse(s("divers").get(`garde-${compte}`)) ?? "[null, null]");
+const garder = (compte, etat, objectif) => memoire("readwrite", async s => { s("divers").put(JSON.stringify(etat), `etat-${compte}`); s("divers").put(JSON.stringify(objectif), `garde-${compte}`); });
 async function lire(compte) {
   const moi = ++tour, encore = () => moi === tour, dire = m => encore() && postMessage({compte, ...m});
   const deja = await memoire("readonly", async s => promesse(s("divers").get(`etat-${compte}`)));
-  if (deja) dire({etat: JSON.parse(deja)});
+  if (deja) { const e = JSON.parse(deja); dire({etat: e.tendances ? e : {...e, objectif: null, dernier: null}}); }  // gardé avant les suivis sur 20 parties
   dire({travail: "Préparation de l'analyse…"});
   const demande = texte(`${API}/players/${compte}/match-history`).then(ok => ({ok}), erreur => ({erreur})), py = await demarrer();
-  const garde = await memoire("readonly", async s => { const [c, v, g] = await Promise.all([promesse(s("bilans").getAllKeys(duCompte(compte))), promesse(s("bilans").getAll(duCompte(compte))), promesse(s("divers").get(`garde-${compte}`))]); return {bilans: new Map(c.map((k, i) => [k, v[i]])), objectif: g ?? "[null, null]"}; });
-  const bilans = new Map([...garde.bilans].filter(([, b]) => b.version === py.version).map(([k, b]) => [k, b.bilan]));
+  const gardes = await memoire("readonly", async s => { const [c, v] = await Promise.all([promesse(s("bilans").getAllKeys(duCompte(compte))), promesse(s("bilans").getAll(duCompte(compte)))]); return new Map(c.map((k, i) => [k, v[i]])); });
+  const bilans = new Map([...gardes].filter(([, b]) => b.version === py.version).map(([k, b]) => [k, b.bilan]));
   let faites = 0, absentes = 0, nouvelles = [];
   if (bilans.size) await publier(false);
   const {ok: historique, erreur} = await demande;
@@ -94,10 +99,10 @@ async function lire(compte) {
   const voulues = JSON.parse(py.appeler("choisir", historique)).reverse();
   nouvelles = voulues.filter(id => !bilans.has(cle(compte, id)));  // les plus récentes d'abord
   async function publier(fini) {
-    const [etat, objectif] = JSON.parse(py.appeler("publier", `[${[...bilans.values()].join(",")}]`, garde.objectif)), json = JSON.stringify(etat);
+    const [etat, objectif] = JSON.parse(py.appeler("publier", `[${[...bilans.values()].join(",")}]`, await objectifGarde(compte)));
     if (!encore()) return;
     prevenir();
-    if (fini) await memoire("readwrite", async s => { s("divers").put(json, `etat-${compte}`); s("divers").put(JSON.stringify(objectif), `garde-${compte}`); });
+    if (fini) await garder(compte, etat, objectif);
     dire({etat, travail: fini ? "" : nouvelles.length ? `${faites} / ${nouvelles.length}` : "Je cherche tes nouvelles parties…", fini, absentes, lues: bilans.size});
   }
   if (bilans.size && !nouvelles.length) await publier(true);
@@ -138,11 +143,12 @@ async function lireReplay(compte, id) {
   return true;
 }
 
-self.onmessage = async ({data: {faire, compte, id, numero}}) => {
+self.onmessage = async ({data: {faire, compte, id, numero, axe}}) => {
   try {
     if (faire === "lire") await lire(compte);
     if (faire === "detail") { const py = await demarrer(); await lues; postMessage({compte, numero, detail: JSON.parse(py.appeler("detail", id))}); }
     if (faire === "replay") { const py = await demarrer(), lu = await lireReplay(compte, id); postMessage({compte, numero, detail: lu ? JSON.parse(py.appeler("detail", id)) : null}); }
+    if (faire === "suivre") { const py = await demarrer(); await lues; const [etat, objectif] = JSON.parse(py.appeler("suivre", await objectifGarde(compte), axe)); await garder(compte, etat, objectif); postMessage({compte, etat}); }
     if (faire === "oublier") { tour++; repartir(); await memoire("readwrite", async s => { s("bilans").clear(); s("divers").clear(); }); }
   } catch (e) {
     console.warn(e);

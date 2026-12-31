@@ -24,8 +24,6 @@ CAISSES, BONUS = 12, 8  # numéro de source des caisses et statues chez Valve ; 
 FACE_A_FACE = {  # à 9 min, comparées aux adversaires de la lane, pas aux coéquipiers
     "souls9": ("net_worth",), "sbires9": ("creep_kills",), "morts9": ("deaths",), "caisses9": ("caisses",),
     "jungle9": ("gold_neutral_creep", "gold_neutral_creep_orbs"), "structures9": ("boss_damage",)}
-# Se comptent en « autant ou plus que la référence, dans tant de parties sur 5 ».
-AU_MOINS = ("structures", "structures9", "caisses9", "souls20")
 ECART_MINIMAL = {"caisses9": 200, "jungle9": 200, "structures9": 500}  # en dessous, c'est du hasard, pas une erreur
 
 
@@ -615,57 +613,97 @@ def profil(bilans):
     return lignes
 
 
-def nouvel_objectif(bilans, dernier=None, suivis=()):
-    """Sur 5 parties des héros que tu travailles : le point faible le plus net, sinon l'erreur la plus fréquente."""
-    if len(bilans) < 3:
+# Un seul point à la fois, suivi sur 20 parties. Ces quatre mesures sont celles qui séparent le mieux les joueurs Eternus des joueurs moins bien classés
+# (31 décembre 2026, 210 parties ranked Eternus et 175 de Seeker à Ritualist). Les morts, elles, sont aussi fréquentes à haut niveau : ce ne sont pas de bons points à suivre.
+SUIVIES = ("caisses9", "jungle9", "souls9", "souls20")
+SERIE, AVANT, DEPART = 20, 40, 10  # parties : la durée d'un suivi ; celles d'avant qui servent de repère, et le moins qu'il en faut.
+# 40 et pas 20 : le point suivi est choisi parce qu'il est bas, il remonte donc un peu tout seul. Avec 20 parties de repère, un « mieux » sur 15 était faux ; avec 40, un sur 25.
+NET, NET_A_PLUSIEURS = 2, 2.6  # erreurs types : en dessous, l'écart peut venir du hasard. Plus sévère quand quatre mesures sont lues d'un coup.
+
+PEU = .3                   # écart type : plus près que ça des joueurs Eternus, il n'y a rien à corriger
+
+
+def a_poids_egal(bilan, axe):
+    """Ta valeur, ramenée au héros moyen : une partie de Haze et une partie de Dynamo se comparent."""
+    import decisions
+    poids = ((decisions.MEILLEURS or {}).get("poids_des_heros") or {}).get(bilan["heros"]) or {}
+    return bilan["mesures"][axe][0] / (poids.get(axe) or 1)
+
+
+def valeurs_de(bilans, axe):
+    return [[b["date"], round(a_poids_egal(b, axe))] for b in bilans if axe in b["mesures"]]
+
+
+def erreur_type(*groupes):
+    return math.sqrt(sum(statistics.variance(g) / len(g) for g in groupes))
+
+
+def sens(avant, apres, net=NET):
+    """1 : mieux, -1 : moins bien, 0 : rien qui dépasse le hasard."""
+    ecart, erreur = statistics.mean(apres) - statistics.mean(avant), erreur_type(avant, apres)
+    return (ecart > 0) - (ecart < 0) if erreur and abs(ecart) >= net * erreur else 0
+
+
+def eternus(axe):
+    import decisions
+    return ((decisions.MEILLEURS or {}).get("eternus") or {}).get(axe)
+
+
+def tendances(bilans):
+    """Tes 20 dernières parties contre celles d'avant (40 au plus), pour chaque mesure suivie. sens vaut None tant qu'il n'y a pas assez de parties d'avant."""
+    lignes = {}
+    for axe in SUIVIES:
+        l = valeurs_de(bilans, axe)
+        points, avant = l[-SERIE:], [v for _, v in l[-SERIE - AVANT:-SERIE]]
+        if len(points) < DEPART:
+            continue
+        valeurs = [v for _, v in points]
+        assez = len(avant) >= DEPART
+        lignes[axe] = {"points": points, "moi": round(statistics.mean(valeurs)), "avant": round(statistics.mean(avant)) if assez else None,
+                       "sens": sens(avant, valeurs, NET_A_PLUSIEURS) if assez else None, "eternus": (eternus(axe) or [None])[0]}
+    return lignes
+
+
+def commencer(bilans, axe):
+    """Suivre ce point à partir de maintenant, ou None s'il n'y a pas assez de parties. La cible : le plus petit progrès que 20 parties peuvent montrer sans doute possible."""
+    avant = [v for _, v in valeurs_de(bilans, axe)[-AVANT:]] if axe in SUIVIES else []
+    if len(avant) < DEPART:
         return None
-    siens, heros = des_siens(ranked_d_abord(bilans), suivis)
-    recents = siens[-30:]
-    forces = profil(recents)
+    moyenne = statistics.mean(avant)
+    visible = NET * math.sqrt(statistics.variance(avant) * (1 / len(avant) + 1 / SERIE))
+    return {"axe": axe, "depuis": bilans[-1]["date"], "depart": round(moyenne), "cible": 10 * round((moyenne + visible) / 10) if moyenne < 1000 else 100 * round((moyenne + visible) / 100)}
+
+
+def nouvel_objectif(bilans, dernier=None):
+    """Le point où tu es le plus loin des joueurs Eternus, si 20 parties suffisent pour voir un progrès."""
     choix = []
-    for k in MORTS:
-        habitude = 5 * statistics.mean(b["mesures"][k][0] for b in recents)
-        if habitude >= 3:  # en dessous, il n'y a pas grand-chose à gagner
-            choix.append((forces.get(k, {}).get("z", 0), -habitude, k,
-                          {"cible": math.floor(habitude * 0.7), "habitude": round(habitude)}))
-    for k in AU_MOINS:
-        paires = [b["mesures"][k] for b in recents if k in b["mesures"]]  # une partie très courte n'a pas de bilan de lane
-        reussites = 5 * statistics.mean(m >= r for m, r in paires) if paires else 5
-        if reussites < 4 and forces.get(k, {}).get("z", 0) <= -.5:
-            choix.append((forces[k]["z"], 0, k, {"cible": round(reussites) + 1, "habitude": round(reussites)}))
-    # Un objectif réussi laisse sa place ; un objectif raté peut revenir.
-    if dernier and dernier["reussi"] and len(choix) > 1:
-        choix = [c for c in choix if c[2] != dernier["axe"]]
-    if not choix:
-        return None
-    _, _, axe, valeurs = min(choix)
-    return {"axe": axe, **valeurs, "depuis": bilans[-1]["date"], "heros": heros}
+    for axe in SUIVIES:
+        o, repere = commencer(bilans, axe), eternus(axe)
+        retard = (repere[0] - o["depart"]) / repere[1] if o and repere else 0
+        if retard >= PEU and o["cible"] <= repere[0]:
+            choix.append((retard, o))
+    if dernier and dernier["sens"] > 0 and len(choix) > 1:  # un point gagné laisse sa place ; un point sans progrès peut revenir
+        choix = [c for c in choix if c[1]["axe"] != dernier["axe"]]
+    return max(choix, key=lambda c: c[0])[1] if choix else None
 
 
 def suivre(bilans, objectif):
-    cases = []
-    for b in [b for b in bilans if b["date"] > objectif["depuis"] and objectif["axe"] in b["mesures"]
-              and (not objectif.get("heros") or b["heros"] in objectif["heros"])][:5]:
-        moi, equipe = b["mesures"][objectif["axe"]]
-        if objectif["axe"] in AU_MOINS:
-            cases.append({"valeur": int(moi >= equipe), "ok": moi >= equipe})
-        else:
-            cases.append({"valeur": moi, "ok": moi <= objectif["cible"] / 5})
-    total = sum(c["valeur"] for c in cases)
-    reussi = total >= objectif["cible"] if objectif["axe"] in AU_MOINS else total <= objectif["cible"]
-    return {"cases": cases, "total": total, "fini": len(cases) == 5, "reussi": reussi}
+    """Où en est le suivi : les parties d'avant, celles d'après, et le bilan quand il y en a 20."""
+    l = valeurs_de(bilans, objectif["axe"])
+    avant, apres = [p for p in l if p[0] <= objectif["depuis"]][-AVANT:], [p for p in l if p[0] > objectif["depuis"]][:SERIE]
+    fini = len(apres) == SERIE
+    return {"avant": avant, "apres": apres, "moyenne": round(statistics.mean(v for _, v in apres)) if apres else None, "fini": fini,
+            "sens": sens([v for _, v in avant], [v for _, v in apres]) if fini and len(avant) >= 2 else None}
 
 
-def mettre_a_jour(bilans, actuel, dernier, suivis=()):
-    """Renvoie (objectif en cours, dernier objectif terminé)."""
-    if actuel and "heros" in actuel and actuel["axe"] in MESURES:  # sans héros, ou sur une mesure retirée : un objectif d'une ancienne version
+def mettre_a_jour(bilans, actuel, dernier, voulu=None):
+    """Renvoie (objectif en cours, dernier objectif terminé). voulu : la mesure que le joueur choisit de suivre ; le compte repart alors de zéro."""
+    dernier = dernier if dernier and "sens" in dernier else None  # avant le 31 décembre 2026, un objectif durait 5 parties
+    if voulu and (o := commencer(ranked_d_abord(bilans), voulu)):
+        return {**o, "voulu": True}, dernier
+    if actuel and "depart" in actuel and actuel["axe"] in SUIVIES:
         s = suivre(bilans, actuel)
         if not s["fini"]:
             return actuel, dernier
-        dernier = {**actuel, "total": s["total"], "reussi": s["reussi"]}
-    return nouvel_objectif(bilans, dernier, suivis), dernier
-
-
-def progres(bilans, axe, combien=20):
-    """[date, toi, la référence] pour la mesure de l'objectif, sur les dernières parties."""
-    return [[b["date"], *(round(v, 1) for v in b["mesures"][axe])] for b in bilans if axe in b["mesures"]][-combien:]
+        dernier = {**actuel, "moyenne": s["moyenne"], "sens": s["sens"] or 0}
+    return nouvel_objectif(ranked_d_abord(bilans), dernier), dernier

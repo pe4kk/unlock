@@ -57,30 +57,17 @@ function riche(texte) {
 }
 
 const fois = n => `${n} fois`;
-const AXES = {
-  structures: {but: o => `Frappe les structures plus que tes coéquipiers dans ${o.cible} parties sur 5`,
-    conseil: "Après un kill ou un combat gagné, tape un Walker ou un Guardian avant de repartir farmer.",
-    avant: o => `D'habitude : ${o.habitude} sur 5.`, total: t => `${t} sur 5`},
-  structures9: {but: o => `En lane, frappe leur Guardian plus qu'ils ne frappent le tien, dans ${o.cible} parties sur 5`,
-    conseil: "Ta wave est poussée ? Tire sur le Guardian avant de partir aux caisses.",
-    avant: o => `D'habitude : ${o.habitude} sur 5.`, total: t => `${t} sur 5`},
-  souls20: {but: o => `Aie plus de souls que tes coéquipiers à 20 min, dans ${o.cible} parties sur 5`,
-    conseil: "Entre deux combats, prends une wave, puis le camp le plus proche. Ne traverse pas la carte les mains vides.",
-    avant: o => `D'habitude : ${o.habitude} sur 5.`, total: t => `${t} sur 5`},
-  caisses9: {but: o => `En lane, casse plus de caisses que tes adversaires dans ${o.cible} parties sur 5`,
-    conseil: "Après 3 min, dès que ta wave est poussée, pars aux caisses et reviens pour la suivante.",
-    avant: o => `D'habitude : ${o.habitude} sur 5.`, total: t => `${t} sur 5`},
-  isolee: {but: o => `Meurs seul en zone ennemie ${fois(o.cible)} au maximum en 5 parties`,
-    conseil: "Avant de passer la moitié de la carte, demande-toi qui peut venir t'aider. Personne ? Attends."},
-  inferiorite: {but: o => `Meurs seul chez eux, contre plusieurs ennemis, ${fois(o.cible)} au maximum en 5 parties`,
-    conseil: "Compte les ennemis visibles avant de te battre. S'il en manque, attends ton équipe."},
-  enchainee: {but: o => `Meurs à peine revenu ${fois(o.cible)} au maximum en 5 parties`,
-    conseil: "En revenant en jeu, rejoins d'abord un allié au lieu de repartir au combat."},
+const AXES = {  // les points suivis sur 20 parties (analyse.SUIVIES)
+  caisses9: {but: (a, b) => `Passe de ${a} à ${b} souls de caisses à 9 min`,
+    conseil: "Après 3 min, dès que ta wave est poussée, pars aux caisses et reviens pour la suivante."},
+  jungle9: {but: (a, b) => `Passe de ${a} à ${b} souls de jungle à 9 min`,
+    conseil: "Dès 2 min, quand ta wave est poussée, prends le petit camp le plus proche et reviens pour la suivante."},
+  souls9: {but: (a, b) => `Passe de ${a} à ${b} souls à 9 min`,
+    conseil: "Tue d'abord ta wave et prends ses orbes. Les caisses et le petit camp, c'est entre deux waves."},
+  souls20: {but: (a, b) => `Passe de ${a} à ${b} souls à 20 min`,
+    conseil: "Entre deux combats, prends une wave, puis le camp le plus proche. Ne traverse pas la carte les mains vides."},
 };
-for (const a of Object.values(AXES)) {
-  a.avant ??= o => `D'habitude : environ ${o.habitude}.`;
-  a.total ??= t => fois(t);
-}
+const butDe = o => AXES[o.axe].but(nombre(o.depart), nombre(o.cible));
 const MESURES = {
   structures: "Dégâts aux structures", degats: "Dégâts aux héros", morts: "Morts",
   isolee: "Morts seul en zone ennemie", inferiorite: "Morts seul chez eux, contre plusieurs", enchainee: "Morts à peine revenu",
@@ -88,7 +75,6 @@ const MESURES = {
   souls9: "Souls à 9 min, sur ta lane", sbires9: "Sbires tués à 9 min, sur ta lane", morts9: "Morts avant 9 min",
   caisses9: "Souls des caisses à 9 min", jungle9: "Souls de jungle à 9 min", structures9: "Dégâts aux structures à 9 min",
 };
-const AU_MOINS = ["structures", "structures9", "caisses9", "souls20"];  // réussi ou raté, partie par partie
 const EN_LANE = ["souls9", "sbires9", "morts9", "caisses9", "jungle9", "structures9"];  // comparées aux adversaires de la lane
 const face = k => EN_LANE.includes(k) ? "tes adversaires" : "tes coéquipiers";
 const PAR_THEME = {
@@ -142,46 +128,73 @@ function trouver(conseil) {
 
 // ---------------------------------------------------------------- objectif
 
-// Les cinq parties de l'objectif : réussies, ratées, à jouer.
+const SERIE = 20;  // comme analyse.SERIE
+// Vingt cases, une par partie jouée depuis le départ.
 function suiviDesParties(d) {
-  const o = d.objectif, suivi = el("ol", "suivi");
-  for (let i = 0; i < 5; i++) {
-    const c = d.suivi.cases[i];
-    const e = el("li", c ? (c.ok ? "ok" : "rate") : "", c ? (AU_MOINS.includes(o.axe) ? (c.ok ? "✓" : "✗") : String(c.valeur)) : String(i + 1));
-    e.setAttribute("aria-label", c ? `Partie ${i + 1} : ${c.ok ? "réussi" : "raté"}` : `Partie ${i + 1} à jouer`);
-    suivi.append(e);
-  }
+  const n = d.suivi.apres.length, suivi = el("div", "suivi", ...Array.from({length: SERIE}, (_, i) => el("i", i < n ? "ok" : "")));
+  suivi.setAttribute("role", "img"); suivi.setAttribute("aria-label", `${n} parties jouées sur ${SERIE}`);
   return suivi;
 }
-function objectif(d, reduit = false) {
+const BILANS = {
+  "1": (a, b) => ["bien", `De ${a} à ${b} en 20 parties : c'est mieux, et le hasard n'explique sans doute pas cet écart.`],
+  "0": (a, b) => ["", `De ${a} à ${b} en 20 parties : pareil qu'avant, ou un écart trop petit pour en être sûr.`],
+  "-1": (a, b) => ["mal", `De ${a} à ${b} en 20 parties : c'est moins bien qu'avant.`],
+};
+function objectif(d) {
   const o = d.objectif, bloc = [];
-  if (d.dernier && !reduit) bloc.push(el("p", d.dernier.reussi ? "resultat bien" : "resultat mal",
-    `Objectif précédent ${d.dernier.reussi ? "réussi" : "raté"} : ${AXES[d.dernier.axe].total(d.dernier.total)}, pour ${AXES[d.dernier.axe].total(d.dernier.cible)} visé.`));
-  if (!o) {
-    return [...bloc, el("p", "sur", "Ton objectif"), el("p", "but", d.nombre >= 3 ? "Rien de net à corriger, continue comme ça" : "Il arrive après 3 parties analysées"),
-      el("p", "", d.nombre >= 3 ? "Je surveille tes prochaines parties et je te préviens si un point faible apparaît."
-        : "Je choisirai le point qui te fait perdre le plus de parties.")];
+  if (d.dernier) {
+    const [classe, texte] = BILANS[d.dernier.sens](nombre(d.dernier.depart), nombre(d.dernier.moyenne));
+    bloc.push(el("p", "sur", "Ton point précédent"), el("p", `resultat ${classe}`, el("b", "", MESURES[d.dernier.axe]), el("br", ""), el("span", "", texte)));
   }
-  const a = AXES[o.axe], jouees = d.suivi.cases.filter(Boolean).length;
-  const but = el("p", "but", a.but(o)), avec = o.heros?.length ? ` Seules tes parties avec ${o.heros.join(" ou ")} comptent.` : "";
-  if (reduit) return [el("p", "sur", "Ton objectif du moment"), but];
-  return [...bloc, el("p", "sur", "Ton objectif"), but, el("p", "", `${a.conseil} ${a.avant(o)}${avec}`), MESURES[o.axe] && lienPour(o.axe, monHeros()) ? el("p", "", "Comment faire : ", lienPour(o.axe, monHeros())) : null,
-    el("div", "avancee", suiviDesParties(d), el("span", "", jouees ? `${jouees} partie${jouees > 1 ? "s" : ""} sur 5` : "Tes 5 prochaines parties"))];
+  if (!o) {
+    return [...bloc, el("p", "sur", "Ton point à travailler"), el("p", "but", d.nombre >= 10 ? "Rien de net à corriger, continue comme ça" : "Il arrive après 10 parties analysées"),
+      el("p", "", d.nombre >= 10 ? "Tes souls sont proches de celles des joueurs Eternus. Je continue de regarder tes prochaines parties."
+        : "Avant, je ne connais pas assez ton niveau de départ.")];
+  }
+  const n = d.suivi.apres.length, lien = lienPour(o.axe, monHeros()), repere = d.tendances?.[o.axe]?.eternus;
+  return [...bloc, el("p", "sur", "Ton point à travailler, sur 20 parties"), el("p", "but", butDe(o)), el("p", "", el("span", "", AXES[o.axe].conseil), " ", repere ? el("span", "", `Les joueurs Eternus sont vers ${nombre(10 * Math.round(repere / 10))}.`) : null), lien ? el("p", "", "Comment faire : ", lien) : null,
+    el("div", "avancee", suiviDesParties(d), el("span", "", n ? `${n} sur 20, moyenne ${nombre(d.suivi.moyenne)}` : "Ça commence à ta prochaine partie"))];
 }
-// La mesure de l'objectif, partie après partie : est-ce que ça monte ?
+// Le point suivi, partie après partie : avant le départ, puis depuis. La place des parties à jouer reste vide.
 function progres(d) {
-  const l = d.progres ?? [], k = d.objectif?.axe;
-  if (!k || l.length < 5) return null;
-  const W = innerWidth < 700 ? 360 : 760, H = 190, g = 46, r = 104, max = Math.max(...l.flatMap(q => [q[1], q[2]]), 1) * 1.08, X = i => g + (W - g - r) * i / (l.length - 1), Y = v => 14 + (H - 44) * (1 - v / max);
-  const moitie = Math.floor(l.length / 2), moyenne = q => q.reduce((n, x) => n + x[1], 0) / q.length, [avant, apres] = [moyenne(l.slice(0, moitie)), moyenne(l.slice(-moitie))], gain = AU_MOINS.includes(k) ? apres / Math.max(avant, .1) : avant / Math.max(apres, .1);
-  const s = trait("svg", {viewBox: `0 0 ${W} ${H}`, class: "courbe", role: "img", "aria-label": `${MESURES[k]}, sur tes ${l.length} dernières parties : ${valeur(k, avant)} en moyenne au début, ${valeur(k, apres)} à la fin`});
-  const pas = [1, 2, 2.5, 5].flatMap(x => [.1, 1, 10, 100, 1000, 10000].map(d => x * d)).sort((a, b) => a - b).find(x => max / x <= 4);
-  for (let v = 0; v <= max; v += pas) s.append(trait("line", {x1: g, x2: W - r, y1: Y(v), y2: Y(v), class: "grille"}), texteSvg(valeur(k, pas < 1 ? v : Math.round(v)), g - 8, Y(v) + 4, {"text-anchor": "end", class: "axe"}));
-  for (const [i, c] of [[2, COULEURS.allie], [1, COULEURS.toi]]) s.append(trait("polyline", {points: l.map((q, n) => `${X(n)},${Y(q[i])}`).join(" "), fill: "none", stroke: c, "stroke-width": 2, "stroke-linejoin": "round"}));
-  l.forEach((q, n) => { const c = trait("circle", {cx: X(n), cy: Y(q[1]), r: 4, fill: COULEURS.toi}); c.append(trait("title", {}, `${jour({date: q[0]})} : ${valeur(k, q[1])}, contre ${valeur(k, q[2])}`)); s.append(c); });
-  const [moi, eux] = l.at(-1).slice(1), ecart = Math.abs(Y(moi) - Y(eux)) < 18 ? (moi >= eux ? 1 : -1) * 9 : 0;
-  s.append(texteSvg("Toi", W - r + 10, Y(moi) + 4 - ecart, {"text-anchor": "start", class: "axe fort"}), texteSvg(EN_LANE.includes(k) ? "En face" : "Coéquipiers", W - r + 10, Y(eux) + 4 + ecart, {"text-anchor": "start", class: "axe"}), texteSvg("la plus ancienne", g, H - 6, {"text-anchor": "start", class: "axe"}), texteSvg("la dernière", W - r, H - 6, {"text-anchor": "end", class: "axe"}));
-  return el("section", "tuile large", el("h3", "", `Tes progrès : ${MESURES[k][0].toLowerCase()}${MESURES[k].slice(1)}`), el("p", "", `${gain >= 1.25 ? "Ça avance" : gain >= 1.08 ? "Un peu mieux, mais ça varie trop d'une partie à l'autre pour en être sûr" : "Pas encore de progrès"} : ${valeur(k, Math.round(avant))} en moyenne sur les ${moitie} parties les plus anciennes, ${valeur(k, Math.round(apres))} sur les ${moitie} dernières.`), el("div", "graphique", s));
+  const o = d.objectif;
+  if (!o || !d.suivi?.avant?.length) return null;
+  const avant = d.suivi.avant.slice(-SERIE), apres = d.suivi.apres, petit = innerWidth < 700;
+  const W = petit ? 360 : 760, H = petit ? 210 : 200, g = 50, r = petit ? 12 : 16, total = avant.length + SERIE, max = Math.max(o.cible, ...avant.map(p => p[1]), ...apres.map(p => p[1])) * 1.08, bas = Math.min(o.depart, ...avant.map(p => p[1]), ...apres.map(p => p[1])), min = bas > max * .4 ? bas * .92 : 0;
+  const X = i => g + 8 + (W - g - r - 16) * i / (total - 1), Y = v => 26 + (H - 56) * (1 - (v - min) / (max - min)), milieu = (X(avant.length - 1) + X(avant.length)) / 2;
+  const s = trait("svg", {viewBox: `0 0 ${W} ${H}`, class: "courbe", role: "img", "aria-label": `${MESURES[o.axe]}, partie après partie : départ ${nombre(o.depart)}, cible ${nombre(o.cible)}`});
+  const pas = [1, 2, 2.5, 5].flatMap(x => [10, 100, 1000, 10000].map(k => x * k)).sort((a, b) => a - b).find(x => (max - min) / x <= 4);
+  for (let v = Math.ceil(min / pas) * pas; v <= max; v += pas) s.append(trait("line", {x1: g, x2: W - r, y1: Y(v), y2: Y(v), class: "grille"}), texteSvg(nombre(v), g - 8, Y(v) + 4, {"text-anchor": "end", class: "axe"}));
+  const niveau = (v, a, b, couleur, tirets) => trait("line", {x1: a, x2: b, y1: Y(v), y2: Y(v), stroke: couleur, "stroke-width": 2, ...(tirets ? {"stroke-dasharray": "6 5"} : {})});
+  s.append(trait("line", {x1: milieu, x2: milieu, y1: 20, y2: H - 28, class: "grille"}), niveau(o.depart, g, milieu, COULEURS.neutre), niveau(o.cible, milieu, W - r, COULEURS.toi, true));
+  if (apres.length) s.append(niveau(d.suivi.moyenne, milieu, X(avant.length + apres.length - 1) + 6, COULEURS.toi));
+  for (const [l, i0, couleur] of [[avant, 0, COULEURS.neutre], [apres, avant.length, COULEURS.toi]]) l.forEach(([quand, v], i) => {
+    const c = trait("circle", {cx: X(i0 + i), cy: Y(v), r: 4, fill: couleur, ...(i0 ? {} : {"fill-opacity": .6})}); c.append(trait("title", {}, `${jour({date: quand})} : ${nombre(v)}`)); s.append(c); });
+  s.append(texteSvg(`Cible ${nombre(o.cible)}`, W - r, Y(o.cible) - 8, {"text-anchor": "end", class: "axe fort"}), texteSvg(`Avant : ${nombre(o.depart)}`, g, 14, {"text-anchor": "start", class: "axe"}), texteSvg("Tes 20 parties", W - r, H - 8, {"text-anchor": "end", class: "axe"}), texteSvg("Tes parties d'avant", g, H - 8, {"text-anchor": "start", class: "axe"}));
+  return el("section", "tuile large", el("h3", "", MESURES[o.axe]), el("p", "note", "Un point par partie. Je donne le bilan à la vingtième : avant, une ou deux bonnes parties suffiraient à te tromper."), el("div", "graphique", s));
+}
+// Les 20 dernières parties contre celles d'avant, pour chaque point que l'on peut suivre.
+const SENS = {"1": ["bien", "En hausse"], "0": ["", "Pas de vrai changement"], "-1": ["mal", "En baisse"]};
+function petiteCourbe(l) {
+  const W = 200, H = 44, v = l.points.map(p => p[1]), min = Math.min(...v), max = Math.max(...v, min + 1), X = i => 5 + (W - 10) * i / (v.length - 1), Y = x => 6 + (H - 12) * (1 - (x - min) / (max - min));
+  const s = trait("svg", {viewBox: `0 0 ${W} ${H}`, class: "petite-courbe", "aria-hidden": "true"});
+  s.append(trait("polyline", {points: v.map((x, i) => `${X(i)},${Y(x)}`).join(" "), fill: "none", stroke: COULEURS.toi, "stroke-width": 2, "stroke-linejoin": "round"}), trait("circle", {cx: X(v.length - 1), cy: Y(v.at(-1)), r: 4, fill: COULEURS.toi}));
+  return s;
+}
+function tendances(d) {
+  const T = Object.entries(d.tendances ?? {});
+  if (!T.length) return null;
+  const compare = T.some(([, l]) => l.sens != null), bouge = n => T.filter(([, l]) => l.sens === n).map(([k]) => el("li", "", MESURES[k]));
+  const ligne = ([k, l]) => {
+    const [classe, mot] = l.sens == null ? ["", "Pas assez de parties avant pour comparer"] : SENS[l.sens], suivi = d.objectif?.axe === k;
+    const choisir = window.suivreUnPoint && !suivi ? bouton("second", e => { e.currentTarget.disabled = true; e.currentTarget.textContent = "C'est noté"; window.suivreUnPoint(k); }, "Suivre ce point") : null;
+    choisir?.setAttribute("aria-label", `Suivre ce point : ${MESURES[k]}`);
+    return el("li", "", el("h4", "", MESURES[k]), petiteCourbe(l), el("p", "chiffres", el("b", "", nombre(l.moi)), l.avant != null ? el("small", "", `Avant : ${nombre(l.avant)}`) : null, l.eternus ? el("small", "", `Eternus : ${nombre(l.eternus)}`) : null), el("p", classe, mot), suivi ? el("p", "or", "Ton point à travailler") : choisir);
+  };
+  const dit = !compare ? "Il faut 30 parties pour voir une tendance." : bouge(1).length ? "Tu progresses :" : bouge(-1).length ? "Ça baisse :" : "Rien n'a vraiment bougé sur tes 20 dernières parties.";
+  return el("section", "tuile large tendances", el("h3", "", "Tes tendances"), el("p", "", dit), compare && (bouge(1).length || bouge(-1).length) ? el("ul", "", ...(bouge(1).length ? bouge(1) : bouge(-1))) : null,
+    d.objectif && !d.objectif.voulu ? el("p", "", "Là où tu es le plus loin des joueurs Eternus : ", el("b", "", MESURES[d.objectif.axe])) : null, el("ol", "", ...T.map(ligne)),
+    plier("tendances", "D'où viennent ces chiffres", el("p", "note", "Tes 20 dernières parties, comparées aux 40 d'avant au plus. Chaque héros farme plus ou moins vite : tout est ramené à un héros moyen."), el("p", "note", "Ces quatre chiffres sont ceux qui séparent le mieux les joueurs Eternus des autres. Le nombre de morts, lui, est à peu près le même à tous les niveaux. C'est un lien, pas une preuve : ils ont aussi plus de souls parce qu'ils jouent mieux partout."), window.suivreUnPoint ? el("p", "note", "Choisir un autre point remet le compte des 20 parties à zéro.") : null));
 }
 
 // ---------------------------------------------------------------- morts
@@ -229,7 +242,7 @@ function carteDesMorts(p, choisir) {
 }
 // La cause qui revient dans une partie, et le conseil le plus donné pour elle.
 function revient(liste) {
-  // Après la partie, le même compte que l'objectif : m.erreurs. En direct, la première cause de chaque mort.
+  // Après la partie, le même compte que le profil : m.erreurs. En direct, la première cause de chaque mort.
   const places = ["isolee", "inferiorite", "enchainee"], causes = m => m.erreurs ? [...m.erreurs, ...m.points.map(cause).filter(k => !places.includes(k))] : m.points.slice(0, 1).map(cause);
   const de = k => liste.filter(m => causes(m).includes(k));
   const k = [...new Set(liste.flatMap(causes))].filter(k => COMPTEUR[k]).sort((a, b) => de(b).length - de(a).length)[0];
@@ -642,7 +655,7 @@ function farm(p) {
 }
 // La page d'une partie tient en deux temps : la consigne avec sa scène et le résumé se lisent tout de suite ; le reste attend, une rubrique fermée par sujet.
 function partie(p, q) {
-  return [p.comptee ? null : el("p", "note", "Partie spéciale ou non comptée : elle n'entre pas dans ton profil ni dans ton objectif."),
+  return [p.comptee ? null : el("p", "note", "Partie spéciale ou non comptée : elle n'entre pas dans ton profil ni dans ton suivi."),
     aRetenir(p, q), global(p), attendreLeReplay(p), pourquoiRevoir(p, q), choix(p), mortsDeLaPartie(p), phases(p), farm(p),
     dansLaPartie("chiffres", "Tous les chiffres de la partie", 0, preuves(p, q), courbe(p), ...details(p))].filter(Boolean);
 }
@@ -765,15 +778,15 @@ function profil(d) {
   const AVIS = {fort: ["bien", "point fort"], faible: ["mal", "point faible"], moyen: ["", "dans la moyenne"]};
   const table = el("table", "", el("thead", "", el("tr", "", ...["", "Toi", "Eux", ""].map(t => el("th", "", t)))), el("tbody", "", ...cles.map(k => {
     const q = P[k], [classe, mot] = AVIS[q.avis];
-    return el("tr", "", el("td", "", MESURES[k]), el("td", "", valeur(k, q.moi)), el("td", "", valeur(k, q.equipe)), el("td", classe, k === but ? `${mot}, ton objectif` : mot));
+    return el("tr", "", el("td", "", MESURES[k]), el("td", "", valeur(k, q.moi)), el("td", "", valeur(k, q.equipe)), el("td", classe, k === but ? `${mot}, ton point à travailler` : mot));
   })));
   const suivi = h => d.onglets.some(o => o.heros && !o.autre && o.titre === h);  // les héros que tu travailles d'abord
   const pas = Object.entries(d.pas ?? {}).filter(([h]) => d.reperes?.[h]).sort((a, b) => (b[0] === monHeros()) - (a[0] === monHeros()) || suivi(b[0]) - suivi(a[0]) || b[1].parties - a[1].parties).slice(0, 2);
-  return [el("h2", "", "Ton profil"), progres(d),
+  return [progres(d), tendances(d), el("h2", "", "Ton profil"),
     tous.length > 1 ? el("div", "tri-heros", ...tous.map((g, i) => choisir("qui", i, d.images?.heros?.[g.nom] ? portrait(g.nom, 30) : null, g.nom, el("small", "", String(g.periodes[0].nombre))))) : null,
     groupe.periodes.length > 1 ? el("div", "ranger tri-resultat", ...groupe.periodes.map((q, i) => choisir("quand", i, i ? `Les ${q.nombre} dernières` : "Toutes"))) : null,
     el("p", "note", `${groupe.nom ? `${groupe.nom}, ` : ""}${pluriel(n, "partie")}.`, d.ranked ? " Seulement tes parties ranked." : ""),
-    el("div", "tuiles", tuile(bas, bas === but ? "À surveiller : ton objectif" : net(bas, "faible") ? "Ton point faible" : "Le plus à surveiller", "faible"), tuile(haut, net(haut, "fort") ? "Ton point fort" : "Ce que tu fais le mieux", "fort")),
+    el("div", "tuiles", tuile(bas, bas === but ? "À surveiller : ton point à travailler" : net(bas, "faible") ? "Ton point faible" : "Le plus à surveiller", "faible"), tuile(haut, net(haut, "fort") ? "Ton point fort" : "Ce que tu fais le mieux", "fort")),
     plier("profil", `Voir les ${cles.length} mesures`, el("div", "table", table), el("p", "note", "Moyennes par partie. « Eux » : tes adversaires de lane pour les chiffres à 9 min, tes coéquipiers pour les autres. Sauf pour les morts, leurs chiffres sont ramenés à ton héros : certains frappent naturellement plus les structures.")),
     pas.length ? plier("pas", "Bonus : tes déplacements", el("div", "tuiles paires", ...pas.map(([h, m]) => deplacements(m, h, m.parties)))) : null].filter(Boolean);
 }
@@ -783,7 +796,7 @@ function raccourcis(d) {
   const versPage = nom => () => { retour = null; aller(nom); enHaut(0); };
   const n = el("nav", "deux-pages", ...[["parties", "Parties"], ["profil", "Profil et objectif"]].map(([nom, titre]) => { const b = bouton("", versPage(nom), titre); b.dataset.page = nom; return b; }));
   n.setAttribute("aria-label", "Tes parties");
-  return [n, d.objectif ? bouton("but-court", versPage("profil"), el("span", "", el("small", "", "Ton objectif"), el("b", "", AXES[d.objectif.axe].but(d.objectif))), suiviDesParties(d)) : null].filter(Boolean);
+  return [n, d.objectif ? bouton("but-court", versPage("profil"), el("span", "", el("small", "", "Ton point à travailler"), el("b", "", butDe(d.objectif))), suiviDesParties(d)) : null].filter(Boolean);
 }
 
 // ---------------------------------------------------------------- conseils
@@ -1360,7 +1373,7 @@ async function actualiser() {
   $("message").title = d.maj ? `Vérifié à ${d.maj}` : "";
   $("message").className = d.direct?.partie ? "direct" : "";
   if (!d.parties) return;
-  const contenu = JSON.stringify([d.objectif, d.profils, d.progres, d.dernier, d.suivi, d.profil, d.farm, d.pas, d.parties, d.toutes, d.onglets, d.images, d.direct, d.parties.length ? 0 : d.message]);
+  const contenu = JSON.stringify([d.objectif, d.profils, d.tendances, d.dernier, d.suivi, d.profil, d.farm, d.pas, d.parties, d.toutes, d.onglets, d.images, d.direct, d.parties.length ? 0 : d.message]);
   if (contenu === vu) return;
   if (/^carnet/.test(ouvert)) await chargerCarnet(ouvert).catch(() => { /* la page propose de réessayer */ });  // rechargée ici : elle doit retrouver sa place
   for (const id in PARTIES) delete PARTIES[id];  // leurs conseils ont pu changer
