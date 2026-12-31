@@ -1,0 +1,86 @@
+[
+ {
+  "titre": "Dasher au début et à la fin de Burrow",
+  "quoi_faire": "Tu ne peux pas dasher sous terre, mais tu peux le faire juste en entrant et juste en sortant. Garde deux stamina : tu arrives plus vite sur l'ennemi, ou tu pars plus loin.",
+  "erreur": "Dépenser toute ta stamina avant d'utiliser Burrow.",
+  "pour": ["participation", "morts"],
+  "sources": [{"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 47, "quoi": "un dash en entrant"}, {"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 55, "quoi": "un autre en sortant"}, {"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 90, "quoi": "pour fuir en fin de partie"}, {"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 597, "quoi": "puis un slide"}],
+  "details": "Après le dash de sortie, enchaîne un slide pour garder ton élan.",
+  "groupe": "Attaquer",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["signe dash", "Dash en entrant", "Juste après avoir lancé Burrow"], ["Burrow", "Avance sous terre", "Pas de dash ici"], ["signe dash", "Dash en sortant", "Puis un slide"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Monter une corde directement depuis Burrow",
+  "quoi_faire": "Mets la touche d'annulation des compétences sur ta touche de saut. Sous une corde, garde-la enfoncée : tu sors de terre en montant déjà.",
+  "erreur": "Sortir de Burrow, attendre la fin du mouvement, puis prendre la corde.",
+  "pour": ["participation", "morts"],
+  "sources": [{"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 412, "quoi": "changer la touche"}, {"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 427, "quoi": "sortir en montant"}, {"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 442, "quoi": "suivre, buff du pont, fuite"}],
+  "details": "Tu gagnes environ une seconde et demie, pour suivre un ennemi, prendre un buff du pont ou fuir. La sortie de terre fait quand même ses dégâts.",
+  "groupe": "Réglages",
+  "niveau": "avance",
+  "schema": {"type": "suite", "etapes": [["Burrow", "Arrive sous la corde", "Toujours sous terre"], ["signe saut", "Garde saut enfoncé", "La même touche annule Burrow"], ["signe vitesse", "Tu montes déjà", "Une seconde et demie gagnée"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Sortir de Burrow, dasher et parer",
+  "quoi_faire": "Beaucoup de joueurs viennent te frapper quand tu es sous terre. Prépare-toi : sors, fais un dash et pare aussitôt. Leur mêlée lourde se retourne contre eux.",
+  "erreur": "Rester sous terre et prendre deux ou trois mêlées.",
+  "pour": ["morts", "degats"],
+  "sources": [{"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 607, "quoi": "le dash, puis la parade"}, {"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 638, "quoi": "ils aiment te frapper sous terre"}, {"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 676, "quoi": "parer en sortant"}],
+  "details": "Contre plusieurs héros de mêlée, Rebuttal rend la parade encore plus utile. La vidéo date du 29 octobre : pas revérifié en partie depuis.",
+  "groupe": "Survivre",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Burrow", "Il s'approche pour frapper", "Tu le vois venir"], ["signe dash", "Sors et dashe", "D'un seul geste"], ["Rebuttal", "Pare tout de suite", "Il est stun"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Attraper un ennemi au-dessus ou en dessous avec Combo",
+  "quoi_faire": "Combo va bien plus loin en hauteur que sur les côtés. Mets-toi à l'étage d'en dessous, ou sous un toit, et attrape celui qui se croit hors de portée.",
+  "erreur": "Courir de face vers un ennemi qui te voit arriver.",
+  "pour": ["participation"],
+  "sources": [{"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 777, "quoi": "plus loin en hauteur"}, {"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 790, "quoi": "même sans le voir"}, {"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 809, "quoi": "toujours ramené devant toi"}],
+  "details": "Il arrive toujours devant toi : choisis où tu regardes avant de lancer Combo.",
+  "groupe": "Attaquer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Burrow", "Approche sous terre", "À l'étage d'en dessous"], ["Combo", "Attrape-le au-dessus", "La portée est plus grande en hauteur"], ["Combo", "Il est devant toi", "Loin de ses alliés"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Faire une roulade, puis Combo, pour ramener l'ennemi derrière toi",
+  "quoi_faire": "Une roulade retourne ton personnage. Lance Combo aussitôt : l'ennemi arrive derrière toi, vers ton équipe, ou hors du téléporteur qu'il allait prendre.",
+  "erreur": "Le tenir devant toi, au milieu de ses alliés.",
+  "pour": ["participation"],
+  "sources": [{"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 823, "quoi": "la roulade, puis Combo"}, {"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 842, "quoi": "sortir quelqu'un du téléporteur"}, {"titre": "Mo & Krill tech guide (Palmer)", "video": "EqKO0szcXc4", "date": "2026-10-29", "seconde": 881, "quoi": "l'emmener en sautant"}],
+  "details": "Il faut le faire vite : la cible doit encore être à portée. En sautant pendant Combo, tu peux aussi l'emmener un peu, par exemple dans le coup du Walker.",
+  "groupe": "Combo",
+  "niveau": "avance",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu tiens Haze à côté de Seven.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 55, 55], ["ennemi", 55, 48, "Haze"], ["ennemi", 61, 43, "Seven"], ["allie", 52, 72, "Vindicta"]], "fleches": [["tir ennemi", 60, 45.5, 56.5, 52]]}, {"ton": "bien", "legende": "Haze est ramenée derrière toi, vers Vindicta.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 55, 55], ["ennemi", 54, 63, "Haze"], ["ennemi", 61, 40, "Seven"], ["allie", 50, 75, "Vindicta"]], "fleches": [["tir allie", 51, 72.5, 53.3, 66]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Utiliser tes stuns l'un après l'autre",
+  "quoi_faire": "Lance Slowing Hex, attends qu'il se termine, puis Sand Blast, puis Burrow ou Combo. S'ils ont Dispel Magic, ils ne peuvent en retirer qu'un seul.",
+  "erreur": "Tout lancer en même temps : un seul objet enlève tout.",
+  "pour": ["participation"],
+  "sources": [{"titre": "Permastun Mo & Krill (Jimmymacawoo)", "video": "4mHoZsW4IPk", "date": "2026-12-19", "seconde": 226, "quoi": "l'un après l'autre"}, {"titre": "Permastun Mo & Krill (Jimmymacawoo)", "video": "4mHoZsW4IPk", "date": "2026-12-19", "seconde": 233, "quoi": "un seul peut être retiré"}, {"titre": "Permastun Mo & Krill (Jimmymacawoo)", "video": "4mHoZsW4IPk", "date": "2026-12-19", "seconde": 360, "quoi": "viser leur meilleur joueur"}],
+  "details": "Choisis leur meilleur joueur, même si tu meurs ensuite. Slowing Hex n'a pas de meilleurs chiffres que les objets du même prix sur Mo et Krill : prends-le pour cet enchaînement, pas pour lui-même.",
+  "groupe": "Combat",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Slowing Hex", "D'abord l'objet", "Attends qu'il finisse"], ["Sand Blast", "Puis Sand Blast", "Il ne peut plus tirer"], ["Combo", "Puis Combo", "Ton équipe a eu le temps d'arriver"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Traverser les égouts avec Burrow pour farmer",
+  "quoi_faire": "Avec Burrow au maximum, passe sous la carte entre deux waves : tu casses les caisses et tues les rats en les traversant, plus vite que les autres héros.",
+  "erreur": "Prendre les camps dont ton carry a besoin.",
+  "pour": ["souls20"],
+  "sources": [{"titre": "Mo & Krill secret farm (Incon)", "video": "6g94tkUJqmQ", "date": "2026-12-12", "seconde": 0, "quoi": "sous la carte, plus vite"}, {"titre": "Mo & Krill secret farm (Incon)", "video": "6g94tkUJqmQ", "date": "2026-12-12", "seconde": 533, "quoi": "les rats font des dégâts"}, {"titre": "Mo & Krill secret farm (Incon)", "video": "6g94tkUJqmQ", "date": "2026-12-12", "seconde": 783, "quoi": "sans prendre le farm des autres"}],
+  "details": "Les rats font des dégâts : sors s'ils sont trop nombreux. À très haut rang, 81 % des Mo et Krill montent Burrow au maximum en premier (décembre 2026). Le gain exact en souls n'est pas mesuré.",
+  "groupe": "Farmer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["vague", "Pousse ta wave", "La suivante arrive dans 30 secondes"], ["Burrow", "Descends et traverse", "Caisses et rats"], ["signe sortie", "Ressors près d'une lane", "Pour la wave suivante"]]},
+  "revu": "2026-12-22"
+ }
+]

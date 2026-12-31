@@ -55,8 +55,8 @@
   "quoi_faire": "Touche avec Crow Familiar au début de l'échange, puis tire. La cible perd de la vie et de la résistance aux balles, et avec le premier point, elle se soigne moins.",
   "erreur": "Le garder pour finir un ennemi : ses dégâts dépendent de la vie qu'il lui reste.",
   "pour": ["degats", "souls9"],
-  "sources": [{"titre": "How to Play Vindicta (TheBrakeTrain)", "video": "rJsQ8a33RvU", "date": "2026-11-12", "seconde": 68, "quoi": "ce que fait le corbeau"}, {"titre": "How to Play Vindicta (TheBrakeTrain)", "video": "rJsQ8a33RvU", "date": "2026-11-12", "seconde": 92, "quoi": "avant de s'engager"}],
-  "details": "Il fait donc le plus mal sur un ennemi plein de vie et résistant. Pour finir, c'est Assassinate qui convient.",
+  "sources": [{"titre": "How to Play Vindicta (TheBrakeTrain)", "video": "rJsQ8a33RvU", "date": "2026-11-12", "seconde": 68, "quoi": "ce que fait le corbeau"}, {"titre": "How to Play Vindicta (TheBrakeTrain)", "video": "rJsQ8a33RvU", "date": "2026-11-12", "seconde": 92, "quoi": "avant de s'engager"}, {"titre": "Another broken Vindicta build (Cashcoryy)", "video": "4KNbNxAob08", "date": "2026-12-19", "seconde": 172, "quoi": "plus de dégâts sur une cible pleine de vie"}, {"titre": "Another broken Vindicta build (Cashcoryy)", "video": "4KNbNxAob08", "date": "2026-12-19", "seconde": 226, "quoi": "15 secondes avec deux points"}],
+  "details": "Il fait donc le plus mal sur un ennemi plein de vie et résistant. Avec deux points, il revient en 15 secondes environ. Pour finir, c'est Assassinate qui convient.",
   "groupe": "Trades",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["Crow Familiar", "Crow Familiar d'abord", "Sur un ennemi plein de vie"], ["signe balle", "Tire", "Il résiste moins aux balles"], ["Assassinate", "Puis Assassinate", "Sous la moitié de sa vie"]]},
@@ -73,5 +73,18 @@
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["signe saut", "Il monte avec l'air", "Garde ton viseur dessus"], ["signe balle", "Tire", "Il tombe, stun"], ["Crow Familiar", "Enchaîne", "Avant qu'il touche le sol"]]},
   "revu": "2026-12-22"
+ },
+ {
+  "titre": "Regarder les Sinner's Sacrifice pour finir celui qui les frappe",
+  "quoi_faire": "À partir de 8 min, passe près des Sinner's Sacrifice de la carte et écoute : les coups s'entendent. Celui qui en frappe une perd de la vie à chaque coup, et ton Assassinate chargé peut le finir.",
+  "erreur": "Tirer dès que tu entends les coups : attends les derniers, il aura moins de vie.",
+  "pour": ["participation", "souls20"],
+  "sources": [{"titre": "Another broken Vindicta build (Cashcoryy)", "video": "4KNbNxAob08", "date": "2026-12-19", "seconde": 970, "quoi": "toujours regarder s'il y a quelqu'un"}, {"titre": "Another broken Vindicta build (Cashcoryy)", "video": "4KNbNxAob08", "date": "2026-12-19", "seconde": 987, "quoi": "peu de vie, même les plus solides"}, {"titre": "Another broken Vindicta build (Cashcoryy)", "video": "4KNbNxAob08", "date": "2026-12-19", "seconde": 934, "quoi": "on l'entend"}],
+  "details": "Chaque coup coûte 80 dégâts et 1 % de la vie maximale. C'est surtout vrai en début de partie, quand peu de joueurs ont acheté de la vie.",
+  "groupe": "Attaquer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["machine", "Écoute et regarde", "Autour de la machine"], ["signe goutte", "Il perd de la vie", "À chaque coup"], ["Assassinate", "Tire à la fin", "Bien chargé"]]},
+  "revu": "2026-12-22",
+  "phase": ["mid", "late"]
  }
 ]

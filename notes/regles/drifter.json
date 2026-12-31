@@ -69,7 +69,7 @@
   "groupe": "Objectifs",
   "niveau": "intermediaire",
   "phase": ["mid", "late"],
-  "schema": {"type": "suite", "etapes": [["signe croix", "20 s avant le Rift", "Il vous manque un joueur ou des ults"], ["Drifter", "Pars à deux", "Vers un Walker loin du Rift"], ["walker", "Défenseur, puis Walker", "Repars avant leur retour"]]},
+  "schema": {"type": "suite", "etapes": [["signe rate", "20 s avant le Rift", "Il vous manque un joueur ou des ults"], ["Drifter", "Pars à deux", "Vers un Walker loin du Rift"], ["walker", "Défenseur, puis Walker", "Repars avant leur retour"]]},
   "revu": "2026-12-22"
  }
 ]
