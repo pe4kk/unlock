@@ -508,6 +508,27 @@ function consigne(p, dit = "", avecScene = false) {
   bloc.append(statut, suiteAvis?.demande(p) ?? "", annuler ?? "");
   return bloc;
 }
+// La consigne de la partie d'avant a-t-elle été suivie dans celle-ci ? Rien si la situation ne s'est pas présentée, ou si les données ne peuvent pas le dire (relecture.tenue).
+// Par sujet : une fois et suivie, une fois et pas suivie, toujours, jamais, parfois. n : les fois où elle pouvait l'être ; ok : celles où elle l'a été.
+const TENUE = {
+  vies: [() => "Ta vie a été basse une fois, et tu t'es soigné avant de te battre.", () => "Ta vie a été basse une fois, et un combat a commencé avant que tu te soignes.", n => `Ta vie a été basse ${n} fois, et tu t'es soigné à chaque fois avant de te battre.`, n => `Ta vie a été basse ${n} fois, et un combat a commencé à chaque fois avant que tu te soignes.`, (n, ok) => `Ta vie a été basse ${n} fois. Tu t'es soigné avant de te battre ${ok} fois sur ${n}.`],
+  seul: [() => "Tu as été seul chez eux une fois, et tu es reparti en quelques secondes.", () => "Tu as été seul chez eux une fois, et tu y es resté trop longtemps.", n => `Tu as été seul chez eux ${n} fois, et tu es reparti à chaque fois en quelques secondes.`, n => `Tu as été seul chez eux ${n} fois, et tu y es resté à chaque fois trop longtemps.`, (n, ok) => `Tu as été seul chez eux ${n} fois. Tu es reparti en quelques secondes ${ok} fois sur ${n}.`],
+  structure: [() => "Une structure était prenable une fois : vous l'avez prise, ou tu as poussé la wave.", () => "Une structure était prenable une fois, et vous ne l'avez pas prise.", n => `Une structure était prenable ${n} fois : à chaque fois, vous l'avez prise ou tu as poussé la wave.`, n => `Une structure était prenable ${n} fois, et vous n'en avez pris aucune.`, (n, ok) => `Une structure était prenable ${n} fois. Vous l'avez prise, ou tu as poussé la wave, ${ok} fois sur ${n}.`],
+};
+function tenue(p) {
+  const c = p.tenue && consigneDe(p.tenue.avant).c, l = c?.verifiable && p.tenue.faits[c.sujet];
+  if (!l) return null;
+  const n = l.length, ok = l.filter(x => x[1]).length;
+  return {c, rates: l.filter(x => !x[1]).map(x => x[0]), texte: TENUE[c.sujet][n === 1 ? 1 - ok : ok === n ? 2 : ok ? 4 : 3](n, ok), titre: ok === n ? "Ta consigne d'avant : tenue" : ok ? `Ta consigne d'avant : tenue ${ok} fois sur ${n}` : "Ta consigne d'avant : pas tenue"};
+}
+function consigneTenue(p) {
+  const t = tenue(p);
+  if (!t) return null;
+  const scene = s => { const i = (p.choix ?? []).findIndex(c => !c.bien && Math.abs((c.heure ?? c.t) - s) <= 45); return i < 0 ? horloge(s) : bouton("lien", () => versChoix(i), horloge(s)); };
+  return dansLaPartie("tenue", t.titre, 0, el("p", "", el("b", "", t.c.phrase)), el("p", "", t.texte),
+    t.rates.length ? el("p", "", "À revoir : ", ...t.rates.slice(0, 6).flatMap((s, i) => i ? [", ", scene(s)] : [scene(s)]), ".") : null,
+    el("p", "note", "Compté après la lane (9 min). Les cas douteux sont laissés de côté. Une seule partie ne dit pas encore si c'est une habitude."));
+}
 function refaireLesChoix(p) {  // la consigne a pu changer de scène
   const liste = $("p-choix"), autre = liste && idPartie(ouvert) === String(p.id) && choix(p);
   if (autre) { autre.open = liste.open; liste.replaceWith(autre); }
@@ -730,7 +751,7 @@ function achats(p) {
 // La page d'une partie tient en deux temps : la consigne avec sa scène et le résumé se lisent tout de suite ; le reste attend, une rubrique fermée par sujet.
 function partie(p, q) {
   return [p.comptee ? null : el("p", "note", "Partie spéciale ou non comptée : elle n'entre pas dans ton profil ni dans ton suivi."),
-    aRetenir(p, q), global(p), attendreLeReplay(p), pourquoiRevoir(p, q), choix(p), question(p), mortsDeLaPartie(p), phases(p), farm(p), achats(p),
+    aRetenir(p, q), consigneTenue(p), global(p), attendreLeReplay(p), pourquoiRevoir(p, q), choix(p), question(p), mortsDeLaPartie(p), phases(p), farm(p), achats(p),
     dansLaPartie("chiffres", "Tous les chiffres de la partie", 0, preuves(p, q), courbe(p), ...details(p))].filter(Boolean);
 }
 // Avec un tournant à raconter, sa courbe occupe toute une colonne ; sinon les tuiles vont par deux.
@@ -771,7 +792,11 @@ function derniereEnLigne(d) {
   const p = d.parties[0], q = d.toutes?.find(q => q.id === p.id);
   return q ? rangee(q) : null;
 }
-const saConsigne = p => p?.comptee && p.essentiel ? el("section", "retenir", consigne(p)) : null;
+const saConsigne = p => p?.comptee && p.essentiel ? el("section", "retenir", consigne(p), direLaTenue(p)) : null;
+function direLaTenue(p) {  // une ligne, sous la nouvelle consigne : le détail est dans la partie
+  const t = tenue(p);
+  return t && el("p", "tenue note", `${t.titre}. `, bouton("lien", () => { retour = null; aller(`partie-${p.id}`); chargerPartie(String(p.id)).then(() => setTimeout(() => { const r = $("p-tenue"); if (r) { r.open = true; r.scrollIntoView({block: "center"}); } })); }, "Voir pourquoi"));
+}
 function toutes() {
   const total = etat.toutes ?? [];
   if (total.length < 2) return [];

@@ -532,6 +532,60 @@ def compter(trouves):
     return n
 
 
+COURT, LONG = 10, 20       # secondes seul chez eux : jusqu'à COURT, c'est repartir vite ; au-delà de LONG, c'est rester (ce qui sépare les niveaux, 1 715 parties). Entre les deux, on ne tranche pas
+SOIGNE, CALME = 70, 5      # % de vie retrouvée ; secondes sans ennemi à moins de PRES : on peut choisir de partir
+
+
+def situations(f, trouves):
+    """Les fois où une consigne pouvait être suivie, et si elle l'a été : {sujet: [[instant, oui ou non]]}. Pour dire, à la partie suivante, si elle a été tenue.
+    Rien pour les sujets que les données ne peuvent pas vérifier (attendre un meilleur moment, l'exécution, éviter plus riche que soi : on ne sait pas qui attaque qui).
+    Les choix ratés du même sujet comptent toujours comme « non » : la page ne dit jamais « tenue » à côté du même reproche."""
+    if f is None:
+        return None
+    import recit
+    moi, bout = f.moi, f.duree - 30
+    rates = {s: [m for m in trouves if recit.sujet_du_choix(m) == s] for s in ("vies", "seul", "structure")}
+    # seul chez eux : un passage d'au moins cinq secondes. S'il leur manque deux joueurs, avancer seul est permis
+    seul = []
+    for a, b in suites([f.seul(t, analyse.LOIN) and f.vivants(f.nous, t) - f.vivants(f.eux, t) < 2 for t in range(bout + 1)], 3, DEBUT):
+        n = b - a + 1
+        if n > LONG or 5 <= n <= COURT and f.vivant(moi, b + 1):
+            seul.append([a, n <= COURT])
+    # la vie basse et personne autour : te soigner, ou te battre quand même
+    def ennemi(t):
+        return any(f.pres(k, f.lieux[moi][t], t, PRES) for k in f.eux)
+    vies, t = [], DEBUT
+    while t < bout:
+        if f.vivant(moi, t) and f.vies[moi][t] <= 50 and not f.a_la_base(moi, t) and all(f.vivant(moi, s) and not ennemi(s) for s in range(t - CALME, t + 1)):
+            debut, coups = t, 0
+            while t < bout:
+                t += 1
+                if f.vivant(moi, t) and (f.a_la_base(moi, t) or f.vies[moi][t] >= SOIGNE):
+                    vies.append([debut, True])
+                    break
+                coups += f.vivant(moi, t) and f.vies[moi][t] <= BASSE and f.activites[moi][t] == COMBAT and ennemi(t)
+                if coups >= 3 or not f.vivant(moi, t):
+                    if t - debut >= 10:  # rattrapé tout de suite : tu n'as pas eu le temps de choisir
+                        vies.append([debut, False])
+                    break
+        t += 1
+    rates["vies"] = [m for m in rates["vies"] if m["genre"] == "poursuite" or f.vivant(moi, m["t"]) and f.vies[moi][m["t"]] <= 50]
+    # une structure prenable : elle tombe, ou tu pousses la wave
+    structure = [[m["t"], True] for m in trouves if m["genre"] == "avance_prise" and occasions(f, m["t"])]
+    libre = False
+    for t in range(DEBUT, max(DEBUT, f.duree - SUITE), 5):
+        ouvert = f.vivant(moi, t) and f.vivants(f.nous, t) - f.vivants(f.eux, t) >= 2
+        if ouvert and not libre and all(abs(t - x) >= 60 for x, _ in structure) and ensuite(f, t) in ("structure", "lane") and occasions(f, t):
+            structure.append([t, True])
+        libre = ouvert
+    faits = {"vies": vies, "seul": seul, "structure": structure}
+    for s, l in faits.items():
+        for m in rates[s]:  # le même moment ne compte qu'une fois
+            l[:] = [x for x in l if abs(x[0] - m["t"]) > 45] + [[m["t"], False]]
+        l.sort()
+    return faits
+
+
 def des_meilleurs(duree):
     """Ce que les meilleurs ratent en moyenne dans une partie de cette durée (en secondes) : {sujet: nombre}."""
     return {s: n * max(0, duree - DEBUT) / 600 for s, n in ((MEILLEURS or {}).get("fautes") or {}).items()}

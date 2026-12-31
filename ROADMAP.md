@@ -22,7 +22,8 @@ Ils ont tout essayé le 28 décembre. Leurs bugs sont corrigés ; voici ce qu'il
 2. **Après la partie, une seule consigne : fait**, avec « Utile » et « Pas d'accord ». L'avis reste dans le navigateur : rien n'est envoyé sans l'accord du joueur.
    Dans les Paramètres du site public, il peut activer le partage entre ses appareils (`telephone/partage.js`, service dans `partage/`) : ses avis et ses réglages le suivent. Ses avis n'y sont pas relus pour l'instant ; s'ils le sont un jour, le dire d'abord dans les Paramètres.
    Sur la page privée seulement, l'avis et sa raison (« C'est faux », « Je le sais déjà »…) partent dans la base de la page (`telephone/avis.js`), relue pour corriger le choix.
-   Reste : dire à la partie suivante si la consigne a été tenue, une courbe de progrès, et les mêmes boutons sur chaque conseil.
+   La partie suivante dit si la consigne a été tenue, quand les données peuvent le vérifier (se soigner, ne pas rester seul chez eux, prendre une structure).
+   Reste : les mêmes boutons sur chaque conseil.
 3. **Te comparer au même héros, à ton niveau**, au lieu de tes coéquipiers : un support ne frappe pas les structures comme un carry.
 4. **Une vraie page pour plus de héros** : quand se battre, premiers objets, à quoi sert chaque compétence.
 5. **Des chances plus claires** : « à 2 contre 1, 4 % de chances » ne se comprend pas sans explication.
