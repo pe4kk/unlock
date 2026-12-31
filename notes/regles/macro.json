@@ -160,17 +160,6 @@
   "schema": {"type": "choix", "lignes": [["Violet", "Tu joues seul", "machine", "Prends-le pour toi"], ["Dynamo", "Tu joues avec des amis", "Infernus", "Pour celui qui fait les dégâts"]]}
  },
  {
-  "titre": "Chaque Walker détruit ouvre un emplacement d'objet",
-  "quoi_faire": "Tu commences avec 9 emplacements. Chaque Walker ennemi détruit en ajoute un à toute l'équipe, jusqu'à 12. Les tiens sont pleins ? Le prochain Walker passe avant le farm.",
-  "erreur": "Farmer avec 9 objets et des souls en poche, ou vendre un bon objet, alors qu'un Walker est prenable.",
-  "details": "Vérifié dans 500 parties de décembre 2026, rang Ascendant et plus : 9 objets au plus sans Walker, 10 avec un, 11 avec deux, 12 avec trois. Le neuvième objet arrive vers 19 minutes, et les Walkers tombent vers 16, 20 et 25 minutes. À 25 minutes, un joueur sur quatre a tous ses emplacements pleins et encore un Walker à prendre. Dans la partie de MikaelS, l'équipe perd le Rift mais prend son deuxième Walker au même moment : le nouvel emplacement sert tout de suite.",
-  "pour": ["structures"],
-  "groupe": "Objectifs",
-  "niveau": "intermediaire",
-  "sources": [{"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 1084, "quoi": "Rift perdu, deuxième Walker pris"}, {"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 1088, "quoi": "un objet dans le nouvel emplacement"}],
-  "schema": {"type": "frise", "fin": 30, "bandes": [[0, 16, "9 emplacements"], [16, 20, "10"], [20, 25, "11"], [25, 30, "12"]], "moments": [[16, "walker", "1er Walker : 10 emplacements"], [20, "walker", "2e Walker : 11 emplacements"], [25, "walker", "3e Walker : 12 emplacements"]]}
- },
- {
   "titre": "Assiège le Walker petit à petit",
   "quoi_faire": "Pousse la wave jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur réponse. Puis recule, et recommence à la wave suivante.",
   "erreur": "Vouloir le finir d'un coup, sans ta wave : ils t'attendent dessous, plus résistants.",
