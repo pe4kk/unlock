@@ -8,10 +8,11 @@ const {chromium} = require("playwright");
     p.on("pageerror", e => { console.error("ERREUR", e.message); process.exitCode = 1; });
     await p.route(/^https:/, r => r.fulfill({status: 200, contentType: "image/svg+xml", body: "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='9'/>"}));
     await p.goto(adresse); await p.waitForSelector("#onglets button", {state: "attached"});
-    for (const nom of await p.evaluate(() => rubriques().map(o => o.nom))) {
+    for (const nom of await p.evaluate(() => [...rubriques().map(o => o.nom), "lane-adversaires"])) {
       await p.evaluate(async nom => {
         aller(nom);
         for (const d of document.querySelectorAll("details")) { d.open = true; d.remplir?.(); }
+        if (nom === "lane-adversaires") document.body.append(...Object.values(ICONES_OBJETS).map(c => image(`${BASE}${c}.webp`)));  // les objets ne s'affichent qu'après un choix
         for (const i of document.images) i.loading = "eager";
         for (const m of document.querySelectorAll("#parties .ouvre")) { m.click(); for (const i of document.images) i.loading = "eager"; }
         await new Promise(ok => setTimeout(ok, 400));
