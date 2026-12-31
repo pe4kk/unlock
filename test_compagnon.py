@@ -92,7 +92,7 @@ class Analyse(unittest.TestCase):
         self.assertEqual(b["avances"][0], [180, (1 + 5 - 12) * 180])
 
     def test_allie_mort_ne_compte_pas(self):
-        self.assertEqual(self.erreurs([mort(900)], joueur(2, 0, 280, [mort(890, metres=280)]), joueur(7, 1, 310)),
+        self.assertEqual(self.erreurs([mort(900)], joueur(2, 0, 280, [mort(880, metres=280)]), joueur(7, 1, 310)),
                          [["isolee"]])
 
     def test_inferiorite_et_tueur_lointain(self):
@@ -113,6 +113,13 @@ class Analyse(unittest.TestCase):
         allie = joueur(2, 0, 290, [mort(905, metres=290)])
         self.assertEqual(self.genre(ennemi, allie), ("ensemble", []))
         self.assertEqual(self.genre(ennemi, a_deux), ("indecise", []))
+
+    def test_seul_depuis_peu_n_est_pas_une_erreur(self):
+        """31/12/2026 : seul depuis moins de dix secondes, ou un allié à moins de 90 m : aussi fréquent chez les Eternus."""
+        ennemi = joueur(7, 1, 310)
+        self.assertEqual(self.genre(ennemi, joueur(2, 0, lambda t: 290 if t < 885 else 100)), ("indecise", []))
+        self.assertEqual(self.genre(ennemi, joueur(2, 0, 240)), ("indecise", []))
+        self.assertEqual(self.genre(ennemi, joueur(2, 0, 200)), ("evitable", ["isolee"]))
 
     def test_le_danger_arrive_trop_tard_pour_etre_vu(self):
         arrive = [joueur(p, 1, lambda t: 310 if t >= 895 else 390) for p in (7, 8, 9)]
@@ -394,6 +401,13 @@ class Objectif(unittest.TestCase):
     def test_un_objectif_d_avant_est_remplace(self):
         vieux = {"axe": "caisses9", "cible": 3, "habitude": 2, "depuis": 1, "heros": []}
         self.assertEqual(a.mettre_a_jour(self.avant, vieux, {**vieux, "total": 1, "reussi": False}), (self.objectif, None))
+
+    def test_le_suivi_part_de_la_derniere_partie(self):
+        """Le point se choisit sur les ranked, mais les 20 parties se comptent après la dernière jouée, ranked ou non."""
+        parties = [{**b, "classee": b["date"] <= 30} for b in self.avant]
+        for voulu in (None, "caisses9"):
+            o, _ = a.mettre_a_jour(parties, None, None, voulu)
+            self.assertEqual((o["depuis"], a.suivre(parties, o)["apres"]), (40, []))
 
     def test_heros_egal(self):
         with mock.patch.dict(decisions.MEILLEURS, {"poids_des_heros": {"Lent": {"caisses9": .5}}}):

@@ -88,6 +88,9 @@ class Dictionnaire:
         if not coeur:
             return s, True
         tete, dedans, queue = re.fullmatch(r"([,.:;(«\-–→←✗✓ ]*)(.*?)([,.:;)»… ]*)", coeur, re.S).groups()
+        if "»" in queue and "«" not in tete:  # un titre qui finit par un mot entre guillemets garde les deux
+            i = queue.rindex("»") + 1
+            dedans, queue = dedans + queue[:i], queue[i:]
         autre, t, ok = dedans and dedans != coeur, None, False
         if not autre or coeur in self.exacts or dedans not in self.exacts:
             t, ok = self.essayer(coeur, fond)

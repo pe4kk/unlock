@@ -45,6 +45,27 @@ def rattrape_en_pleine_forme_chez_soi():
     return scene({0: lambda t: f.lieux[0][t][1] / M - 60, 6: lambda t: f.lieux[6][t][1] / M - 60}, {}, {0: (1000, 30, -85, 6)}, souls={6: 25})
 
 
+def a_peine_seul_chez_eux():
+    """31/12/2026 : ton allié part au moment où ils arrivent. Seul depuis cinq secondes : les Eternus meurent ainsi autant que les autres."""
+    return scene({0: lambda t: 40, 1: lambda t: 45 if t < 985 else 200, **{k: lambda t: 50 for k in range(6, 9)}}, {}, {0: (1000, 30, 40, 6)})
+
+
+def seul_longtemps_chez_eux():
+    """31/12/2026 : la même mort, mais aucun allié à moins de 90 m depuis plus de dix secondes. Deux fois plus rare chez les Eternus."""
+    return scene({0: lambda t: 40, **{k: lambda t: 50 for k in range(6, 9)}}, {}, {0: (1000, 30, 40, 6)})
+
+
+def seulement_plus_riches():
+    """31/12/2026 : à deux contre deux, la seule chose contre vous est leur richesse. Les Eternus perdent ces combats autant que les autres."""
+    return scene({0: lambda t: 0, 1: lambda t: 3, 6: lambda t: 5, 7: lambda t: 5}, {}, {0: (1000, 30, 0, 6)}, souls={k: 14 for k in range(6, 12)})
+
+
+def plus_riches_et_blesses():
+    """31/12/2026 : le même combat avec peu de vie. Là, le reproche est la vie."""
+    f = seulement_plus_riches()
+    return scene({k: (lambda t, k=k: f.lieux[k][t][1] / M) for k in (0, 1, 6, 7)}, {0: lambda t: 75, 1: lambda t: 75}, {0: (1000, 30, 0, 6)}, souls={k: 14 for k in range(6, 12)})
+
+
 def walker_sans_wave():
     """31/12/2026 : deux ennemis morts à 15:40 et 15:43, un Walker à 130 m, et aucune wave ne pouvait y arriver avant leur retour. Le joueur : « je veux bien push, mais je ne sais pas si c'était possible »."""
     f = scene({0: lambda t: 0, 1: lambda t: 3, 6: lambda t: 5, 7: lambda t: 5}, {}, {6: (940, 40, 5, 0), 7: (943, 45, 5, 1)})
@@ -53,10 +74,15 @@ def walker_sans_wave():
     return {"occasions": [[x["t"], x["occasions"]]], "moments": [m], "morts": [], "fautes": {"structure": 1}, "chronique": None}
 
 
-SCENES = ((poursuivi_apres_un_combat, ["Resté avec peu de vie"]), (perdu_a_deux_contre_quatre, []), (rattrape_en_pleine_forme_chez_soi, []))
+SCENES = ((poursuivi_apres_un_combat, ["Resté avec peu de vie"]), (perdu_a_deux_contre_quatre, []), (rattrape_en_pleine_forme_chez_soi, []),
+          (a_peine_seul_chez_eux, []), (seul_longtemps_chez_eux, ["Combat mal engagé"]), (seulement_plus_riches, []), (plus_riches_et_blesses, ["Combat mal engagé"]))
 
 
 class Choix(unittest.TestCase):
+    def test_la_vie_passe_avant_la_richesse(self):
+        x = next(m for m in decisions.trouver(plus_riches_et_blesses())[0] if not m["bien"])
+        self.assertEqual((x["raisons"], recit.sujet_du_choix(x)), (["vies", "souls"], "vies"))
+
     def test_un_walker_ne_se_reproche_que_si_une_wave_pouvait_y_etre(self):
         b = walker_sans_wave()
         t = str(b["occasions"][0][0])

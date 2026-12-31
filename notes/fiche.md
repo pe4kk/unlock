@@ -121,6 +121,8 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Farmer ou pousser n'est pas un choix de style : les très bons poussent la wave, prennent un camp tout près, puis reviennent à la wave suivante. (probable) [wave-puis-camp]
 - Accroupi pressé juste après un dash au sol donne presque toujours un slide ; à la marche, environ un appui sur trois ne donne rien. (probable) [slide-vitesse]
 - Les Violet Eternus, comme les Emissary et Oracle, slident après environ 85 % de leurs dash au sol ; les Eternus sautent plus souvent pendant leurs dash. (déduit) [slide-eternus]
+- Avancer seul chez l'ennemi est aussi fréquent chez les Eternus que chez les débutants, mais ils y restent moins longtemps et avec un allié moins loin. (probable) [seul-chez-eux-duree]
+- Perdre un combat contre des ennemis plus riches est aussi fréquent chez les Eternus que chez les débutants. (probable) [combat-plus-riches]
 
 ### Héros
 

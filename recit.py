@@ -390,21 +390,20 @@ def a_travailler(b, c, dits, ou, dans):
 # ---------------------------------------------------------------- les choix, écrits à partir de decisions.py
 
 MANQUE = {"nombre": "Attends un allié, ou lâche ce combat.", "renforts": "Frappe vite et repars, ou n'y va pas.", "vies": "Va te soigner avant.",
-          "souls": "Évite le combat de face, prends des souls ailleurs.", "terrain": "Recule pour les faire venir."}
+          "terrain": "Recule pour les faire venir."}
 CONTRE = {"nombre": "vous étiez moins nombreux", "renforts": "leurs renforts étaient plus près", "vies": "vos vies étaient plus basses", "souls": "ils étaient plus riches", "terrain": "c'était chez eux"}
 POUR = {"nombre": "vous étiez plus nombreux", "renforts": "vos renforts étaient plus près", "vies": "vos vies étaient plus hautes", "souls": "vous étiez plus riches", "terrain": "c'était chez vous"}
-SUJET = {"nombre": "inferiorite", "renforts": "inferiorite", "vies": "morts", "souls": "souls20", "terrain": "isolee",  # la mesure qui choisit le conseil vidéo
+SUJET = {"nombre": "inferiorite", "renforts": "inferiorite", "vies": "morts", "terrain": "isolee",  # la mesure qui choisit le conseil vidéo
          "seul_a_moins": "isolee", "blesse": "morts", "seul": "isolee"}
 
 
 # La consigne d'après-partie : une situation, puis quoi faire. Les mêmes mots pour le même sujet, d'une partie à l'autre, pour qu'on la reconnaisse.
 CONSIGNES = {"vies": "Soigne-toi avant de te battre quand vos vies sont plus basses que les leurs.",
-             "souls": "Quand ils sont plus riches, prends des souls ailleurs au lieu de les combattre de face.",
              "terrain": "Chez eux, recule pour les faire venir au lieu d'attaquer de face.",
              "patience": "Quand rien ne vous donne l'avantage, recule et attends un meilleur moment.",
              "structure": "Quand ils sont moins nombreux, prends une structure, ou pousse la wave si aucune n'est prenable.",
              "rejoindre": "Quand un combat commence près de toi, pars tout de suite aider ton équipe.",
-             "seul": "N'avance pas chez eux quand aucun allié n'est assez près pour t'aider.",
+             "seul": "Quand tu es seul chez eux, n'y reste que quelques secondes, ou attends un allié.",
              "tard": "En fin de partie, avance avec un allié près de toi : une mort y dure plus longtemps.",
              "execution": "Revois ce combat : ta cible, tes sorts et ta place."}
 SUJETS = {"avance_perdue": "structure", "carte_ouverte": "structure", "seul_a_moins": "seul", "combat_sans_toi": "rejoindre", "combat_gache": "execution"}
@@ -428,8 +427,6 @@ VARIANTES = {"toi_bas": "Soigne-toi avant de te battre quand ta vie est basse.",
              "traine": "Quand ta vie est basse, pars te soigner avant qu'un ennemi arrive.",
              "repars": "Quand tu es seul chez eux, repars avant qu'ils arrivent.",
              "allie_bas": "Quand un allié est presque mort, attends qu'il se soigne avant d'attaquer.",
-             "un_riche": "Évite de te battre contre un ennemi bien plus riche que toi, sauf avec un gros avantage.",
-             "allie_proche": "Quand un allié est tout près, attends-le avant d'avancer chez eux.",
              "a_portee": "Après un combat gagné, frappe une structure avant leur retour si une wave en est proche. Sinon, pousse la wave.",
              "ouverte": "Quand il leur manque au moins deux joueurs, frappe une structure si une wave en est proche. Sinon, pousse la wave."}
 
@@ -450,20 +447,12 @@ def preciser(m):
             return {"precis": f"Tu y vas avec {s['vie']} % de ta vie.", "conseil": "Soigne-toi avant d'y aller.", "variante": "toi_bas"}
         if bas and bas[0] <= 40:
             return {"precis": f"{bas[1]} n'avait plus que {bas[0]} % de sa vie.", "conseil": f"Attends que {bas[1]} se soigne, ou recule ensemble.", "variante": "allie_bas"}
-    if g == "mauvais_combat" and sujet == "souls":
-        if s.get("riche") and len(s["eux"]) <= 3 and s["riche"][1] >= 1.25 * s["riche"][2]:
-            nom, lui, moi = s["riche"]
-            return {"precis": f"{nom} avait environ {rond(lui)} souls, et toi {rond(moi)}.", "conseil": f"Évite {nom} de face, prends des souls ailleurs.", "variante": "un_riche"}
-        if s.get("souls") and s["souls"][1] >= 1.08 * s["souls"][0]:
-            return {"precis": f"Ils avaient environ {rond(s['souls'][1])} souls chacun, contre {rond(s['souls'][0])} chez vous."}
-        if s["equipe"] <= -5000:
-            return {"precis": f"Leur équipe avait environ {rond(s['equipe'])} souls d'avance."}
+    n = m.get("seul_depuis")
+    depuis = [f"Tu étais seul chez eux depuis {n} s."] if n and n < 60 else ["Tu étais seul chez eux depuis plus d'une minute."] if n else []
     if g == "mauvais_combat" and sujet == "seul":
         qui = [f"Autour de toi : {liste(s['eux'])}."] if any(s["eux"]) else []
-        if allie and metres <= 100:
-            return {"precis": " ".join([*qui, f"{allie} était à {metres} m de toi."]), "conseil": f"Attends {allie} avant d'avancer.", "variante": "allie_proche"}
         if allie:
-            return {"precis": " ".join([*qui, f"L'allié le plus proche, {allie}, était à {metres} m : trop loin pour t'aider."])}
+            return {"precis": " ".join([*depuis, *qui, f"L'allié le plus proche, {allie}, était à {metres} m : trop loin pour t'aider."])}
     if g == "combat_gache" and s.get("tueur") and s["tueur"][1] >= max(2, s["tueur"][2] / 2):
         nom, n, total = s["tueur"]
         return {"precis": f"{nom} fait les {n} kills." if n == total else f"{nom} fait {n} des {total} kills.", "conseil": f"Le choix d'y aller était bon. Revois comment {nom} a pu tuer plusieurs d'entre vous."}
@@ -480,7 +469,7 @@ def preciser(m):
             return {"precis": f"Un {nom} était à {x[3]} m, et les deux premiers ennemis morts revenaient dans {r[0]} s et {r[1]} s. La place de ta wave n'est pas connue.",
                     "conseil": f"Si une wave pouvait arriver au {nom}, frappe-le avec elle. Sinon, pousse la wave.", "variante": "a_portee" if g == "avance_perdue" else "ouverte"}
     if g == "seul_a_moins" and allie:
-        return {"precis": f"L'allié le plus proche, {allie}, était à {metres} m."}
+        return {"precis": " ".join([*depuis, f"L'allié le plus proche, {allie}, était à {metres} m."])}
     return {}
 
 

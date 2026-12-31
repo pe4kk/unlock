@@ -67,7 +67,9 @@ function essayerDeTraduire(s, fond = 0) {
 function traduireLeMorceau(s, fond) {
   const [, avant, coeur, apres] = /^(\s*)(.*?)(\s*)$/s.exec(s);
   if (!coeur) return [s, true];
-  const [, tete, dedans, queue] = /^([,.:;(«\-–→←✗✓ ]*)(.*?)([,.:;)»… ]*)$/s.exec(coeur), autre = dedans && dedans !== coeur;
+  let [, tete, dedans, queue] = /^([,.:;(«\-–→←✗✓ ]*)(.*?)([,.:;)»… ]*)$/s.exec(coeur);
+  if (queue.includes("»") && !tete.includes("«")) { const i = queue.lastIndexOf("»") + 1; dedans += queue.slice(0, i); queue = queue.slice(i); }  // un titre qui finit par un mot entre guillemets garde les deux
+  const autre = dedans && dedans !== coeur;
   let t, ok;
   if (!autre || TRADUIRE.exacts.has(coeur) || !TRADUIRE.exacts.has(dedans)) [t, ok] = essayerDeTraduire(coeur, fond);
   if (!ok) {

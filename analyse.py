@@ -6,10 +6,11 @@ import statistics
 import achats
 from communs import Erreur, horodatage
 
-VERSION = 29              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 30              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
+ISOLE, LOIN = 10, 90      # secondes et mètres : seul chez eux depuis assez longtemps, avec personne pour venir vite
 MILIEU = 0.16          # au milieu de la carte, on n\'est chez personne : ni avancé, ni à l\'abri
 ECHANGE, RECUL = 20, 10  # secondes : un kill vaut échange à 20 s près ; le danger se juge 10 s avant la mort
 POIDS = {"Guardian": 1, "Base Guardian": 1, "Walker": 2, "Shrine": 3, "Patron": 4, "Mid Boss": 3}
@@ -181,7 +182,7 @@ def juger(m, moi, joueurs, trajets, lieux, prises):
     gagne = [n for s, e, n in prises if e == moi["team"] and t - ECHANGE <= s <= retour + 15]
     cede = [n for s, e, n in prises if e != moi["team"] and t <= s <= retour + 15]
     avant = entourage(moi, t - RECUL, joueurs, trajets, lieux) if en_vie(moi, t - RECUL) else None
-    seul = bool(avant and avant["allies"] == 0 and avant["chez_eux"])
+    seul = isole(moi, t - RECUL, joueurs, trajets, lieux)
     moins = bool(seul and avant["ennemis"] > 1)  # ailleurs, les meilleurs meurent aussi souvent à moins nombreux (relevé le 28 décembre 2026 sur 560 parties) : un risque normal
     if kills > perdus or gagne and sum(map(POIDS.get, gagne)) >= sum(map(POIDS.get, cede)):
         genre = "echangee"
@@ -192,7 +193,16 @@ def juger(m, moi, joueurs, trajets, lieux, prises):
     return {"genre": genre, "seul": seul, "moins": moins, "kills": kills, "perdus": perdus, "gagne": gagne, "avant": avant}
 
 
-def entourage(moi, t, joueurs, trajets, lieux):
+def isole(moi, t, joueurs, trajets, lieux):
+    """Seul chez eux depuis ISOLE secondes, sans allié à moins de LOIN mètres. Avancer seul est aussi fréquent à tous les niveaux ; y mourir après y être
+    resté l'est 1,4 fois plus que la moyenne chez les débutants, et 0,7 à 0,8 fois chez les Eternus (31 décembre 2026, 1 715 parties en deux lots, à héros égal)."""
+    def seul(s, rayon):
+        e = entourage(moi, s, joueurs, trajets, lieux, rayon) if en_vie(moi, s) else None
+        return bool(e and e["allies"] == 0 and e["chez_eux"])
+    return seul(t, LOIN) and all(seul(s, RAYON) for s in range(t - ISOLE + 1, t))
+
+
+def entourage(moi, t, joueurs, trajets, lieux, rayon=None):
     """Alliés et ennemis en vie autour d'un joueur, et de quel côté de la carte il est."""
     ici = trajets.position(moi["player_slot"], t)
     adverses = [l for e, l in lieux.items() if e != moi["team"]]
@@ -201,7 +211,7 @@ def entourage(moi, t, joueurs, trajets, lieux):
     n = {True: 0, False: 0}
     for j in joueurs:
         p = trajets.position(j["player_slot"], t) if j is not moi and en_vie(j, t) else None
-        n[j["team"] == moi["team"]] += bool(p) and math.dist(ici, p) <= RAYON * UNITES_PAR_METRE
+        n[j["team"] == moi["team"]] += bool(p) and math.dist(ici, p) <= (rayon or RAYON) * UNITES_PAR_METRE
     a, b = lieux[moi["team"]], adverses[0]
     return {"allies": n[True], "ennemis": n[False], "chez_eux": math.dist(ici, a) - math.dist(ici, b) > MILIEU * math.dist(a, b)}
 
@@ -464,7 +474,7 @@ def juger_les_choix(info, moi, trajets, lieux, noms, combats, chutes):
         for p in (*m["plan"]["pions"], *filter(None, [m["plan"].get("allie")])):
             p[0] = noms.get(p[0], "?")
         s = m["scene"]
-        s |= {k: noms.get(s[k], "?") for k in ("par",) if s.get(k)} | {k: [noms.get(s[k][0], "?"), *s[k][1:]] for k in ("riche", "tueur") if s.get(k)}
+        s |= {k: noms.get(s[k], "?") for k in ("par",) if s.get(k)} | {k: [noms.get(s[k][0], "?"), *s[k][1:]] for k in ("tueur",) if s.get(k)}
         s |= {"eux": [noms.get(h, "?") for h in s["eux"]], "allies": [[v, noms.get(h, "?")] for v, h in s["allies"]]} if "eux" in s else {}
         s |= {"venus": [noms.get(h, "?") for h in s["venus"]]} if "venus" in s else {}
     return {"moments": moments, "reproches": reproches, "occasions": ratees, "risques": risques, "fautes": decisions.compter(trouves) if fil else None, "farm": decisions.farmer(fil)}
@@ -701,12 +711,14 @@ def suivre(bilans, objectif):
 
 def mettre_a_jour(bilans, actuel, dernier, voulu=None):
     """Renvoie (objectif en cours, dernier objectif terminé). voulu : la mesure que le joueur choisit de suivre ; le compte repart alors de zéro."""
+    maintenant = {"depuis": bilans[-1]["date"]} if bilans else {}  # le point se choisit sur les ranked, mais les 20 parties sont les prochaines, ranked ou non
     dernier = dernier if dernier and "sens" in dernier else None  # avant le 31 décembre 2026, un objectif durait 5 parties
     if voulu and (o := commencer(ranked_d_abord(bilans), voulu)):
-        return {**o, "voulu": True}, dernier
+        return {**o, **maintenant, "voulu": True}, dernier
     if actuel and "depart" in actuel and actuel["axe"] in SUIVIES:
         s = suivre(bilans, actuel)
         if not s["fini"]:
             return actuel, dernier
         dernier = {**actuel, "moyenne": s["moyenne"], "sens": s["sens"] or 0}
-    return nouvel_objectif(ranked_d_abord(bilans), dernier), dernier
+    nouveau = nouvel_objectif(ranked_d_abord(bilans), dernier)
+    return nouveau and {**nouveau, **maintenant}, dernier

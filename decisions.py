@@ -83,6 +83,18 @@ class Fil:
     def releve(self, t):
         return max((s for s in self.releves if s <= t), default=0)
 
+    def seul(self, t, rayon=PRES):
+        """Toi, chez eux, sans allié à moins de `rayon` mètres."""
+        return self.vivant(self.moi, t) and self.avancee(self.lieux[self.moi][t]) > .1 and not any(k != self.moi and self.pres(k, self.lieux[self.moi][t], t, rayon) for k in self.nous)
+
+    def isole(self, t):
+        """Seul chez eux depuis analyse.ISOLE secondes, et personne assez près pour venir en dix secondes."""
+        return self.seul(t, analyse.LOIN) and all(self.seul(max(0, s)) for s in range(t - analyse.ISOLE + 1, t))
+
+    def seul_depuis(self, t):
+        """Combien de secondes sans allié près de toi, chez eux : une minute au plus."""
+        return next((n for n in range(60) if t - n < 0 or not self.seul(t - n)), 60)
+
     def souls(self, qui, t):
         return sum(self.relever(k, t, "net_worth") for k in qui)
 
@@ -337,22 +349,15 @@ def poursuivi(f, mort):
 
 
 def detailler(f, m, chutes=()):
-    """Ce que recit.py peut dire de précis sur cette scène, au même instant que la carte. Rien n'est deviné : ce qui manque n'y est pas.
-    Les souls datent du dernier relevé de Valve (3 à 5 minutes) : à annoncer comme « environ »."""
+    """Ce que recit.py peut dire de précis sur cette scène, au même instant que la carte. Rien n'est deviné : ce qui manque n'y est pas."""
     p, moi, s = m["plan"], f.moi, {}
     t, ta_mort = p["t"], next((c for c in f.chutes if c[1] == moi and c[0] == m["heure"]), None)
     nom = lambda k: f.joueurs[k].get("heros")
-    riche = lambda k: f.relever(k, t, "net_worth")
     if "cote" in m:
         la = {q[0]: q for q in p["pions"] if q[5]}
         nous, eux = ([k for k in camp if nom(k) in la and k != moi] for camp in (f.nous, f.eux))
         dedans = [*nous, *([moi] if any(q[1] == "toi" and q[5] for q in p["pions"]) else [])]
         s["eux"] = [nom(k) for k in eux]
-        if eux and dedans:
-            s["souls"] = [round(statistics.mean(map(riche, dedans))), round(statistics.mean(map(riche, eux)))]
-            k = max(eux, key=riche)
-            s["riche"] = [nom(k), riche(k), riche(moi)]
-        s["equipe"] = f.avance(t)
         s["vie"] = f.vies[moi][t] if moi in dedans else None
         s["allies"] = sorted([f.vies[k][t], nom(k)] for k in nous)
         tueurs = [q for _, k, _, q in chutes if k in f.nous and q is not None and q in f.eux]
@@ -372,7 +377,16 @@ def detailler(f, m, chutes=()):
     return s
 
 
-RISQUES = ("nombre", "renforts")  # se battre à moins nombreux : les meilleurs le font autant ou plus. Une faute seulement seul chez eux
+RISQUES = ("nombre", "renforts")  # se battre à moins nombreux : les meilleurs le font autant ou plus. Une faute seulement si tu étais isolé
+
+
+def reprocher(raisons, isole):
+    """Les raisons d'un combat mal engagé, celle à corriger d'abord, ou None si ce n'est pas une faute : les Eternus le perdent autant.
+    Ils étaient plus riches : aussi fréquent à tous les niveaux, quel que soit l'écart. Reste la vie, si elle comptait aussi.
+    Relevé le 31 décembre 2026 sur 1 715 parties en deux lots, à héros, minute et avance égaux (notes/connaissances.json)."""
+    if raisons[:1] == ["souls"]:
+        return ["vies", "souls"] if "vies" in raisons else None
+    return None if raisons and raisons[0] in RISQUES and not isole else raisons
 
 
 def trouver(f):
@@ -420,8 +434,11 @@ def trouver(f):
         gros = min(3, len(g))
         ta_mort = next((q for q in g if q[1] == moi), None)
         chasse = poursuivi(f, ta_mort) if ta_mort and dedans and perdus > tues and c["p"] <= .4 else None
-        seul = lambda t: f.avancee(f.lieux[moi][t]) > .1 and not any(k != moi and f.pres(k, f.lieux[moi][t], t, PRES) for k in f.nous)
-        expose = dedans and seul(t)
+        def mal_engage(la, note, faits):
+            if (r := reprocher(faits["raisons"], f.isole(la))) is not None:
+                garder("mauvais_combat", False, la, note, **faits | {"raisons": r, "seul_depuis": f.seul_depuis(la)})
+            elif faits["raisons"][0] in RISQUES and faits["nous"] < faits["eux"]:  # un risque normal, perdu cette fois : relecture.rappel en parle de temps en temps
+                risques.append([t0, faits["nous"], faits["eux"]])
         if chasse:  # le combat se juge quand l'ennemi arrive, pas quand tu fuis déjà
             la, k = chasse["t"], chasse["k"]
             place = (f.lieux[moi][la], f.lieux[k][la])
@@ -433,18 +450,15 @@ def trouver(f):
                 pass  # rien n'annonçait que ça tournerait mal
             elif chasse["vers"]:
                 pires = [q for q in expliquer(avant) if q[1] < 0]
-                garder("mauvais_combat", False, la, 1.3 * gros * (1 - avant["p"]), **faits | {"autour": place, "cote": round(100 * avant["p"]), "arrive": True,
-                       "nous": avant["nous"], "eux": avant["eux"], "vies": avant["vies"], "raisons": raisons(pires)})
-            elif seul(la):
+                mal_engage(la, 1.3 * gros * (1 - avant["p"]), faits | {"autour": place, "cote": round(100 * avant["p"]), "arrive": True,
+                           "nous": avant["nous"], "eux": avant["eux"], "vies": avant["vies"], "raisons": raisons(pires)})
+            elif f.seul(la):
                 garder("poursuite", False, la, 1.3 * gros * (1 - avant["p"]), cause="seul", **suite)
         elif dedans and perdus > tues and c["p"] <= .4 and ta_mort is None:
             if c["nous"] < c["eux"]:  # perdu sans y mourir : les meilleurs en ont autant
                 risques.append([t0, c["nous"], c["eux"]])
-        elif dedans and perdus > tues and c["p"] <= .4 and not expose and faits["raisons"][:1] and faits["raisons"][0] in RISQUES:
-            if c["nous"] < c["eux"]:  # un risque normal, perdu cette fois : relecture.rappel en parle de temps en temps
-                risques.append([t0, c["nous"], c["eux"]])
         elif dedans and perdus > tues and c["p"] <= .4:
-            garder("mauvais_combat", False, t, 1.3 * gros * (1 - c["p"]), **faits)
+            mal_engage(t, 1.3 * gros * (1 - c["p"]), faits)
         elif dedans and perdus > tues and c["p"] >= .7 and len(g) >= 2:
             garder("combat_gache", False, t, gros * .8 * c["p"], **faits)
         elif dedans and tues > perdus and len(g) >= 2 and c["p"] <= .45:
@@ -472,9 +486,9 @@ def trouver(f):
             continue
         s = t - AVANT
         if f.vivant(moi, s):
-            ici, manque = f.lieux[moi][s], f.vivants(f.eux, s) - f.vivants(f.nous, s)
-            if manque >= 2 and f.avancee(ici) > .1 and not any(k != moi and f.pres(k, ici, s, PRES) for k in f.nous):
-                garder("seul_a_moins", False, s, 1.9, manque=manque, duree=round(retour - t), heure=t)
+            manque = f.vivants(f.eux, s) - f.vivants(f.nous, s)
+            if manque >= 2 and f.isole(s):
+                garder("seul_a_moins", False, s, 1.9, manque=manque, seul_depuis=f.seul_depuis(s), duree=round(retour - t), heure=t)
     # ils sont deux de moins et rien ne se passe autour de toi : le moment de prendre quelque chose
     libre = None
     for t in range(DEBUT, f.duree - 60, 5):

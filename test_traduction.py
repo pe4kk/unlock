@@ -54,7 +54,7 @@ class Dictionnaire(unittest.TestCase):
         commun = dict(cote=30, metres=60, avec=50, prises=["Walker", "Guardian"], secondes=20, manque=2, duree=40, plus=2, vie=33)
         raisons = [[], *([a] for a in recit.CONTRE), *([a, b] for a in recit.CONTRE for b in recit.CONTRE if a != b)]
         choix = [{"genre": g, "bien": g in ("combat_arrache", "combat_rejoint", "combat_evite", "avance_prise"), "heure": 700, "note": 2, **commun, "nous": 2, "eux": 3, "total": t, "vies": v, "tues": m, "perdus": n,
-                  "raisons": r, "atouts": r, "suite": s, "cause": c, "scene": {"par": "Haze", "retours": [30, 42], "eux": ["Haze", "Ivy"][:1 + i % 2], "allies": [[(30, 80)[i % 2], "Seven"]], "vie": (40, 90)[i % 2], "equipe": -6000, "riche": ["Haze", 20000, 12000] if i % 2 else None, "souls": [9000, 11000], "tueur": ["Haze", 2, 2 + i % 2], "premier": True}, "minimap": ([0, 1], [1, 1], [0, 3], [2, 3], [3, 3])[i % 5], "t": 690, "plan": {"allie": ["Seven", 70], "cibles": [[.5, .5, "walker", 130]]}, **w}
+                  "raisons": r, "atouts": r, "suite": s, "cause": c, "scene": {"par": "Haze", "retours": [30, 42], "eux": ["Haze", "Ivy"][:1 + i % 2], "allies": [[(30, 80)[i % 2], "Seven"]], "vie": (40, 90)[i % 2], "tueur": ["Haze", 2, 2 + i % 2], "premier": True}, "minimap": ([0, 1], [1, 1], [0, 3], [2, 3], [3, 3])[i % 5], "seul_depuis": (14, 60)[i % 2], "t": 690, "plan": {"allie": ["Seven", 70], "cibles": [[.5, .5, "walker", 130]]}, **w}
                  for g in ("mauvais_combat", "combat_gache", "combat_arrache", "combat_sans_toi", "combat_rejoint", "combat_evite", "avance_prise", "avance_perdue", "poursuite", "seul_a_moins", "carte_ouverte")
                  for i, r in enumerate(raisons) for t, v, m, n, s, c, w in [(([2, 3], [4, 5])[i % 2], ((50, 90), (100, 60))[i % 2], i % 3 + 1, i % 2, ("base", "trajet")[i % 2], ("blesse", "seul")[i % 2], ({}, {"wave": ["guardian", 90, 965]})[i % 2])]]
         choix = [c | recit.raconter_choix(c) for c in choix]
@@ -65,6 +65,11 @@ class Dictionnaire(unittest.TestCase):
         reste = {t for l in phases for f in l for x in f["bien"] + f["moins"] for t in [self.d.traduire(x["texte"])] if francais(t)}
         reste |= {t for c in choix for k in ("titre", "texte", "conseil") for t in [self.d.traduire(c[k])] if t and francais(t)}
         self.assertEqual(reste, set())
+
+    def test_les_petits_bouts_de_la_page(self):
+        """31/12/2026 : restés en français dans la page anglaise."""
+        self.verifier({"1 sans rien à te reprocher": "1 with nothing to blame yourself for", "3 en début de lane, non comptées": "3 in early lane, not counted",
+                       "Combat mal engagé, mais elle rapporte 1 Guardian": "Bad fight to take, but it earns 1 Guardian", "Lance « Mettre à jour » : ": "Run “Update”: "})
 
     def test_ce_qui_n_est_pas_connu_reste_en_francais(self):
         self.verifier({"Un texte jamais écrit nulle part.": "Un texte jamais écrit nulle part.", "Haze": "Haze", "": "", "12:34": "12:34"})

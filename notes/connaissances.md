@@ -1078,6 +1078,22 @@
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026, de Phantom à Eternus, 5 593 parties à très haut rang ; 68 % et 25 % de Phantom à Eternus (16 681 parties)
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Avancer seul chez l'ennemi est aussi fréquent chez les Eternus que chez les débutants, mais ils y restent moins longtemps et avec un allié moins loin.** [seul-chez-eux-duree]
+- Sorte : mesuré, macro
+- Pourquoi : Seul depuis longtemps et loin de tous, personne ne peut venir à temps.
+- Quand : Pour juger une mort seul chez eux : ne la reprocher qu'après 10 secondes sans allié à moins de 40 m, et personne à moins de 90 m.
+- Limites : Le niveau est celui de la partie, pas du joueur. Ramené au même héros, à la même période de la partie et à la même avance. Rien ne prouve que changer cela fasse gagner.
+- Preuve du 2026-12-31 : deadlock-api, 1 715 parties du 24 au 30 décembre 2026, d'Initiate à Eternus, en deux lots, Niveau moyen = 1. Temps passé seul chez eux : débutants 1,07, Eternus 1,04. Seul depuis plus de 20 s : 1,35 contre 0,83 puis 0,79. Morts après 10 s seul, sans allié à 90 m : 1,40 contre 0,67, puis 1,36 contre 0,78
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Perdre un combat contre des ennemis plus riches est aussi fréquent chez les Eternus que chez les débutants.** [combat-plus-riches]
+- Sorte : mesuré, macro
+- Pourquoi : Une équipe en retard doit quand même se battre.
+- Quand : Pour juger une partie : ce n'est pas un reproche, quel que soit l'écart de souls.
+- Limites : Le niveau est celui de la partie, pas du joueur. Ramené au même héros, à la même période de la partie et à la même avance. Rien ne prouve que changer cela fasse gagner. Les combats sans mort ne se voient pas.
+- Preuve du 2026-12-31 : deadlock-api, 1 715 parties du 24 au 30 décembre 2026, d'Initiate à Eternus, en deux lots, Combats perdus de ce genre où le joueur meurt, niveau moyen = 1 : débutants 1,03 et 0,99, Eternus 1,12 et 1,22. Avec un ennemi au moins 1,5 fois plus riche : 0,97 et 1,02 contre 1,27 et 1,35
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Contesté
 
 **Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.** [haze-active-reload]

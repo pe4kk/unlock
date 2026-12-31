@@ -247,13 +247,14 @@ class Page(unittest.TestCase):
     def test_le_reproche_dit_la_scene(self):
         """Ce que les données montrent se dit ; ce qu'elles ne montrent pas ne s'invente pas."""
         combat = {"genre": "mauvais_combat", "bien": False, "nous": 1, "eux": 2, "cote": 20, "vies": [50, 90], "tues": 0, "perdus": 1, "t": 990, "heure": 1000, "fin": 1000}
-        scene = {"eux": ["Haze", "Seven"], "souls": [10000, 10200], "riche": ["Haze", 15000, 10000], "equipe": 0, "vie": 30, "allies": [], "premier": True}
+        scene = {"eux": ["Haze", "Seven"], "vie": 30, "allies": [], "premier": True}
         plan = {"allie": ["Lash", 177]}
         def dire(raison, **autres):
             return recit.raconter_choix({**combat, "raisons": [raison], "scene": {**scene, **autres}, "plan": plan})
         self.assertIn("Haze et Seven. L'allié le plus proche, Lash, était à 177 m", dire("nombre")["texte"])
         self.assertIn("30 % de ta vie", dire("vies")["texte"])
-        self.assertIn(f"Haze avait environ {recit.rond(15000)} souls, et toi {recit.rond(10000)}", dire("souls")["texte"])
+        for n, dit in ((14, "depuis 14 s."), (60, "depuis plus d'une minute.")):
+            self.assertIn(f"Tu étais seul chez eux {dit}", recit.raconter_choix({**combat, "raisons": ["nombre"], "scene": scene, "plan": plan, "seul_depuis": n})["texte"])
         self.assertNotIn("precis", dire("vies", vie=80))
         self.assertNotIn("precis", recit.raconter_choix({**combat, "raisons": ["vies"]}))
         for v in re.findall(r'"variante": "(\w+)"', (Path(__file__).parent / "recit.py").read_text("utf-8")):

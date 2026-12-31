@@ -12,6 +12,8 @@
       "jour": "2026-12-31",
       "resume": "Deux parties de MikaelS sur Paradox, les patchs de décembre, et une quinzaine de conseils complétés ou corrigés. Les reviews ont été vérifiées sur 268 parties, puis corrigées.",
       "points": [
+        ["Des reproches plus justes", "sur 1 715 parties, les Eternus perdent aussi souvent que les autres les combats où l'ennemi est plus riche : ce reproche disparaît. « Seul chez eux » ne vaut plus que si tu y étais depuis au moins 10 secondes, sans allié à moins de 90 m : ce reproche tombe environ 1,6 fois moins souvent chez les Eternus que chez les débutants."],
+        ["Le suivi sur 20 parties part de zéro", "il pouvait compter des parties jouées avant le choix du point."],
         ["Ta minimap dans les scènes", "une fois le replay lu, les ennemis qu'elle ne montrait pas sont en pâle, et le texte dit combien de ceux qui sont venus tu pouvais voir. C'est une information, pas un reproche : les très bonnes Violet en ont autant de cachés."],
         ["Tes achats dans la review", "l'ordre de tes objets, à côté de ce qu'achètent les Eternus avec le même héros, et tes morts avec trop de souls en poche."],
         ["Les sorts se voient dans les scènes rejouées", "quand le replay a été lu : l'image du sort à côté du héros, et son nom sous la carte."],
