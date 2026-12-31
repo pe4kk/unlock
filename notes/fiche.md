@@ -1,0 +1,148 @@
+# La fiche du jeu
+
+À lire avant chaque analyse, au moins le thème concerné. Écrit par `connaissances.py` : corriger `connaissances.json`, pas ce fichier.
+
+Dernier patch lu : 2026-12-22. Raisons, limites et preuves : `connaissances.md`, en cherchant le nom entre crochets.
+Tableaux : [héros](fiche/heros.md), [objets](fiche/objets.md), [lieux](fiche/lieux.md).
+
+Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitude mesurée n'est pas la preuve qu'elle fait gagner.
+
+## Règles du jeu
+
+### Minutages
+
+- Les premiers camps de jungle apparaissent à 2:00. [camps-2-min]
+- Les caisses apparaissent à 3:00. [caisses-3-min]
+- Deux bridge buffs apparaissent à 5:00, un de chaque côté du mid, puis toutes les 5 minutes. [pont-5-min]
+- Les Sinner's Sacrifice apparaissent à 8:00. [sinners-8-min]
+- L'urne apparaît à 10:00 sur la lane jaune, puis toutes les 5 minutes en changeant de côté : jaune, verte, jaune. On la dépose de l'autre côté. [urne-10-min]
+- Le premier Unstable Rift arrive vers 12:00, à une minute près. [rift-12-min]
+- Les camps de jungle moyens apparaissent à 5:00. [camps-moyens-5-min]
+- Une wave part toutes les 30 secondes en début de partie, la première à 0:00. [waves-30-s]
+- Sous la mid lane, six grosses caisses et deux petites apparaissent à 10:00. [caisses-sous-mid]
+- Un camp vidé revient en 4 min 40 s'il est moyen, en 5 min 20 s'il est gros. [camps-retour]
+- Les gros camps de jungle apparaissent à 8:00. (probable) [gros-camps-8-min]
+
+### Économie
+
+- Un coup de poing sur un Sinner's Sacrifice te coûte 80 dégâts, plus 1 % de ta vie maximale. [sinner-80]
+- Les souls des camps et des caisses tombent si tu meurs trop tôt. [souls-fraiches]
+- Plus il y a de joueurs sur un kill, moins il rapporte : 125 % de sa valeur seul, 115 % en tout à deux, 85 % à trois, 50 % à six. [partage-kill]
+- Une créature rapporte 43 souls dans un petit camp, 85 dans un moyen et 189 dans un gros, plus 1,5 % par minute. [camps-souls]
+- Un sbire rapporte tout à un joueur seul, 54 % à chacun à deux, 36 % à chacun à trois. (probable) [sbires-partage]
+- Un Guardian vaut 1 375 souls, un Walker 3 675, un Guardian de base 1 000 et un Shrine 2 000. (probable) [objectifs-souls]
+- Les points de capacité arrivent à des souls fixes, comptées sur la richesse totale : le 8e à 6 600 (un sort au maximum), le 11e à 9 000 (un sort au maximum et deux améliorations d'un autre). [points-capacite]
+
+### Lane
+
+- Un soin volant (Healing Snack) rend 14 % de la vie maximale et revient en 2 minutes. [healing-bat]
+- Une orbe de souls reste 18 secondes au sol en début de partie. [orbes-18-s]
+
+### Farm
+
+- Une grosse caisse (Tough Crate) rapporte le double d'une petite, et revient 2 min 45 après. [grosse-caisse-double]
+- Les statues dorées donnent un petit bonus permanent, plus gros à partir de 10 puis de 30 minutes. [statues-permanentes]
+
+### Objectifs
+
+- Quand la première barre de vie du Patron tombe, ses défenseurs déjà morts reviennent 20 s plus tôt, mais jamais moins de 10 s après la fin de cette barre. Ceux qui meurent ensuite attendent le temps normal. [patron-midboss]
+- Le Mid Boss mort laisse tomber trois cristaux de Rejuvenator, qui touchent le sol 6,5 secondes après. Chacun se casse d'un seul coup de mêlée chargé. [rejuvenator-trois]
+- À partir de 10:00, les sbires font de plus en plus de dégâts aux structures : jusqu'à 25 % de plus à 30:00, sauf sur le Patron. (probable) [sbires-objectifs-10-min]
+- Près d'un objectif qui tombe, 40 % de ses souls se partagent entre les joueurs présents, au lieu de 25 % avant le 29/11. [objectif-part-du-tueur]
+- Une équipe commence avec 9 emplacements d'objets par joueur. Chaque Walker ennemi détruit en ajoute un à tous, jusqu'à 12 avec trois Walkers. [emplacements-walkers]
+- Le Mid Boss revient 7 minutes après sa mort. [mid-boss-7-min]
+- Un Rejuvenator dure 3 minutes et donne plus de vie aux sbires : 70 % avec un, 100 % avec deux, 130 % avec trois. (probable) [rejuvenator-3-min]
+- Le Patron a deux barres de 12 000 points de vie, qui grandissent avec le temps. Il se soigne de 120 par seconde après 20 secondes sans être attaqué. (probable) [patron-vie]
+
+### Macro
+
+- Après 10 minutes, un joueur plus riche que la moyenne de l'équipe ennemie met plus longtemps à revenir quand il meurt. [retour-plus-riche]
+
+### Héros
+
+- Drifter a la plus forte régénération de vie de départ : 3,5. [drifter-regen]
+- L'ult de Seven (Storm Cloud) ne blesse pas un ennemi hors de sa vue. (probable) [seven-ult-vue]
+- Time Wall de Paradox arrête les tirs ennemis et rend les tirs alliés plus rapides et plus forts ; les ennemis, eux, passent, ralentis. (probable) [time-wall-effet]
+- Les sbires de mêlée cassent la peinture de Violet (Living Ink) qui leur barre la route : cinq coups, environ 6 secondes. (probable) [violet-peinture-sbires]
+- Paradox court 25 % plus vite pendant qu'elle charge Kinetic Carbine, et plus encore avec la deuxième amélioration et du spirit. [carbine-vitesse]
+
+### Objets
+
+- Fortitude rend 2,25 % de la vie maximale par seconde après 10 secondes sans dégât. [fortitude]
+- Du 22 au 25 décembre 2026, le Broker donnait des objets gratuits en partie normale et classée, à 7, 14, 21 et 28 minutes. (probable) [broker-fetes]
+
+## Vu dans les parties
+
+### Économie
+
+- Après 9 min, les Eternus gardent un peu moins de souls sans les dépenser que les Emissary et Oracle (14 % de leur richesse contre 16) et en perdent moins à chaque mort (238 contre 285). (probable) [souls-non-depensees]
+
+### Farm
+
+- Au mid, la boucle de caisses derrière son Guardian rapporte environ 200 souls en 12 secondes avant 10 minutes. (probable) [boucle-mid]
+- De 3 à 10 minutes, Hidden King prend plus de caisses chez l'ennemi qu'Archmother : 17 % de ses souls de caisses contre 11 %. (probable) [vol-de-caisses]
+
+### Objectifs
+
+- L'équipe qui n'a pas tué le Mid Boss prend quand même 17 % des Rejuvenators, et moins souvent quand ses joueurs sont morts. (probable) [rejuvenator-vole]
+
+### Macro
+
+- Se battre à moins nombreux est courant, même au plus haut niveau : ce n'est pas une erreur en soi. (probable) [a-moins-nombreux]
+- Temps de retour après une mort : environ 8 s à 5 min, 18 s à 10, 39 s à 20 et 70 s à 30. [temps-retour]
+- Après une wave, un camp ou un combat, les Violet Eternus font les mêmes choix que les Emissary et Oracle, mais elles vont plus vite. (déduit) [decisions-simples]
+- Farmer ou pousser n'est pas un choix de style : les très bons poussent la wave, prennent un camp tout près, puis reviennent à la wave suivante. (probable) [wave-puis-camp]
+
+### Héros
+
+- Haze et Venator mettent plus de la moitié de leurs souls d'objets dans l'arme (53 %) ; Paradox 36 % et Violet 14 %, qui en met 59 % dans le spirit. (probable) [heros-arme-spirit]
+- Haze : la plupart des très bons joueurs montent Sleep Dagger au maximum avant Fixation. (probable) [haze-dagger-max]
+- Lash se joue de deux façons à très haut rang : à l'arme ou au spirit. (probable) [lash-deux-builds]
+- Shiv : Serrated Knives se monte au maximum en premier, puis c'est son moment le plus fort. (probable) [shiv-couteaux-max]
+
+### Objets
+
+- Melee Lifesteal est un objet courant sur Drifter (80 %), pas sur Infernus (0 %). [drifter-melee-lifesteal]
+- Kinetic Dash est un objet courant sur Nurse Harrow (85 %), rare sur Haze (5 %) et jamais acheté sur Paradox. [kdash-harrow]
+- Armor Piercer n'est presque jamais acheté sur Paradox (0,2 %) ; il l'est parfois sur Haze (11 %). [paradox-armor-piercer]
+- Objets très achetés sur Paradox : Battle Vest, Restorative Shot, Tankbuster, High-Velocity Rounds, Sharpshooter, Long Range, Express Shot. [paradox-base]
+- Sur Violet, Spirit Resilience est l'objet de défense adapté le plus acheté parmi Spirit Resilience, Counterspell, Dispel Magic et Metal Skin ; Counterspell monte contre Lash, Dispel Magic contre Infernus et Shiv. (probable) [violet-counters]
+- Haze : Bullet Resist Shredder fait un peu mieux que les autres objets à 1600 achetés au même moment. (probable) [haze-bullet-resist-shredder]
+- Shiv : Radiant Regeneration n'est plus un bon achat depuis le patch du 30 octobre 2026. (probable) [shiv-radiant-regeneration]
+- Shiv : Close Quarters puis Battle Vest est le début d'arme le plus courant chez les spécialistes. (probable) [shiv-close-quarters]
+
+## Avis de bons joueurs et déductions
+
+### Lane
+
+- Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond. (probable) [melee-sbires]
+- Au mid, un joueur sur le pont et un dessous pendant les deux premières minutes. (probable) [mid-pont]
+- Pousser la wave dès qu'elle arrive laisse ensuite le choix : caisses, structure, combat ou camp ennemi. (probable) [wave-des-son-arrivee]
+
+### Objectifs
+
+- Très en retard, on peut laisser le premier Rift et prendre un Walker de l'autre côté ; le deuxième, presque jamais. (probable, à revérifier) [premier-rift]
+
+### Macro
+
+- À moins de 40 % de vie et hors de danger, mieux vaut rentrer à la base que repartir se battre. (probable) [vie-basse-rentrer]
+- Une fois la wave poussée, prendre le choix le plus agressif qui reste possible : le Guardian ou les caisses ennemies plutôt que son propre côté. (probable) [option-agressive]
+
+### Héros
+
+- Silver est très forte en lane. (probable, à revérifier) [silver-lane]
+- Billy est faible en début de lane quand l'ennemi le tient à distance : il peine à venir jusqu'à la wave. (probable) [billy-lane]
+
+### Objets
+
+- En fin de partie, Paradox peut passer aux bombes avec Escalating Exposure et Echo Shard ensemble. (probable) [paradox-bombes]
+- Warp Stone donne à Paradox la fuite qui lui manque. (probable) [paradox-warp-stone]
+- Metal Skin aide Paradox contre une équipe qui fait surtout des dégâts d'arme. (probable, à revérifier) [metal-skin]
+- Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins. (contesté) [haze-active-reload]
+- Lash en build spirit : Magic Carpet fait mieux que Boundless Spirit. (probable) [lash-magic-carpet]
+- Shiv : pour se soigner en lane, Restorative Shot plutôt que Mystic Regeneration. (probable) [shiv-soin-lane]
+- Haze : Ricochet acheté tôt sert à farmer, pas à chercher des kills. (probable) [haze-ricochet]
+- Haze en avance peut retarder ses objets verts, et souvent se passer de Fortitude. (probable) [haze-objets-verts-tard]
+- Lash en build spirit : Spirit Burn passe avant Boundless Spirit. (probable) [lash-spirit-burn]
+- Lash : Rapid Recharge est déconseillé en build spirit par AShires, mais ceux qui l'achètent gagnent plus. (contesté) [lash-rapid-recharge]
+- Shiv : Enduring Speed tôt, puis Juggernaut, pour qui se déplace surtout à pied. (probable) [shiv-enduring-speed]
