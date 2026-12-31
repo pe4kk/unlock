@@ -38,7 +38,7 @@
  {
   "titre": "Avec un build bombe, poser Sticky Bomb souvent en début de partie",
   "quoi_faire": "Chaque Sticky Bomb qui touche ou tue un héros la rend plus forte pour toute la partie. Cherche ces dégâts tôt, sur des héros fragiles, tant qu'ils n'ont pas d'objet contre.",
-  "erreur": "Attendre le milieu de partie pour empiler, quand ils ont Counterspell ou Spirit Resilience.",
+  "erreur": "Attendre le milieu de partie pour empiler, quand ils ont Dispel Magic, Counterspell ou Spirit Resilience.",
   "pour": ["degats", "participation"],
   "sources": [{"titre": "Every Bebop build explained (SadAlcoholic7000bc)", "video": "C3GkUfl98DE", "date": "2026-12-17", "seconde": 158, "quoi": "empiler tôt"}, {"titre": "Every Bebop build explained (SadAlcoholic7000bc)", "video": "C3GkUfl98DE", "date": "2026-12-17", "seconde": 172, "quoi": "leurs objets contre la bombe, et la poser sur soi"}, {"titre": "Every Bebop build explained (SadAlcoholic7000bc)", "video": "C3GkUfl98DE", "date": "2026-12-17", "seconde": 194, "quoi": "viser les héros fragiles"}, {"titre": "Every Bebop build explained (SadAlcoholic7000bc)", "video": "C3GkUfl98DE", "date": "2026-12-17", "seconde": 276, "quoi": "moins bon contre les tanks"}],
   "details": "S'ils ont ces objets, pose-la sur toi et avance vers eux. Contre des héros très mobiles, la vidéo conseille Slowing Hex. Contre plusieurs héros très résistants, ce build marche moins bien.",

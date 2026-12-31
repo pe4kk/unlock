@@ -79,6 +79,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 
 - Fortitude rend 2,25 % de la vie maximale par seconde après 10 secondes sans dégât. [fortitude]
 - Du 22 au 25 décembre 2026, le Broker donnait des objets gratuits en partie normale et classée, à 7, 14, 21 et 28 minutes. (probable) [broker-fetes]
+- Dispel Magic retire la Sticky Bomb de Bebop posée sur soi, comme la marque de Drifter. [dispel-sticky-bomb]
 
 ## Vu dans les parties
 

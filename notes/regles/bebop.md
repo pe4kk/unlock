@@ -54,7 +54,7 @@ Chaque Sticky Bomb qui touche ou tue un héros la rend plus forte pour toute la 
 
 **Détails :** S'ils ont ces objets, pose-la sur toi et avance vers eux. Contre des héros très mobiles, la vidéo conseille Slowing Hex. Contre plusieurs héros très résistants, ce build marche moins bien.
 
-**Erreur fréquente :** Attendre le milieu de partie pour empiler, quand ils ont Counterspell ou Spirit Resilience.
+**Erreur fréquente :** Attendre le milieu de partie pour empiler, quand ils ont Dispel Magic, Counterspell ou Spirit Resilience.
 
 **Corrige :** dégâts aux héros, participation aux kills
 

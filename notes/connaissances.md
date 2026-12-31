@@ -331,6 +331,16 @@
 - Preuve du 2026-12-31 : fiches du jeu (deadlock-api, heroes), SelfDamagePct 50, ArmingDuration 0,8
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Dispel Magic retire la Sticky Bomb de Bebop posée sur soi, comme la marque de Drifter.** [dispel-sticky-bomb]
+- Sorte : règle, objets
+- Pourquoi : L'objet retire tous les effets négatifs en cours, sauf ceux des ultimes, et soigne si un effet est retiré.
+- Quand : Contre un Bebop qui joue la bombe.
+- Limites : Ne marche pas pendant un stun ou un sommeil. Un seul usage toutes les 52 s.
+- Preuve du 2026-12-31 : fiche du jeu, Dispel Magic, purge les effets négatifs hors ultimes
+- Preuve du 2026-12-17 : [SadAlcoholic7000bc, 4:03](https://youtu.be/C3GkUfl98DE?t=243), il l'achète si l'ennemi a un Bebop bombe, ce qui annule aussi la marque de Drifter
+- Preuve du 2026-12-15 : [Tinjus (Mina), 34:10](https://youtu.be/qSHK63YZW9A?t=2050), attrapée par Bebop, elle retire la bombe avec Dispel Magic
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : inchangé
+
 ## Probable
 
 **Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond.** [melee-sbires]
