@@ -32,6 +32,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Un sbire rapporte tout à un joueur seul, 54 % à chacun à deux, 36 % à chacun à trois. (probable) [sbires-partage]
 - Un Guardian vaut 1 375 souls, un Walker 3 675, un Guardian de base 1 000 et un Shrine 2 000. (probable) [objectifs-souls]
 - Les points de capacité arrivent à des souls fixes, comptées sur la richesse totale : le 8e à 6 600 (un sort au maximum), le 11e à 9 000 (un sort au maximum et deux améliorations d'un autre). [points-capacite]
+- Un kill sans aide rapporte 125 % des souls ; la part de chacun baisse quand on est plus nombreux. (probable) [kill-seul-125]
 
 ### Lane
 
@@ -53,6 +54,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Le Mid Boss revient 7 minutes après sa mort. [mid-boss-7-min]
 - Un Rejuvenator dure 3 minutes et donne plus de vie aux sbires : 70 % avec un, 100 % avec deux, 130 % avec trois. (probable) [rejuvenator-3-min]
 - Le Patron a deux barres de 12 000 points de vie, qui grandissent avec le temps. Il se soigne de 120 par seconde après 20 secondes sans être attaqué. (probable) [patron-vie]
+- Le coup de pied du Walker revient toutes les 7 secondes et bloque environ 2 secondes ceux qui sont tout près. (probable) [walker-coup-de-pied]
 
 ### Macro
 
@@ -68,11 +70,34 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Vyper : un ennemi pétrifié par Petrifying Bola ne prend presque aucun dégât, mais Lethal Venom continue d'agir. (probable) [vyper-statue]
 - Apollo : Riposte se déclenche sur les compétences, les objets et les mêlées, plus sur les balles. [apollo-riposte-declencheurs]
 - Apollo : la cible de Itani Lo Sahn prend 70 % de dégâts en moins pendant l'ult. (probable) [apollo-ult-protege]
+- Wraith : les cartes viennent d'un paquet qui contient deux cartes de chaque couleur, et les jokers sont tirés à part. (probable) [wraith-cartes-paquet]
+- Wraith : le 26 novembre 2026, elle a perdu de la vitesse, et ses cartes viennent 20 % moins vite. [wraith-nerf-novembre]
+- Viscous : The Cube arrête les balles et les projectiles, pas les effets de zone. (probable) [viscous-cube-zones]
+- Lady Geist : depuis le 26 novembre 2026, Essence Bomb lui coûte 50 % de ses dégâts et met 0,8 seconde à exploser. [geist-bombe-novembre]
+- Yamato : Power Slash fait 30 %, 50 % ou 100 % de ses dégâts selon la charge, sans palier entre eux. [yamato-power-slash-paliers]
+- Yamato : depuis le 30 octobre 2026, son ult met 160 secondes à revenir au départ, 130 au deuxième point. [yamato-ult-160]
+- McGinnis : ses tourelles visent en priorité le héros sur qui McGinnis tire. (probable) [mcginnis-tourelles-cible]
+- Kelvin : les ults de Dynamo, Seven, Rem et Paige touchent à l'intérieur de son dôme. (probable) [kelvin-dome-traverse]
+- Kelvin : depuis le 29 novembre 2026, Arctic Beam commence à 25 % de sa force et arrive au maximum en 2,5 secondes. [kelvin-rayon-novembre]
+- Sinclair : depuis le 26 novembre 2026, Vexing Bolt n'est plus réduit contre les objectifs. [sinclair-bolt-objectifs]
+- Sinclair : une ult copiée se lance dans les 9 secondes, donne 60 % de sa recharge et utilise les points de Sinclair. [sinclair-copie-regles]
+- Victor : Aura of Suffering continue pendant Ethereal Shift. [victor-aura-ethereal]
+- The Doorman : une porte reste ouverte au moins 8 secondes avant de pouvoir être fermée. [doorman-porte-8s]
+- Graves : pendant un dash en l'air, elle tire sans consommer de balles. [graves-dash-air-balles]
+- Graves : depuis le 26 novembre 2026, les ghouls font 25 % de dégâts en moins aux objectifs. (probable) [graves-ghouls-objectifs]
+- Graves : la pierre tombale est toujours visible sur la minimap ennemie, et deux gros coups de poing la cassent. (probable) [graves-pierre-minimap]
+- Deadman Danny : sous Slowing Hex ou Silence Wave, il ne peut plus plonger et explose en l'air, étourdi. [danny-slowing-hex]
+- Deadman Danny : au deuxième point de Chimera Mk1, toucher un héros le soigne au lieu de lui coûter 10 % de sa vie. [danny-chimera-deux-points]
+- Rem : chaque Pillow Toss qui touche enlève 5 secondes à la recharge des autres sorts, une fois par lancer. [rem-oreiller-recharge]
+- Rem : un Lil Helper reste 50 secondes sur un sbire et 8 secondes sur un héros. [rem-helpers-duree]
 
 ### Objets
 
 - Fortitude rend 2,25 % de la vie maximale par seconde après 10 secondes sans dégât. [fortitude]
 - Du 22 au 25 décembre 2026, le Broker donnait des objets gratuits en partie normale et classée, à 7, 14, 21 et 28 minutes. (probable) [broker-fetes]
+- Dispel Magic retire la Sticky Bomb de Bebop posée sur soi, comme la marque de Drifter. [dispel-sticky-bomb]
+- McGinnis : Healing Tempo accélère aussi les tourelles placées dans son soin. (probable) [mcginnis-healing-tempo]
+- Recharging Rush rend une charge à chaque compétence à charges après 200 dégâts de tir en 3,5 secondes, toutes les 25 secondes. [holliday-recharging-rush]
 
 ## Vu dans les parties
 
@@ -83,6 +108,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 ### Lane
 
 - À 9 min, les duos qui affrontent Pocket, Venator ou Silver ont le plus de retard ; ceux qui affrontent Kelvin ou Lady Geist ont le plus d'avance. (probable) [duels-de-lane]
+- Grey Talon : sa lane est difficile contre Warden, Rem et Billy. (probable) [grey-talon-lanes]
 
 ### Farm
 
@@ -100,6 +126,8 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Temps de retour après une mort : environ 8 s à 5 min, 18 s à 10, 39 s à 20 et 70 s à 30. [temps-retour]
 - Après une wave, un camp ou un combat, les Violet Eternus font les mêmes choix que les Emissary et Oracle, mais elles vont plus vite. (déduit) [decisions-simples]
 - Farmer ou pousser n'est pas un choix de style : les très bons poussent la wave, prennent un camp tout près, puis reviennent à la wave suivante. (probable) [wave-puis-camp]
+- Accroupi pressé juste après un dash au sol donne presque toujours un slide ; à la marche, environ un appui sur trois ne donne rien. (probable) [slide-vitesse]
+- Les Violet Eternus, comme les Emissary et Oracle, slident après environ 85 % de leurs dash au sol ; les Eternus sautent plus souvent pendant leurs dash. (déduit) [slide-eternus]
 
 ### Héros
 
@@ -115,6 +143,8 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Violet : autour de Still Life, les Eternus lancent Living Ink avant et après. Flow State avant puis après Still Life ne se voit presque jamais. (probable) [violet-enchainement]
 - Pocket : les parties où Barrage est monté au maximum en premier sont plus souvent gagnées que celles avec Flying Cloak. (probable) [pocket-barrage-max]
 - Mo & Krill : ceux qui gagnent le plus meurent moins et restent dans les combats qui s'enchaînent. (probable) [mo-krill-moins-de-morts]
+- L'ordre des sorts dépend du build : toujours dire pour quel build il vaut. (probable) [ordre-sorts-build]
+- Violet : à très haut rang, 76 % débloquent Living Ink en premier, 16 % Still Life. (probable) [violet-premier-sort]
 
 ### Objets
 
@@ -161,6 +191,10 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Billy est faible en début de lane quand l'ennemi le tient à distance : il peine à venir jusqu'à la wave. (probable) [billy-lane]
 - Venator : le Guardian ne compterait pas comme un mur pour le stun de Gutshot. (contesté) [venator-guardian-mur]
 - Venator : les joueurs ne sont pas d'accord sur Hex-Lined Snap Trap. (contesté) [venator-piege]
+- Yamato : les bons joueurs ne sont pas d'accord sur le build Power Slash. (contesté) [yamato-build]
+- Holliday : astro préfère le build spirit depuis les baisses de novembre, Lomein joue presque toujours le build de tir. (contesté) [holliday-spirit-ou-tir]
+- The Doorman : chariot puis porte, ou porte puis chariot, les avis diffèrent. (contesté) [doorman-chariot-ou-porte]
+- Rem en build de tir : les avis diffèrent. (contesté) [rem-tir]
 
 ### Objets
 
@@ -189,3 +223,25 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Pocket : Cultist Sacrifice est pris par presque tous, mais ses chiffres sont mauvais. (contesté) [pocket-cultist-sacrifice]
 - Abrams : trois guides mettent Hunter's Aura parmi ses meilleurs objets, mais ses chiffres sont un peu en dessous. (contesté) [abrams-hunters-aura]
 - Vindicta : Cashcoryy fait un build autour de Spirit Burn, mais les chiffres se contredisent. (contesté) [vindicta-spirit-burn]
+- Wraith : Capacitor est aimé des joueurs, mais ses chiffres sont mauvais. (contesté) [wraith-capacitor]
+- Viscous : Rescue Beam est conseillé pour aider l'équipe, mais ses chiffres sont mauvais. (contesté) [viscous-rescue-beam]
+- Celeste : Spellslinger est dans le build de pinnkpawz (2e en Amérique), mais les mesures se contredisent. (contesté) [celeste-spellslinger]
+- Celeste : elle devient forte vers 4 800 souls d'objets spirit, avec Light Eater au maximum. (probable) [celeste-vert-d-abord]
+- Ivy : Capacitor est pris par des spécialistes, mais ses chiffres sont mauvais. (contesté) [ivy-capacitor]
+- Ivy : Healing Nova est conseillé avec Kudzu Connection, mais ses chiffres sont mauvais. (contesté) [ivy-healing-nova]
+- Ivy : Vortex Web est aimé pour garder les ennemis dans les ronces, mais ses chiffres se contredisent. (contesté) [ivy-vortex-web]
+- Grey Talon : Boundless Spirit est pris dans 7 parties sur 10, mais il perd face aux objets du même prix. (contesté) [grey-talon-boundless]
+- Lady Geist : Mystic Reverb est pris dans 3 parties sur 4, mais il perd face aux objets du même prix. (contesté) [geist-mystic-reverb]
+- Lady Geist : Arcane Surge est conseillé tôt, mais ses chiffres sont mauvais. (contesté) [geist-arcane-surge]
+- Lady Geist : Warp Stone sert à s'approcher pour Soul Exchange ou à fuir, mais les mesures ne sont pas d'accord à très haut rang. (contesté) [geist-warp-stone]
+- Yamato : Berserker a de très bons chiffres avec un build de tir et de mêlée. (probable) [yamato-berserker]
+- Yamato : Refresher après l'ult est aimé des spécialistes, mais les mesures se contredisent. (contesté) [yamato-refresher]
+- McGinnis : Titanic Magazine tôt en lane est aimé de deux spécialistes, mais ses chiffres sont mauvais. (contesté) [mcginnis-titanic]
+- Holliday : Slowing Hex, Counterspell, Sharpshooter et Stamina Mastery sont conseillés, mais leurs chiffres sont mauvais ou nuls. (contesté) [holliday-objets-contestes]
+- Kelvin : Slowing Hex, Escalating Exposure, Suppressor et Trophy Collector sont conseillés, mais leurs chiffres sont mauvais ou nuls. (contesté) [kelvin-objets-contestes]
+- Sinclair : Rapid Recharge est conseillé par les spécialistes, mais ses chiffres sont mauvais. (contesté) [sinclair-objets-contestes]
+- Victor : Infuser est aimé de plusieurs joueurs, mais ses chiffres sont mauvais. (contesté) [victor-infuser]
+- The Doorman : Vortex Web, Slowing Hex et Fortitude sont conseillés, mais leurs chiffres sont mauvais ou nuls. (contesté) [doorman-objets-contestes]
+- Graves : Echo Shard et Capacitor sont conseillés, mais leurs chiffres sont mauvais. (contesté) [graves-objets-contestes]
+- Deadman Danny : Toxic Bullets divise les spécialistes. (contesté) [danny-toxic-bullets]
+- Rem : Cursed Relic est conseillé, mais ses chiffres sont mauvais. (contesté) [rem-objets-contestes]

@@ -1,14 +1,15 @@
 [
  {
-  "titre": "Ordre des compétences : Still Life, Living Ink, Flow State",
+  "titre": "Ordre des compétences : Living Ink, Still Life, Flow State",
   "quoi_faire": "Débloque-les dans cet ordre, puis améliore Living Ink au maximum avant les autres.",
   "erreur": "Améliorer autre chose avant Living Ink une fois les trois débloquées.",
-  "sources": [{"titre": "Violet Guide in 3 Minutes (3 Minute Deadlock)", "video": "lz40rN-cGrY", "seconde": 108, "quoi": "l'ordre des compétences"}],
+  "sources": [{"titre": "Violet Guide in 3 Minutes (3 Minute Deadlock)", "video": "lz40rN-cGrY", "seconde": 108, "quoi": "Living Ink au maximum d'abord ; ici, Still Life est débloquée en premier"}],
   "groupe": "Compétences",
   "niveau": "general",
-  "schema": {"type": "suite", "etapes": [["Still Life", "D'abord", "Still Life", "3"], ["Living Ink", "Ensuite", "Living Ink", "1"], ["Flow State", "Puis", "Flow State", "2"], ["Living Ink", "Au maximum", "Living Ink avant les autres", "MAX"]]},
-  "anciens": ["Débloque Still Life, puis Living Ink, puis Flow State"],
-  "revu": "2026-12-22"
+  "schema": {"type": "suite", "etapes": [["Living Ink", "D'abord", "Living Ink", "1"], ["Still Life", "Ensuite", "Still Life", "3"], ["Flow State", "Puis", "Flow State", "2"], ["Living Ink", "Au maximum", "Living Ink avant les autres", "MAX"]]},
+  "anciens": ["Ordre des compétences : Still Life, Living Ink, Flow State", "Débloque Still Life, puis Living Ink, puis Flow State"],
+  "revu": "2026-12-22",
+  "details": "À très haut rang, 76 % des Violet débloquent Living Ink en premier et 16 % Still Life, avec presque autant de victoires (51,0 et 52,3 %, décembre 2026). La vidéo commence par Still Life : les deux se jouent. Living Ink au maximum en premier vaut pour tous les builds regardés : 90 % ou plus."
  },
  {
   "titre": "En lane, garder les tirs renforcés pour le héros",

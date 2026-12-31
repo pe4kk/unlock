@@ -6,7 +6,7 @@
 
 Mets tes points dans Lycan Curse dès que tu peux. Au maximum, tuer un héros en loup te rend tes compétences et toute la durée de la transformation.
 
-**Détails :** En décembre 2026, c'est le premier sort au maximum dans 85 % des parties de Silver à très haut rang, et 83 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux.
+**Détails :** En décembre 2026, c'est le premier sort au maximum dans 85 % des parties de Silver à très haut rang, et 83 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux. Le build y change peu : 85 à 92 % selon les objets achetés.
 
 **Erreur fréquente :** Répartir les points dans tes compétences humaines et rater cet effet en milieu de partie.
 
@@ -21,7 +21,7 @@ Mets tes points dans Lycan Curse dès que tu peux. Au maximum, tuer un héros en
 
 Jusqu'à 3 700 souls environ, prends les sbires, le camp et les caisses, et reste en vie. Avec Lycan Curse, joue agressif et cherche un kill.
 
-**Détails :** Tangerine achète Stalker juste après la première transformation. Sans son ult, Silver a peu de vie et aucune résistance, même plus tard.
+**Détails :** Tangerine achète Stalker juste après la première transformation. Tant qu'elle n'a que des objets d'arme, Silver meurt vite sans son ult.
 
 **Erreur fréquente :** Tenter un dive avant : une mort retarde ton ult, et l'adversaire a le sien d'abord.
 
@@ -88,7 +88,7 @@ Une fois transformée, choisis celui qui a le moins de vie, même s'il n'est pas
 
 Boot Kick envoie l'ennemi dans la direction où tu regardes juste après le coup. Tourne-toi vers tes alliés ou ton Guardian pour l'y envoyer.
 
-**Détails :** Attends d'être à bonne distance avant de lancer : Tangerine explique plusieurs trades perdus par un Boot Kick raté. Tire ensuite, la cible marquée prend plus de dégâts.
+**Détails :** Attends d'être à bonne distance avant de lancer : quand Tangerine rate le sien, les tirs de Slam Fire sont perdus aussi. Tire ensuite, la cible marquée prend plus de dégâts.
 
 **Erreur fréquente :** Garder la caméra droite : tu l'aides à s'éloigner.
 

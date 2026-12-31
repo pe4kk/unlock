@@ -6,7 +6,7 @@
   "erreur": "Monter Storm Cloud d'abord, alors que tu ne le lances que de temps en temps.",
   "pour": ["degats", "souls9"],
   "sources": [{"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 67, "quoi": "la compétence la plus importante"}, {"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 98, "quoi": "ce que donnent les points"}],
-  "details": "En décembre 2026, c'est le premier sort au maximum dans 92 % des parties de Seven à très haut rang, et 86 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux. Lightning Ball vient ensuite chez Sensu, 1er en Océanie.",
+  "details": "En décembre 2026, c'est le premier sort au maximum dans 92 % des parties de Seven à très haut rang, et 86 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux. Lightning Ball vient ensuite chez Sensu, 1er en Océanie. Le build y change peu : 84 à 97 % selon les objets achetés.",
   "groupe": "Compétences",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["Power Surge", "Au maximum d'abord", "Waves, camps et combats"], ["Lightning Ball", "Puis Lightning Ball", "Plus de dégâts et de zone"], ["Storm Cloud", "Storm Cloud ensuite", "Tu le lances moins souvent"]]},
@@ -14,7 +14,7 @@
  },
  {
   "titre": "En lane, lancer Power Surge quand la wave arrive",
-  "quoi_faire": "Attends que les sbires soient groupés, lance Power Surge et tire dans le tas : l'éclair passe de l'un à l'autre. L'effet compte une fois par rafale, donc change de cible entre deux rafales.",
+  "quoi_faire": "Attends que les sbires soient groupés, lance Power Surge et tire dans le tas : l'éclair passe de l'un à l'autre. L'effet compte une fois par rafale, pas une fois par balle.",
   "erreur": "Le garder pour un trade : Seven récupère peu de vie et sort perdant de ces échanges.",
   "pour": ["sbires9", "souls9", "morts9"],
   "sources": [{"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 178, "quoi": "la wave avant le trade"}, {"titre": "Why Seven Ball Build Has The Highest Win Rate in Eternus (Sensu)", "video": "ob6P3Dszvjw", "date": "2026-12-07", "seconde": 94, "quoi": "ne pas l'oublier"}, {"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 84, "quoi": "une fois par rafale"}],
@@ -22,7 +22,7 @@
   "groupe": "Lane",
   "niveau": "general",
   "phase": ["lane"],
-  "schema": {"type": "suite", "etapes": [["vague", "La wave est groupée", "Attends qu'elle soit devant toi"], ["Power Surge", "Lance Power Surge", "Une rafale par sbire"], ["caisse", "Va aux caisses", "Avant la wave suivante"]]},
+  "schema": {"type": "suite", "etapes": [["vague", "La wave est groupée", "Attends qu'elle soit devant toi"], ["Power Surge", "Lance Power Surge", "Tire dans le tas"], ["caisse", "Va aux caisses", "Avant la wave suivante"]]},
   "revu": "2026-12-22"
  },
  {
@@ -31,7 +31,7 @@
   "erreur": "La lancer tout droit : elle dépasse la cible et finit dans le vide.",
   "pour": ["degats", "souls20"],
   "sources": [{"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 33, "quoi": "contre le sol ou un mur"}, {"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 41, "quoi": "camps et ennemis cachés"}],
-  "details": "Dans l'ouverture d'une porte, elle force aussi l'ennemi à quitter sa cachette.",
+  "details": "Elle peut aussi forcer un ennemi à quitter sa cachette. Elle ralentit quand elle fait des dégâts et s'arrête contre le décor.",
   "groupe": "Combo",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["camp", "Un camp, ou un ennemi caché", "Repère le mur d'à côté"], ["Lightning Ball", "Vise le mur ou le sol", "La boule s'arrête là"], ["Power Surge", "Tire en même temps", "Avec Power Surge"]]},
@@ -51,7 +51,7 @@
  },
  {
   "titre": "Garder Storm Cloud pour un objectif ou une fin de combat",
-  "quoi_faire": "Dans un combat normal, joue avec Power Surge et tes tirs. Lance Storm Cloud pour un objectif, ou quand ils ont déjà utilisé de quoi t'arrêter.",
+  "quoi_faire": "Dans un combat normal, joue avec Power Surge et tes tirs. Lance Storm Cloud pour un objectif, ou pour finir un combat déjà bien engagé pour vous.",
   "erreur": "Monter en l'air au début du combat : tu es la cible de tous, et Knockdown te fait tomber.",
   "pour": ["morts", "participation"],
   "sources": [{"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 211, "quoi": "pas à chaque combat"}, {"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 220, "quoi": "objectif ou fin de combat"}, {"titre": "Seven full gameplay (BasimZB)", "video": "H2NWuRNVHWQ", "date": "2026-12-13", "seconde": 1409, "quoi": "Unstoppable d'abord"}],
@@ -77,15 +77,15 @@
  {
   "titre": "Prendre Indomitable quand leurs stuns t'arrêtent",
   "certitude": "mesure",
-  "quoi_faire": "Après Escalating Exposure, achète Indomitable s'ils ont beaucoup de stuns ou de silences. Il bloque tout seul le prochain contrôle.",
-  "erreur": "N'acheter que des dégâts : un seul stun arrête Power Surge et ton ult.",
+  "quoi_faire": "Achète Indomitable s'ils ont beaucoup de stuns ou de silences. Il bloque tout seul le prochain contrôle.",
+  "erreur": "N'acheter que des dégâts : un seul stun coupe ton ult.",
   "pour": ["morts"],
   "sources": [{"titre": "Why Seven Ball Build Has The Highest Win Rate in Eternus (Sensu)", "video": "ob6P3Dszvjw", "date": "2026-12-07", "seconde": 822, "quoi": "acheté après un Walker"}, {"titre": "Seven full gameplay (BasimZB)", "video": "H2NWuRNVHWQ", "date": "2026-12-13", "seconde": 1811, "quoi": "prévu juste après"}],
   "details": "Face aux objets du même prix achetés au même moment, en décembre 2026 : 61 % contre 59 % aux rangs Emissary et Oracle (13 467 achats), 60 % contre 56 % à très haut rang (1 671). C'est un indice, pas une preuve.",
   "groupe": "Objets",
   "niveau": "intermediaire",
   "phase": ["mid", "late"],
-  "schema": {"type": "choix", "lignes": [["Escalating Exposure", "Ton premier objet à 6 400", "Escalating Exposure", "Escalating Exposure"], ["Lash", "Un stun t'arrête en combat", "Indomitable", "Indomitable"]]},
+  "schema": {"type": "choix", "lignes": [["signe croix", "Ils ont peu de stuns", "Escalating Exposure", "Garde tes objets de dégâts"], ["Lash", "Un stun t'arrête en combat", "Indomitable", "Indomitable"]]},
   "revu": "2026-12-22"
  }
 ]

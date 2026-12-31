@@ -31,6 +31,8 @@ class Points(unittest.TestCase):
         self.assertEqual(self.titres(revenu=True, duree=40), [])  # arrive autant aux meilleurs
         self.assertEqual(self.titres(vie=30.4), ["Déjà à 30 % de vie"])
         self.assertEqual(self.titres(), [])
+        self.assertEqual(self.titres(souls=4000, valeur=20000, ultime=True, structures=0, duree=400), [])  # aussi fréquent à très haut niveau
+        self.assertEqual(self.titres(souls=5000, valeur=20000), ["5\u202f000 souls non dépensées"])
 
     def test_trois_au_plus(self):
         self.assertEqual(len(self.titres(allies=0, ennemis=3, chez_eux=True, revenu=True, duree=40, vie=20,

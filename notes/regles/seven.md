@@ -6,7 +6,7 @@
 
 Mets tes points dans Power Surge avant tout le reste. Au maximum, il dure 10 secondes de plus et baisse la résistance spirit de ceux que tu touches.
 
-**Détails :** En décembre 2026, c'est le premier sort au maximum dans 92 % des parties de Seven à très haut rang, et 86 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux. Lightning Ball vient ensuite chez Sensu, 1er en Océanie.
+**Détails :** En décembre 2026, c'est le premier sort au maximum dans 92 % des parties de Seven à très haut rang, et 86 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux. Lightning Ball vient ensuite chez Sensu, 1er en Océanie. Le build y change peu : 84 à 97 % selon les objets achetés.
 
 **Erreur fréquente :** Monter Storm Cloud d'abord, alors que tu ne le lances que de temps en temps.
 
@@ -19,7 +19,7 @@ Mets tes points dans Power Surge avant tout le reste. Au maximum, il dure 10 sec
 
 *Général · Plusieurs sources*
 
-Attends que les sbires soient groupés, lance Power Surge et tire dans le tas : l'éclair passe de l'un à l'autre. L'effet compte une fois par rafale, donc change de cible entre deux rafales.
+Attends que les sbires soient groupés, lance Power Surge et tire dans le tas : l'éclair passe de l'un à l'autre. L'effet compte une fois par rafale, pas une fois par balle.
 
 **Détails :** Une wave tuée vite te laisse du temps pour les caisses. Dans sa partie, Sensu regrette d'avoir laissé la compétence prête sans la lancer.
 
@@ -37,7 +37,7 @@ Attends que les sbires soient groupés, lance Power Surge et tire dans le tas : 
 
 Pour un camp ou un ennemi caché, vise le sol ou un mur juste à côté : la boule s'arrête là et frappe jusqu'à la fin.
 
-**Détails :** Dans l'ouverture d'une porte, elle force aussi l'ennemi à quitter sa cachette.
+**Détails :** Elle peut aussi forcer un ennemi à quitter sa cachette. Elle ralentit quand elle fait des dégâts et s'arrête contre le décor.
 
 **Erreur fréquente :** La lancer tout droit : elle dépasse la cible et finit dans le vide.
 
@@ -67,7 +67,7 @@ Quand leur wave les occupe, prends leurs caisses ou un camp. Si l'un d'eux arriv
 
 *Général · Plusieurs sources*
 
-Dans un combat normal, joue avec Power Surge et tes tirs. Lance Storm Cloud pour un objectif, ou quand ils ont déjà utilisé de quoi t'arrêter.
+Dans un combat normal, joue avec Power Surge et tes tirs. Lance Storm Cloud pour un objectif, ou pour finir un combat déjà bien engagé pour vous.
 
 **Détails :** BasimZB attend même d'avoir Unstoppable avant de compter sur son ult. Reste en vue d'eux : derrière un mur, ils ne prennent aucun dégât.
 
@@ -97,11 +97,11 @@ En l'air, tu peux envoyer un éclair qui repousse. Vise le sol derrière celui q
 
 *Intermédiaire · Mesuré dans des parties*
 
-Après Escalating Exposure, achète Indomitable s'ils ont beaucoup de stuns ou de silences. Il bloque tout seul le prochain contrôle.
+Achète Indomitable s'ils ont beaucoup de stuns ou de silences. Il bloque tout seul le prochain contrôle.
 
 **Détails :** Face aux objets du même prix achetés au même moment, en décembre 2026 : 61 % contre 59 % aux rangs Emissary et Oracle (13 467 achats), 60 % contre 56 % à très haut rang (1 671). C'est un indice, pas une preuve.
 
-**Erreur fréquente :** N'acheter que des dégâts : un seul stun arrête Power Surge et ton ult.
+**Erreur fréquente :** N'acheter que des dégâts : un seul stun coupe ton ult.
 
 **Corrige :** morts
 

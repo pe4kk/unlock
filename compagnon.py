@@ -40,6 +40,8 @@ from relecture import a_analyser
 API = "https://api.deadlock-api.com/v1"
 PORT = 8765
 ARRET = coach.DONNEES / "arret"
+RIEN = {None: {"titre": "Aucune erreur nette", "texte": "Rien à corriger de sûr sur cette mort."},  # la pop-up, quand la mort n'a pas de reproche
+        "echangee": {"titre": "Mort échangée", "texte": "Dans ce combat, ils ont perdu au moins autant de joueurs que vous."}}
 PAUSE = 5
 # Règles rédigées dans le cloud à partir des vidéos.
 REGLES_EN_LIGNE = "https://raw.githubusercontent.com/pe4kk/unlock/main/notes/regles/"
@@ -203,7 +205,7 @@ def regles_valides(brut):
     return [{**r, "certitude": certitude(r)} for r in regles]
 
 
-AUTRES_HEROS = ("Haze", "Lash", "Shiv", "Drifter", "Seven", "Billy", "Silver", "Infernus", "Vindicta", "Mina", "Dynamo", "Warden", "Calico", "Venator", "Abrams", "Bebop", "Paige", "Apollo", "Vyper", "Pocket", "Mo & Krill")  # leurs conseils sont montrés à tous ; Gemini, lui, ne cherche que les héros de config.toml
+AUTRES_HEROS = ("Haze", "Lash", "Shiv", "Drifter", "Seven", "Billy", "Silver", "Infernus", "Vindicta", "Mina", "Dynamo", "Warden", "Calico", "Venator", "Abrams", "Bebop", "Paige", "Apollo", "Vyper", "Pocket", "Mo & Krill", "Wraith", "Viscous", "Celeste", "Ivy", "Grey Talon", "Lady Geist", "Yamato", "McGinnis", "Holliday", "Kelvin", "Sinclair", "Victor", "The Doorman", "Graves", "Deadman Danny", "Rem")  # leurs conseils sont montrés à tous ; Gemini, lui, ne cherche que les héros de config.toml
 
 
 def telecharger_regles(heros, dossier):
@@ -613,8 +615,8 @@ class Compagnon:
             contenu |= {
                 "titre": f"{mort['temps']}, tué par {tueur}" if tueur else f"Mort à {mort['temps']}",
                 "sous_titre": (mort["lieu"] or "").capitalize(), "carte": mort["carte"], "sud": mort["sud"],
-                "points": mort["points"] or [{"titre": "Pas d'erreur évidente", "texte": "Combat perdu, ça arrive."}],
-                "pied": mort["conseil"]["titre"] if mort["conseil"] else "",
+                "points": mort["points"] or [RIEN.get(faits.get("verdict"), RIEN[None])], "rien": not mort["points"],
+                "pied": mort["conseil"]["titre"] if mort["points"] and mort["conseil"] and self.deja.count(mort["conseil"]["titre"]) < 2 else "",  # rien à corriger, rien à lire ; et le même conseil une seule fois par partie
                 "duree": reglages.get("duree", 14)}
         if reglages.get("popup", True):
             try:

@@ -1,0 +1,93 @@
+[
+ {
+  "titre": "Lancer Splatter pour qu'il rebondisse sur la cible",
+  "quoi_faire": "Vise le sol devant l'ennemi, là où il va, ou un mur juste derrière lui. Splatter peut le toucher plusieurs fois.",
+  "erreur": "Le jeter en hauteur dans une grande zone ouverte : un seul rebond touche.",
+  "pour": ["degats", "jungle9"],
+  "sources": [{"titre": "EVERYTHING I Know After 2 Years of Playing Viscous (SeanWho?)", "video": "tIDwoGlW2Nc", "date": "2026-11-24", "seconde": 54, "quoi": "au sol, devant l'ennemi"}, {"titre": "Every Viscous Tech in Deadlock (AndrewChicken)", "video": "dd62nyQ5wsg", "date": "2026-11-24", "seconde": 53, "quoi": "le rebond contre un mur"}, {"titre": "Every Viscous Tech in Deadlock (AndrewChicken)", "video": "dd62nyQ5wsg", "date": "2026-11-24", "seconde": 78, "quoi": "les zones fermées"}],
+  "details": "Les couloirs et les pièces fermées sont les meilleurs endroits, pour un camp aussi. Le premier rebond fait le plus de dégâts. Depuis le 26 novembre, il ne rebondit plus sur les trottoirs et les marches.",
+  "groupe": "Trades",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["avenue", "Zone ouverte", "Splatter", "Vise bas, devant lui"], ["signe eclair", "Il est près d'un mur", "Splatter", "Vise le mur derrière lui"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Frapper avec Puddle Punch un ennemi déjà occupé",
+  "quoi_faire": "Attends qu'il se batte avec un allié, puis frappe de côté. Il pense à son combat, pas à parer ton poing.",
+  "erreur": "Le lancer seul contre un ennemi qui te regarde : il pare.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "Every Viscous Tech in Deadlock (AndrewChicken)", "video": "dd62nyQ5wsg", "date": "2026-11-24", "seconde": 277, "quoi": "quand il est distrait"}, {"titre": "Every Viscous Tech in Deadlock (AndrewChicken)", "video": "dd62nyQ5wsg", "date": "2026-11-24", "seconde": 293, "quoi": "un combat déjà commencé"}, {"titre": "Every Viscous Tech in Deadlock (AndrewChicken)", "video": "dd62nyQ5wsg", "date": "2026-11-24", "seconde": 452, "quoi": "contre ceux qui parent tout"}, {"titre": "EVERYTHING I Know After 2 Years of Playing Viscous (SeanWho?)", "video": "tIDwoGlW2Nc", "date": "2026-11-24", "seconde": 306, "quoi": "il peut le parer"}],
+  "details": "S'il pare toujours, bloque-le d'abord avec Goo Ball : pose le poing devant toi et arrive en roulant.",
+  "groupe": "Attaquer",
+  "niveau": "general",
+  "phase": ["lane", "mid"],
+  "schema": {"type": "choix", "lignes": [["signe rate", "Il est seul et te regarde", "Goo Ball", "Bloque-le d'abord"], ["signe crane", "Il se bat avec ton allié", "Puddle Punch", "Frappe de côté"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Enchaîner Splatter, tir secondaire et Puddle Punch",
+  "quoi_faire": "De près, envoie les trois presque en même temps. De loin, commence par Splatter et le tir secondaire, et finis par Puddle Punch.",
+  "erreur": "Frapper d'abord de loin : le poing déplace l'ennemi, et le tir passe à côté.",
+  "pour": ["degats"],
+  "sources": [{"titre": "Every Viscous Tech in Deadlock (AndrewChicken)", "video": "dd62nyQ5wsg", "date": "2026-11-24", "seconde": 192, "quoi": "les trois à la suite"}, {"titre": "Every Viscous Tech in Deadlock (AndrewChicken)", "video": "dd62nyQ5wsg", "date": "2026-11-24", "seconde": 215, "quoi": "de loin, le poing en dernier"}],
+  "details": "Le tir secondaire met du temps à arriver quand la cible est loin.",
+  "groupe": "Combo",
+  "niveau": "intermediaire",
+  "phase": ["lane", "mid"],
+  "schema": {"type": "suite", "etapes": [["Splatter", "Lance-le en premier", "Vise ses pieds"], ["signe balle", "Ajoute le tir secondaire", "Il est lent, vise bien"], ["Puddle Punch", "Termine avec le poing", "Quand le tir arrive"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Ralentir en Goo Ball une fois sur l'ennemi",
+  "quoi_faire": "Accélère seulement pour arriver ou pour rejoindre un mur. Au contact, lâche l'accélération : tu tournes mieux et tu touches plus souvent.",
+  "erreur": "Garder l'accélération tout le combat et passer à côté.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "Every Viscous Tech in Deadlock (AndrewChicken)", "video": "dd62nyQ5wsg", "date": "2026-11-24", "seconde": 741, "quoi": "doucement en combat"}, {"titre": "EVERYTHING I Know After 2 Years of Playing Viscous (SeanWho?)", "video": "tIDwoGlW2Nc", "date": "2026-11-24", "seconde": 760, "quoi": "seulement pour poursuivre"}, {"titre": "Every Viscous Tech in Deadlock (AndrewChicken)", "video": "dd62nyQ5wsg", "date": "2026-11-24", "seconde": 543, "quoi": "annuler le cube pour se retourner"}, {"titre": "EVERYTHING I Know After 2 Years of Playing Viscous (SeanWho?)", "video": "tIDwoGlW2Nc", "date": "2026-11-24", "seconde": 738, "quoi": "le demi-tour"}],
+  "details": "Pour faire demi-tour d'un coup, lance The Cube sur toi puis annule-le vite. Si tu le laisses finir, tu repars dans le même sens.",
+  "groupe": "Combat",
+  "niveau": "general",
+  "phase": ["mid", "late"],
+  "schema": {"type": "suite", "etapes": [["Goo Ball", "Accélère pour arriver", "Ou pour toucher un mur"], ["signe rate", "Lâche l'accélération", "Tu tournes mieux"], ["The Cube", "Lance-le, puis annule", "Tu repars en arrière"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Garder The Cube pour un gros sort ennemi",
+  "quoi_faire": "Lance-le sur toi ou sur un allié visé par un ult ou un enchaînement : il bloque les dégâts pendant 3 secondes.",
+  "erreur": "Compter dessus contre un effet de zone.",
+  "pour": ["participation", "morts"],
+  "sources": [{"titre": "EVERYTHING I Know After 2 Years of Playing Viscous (SeanWho?)", "video": "tIDwoGlW2Nc", "date": "2026-11-24", "seconde": 130, "quoi": "tous les dégâts bloqués"}, {"titre": "EVERYTHING I Know After 2 Years of Playing Viscous (SeanWho?)", "video": "tIDwoGlW2Nc", "date": "2026-11-24", "seconde": 139, "quoi": "contre un ult ennemi"}, {"titre": "EVERYTHING I Know After 2 Years of Playing Viscous (SeanWho?)", "video": "tIDwoGlW2Nc", "date": "2026-11-24", "seconde": 205, "quoi": "ce qu'il ne bloque pas"}],
+  "details": "Il arrête les balles et les projectiles, pas les effets de zone : le stun d'Infernus et Affliction passent.",
+  "groupe": "Défendre",
+  "niveau": "general",
+  "phase": ["mid", "late"],
+  "schema": {"type": "choix", "lignes": [["signe crane", "Ils lancent leur ult", "The Cube", "Mets-le sur la cible"], ["Infernus", "Il va stun une zone", "signe sortie", "Sors de la zone"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Attaquer un Walker avec Goo Ball et la wave",
+  "quoi_faire": "Arrive avec ta wave, passe sous le Walker pour déclencher son coup de pied, traverse, puis reste dessus. Goo Ball lui fait tous ses dégâts.",
+  "erreur": "Y aller sans wave, ou rester dessous quand il frappe le sol.",
+  "pour": ["structures"],
+  "sources": [{"titre": "Ball Viscous comeback (Gooby)", "video": "0LFdXACAQh4", "date": "2026-11-17", "seconde": 62, "quoi": "éviter le coup de pied"}, {"titre": "Ball Viscous comeback (Gooby)", "video": "0LFdXACAQh4", "date": "2026-11-17", "seconde": 108, "quoi": "tous les dégâts sur les objectifs"}, {"titre": "Ball Viscous comeback (Gooby)", "video": "0LFdXACAQh4", "date": "2026-11-17", "seconde": 122, "quoi": "avec la wave, puis traverser"}],
+  "details": "Le coup de pied revient toutes les 7 secondes et te bloque environ 2 secondes. Un double saut, avec Warp Stone ou Puddle Punch, te fait passer au-dessus.",
+  "groupe": "Objectifs",
+  "niveau": "intermediaire",
+  "phase": ["mid", "late"],
+  "schema": {"type": "suite", "etapes": [["vague", "Arrive avec ta wave", "Sans elle, il résiste"], ["Goo Ball", "Passe dessous et traverse", "Il frappe derrière toi"], ["signe saut", "Saute au coup suivant", "Toutes les 7 secondes"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Prendre Greater Expansion vers 25 minutes",
+  "certitude": "mesure",
+  "quoi_faire": "Mets-le quand tu joues surtout Splatter et Puddle Punch : les zones sont plus larges, donc plus de rebonds et de poings touchent.",
+  "erreur": "Compter seulement sur l'objet : il faut toujours chercher un mur ou le sol pour le rebond.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Every Viscous Tech in Deadlock (AndrewChicken)", "video": "dd62nyQ5wsg", "date": "2026-11-24", "seconde": 185, "quoi": "plus de portée, plus de rebonds"}],
+  "details": "VeMi, 19e en Europe, l'a dans ses builds du 1er au 7 décembre. Face aux objets du même prix achetés au même moment, en décembre 2026 : 50,4 % contre 47,6 % aux rangs Emissary et Oracle (12 876 achats), 53,4 % contre 49,0 % à très haut rang (1 820). C'est un indice, pas une preuve.",
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "phase": ["mid", "late"],
+  "schema": {"type": "suite", "etapes": [["Greater Expansion", "Zones plus larges", "30 % de rayon en plus"], ["Splatter", "Plus de rebonds touchent", "Surtout en intérieur"], ["Puddle Punch", "Plus dur à éviter", "Et tu frappes de plus loin"]]},
+  "revu": "2026-12-22"
+ }
+]

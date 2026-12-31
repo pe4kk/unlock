@@ -88,7 +88,7 @@ Dans la valise, rien ne te touche. Entre au moment où leur grosse compétence a
 
 Avec Flying Cloak au maximum, saute vers la lane, vide la wave, puis repars vers les caisses et les camps. Pendant qu'un ennemi la repousse, tu prends des souls.
 
-**Détails :** Regarde la carte avant : si plusieurs ennemis ont disparu, garde Flying Cloak pour partir. Cette compétence n'est pas la seule possible : au maximum en premier, Barrage gagne un peu plus souvent (50,1 % contre 45,3 % à très haut rang, décembre 2026), mais les joueurs qui le choisissent ne sont pas les mêmes.
+**Détails :** Flying Cloak n'est pas le seul choix : au maximum en premier, Barrage gagne un peu plus souvent (50,1 % contre 45,3 % à très haut rang, décembre 2026), mais les joueurs qui le choisissent ne sont pas les mêmes.
 
 **Erreur fréquente :** Rester debout dans la lane après avoir nettoyé la wave.
 
@@ -118,7 +118,7 @@ Vers 11 minutes, achète Enchanter's Emblem. Pocket prend 15 % de dégâts de sp
 
 Affliction laisse toujours un peu de vie : elle ne tue pas. Garde un tir, une mêlée ou une autre compétence pour les dernières secondes.
 
-**Détails :** Au maximum, elle empêche aussi de se soigner : monte-la tôt contre une équipe qui se soigne beaucoup, comme Abrams ou Billy. Dis à ton équipe qui est touché.
+**Détails :** Au maximum, elle empêche aussi de se soigner : monte-la tôt contre une équipe qui se soigne beaucoup. Avec Spirit Burn, c'est l'objet qui peut tuer la cible. Dis à ton équipe qui est touché.
 
 **Erreur fréquente :** Lancer Affliction sur un ennemi presque mort et partir.
 
@@ -127,3 +127,4 @@ Affliction laisse toujours un peu de vie : elle ne tue pas. Garde un tir, une m�
 ▶ [Pocket early game guide (Awiimot), 11:23](https://www.youtube.com/watch?v=lgHen5ZtxOk&t=683s)  
 ▶ [Pocket early game guide (Awiimot), 5:13](https://www.youtube.com/watch?v=lgHen5ZtxOk&t=313s)  
 ▶ [How to carry as Pocket (Tangerine), 24:03](https://www.youtube.com/watch?v=RV_ZqscaaDA&t=1443s)  
+▶ [Pocket early game guide (Awiimot), 11:37](https://www.youtube.com/watch?v=lgHen5ZtxOk&t=697s)  

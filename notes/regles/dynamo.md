@@ -6,7 +6,7 @@
 
 Lance Kinetic Pulse quand l'ennemi avance, puis tire tout de suite : en l'air, il ne peut ni bouger ni dasher. Deux améliorations baissent aussi sa résistance aux balles, pour toi et ton équipe.
 
-**Détails :** Yinliner, 1er en Amérique, note dans son build que Headhunter va bien avec cette compétence, et de ne pas la gâcher sur un camp, sauf pour en voler un. Depuis un toit, l'onde part de façon moins prévisible.
+**Détails :** Yinliner, 1er en Amérique, note dans son build que Headhunter va bien avec cette compétence, et de ne pas la gâcher sur un camp, sauf pour en voler un. L'onde suit le sol : depuis une hauteur, il est plus difficile de prévoir où elle passe.
 
 **Erreur fréquente :** La lancer de loin pour ses seuls dégâts, sans personne pour tirer derrière.
 

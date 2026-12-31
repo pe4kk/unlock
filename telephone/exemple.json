@@ -137,13 +137,13 @@
    "points": [
     {
      "titre": "Seul contre 3 chez eux",
-     "texte": "Avant d'avancer, vérifie qu'un allié peut venir t'aider.",
+     "texte": "Compté 10 s avant ta mort. Avance seulement si un allié peut te rejoindre.",
      "mesure": "isolee"
     },
     {
-     "titre": "Ton ult était prêt",
-     "texte": "Tu ne l'as pas utilisé dans ce combat.",
-     "mesure": "participation"
+     "titre": "5 400 souls non dépensées",
+     "texte": "Achète avant de repartir te battre.",
+     "mesure": "souls20"
     }
    ],
    "conseil": {
@@ -193,14 +193,14 @@
    "lieu": "sur la lane jaune, côté ennemi",
    "points": [
     {
-     "titre": "Aucune structure frappée en 8 min",
-     "texte": "Après un combat gagné, tape un Walker ou un Guardian.",
-     "mesure": "structures"
+     "titre": "Déjà à 28 % de vie",
+     "texte": "C'était 15 s avant ta mort. Recule plus tôt.",
+     "mesure": "morts"
     }
    ],
    "conseil": {
-    "onglet": "macro",
-    "titre": "Après un combat gagné, prendre une structure"
+    "onglet": "combat",
+    "titre": "Reculer quand un duel tourne mal"
    },
    "tot": false
   }

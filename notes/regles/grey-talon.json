@@ -1,0 +1,91 @@
+[
+ {
+  "titre": "Se cacher avant de lancer Guided Owl",
+  "quoi_faire": "Mets-toi derrière un mur : ton corps reste sur place pendant que tu guides la chouette. Lâche l'accélération dans les virages, puis accélère en ligne droite.",
+  "erreur": "Le lancer en pleine vue : ils tirent sur ton corps.",
+  "pour": ["morts", "degats"],
+  "sources": [{"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 84, "quoi": "les ailes passent les murs"}, {"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 93, "quoi": "ralentir pour tourner"}, {"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 149, "quoi": "ne pas être vu"}],
+  "details": "Seule la tête de la chouette explose au contact d'un mur, pas ses ailes. Chaque héros tué avec elle te donne du spirit pour toute la partie.",
+  "groupe": "Compétences",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["signe sortie", "Passe derrière un mur", "Personne ne doit te voir"], ["Guided Owl", "Doucement dans les virages", "Elle tourne mieux"], ["signe vitesse", "Accélère tout droit", "Vers un ennemi blessé"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Utiliser Guided Owl souvent, sur toute la carte",
+  "quoi_faire": "Dès qu'elle est prête, cherche un ennemi blessé dans n'importe quelle lane. Pendant ce temps, reste farmer une lane sur le côté.",
+  "erreur": "La garder longtemps pour le combat parfait.",
+  "pour": ["participation", "souls20"],
+  "sources": [{"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 142, "quoi": "s'en servir très souvent"}, {"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 191, "quoi": "aider depuis partout"}, {"titre": "How Grey Talon Climbed Back (Incon)", "video": "q0-Q1ADQBPk", "date": "2026-12-01", "seconde": 510, "quoi": "la monter tôt"}],
+  "details": "Avec trois améliorations, elle tue tout ennemi touché sous 22 % de vie. À très haut rang, 55 % des Grey Talon la montent en premier, 39 % Charged Shot (décembre 2026).",
+  "groupe": "Aller aider",
+  "niveau": "general",
+  "phase": ["mid", "late"],
+  "schema": {"type": "choix", "lignes": [["signe goutte", "Un ennemi blessé ailleurs", "Guided Owl", "Va le finir"], ["signe croix", "Personne n'est blessé", "vague", "Continue ta lane"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Arrêter un gros ult avec Guided Owl",
+  "quoi_faire": "Contre Seven, Dynamo ou Nurse Harrow, garde la chouette pour leur ult. Vise-les : le stun l'interrompt, même de loin.",
+  "erreur": "La lancer au début du combat pour des dégâts.",
+  "pour": ["participation"],
+  "sources": [{"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 157, "quoi": "un stun utile"}, {"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 166, "quoi": "contre ces ults"}],
+  "details": "Elle met 1,5 seconde à partir : prépare-toi avant leur ult. Un ennemi juste devant toi est aussi une bonne cible.",
+  "groupe": "Combat",
+  "niveau": "intermediaire",
+  "phase": ["mid", "late"],
+  "schema": {"type": "suite", "etapes": [["Seven", "Il lance son ult", "Il reste au même endroit"], ["Guided Owl", "Envoie la chouette", "Depuis un endroit caché"], ["signe eclair", "Le stun l'arrête", "Ton équipe peut avancer"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Garder Rain of Arrows pour partir",
+  "quoi_faire": "Quand un ennemi te saute dessus, monte avec Rain of Arrows puis dashe en l'air vers ton équipe : pendant ce sort, tes dashs en l'air sont illimités.",
+  "erreur": "L'utiliser pour tirer, puis ne plus l'avoir quand ils arrivent.",
+  "pour": ["morts", "morts9"],
+  "sources": [{"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 31, "quoi": "des dashs illimités en l'air"}, {"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 44, "quoi": "toucher le sol l'arrête"}],
+  "details": "Il s'arrête dès que tu touches le sol : reste haut.",
+  "groupe": "Survivre",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu recules à pied : Haze te rattrape.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 56, 62], ["ennemi", 56, 54, "Haze"], ["allie", 53, 82, "Dynamo"]], "fleches": [["toi", 56, 64.5, 56, 67], ["ennemi", 56, 56.5, 56, 59]]}, {"ton": "bien", "legende": "Tu montes et tu dashes jusqu'à ton allié.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 55, 76], ["ennemi", 56, 54, "Haze"], ["allie", 53, 82, "Dynamo"]], "fleches": [["toi", 56, 60, 55, 73]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Déclencher Spirit Snare en l'air avec Charged Shot",
+  "quoi_faire": "Lance le piège vers l'ennemi, garde le viseur au même endroit et tire tout de suite Charged Shot : le piège éclate aussitôt, sur une zone plus large.",
+  "erreur": "Poser le piège et attendre que quelqu'un marche dedans.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 57, "quoi": "arrêter Seven en l'air"}, {"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 65, "quoi": "ne pas bouger le viseur"}],
+  "details": "Ça ne marche pas si tu vises presque à la verticale. Le piège bloque les tirs, les compétences et les objets : il interrompt l'ult de Seven.",
+  "groupe": "Combo",
+  "niveau": "avance",
+  "schema": {"type": "suite", "etapes": [["Spirit Snare", "Lance le piège", "Ne bouge plus le viseur"], ["Charged Shot", "Tire tout de suite", "La flèche rattrape le piège"], ["signe rate", "Il ne peut plus rien faire", "Pendant 2 secondes"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Poser Spirit Snare sur ton Guardian si tu perds ta lane",
+  "quoi_faire": "Reste près de ta tour et mets le piège dessus. L'ennemi qui vient la frapper ne peut plus tirer ni utiliser ses compétences.",
+  "erreur": "Avancer pour rattraper ton retard en souls.",
+  "pour": ["structures9", "morts9"],
+  "sources": [{"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 113, "quoi": "jouer autour de ta tour"}, {"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 121, "quoi": "le piège sur la tour"}, {"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 129, "quoi": "un kill sur la zipline"}],
+  "details": "De loin, vise aussi avec Charged Shot ceux qui rentrent se soigner par la zipline : ils vont tout droit.",
+  "groupe": "Défendre ton Guardian",
+  "niveau": "general",
+  "phase": ["lane"],
+  "schema": {"type": "suite", "etapes": [["signe sortie", "Reste près de ta tour", "Prends les souls sous elle"], ["Spirit Snare", "Pose-le sur la tour", "Ils viennent la frapper"], ["Charged Shot", "Tire sur celui qui est pris", "Il ne peut pas répondre"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Prendre Mystic Reverb vers 30 minutes",
+  "certitude": "mesure",
+  "quoi_faire": "Avec un build spirit, achète Mystic Reverb en fin de partie et mets-le sur Charged Shot : 3 secondes après, une partie des dégâts revient autour de la cible.",
+  "erreur": "Le prendre dans un build de tir, où Charged Shot compte moins.",
+  "pour": ["degats"],
+  "sources": [{"titre": "3 Minute Grey Talon Guide (LukieVibin)", "video": "8dTIlPEI3rY", "date": "2026-10-29", "seconde": 191, "quoi": "il faut beaucoup de souls"}],
+  "details": "PrizrakCFG (9e en Europe) et CoolFly (10e) le mettent sur Charged Shot dans leurs builds. Face aux objets du même prix achetés au même moment, en décembre 2026 : 55,5 % contre 50,8 % aux rangs Emissary et Oracle (10 938 achats), 56,8 % contre 46,3 % à très haut rang (940). C'est un indice, pas une preuve.",
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "phase": ["late"],
+  "schema": {"type": "suite", "etapes": [["Charged Shot", "Touche ta cible", "La flèche traverse"], ["Mystic Reverb", "3 secondes plus tard", "Les dégâts reviennent"], ["signe goutte", "Ses voisins sont touchés", "À 16 mètres autour"]]},
+  "revu": "2026-12-22"
+ }
+]

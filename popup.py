@@ -82,12 +82,11 @@ def construire(racine, contenu):
             plan.pack(side="right", padx=(u(14), 0))
         texte = bloc(milieu, side="left", fill="x", expand=True, anchor="n")
         place = largeur - (cote + u(18) if plan else 0)
-        ligne(texte, points[0]["titre"], 26, MAL, place, True, 4, mini=18)
+        ligne(texte, points[0]["titre"], 26, OR if contenu.get("rien") else MAL, place, True, 4, mini=18)  # en rouge, une erreur seulement
         ligne(texte, points[0]["texte"], 16, TEXTE, place)
         eux = [f for f, allie in contenu.get("autour", []) if f and not allie][:4]
         if eux:
-            tueur = contenu["titre"].partition("tué par ")[2]
-            ligne(texte, f"Avec {tueur} :" if tueur else "Autour de toi :", 16, DOUX, place)  # au-dessus : un nom long ne pousse plus les portraits dehors
+            ligne(texte, "Autres ennemis à ta mort :" if "tué par" in contenu["titre"] else "Ennemis à ta mort :", 16, DOUX, place)
             groupe = bloc(texte, fill="x", pady=(u(4), 0))
             for fichier in eux:
                 visage(fichier, 30, MAL, groupe, side="left", padx=(0, u(5)))
@@ -117,7 +116,8 @@ def mini_carte(parent, contenu, cote):
     c.image = carte
     c.create_image(cote / 2, cote / 2, image=carte)
     x, y, r = bord + x * l, bord + y * l, cote / 16
-    c.create_text(cote / 2, cote - 2, text="Your base" if contenu.get("langue") == "en" else "Ta base", fill=TEXTE, font=("Segoe UI", -round(cote / 11)), anchor="s")
+    cache = y + 2 * r > cote * 0.85 and abs(x - cote / 2) < cote / 3  # mort dans sa base : le nom se décale pour rester lisible
+    c.create_text(4 if cache else cote / 2, cote - 2, text="Your base" if contenu.get("langue") == "en" else "Ta base", fill=TEXTE, font=("Segoe UI", -round(cote / 11)), anchor="sw" if cache else "s")
     c.create_oval(x - 2 * r, y - 2 * r, x + 2 * r, y + 2 * r, outline=MAL, width=2)
     c.create_oval(x - r, y - r, x + r, y + r, fill=MAL, outline=FOND, width=2)
     return c

@@ -85,9 +85,9 @@ Une roulade retourne ton personnage. Lance Combo aussitôt : l'ennemi arrive der
 
 *Général · Une seule source*
 
-Lance Slowing Hex, attends qu'il se termine, puis Sand Blast, puis Burrow ou Combo. S'ils ont Dispel Magic, ils ne peuvent en retirer qu'un seul.
+Choisis un ennemi et lance tes contrôles l'un après l'autre, sans qu'ils se recouvrent : Slowing Hex, Sand Blast, Burrow, Combo. S'ils ont Dispel Magic, ils ne peuvent en retirer qu'un seul.
 
-**Détails :** Choisis leur meilleur joueur, même si tu meurs ensuite. Slowing Hex n'a pas de meilleurs chiffres que les objets du même prix sur Mo et Krill : prends-le pour cet enchaînement, pas pour lui-même.
+**Détails :** La vidéo ne donne pas d'ordre précis. Choisis leur meilleur joueur, même si tu meurs ensuite. Slowing Hex n'a pas de meilleurs chiffres que les objets du même prix sur Mo et Krill : prends-le pour cet enchaînement, pas pour lui-même.
 
 **Erreur fréquente :** Tout lancer en même temps : un seul objet enlève tout.
 
@@ -103,7 +103,7 @@ Lance Slowing Hex, attends qu'il se termine, puis Sand Blast, puis Burrow ou Com
 
 Avec Burrow au maximum, passe sous la carte entre deux waves : tu casses les caisses et tues les rats en les traversant, plus vite que les autres héros.
 
-**Détails :** Les rats font des dégâts : sors s'ils sont trop nombreux. À très haut rang, 81 % des Mo et Krill montent Burrow au maximum en premier (décembre 2026). Le gain exact en souls n'est pas mesuré.
+**Détails :** Les rats font des dégâts : sors s'ils sont trop nombreux. À très haut rang, 81 % des Mo et Krill montent Burrow au maximum en premier (décembre 2026). C'est l'ordre du build spirit, de loin le plus joué. Le gain exact en souls n'est pas mesuré.
 
 **Erreur fréquente :** Prendre les camps dont ton carry a besoin.
 

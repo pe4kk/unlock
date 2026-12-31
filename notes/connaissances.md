@@ -314,6 +314,141 @@
 - Preuve du 2026-12-03 : [pot_dl, 3:43](https://youtu.be/hpkTZGcqvT8?t=223), les balles ne comptent plus
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Wraith : le 26 novembre 2026, elle a perdu de la vitesse, et ses cartes viennent 20 % moins vite.** [wraith-nerf-novembre]
+- Sorte : règle, héros
+- Pourquoi : Vitesse de 7,2 à 6,8 m, régénération de 2 à 1, cartes 20 % plus lentes.
+- Quand : Se méfier des guides d'avant cette date.
+- Limites : Le 29/11, la troisième amélioration de Card Trick a rendu 8 %.
+- Preuve du 2026-11-26 : Notes de patch Valve, Card Trick - Card generation speed reduced by 20% ; Move speed reduced from 7.2m to 6.8m
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api, heroes), vitesse 6,8 m, régénération 1
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Lady Geist : depuis le 26 novembre 2026, Essence Bomb lui coûte 50 % de ses dégâts et met 0,8 seconde à exploser.** [geist-bombe-novembre]
+- Sorte : règle, héros
+- Pourquoi : Avant : 30 % et 0,65 seconde.
+- Quand : Se méfier des vidéos d'avant cette date.
+- Preuve du 2026-11-26 : Notes de patch Valve, Self damage increased from 30% to 50% ; Arm time increased from 0.65s to 0.8s
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api, heroes), SelfDamagePct 50, ArmingDuration 0,8
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Dispel Magic retire la Sticky Bomb de Bebop posée sur soi, comme la marque de Drifter.** [dispel-sticky-bomb]
+- Sorte : règle, objets
+- Pourquoi : L'objet retire tous les effets négatifs en cours, sauf ceux des ultimes, et soigne si un effet est retiré.
+- Quand : Contre un Bebop qui joue la bombe.
+- Limites : Ne marche pas pendant un stun ou un sommeil. Un seul usage toutes les 52 s.
+- Preuve du 2026-12-31 : fiche du jeu, Dispel Magic, purge les effets négatifs hors ultimes
+- Preuve du 2026-12-17 : [SadAlcoholic7000bc, 4:03](https://youtu.be/C3GkUfl98DE?t=243), il l'achète si l'ennemi a un Bebop bombe, ce qui annule aussi la marque de Drifter
+- Preuve du 2026-12-15 : [Tinjus (Mina), 34:10](https://youtu.be/qSHK63YZW9A?t=2050), attrapée par Bebop, elle retire la bombe avec Dispel Magic
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : inchangé
+
+**Yamato : Power Slash fait 30 %, 50 % ou 100 % de ses dégâts selon la charge, sans palier entre eux.** [yamato-power-slash-paliers]
+- Sorte : règle, héros
+- Pourquoi : Relâché juste avant la fin, il ne fait que la moitié.
+- Quand : Laisser finir la charge de 1,4 seconde.
+- Preuve du 2026-10-31 : [Fred the Finch, 1:04](https://youtu.be/QgjpfJELR3E?t=64), 30, 50 puis 100 %
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), ShortChargeDamagePct 30, MediumChargeDamagePct 50, charge 1,4 s
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Yamato : depuis le 30 octobre 2026, son ult met 160 secondes à revenir au départ, 130 au deuxième point.** [yamato-ult-160]
+- Sorte : règle, héros
+- Pourquoi : Avant : 150 secondes.
+- Quand : Prévoir l'ult pour le premier Rift.
+- Preuve du 2026-10-30 : Notes de patch Valve, Shadow Transformation - Cooldown increased from 150s to 160s (moved to T2)
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), recharge 160, -30 au deuxième point
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Recharging Rush rend une charge à chaque compétence à charges après 200 dégâts de tir en 3,5 secondes, toutes les 25 secondes.** [holliday-recharging-rush]
+- Sorte : règle, objets
+- Pourquoi : Sur Holliday, un Crackshot rend un baril et un pad.
+- Quand : Tirer avant de relancer ses sorts.
+- Limites : 93 % des Holliday de très haut rang l'ont : pas de comparaison utile.
+- Preuve du 2026-10-09 : [astro, 13:29](https://youtu.be/z343Z69eR38?t=809), un baril et un pad après un Crackshot
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), DamageThreshold 200, DamageWindow 3,5, recharge 25
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Kelvin : depuis le 29 novembre 2026, Arctic Beam commence à 25 % de sa force et arrive au maximum en 2,5 secondes.** [kelvin-rayon-novembre]
+- Sorte : règle, héros
+- Pourquoi : Dégâts, ralentissement et cadence de tir montent ensemble.
+- Quand : Garder le rayon sur la même cible.
+- Preuve du 2026-11-29 : Notes de patch Valve, ramps up from 25% to 100% DPS at 2.5s
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), MinEffectivenessPercent 25, MaxSlowTime 2,5
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Sinclair : depuis le 26 novembre 2026, Vexing Bolt n'est plus réduit contre les objectifs.** [sinclair-bolt-objectifs]
+- Sorte : règle, héros
+- Pourquoi : Il peut prendre un walker avec ses bolts.
+- Quand : Avec une wave.
+- Preuve du 2026-11-26 : Notes de patch Valve, Vexing Bolt : plus de réduction de dégâts contre les objectifs
+- Preuve du 2026-12-03 : [LLSPEEDLL, 12:54](https://youtu.be/UCErLCTEpx0?t=774), un walker en deux bolts si c'est bien fait
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Sinclair : une ult copiée se lance dans les 9 secondes, donne 60 % de sa recharge et utilise les points de Sinclair.** [sinclair-copie-regles]
+- Sorte : règle, héros
+- Pourquoi : Les points de l'ennemi ne sont pas copiés.
+- Quand : Choisir quelle ult copier.
+- Preuve du 2026-12-05 : [Ephemeral Bolt, 1:50](https://youtu.be/XglZxX29SRk?t=110), 9 secondes, 60 % de la recharge, pas les points
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), CopiedUltWindow 9, CopyCooldownPercentage 60, portée 20 m
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Victor : Aura of Suffering continue pendant Ethereal Shift.** [victor-aura-ethereal]
+- Sorte : règle, héros
+- Pourquoi : Il fait des dégâts et se soigne sans pouvoir être touché.
+- Quand : En fin de partie, au milieu des ennemis.
+- Preuve du 2026-12-21 : [LukieVibin, 1:11](https://youtu.be/uCGkZ2MMonU?t=71), l'aura n'est pas annulée
+- Preuve du 2026-11-07 : [TheBrakeTrain, 2:31](https://youtu.be/Fwa6IMrygMg?t=151), l'aura reste active
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**The Doorman : une porte reste ouverte au moins 8 secondes avant de pouvoir être fermée.** [doorman-porte-8s]
+- Sorte : règle, héros
+- Pourquoi : Un poursuivant a le temps de passer.
+- Quand : Ouvrir la porte avant d'en avoir besoin.
+- Preuve du 2026-12-20 : [sslynxx, 2:32](https://youtu.be/eP1udyMHJbY?t=152), 8 secondes avant de fermer
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), DoorwayCloseCooldown 8, durée 15 s, distance 65 m
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Graves : pendant un dash en l'air, elle tire sans consommer de balles.** [graves-dash-air-balles]
+- Sorte : règle, héros
+- Pourquoi : Elle garde son chargeur plein en poursuivant un ennemi.
+- Quand : En combat, sauter puis dasher aussitôt.
+- Preuve du 2026-10-19 : [Farmingbip, 6:09](https://youtu.be/KTrfhCy_M-E?t=369), tirer sans perdre de balles pendant le dash en l'air
+- Preuve du 2026-10-07 : [Jamlex, 16:53](https://youtu.be/4mZ4rod4hn8?t=1013), pas de balles consommées en l'air
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Deadman Danny : sous Slowing Hex ou Silence Wave, il ne peut plus plonger et explose en l'air, étourdi.** [danny-slowing-hex]
+- Sorte : règle, héros
+- Pourquoi : Le jetpack vole encore, mais la surchauffe finit mal.
+- Quand : Avant de voler contre une équipe qui a ces objets.
+- Limites : Dispel Magic enlève l'effet.
+- Preuve du 2026-10-29 : [ftFades, 10:03](https://youtu.be/RSFDbQuUvac?t=603), Slowing Hex force l'explosion en l'air
+- Preuve du 2026-10-24 : [Rumple, 22:45](https://youtu.be/umwSkUSwotI?t=1365), Dispel Magic, puis plonger
+- Preuve du 2026-10-20 : [Paz, 6:30](https://youtu.be/ocgxpO3dR6Q?t=390), Slowing Hex bloque le plongeon
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Deadman Danny : au deuxième point de Chimera Mk1, toucher un héros le soigne au lieu de lui coûter 10 % de sa vie.** [danny-chimera-deux-points]
+- Sorte : règle, héros
+- Pourquoi : Avant, chaque plongeon coûte de la vie même s'il touche.
+- Quand : Choisir quand plonger souvent.
+- Limites : Le soin a baissé le 5 novembre 2026, de 150 à 125.
+- Preuve du 2026-10-24 : [Rumple, 4:43](https://youtu.be/umwSkUSwotI?t=283), deux points et plus de dégâts sur soi
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), MaxHealthSelfDamagePercent 10, HealOnHit 125 au deuxième point
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rem : chaque Pillow Toss qui touche enlève 5 secondes à la recharge des autres sorts, une fois par lancer.** [rem-oreiller-recharge]
+- Sorte : règle, héros
+- Pourquoi : Un sbire, un camp ou un objectif suffit.
+- Quand : Dès que le sort est prêt.
+- Preuve du 2026-11-14 : [CallMeKimbo, 4:02](https://youtu.be/xniXfHiazgI?t=242), 5 secondes, sur n'importe quel ennemi, sans cumul
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), CDReduceOnPillowHit 5
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rem : un Lil Helper reste 50 secondes sur un sbire et 8 secondes sur un héros.** [rem-helpers-duree]
+- Sorte : règle, héros
+- Pourquoi : Sur un sbire, Rem peut aussi s'y accrocher.
+- Quand : Choisir où envoyer un helper.
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), NPCInfestDuration 50, PlayerInfestDuration 8, repos 15,1 s ensuite
+- Preuve du 2026-11-14 : [CallMeKimbo, 5:33](https://youtu.be/xniXfHiazgI?t=333), bien plus longtemps sur un sbire
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Probable
 
 **Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond.** [melee-sbires]
@@ -876,6 +1011,130 @@
 - Preuve du 2026-10-29 : [Parzelion, 21:25](https://youtu.be/ydow_9F5xsM?t=1285), les waves d'abord, même quand l'équipe se bat
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Wraith : les cartes viennent d'un paquet qui contient deux cartes de chaque couleur, et les jokers sont tirés à part.** [wraith-cartes-paquet]
+- Sorte : règle, héros
+- Pourquoi : On peut prévoir ce qui reste à tirer.
+- Quand : Quand on garde des cartes pour un combat.
+- Limites : Une seule source, pas lue dans les notes de patch.
+- Preuve du 2026-11-01 : [TheBrakeTrain, 0:49](https://youtu.be/P24iRKFAjOU?t=49), un paquet limité, deux de chaque
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Viscous : The Cube arrête les balles et les projectiles, pas les effets de zone.** [viscous-cube-zones]
+- Sorte : règle, héros
+- Pourquoi : Le stun d'Infernus, Affliction et l'ult de Lash passent.
+- Quand : Avant de protéger un allié.
+- Limites : Pas revérifié en partie ; l'ult de Lash ne pouvait pas viser un cube avant.
+- Preuve du 2026-11-24 : [SeanWho?, 3:25](https://youtu.be/tIDwoGlW2Nc?t=205), pas les effets de zone
+- Preuve du 2026-12-09 : [Reformed Ravi, 10:41](https://youtu.be/ArqZ60NgUVI?t=641), Lash peut maintenant attraper un cube
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Le coup de pied du Walker revient toutes les 7 secondes et bloque environ 2 secondes ceux qui sont tout près.** [walker-coup-de-pied]
+- Sorte : règle, objectifs
+- Pourquoi : Il passe avant ses autres attaques. Une Ivy qui lance Stone Form trop tôt le fait recommencer.
+- Quand : En attaquant un Walker de près.
+- Limites : Les 7 et 2 secondes viennent d'une seule vidéo.
+- Preuve du 2026-11-17 : [Gooby, 1:02](https://youtu.be/0LFdXACAQh4?t=62), toutes les 7 secondes, environ 2 secondes de stun
+- Preuve du 2026-11-11 : [Dreamer, 8:31](https://youtu.be/QpUUlNRkZMM?t=511), attendre la fin du coup avant Stone Form
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Un kill sans aide rapporte 125 % des souls ; la part de chacun baisse quand on est plus nombreux.** [kill-seul-125]
+- Sorte : règle, économie
+- Pourquoi : À quatre ou cinq sur un ennemi, chacun gagne peu.
+- Quand : Avant de traverser la carte pour un kill.
+- Limites : Lu sur un tableau montré dans une vidéo, pas dans les fichiers du jeu.
+- Preuve du 2026-11-11 : [pot_dl, 7:26](https://youtu.be/fr7Bmqx3V4I?t=446), 125 % des souls pour un kill seul
+- Preuve du 2026-11-09 : [POSHYPOP, 26:24](https://youtu.be/alPBaXuNfnk?t=1584), la part baisse avec le nombre
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Celeste : elle devient forte vers 4 800 souls d'objets spirit, avec Light Eater au maximum.** [celeste-vert-d-abord]
+- Sorte : avis, objets
+- Pourquoi : Ses dégâts durent dans le temps et profitent du spirit.
+- Quand : Éviter les combats à un contre deux avant.
+- Limites : Deux vidéos du même joueur.
+- Preuve du 2026-11-11 : [pot_dl, 4:46](https://youtu.be/fr7Bmqx3V4I?t=286), attendre 4 800 avant un combat risqué
+- Preuve du 2026-11-16 : [pot_dl, 25:10](https://youtu.be/AV-XutD2kfE?t=1510), Light Eater au maximum
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Grey Talon : sa lane est difficile contre Warden, Rem et Billy.** [grey-talon-lanes]
+- Sorte : mesuré, lane
+- Pourquoi : Warden et Billy tiennent bien au contact.
+- Quand : Contre eux, jouer près de sa tour.
+- Limites : Quelques centaines de parties par adversaire, à très haut rang ; l'écart avec Billy n'est pas net aux rangs plus bas.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, à très haut rang : Warden -7,1 points (±4,9, 407 parties), Rem -8,4 (±6,4, 234), Billy -6,8 (±6,2, 252) ; aux rangs 71 à 86, Rem -3,1 (±2,9, 1 111)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Accroupi pressé juste après un dash au sol donne presque toujours un slide ; à la marche, environ un appui sur trois ne donne rien.** [slide-vitesse]
+- Sorte : mesuré, macro
+- Pourquoi : Le slide demande de la vitesse : un dash laisse à 14 à 16 m/s, la marche à 6 ou 7 m/s.
+- Quand : Pour juger un slide manqué : regarder d'abord si la touche a été pressée.
+- Limites : Les pentes aident à slider et ne sont pas séparées ici. Le seuil exact du jeu n'est pas connu.
+- Preuve du 2026-12-31 : replays deadlock-api, 32 parties, les 12 joueurs, décembre 2026, à 13 et 14 m/s, 98 à 99 % des 23 460 appuis au sol glissent ; de 5 à 8 m/s, 64 % des 7 703
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : inchangé
+
+**Yamato : Berserker a de très bons chiffres avec un build de tir et de mêlée.** [yamato-berserker]
+- Sorte : avis, objets
+- Pourquoi : Pineapple Juice (3e en Océanie) et jck (4e en Amérique) l'ont dans leur build.
+- Quand : Avec un build de tir seulement.
+- Limites : Aucune vidéo trouvée qui l'explique, donc pas de conseil. Ceux qui l'achètent jouent un autre build que les autres.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +7,9 points (±2,3, 1 782 achats) aux rangs 71 à 86, +7,7 (±3,2) à très haut rang ; +1,9 et +2,6 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**McGinnis : ses tourelles visent en priorité le héros sur qui McGinnis tire.** [mcginnis-tourelles-cible]
+- Sorte : règle, héros
+- Pourquoi : On peut concentrer leurs dégâts.
+- Quand : En combat et en lane.
+- Limites : Une seule vidéo, pas écrit dans la fiche du jeu.
+- Preuve du 2026-11-18 : [TheBrakeTrain, 0:31](https://youtu.be/aQHliuSOjp0?t=31), elles visent le héros touché
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**McGinnis : Healing Tempo accélère aussi les tourelles placées dans son soin.** [mcginnis-healing-tempo]
+- Sorte : règle, objets
+- Pourquoi : RosaliaDL l'achète seulement pour ça.
+- Quand : En fin de partie, tourelles dans la zone de soin.
+- Limites : Trop peu d'achats pour mesurer à très haut rang.
+- Preuve du 2026-12-26 : [RosaliaDL, 13:00](https://youtu.be/4gm274hf65o?t=780), seulement pour les tourelles
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +1,3 point (±2,4, 1 587 achats) aux rangs 71 à 86
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), 35 % de cadence de tir pendant 7 s
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Kelvin : les ults de Dynamo, Seven, Rem et Paige touchent à l'intérieur de son dôme.** [kelvin-dome-traverse]
+- Sorte : règle, héros
+- Pourquoi : Elles passent à travers les murs ou agissent dans une zone.
+- Quand : Avant d'enfermer ses alliés.
+- Limites : Testé près du bord du dôme ; un patch peut le changer. Celle de Venator ne passe plus.
+- Preuve du 2026-11-30 : [Remmy-, 1:42](https://youtu.be/YKnEZn0NZew?t=102), l'ult de Dynamo traverse
+- Preuve du 2026-12-01 : [Kmagne, 8:20](https://youtu.be/LUV3wOr4kx4?t=500), l'ult de Dynamo dans son dôme
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**L'ordre des sorts dépend du build : toujours dire pour quel build il vaut.** [ordre-sorts-build]
+- Sorte : mesuré, héros
+- Pourquoi : Un build de tir et un build spirit ne profitent pas des mêmes améliorations.
+- Quand : Avant d'écrire un ordre de sorts.
+- Limites : Le premier sort au maximum change peu chez Seven, Shiv, Silver, Apollo, Vyper et Violet ; le deuxième, lui, peut changer.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026, de Phantom à Eternus, Holliday, deuxième sort : Crackshot 91 % avec Spellslinger, Spirit Lasso 72 % avec Tankbuster ; Victor, premier sort : ult 94 % avec Toxic Bullets, Pain Battery 79 % avec Torment Pulse ; Venator : Ira Domini 91 % avec Hollow Point, Gutshot 70 % avec Greater Expansion
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Violet : à très haut rang, 76 % débloquent Living Ink en premier, 16 % Still Life.** [violet-premier-sort]
+- Sorte : mesuré, héros
+- Quand : Pour l'ordre des compétences.
+- Limites : Les victoires sont proches : 51,0 et 52,3 %.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026, de Phantom à Eternus, 5 593 parties à très haut rang ; 68 % et 25 % de Phantom à Eternus (16 681 parties)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Graves : depuis le 26 novembre 2026, les ghouls font 25 % de dégâts en moins aux objectifs.** [graves-ghouls-objectifs]
+- Sorte : règle, héros
+- Pourquoi : La pierre tombale prend un objectif moins vite qu'avant.
+- Quand : Avant de compter sur l'ultime pour un Walker.
+- Preuve du 2026-11-26 : Notes de patch Valve, les ghouls font 25 % de dégâts en moins aux objectifs
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Graves : la pierre tombale est toujours visible sur la minimap ennemie, et deux gros coups de poing la cassent.** [graves-pierre-minimap]
+- Sorte : règle, héros
+- Pourquoi : Une pierre à découvert dure peu.
+- Quand : Choisir où poser l'ultime.
+- Preuve du 2026-10-21 : [TheBrakeTrain, 1:31](https://youtu.be/LogzZ9V_t7Y?t=91), visible en permanence, deux gros coups
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Contesté
 
 **Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.** [haze-active-reload]
@@ -1032,6 +1291,210 @@
 - Preuve du 2026-12-08 : [BasimZB, 9:43](https://youtu.be/1pnA523Or_w?t=583), les lancer tout le temps
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Wraith : Capacitor est aimé des joueurs, mais ses chiffres sont mauvais.** [wraith-capacitor]
+- Sorte : avis, objets
+- Pourquoi : Midknight conseille de le prendre le plus vite possible.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : C'est souvent le premier objet à 6 400, acheté avant les autres ; la moitié des Wraith l'ont.
+- Preuve du 2026-11-01 : [Midknight, 2:36](https://youtu.be/6D0Oj0B19ls?t=156), le meilleur build prend vite Capacitor
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -4,1 points (±0,8, 16 960 achats) aux rangs 71 à 86, -6,5 (±2,2) à très haut rang ; -1,1 et -1,7 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Viscous : Rescue Beam est conseillé pour aider l'équipe, mais ses chiffres sont mauvais.** [viscous-rescue-beam]
+- Sorte : avis, objets
+- Pourquoi : Il soigne 20 % de la vie des deux joueurs.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Les Viscous de soutien jouent autrement que les autres.
+- Preuve du 2026-12-09 : [Reformed Ravi, 9:31](https://youtu.be/ArqZ60NgUVI?t=571), l'utiliser pendant l'ult
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -3,2 points (±1,2, 6 835 achats) aux rangs 71 à 86, -6,0 (±4,7) à très haut rang ; pris dans 30 % des parties contre 17 % à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Celeste : Spellslinger est dans le build de pinnkpawz (2e en Amérique), mais les mesures se contredisent.** [celeste-spellslinger]
+- Sorte : avis, objets
+- Pourquoi : Il sert à frapper et tirer longtemps.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Les Celeste de très haut rang l'ont moins souvent (23 % contre 39 %).
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +0,3 point (±0,9, 11 038 achats) aux rangs 71 à 86, +2,1 (±2,5) à très haut rang ; -2,5 et -4,6 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Ivy : Capacitor est pris par des spécialistes, mais ses chiffres sont mauvais.** [ivy-capacitor]
+- Sorte : avis, objets
+- Pourquoi : wander (1er en Amérique) et MemeFrug (2e en Océanie) l'achètent avec un build de tir.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : C'est souvent le premier objet à 6 400.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -5,4 points (±0,8, 15 119 achats) aux rangs 71 à 86, -2,9 (±2,8) à très haut rang ; -1,4 et -4,1 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Ivy : Healing Nova est conseillé avec Kudzu Connection, mais ses chiffres sont mauvais.** [ivy-healing-nova]
+- Sorte : avis, objets
+- Pourquoi : Le soin est copié entre les deux joueurs reliés.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Peu de parties à très haut rang (268 achats).
+- Preuve du 2026-11-11 : [Dreamer, 12:44](https://youtu.be/QpUUlNRkZMM?t=764), un soin et demi par utilisation
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -3,2 points (±1,7, 3 346 achats) aux rangs 71 à 86, -8,2 (±6,0) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Ivy : Vortex Web est aimé pour garder les ennemis dans les ronces, mais ses chiffres se contredisent.** [ivy-vortex-web]
+- Sorte : avis, objets
+- Pourquoi : Il regroupe les ennemis.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Souvent un premier objet à 6 400.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -3,1 points (±1,3, 5 695 achats) aux rangs 71 à 86, -8,8 (±3,8) à très haut rang ; +0,5 et +0,6 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Grey Talon : Boundless Spirit est pris dans 7 parties sur 10, mais il perd face aux objets du même prix.** [grey-talon-boundless]
+- Sorte : avis, objets
+- Pourquoi : Les trois spécialistes étudiés l'ont dans leur build.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Presque tout le monde l'achète, souvent en premier objet cher : les autres achats au même moment viennent de parties déjà gagnées. En valeur ajoutée, l'écart est presque nul.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -7,7 points (±0,7, 21 718 achats) aux rangs 71 à 86, -14,7 (±1,7) à très haut rang ; -0,1 et -2,2 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Lady Geist : Mystic Reverb est pris dans 3 parties sur 4, mais il perd face aux objets du même prix.** [geist-mystic-reverb]
+- Sorte : avis, objets
+- Pourquoi : Les guides le conseillent, avec Essence Bomb.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Presque tout le monde l'achète en premier objet cher ; ceux qui prennent autre chose ont souvent une grosse avance. En valeur ajoutée, il est légèrement bon.
+- Preuve du 2026-11-29 : [TheBrakeTrain, 2:33](https://youtu.be/vvAqKE_ApUQ?t=153), un gros gain de dégâts
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -4,7 points (±0,6, 26 084 achats) aux rangs 71 à 86, -12,2 (±1,8) à très haut rang ; +1,4 et +0,2 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Lady Geist : Arcane Surge est conseillé tôt, mais ses chiffres sont mauvais.** [geist-arcane-surge]
+- Sorte : avis, objets
+- Pourquoi : Il agrandit la bombe après un dash.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Builds de tir et builds de bombe sont mélangés.
+- Preuve du 2026-11-29 : [TheBrakeTrain, 2:08](https://youtu.be/vvAqKE_ApUQ?t=128), un très bon premier achat
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -2,4 points (±0,8, 16 587 achats) aux rangs 71 à 86, -3,9 (±1,9) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Lady Geist : Warp Stone sert à s'approcher pour Soul Exchange ou à fuir, mais les mesures ne sont pas d'accord à très haut rang.** [geist-warp-stone]
+- Sorte : avis, objets
+- Pourquoi : La portée de Soul Exchange est très courte.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : L'écart est net aux rangs Emissary et Oracle seulement.
+- Preuve du 2026-11-29 : [TheBrakeTrain, 2:41](https://youtu.be/vvAqKE_ApUQ?t=161), s'approcher pour l'échange, ou sortir d'un danger
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, face aux objets du même prix : 55,0 % contre 52,1 (20 035 achats) aux rangs 71 à 86, 52,9 contre 52,8 à très haut rang ; valeur ajoutée +2,0 (±0,8) et +3,0 (±2,3)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Yamato : les bons joueurs ne sont pas d'accord sur le build Power Slash.** [yamato-build]
+- Sorte : avis, héros
+- Pourquoi : Fred the Finch le trouve le plus faible des trois, Rumple le conseille.
+- Quand : Ne pas conseiller un build plutôt qu'un autre.
+- Limites : Paz trouve aussi que Yamato fait moins de dégâts en fin de partie.
+- Preuve du 2026-10-31 : [Fred the Finch, 5:42](https://youtu.be/QgjpfJELR3E?t=342), la version la plus faible en ce moment
+- Preuve du 2026-12-06 : [Rumple, 0:47](https://youtu.be/N1vN60WrDA8?t=47), Power Slash au maximum d'abord
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, Power Slash monté en premier par 67 % à très haut rang (48,4 % de victoires), Flying Slash par 26 % (51,2 %)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Yamato : Refresher après l'ult est aimé des spécialistes, mais les mesures se contredisent.** [yamato-refresher]
+- Sorte : avis, objets
+- Pourquoi : Il rend tous les sorts et l'ult une seconde fois.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Acheté vers 31 minutes, souvent dans des parties déjà gagnées.
+- Preuve du 2026-12-06 : [Rumple, 6:35](https://youtu.be/N1vN60WrDA8?t=395), une fois l'ult et les sorts utilisés
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +6,4 points (±1,4, 4 583 achats) aux rangs 71 à 86, +6,2 (±3,6) à très haut rang ; -1,6 et -0,9 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**McGinnis : Titanic Magazine tôt en lane est aimé de deux spécialistes, mais ses chiffres sont mauvais.** [mcginnis-titanic]
+- Sorte : avis, objets
+- Pourquoi : RosaliaDL et Squawk (1er en Amérique) veulent garder des balles après la wave.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Peu d'achats à très haut rang (46).
+- Preuve du 2026-12-26 : [RosaliaDL, 2:26](https://youtu.be/4gm274hf65o?t=146), garder des balles après la wave
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -5,8 points (±3,0, 1 070 achats) aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Holliday : astro préfère le build spirit depuis les baisses de novembre, Lomein joue presque toujours le build de tir.** [holliday-spirit-ou-tir]
+- Sorte : avis, héros
+- Pourquoi : astro trouve que le tir a trop perdu ; Lomein dit que le spirit demande beaucoup plus d'effort.
+- Quand : Dire pour quel build vaut chaque conseil.
+- Limites : Lomein gagne 35 de ses 41 parties de tir depuis le 26 novembre, mais gagne beaucoup avec tous ses héros.
+- Preuve du 2026-12-05 : [astro, 2:00](https://youtu.be/9CRLp4oMc3I?t=120), le spirit en ce moment
+- Preuve du 2026-11-26 : Notes de patch Valve, Ammo reduced from 10 to 8 ; Bullet damage per boon reduced from 1.144 to 1.05
+- Preuve du 2026-12-26 : [Lomein, 18:49](https://youtu.be/9l2BHVbkjZk?t=1129), le spirit, beaucoup plus d'effort
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Holliday : Slowing Hex, Counterspell, Sharpshooter et Stamina Mastery sont conseillés, mais leurs chiffres sont mauvais ou nuls.** [holliday-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : Skettypup (6e en Amérique) les a dans son build.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Certains s'achètent en réponse à une équipe difficile.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Slowing Hex -1,8 et -4,6 ; Counterspell -1,3 et -1,2 ; Sharpshooter -1,2 et -1,3 ; Stamina Mastery -0,7 et -0,8
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Kelvin : Slowing Hex, Escalating Exposure, Suppressor et Trophy Collector sont conseillés, mais leurs chiffres sont mauvais ou nuls.** [kelvin-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : CokE (3e en Europe) achète Slowing Hex à chaque partie.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Peu d'achats à très haut rang.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Slowing Hex -2,4 et -3,7 ; Escalating Exposure -2,1 et -7,4 ; Suppressor -3,3 et -1,6 ; Trophy Collector -0,5 et -0,2
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Sinclair : Rapid Recharge est conseillé par les spécialistes, mais ses chiffres sont mauvais.** [sinclair-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : Ephemeral Bolt le prend le plus vite possible.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Il sert aussi à ceux qui jouent un autre build.
+- Preuve du 2026-11-25 : [Ephemeral Bolt, 2:43](https://youtu.be/9ui7e9sn6oo?t=163), le plus vite possible
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -5,2 points (±0,9, 12 877 achats) aux rangs 71 à 86, -2,3 (±2,5) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Victor : Infuser est aimé de plusieurs joueurs, mais ses chiffres sont mauvais.** [victor-infuser]
+- Sorte : avis, objets
+- Pourquoi : CallMeKimbo le trouve meilleur que tout le reste.
+- Quand : Ne rien conseiller pour l'instant.
+- Preuve du 2026-10-31 : [CallMeKimbo, 16:44](https://youtu.be/lgbzsqXoEbw?t=1004), le meilleur objet de Victor
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -8,6 points aux rangs 71 à 86, -10,8 à très haut rang ; -1,9 et -1,3 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**The Doorman : chariot puis porte, ou porte puis chariot, les avis diffèrent.** [doorman-chariot-ou-porte]
+- Sorte : avis, héros
+- Pourquoi : MisterEvilGuy trouve que la porte posée d'abord prévient l'ennemi.
+- Quand : Pour emmener un ennemi.
+- Limites : Paz dit que c'est moins fort qu'avant.
+- Preuve du 2026-11-19 : [MisterEvilGuy, 1:26](https://youtu.be/hbfzpsbzgTQ?t=86), le chariot d'abord, le plus efficace
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**The Doorman : Vortex Web, Slowing Hex et Fortitude sont conseillés, mais leurs chiffres sont mauvais ou nuls.** [doorman-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : Joechuck déconseille Fortitude, d'autres le prennent.
+- Quand : Ne rien conseiller pour l'instant.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Vortex Web -7,7 et -9,2 ; Slowing Hex -1,7 et -1,1 ; Fortitude -0,5 et -1,5
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Graves : Echo Shard et Capacitor sont conseillés, mais leurs chiffres sont mauvais.** [graves-objets-contestes]
+- Sorte : avis, objets
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : On achète peut-être ces objets dans d'autres builds ou à d'autres moments.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Echo Shard -7,6 et -15,5 ; Capacitor -3,3 et -4,0
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Deadman Danny : Toxic Bullets divise les spécialistes.** [danny-toxic-bullets]
+- Sorte : avis, objets
+- Pourquoi : Paz et Rumple le prennent, ftFades le déconseille.
+- Quand : Ne rien conseiller pour l'instant.
+- Preuve du 2026-10-29 : [ftFades, 13:04](https://youtu.be/RSFDbQuUvac?t=784), trop peu de dégâts pour son prix
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -0,8 point aux rangs 71 à 86, -0,5 à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rem : Cursed Relic est conseillé, mais ses chiffres sont mauvais.** [rem-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : TheBrakeTrain le conseille pour couper un ennemi dangereux.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Il aide peut-être surtout une équipe déjà en difficulté.
+- Preuve du 2026-10-27 : [TheBrakeTrain, 2:35](https://youtu.be/X3yvgq8wylw?t=155), pour couper un ennemi dangereux
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -6,7 points aux rangs 71 à 86, -8,6 à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Rem en build de tir : les avis diffèrent.** [rem-tir]
+- Sorte : avis, héros
+- Pourquoi : TheBrakeTrain le déconseille nettement, Zerggy le défend.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : La vidéo de Zerggy n'a pas été lue, seul son titre.
+- Preuve du 2026-10-27 : [TheBrakeTrain, 2:42](https://youtu.be/X3yvgq8wylw?t=162), ne pas jouer Rem au tir
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Déduit
 
 **Après une wave, un camp ou un combat, les Violet Eternus font les mêmes choix que les Emissary et Oracle, mais elles vont plus vite.** [decisions-simples]
@@ -1041,3 +1504,11 @@
 - Limites : Une exception : après un camp, les Eternus enchaînent moins souvent un autre camp (12 % contre 19) et vont plus au combat (54 contre 42). Violet seulement. Les choix fins (quelle lane, quel camp) ne sont pas mesurés.
 - Preuve du 2026-12-29 : deadlock-api, Violet, décembre 2026, parties de 25 à 48 min, temps jusqu'à l'action suivante, 77 Eternus contre 160 Emissary et Oracle : après une wave 13,5 s contre 16,3 ; après un camp 16,2 contre 19,5. Vitesse à pied 9,3 m/s contre 8,7, temps en slide 16 % contre 13
 - Vérifié le 2026-12-29, jusqu'au patch du 2026-12-22 : inchangé
+
+**Les Violet Eternus, comme les Emissary et Oracle, slident après environ 85 % de leurs dash au sol ; les Eternus sautent plus souvent pendant leurs dash.** [slide-eternus]
+- Sorte : mesuré, macro
+- Pourquoi : Un dash suivi d'un slide mène environ 2 m plus loin en 1,5 s. Sauter pendant le dash donne plus d'atterrissages rapides, donc plus de slides.
+- Quand : De 9 à 25 minutes, en trajet comme en combat.
+- Limites : Violet seulement, 23 parties. Une association : rien ne prouve que plus de slides fait gagner.
+- Preuve du 2026-12-31 : replays deadlock-api, Violet, décembre 2026, 12 parties Eternus et 11 Emissary ou Oracle, slide après un dash au sol 85 % contre 83 ; dash avec saut 65 % contre 49 (médianes par partie) ; 8,4 slides par minute contre 7,0
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : inchangé

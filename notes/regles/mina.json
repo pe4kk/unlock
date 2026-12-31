@@ -26,14 +26,14 @@
  },
  {
   "titre": "Attendre que l'ennemi s'engage avant d'utiliser Sanguine Retreat",
-  "quoi_faire": "Au premier dégât, bouge et reste près d'un mur. Lance Sanguine Retreat quand un ennemi a dépensé sa compétence pour t'attraper : tu l'évites, et il n'en a plus.",
+  "quoi_faire": "Quand on te tire dessus, ne l'utilise pas tout de suite. Lance Sanguine Retreat quand un ennemi a dépensé sa compétence pour t'attraper : tu l'évites, et il n'en a plus.",
   "erreur": "Partir en chauves-souris dès qu'on te tire dessus. Le vrai engagement arrive ensuite et tu n'as plus de sortie.",
   "pour": ["morts", "morts9"],
   "sources": [{"titre": "Mina guide (Ants)", "video": "q_see3bUa8A", "date": "2026-11-17", "seconde": 307, "quoi": "l'erreur la plus fréquente"}, {"titre": "Mina guide (Ants)", "video": "q_see3bUa8A", "date": "2026-11-17", "seconde": 350, "quoi": "attendre l'engagement"}, {"titre": "Mina gameplay with Eido's build (Tinjus)", "video": "qSHK63YZW9A", "date": "2026-12-15", "seconde": 756, "quoi": "le garder pour le Rift"}, {"titre": "Mina gameplay with Eido's build (Tinjus)", "video": "qSHK63YZW9A", "date": "2026-12-15", "seconde": 778, "quoi": "prudence sans lui"}],
-  "details": "Sans Sanguine Retreat, n'avance que pour un kill sûr. Tinjus laisse même filer un ennemi presque mort pour le garder avant un Rift.",
+  "details": "Sans Sanguine Retreat, n'avance que pour un kill sûr. Tinjus renonce même à poursuivre un ennemi pour le garder avant un Rift.",
   "groupe": "Survivre",
   "niveau": "general",
-  "schema": {"type": "choix", "lignes": [["signe goutte", "On te tire dessus de loin", "signe dash", "Mets-toi à couvert"], ["Bebop", "Il lance sa compétence sur toi", "Sanguine Retreat", "Sanguine Retreat"]]},
+  "schema": {"type": "choix", "lignes": [["signe goutte", "On te tire dessus de loin", "signe dash", "Garde Sanguine Retreat"], ["Bebop", "Il lance sa compétence sur toi", "Sanguine Retreat", "Sanguine Retreat"]]},
   "revu": "2026-12-22"
  },
  {
@@ -66,7 +66,7 @@
   "erreur": "Utiliser Dispel Magic et Sanguine Retreat en même temps, par réflexe.",
   "pour": ["morts"],
   "sources": [{"titre": "Mina gameplay with Eido's build (Tinjus)", "video": "qSHK63YZW9A", "date": "2026-12-15", "seconde": 1305, "quoi": "couper la ligne de vue"}, {"titre": "Mina gameplay with Eido's build (Tinjus)", "video": "qSHK63YZW9A", "date": "2026-12-15", "seconde": 1327, "quoi": "ne pas paniquer"}],
-  "details": "Dispel Magic met longtemps à revenir. S'ils sont déjà sur toi, utilise-le : cette règle vaut quand tu as le temps de te cacher.",
+  "details": "Slowing Hex bloque les compétences de déplacement : retire-le avant de lancer Sanguine Retreat. Dispel Magic met longtemps à revenir. S'ils sont déjà sur toi, utilise-le : cette règle vaut quand tu as le temps de te cacher.",
   "groupe": "Survivre",
   "niveau": "intermediaire",
   "schema": {"type": "choix", "lignes": [["Slowing Hex", "Un mur ou un tunnel est proche", "signe slide", "Cache-toi"], ["Slowing Hex", "Ils sont déjà sur toi", "Dispel Magic", "Dispel Magic, puis pars"]]},

@@ -138,7 +138,7 @@ Quand un ennemi reste derrière un mur, fais rebondir la grenade près de lui : 
 
 Une fois ton ult au maximum, choisis un ennemi seul, même plein de vie. Si les trois pieux touchent, il meurt ou il lui reste presque rien : finis-le avec Gutshot ou ton arme.
 
-**Détails :** À très haut rang, 74 % des Venator montent Ira Domini au maximum en premier (décembre 2026). Contre quelqu'un qui a beaucoup d'objets verts, cela peut ne pas suffire.
+**Détails :** À très haut rang, 74 % des Venator montent Ira Domini au maximum en premier (décembre 2026). Contre quelqu'un qui a beaucoup d'objets verts, cela peut ne pas suffire. C'est surtout l'ordre du build de tir : 91 % avec Hollow Point. Avec Greater Expansion, un objet spirit, 70 % montent Gutshot d'abord (de Phantom à Eternus).
 
 **Erreur fréquente :** Garder l'ult plusieurs minutes en attendant quelqu'un de très bas.
 

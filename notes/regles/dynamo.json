@@ -5,7 +5,7 @@
   "erreur": "La lancer de loin pour ses seuls dégâts, sans personne pour tirer derrière.",
   "pour": ["degats", "participation"],
   "sources": [{"titre": "Why is Cloud9 spamming Gun Dynamo?!", "video": "qlRK8rrn55M", "date": "2026-12-07", "seconde": 160, "quoi": "coincée en l'air, puis touchée"}, {"titre": "Why is Cloud9 spamming Gun Dynamo?!", "video": "qlRK8rrn55M", "date": "2026-12-07", "seconde": 844, "quoi": "en l'air, pas de dash"}, {"titre": "Why is Cloud9 spamming Gun Dynamo?!", "video": "qlRK8rrn55M", "date": "2026-12-07", "seconde": 590, "quoi": "moins de résistance aux balles"}, {"titre": "How to Play Dynamo (TheBrakeTrain)", "video": "omSKT9yAr_U", "date": "2026-12-15", "seconde": 42, "quoi": "depuis une hauteur"}],
-  "details": "Yinliner, 1er en Amérique, note dans son build que Headhunter va bien avec cette compétence, et de ne pas la gâcher sur un camp, sauf pour en voler un. Depuis un toit, l'onde part de façon moins prévisible.",
+  "details": "Yinliner, 1er en Amérique, note dans son build que Headhunter va bien avec cette compétence, et de ne pas la gâcher sur un camp, sauf pour en voler un. L'onde suit le sol : depuis une hauteur, il est plus difficile de prévoir où elle passe.",
   "groupe": "Combo",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["Kinetic Pulse", "Lance l'onde", "Quand il avance vers toi"], ["signe saut", "Il est en l'air", "Il ne peut pas dasher"], ["signe balle", "Tire", "Vise la tête"]]},
