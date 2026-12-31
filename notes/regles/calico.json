@@ -8,6 +8,7 @@
   "details": "C'est l'erreur que Deathy, 19e en Amérique, voit le plus souvent. Si l'ennemi vient de te refuser des sbires et a un objet de plus, sois plus prudent.",
   "groupe": "Lane",
   "niveau": "general",
+  "phase": ["lane"],
   "schema": {"type": "suite", "etapes": [["vague", "La wave arrive", "Il s'approche des sbires"], ["Leaping Slash", "Touche-le", "Dégâts et soin"], ["signe sortie", "Recule", "13 s, puis recommence"]]},
   "revu": "2026-12-22"
  },
@@ -20,6 +21,7 @@
   "details": "Il est occupé par le sbire et ne peut pas répondre tout de suite. Repars dès le coup donné.",
   "groupe": "Trades",
   "niveau": "general",
+  "phase": ["lane"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu vas le chercher derrière ses sbires.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 56, 46], ["ennemi", 61, 36, "Abrams"], ["sbires_e", 53, 38], ["sbires", 47, 62]], "fleches": [["toi", 49, 64, 54.5, 49.5]]}, {"ton": "bien", "legende": "Il s’avance pour un sbire : tu frappes à ce moment.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 64], ["ennemi", 57, 49, "Abrams"], ["sbires_e", 60, 37], ["sbires", 44, 55]], "fleches": [["ennemi", 60.5, 40, 57.8, 45], ["toi", 51.5, 61, 55.5, 53]]}]},
   "revu": "2026-12-22"
  },
@@ -32,6 +34,7 @@
   "details": "S'ils avancent dans ta wave, frappe-les quand même. Le reste du temps, l'important est de rester en lane.",
   "groupe": "Lane",
   "niveau": "intermediaire",
+  "phase": ["lane"],
   "schema": {"type": "suite", "etapes": [["Vindicta", "Ils touchent de loin", "Garde ta vie"], ["Ava", "Deux points dans Ava", "Elle te soigne"], ["caisse", "Fais les caisses en Ava", "Puis reviens à la wave"]]},
   "revu": "2026-12-22"
  },
@@ -57,6 +60,7 @@
   "details": "Les Calico qui gagnent le plus à très haut rang prennent 38 % de leurs camps chez l'ennemi, contre 27 % aux rangs Emissary et Oracle (18 et 160 joueurs, décembre 2026). C'est cohérent, mais ça ne prouve pas que c'est la cause.",
   "groupe": "Attaquer",
   "niveau": "general",
+  "phase": ["mid"],
   "schema": {"type": "suite", "etapes": [["vague", "Vers 8 min", "Laisse la wave à un allié"], ["Ava", "Va de leur côté", "Ava n'est pas sur la minimap"], ["Haze", "Quelqu'un frappe seul", "Attaque par derrière"]]},
   "revu": "2026-12-22"
  },
@@ -69,6 +73,7 @@
   "details": "Fragmaz le propose vers 20 min, quand la compétence a ses deux points. Dans la partie de Deathy, c'est ce qui rend possible un Mid Boss plus tôt que d'habitude, avec deux ennemis morts et les waves poussées. Depuis le patch du 30 octobre, les baisses de résistance ne comptent que pour moitié sur le Mid Boss : la mêlée aide, mais ne remplace pas deux ennemis morts.",
   "groupe": "Objectifs",
   "niveau": "intermediaire",
+  "phase": ["mid", "late"],
   "schema": {"type": "suite", "etapes": [["signe croix", "Combat gagné", "Waves poussées"], ["Gloom Bombs", "Gloom Bombs dessus", "Toutes les bombes"], ["rejuvenator", "Tous en mêlée", "Il tombe plus vite"]]},
   "revu": "2026-12-22"
  },
@@ -81,6 +86,7 @@
   "details": "Choisis une cible fragile. Le bonus d'Ava demande sa dernière amélioration, et le tout suppose un build spirit avec Boundless Spirit.",
   "groupe": "Combo",
   "niveau": "avance",
+  "phase": ["late"],
   "schema": {"type": "suite", "etapes": [["Ava", "Ava", "Le bonus de dégâts monte"], ["Leaping Slash", "Leaping Slash", "Tu es au contact"], ["Arctic Blast", "Arctic Blast", "Il ne bouge plus"], ["Gloom Bombs", "Gloom Bombs", "À ses pieds, puis l'ult"]]},
   "revu": "2026-12-22"
  },
@@ -94,6 +100,7 @@
   "details": "Monte-la en premier : c'est le choix dans 65 % des parties de Calico à très haut rang en décembre 2026. Un choix fréquent, pas une preuve.",
   "groupe": "Pendant le combat",
   "niveau": "general",
+  "phase": ["mid", "late"],
   "schema": {"type": "choix", "lignes": [["Haze", "Il est à portée", "Leaping Slash", "Touche, puis recommence"], ["signe vitesse", "Il est trop loin", "Ava", "Approche en Ava"]]},
   "revu": "2026-12-22"
  }

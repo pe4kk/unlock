@@ -39,12 +39,17 @@ if (!partage || partage.code) {
     for (const d of lu.docs) {
       const f = d.data(); fiches[d.id] = f;
       if (attente[d.id] || !f?.partie || !f.sujet) continue;
+      if (f.sujet === "question") {
+        if ((REPONSES[f.partie] ?? "") === (f.reponse ?? "")) continue;
+        if (f.reponse) REPONSES[f.partie] = f.reponse; else delete REPONSES[f.partie];
+        parties.add(String(f.partie)); continue;
+      }
       if ((AVIS[f.partie]?.[f.sujet] ?? 0) === (f.avis || 0)) continue;
       const a = AVIS[f.partie] ??= {}; parties.add(String(f.partie));
       if (f.avis) a[f.sujet] = f.avis; else delete a[f.sujet];
       if (!Object.keys(a).length) delete AVIS[f.partie];
     }
-    if (parties.size) { garderAvis(); for (const b of document.querySelectorAll(".consigne")) if (parties.has(b.dataset.partie)) b.replaceWith(consigne(b.partie)); }
+    if (parties.size) { garderAvis(); garderReponses(); for (const b of document.querySelectorAll(".consigne")) if (parties.has(b.dataset.partie)) b.replaceWith(consigne(b.partie)); }
     if (lu.metadata.fromCache) return;  // une copie peut être en retard : ne rien en conclure
     for (const [partie, a] of Object.entries(AVIS)) for (const [sujet, avis] of Object.entries(a)) {
       const nom = nomDe(partie, sujet);
@@ -105,6 +110,10 @@ if (!partage || partage.code) {
       const q = p.choix?.[c.choix]; if (q) f.choix = {genre: q.genre, heure: q.heure, titre: q.titre};
       question = avis < 0 ? {nom, partie: String(p.id), f, mot: ""} : null;
       poster(nom, f);
+    },
+    // Ta réponse à la question d'une partie : une fiche comme les autres, sans avis.
+    repond(p, c, reponse) {
+      poster(nomDe(p.id, "question"), {partie: String(p.id), sujet: "question", avis: 0, reponse, le: new Date().toISOString(), heros: p.heros ?? "", choix: {genre: c.genre, heure: c.heure, titre: c.titre}});
     },
     // Juste après un refus : pourquoi ? Un toucher suffit, les mots sont en plus.
     demande(p) {

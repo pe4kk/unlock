@@ -8,6 +8,7 @@
   "details": "Chaque kill avec Assassinate augmente les dégâts de ton arme jusqu'à la fin. Cashcoryy lance rarement le combat et arrive quand il a commencé. Vidéo d'octobre, avant les patchs suivants.",
   "groupe": "Après la lane",
   "niveau": "general",
+  "phase": ["mid"],
   "schema": {"type": "suite", "etapes": [["caisse", "Farme en chemin", "Waves, caisses, une machine"], ["signe sortie", "Un combat commence", "Arrive juste après"], ["Assassinate", "Finis un blessé", "Ton arme gagne des dégâts"]]},
   "revu": "2026-12-22"
  },
@@ -20,6 +21,7 @@
   "details": "Attends une seconde dans la lunette avant de tirer, et vise ceux qui ont moins de la moitié de leur vie : le tir y fait plus mal. Vidéo d'octobre.",
   "groupe": "Attaquer",
   "niveau": "intermediaire",
+  "phase": ["mid"],
   "schema": {"type": "frise", "fin": 25, "bandes": [[0, 10, "Lane"], [10, 15, "Assassinate au plus fort"], [15, 25, "Ils ont acheté de la vie"]], "moments": [[10, "Assassinate", "Cherche les blessés"], [16, "Extra Health", "Finis-les seulement"]]},
   "revu": "2026-12-22"
  },
@@ -44,6 +46,7 @@
   "details": "Stake sert aussi à t'échapper : il retient celui qui te saute dessus. Plus tard, il immobilise un ennemi pour un Assassinate facile.",
   "groupe": "Lane",
   "niveau": "intermediaire",
+  "phase": ["lane"],
   "schema": {"type": "suite", "etapes": [["sous le guardian", "Il s'avance trop", "Sous ton Guardian"], ["Stake", "Plante Stake", "À ses pieds"], ["Crow Familiar", "Crow Familiar et tirs", "Il ne peut plus partir"]]},
   "revu": "2026-12-22"
  },

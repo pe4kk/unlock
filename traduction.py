@@ -107,7 +107,7 @@ def chaines_py(t):
 
 # Les fichiers dont les textes se voient. Le reste (nuage.py, regles.py…) ne parle qu'à ceux qui tiennent le projet.
 CODE = ("page.html", "interface/page.js", "interface/schemas.js", "interface/routes.js", "interface/adversaires.js", "interface/apparence.js", "interface/pc.js", "telephone/chez-toi.js", "telephone/nouveautes.js", "telephone/avis.js", "telephone/partage.js",
-        "telephone/atelier.js", "analyse.py", "communs.py", "relecture.py", "decisions.py", "pertinence.py", "moteur.py", "recit.py", "popup.py", "direct.py",
+        "telephone/atelier.js", "analyse.py", "communs.py", "relecture.py", "decisions.py", "pertinence.py", "moteur.py", "recit.py", "achats.py", "popup.py", "direct.py",
         "compagnon.py", "reglages.py", "installation.py")
 JAMAIS_VUS = re.compile(  # pour les journaux et les vérifications : des textes français que le joueur ne lit pas
     r"« quand »|chaque cas de|invalide|fichier trop gros|liste vide|^Direct \{\} :|^Règles |^Anglais non|^Historique indisponible|^Images? indisponibles?|^Pop-up impossible"
@@ -138,7 +138,7 @@ def semble_francais(x):
 
 
 # Les champs d'un conseil qui ne s'affichent pas, ou pas tels quels.
-CACHES = {"anciens", "certitude", "revu", "heros", "niveau", "pour", "quand", "lane", "date", "video", "type", "objets", "icones", "photo", "decor", "calques", "zones", "pions", "fleches", "vue", "statut", "jour", "tombees", "signe"}
+CACHES = {"anciens", "phase", "certitude", "revu", "heros", "niveau", "pour", "quand", "lane", "date", "video", "type", "objets", "icones", "photo", "decor", "calques", "zones", "pions", "fleches", "vue", "statut", "jour", "tombees", "signe"}
 
 
 def textes_des_donnees(x, champ=""):
@@ -174,7 +174,8 @@ def manquants(d=None):
 CONSIGNE = """Traduis en anglais ces notes françaises sur le jeu vidéo Deadlock, pour des joueurs anglophones. Anglais simple et direct, tutoiement neutre (« you »), sans rien ajouter ni enlever.
 Garde tels quels les noms de héros, d'objets, de compétences, les heures et les nombres (mais « 3,5 » devient « 3.5 » et « 28 000 » devient « 28,000 »).
 Vocabulaire du jeu : sbires ou creeps = troopers ; caisses = crates ; orbes = orbs ; camp = camp ; vague = wave ; compétence = ability ; objet = item ; coéquipier = teammate ; esquive = dash ; glissade = slide ;
-parade = parry ; corps à corps = melee ; bonus du pont = bridge buff ; toit = roof ; égouts = sewers ; ultime = ult ; joueur dont on parle = they.
+parade = parry ; corps à corps = melee ; bonus du pont = bridge buff ; toit = roof ; égouts = sewers ; ultime = ult ; joueur dont on parle = they ;
+adversaire = opponent ; valider = confirm ou agree with, jamais validate ; « À copier : oui » = « Worth copying: yes ». Recopie chaque nombre et vérifie que « sans » et « ne… pas » ne se perdent pas.
 Chaque texte a son numéro « n ». Réponds avec le même numéro et sa traduction dans « en », pour tous les textes sans exception."""
 REPONSE = {"type": "object", "required": ["textes"], "properties": {"textes": {"type": "array", "items": {
     "type": "object", "required": ["n", "en"], "properties": {"n": {"type": "integer"}, "en": {"type": "string"}}}}}}

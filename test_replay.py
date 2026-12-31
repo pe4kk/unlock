@@ -76,7 +76,8 @@ class Replay(unittest.TestCase):
             u, v = (x * 2 - 1) * 10752 + metres * 39.37, (1 - y * 2) * 10752
             cx, cy = (int((w + 32768) // 512) for w in (u, v))
             return {"tick": (s + 40) * 64, "t": camp + 2, "l": lane, "cx": cx, "cy": cy, "x": u + 32768 - 512 * cx, "y": v + 32768 - 512 * cy}
-        lire = lambda *l: replay.completer(bilan, [brut([]), brut([]), brut([]), brut([]), brut(list(l))], self.NOMS, self.CLASSES)["waves"]
+        self.assertIn("ImportantAbilityUsedEvent", demande[5])
+        lire = lambda *l: replay.completer(bilan, [brut([]), brut([]), brut([]), brut([]), brut(list(l)), brut([])], self.NOMS, self.CLASSES)["waves"]
         deux = [sbire(614, 0, 4, 10), sbire(614, 0, 4, 20)]
         self.assertEqual(lire(*deux)["arrivees"], {"600": ["walker", 100, 614]})
         for ratees in ([sbire(614, 0, 4, 10)], [sbire(614, 1, 4, 10), sbire(614, 1, 4, 20)], [sbire(614, 0, 1, 10), sbire(614, 0, 1, 20)], [sbire(614, 0, 4, 60), sbire(614, 0, 4, 70)]):
@@ -90,6 +91,25 @@ class Replay(unittest.TestCase):
         self.assertEqual((sans["moments"], sans["fautes"], sans["morts"], sans["chronique"]["combats"][0]["occasions"]), ([], {}, [{"choix": None}, {"choix": None}], []))
         self.assertEqual(relecture.avec_les_waves(sans), sans)
         self.assertIs(relecture.avec_les_waves(bilan), bilan)
+
+    def test_sorts(self):
+        """Les sorts des scènes seulement, calés sur ta mort que le replay date une seconde plus tard, même quand il n'y a pas de wave à lire."""
+        film = {"t": 590, "joueurs": [["Violet", "toi", "i0i0z" * 6], ["Seven", "ennemi", "i0i0z" * 6], ["Haze", "ennemi", "i0i0z" * 6]]}
+        bilan = {**self.bilan, "pauses": [[700, 30]], "morts": [{"seconde": 600, "arrivee": None, "film": film}, {"seconde": 900, "arrivee": None, "film": {**film, "t": 894}}]}
+        demande = replay.demande(bilan)["queries"]
+        self.assertEqual(len(demande), 5)
+        self.assertIn(f"between {590 * 64} and ", demande[4])
+        self.assertIn(f"between {924 * 64} and ", demande[4])
+        joueurs = [{"p": 0x4000 + 70 + h, "h": h, "t": 2 if h == 1 else 3} for h in self.NOMS]
+        lances = [{"tick": 596 * 64, "p": 0x4000 + 72, "n": "ability_power_surge"}, {"tick": 929 * 64, "p": 0x4000 + 73, "n": "citadel_weapon_haze_set"},
+                  {"tick": 597 * 64, "p": 0x4000 + 72, "n": "inconnu"}, {"tick": 597 * 64, "p": None, "n": "ability_power_surge"}]
+        lu = replay.completer(bilan, [brut(joueurs), brut([{"tick": 601 * 64, "v": 71, "a": 72, "k": 1}]), brut([]), brut([]), brut(lances)], self.NOMS, self.CLASSES)
+        self.assertEqual(lu["sorts"], [[595, "Seven", "ability_power_surge"], [898, "Haze", "citadel_weapon_haze_set"]])
+        self.assertNotIn("waves", lu)
+        une, deux = relecture.avec_les_sorts({**bilan, **lu}, self.CLASSES)["morts"]
+        self.assertEqual((une["film"]["sorts"], deux["film"]["sorts"]), ([[595, "Seven", "Power Surge"]], [[898, "Haze", "Censure"]]))
+        monte = recit.monter({**une["film"], "morts": [], "prises": []}, [0, 0, 1, 1])
+        self.assertEqual(monte["sorts"], [[595, 1, "Power Surge"]])
 
     def test_la_demande_ne_dit_rien_du_joueur(self):
         d = json.dumps(replay.demande(self.bilan))

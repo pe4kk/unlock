@@ -19,6 +19,7 @@
   "sources": [{"titre": "Violet Guide in 3 Minutes (3 Minute Deadlock)", "video": "lz40rN-cGrY", "seconde": 130, "quoi": "sbires et héros"}],
   "groupe": "Lane",
   "niveau": "general",
+  "phase": ["lane"],
   "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "Sur les sbires : ton arme suffit.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 70], ["sbires_e", 55, 47], ["ennemi", 65, 32, "Haze"]], "fleches": [["tir toi", 51.5, 63, 54, 53]]}, {"ton": "bien", "legende": "Sur le héros : tes tirs renforcés.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 70], ["sbires_e", 52, 45], ["ennemi", 65, 32, "Haze"]], "fleches": [["tir toi", 53, 64, 63.5, 38]], "textes": [[74, 54, "Empower", "violet"]]}]},
   "anciens": ["En lane : les sbires au tir, le héros aux tirs renforcés"],
   "revu": "2026-12-22"
@@ -32,6 +33,7 @@
   "sources": [{"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 475, "quoi": "retenir ses sbires"}, {"titre": "VIOLET movement tech (pinnkpawz)", "video": "WXtUARTbHW8", "seconde": 495, "quoi": "empêcher l'ennemi de farmer"}],
   "groupe": "Lane",
   "niveau": "avance",
+  "phase": ["lane"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ta wave est chez lui : il farme sous son Guardian.", "lane": "verte", "petit": true, "zoom": 1, "autour": [55, 50], "pions": [["toi", 58, 42], ["sbires", 64, 25], ["ennemi", 70, 15, "Haze"]], "fleches": []}, {"ton": "bien", "legende": "Ta wave est retenue chez toi : il doit venir la chercher.", "lane": "verte", "petit": true, "zoom": 1, "autour": [55, 50], "pions": [["sbires", 47, 79], ["toi", 52, 58], ["ennemi", 63, 33, "Haze"]], "fleches": [["tir toi", 54, 53, 60.5, 38.5]], "barres": [[41, 72, 55, 72, ""]], "textes": [[31, 71, "Living Ink", "bien"]]}], "film": {"lane": "verte", "zoom": 1, "autour": [55, 50], "acteurs": {"toi": ["toi"], "haze": ["ennemi", "Haze"], "nous": ["sbires"]}, "versions": [{"ton": "mal", "depart": {"toi": [55, 74], "haze": [63, 34], "nous": [47, 80]}, "etapes": [{"dit": "Tu gagnes ta lane, et tu pousses encore ta wave.", "va": {"nous": [52, 60, 62, 40, 63, 31], "toi": [56, 62, 55, 50], "haze": [59, 21]}}, {"dit": "Haze farme tes sbires à l'abri, sous son Guardian.", "tirs": [["haze", "nous"]], "vie": {"nous": 0}}]}, {"ton": "bien", "depart": {"toi": [63, 81], "haze": [68, 20], "nous": [45, 90]}, "etapes": [{"dit": "Tu gagnes ta lane. Ta wave est encore près de ton Guardian.", "va": {"nous": [47, 80], "toi": [62, 77]}}, {"dit": "Living Ink : peins juste devant tes sbires. Ils doivent la casser.", "gestes": {"toi": "sort"}, "barres": [[41, 72, 55, 72]], "textes": [[30, 71, "Living Ink", "bien"]]}, {"dit": "Passe devant ta wave.", "va": {"toi": [60, 67, 53, 58]}, "barres": [[41, 72, 55, 72]], "textes": [[30, 71, "Living Ink", "bien"]]}, {"dit": "Pour prendre tes sbires, Haze doit venir vers toi.", "va": {"haze": [62, 36]}, "barres": [[41, 72, 55, 72]], "textes": [[30, 71, "Living Ink", "bien"]]}, {"dit": "Frappe-la dès qu'elle s'approche.", "tirs": [["toi", "haze"]], "vie": {"haze": 45}, "barres": [[41, 72, 55, 72]], "textes": [[30, 71, "Living Ink", "bien"]]}]}]}},
   "anciens": ["Retarde ta wave avec ta peinture"],
   "revu": "2026-12-22"
@@ -45,6 +47,7 @@
   "sources": [{"titre": "The Only Lane Guide (Shotty)", "video": "SNmByf4pHHs", "seconde": 951, "quoi": "lane gagnée : aller jouer ailleurs"}],
   "groupe": "Après la lane",
   "niveau": "intermediaire",
+  "phase": ["mid"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu farmes seul dans la jungle, ton équipe se bat sans toi.", "vue": [0.68, 0.45, 0.6], "calques": ["lanes", "structures", "camps"], "tombees": [[0.88, 0.41]], "pions": [["toi", 0.78, 0.36], ["allie", 0.5, 0.55, "Dynamo"], ["allie", 0.56, 0.58, "Paradox"], ["ennemi", 0.5, 0.43, "Haze"], ["ennemi", 0.56, 0.41, "Seven"]]}, {"ton": "bien", "legende": "Ta wave est poussée : tu arrives sur le combat par le côté.", "vue": [0.68, 0.45, 0.6], "calques": ["lanes", "structures", "camps"], "tombees": [[0.88, 0.41]], "pions": [["sbires", 0.865, 0.4], ["toi", 0.82, 0.48], ["allie", 0.5, 0.55, "Dynamo"], ["allie", 0.56, 0.58, "Paradox"], ["ennemi", 0.5, 0.43, "Haze"], ["ennemi", 0.56, 0.41, "Seven"]], "fleches": [["toi", 0.79, 0.48, 0.61, 0.45]]}]},
   "anciens": ["Cherche les combats, surtout lane gagnée"],
   "certitude": "mesure",
@@ -137,6 +140,7 @@
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2015, "quoi": "lire d'où viennent les dégâts"}, {"titre": "10 Tips Paradox (Ando)", "video": "OBudvZQlCpc", "seconde": 93, "quoi": "contre les contrôles"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 2015, "quoi": "enlever les effets"}],
   "groupe": "Objets",
   "niveau": "intermediaire",
+  "phase": ["late"],
   "schema": {"type": "choix", "lignes": [["signe flamme", "Les capacités te tuent", "Spirit Resilience", "Spirit Resilience, le premier à apprendre"], ["Infernus", "Contre Infernus ou Shiv", "Dispel Magic", "Dispel Magic enlève tout, sauf les ults"], ["Lash", "Contre Lash", "Counterspell", "Counterspell, avec un parry au bon moment"]]},
   "anciens": ["Contre les capacités, prends Spirit Resilience"],
   "certitude": "mesure",

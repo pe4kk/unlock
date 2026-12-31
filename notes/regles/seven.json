@@ -21,6 +21,7 @@
   "details": "Une wave tuée vite te laisse du temps pour les caisses. Dans sa partie, Sensu regrette d'avoir laissé la compétence prête sans la lancer.",
   "groupe": "Lane",
   "niveau": "general",
+  "phase": ["lane"],
   "schema": {"type": "suite", "etapes": [["vague", "La wave est groupée", "Attends qu'elle soit devant toi"], ["Power Surge", "Lance Power Surge", "Une rafale par sbire"], ["caisse", "Va aux caisses", "Avant la wave suivante"]]},
   "revu": "2026-12-22"
  },
@@ -57,6 +58,7 @@
   "details": "BasimZB attend même d'avoir Unstoppable avant de compter sur son ult. Reste en vue d'eux : derrière un mur, ils ne prennent aucun dégât.",
   "groupe": "Pendant le combat",
   "niveau": "general",
+  "phase": ["mid", "late"],
   "schema": {"type": "choix", "lignes": [["Knockdown", "Ils peuvent te faire tomber", "Power Surge", "Tire, sans ton ult"], ["signe croix", "Le combat est presque gagné", "Storm Cloud", "Lance ton ult"]]},
   "revu": "2026-12-22"
  },
@@ -82,6 +84,7 @@
   "details": "Face aux objets du même prix achetés au même moment, en décembre 2026 : 61 % contre 59 % aux rangs Emissary et Oracle (13 467 achats), 60 % contre 56 % à très haut rang (1 671). C'est un indice, pas une preuve.",
   "groupe": "Objets",
   "niveau": "intermediaire",
+  "phase": ["mid", "late"],
   "schema": {"type": "choix", "lignes": [["Escalating Exposure", "Ton premier objet à 6 400", "Escalating Exposure", "Escalating Exposure"], ["Lash", "Un stun t'arrête en combat", "Indomitable", "Indomitable"]]},
   "revu": "2026-12-22"
  }

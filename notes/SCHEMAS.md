@@ -5,6 +5,8 @@ Chaque conseil de `notes/regles/*.json` a, en plus du texte, ces champs. Aucun n
 - `groupe` : l'intertitre sous lequel il est rangé dans l'onglet. Réutilise ceux qui existent.
 - `niveau` : `general` (la base, vraie presque tout le temps), `intermediaire` (minutages, lecture de la lane, choix selon la
   situation) ou `avance` (anticiper l'adversaire, freeze, dive, voler ses ressources, enchaîner deux idées). Reste sévère sur `avance`.
+- `phase` (facultatif) : quand il sert, parmi `lane` (avant 9 min), `mid` (de 9 à 20 min) et `late` (après). Rien : toute la partie. Tout l'onglet
+  Lane, et les groupes « Lane » et « Après la lane », sont rangés tout seuls. Le lecteur s'en sert pour filtrer les conseils.
 - `quand` (facultatif) : les morts auxquelles il répond. La liste des faits est dans `FAITS`, en haut de `moteur.py`.
 - `schema` : le dessin. Il doit montrer ce que dit le texte, et rien de plus.
 
@@ -16,6 +18,7 @@ Chaque conseil de `notes/regles/*.json` a, en plus du texte, ces champs. Aucun n
 ## Le ton
 
 - Le titre dit l'action, simplement : « Les caisses de 3 à 6 minutes ». Pas de question, d'ordre sec, de formule ni d'accroche.
+- Jamais « question ? réponse » (« Combat gagné ? Prends une structure ») : écrire « Après un combat gagné, prends une structure ». Vrai aussi pour les reviews, l'accueil et la pop-up ; un test le vérifie.
 - Le texte dit quand, quoi faire et ce que ça rapporte. Pas de leçon (« sache que », « ne cherche jamais »), pas de phrase de fin qui résume.
 - Une condition de la source reste écrite : rôle, minute, avance, héros.
 - Une règle du jeu que tout le monde connaît n'est pas un conseil : elle va dans `notes/connaissances.json`.
