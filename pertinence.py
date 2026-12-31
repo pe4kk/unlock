@@ -98,7 +98,7 @@ def mots_cles(b):
         def liste(l):
             return [[f["debut"], f["tues"], f["perdus"], f in dedans] for f in l]
         if len(manques) >= 3 and len(manques) > .35 * len(grands):
-            mots.append((1 + .3 * len(manques), "team fight", MAL, f"{len(manques)} combats perdus sans toi", liste(manques)))
+            mots.append((1 + .3 * len(manques), "team fight", NEUTRE, f"{len(manques)} combats perdus sans toi", liste(manques)))
         elif len(dedans) >= 4 and gagnes >= .7 * len(dedans):
             mots.append((1.2 * gagnes / len(dedans) + .3, "team fight", BIEN, f"{gagnes} combats gagnés sur {len(dedans)} avec toi", liste(dedans)))
         elif len(dedans) >= 4 and gagnes <= .3 * len(dedans):

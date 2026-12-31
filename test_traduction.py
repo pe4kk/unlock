@@ -55,7 +55,7 @@ class Dictionnaire(unittest.TestCase):
         raisons = [[], *([a] for a in recit.CONTRE), *([a, b] for a in recit.CONTRE for b in recit.CONTRE if a != b)]
         choix = [{"genre": g, "bien": g in ("combat_arrache", "combat_rejoint", "combat_evite", "avance_prise"), "heure": 700, "note": 2, **commun, "nous": 2, "eux": 3, "total": t, "vies": v, "tues": m, "perdus": n,
                   "raisons": r, "atouts": r, "suite": s, "cause": c, "scene": {"par": "Haze", "retours": [30, 42], "eux": ["Haze", "Ivy"][:1 + i % 2], "allies": [[(30, 80)[i % 2], "Seven"]], "vie": (40, 90)[i % 2], "tueur": ["Haze", 2, 2 + i % 2], "premier": True}, "minimap": ([0, 1], [1, 1], [0, 3], [2, 3], [3, 3])[i % 5], "seul_depuis": (14, 60)[i % 2], "souls": (10000, 14000), "t": 690, "plan": {"allie": ["Seven", 70], "cibles": [[.5, .5, "walker", 130]]}, **w}
-                 for g in ("mauvais_combat", "combat_gache", "combat_arrache", "combat_sans_toi", "combat_rejoint", "combat_evite", "avance_prise", "avance_perdue", "poursuite", "seul_a_moins", "carte_ouverte")
+                 for g in ("mauvais_combat", "combat_gache", "combat_arrache", "combat_rejoint", "combat_evite", "avance_prise", "avance_perdue", "poursuite", "seul_a_moins", "carte_ouverte")
                  for i, r in enumerate(raisons) for t, v, m, n, s, c, w in [(([2, 3], [4, 5])[i % 2], ((50, 90), (100, 60))[i % 2], i % 3 + 1, i % 2, ("base", "trajet")[i % 2], ("blesse", "seul")[i % 2], ({}, {"wave": ["guardian", 90, 965]})[i % 2])]]
         choix = [c | recit.raconter_choix(c) for c in choix]
         faits = {k: (n, x, y) for k in recit.SALUER for n, x, y in [(1, 900, .4)]} | {"morts": (1, 6, 2)}

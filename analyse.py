@@ -6,7 +6,7 @@ import statistics
 import achats
 from communs import Erreur, horodatage
 
-VERSION = 30              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 31              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça

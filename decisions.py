@@ -471,9 +471,7 @@ def trouver(f):
             la = f.vivant(moi, min(f.duree, t0 + 8)) and distance(f.lieux[moi][min(f.duree, t0 + 8)], ici) < 45
             avec = cote(f, t, autour, ici, True)["p"]
             faits |= {"metres": 10 * round(a / 10), "avec": round(100 * avec)}
-            if not la and k0 in f.nous and perdus > tues and .4 <= avec and avec - c["p"] >= .05:
-                garder("combat_sans_toi", False, t, gros * .8 * avec, **faits)
-            elif la and tues > perdus:
+            if la and tues > perdus:  # ne pas y aller n'est pas une faute : à situation égale, y aller ne rapporte ni kill ni souls de plus, et on y meurt plus souvent (31 décembre 2026, 1 715 parties)
                 garder("combat_rejoint", True, t, gros * .7, **faits)
             elif not la and perdus > tues and avec <= .3:
                 garder("combat_evite", True, t, gros * .6, **faits)

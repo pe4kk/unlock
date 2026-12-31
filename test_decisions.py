@@ -51,14 +51,11 @@ class Moments(unittest.TestCase):
         self.assertIn("1 contre 4", recit.raconter_choix(m[0])["texte"])
 
     def test_combat_a_60_metres(self):
-        """Deux alliés meurent à 60 m : avec toi, c'était jouable."""
+        """31/12/2026 : deux alliés meurent à 60 m, et avec toi c'était jouable. Y aller ne rapporte rien de plus, en moyenne : pas un reproche."""
         la = (60 * decisions.METRE, 0)
         lieux = {0: la, 1: self.ici, 2: self.ici, 6: (50, 0), 7: (50, 0)}
         m = decisions.moments(fil(lieux, morts={1: [(1000, 30, self.ici, 6)], 2: [(1005, 30, self.ici, 7)]}))
-        self.assertIn("combat_sans_toi", [x["genre"] for x in m])
-        x = next(x for x in m if x["genre"] == "combat_sans_toi")
-        self.assertEqual(x["metres"], 60)
-        self.assertGreater(x["avec"], x["cote"])
+        self.assertEqual([x for x in m if not x["bien"]], [])
 
     def test_combat_gagne_converti_ou_non(self):
         lieux = {0: self.ici, 1: self.ici, 6: (50, 0), 7: (50, 0)}
@@ -143,7 +140,7 @@ class Moments(unittest.TestCase):
     def test_chaque_genre_se_raconte(self):
         commun = dict(cote=30, nous=2, eux=3, vies=(50, 90), tues=1, perdus=2, raisons=["vies"], metres=60, avec=50, prises=["Walker"], suite="base",
                       secondes=20, manque=2, duree=40, plus=2)
-        for g in ("mauvais_combat", "combat_gache", "combat_arrache", "combat_sans_toi", "combat_rejoint", "combat_evite", "avance_prise", "avance_perdue",
+        for g in ("mauvais_combat", "combat_gache", "combat_arrache", "combat_rejoint", "combat_evite", "avance_prise", "avance_perdue",
                   "seul_a_moins", "carte_ouverte"):
             r = recit.raconter_choix({"genre": g, **commun})
             self.assertTrue(r["titre"] and r["texte"], g)
@@ -307,9 +304,9 @@ class Page(unittest.TestCase):
 
     def test_ce_qui_te_separe_des_meilleurs_passe_devant(self):
         """Une faute que les meilleurs font aussi souvent que toi pèse moins qu'une faute qu'ils ne font presque jamais."""
-        choix = [self.rate("combat_sans_toi", 3), self.rate("seul_a_moins", 2)]
-        l = relecture.consignes(choix, [], None, ({"rejoindre": 5, "seul": 5}, 10, {"rejoindre": 7.2, "seul": 1.4}))
-        self.assertEqual([(c["sujet"], c["parties"]) for c in l], [("seul", [5, 10, 1]), ("rejoindre", [5, 10, 7])])
+        choix = [self.rate("avance_perdue", 3, wave=["walker", 60, 900]), self.rate("seul_a_moins", 2)]
+        l = relecture.consignes(choix, [], None, ({"structure": 5, "seul": 5}, 10, {"structure": 7.2, "seul": 1.4}))
+        self.assertEqual([(c["sujet"], c["parties"]) for c in l], [("seul", [5, 10, 1]), ("structure", [5, 10, 7])])
 
     def test_les_meilleurs_a_duree_egale(self):
         courte, longue = (sum(decisions.des_meilleurs(60 * m).values()) for m in (20, 40))
@@ -321,7 +318,7 @@ class Page(unittest.TestCase):
         """Une partie compte une fois par sujet ; ni les suivantes, ni celles qui ne comptent pas, ni au-delà de dix."""
         def partie(n, *genres, comptee=True):
             return {"id": n, "date": n, "comptee": comptee, "moments": [{"bien": False, "genre": g} for g in genres]}
-        toutes = [partie(n, "avance_perdue", "carte_ouverte") for n in range(1, 15)] + [partie(15, "combat_sans_toi", comptee=False), partie(17, "combat_sans_toi")]
+        toutes = [partie(n, "avance_perdue", "carte_ouverte") for n in range(1, 15)] + [partie(15, "poursuite", comptee=False), partie(17, "poursuite")]
         fois, n, _ = relecture.habitudes(partie(16, "seul_a_moins"), toutes)
         self.assertEqual((dict(fois), n), ({"structure": 9, "seul": 1}, 10))
 

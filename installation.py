@@ -68,9 +68,9 @@ def arreter():
     dire("Arrêt du compagnon en cours...")
     dire("Si une ancienne fenêtre noire du compagnon est ouverte, ferme-la.")
     compagnon.ARRET.parent.mkdir(parents=True, exist_ok=True)
-    compagnon.ARRET.write_text("")
     limite = time.time() + 90  # il peut être au milieu d'un téléchargement
     while occupe():
+        compagnon.ARRET.write_text("")  # répété : tout juste lancé, le compagnon ignore une demande plus vieille que lui
         if time.time() > limite:
             dire("Ferme l'ancienne fenêtre noire du compagnon, puis appuie sur Entrée. ", input)
             limite = time.time() + 10

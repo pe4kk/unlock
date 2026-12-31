@@ -1283,6 +1283,14 @@
 - Preuve du 2026-12-31 : deadlock-api, 1 715 parties du 24 au 30 décembre 2026, d'Initiate à Eternus, en deux lots, À nombre égal et vies proches : 32 % de combats gagnés quand les ennemis sont 11 à 22 % plus riches, 26 % de 22 à 35 %, 16 % de 35 à 65 %, contre 50 % à souls égales ; même baisse à chaque niveau et dans les deux lots. Trois minutes après, une équipe derrière a creusé son retard d'environ 900 souls de plus, vers la 20e minute, qu'en ne se battant pas (net dans un lot sur deux)
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Rejoindre un combat à 40-90 m, déjà commencé par la mort d'un allié, ne rapporte en moyenne ni kill ni souls de plus que ne pas y aller, même quand il est jouable.** [combat-proche-rejoindre]
+- Sorte : mesuré, macro
+- Pourquoi : On arrive souvent trop tard, et ce qu'on faisait ailleurs s'arrête.
+- Quand : Pour juger une partie : ne pas reprocher de ne pas y être allé. Si le combat est perdu même avec toi, y aller coûte.
+- Limites : Moyenne de tous les héros. Un combat sans mort ne se voit pas. Rejoindre avant la première mort n'est pas mesuré.
+- Preuve du 2026-12-31 : deadlock-api, 1 715 parties du 24 au 30 décembre 2026, d'Initiate à Eternus, en deux lots, Combats jouables avec le joueur (40 % de chances ou plus) : y aller, 3 324 fois, contre ne pas y aller, 6 516 fois, à niveau, minute, avance, chances et distance proches : +0,04 kill net (marge -0,05 à +0,08), souls 3 min après sans écart, et 7 à 8 morts de plus sur 100. Même résultat dans les deux lots
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Contesté
 
 **Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.** [haze-active-reload]

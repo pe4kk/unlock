@@ -274,6 +274,15 @@ def bilan(date, isolee=0, inferiorite=0, structures=(100, 100), **k):
                 "structures": list(structures)}, **k}
 
 
+class Arret(unittest.TestCase):
+    def test_un_compagnon_tout_juste_lance_s_arrete(self):
+        """31/12/2026 : lancé une seconde avant la désinstallation, il ignorait la demande d'arrêt, plus vieille que lui, et tournait toujours."""
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(installation.compagnon, "ARRET", Path(d) / "arret"), mock.patch.object(installation, "dire"), \
+                mock.patch.object(installation, "occupe", side_effect=[True, True, True, False]), mock.patch.object(installation.time, "sleep", side_effect=lambda _: installation.compagnon.ARRET.unlink()) as pauses:
+            installation.arreter()
+        self.assertEqual(pauses.call_count, 2)
+
+
 class Recit(unittest.TestCase):
     """Le bilan d'une partie. Les joueurs 1 à 3 sont dans ton équipe, 7 à 9 en face."""
     TERRAIN = {"lanes": {}, "structures": []}
@@ -306,12 +315,13 @@ class Recit(unittest.TestCase):
             texte, = self.lignes(self.raconter(self.combat(900, mes=mes, moi=moi), fin, winning_team=1), "Le tournant")
             self.assertEqual(attendu in texte if attendu else "Tu " not in texte, True, texte)
 
-    def test_un_seul_combat_manque_n_est_pas_un_reproche(self):
+    def test_les_combats_manques_ne_sont_pas_un_reproche(self):
+        """31/12/2026 : un ou plusieurs, y aller ne rapporte rien de plus en moyenne."""
         def equipe(*instants):
             allies = [joueur(p, 0, 300, [mort(t + p, metres=300) for t in instants]) for p in (2, 3, 4)]
             return [joueur(1, 0, 100), *allies, joueur(7, 1, 300), joueur(8, 1, 300)]
         dit = lambda *t: any("sans toi" in x for x in self.lignes(self.raconter(equipe(*t), winning_team=1), "À travailler"))
-        self.assertEqual((dit(800), dit(750, 900, 1050)), (False, True))
+        self.assertEqual((dit(800), dit(750, 900, 1050)), (False, False))
 
     def test_victoire_sans_mort_a_toujours_quelque_chose_a_travailler(self):
         r = self.raconter([joueur(1, 0, 300, assigned_lane=1), joueur(2, 0, 300), joueur(7, 1, 310, assigned_lane=1)], [(600, 5000), (1200, 9000)])

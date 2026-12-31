@@ -516,13 +516,11 @@ function refaireLesChoix(p) {  // la consigne a pu changer de scène
 const POURQUOI = {
   combat: {demande: "Pourquoi y être allé ?", reponses: [["pas_vu", "Je n'ai pas vu le danger"], ["tente", "Je l'ai vu, j'ai tenté"], ["force", "Je ne pouvais plus partir"], ["aide", "J'aidais un allié"]]},
   structure: {demande: "Pourquoi ne pas prendre de structure ?", reponses: [["pas_vu", "Je n'y ai pas pensé"], ["tente", "J'ai préféré autre chose"], ["force", "Ce n'était pas possible"]]},
-  absent: {demande: "Pourquoi ne pas rejoindre le combat ?", reponses: [["pas_vu", "Je ne l'ai pas vu"], ["tente", "J'ai préféré continuer"], ["force", "Je ne pouvais pas y aller"]]},
 };
-const QUESTIONS = {mauvais_combat: "combat", poursuite: "combat", seul_a_moins: "combat", avance_perdue: "structure", carte_ouverte: "structure", combat_sans_toi: "absent"};
+const QUESTIONS = {mauvais_combat: "combat", poursuite: "combat", seul_a_moins: "combat", avance_perdue: "structure", carte_ouverte: "structure"};
 const EFFETS = {
   combat: {pas_vu: "La prochaine fois, regarde la minimap avant d'avancer et compte les ennemis qui n'y sont pas.", tente: "Ce moment reste compté comme un mauvais choix : le risque était trop grand.", force: "Ce moment ne compte plus comme une erreur. Regarde les 10 secondes d'avant : tu pouvais peut-être encore partir.", aide: "Aider un allié est une bonne raison d'y aller. Ici, le combat était difficile à gagner : couvrir sa fuite était sans doute plus sûr."},
   structure: {pas_vu: "La prochaine fois, cherche la structure la plus proche qu'une wave peut atteindre.", tente: "Ce moment reste compté comme un mauvais choix : une structure était sans doute prenable.", force: "Ce moment ne compte plus comme une erreur."},
-  absent: {pas_vu: "La prochaine fois, regarde la minimap plus souvent pendant que tu farmes.", tente: "Ce moment reste compté comme un mauvais choix : avec toi, ton équipe avait plus de chances de gagner ce combat.", force: "Ce moment ne compte plus comme une erreur."},
 };
 // Le moment de la question : celui de la consigne, sinon le choix raté le plus lourd.
 function choixDemande(p) {
