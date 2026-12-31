@@ -100,6 +100,8 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Temps de retour après une mort : environ 8 s à 5 min, 18 s à 10, 39 s à 20 et 70 s à 30. [temps-retour]
 - Après une wave, un camp ou un combat, les Violet Eternus font les mêmes choix que les Emissary et Oracle, mais elles vont plus vite. (déduit) [decisions-simples]
 - Farmer ou pousser n'est pas un choix de style : les très bons poussent la wave, prennent un camp tout près, puis reviennent à la wave suivante. (probable) [wave-puis-camp]
+- Accroupi pressé juste après un dash au sol donne presque toujours un slide ; à la marche, environ un appui sur trois ne donne rien. (probable) [slide-vitesse]
+- Les Violet Eternus, comme les Emissary et Oracle, slident après environ 85 % de leurs dash au sol ; les Eternus sautent plus souvent pendant leurs dash. (déduit) [slide-eternus]
 
 ### Héros
 
