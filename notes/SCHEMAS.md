@@ -28,7 +28,9 @@ Chaque conseil de `notes/regles/*.json` a, en plus du texte, ces champs. Aucun n
 ## Après un patch
 
 `python3 patchs.py` liste les conseils que les nouvelles lignes de patch concernent, depuis leur dernière relecture. Les lire, corriger,
-puis `python3 patchs.py --relu <jour du patch>`. « dit encore 200 » signale un ancien chiffre, à vérifier : ce peut être un autre 200.
+puis `python3 patchs.py --relu <jour du patch>`. Un conseil est listé si un grand changement vise son sujet, ou si une phrase donne un chiffre du même genre ; pas s'il cite le mot en passant.
+Plusieurs petits changements qui s'ajoutent d'un patch à l'autre lui échappent : relire de temps en temps les conseils d'un héros souvent modifié.
+« dit encore 200 » signale un ancien chiffre, à vérifier : ce peut être un autre 200.
 
 ## Les sources
 
