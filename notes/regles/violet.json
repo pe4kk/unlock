@@ -146,5 +146,81 @@
   "anciens": ["Contre les capacités, prends Spirit Resilience"],
   "certitude": "mesure",
   "revu": "2026-12-22"
+ },
+ {
+  "titre": "Couper leur équipe en deux avec ton ult",
+  "quoi_faire": "Place le bord d'Abstract Landscape au milieu de leur équipe, pour enfermer un seul ennemi avec vous.",
+  "erreur": "Enfermer toute leur équipe : ils restent dedans et attendent la fin.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "The Complete Violet Guide (Eskay)", "video": "mOyPbucB8NI", "date": "2026-12-11", "seconde": 438, "quoi": "couper leur équipe en deux"}, {"titre": "The Complete Violet Guide (Eskay)", "video": "mOyPbucB8NI", "date": "2026-12-11", "seconde": 461, "quoi": "le bord sur les cristaux du Mid Boss"}],
+  "details": "Sortir du cercle blesse, ralentit et réduit au silence. Au Mid Boss, fais passer le bord sur les cristaux du Rejuvenator.",
+  "groupe": "Combat",
+  "niveau": "intermediaire",
+  "schema": {"type": "choix", "lignes": [["signe rate", "Toute leur équipe dedans", "Abstract Landscape", "Ils attendent la fin"], ["signe croix", "Un seul ennemi dedans", "Abstract Landscape", "Il est coupé des siens"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Lancer ton ult dès le début du combat",
+  "quoi_faire": "Au Rift ou autour d'un objectif, lance Abstract Landscape au début du combat, plutôt du côté par où les ennemis arrivent.",
+  "erreur": "Le garder pour la fin, quand vos cibles sont déjà mortes ou parties.",
+  "pour": ["participation"],
+  "sources": [{"titre": "Can I turn Eskay into a Violet DEMON? (Eido)", "video": "SNENlgAYNYY", "date": "2026-12-03", "seconde": 640, "quoi": "le lancer dès que le combat commence"}, {"titre": "Can I turn Eskay into a Violet DEMON? (Eido)", "video": "SNENlgAYNYY", "date": "2026-12-03", "seconde": 650, "quoi": "il tient les autres dehors"}, {"titre": "Why ABL is better than you at VIOLET (Paz)", "video": "BxEpS4HVEj0", "date": "2026-12-21", "seconde": 801, "quoi": "vers l'avant du Rift, pour gêner ceux qui arrivent"}],
+  "details": "Il sert surtout à tenir les autres ennemis dehors pendant que vous finissez celui qui est dedans. Il cache aussi la vue et donne du spirit à tes alliés.",
+  "groupe": "Combat",
+  "niveau": "intermediaire",
+  "phase": ["mid", "late"],
+  "schema": {"type": "suite", "etapes": [["signe temps", "Le combat commence", "N'attends pas la fin"], ["Abstract Landscape", "Du côté ennemi", "Leurs renforts sont gênés"], ["signe balle", "Finissez l'ennemi enfermé", "Tous ensemble"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Dessiner Still Life depuis les airs",
+  "quoi_faire": "Approche-toi avec toute ta stamina, lance Still Life, puis saute au-dessus de l'ennemi pour ne pas le perdre de vue.",
+  "erreur": "La lancer de loin sur un ennemi près d'un mur : il passe l'angle et le dessin s'arrête.",
+  "pour": ["degats"],
+  "sources": [{"titre": "The Complete Violet Guide (Eskay)", "video": "mOyPbucB8NI", "date": "2026-12-11", "seconde": 301, "quoi": "s'approcher avec toute sa stamina"}, {"titre": "The Complete Violet Guide (Eskay)", "video": "mOyPbucB8NI", "date": "2026-12-11", "seconde": 325, "quoi": "en l'air, l'ennemi ne peut plus se cacher"}, {"titre": "The Complete Violet Guide (Eskay)", "video": "mOyPbucB8NI", "date": "2026-12-11", "seconde": 388, "quoi": "le voir quand le stun part"}],
+  "details": "C'est Violet qui doit voir l'ennemi, pas ta caméra. Une courte coupure passe, mais il faut le voir au moment où le stun part. Ton propre ult bloque aussi la vue. Tu peux dasher et parer pendant le dessin.",
+  "groupe": "Combat",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["signe sortie", "Approche-toi", "Toute ta stamina"], ["Still Life", "Lance le dessin", "2,6 s"], ["signe saut", "Saute au-dessus", "Garde-le en vue"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Étourdir l'ennemi pendant son ult avec Still Life",
+  "quoi_faire": "Au Mid Boss, si Dynamo arrive avec son ult, commence Still Life sur lui avant qu'il la lance.",
+  "erreur": "Attendre qu'il lance son ult pour commencer à dessiner : le stun arrive trop tard.",
+  "pour": ["participation"],
+  "sources": [{"titre": "The Complete Violet Guide (Eskay)", "video": "mOyPbucB8NI", "date": "2026-12-11", "seconde": 1325, "quoi": "le stun peut arrêter un ult"}, {"titre": "The Complete Violet Guide (Eskay)", "video": "mOyPbucB8NI", "date": "2026-12-11", "seconde": 1334, "quoi": "commencer avant qu'il la lance"}],
+  "details": "Le stun arrive après 2,6 secondes de dessin et arrête un ult en cours. Dynamo peut s'en sortir avec sa deuxième compétence. Autre choix : bloquer l'entrée avec ta peinture.",
+  "groupe": "Combat",
+  "niveau": "avance",
+  "phase": ["mid", "late"],
+  "schema": {"type": "suite", "etapes": [["signe rate", "Dynamo arrive", "Il a son ult"], ["Still Life", "Commence avant lui", "2,6 s de dessin"], ["signe croix", "Le stun arrête l'ult", "Garde-le en vue"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Arriver en combat avec Flow State au maximum",
+  "quoi_faire": "Avec Flow State au troisième point, glisse longtemps sur ta peinture avant le combat. Lance Living Ink environ 8 secondes avant d'arriver.",
+  "erreur": "Arriver en courant et tout lancer sur place.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "The Complete Violet Guide (Eskay)", "video": "mOyPbucB8NI", "date": "2026-12-11", "seconde": 181, "quoi": "les dégâts montent en glissant"}, {"titre": "The Complete Violet Guide (Eskay)", "video": "mOyPbucB8NI", "date": "2026-12-11", "seconde": 205, "quoi": "Living Ink 8 secondes avant"}, {"titre": "The Complete Violet Guide (Eskay)", "video": "mOyPbucB8NI", "date": "2026-12-11", "seconde": 643, "quoi": "arriver en glissant, puis tout lancer"}],
+  "details": "Glisser augmente tes dégâts peu à peu, jusqu'à 20 %, pendant 6 secondes, et tes alliés qui glissent dessus en profitent aussi. Avec Living Ink lancée tôt, une charge revient pendant le combat.",
+  "groupe": "Combat",
+  "niveau": "avance",
+  "phase": ["mid", "late"],
+  "schema": {"type": "suite", "etapes": [["Flow State", "Glisse longtemps", "Jusqu'à 20 % de dégâts en plus"], ["Living Ink", "Lance-la en chemin", "8 s avant"], ["signe balle", "Attaque aussitôt", "Le bonus dure 6 s"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "En lane, tirer Living Ink depuis un abri",
+  "quoi_faire": "Utilise Living Ink dès qu'elle est prête, en restant près d'un mur. N'avance vraiment que si un ennemi est blessé ou mal placé.",
+  "erreur": "Courir vers l'ennemi à chaque fois que Living Ink est prête.",
+  "pour": ["morts9", "souls9"],
+  "sources": [{"titre": "Why ABL is better than you at VIOLET (Paz)", "video": "BxEpS4HVEj0", "date": "2026-12-21", "seconde": 107, "quoi": "dès qu'elle est prête, autour d'un abri"}, {"titre": "Why ABL is better than you at VIOLET (Paz)", "video": "BxEpS4HVEj0", "date": "2026-12-21", "seconde": 122, "quoi": "puis attaquer un ennemi blessé"}, {"titre": "The Complete Violet Guide (Eskay)", "video": "mOyPbucB8NI", "date": "2026-12-11", "seconde": 45, "quoi": "les tirs se dirigent à la souris"}],
+  "details": "Ses tirs se guident avec ta souris : tu peux toucher un ennemi sans rester à découvert. Chaque tir qui touche recharge un peu tes autres compétences.",
+  "groupe": "Lane",
+  "niveau": "general",
+  "phase": ["lane"],
+  "schema": {"type": "suite", "etapes": [["signe mur", "Reste près d'un mur", "À l'abri"], ["Living Ink", "Dès qu'elle est prête", "Guide les tirs"], ["signe sortie", "Avance si l'ennemi est blessé", "Sinon, reste là"]]},
+  "revu": "2026-12-22"
  }
 ]

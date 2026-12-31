@@ -630,3 +630,19 @@ Avec peu de vie, tes compétences en cooldown et des souls en poche, rentre. Si 
 ▶ [Your END Game Macro SUCKS (DuckFilms), 11:55](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=715s)  
 ▶ [How to Counter Permafighting (AVG), 54:03](https://www.youtube.com/watch?v=aH9CZWtbsQ4&t=3243s)  
 ▶ [Why Lomein's Paradox is FEARED, 16:05](https://www.youtube.com/watch?v=IibNGGJN1eU&t=965s)  
+
+## 39. Rift mal parti : prendre autre chose ailleurs
+
+*Intermédiaire · Plusieurs sources*
+
+Avant un Rift, compare en haut de l'écran les souls, les ults et la vie des deux équipes. Si vous êtes derrière, prends un Walker ou une wave de l'autre côté.
+
+**Détails :** Pousser l'autre côté les oblige à revenir défendre. Même s'ils gagnent le Rift, vous avez pris quelque chose en échange.
+
+**Erreur fréquente :** Te battre au Rift alors qu'ils ont leurs ults et vous non.
+
+**Corrige :** morts seul chez eux, contre plusieurs, dégâts aux structures
+
+▶ [The Complete Violet Guide (Eskay), 18:55](https://www.youtube.com/watch?v=mOyPbucB8NI&t=1135s)  
+▶ [The Complete Violet Guide (Eskay), 19:10](https://www.youtube.com/watch?v=mOyPbucB8NI&t=1150s)  
+▶ [How I Think About Macro in Real Time (AndrewChicken), 14:48](https://www.youtube.com/watch?v=d1csS3QTzFU&t=888s)  

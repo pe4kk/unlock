@@ -565,5 +565,31 @@
   "quand": [{"minute": [2, 10], "lieu": ["lane"], "chez_eux": true, "allies": [0, 0], "ennemis": [2, null]}],
   "anciens": ["Leur wave reste collée à leur Guardian ? N'y va pas seul"],
   "revu": "2026-12-22"
+ },
+ {
+  "titre": "À partir de 4:30, repérer qui manque en face",
+  "quoi_faire": "À partir de 4:30, regarde ta minimap avant chaque combat. Si un ennemi d'une autre lane a disparu, compte-le comme présent et ne dépasse pas ta wave.",
+  "erreur": "Dépasser ta wave à 5:00 sans savoir où sont les autres.",
+  "pour": ["morts9"],
+  "sources": [{"titre": "What the Best Laner in Deadlock Does Differently (ddkextra)", "video": "VoJ7Fc_k6YU", "date": "2026-12-22", "seconde": 83, "quoi": "90 % de ces morts après 5:00"}, {"titre": "What the Best Laner in Deadlock Does Differently (ddkextra)", "video": "VoJ7Fc_k6YU", "date": "2026-12-22", "seconde": 103, "quoi": "4 sur 10 viennent du pont"}, {"titre": "What the Best Laner in Deadlock Does Differently (ddkextra)", "video": "VoJ7Fc_k6YU", "date": "2026-12-22", "seconde": 139, "quoi": "suivre les ennemis dès 4:30"}],
+  "details": "Sur environ 3 000 parties classées, 90 % des morts en lane causées par un joueur d'une autre lane arrivent après 5:00. Près de 4 sur 10 viennent d'un joueur passé près d'un bonus du pont la minute d'avant. Du pont à une lane, il faut environ 10 secondes.",
+  "groupe": "Lire ta lane",
+  "niveau": "general",
+  "phase": ["lane"],
+  "schema": {"type": "suite", "etapes": [["signe temps", "4:30", "Regarde ta minimap"], ["signe rate", "Un ennemi a disparu", "Il peut venir du pont"], ["signe sortie", "Reste derrière ta wave", "Jusqu'à le revoir"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Ton allié est parti : ne pas engager de combat",
+  "quoi_faire": "Quand ton allié rentre à la base ou va aux caisses, casse des caisses toi aussi, ou prends tes sbires sans dépasser ta wave.",
+  "erreur": "Avancer sur les deux ennemis comme si ton allié était encore là.",
+  "pour": ["morts9", "inferiorite"],
+  "sources": [{"titre": "What the Best Laner in Deadlock Does Differently (ddkextra)", "video": "VoJ7Fc_k6YU", "date": "2026-12-22", "seconde": 188, "quoi": "six fois plus de risque"}, {"titre": "What the Best Laner in Deadlock Does Differently (ddkextra)", "video": "VoJ7Fc_k6YU", "date": "2026-12-22", "seconde": 196, "quoi": "aller aux caisses ou se mettre à l'abri"}, {"titre": "What the Best Laner in Deadlock Does Differently (ddkextra)", "video": "VoJ7Fc_k6YU", "date": "2026-12-22", "seconde": 271, "quoi": "trois fois plus après sa wave"}],
+  "details": "Sur environ 3 000 parties classées, le risque de mourir face à un ennemi de plus est six fois plus grand en combat sans ton allié, et trois fois plus grand quand tu as largement dépassé ta wave. C'est un lien, pas une preuve.",
+  "groupe": "Lire ta lane",
+  "niveau": "general",
+  "phase": ["lane"],
+  "schema": {"type": "choix", "lignes": [["signe croix", "Vous êtes deux", "signe balle", "Tu peux engager"], ["signe rate", "Tu es seul", "signe sortie", "Caisses, ou derrière ta wave"]]},
+  "revu": "2026-12-22"
  }
 ]

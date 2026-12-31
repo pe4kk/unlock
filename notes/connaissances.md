@@ -474,6 +474,23 @@
 - Preuve du 2026-12-31 : fiches du jeu (deadlock-api), 50 % de dégâts en moins au troisième point
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Paradox : au troisième point, Paradoxical Swap prend tous les ennemis proches de la cible ; un lancer alternatif n'en prend qu'un.** [paradox-swap-seul]
+- Sorte : règle, héros
+- Pourquoi : Prendre un seul ennemi évite d'amener toute son équipe.
+- Quand : Choisir comment lancer l'ult au maximum.
+- Preuve du 2026-12-04 : [LukieVibin, 1:57](https://youtu.be/cf78CW3WbpI?t=117), le lancer alternatif échange une seule personne
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), tous les ennemis à moins de 7 m au troisième point
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Mirage : Traveler est annulé par les dégâts, un stun, une immobilisation ou Slowing Hex ; au troisième point, les dégâts ne l'annulent plus.** [mirage-traveler-annule]
+- Sorte : règle, héros
+- Pourquoi : Il y a 3 secondes d'attente, puis 5 secondes avant de pouvoir recommencer.
+- Quand : Arrêter une Mirage qui part, ou choisir où lancer l'ult.
+- Preuve du 2026-12-19 : [Paz, 35:00](https://youtu.be/uq3UmOAmwKo?t=2100), Slowing Hex l'arrête
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), liste des interruptions et troisième point
+- Preuve du 2026-10-30 : Notes de patch Valve, attente de 2 à 3 s, annulation par Slowing Hex
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Probable
 
 **Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond.** [melee-sbires]
@@ -1189,6 +1206,67 @@
 - Preuve du 2026-11-29 : Notes de patch Valve, peut frapper au corps à corps pendant l'ultime
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Environ 90 % des morts en lane causées par un joueur d'une autre lane arrivent après 5:00, et près de 4 sur 10 viennent d'un joueur passé près d'un bonus du pont la minute d'avant.** [lane-ganks-apres-5min]
+- Sorte : mesuré, lane
+- Pourquoi : Du pont à une lane, il faut environ 10 secondes.
+- Quand : Juger une mort en lane vers 5:00.
+- Limites : Chiffres d'une vidéo, pas refaits par nous : environ 3 000 parties classées et 160 parties pro.
+- Preuve du 2026-12-22 : [ddkextra, 1:23](https://youtu.be/VoJ7Fc_k6YU?t=83), 90 % après 5:00, 4 sur 10 depuis le pont
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Morts par lane : environ 1,3 à bas rang, 1,65 en Eternus, 1 entre équipes pros. L'écart vient des joueurs qui arrivent d'une autre lane.** [lane-morts-par-rang]
+- Sorte : mesuré, lane
+- Pourquoi : Mourir plus en lane quand on monte n'est pas forcément un recul.
+- Quand : Comparer des morts en lane entre deux rangs.
+- Limites : Chiffres d'une vidéo, pas refaits par nous.
+- Preuve du 2026-12-22 : [ddkextra, 0:47](https://youtu.be/VoJ7Fc_k6YU?t=47), 1,3 puis 1,65, environ 1 chez les pros
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**En lane, un combat sans son allié va avec six fois plus de risque de mourir face à un ennemi de plus, et dépasser sa wave avec trois fois plus.** [lane-seul-ou-trop-loin]
+- Sorte : mesuré, lane
+- Pourquoi : Personne ne peut aider, et la sortie est loin.
+- Quand : Juger une mort en lane.
+- Limites : C'est un lien, pas une preuve. Chiffres d'une vidéo, pas refaits par nous.
+- Preuve du 2026-12-22 : [ddkextra, 3:08](https://youtu.be/VoJ7Fc_k6YU?t=188), six fois sans son allié, trois fois après sa wave
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**En Eternus, chaque mort en lane va avec environ 600 souls de moins à 9 minutes.** [lane-prix-mort]
+- Sorte : mesuré, lane
+- Quand : Estimer ce qu'a coûté une mort.
+- Limites : On meurt aussi plus quand on perd déjà. Chiffres d'une vidéo, pas refaits par nous.
+- Preuve du 2026-12-22 : [ddkextra, 6:19](https://youtu.be/VoJ7Fc_k6YU?t=379), +900 sans mort, +240 avec une, environ 600 par mort
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**L'équipe qui gagne la phase de lane gagne environ 60 % des parties, 65 % en Eternus.** [lane-gagnee-victoire]
+- Sorte : mesuré, lane
+- Pourquoi : Les Eternus gardent mieux leur avance.
+- Quand : Dire ce que vaut une lane gagnée.
+- Limites : Chiffre d'une vidéo, sa méthode n'est pas donnée.
+- Preuve du 2026-12-29 : [POSHYPOP, 0:05](https://youtu.be/n4TZshqWa6M?t=5), 60 % en moyenne, 65 % en Eternus
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Après être allé aider une autre lane, revenir vite à deux joueurs par lane.** [macro-revenir-2-2-2]
+- Sorte : avis, macro
+- Pourquoi : Sinon un ennemi seul prend une lane vide.
+- Quand : À égalité ou devant, avant la fin de partie.
+- Preuve du 2026-12-29 : [POSHYPOP, 19:02](https://youtu.be/n4TZshqWa6M?t=1142), l'étape que tout le monde oublie
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Paradox : Pulse Grenade ne fait que la moitié de ses dégâts aux objectifs.** [paradox-bombe-objectifs]
+- Sorte : règle, héros
+- Pourquoi : Ce n'est pas écrit sur la carte du sort.
+- Quand : Avant de compter sur les bombes pour un Walker.
+- Preuve du 2026-12-04 : [LukieVibin, 0:07](https://youtu.be/cf78CW3WbpI?t=7), moitié des dégâts aux objectifs
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Mirage pèse surtout au début et au milieu de partie : Dispel Magic enlève ses marques et ses scarabées.** [mirage-dispel]
+- Sorte : avis, héros
+- Pourquoi : En fin de partie, plusieurs ennemis ont l'objet.
+- Quand : Choisir quand chercher les combats.
+- Preuve du 2026-12-19 : [Paz, 35:54](https://youtu.be/uq3UmOAmwKo?t=2154), moins fort quand ils ont tous Dispel
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), Dispel Magic enlève tous les effets négatifs hors ultimes
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 **Avancer seul chez l'ennemi est aussi fréquent chez les Eternus que chez les débutants, mais ils y restent moins longtemps et avec un allié moins loin.** [seul-chez-eux-duree]
 - Sorte : mesuré, macro
 - Pourquoi : Seul depuis longtemps et loin de tous, personne ne peut venir à temps.
@@ -1599,6 +1677,16 @@
 - Preuve du 2026-11-09 : [Metro, 2:19](https://youtu.be/svpaLjZroAU?t=139), presque toujours acheté en milieu de partie
 - Preuve du 2026-10-12 : [Paz, 24:38](https://youtu.be/kBnM7i_hoI4?t=1478), plus de Threadsap
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -7,0 points aux rangs 71 à 86 (4 640 achats), -3,7 à très haut rang (1 213)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Mirage : Mystic Regeneration, Ricochet et Enchanter's Emblem sont conseillés, sans que les chiffres le montrent.** [mirage-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : Mystic Regeneration est prise par 92 % des joueurs : il reste peu de monde à qui comparer.
+- Quand : Ne pas présenter un de ces objets comme gagnant.
+- Limites : Ricochet est comparé à des objets achetés à la même minute, souvent quand on est en avance.
+- Preuve du 2026-11-18 : [connorDMG, 4:38](https://youtu.be/aPryf-SSzE4?t=278), Mystic Regeneration en premier
+- Preuve du 2026-12-30 : [connorDMG, 8:36](https://youtu.be/vi_2bEFsWgY?t=516), Enchanter's Emblem plutôt que Battle Vest
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Mystic Regeneration +0,8 et -3,0 ; Ricochet -5,4 et -4,8 ; Enchanter's Emblem +2,5 et -3,8
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit

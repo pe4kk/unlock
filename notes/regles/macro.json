@@ -524,5 +524,18 @@
   "anciens": ["Combat gagné mais blessé ? Rentre acheter"],
   "certitude": "mesure",
   "revu": "2026-12-22"
+ },
+ {
+  "titre": "Rift mal parti : prendre autre chose ailleurs",
+  "quoi_faire": "Avant un Rift, compare en haut de l'écran les souls, les ults et la vie des deux équipes. Si vous êtes derrière, prends un Walker ou une wave de l'autre côté.",
+  "erreur": "Te battre au Rift alors qu'ils ont leurs ults et vous non.",
+  "pour": ["inferiorite", "structures"],
+  "sources": [{"titre": "The Complete Violet Guide (Eskay)", "video": "mOyPbucB8NI", "date": "2026-12-11", "seconde": 1135, "quoi": "regarder souls, ults et vie avant le Rift"}, {"titre": "The Complete Violet Guide (Eskay)", "video": "mOyPbucB8NI", "date": "2026-12-11", "seconde": 1150, "quoi": "sinon, prendre un objectif ailleurs"}, {"titre": "How I Think About Macro in Real Time (AndrewChicken)", "video": "d1csS3QTzFU", "date": "2026-12-01", "seconde": 888, "quoi": "un Walker pris pendant que les autres sont au Rift"}],
+  "details": "Pousser l'autre côté les oblige à revenir défendre. Même s'ils gagnent le Rift, vous avez pris quelque chose en échange.",
+  "groupe": "Objectifs",
+  "niveau": "intermediaire",
+  "phase": ["mid", "late"],
+  "schema": {"type": "choix", "lignes": [["signe croix", "Vous êtes devant", "signe eclair", "Allez au Rift"], ["signe rate", "Vous êtes derrière", "walker", "Prenez un Walker ailleurs"]]},
+  "revu": "2026-12-22"
  }
 ]

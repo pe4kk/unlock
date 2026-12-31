@@ -95,6 +95,9 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Nurse Harrow : depuis le 30 octobre 2026, Lurking Terrors au maximum réduit les dégâts de moitié au lieu de les annuler. [harrow-ult-moitie]
 - Baba : depuis le 26 novembre 2026, une parade pendant Granny Long Legs l'étourdit comme les autres héros. (probable) [baba-parade]
 - Baba : depuis le 29 novembre 2026, elle peut donner des coups de poing pendant Feed The Birds. (probable) [baba-ult-poing]
+- Paradox : Pulse Grenade ne fait que la moitié de ses dégâts aux objectifs. (probable) [paradox-bombe-objectifs]
+- Paradox : au troisième point, Paradoxical Swap prend tous les ennemis proches de la cible ; un lancer alternatif n'en prend qu'un. [paradox-swap-seul]
+- Mirage : Traveler est annulé par les dégâts, un stun, une immobilisation ou Slowing Hex ; au troisième point, les dégâts ne l'annulent plus. [mirage-traveler-annule]
 
 ### Objets
 
@@ -114,6 +117,11 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 
 - À 9 min, les duos qui affrontent Pocket, Venator ou Silver ont le plus de retard ; ceux qui affrontent Kelvin ou Lady Geist ont le plus d'avance. (probable) [duels-de-lane]
 - Grey Talon : sa lane est difficile contre Warden, Rem et Billy. (probable) [grey-talon-lanes]
+- Environ 90 % des morts en lane causées par un joueur d'une autre lane arrivent après 5:00, et près de 4 sur 10 viennent d'un joueur passé près d'un bonus du pont la minute d'avant. (probable) [lane-ganks-apres-5min]
+- Morts par lane : environ 1,3 à bas rang, 1,65 en Eternus, 1 entre équipes pros. L'écart vient des joueurs qui arrivent d'une autre lane. (probable) [lane-morts-par-rang]
+- En lane, un combat sans son allié va avec six fois plus de risque de mourir face à un ennemi de plus, et dépasser sa wave avec trois fois plus. (probable) [lane-seul-ou-trop-loin]
+- En Eternus, chaque mort en lane va avec environ 600 souls de moins à 9 minutes. (probable) [lane-prix-mort]
+- L'équipe qui gagne la phase de lane gagne environ 60 % des parties, 65 % en Eternus. (probable) [lane-gagnee-victoire]
 
 ### Farm
 
@@ -191,6 +199,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Une fois la wave poussée, prendre le choix le plus agressif qui reste possible : le Guardian ou les caisses ennemies plutôt que son propre côté. (probable) [option-agressive]
 - Avec un Rejuvenator, attaquer la base peut être plus facile que de prendre le dernier Walker. (probable) [base-ou-dernier-walker]
 - Un carry gagne plus à pousser les lanes de côté qu'à se battre au milieu, jusqu'à 18 à 25 min. (probable) [carry-lanes-de-cote]
+- Après être allé aider une autre lane, revenir vite à deux joueurs par lane. (probable) [macro-revenir-2-2-2]
 
 ### Héros
 
@@ -204,6 +213,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Rem en build de tir : les avis diffèrent. (contesté) [rem-tir]
 - Contre Rat King : ne pas lui tirer dessus pendant que son armure est active. (probable) [ratking-ne-pas-tirer]
 - Solomon a du mal contre les héros qui volent, comme Mina, Grey Talon ou Celeste. (probable) [solomon-heros-volants]
+- Mirage pèse surtout au début et au milieu de partie : Dispel Magic enlève ses marques et ses scarabées. (probable) [mirage-dispel]
 
 ### Objets
 
@@ -258,3 +268,4 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Solomon : Superior Cooldown et Guardian Ward sont conseillés, sans que les chiffres le montrent. (contesté) [solomon-objets-contestes]
 - Nurse Harrow : Titanic Magazine et Toxic Bullets sont conseillés, mais leurs chiffres sont un peu mauvais. (contesté) [harrow-objets-contestes]
 - Baba : Rapid Recharge est conseillé par Metro et Paz, mais ses chiffres sont mauvais. (contesté) [baba-objets-contestes]
+- Mirage : Mystic Regeneration, Ricochet et Enchanter's Emblem sont conseillés, sans que les chiffres le montrent. (contesté) [mirage-objets-contestes]

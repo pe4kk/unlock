@@ -160,3 +160,97 @@ Si ce sont surtout des capacités qui te tuent, prends Spirit Resilience vers 20
 ▶ [How to Position (Midknight), 33:35](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2015s)  
 ▶ [10 Tips Paradox (Ando), 1:33](https://www.youtube.com/watch?v=OBudvZQlCpc&t=93s)  
 ▶ [You Can't Just Farm (Midknight), 33:35](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=2015s)  
+
+## 12. Couper leur équipe en deux avec ton ult
+
+*Intermédiaire · Une seule source*
+
+Place le bord d'Abstract Landscape au milieu de leur équipe, pour enfermer un seul ennemi avec vous.
+
+**Détails :** Sortir du cercle blesse, ralentit et réduit au silence. Au Mid Boss, fais passer le bord sur les cristaux du Rejuvenator.
+
+**Erreur fréquente :** Enfermer toute leur équipe : ils restent dedans et attendent la fin.
+
+**Corrige :** participation aux kills, dégâts aux héros
+
+▶ [The Complete Violet Guide (Eskay), 7:18](https://www.youtube.com/watch?v=mOyPbucB8NI&t=438s)  
+▶ [The Complete Violet Guide (Eskay), 7:41](https://www.youtube.com/watch?v=mOyPbucB8NI&t=461s)  
+
+## 13. Lancer ton ult dès le début du combat
+
+*Intermédiaire · Plusieurs sources*
+
+Au Rift ou autour d'un objectif, lance Abstract Landscape au début du combat, plutôt du côté par où les ennemis arrivent.
+
+**Détails :** Il sert surtout à tenir les autres ennemis dehors pendant que vous finissez celui qui est dedans. Il cache aussi la vue et donne du spirit à tes alliés.
+
+**Erreur fréquente :** Le garder pour la fin, quand vos cibles sont déjà mortes ou parties.
+
+**Corrige :** participation aux kills
+
+▶ [Can I turn Eskay into a Violet DEMON? (Eido), 10:40](https://www.youtube.com/watch?v=SNENlgAYNYY&t=640s)  
+▶ [Can I turn Eskay into a Violet DEMON? (Eido), 10:50](https://www.youtube.com/watch?v=SNENlgAYNYY&t=650s)  
+▶ [Why ABL is better than you at VIOLET (Paz), 13:21](https://www.youtube.com/watch?v=BxEpS4HVEj0&t=801s)  
+
+## 14. Dessiner Still Life depuis les airs
+
+*Intermédiaire · Une seule source*
+
+Approche-toi avec toute ta stamina, lance Still Life, puis saute au-dessus de l'ennemi pour ne pas le perdre de vue.
+
+**Détails :** C'est Violet qui doit voir l'ennemi, pas ta caméra. Une courte coupure passe, mais il faut le voir au moment où le stun part. Ton propre ult bloque aussi la vue. Tu peux dasher et parer pendant le dessin.
+
+**Erreur fréquente :** La lancer de loin sur un ennemi près d'un mur : il passe l'angle et le dessin s'arrête.
+
+**Corrige :** dégâts aux héros
+
+▶ [The Complete Violet Guide (Eskay), 5:01](https://www.youtube.com/watch?v=mOyPbucB8NI&t=301s)  
+▶ [The Complete Violet Guide (Eskay), 5:25](https://www.youtube.com/watch?v=mOyPbucB8NI&t=325s)  
+▶ [The Complete Violet Guide (Eskay), 6:28](https://www.youtube.com/watch?v=mOyPbucB8NI&t=388s)  
+
+## 15. Étourdir l'ennemi pendant son ult avec Still Life
+
+*Avancé · Une seule source*
+
+Au Mid Boss, si Dynamo arrive avec son ult, commence Still Life sur lui avant qu'il la lance.
+
+**Détails :** Le stun arrive après 2,6 secondes de dessin et arrête un ult en cours. Dynamo peut s'en sortir avec sa deuxième compétence. Autre choix : bloquer l'entrée avec ta peinture.
+
+**Erreur fréquente :** Attendre qu'il lance son ult pour commencer à dessiner : le stun arrive trop tard.
+
+**Corrige :** participation aux kills
+
+▶ [The Complete Violet Guide (Eskay), 22:05](https://www.youtube.com/watch?v=mOyPbucB8NI&t=1325s)  
+▶ [The Complete Violet Guide (Eskay), 22:14](https://www.youtube.com/watch?v=mOyPbucB8NI&t=1334s)  
+
+## 16. Arriver en combat avec Flow State au maximum
+
+*Avancé · Une seule source*
+
+Avec Flow State au troisième point, glisse longtemps sur ta peinture avant le combat. Lance Living Ink environ 8 secondes avant d'arriver.
+
+**Détails :** Glisser augmente tes dégâts peu à peu, jusqu'à 20 %, pendant 6 secondes, et tes alliés qui glissent dessus en profitent aussi. Avec Living Ink lancée tôt, une charge revient pendant le combat.
+
+**Erreur fréquente :** Arriver en courant et tout lancer sur place.
+
+**Corrige :** dégâts aux héros, participation aux kills
+
+▶ [The Complete Violet Guide (Eskay), 3:01](https://www.youtube.com/watch?v=mOyPbucB8NI&t=181s)  
+▶ [The Complete Violet Guide (Eskay), 3:25](https://www.youtube.com/watch?v=mOyPbucB8NI&t=205s)  
+▶ [The Complete Violet Guide (Eskay), 10:43](https://www.youtube.com/watch?v=mOyPbucB8NI&t=643s)  
+
+## 17. En lane, tirer Living Ink depuis un abri
+
+*Général · Plusieurs sources*
+
+Utilise Living Ink dès qu'elle est prête, en restant près d'un mur. N'avance vraiment que si un ennemi est blessé ou mal placé.
+
+**Détails :** Ses tirs se guident avec ta souris : tu peux toucher un ennemi sans rester à découvert. Chaque tir qui touche recharge un peu tes autres compétences.
+
+**Erreur fréquente :** Courir vers l'ennemi à chaque fois que Living Ink est prête.
+
+**Corrige :** morts avant 9 min, souls à 9 min
+
+▶ [Why ABL is better than you at VIOLET (Paz), 1:47](https://www.youtube.com/watch?v=BxEpS4HVEj0&t=107s)  
+▶ [Why ABL is better than you at VIOLET (Paz), 2:02](https://www.youtube.com/watch?v=BxEpS4HVEj0&t=122s)  
+▶ [The Complete Violet Guide (Eskay), 0:45](https://www.youtube.com/watch?v=mOyPbucB8NI&t=45s)  
