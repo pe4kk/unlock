@@ -32,6 +32,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Un sbire rapporte tout à un joueur seul, 54 % à chacun à deux, 36 % à chacun à trois. (probable) [sbires-partage]
 - Un Guardian vaut 1 375 souls, un Walker 3 675, un Guardian de base 1 000 et un Shrine 2 000. (probable) [objectifs-souls]
 - Les points de capacité arrivent à des souls fixes, comptées sur la richesse totale : le 8e à 6 600 (un sort au maximum), le 11e à 9 000 (un sort au maximum et deux améliorations d'un autre). [points-capacite]
+- Un kill sans aide rapporte 125 % des souls ; la part de chacun baisse quand on est plus nombreux. (probable) [kill-seul-125]
 
 ### Lane
 
@@ -53,6 +54,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Le Mid Boss revient 7 minutes après sa mort. [mid-boss-7-min]
 - Un Rejuvenator dure 3 minutes et donne plus de vie aux sbires : 70 % avec un, 100 % avec deux, 130 % avec trois. (probable) [rejuvenator-3-min]
 - Le Patron a deux barres de 12 000 points de vie, qui grandissent avec le temps. Il se soigne de 120 par seconde après 20 secondes sans être attaqué. (probable) [patron-vie]
+- Le coup de pied du Walker revient toutes les 7 secondes et bloque environ 2 secondes ceux qui sont tout près. (probable) [walker-coup-de-pied]
 
 ### Macro
 
@@ -68,6 +70,10 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Vyper : un ennemi pétrifié par Petrifying Bola ne prend presque aucun dégât, mais Lethal Venom continue d'agir. (probable) [vyper-statue]
 - Apollo : Riposte se déclenche sur les compétences, les objets et les mêlées, plus sur les balles. [apollo-riposte-declencheurs]
 - Apollo : la cible de Itani Lo Sahn prend 70 % de dégâts en moins pendant l'ult. (probable) [apollo-ult-protege]
+- Wraith : les cartes viennent d'un paquet qui contient deux cartes de chaque couleur, et les jokers sont tirés à part. (probable) [wraith-cartes-paquet]
+- Wraith : le 26 novembre 2026, elle a perdu de la vitesse, et ses cartes viennent 20 % moins vite. [wraith-nerf-novembre]
+- Viscous : The Cube arrête les balles et les projectiles, pas les effets de zone. (probable) [viscous-cube-zones]
+- Lady Geist : depuis le 26 novembre 2026, Essence Bomb lui coûte 50 % de ses dégâts et met 0,8 seconde à exploser. [geist-bombe-novembre]
 
 ### Objets
 
@@ -83,6 +89,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 ### Lane
 
 - À 9 min, les duos qui affrontent Pocket, Venator ou Silver ont le plus de retard ; ceux qui affrontent Kelvin ou Lady Geist ont le plus d'avance. (probable) [duels-de-lane]
+- Grey Talon : sa lane est difficile contre Warden, Rem et Billy. (probable) [grey-talon-lanes]
 
 ### Farm
 
@@ -189,3 +196,13 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Pocket : Cultist Sacrifice est pris par presque tous, mais ses chiffres sont mauvais. (contesté) [pocket-cultist-sacrifice]
 - Abrams : trois guides mettent Hunter's Aura parmi ses meilleurs objets, mais ses chiffres sont un peu en dessous. (contesté) [abrams-hunters-aura]
 - Vindicta : Cashcoryy fait un build autour de Spirit Burn, mais les chiffres se contredisent. (contesté) [vindicta-spirit-burn]
+- Wraith : Capacitor est aimé des joueurs, mais ses chiffres sont mauvais. (contesté) [wraith-capacitor]
+- Viscous : Rescue Beam est conseillé pour aider l'équipe, mais ses chiffres sont mauvais. (contesté) [viscous-rescue-beam]
+- Celeste : Spellslinger est dans le build de pinnkpawz (2e en Amérique), mais les mesures se contredisent. (contesté) [celeste-spellslinger]
+- Celeste : elle devient forte vers 4 800 souls d'objets spirit, avec Light Eater au maximum. (probable) [celeste-vert-d-abord]
+- Ivy : Capacitor est pris par des spécialistes, mais ses chiffres sont mauvais. (contesté) [ivy-capacitor]
+- Ivy : Healing Nova est conseillé avec Kudzu Connection, mais ses chiffres sont mauvais. (contesté) [ivy-healing-nova]
+- Ivy : Vortex Web est aimé pour garder les ennemis dans les ronces, mais ses chiffres se contredisent. (contesté) [ivy-vortex-web]
+- Grey Talon : Boundless Spirit est pris dans 7 parties sur 10, mais il perd face aux objets du même prix. (contesté) [grey-talon-boundless]
+- Lady Geist : Mystic Reverb est pris dans 3 parties sur 4, mais il perd face aux objets du même prix. (contesté) [geist-mystic-reverb]
+- Lady Geist : Arcane Surge est conseillé tôt, mais ses chiffres sont mauvais. (contesté) [geist-arcane-surge]

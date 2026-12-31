@@ -314,6 +314,23 @@
 - Preuve du 2026-12-03 : [pot_dl, 3:43](https://youtu.be/hpkTZGcqvT8?t=223), les balles ne comptent plus
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Wraith : le 26 novembre 2026, elle a perdu de la vitesse, et ses cartes viennent 20 % moins vite.** [wraith-nerf-novembre]
+- Sorte : règle, héros
+- Pourquoi : Vitesse de 7,2 à 6,8 m, régénération de 2 à 1, cartes 20 % plus lentes.
+- Quand : Se méfier des guides d'avant cette date.
+- Limites : Le 29/11, la troisième amélioration de Card Trick a rendu 8 %.
+- Preuve du 2026-11-26 : Notes de patch Valve, Card Trick - Card generation speed reduced by 20% ; Move speed reduced from 7.2m to 6.8m
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api, heroes), vitesse 6,8 m, régénération 1
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Lady Geist : depuis le 26 novembre 2026, Essence Bomb lui coûte 50 % de ses dégâts et met 0,8 seconde à exploser.** [geist-bombe-novembre]
+- Sorte : règle, héros
+- Pourquoi : Avant : 30 % et 0,65 seconde.
+- Quand : Se méfier des vidéos d'avant cette date.
+- Preuve du 2026-11-26 : Notes de patch Valve, Self damage increased from 30% to 50% ; Arm time increased from 0.65s to 0.8s
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api, heroes), SelfDamagePct 50, ArmingDuration 0,8
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Probable
 
 **Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond.** [melee-sbires]
@@ -876,6 +893,58 @@
 - Preuve du 2026-10-29 : [Parzelion, 21:25](https://youtu.be/ydow_9F5xsM?t=1285), les waves d'abord, même quand l'équipe se bat
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Wraith : les cartes viennent d'un paquet qui contient deux cartes de chaque couleur, et les jokers sont tirés à part.** [wraith-cartes-paquet]
+- Sorte : règle, héros
+- Pourquoi : On peut prévoir ce qui reste à tirer.
+- Quand : Quand on garde des cartes pour un combat.
+- Limites : Une seule source, pas lue dans les notes de patch.
+- Preuve du 2026-11-01 : [TheBrakeTrain, 0:49](https://youtu.be/P24iRKFAjOU?t=49), un paquet limité, deux de chaque
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Viscous : The Cube arrête les balles et les projectiles, pas les effets de zone.** [viscous-cube-zones]
+- Sorte : règle, héros
+- Pourquoi : Le stun d'Infernus, Affliction et l'ult de Lash passent.
+- Quand : Avant de protéger un allié.
+- Limites : Pas revérifié en partie ; l'ult de Lash ne pouvait pas viser un cube avant.
+- Preuve du 2026-11-24 : [SeanWho?, 3:25](https://youtu.be/tIDwoGlW2Nc?t=205), pas les effets de zone
+- Preuve du 2026-12-09 : [Reformed Ravi, 10:41](https://youtu.be/ArqZ60NgUVI?t=641), Lash peut maintenant attraper un cube
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Le coup de pied du Walker revient toutes les 7 secondes et bloque environ 2 secondes ceux qui sont tout près.** [walker-coup-de-pied]
+- Sorte : règle, objectifs
+- Pourquoi : Il passe avant ses autres attaques. Une Ivy qui lance Stone Form trop tôt le fait recommencer.
+- Quand : En attaquant un Walker de près.
+- Limites : Les 7 et 2 secondes viennent d'une seule vidéo.
+- Preuve du 2026-11-17 : [Gooby, 1:02](https://youtu.be/0LFdXACAQh4?t=62), toutes les 7 secondes, environ 2 secondes de stun
+- Preuve du 2026-11-11 : [Dreamer, 8:31](https://youtu.be/QpUUlNRkZMM?t=511), attendre la fin du coup avant Stone Form
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Un kill sans aide rapporte 125 % des souls ; la part de chacun baisse quand on est plus nombreux.** [kill-seul-125]
+- Sorte : règle, économie
+- Pourquoi : À quatre ou cinq sur un ennemi, chacun gagne peu.
+- Quand : Avant de traverser la carte pour un kill.
+- Limites : Lu sur un tableau montré dans une vidéo, pas dans les fichiers du jeu.
+- Preuve du 2026-11-11 : [pot_dl, 7:26](https://youtu.be/fr7Bmqx3V4I?t=446), 125 % des souls pour un kill seul
+- Preuve du 2026-11-09 : [POSHYPOP, 26:24](https://youtu.be/alPBaXuNfnk?t=1584), la part baisse avec le nombre
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Celeste : elle devient forte vers 4 800 souls d'objets spirit, avec Light Eater au maximum.** [celeste-vert-d-abord]
+- Sorte : avis, objets
+- Pourquoi : Ses dégâts durent dans le temps et profitent du spirit.
+- Quand : Éviter les combats à un contre deux avant.
+- Limites : Deux vidéos du même joueur.
+- Preuve du 2026-11-11 : [pot_dl, 4:46](https://youtu.be/fr7Bmqx3V4I?t=286), attendre 4 800 avant un combat risqué
+- Preuve du 2026-11-16 : [pot_dl, 25:10](https://youtu.be/AV-XutD2kfE?t=1510), Light Eater au maximum
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Grey Talon : sa lane est difficile contre Warden, Rem et Billy.** [grey-talon-lanes]
+- Sorte : mesuré, lane
+- Pourquoi : Warden et Billy tiennent bien au contact.
+- Quand : Contre eux, jouer près de sa tour.
+- Limites : Quelques centaines de parties par adversaire, à très haut rang ; l'écart avec Billy n'est pas net aux rangs plus bas.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, à très haut rang : Warden -7,1 points (±4,9, 407 parties), Rem -8,4 (±6,4, 234), Billy -6,8 (±6,2, 252) ; aux rangs 71 à 86, Rem -3,1 (±2,9, 1 111)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Contesté
 
 **Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.** [haze-active-reload]
@@ -1030,6 +1099,83 @@
 - Limites : ftFades dit avoir été 1er Venator en Amérique ; ce n'est pas confirmé.
 - Preuve du 2026-12-22 : [ftFades, 6:07](https://youtu.be/qebYPKpSktI?t=367), la pire compétence du jeu, on peut la détruire
 - Preuve du 2026-12-08 : [BasimZB, 9:43](https://youtu.be/1pnA523Or_w?t=583), les lancer tout le temps
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Wraith : Capacitor est aimé des joueurs, mais ses chiffres sont mauvais.** [wraith-capacitor]
+- Sorte : avis, objets
+- Pourquoi : Midknight conseille de le prendre le plus vite possible.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : C'est souvent le premier objet à 6 400, acheté avant les autres ; la moitié des Wraith l'ont.
+- Preuve du 2026-11-01 : [Midknight, 2:36](https://youtu.be/6D0Oj0B19ls?t=156), le meilleur build prend vite Capacitor
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -4,1 points (±0,8, 16 960 achats) aux rangs 71 à 86, -6,5 (±2,2) à très haut rang ; -1,1 et -1,7 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Viscous : Rescue Beam est conseillé pour aider l'équipe, mais ses chiffres sont mauvais.** [viscous-rescue-beam]
+- Sorte : avis, objets
+- Pourquoi : Il soigne 20 % de la vie des deux joueurs.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Les Viscous de soutien jouent autrement que les autres.
+- Preuve du 2026-12-09 : [Reformed Ravi, 9:31](https://youtu.be/ArqZ60NgUVI?t=571), l'utiliser pendant l'ult
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -3,2 points (±1,2, 6 835 achats) aux rangs 71 à 86, -6,0 (±4,7) à très haut rang ; pris dans 30 % des parties contre 17 % à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Celeste : Spellslinger est dans le build de pinnkpawz (2e en Amérique), mais les mesures se contredisent.** [celeste-spellslinger]
+- Sorte : avis, objets
+- Pourquoi : Il sert à frapper et tirer longtemps.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Les Celeste de très haut rang l'ont moins souvent (23 % contre 39 %).
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +0,3 point (±0,9, 11 038 achats) aux rangs 71 à 86, +2,1 (±2,5) à très haut rang ; -2,5 et -4,6 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Ivy : Capacitor est pris par des spécialistes, mais ses chiffres sont mauvais.** [ivy-capacitor]
+- Sorte : avis, objets
+- Pourquoi : wander (1er en Amérique) et MemeFrug (2e en Océanie) l'achètent avec un build de tir.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : C'est souvent le premier objet à 6 400.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -5,4 points (±0,8, 15 119 achats) aux rangs 71 à 86, -2,9 (±2,8) à très haut rang ; -1,4 et -4,1 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Ivy : Healing Nova est conseillé avec Kudzu Connection, mais ses chiffres sont mauvais.** [ivy-healing-nova]
+- Sorte : avis, objets
+- Pourquoi : Le soin est copié entre les deux joueurs reliés.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Peu de parties à très haut rang (268 achats).
+- Preuve du 2026-11-11 : [Dreamer, 12:44](https://youtu.be/QpUUlNRkZMM?t=764), un soin et demi par utilisation
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -3,2 points (±1,7, 3 346 achats) aux rangs 71 à 86, -8,2 (±6,0) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Ivy : Vortex Web est aimé pour garder les ennemis dans les ronces, mais ses chiffres se contredisent.** [ivy-vortex-web]
+- Sorte : avis, objets
+- Pourquoi : Il regroupe les ennemis.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Souvent un premier objet à 6 400.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -3,1 points (±1,3, 5 695 achats) aux rangs 71 à 86, -8,8 (±3,8) à très haut rang ; +0,5 et +0,6 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Grey Talon : Boundless Spirit est pris dans 7 parties sur 10, mais il perd face aux objets du même prix.** [grey-talon-boundless]
+- Sorte : avis, objets
+- Pourquoi : Les trois spécialistes étudiés l'ont dans leur build.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Presque tout le monde l'achète, souvent en premier objet cher : les autres achats au même moment viennent de parties déjà gagnées. En valeur ajoutée, l'écart est presque nul.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -7,7 points (±0,7, 21 718 achats) aux rangs 71 à 86, -14,7 (±1,7) à très haut rang ; -0,1 et -2,2 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Lady Geist : Mystic Reverb est pris dans 3 parties sur 4, mais il perd face aux objets du même prix.** [geist-mystic-reverb]
+- Sorte : avis, objets
+- Pourquoi : Les guides le conseillent, avec Essence Bomb.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Presque tout le monde l'achète en premier objet cher ; ceux qui prennent autre chose ont souvent une grosse avance. En valeur ajoutée, il est légèrement bon.
+- Preuve du 2026-11-29 : [TheBrakeTrain, 2:33](https://youtu.be/vvAqKE_ApUQ?t=153), un gros gain de dégâts
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -4,7 points (±0,6, 26 084 achats) aux rangs 71 à 86, -12,2 (±1,8) à très haut rang ; +1,4 et +0,2 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Lady Geist : Arcane Surge est conseillé tôt, mais ses chiffres sont mauvais.** [geist-arcane-surge]
+- Sorte : avis, objets
+- Pourquoi : Il agrandit la bombe après un dash.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Builds de tir et builds de bombe sont mélangés.
+- Preuve du 2026-11-29 : [TheBrakeTrain, 2:08](https://youtu.be/vvAqKE_ApUQ?t=128), un très bon premier achat
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -2,4 points (±0,8, 16 587 achats) aux rangs 71 à 86, -3,9 (±1,9) à très haut rang
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit

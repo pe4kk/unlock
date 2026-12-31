@@ -1,0 +1,91 @@
+[
+ {
+  "titre": "Lancer Radiant Daggers sur la wave",
+  "quoi_faire": "Attends que deux sbires soient proches et touche-les ensemble. C'est ton principal moyen de pousser la wave en lane.",
+  "erreur": "Le lancer sur un ennemi libre de ses mouvements : il sort de la zone.",
+  "pour": ["sbires9", "souls9"],
+  "sources": [{"titre": "How to Lane Phase like an Eternus Celeste (pot_dl)", "video": "AV-XutD2kfE", "date": "2026-11-16", "seconde": 211, "quoi": "sur deux sbires groupés"}, {"titre": "How to Lane Phase like an Eternus Celeste (pot_dl)", "video": "AV-XutD2kfE", "date": "2026-11-16", "seconde": 227, "quoi": "un ennemi l'évite"}, {"titre": "How to Lane Phase like an Eternus Celeste (pot_dl)", "video": "AV-XutD2kfE", "date": "2026-11-16", "seconde": 256, "quoi": "sous leur tour"}],
+  "details": "Sur un héros, garde-le pour celui qui prend des sbires sous sa tour, ou qui doit reculer.",
+  "groupe": "Trades",
+  "niveau": "general",
+  "phase": ["lane"],
+  "schema": {"type": "choix", "lignes": [["signe dash", "L'ennemi peut bouger", "vague", "Vise les sbires"], ["Haze", "Il est sous sa tour", "Radiant Daggers", "Vise-le"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Lancer Light Eater, puis tirer et frapper",
+  "quoi_faire": "Touche avec Light Eater avant de t'engager. Pendant 8 secondes, tes balles et tes coups légers font des dégâts en plus et te soignent.",
+  "erreur": "Tirer d'abord, et garder Light Eater pour finir.",
+  "pour": ["degats", "souls9"],
+  "sources": [{"titre": "How to Play Celeste (TheBrakeTrain)", "video": "ml6p0aCuGqc", "date": "2026-11-04", "seconde": 29, "quoi": "avant de s'engager"}, {"titre": "How to Lane Phase like an Eternus Celeste (pot_dl)", "video": "AV-XutD2kfE", "date": "2026-11-16", "seconde": 755, "quoi": "des échanges longs"}, {"titre": "How to Lane Phase like an Eternus Celeste (pot_dl)", "video": "AV-XutD2kfE", "date": "2026-11-16", "seconde": 806, "quoi": "les coups légers"}, {"titre": "How to Lane Phase like an Eternus Celeste (pot_dl)", "video": "AV-XutD2kfE", "date": "2026-11-16", "seconde": 858, "quoi": "deux coups, puis attendre"}],
+  "details": "Au contact, donne deux coups légers, puis attends : l'ennemi pare souvent à ce moment. Ne frappe pas en arrivant sur lui, ni quand il est presque mort : il pare presque toujours.",
+  "groupe": "Combo",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Light Eater", "Touche d'abord", "Actif 8 secondes"], ["signe balle", "Tire", "Chaque balle te soigne"], ["signe coeur", "Deux coups légers, puis attends", "Il pare souvent là"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Tirer au sol devant l'ennemi",
+  "quoi_faire": "Tes balles rebondissent vers lui. Vise le sol devant ses pieds quand il bouge beaucoup : c'est plus facile que sa tête.",
+  "erreur": "Suivre un ennemi en l'air avec un chargeur de 8 balles.",
+  "pour": ["degats"],
+  "sources": [{"titre": "How to Play Celeste (TheBrakeTrain)", "video": "ml6p0aCuGqc", "date": "2026-11-04", "seconde": 22, "quoi": "la balle rebondit"}, {"titre": "How to Lane Phase like an Eternus Celeste (pot_dl)", "video": "AV-XutD2kfE", "date": "2026-11-16", "seconde": 456, "quoi": "viser le sol"}],
+  "details": "pot_dl, 18e en Amérique avec Celeste, dit viser souvent le sol plutôt que l'ennemi.",
+  "groupe": "Trades",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["signe saut", "Il bouge ou saute", "signe balle", "Tire au sol, devant lui"], ["Haze", "Il ne bouge pas", "signe balle", "Vise la tête"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Lancer Shining Wonder sur un groupe",
+  "quoi_faire": "Attends que deux ennemis soient proches l'un de l'autre, ou qu'un ennemi soit au milieu de ses sbires : la boule rebondit entre eux.",
+  "erreur": "La lancer sur un ennemi seul et plein de vie.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "How to Play Celeste (TheBrakeTrain)", "video": "ml6p0aCuGqc", "date": "2026-11-04", "seconde": 100, "quoi": "contre un groupe"}, {"titre": "How to Lane Phase like an Eternus Celeste (pot_dl)", "video": "AV-XutD2kfE", "date": "2026-11-16", "seconde": 318, "quoi": "un ennemi dans sa wave"}, {"titre": "Celeste Guide (shellx)", "video": "MfoDHn11hvg", "date": "2026-11-19", "seconde": 409, "quoi": "elle rebondit sur les sbires"}],
+  "details": "Lance-la après leurs dashs, quand le combat est commencé. Elle ne rebondit pas sur les tours.",
+  "groupe": "Combat",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["Haze", "Elle est seule", "signe rate", "Garde ton ult"], ["vague", "Il est dans ses sbires", "Shining Wonder", "Lance-la"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "En lane, laisser les camps moyens",
+  "quoi_faire": "Avant le maximum de Light Eater, pousse la wave plutôt que de faire un camp moyen. Les caisses et les petits camps restent bons.",
+  "erreur": "Revenir du camp avec 400 points de vie en moins, sans barrier ni Radiant Daggers.",
+  "pour": ["souls9", "morts9"],
+  "sources": [{"titre": "How to Lane Phase like an Eternus Celeste (pot_dl)", "video": "AV-XutD2kfE", "date": "2026-11-16", "seconde": 1272, "quoi": "les très bons n'y vont pas"}, {"titre": "How to Lane Phase like an Eternus Celeste (pot_dl)", "video": "AV-XutD2kfE", "date": "2026-11-16", "seconde": 1307, "quoi": "ce que coûte le camp"}, {"titre": "How to Lane Phase like an Eternus Celeste (pot_dl)", "video": "AV-XutD2kfE", "date": "2026-11-16", "seconde": 1346, "quoi": "pousser la wave à la place"}],
+  "details": "pot_dl l'a mesuré dans sa vidéo : le camp lui coûte environ 400 points de vie et tous ses sorts. Une lane à égalité lui suffit.",
+  "groupe": "Farmer",
+  "niveau": "general",
+  "phase": ["lane"],
+  "schema": {"type": "choix", "lignes": [["machine", "Camp moyen, avant 9 minutes", "signe rate", "Il coûte trop de vie"], ["caisse", "Caisses à côté", "signe sortie", "Va les prendre"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Ne pas rejoindre un combat déjà à quatre contre un",
+  "quoi_faire": "Avant 25 minutes, si quatre alliés sont déjà sur un kill loin d'un objectif, reste farmer. Tu arriverais pour une petite part des souls.",
+  "erreur": "Traverser la carte pour être le cinquième sur un ennemi seul.",
+  "pour": ["souls20"],
+  "sources": [{"titre": "How to CARRY on Celeste (pot_dl)", "video": "fr7Bmqx3V4I", "date": "2026-11-11", "seconde": 446, "quoi": "125 % pour un kill seul"}, {"titre": "How to CARRY on Celeste (pot_dl)", "video": "fr7Bmqx3V4I", "date": "2026-11-11", "seconde": 491, "quoi": "quatre alliés y sont déjà"}],
+  "details": "Un kill seul rapporte 125 % des souls, et la part de chacun baisse avec le nombre d'alliés. Pour un objectif, va avec ton équipe.",
+  "groupe": "Farmer",
+  "niveau": "intermediaire",
+  "phase": ["mid"],
+  "schema": {"type": "choix", "lignes": [["signe crane", "Quatre alliés sur un ennemi", "vague", "Continue à farmer"], ["machine", "Un combat pour un objectif", "signe sortie", "Vas-y avec eux"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Prendre Grit vers 7 minutes",
+  "certitude": "mesure",
+  "quoi_faire": "Pour 800 souls, tu gagnes un barrier de 200 toutes les 60 secondes. Lance-le quand tu entres dans un échange long.",
+  "erreur": "Attendre d'être presque mort pour le lancer : il ne dure que 4 secondes.",
+  "pour": ["morts9", "souls9"],
+  "sources": [{"titre": "How to Lane Phase like an Eternus Celeste (pot_dl)", "video": "AV-XutD2kfE", "date": "2026-11-16", "seconde": 638, "quoi": "dans son build de lane"}],
+  "details": "pot_dl et pinnkpawz (2e en Amérique) l'ont dans leurs builds. Face aux objets du même prix achetés au même moment, en décembre 2026 : 51,1 % contre 49,0 % aux rangs Emissary et Oracle (22 758 achats), 52,4 % contre 49,6 % à très haut rang (4 563). C'est un indice, pas une preuve.",
+  "groupe": "Objets",
+  "niveau": "general",
+  "phase": ["lane"],
+  "schema": {"type": "suite", "etapes": [["Light Eater", "Tu commences l'échange", "Tu dois rester près"], ["Grit", "Ajoute le barrier", "Pendant 4 secondes"], ["signe coeur", "Continue à tirer", "Tes balles te soignent"]]},
+  "revu": "2026-12-22"
+ }
+]
