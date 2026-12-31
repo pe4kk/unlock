@@ -175,6 +175,9 @@ class Replay(unittest.TestCase):
         for final, attendu in ((["Haze", "citadel_weapon_haze_set"], "The final blow: gunfire from Haze."), (["Warden", "citadel_ability_melee_warden"], "melee from Warden")):
             self.assertIn(attendu, langue.livre().traduire(recit.constats({}, self.CLASSES, {"final": final})))
         self.assertIn("Ce qui t'a tué : la mêlée de Warden. C'est aussi ce qui t'a fait le plus mal : 700 dégâts", recit.constats({}, {"citadel_ability_melee_warden": ["Melee", ""]}, vu))
+        # au milieu d'autres phrases, chacune doit encore se traduire
+        entier = langue.livre().traduire(recit.constats(self.bilan["morts"][0], self.CLASSES, {**vu, "carte": [2, 1]}))
+        self.assertIsNone(langue.FRANCAIS.search(entier), entier)
 
 
 if __name__ == "__main__":
