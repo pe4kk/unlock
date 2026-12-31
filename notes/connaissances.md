@@ -396,6 +396,72 @@
 - Preuve du 2026-12-22 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/675140507765047883), 67 objets gratuits, un choix parmi trois à 7, 14, 21 et 28 min, « jusqu'à Noël environ »
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Haze : la plupart des très bons joueurs montent Sleep Dagger au maximum avant Fixation.**
+- Pourquoi : La dernière amélioration enlève 17 secondes de recharge à Sleep Dagger.
+- Quand : Une fois Fixation, Sleep Dagger et Smoke Bomb débloquées.
+- Limites : À très haut rang, les deux ordres gagnent autant (50,7 et 50,6 %) : c'est une habitude, pas un gain prouvé.
+- Preuve du 2026-12-18 : build commenté de Parzelion (Haze, 1er du classement américain), Sleep Dagger est la première compétence montée au maximum
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, Sleep Dagger au maximum en premier : 72 % des parties à très haut rang (badge 101 et plus), 67 % aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Haze : Bullet Resist Shredder fait un peu mieux que les autres objets à 1600 achetés au même moment.**
+- Pourquoi : Presque tous ses dégâts passent par les balles.
+- Quand : Vers 14 ou 15 min. Parzelion le vend plus tard pour un objet plus cher.
+- Limites : Écart de 2 points environ. Une statistique n'est pas une preuve.
+- Preuve du 2026-12-18 : build commenté de Parzelion (Haze, 1er du classement américain), dans son build, puis revendu
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +2,2 points (±0,4) sur 57 061 achats aux rangs 71 à 86, +1,9 (±1,0) sur 10 426 à très haut rang ; acheté par 72 % des spécialistes
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Lash en build spirit : Magic Carpet fait mieux que Boundless Spirit.**
+- Pourquoi : Magic Carpet donne aussi du spirit, de la vie et de quoi se replacer. Lash profite peu du gros bonus de spirit de Boundless.
+- Quand : Vers 22 à 24 min, au moment du premier objet à 6400.
+- Limites : Vaut pour le build spirit. À très haut rang, beaucoup jouent Lash à l'arme et n'achètent ni l'un ni l'autre ; l'avantage de Magic Carpet n'y est pas prouvé (1 010 achats).
+- Preuve du 2026-12-21 : build commenté d'AShires (Lash, 3e du classement américain), douze points de spirit de moins que Boundless, soit dix dégâts : essayez-le
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, rangs 71 à 86, face aux objets du même prix au même moment : Magic Carpet +4,7 points (±0,9, 11 665 achats), Boundless Spirit -3,1 (±0,6, 29 766 achats)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Lash se joue de deux façons à très haut rang : à l'arme ou au spirit.**
+- Pourquoi : Ground Strike fait 14 % des dégâts chez les joueurs de rang 107 et plus, 21 % chez les spécialistes et 42 % chez AShires.
+- Quand : Avant de comparer deux Lash ou de donner un conseil d'objet : regarder lequel des deux il joue.
+- Limites : Rien ne dit que l'un gagne plus que l'autre.
+- Preuve du 2026-12-21 : build commenté d'AShires (Lash, 3e du classement américain), build entièrement tourné vers le spirit et Ground Strike
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, Sharpshooter dans 77 % des parties de joueurs de rang 107 et plus, 24 % aux rangs 71 à 86, jamais chez AShires (45 parties)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Shiv : pour se soigner en lane, Restorative Shot plutôt que Mystic Regeneration.**
+- Pourquoi : Une balle qui touche un héros rend 50 de vie.
+- Quand : Premier objet de la partie.
+- Limites : Il faut toucher : arkii garde Extra Regen pour les lanes très difficiles.
+- Preuve du 2026-12-26 : build commenté d'arkii (Shiv), Restorative Shot est meilleur si tu touches
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, Restorative Shot chez 97 % des spécialistes et +1,7 point (±0,4) aux rangs 71 à 86 ; Mystic Regeneration chez 4 % des spécialistes contre 21 % aux rangs 71 à 86, et -2,0 points (±0,7)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Shiv : Radiant Regeneration n'est plus un bon achat depuis le patch du 30 octobre 2026.**
+- Pourquoi : Son soin par compétence est passé de 65 à 40 et ne marche plus qu'en combat.
+- Quand : À 3200 souls, les spécialistes prennent plutôt Decay puis Dispel Magic.
+- Limites : Statistique et patch vont dans le même sens ; aucun joueur ne l'explique encore.
+- Preuve du 2026-10-30 : notes de Valve, soin par compétence de 65 à 40, seulement en combat ; régénération moins liée au spirit
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, acheté par 4 % des spécialistes contre 19 % aux rangs 71 à 86 ; -4,4 points (±0,8) sur 16 142 achats face aux objets du même prix au même moment
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Shiv : Close Quarters puis Battle Vest est le début d'arme le plus courant chez les spécialistes.**
+- Pourquoi : Shiv tire de près : la moitié environ de ses balles touchent à moins de 10 m.
+- Quand : Close Quarters vers 3 min, Battle Vest avant 7 min.
+- Limites : Close Quarters : +1,3 point (±0,5) aux rangs 71 à 86, rien de net à très haut rang. Battle Vest ne gagne pas plus que les autres objets de son prix.
+- Preuve du 2026-12-26 : build commenté d'arkii (Shiv), les deux premiers objets de son début de partie
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, Close Quarters 84 % et Battle Vest 83 % chez les spécialistes, contre 62 et 65 % aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+## Contesté
+
+**Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.**
+- Pourquoi : Parzelion le trouve très bon pour les trades en lane et pour se soigner sur les camps.
+- Quand : Ne rien conseiller tant que la raison n'est pas trouvée.
+- Limites : Il l'achète dans toutes ses parties et en gagne 73 % (30 parties) : l'objet dépend peut-être de la façon de jouer.
+- Preuve du 2026-12-18 : build commenté de Parzelion (Haze, 1er du classement américain), très bon pour les trades en lane et pour les camps
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -2,9 points (±0,4) aux rangs 71 à 86 et -2,4 (±1,0) à très haut rang, face aux objets du même prix achetés au même moment
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Déduit
 
 **Après une wave, un camp ou un combat, les Violet Eternus font les mêmes choix que les Emissary et Oracle, mais elles vont plus vite.**
