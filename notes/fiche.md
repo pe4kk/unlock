@@ -79,6 +79,10 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - McGinnis : ses tourelles visent en priorité le héros sur qui McGinnis tire. (probable) [mcginnis-tourelles-cible]
 - Kelvin : les ults de Dynamo, Seven, Rem et Paige touchent à l'intérieur de son dôme. (probable) [kelvin-dome-traverse]
 - Kelvin : depuis le 29 novembre 2026, Arctic Beam commence à 25 % de sa force et arrive au maximum en 2,5 secondes. [kelvin-rayon-novembre]
+- Sinclair : depuis le 26 novembre 2026, Vexing Bolt n'est plus réduit contre les objectifs. [sinclair-bolt-objectifs]
+- Sinclair : une ult copiée se lance dans les 9 secondes, donne 60 % de sa recharge et utilise les points de Sinclair. [sinclair-copie-regles]
+- Victor : Aura of Suffering continue pendant Ethereal Shift. [victor-aura-ethereal]
+- The Doorman : une porte reste ouverte au moins 8 secondes avant de pouvoir être fermée. [doorman-porte-8s]
 
 ### Objets
 
@@ -180,6 +184,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Venator : les joueurs ne sont pas d'accord sur Hex-Lined Snap Trap. (contesté) [venator-piege]
 - Yamato : les bons joueurs ne sont pas d'accord sur le build Power Slash. (contesté) [yamato-build]
 - Holliday : astro préfère le build spirit depuis les baisses de novembre. (probable) [holliday-spirit-ou-tir]
+- The Doorman : chariot puis porte, ou porte puis chariot, les avis diffèrent. (contesté) [doorman-chariot-ou-porte]
 
 ### Objets
 
@@ -224,3 +229,6 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - McGinnis : Titanic Magazine tôt en lane est aimé de deux spécialistes, mais ses chiffres sont mauvais. (contesté) [mcginnis-titanic]
 - Holliday : Slowing Hex, Counterspell, Sharpshooter et Stamina Mastery sont conseillés, mais leurs chiffres sont mauvais ou nuls. (contesté) [holliday-objets-contestes]
 - Kelvin : Slowing Hex, Escalating Exposure, Suppressor et Trophy Collector sont conseillés, mais leurs chiffres sont mauvais ou nuls. (contesté) [kelvin-objets-contestes]
+- Sinclair : Rapid Recharge est conseillé par les spécialistes, mais ses chiffres sont mauvais. (contesté) [sinclair-objets-contestes]
+- Victor : Infuser est aimé de plusieurs joueurs, mais ses chiffres sont mauvais. (contesté) [victor-infuser]
+- The Doorman : Vortex Web, Slowing Hex et Fortitude sont conseillés, mais leurs chiffres sont mauvais ou nuls. (contesté) [doorman-objets-contestes]

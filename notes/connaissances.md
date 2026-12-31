@@ -374,6 +374,38 @@
 - Preuve du 2026-12-31 : fiches du jeu (deadlock-api), MinEffectivenessPercent 25, MaxSlowTime 2,5
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Sinclair : depuis le 26 novembre 2026, Vexing Bolt n'est plus réduit contre les objectifs.** [sinclair-bolt-objectifs]
+- Sorte : règle, héros
+- Pourquoi : Il peut prendre un walker avec ses bolts.
+- Quand : Avec une wave.
+- Preuve du 2026-11-26 : Notes de patch Valve, Vexing Bolt : plus de réduction de dégâts contre les objectifs
+- Preuve du 2026-12-03 : [LLSPEEDLL, 12:54](https://youtu.be/UCErLCTEpx0?t=774), un walker en deux bolts si c'est bien fait
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Sinclair : une ult copiée se lance dans les 9 secondes, donne 60 % de sa recharge et utilise les points de Sinclair.** [sinclair-copie-regles]
+- Sorte : règle, héros
+- Pourquoi : Les points de l'ennemi ne sont pas copiés.
+- Quand : Choisir quelle ult copier.
+- Preuve du 2026-12-05 : [Ephemeral Bolt, 1:50](https://youtu.be/XglZxX29SRk?t=110), 9 secondes, 60 % de la recharge, pas les points
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), CopiedUltWindow 9, CopyCooldownPercentage 60, portée 20 m
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Victor : Aura of Suffering continue pendant Ethereal Shift.** [victor-aura-ethereal]
+- Sorte : règle, héros
+- Pourquoi : Il fait des dégâts et se soigne sans pouvoir être touché.
+- Quand : En fin de partie, au milieu des ennemis.
+- Preuve du 2026-12-21 : [LukieVibin, 1:11](https://youtu.be/uCGkZ2MMonU?t=71), l'aura n'est pas annulée
+- Preuve du 2026-11-07 : [TheBrakeTrain, 2:31](https://youtu.be/Fwa6IMrygMg?t=151), l'aura reste active
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**The Doorman : une porte reste ouverte au moins 8 secondes avant de pouvoir être fermée.** [doorman-porte-8s]
+- Sorte : règle, héros
+- Pourquoi : Un poursuivant a le temps de passer.
+- Quand : Ouvrir la porte avant d'en avoir besoin.
+- Preuve du 2026-12-20 : [sslynxx, 2:32](https://youtu.be/eP1udyMHJbY?t=152), 8 secondes avant de fermer
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), DoorwayCloseCooldown 8, durée 15 s, distance 65 m
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Probable
 
 **Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond.** [melee-sbires]
@@ -1324,6 +1356,38 @@
 - Quand : Ne rien conseiller pour l'instant.
 - Limites : Peu d'achats à très haut rang.
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Slowing Hex -2,4 et -3,7 ; Escalating Exposure -2,1 et -7,4 ; Suppressor -3,3 et -1,6 ; Trophy Collector -0,5 et -0,2
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Sinclair : Rapid Recharge est conseillé par les spécialistes, mais ses chiffres sont mauvais.** [sinclair-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : Ephemeral Bolt le prend le plus vite possible.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Il sert aussi à ceux qui jouent un autre build.
+- Preuve du 2026-11-25 : [Ephemeral Bolt, 2:43](https://youtu.be/9ui7e9sn6oo?t=163), le plus vite possible
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -5,2 points (±0,9, 12 877 achats) aux rangs 71 à 86, -2,3 (±2,5) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Victor : Infuser est aimé de plusieurs joueurs, mais ses chiffres sont mauvais.** [victor-infuser]
+- Sorte : avis, objets
+- Pourquoi : CallMeKimbo le trouve meilleur que tout le reste.
+- Quand : Ne rien conseiller pour l'instant.
+- Preuve du 2026-10-31 : [CallMeKimbo, 16:44](https://youtu.be/lgbzsqXoEbw?t=1004), le meilleur objet de Victor
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -8,6 points aux rangs 71 à 86, -10,8 à très haut rang ; -1,9 et -1,3 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**The Doorman : chariot puis porte, ou porte puis chariot, les avis diffèrent.** [doorman-chariot-ou-porte]
+- Sorte : avis, héros
+- Pourquoi : MisterEvilGuy trouve que la porte posée d'abord prévient l'ennemi.
+- Quand : Pour emmener un ennemi.
+- Limites : Paz dit que c'est moins fort qu'avant.
+- Preuve du 2026-11-19 : [MisterEvilGuy, 1:26](https://youtu.be/hbfzpsbzgTQ?t=86), le chariot d'abord, le plus efficace
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**The Doorman : Vortex Web, Slowing Hex et Fortitude sont conseillés, mais leurs chiffres sont mauvais ou nuls.** [doorman-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : Joechuck déconseille Fortitude, d'autres le prennent.
+- Quand : Ne rien conseiller pour l'instant.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Vortex Web -7,7 et -9,2 ; Slowing Hex -1,7 et -1,1 ; Fortitude -0,5 et -1,5
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit
