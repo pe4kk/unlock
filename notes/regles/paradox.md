@@ -25,7 +25,7 @@ En milieu de partie, joue entre le centre et une lane, près d'un allié, sans t
 
 Quand Paradoxical Swap revient, va avec un allié vers la jungle ennemie, une lane fragile ou un ennemi isolé. Si tu te demandes s'il faut le lancer, lance-le.
 
-**Détails :** Dans la partie analysée, le joueur l'utilise 12 fois en 43 minutes, pour un cooldown d'environ 78 secondes : le coach trouve que c'est trop peu.
+**Détails :** Dans la partie analysée, le joueur l'utilise 12 fois en 43 minutes, pour un cooldown d'environ 78 secondes : le coach trouve que c'est trop peu. Depuis le patch du 30 octobre, après cette vidéo, il revient encore plus vite : 95 secondes de base au lieu de 110.
 
 **Erreur fréquente :** Farmer en gardant ton Swap pour une meilleure occasion.
 

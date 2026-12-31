@@ -18,7 +18,7 @@
   "titre": "Chercher un kill dès que ton Swap est prêt",
   "quoi_faire": "Quand Paradoxical Swap revient, va avec un allié vers la jungle ennemie, une lane fragile ou un ennemi isolé. Si tu te demandes s'il faut le lancer, lance-le.",
   "erreur": "Farmer en gardant ton Swap pour une meilleure occasion.",
-  "details": "Dans la partie analysée, le joueur l'utilise 12 fois en 43 minutes, pour un cooldown d'environ 78 secondes : le coach trouve que c'est trop peu.",
+  "details": "Dans la partie analysée, le joueur l'utilise 12 fois en 43 minutes, pour un cooldown d'environ 78 secondes : le coach trouve que c'est trop peu. Depuis le patch du 30 octobre, après cette vidéo, il revient encore plus vite : 95 secondes de base au lieu de 110.",
   "pour": ["participation", "degats"],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 780, "quoi": "chercher des kills"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1500, "quoi": "l'utiliser plus souvent"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1355, "quoi": "y aller à deux"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1225, "quoi": "le lancer dans le doute"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 2090, "quoi": "ne pas avoir peur de rater"}],
   "groupe": "Placement",

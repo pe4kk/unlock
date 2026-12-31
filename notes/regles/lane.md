@@ -120,7 +120,7 @@ Si vous perdez 100 PV chacun, celui qui récupère le plus vite y gagne. Répèt
 
 *Intermédiaire · Plusieurs sources*
 
-Tire sur Rat King de loin en début de partie : il y est faible. Recule quand il pose son ult, qui fait environ 400 dégâts. Ne dispute pas un petit camp de près à Billy ou à Shiv.
+Tire sur Rat King de loin en début de partie : il y est faible. Recule quand il pose son ult, qui frappe à 16 m autour de son drapeau. Ne dispute pas un petit camp de près à Billy ou à Shiv.
 
 **Détails :** Si les rats de Rat King te collent, un dash suffit pour t'en défaire. Ces vidéos datent d'octobre 2026.
 
