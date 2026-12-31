@@ -1,7 +1,7 @@
 // Les Paramètres : la police et les couleurs, retenues sur cet appareil. Ce script est lu avant la page, pour ne pas la montrer un instant avec l'autre visuel.
 {
   const REGLAGES = {
-    police: {titre: "Police", choix: [["detective", "Détective", '"Special Elite"'], ["theatre", "Théâtre", "Limelight"], ["origine", "D'origine", '"Barlow Condensed"']]},
+    police: {titre: "Police", choix: [["detective", "Détective", "Trocchi"], ["theatre", "Théâtre", "Limelight"], ["origine", "D'origine", '"Barlow Condensed"']]},
     couleurs: {titre: "Couleurs", choix: [["theatre", "Théâtre", ["#1d0c11", "#31151c", "#ecc27a", "#fbeedd"]], ["minuit", "Minuit et cuivre", ["#0e1320", "#1a2236", "#dba070", "#eceef4"]], ["detective", "Détective", ["#d8ccb1", "#ebe2cc", "#951d1d", "#1d1812"]], ["origine", "D'origine", ["#0f1618", "#192225", "#e8b64c", "#f0eadc"]]]},
   };
   // Des visuels tout faits : une police et des couleurs qui vont ensemble. Le premier est celui de départ.
