@@ -324,9 +324,9 @@
  },
  {
   "titre": "Se déplacer en slide",
-  "quoi_faire": "Fais un dash, saute pendant le dash, puis maintiens accroupi juste avant de toucher le sol. Recommence dès que ta stamina revient.",
+  "quoi_faire": "Après un dash au sol, appuie sur accroupi dans la demi-seconde : tu vas encore assez vite et le slide part. Si tu sautes pendant le dash, maintiens accroupi jusqu'à ce que tu touches le sol.",
   "erreur": "Faire un dash, puis finir le trajet en courant.",
-  "details": "En slide, on va à 14 m/s, contre 7 m/s en courant. Après 7 minutes et hors combat, 77 joueurs Eternus de Violet y passent 16 % de leur temps, contre 13 % pour 160 Emissary et Oracle. Les pentes et les escaliers font aussi glisser. Garde un dash si un ennemi peut être tout près.",
+  "details": "En slide, on va à 14 m/s, contre 7 m/s en courant. Après 7 minutes et hors combat, 77 joueurs Eternus de Violet y passent 16 % de leur temps, contre 13 % pour 160 Emissary et Oracle. Dans 23 replays de Violet, ces deux groupes slident après environ 85 % de leurs dash au sol. Un dash suivi d'un slide mène environ 2 m plus loin en 1,5 seconde. Les pentes et les escaliers font aussi glisser. Garde un dash si un ennemi peut être tout près.",
   "sources": [{"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 0, "quoi": "la vidéo entière sur les déplacements"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 265, "quoi": "les bases"}, {"titre": "How To Move Like A Pro In Deadlock! (AVG)", "video": "qi8css3PxxQ", "seconde": 2123, "quoi": "garder la vitesse"}],
   "groupe": "Te déplacer",
   "niveau": "general",

@@ -394,9 +394,9 @@ Regarde où ils sont sur la carte, et cherche les kills de ce côté.
 
 *Général · Mesuré dans des parties*
 
-Fais un dash, saute pendant le dash, puis maintiens accroupi juste avant de toucher le sol. Recommence dès que ta stamina revient.
+Après un dash au sol, appuie sur accroupi dans la demi-seconde : tu vas encore assez vite et le slide part. Si tu sautes pendant le dash, maintiens accroupi jusqu'à ce que tu touches le sol.
 
-**Détails :** En slide, on va à 14 m/s, contre 7 m/s en courant. Après 7 minutes et hors combat, 77 joueurs Eternus de Violet y passent 16 % de leur temps, contre 13 % pour 160 Emissary et Oracle. Les pentes et les escaliers font aussi glisser. Garde un dash si un ennemi peut être tout près.
+**Détails :** En slide, on va à 14 m/s, contre 7 m/s en courant. Après 7 minutes et hors combat, 77 joueurs Eternus de Violet y passent 16 % de leur temps, contre 13 % pour 160 Emissary et Oracle. Dans 23 replays de Violet, ces deux groupes slident après environ 85 % de leurs dash au sol. Un dash suivi d'un slide mène environ 2 m plus loin en 1,5 seconde. Les pentes et les escaliers font aussi glisser. Garde un dash si un ennemi peut être tout près.
 
 **Erreur fréquente :** Faire un dash, puis finir le trajet en courant.
 

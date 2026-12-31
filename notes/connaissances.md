@@ -945,6 +945,14 @@
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, à très haut rang : Warden -7,1 points (±4,9, 407 parties), Rem -8,4 (±6,4, 234), Billy -6,8 (±6,2, 252) ; aux rangs 71 à 86, Rem -3,1 (±2,9, 1 111)
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Accroupi pressé juste après un dash au sol donne presque toujours un slide ; à la marche, environ un appui sur trois ne donne rien.** [slide-vitesse]
+- Sorte : mesuré, macro
+- Pourquoi : Le slide demande de la vitesse : un dash laisse à 14 à 16 m/s, la marche à 6 ou 7 m/s.
+- Quand : Pour juger un slide manqué : regarder d'abord si la touche a été pressée.
+- Limites : Les pentes aident à slider et ne sont pas séparées ici. Le seuil exact du jeu n'est pas connu.
+- Preuve du 2026-12-31 : replays deadlock-api, 32 parties, les 12 joueurs, décembre 2026, à 13 et 14 m/s, 98 à 99 % des 23 460 appuis au sol glissent ; de 5 à 8 m/s, 64 % des 7 703
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : inchangé
+
 ## Contesté
 
 **Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.** [haze-active-reload]
@@ -1187,3 +1195,11 @@
 - Limites : Une exception : après un camp, les Eternus enchaînent moins souvent un autre camp (12 % contre 19) et vont plus au combat (54 contre 42). Violet seulement. Les choix fins (quelle lane, quel camp) ne sont pas mesurés.
 - Preuve du 2026-12-29 : deadlock-api, Violet, décembre 2026, parties de 25 à 48 min, temps jusqu'à l'action suivante, 77 Eternus contre 160 Emissary et Oracle : après une wave 13,5 s contre 16,3 ; après un camp 16,2 contre 19,5. Vitesse à pied 9,3 m/s contre 8,7, temps en slide 16 % contre 13
 - Vérifié le 2026-12-29, jusqu'au patch du 2026-12-22 : inchangé
+
+**Les Violet Eternus, comme les Emissary et Oracle, slident après environ 85 % de leurs dash au sol ; les Eternus sautent plus souvent pendant leurs dash.** [slide-eternus]
+- Sorte : mesuré, macro
+- Pourquoi : Un dash suivi d'un slide mène environ 2 m plus loin en 1,5 s. Sauter pendant le dash donne plus d'atterrissages rapides, donc plus de slides.
+- Quand : De 9 à 25 minutes, en trajet comme en combat.
+- Limites : Violet seulement, 23 parties. Une association : rien ne prouve que plus de slides fait gagner.
+- Preuve du 2026-12-31 : replays deadlock-api, Violet, décembre 2026, 12 parties Eternus et 11 Emissary ou Oracle, slide après un dash au sol 85 % contre 83 ; dash avec saut 65 % contre 49 (médianes par partie) ; 8,4 slides par minute contre 7,0
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : inchangé
