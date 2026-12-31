@@ -1,14 +1,14 @@
 # Macro
 
-## 1. Une structure vaut plus qu'un kill
+## 1. Après un combat gagné, prendre une structure
 
-*Général*
+*Général · Mesuré dans des parties*
 
-Après un combat gagné, pousse la wave, puis prends un objectif. Et ne lâche pas deux Walkers pour deux kills.
+Pousse la wave, puis frappe la structure la plus proche au lieu de poursuivre un dernier ennemi.
 
-**Détails :** Vérifié sur 1 422 combats gagnés, dans 680 parties récentes. À avance égale, l'équipe qui prend une structure dans les 90 s gagne plus souvent la partie : 58 % contre 52 % quand c'est serré, 50 % contre 31 % quand elle était loin derrière. Vers 10 minutes, garde surtout le Guardian du mid : il donne plus de contrôle sur la carte qu'un simple kill.
+**Détails :** Mesuré sur 1 422 combats gagnés, dans 680 parties récentes. À avance égale, l'équipe qui prend une structure dans les 90 secondes gagne plus souvent la partie : 58 % contre 52 % quand c'est serré, 50 % contre 31 % quand elle était loin derrière. Dans l'autre sens, ne laisse pas deux Walkers pour deux kills. Vers 10 minutes, le Guardian du mid est celui à garder en priorité.
 
-**Erreur fréquente :** Courir après un dernier ennemi pendant que les structures tombent.
+**Erreur fréquente :** Courir après un ennemi en fuite pendant que la wave arrive sans toi.
 
 **Corrige :** dégâts aux structures
 
@@ -18,15 +18,15 @@ Après un combat gagné, pousse la wave, puis prends un objectif. Et ne lâche p
 ▶ [Why You Win Fights but Still LOSE (Sport Guy), 2:31](https://www.youtube.com/watch?v=gRLlR4H4g1A&t=151s)  
 ▶ [Am I washed on Paradox? (MikaelS), 14:52](https://www.youtube.com/watch?v=lxMAHWoHfp0&t=892s)  
 
-## 2. Pas d'information, pas de push
+## 2. Compter les ennemis visibles avant de pousser
 
-*Général*
+*Général · Plusieurs sources*
 
-Avant d'avancer sur une lane, regarde combien d'ennemis tu vois sur la carte. S'il en manque beaucoup, n'avance pas.
+Avant d'avancer sur une lane, regarde combien d'ennemis tu vois sur la carte. S'il en manque plusieurs, reste en arrière.
 
-**Détails :** Tu n'en vois qu'un ? Il n'est pas forcément seul. Lomein annonce « il est seul ici » : ils étaient quatre derrière l'angle.
+**Détails :** Un ennemi visible n'est pas forcément seul : Lomein annonce « il est seul ici », et ils étaient quatre derrière l'angle.
 
-**Erreur fréquente :** Pousser alors que tes waves sont mauvaises et que personne n'est visible.
+**Erreur fréquente :** Pousser loin sans voir personne sur la carte.
 
 **Corrige :** morts seul en zone ennemie, morts seul chez eux, contre plusieurs
 
@@ -34,54 +34,53 @@ Avant d'avancer sur une lane, regarde combien d'ennemis tu vois sur la carte. S'
 ▶ [How To Siege Walkers (AVG), 14:35](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=875s)  
 ▶ [C9 Lomein, Paradox (Eternus), 12:26](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=746s)  
 
-## 3. Attaque le côté où ils ne sont pas
+## 3. Prendre quelque chose du côté où ils ne sont pas
 
-*Intermédiaire*
+*Intermédiaire · Plusieurs sources*
 
-Quand les ennemis se regroupent d'un côté, prends quelque chose de l'autre : lane, jungle ou structure.
+Quand les ennemis se regroupent d'un côté, va de l'autre : pousse une lane, prends leur jungle ou une structure.
 
-**Erreur fréquente :** Foncer là où ils t'attendent.
+**Détails :** C'est souvent le cas pendant un Rift ou un gros combat.
+
+**Erreur fréquente :** Aller là où ils sont déjà regroupés.
 
 **Corrige :** dégâts aux structures, morts seul chez eux, contre plusieurs
 
 ▶ [You Can't Just Farm (Midknight), 13:35](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=815s)  
 ▶ [How To Siege Walkers (AVG), 14:15](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=855s)  
 ▶ [How To Siege Walkers (AVG), 4:45](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=285s)  
-▶ [How To Siege Walkers (AVG), 14:25](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=865s)  
 ▶ [When to Rotate SIMPLIFIED (Ghoul), 3:16](https://www.youtube.com/watch?v=cf85nPXOSSQ&t=196s)  
 
-## 4. Achète au Secret Shop si tu as encore ta vie
+## 4. Acheter au Secret Shop quand tu n'as pas besoin de soin
 
-*Général*
+*Général · Plusieurs sources*
 
-Pas besoin de soin ? Achète au Secret Shop le plus proche et reste dans l'action.
+Si tu as ta vie et assez de souls pour un objet, passe au Secret Shop le plus proche plutôt qu'à la base.
 
-**Détails :** Une trappe dans le toit descend droit devant le marchand : Lomein achète et repart en quelques secondes.
+**Détails :** Tu restes près de l'action. Lomein y entre par une trappe dans le toit, juste devant le marchand, et repart en quelques secondes.
 
-**Erreur fréquente :** Rentrer à la base avec toute ta vie juste pour un objet.
+**Erreur fréquente :** Rentrer à la base avec toute ta vie, juste pour acheter.
 
 **Corrige :** souls à 20 min
 
 ▶ [How to Position (Midknight), 21:50](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1310s)  
 ▶ [You Can't Just Farm (Midknight), 8:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=525s)  
 ▶ [You Can't Just Farm (Midknight), 11:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=710s)  
-▶ [You Can't Just Farm (Midknight), 12:00](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=720s)  
 ▶ [Lomein, 15 Kills In 15 Minutes, 7:58](https://www.youtube.com/watch?v=iS4OcsMWOZ0&t=478s)  
 ▶ [Why Lomein's Paradox is FEARED, 16:40](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1000s)  
 
-## 5. Mid Boss : après un kill, waves poussées
+## 5. Quand lancer le Mid Boss
 
-*Général*
+*Général · Mesuré dans des parties*
 
-Lance-le quand vous êtes plus nombreux et que les lanes avancent.
+Lancez-le quand au moins deux ennemis sont morts et que vos lanes avancent. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous.
 
-**Détails :** Mesuré dans 900 parties classées de décembre 2026, rang Ascendant et plus : quand le boss tombe, au moins deux ennemis étaient déjà morts 15 secondes plus tôt dans 85 % des cas. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous. Continuer à taper le boss a fait perdre le combat dans l'exemple. Depuis le 26 novembre 2026, il a moins de vie, mais il frappe 30 % plus fort. Regarde aussi en haut : un tireur posté au-dessus de la fosse se tue avant de descendre.
+**Détails :** Dans 900 parties classées de décembre 2026, rang Ascendant et plus, au moins deux ennemis étaient morts 15 secondes avant la chute du boss dans 85 % des cas. Depuis le 26 novembre 2026, il a moins de vie mais frappe 30 % plus fort. Un tireur est parfois posté au-dessus de la fosse : tuez-le avant de descendre.
 
-**Erreur fréquente :** Le commencer seul ou sans avantage.
+**Erreur fréquente :** Le commencer seul, ou continuer à le frapper pendant que l'ennemi vous attaque.
 
 ▶ [You Can't Just Farm (Midknight), 16:43](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1003s)  
 ▶ [How to Position (Midknight), 25:35](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1535s)  
-▶ [You Can't Just Farm (Midknight), 16:53](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1013s)  
 ▶ [How to Counter Permafighting (AVG), 56:47](https://www.youtube.com/watch?v=aH9CZWtbsQ4&t=3407s)  
 ▶ [Why Lomein's Paradox is FEARED, 18:36](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1116s)  
 ▶ [C9 Lomein, Paradox (Eternus), 19:49](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1189s)  
@@ -89,59 +88,57 @@ Lance-le quand vous êtes plus nombreux et que les lanes avancent.
 ▶ [C9 Lomein, Paradox (Eternus), 28:56](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1736s)  
 ▶ [Am I washed on Paradox? (MikaelS), 23:23](https://www.youtube.com/watch?v=lxMAHWoHfp0&t=1403s)  
 
-## 6. Le boss va tomber ? Garde un stun pour le voleur
+## 6. Garder un stun pour protéger le Rejuvenator
 
-*Intermédiaire*
+*Intermédiaire · Mesuré dans des parties*
 
-Décidez qui garde un stun. Il ne sert que pour l'ennemi qui saute dans la fosse prendre un Rejuvenator.
+Avant la fin du boss, décidez qui garde un stun pour l'ennemi qui saute dans la fosse. Les autres se répartissent près des cristaux.
 
-**Détails :** Chez Lomein, Vyper garde son ult et l'annonce au micro : Holliday saute, elle est figée, puis tuée. Mesuré dans 900 parties classées de décembre 2026, rang Ascendant et plus : l'autre équipe prend 17 % des Rejuvenators. C'est 32 % quand aucun ennemi n'est mort, et 4 % quand quatre le sont ou plus. Donc tuez d'abord, puis surveillez l'entrée. Le boss laisse trois cristaux depuis fin octobre, 6,5 secondes après sa mort, à des places qui changent : répartissez-vous.
+**Détails :** Trois cristaux tombent 6,5 secondes après la mort du boss, à des places qui changent. Dans 900 parties classées de décembre 2026, rang Ascendant et plus, l'autre équipe prend 17 % des Rejuvenators : 32 % quand aucun ennemi n'est mort, 4 % quand quatre le sont ou plus. Dans une partie de Lomein, Vyper garde son ult et fige Holliday en plein saut.
 
-**Erreur fréquente :** Tout lancer sur le boss, puis regarder le Rejuvenator descendre sans surveiller l'entrée.
+**Erreur fréquente :** Utiliser toutes les compétences sur le boss, et ne plus rien avoir quand un ennemi arrive.
 
 ▶ [Why Lomein's Paradox is FEARED, 19:26](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1166s)  
 ▶ [Why Lomein's Paradox is FEARED, 18:52](https://www.youtube.com/watch?v=IibNGGJN1eU&t=1132s)  
 
-## 7. Ils ont le Rejuvenator : joue prudent
+## 7. Quand ils ont le Rejuvenator, défendre près de la base
 
-*Général*
+*Général · Une seule source*
 
-Reste près de ta base et laisse passer leur bonus.
+Pendant leur bonus de 3 minutes, reste près de ta base et défends. Laisse une structure tomber plutôt que d'y perdre toute l'équipe.
 
-**Détails :** Défends pour leur faire perdre du temps, puis lâche la structure avant que tout le monde meure.
+**Détails :** Le but est de leur faire perdre du temps jusqu'à la fin du bonus.
 
 **Erreur fréquente :** Se battre au milieu de la carte pendant qu'ils sont plus forts.
 
 ▶ [How to Position (Midknight), 33:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1990s)  
 ▶ [You Can't Just Farm (Midknight), 26:10](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1570s)  
 
-## 8. En défense de base, ne mourez pas un par un
+## 8. Défendre la base tous ensemble
 
-*Général*
+*Général · Plusieurs sources*
 
-Attends ton équipe et joue depuis les hauteurs. À moitié vie, va te soigner au spawn.
+Attends ton équipe avant de te battre, et joue depuis les hauteurs. À la moitié de ta vie, va te soigner au spawn.
 
-**Détails :** MikaelS a 20 000 souls de retard : son équipe laisse les Guardians de base et attend au Shrine, derrière un pilier. Combat gagné, elle prend un Shrine en face, puis repart ensemble avant leur retour. L'écart descend à 7 000 souls.
+**Détails :** Exemple de MikaelS, avec 20 000 souls de retard : son équipe laisse les Guardians de base et attend au Shrine, derrière un pilier. Elle gagne le combat, prend un Shrine en face et repart avant le retour des ennemis. L'écart descend à 7 000 souls.
 
-**Erreur fréquente :** Revenir se battre seul dès que tu réapparais.
+**Erreur fréquente :** Revenir te battre seul dès que tu réapparais.
 
 ▶ [You Can't Just Farm (Midknight), 33:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1985s)  
-▶ [You Can't Just Farm (Midknight), 33:12](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1992s)  
 ▶ [How to Position (Midknight), 33:55](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2035s)  
-▶ [You Can't Just Farm (Midknight), 33:10](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1990s)  
 ▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 26:42](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=1602s)  
 ▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 28:16](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=1696s)  
 ▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 28:51](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=1731s)  
 
-## 9. L'Urn : tous ensemble, puis on recule
+## 9. Prendre l'Urn en équipe
 
-*Général*
+*Général · Plusieurs sources*
 
-Attends l'équipe avant de la contester, avec un héros qui fait de gros dégâts. Frappe les orbes en mêlée, puis repars.
+Attends ton équipe avant de la contester, avec un héros qui fait de gros dégâts. Frappez les orbes en mêlée, puis repartez.
 
-**Détails :** Tu la portes et un combat commence derrière toi ? Finis le combat d'abord : Lomein part la livrer et le regrette aussitôt. C'est l'ennemi qui la porte ? Coupe-lui la route, il ne peut pas prendre la zipline.
+**Détails :** Si tu portes l'Urn et qu'un combat commence derrière toi, finis d'abord le combat : Lomein est parti la livrer et l'a regretté. Si c'est un ennemi qui la porte, coupe-lui la route : il ne peut pas prendre la zipline.
 
-**Erreur fréquente :** Y aller à deux, ou continuer à se battre après l'avoir déposée.
+**Erreur fréquente :** Y aller à deux, ou rester se battre après l'avoir déposée.
 
 ▶ [How to Position (Midknight), 22:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1335s)  
 ▶ [How to Position (Midknight), 12:02](https://www.youtube.com/watch?v=c32x_V3a6qk&t=722s)  
@@ -150,94 +147,89 @@ Attends l'équipe avant de la contester, avec un héros qui fait de gros dégât
 ▶ [C9 Lomein, Paradox (Eternus), 27:00](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1620s)  
 ▶ [C9 Lomein, Paradox (Eternus), 20:42](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1242s)  
 
-## 10. Farme en chemin
+## 10. Farmer pendant tes déplacements
 
-*Général*
+*Général · Plusieurs sources*
 
-Vide les camps de jungle et casse les caisses pendant tes déplacements.
+Quand tu changes de place, passe par les camps, les caisses et les healing bats qui sont sur le chemin.
 
-**Détails :** Pare l'attaque de mêlée des monstres : tu les tues plus vite et tu gardes ta vie.
+**Détails :** Tu gagnes des souls, tu te soignes et tu vois où sont les ennemis avant de te battre. Pare l'attaque de mêlée des monstres : tu les tues plus vite et tu perds moins de vie.
 
-**Erreur fréquente :** Traverser la carte sans rien prendre.
+**Erreur fréquente :** Aller tout droit et engager sans savoir où ils sont.
 
-**Corrige :** souls à 20 min
+**Corrige :** souls à 20 min, souls des caisses à 9 min, souls à 9 min
 
 ▶ [You Can't Just Farm (Midknight), 15:08](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=908s)  
 ▶ [You Can't Just Farm (Midknight), 4:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=255s)  
 ▶ [You Can't Just Farm (Midknight), 21:24](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1284s)  
+▶ [How to Position (Midknight), 10:34](https://www.youtube.com/watch?v=c32x_V3a6qk&t=634s)  
+▶ [You Can't Just Farm (Midknight), 4:26](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=266s)  
+▶ [How Pros Run Boxes (LordNM), 15:36](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=936s)  
+▶ [Why Lomein's Paradox is FEARED, 4:17](https://www.youtube.com/watch?v=IibNGGJN1eU&t=257s)  
 
-## 11. À 10 minutes, descends sous le mid : 600 souls en 10 secondes
+## 11. Les caisses sous le mid, à partir de 10 minutes
 
-*Intermédiaire*
+*Intermédiaire · Mesuré dans des parties*
 
-Six grosses caisses et deux petites apparaissent dans le souterrain, au centre de la carte. Passe les prendre avant l'ennemi.
+Après 10:00, passe par le souterrain au centre de la carte : six grosses caisses et deux petites, environ 600 souls en une dizaine de secondes.
 
-**Détails :** Mesuré dans 11 parties Eternus de décembre 2026 : quelqu'un les prend dans toutes, la première fois vers 12 minutes en général, pour environ 600 souls en une dizaine de secondes. Des statues dorées sont juste à côté. C'est près du Mid Boss : regarde la carte avant de descendre, et dépense tes souls ensuite.
+**Détails :** Dans 11 parties Eternus de décembre 2026, quelqu'un les prend à chaque fois, la première fois vers 12 minutes en général. Des statues dorées sont juste à côté. C'est près du Mid Boss : regarde la carte avant de descendre, et va acheter ensuite.
 
-**Erreur fréquente :** L'oublier, ou y descendre avant 10 minutes : il n'y a encore rien.
+**Erreur fréquente :** Y descendre avant 10 minutes : il n'y a encore rien.
 
 **Corrige :** souls à 20 min
 
 ▶ [How Pros Run Boxes (LordNM), 9:29](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=569s)  
 ▶ [How Pros Run Boxes (LordNM), 0:49](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=49s)  
 
-## 12. Statue dorée sur ton chemin ? Casse-la toujours
+## 12. Casser les statues dorées sur ton chemin
 
-*Général*
+*Général · Plusieurs sources*
 
-Frappe-la en passant, avant la grosse caisse ou le soin d'à côté. Son bonus dure toute la partie.
+Frappe-les en passant : leur bonus dure toute la partie. Prends aussi les bonus permanents libres du Sinner's Sacrifice et des Walkers.
 
-**Détails :** Vie, dégâts, cadence, munitions, cooldown : le bonus change à chaque statue, et ils s'additionnent. Ils deviennent plus gros à 10 minutes, puis à 30.
+**Détails :** Vie, dégâts, cadence, munitions ou cooldown : le bonus change à chaque statue, et ils s'additionnent. Ils sont plus gros à partir de 10 minutes, puis de 30. En équipe avec des amis, laissez plutôt ces bonus à celui qui fait les dégâts.
 
-**Erreur fréquente :** Passer devant pour gagner une demi-seconde, ou croire qu'elle ne sert à rien parce qu'elle ne donne pas de souls.
+**Erreur fréquente :** Passer devant parce qu'elles ne donnent pas de souls.
 
 **Corrige :** dégâts aux héros, souls à 20 min
 
 ▶ [How Pros Run Boxes (LordNM), 18:50](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=1130s)  
 ▶ [How Pros Run Boxes (LordNM), 0:22](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=22s)  
 ▶ [C9 Lomein, Paradox (Eternus), 6:29](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=389s)  
+▶ [The Only Lane Guide (Shotty), 15:30](https://www.youtube.com/watch?v=SNmByf4pHHs&t=930s)  
+▶ [The Only Lane Guide (Shotty), 15:08](https://www.youtube.com/watch?v=SNmByf4pHHs&t=908s)  
 
-## 13. Lane gagnée : va jouer chez eux
+## 13. Leur Guardian ou leur Walker est tombé : prendre leur jungle de ce côté
 
-*Intermédiaire*
+*Intermédiaire · Plusieurs sources*
 
-Leur Guardian est tombé avant 8 minutes ? Entre dans leur jungle et va aider une autre lane.
+Regarde la carte, puis entre dans leur jungle et vide les camps derrière la structure tombée. Ensuite, va aider la lane voisine.
 
-**Détails :** Tu es plus fort que ton adversaire, donc sûrement aussi que ceux des autres lanes. Garde toujours de la stamina pour t'enfuir : mourir chez eux annule tout. Leur Guardian résiste, trop bien défendu ? Pousse ta wave et va quand même aider ailleurs.
+**Détails :** Ils n'ont plus d'endroit sûr de ce côté : c'est ce qui rapporte le plus, selon AVG. Garde de la stamina pour ressortir. Si leur Guardian résiste, pousse ta wave et va quand même aider ailleurs.
 
-**Erreur fréquente :** Rester sur la lane gagnée, sans rien en faire.
+**Erreur fréquente :** Rester sur la lane gagnée, ou repartir farmer ta propre jungle.
 
-**Corrige :** dégâts aux structures, participation aux kills
+**Corrige :** dégâts aux structures, participation aux kills, souls à 20 min
 
 ▶ [The Only Lane Guide (Shotty), 15:51](https://www.youtube.com/watch?v=SNmByf4pHHs&t=951s)  
 ▶ [The Only Lane Guide (Shotty), 16:25](https://www.youtube.com/watch?v=SNmByf4pHHs&t=985s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 8:00](https://www.youtube.com/watch?v=cvj2B44dt10&t=480s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 10:18](https://www.youtube.com/watch?v=cvj2B44dt10&t=618s)  
+▶ [How To Siege Walkers (AVG), 6:25](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=385s)  
+▶ [How To Siege Walkers (AVG), 5:18](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=318s)  
 
-## 14. Seul en file : garde les bonus permanents
+## 14. Attaquer un Walker en plusieurs fois
 
-*Intermédiaire*
+*Avancé · Plusieurs sources*
 
-Un bonus permanent est libre ? Prends-le pour toi.
+Pousse la wave jusqu'au Walker et frappe-le de loin 5 à 10 secondes, avant leur réponse. Puis recule, et recommence à la wave suivante.
 
-**Détails :** Ces bonus viennent des machines Sinner's Sacrifice et des Walkers. En équipe avec des amis, c'est différent : le soutien les laisse à celui qui fait les dégâts.
+**Détails :** Un petit avantage suffit : ton ult prêt, ou un défenseur blessé. Les défenseurs se cachent souvent derrière ses jambes ou sur le rebord à sa gauche. S'il n'y a qu'un défenseur, tu peux aussi te battre avec lui ; sinon, pars aider ton équipe ailleurs, sans trop compter sur des inconnus pour te suivre. Au mid, attends-toi à voir toute leur équipe.
 
-**Erreur fréquente :** Le laisser à un inconnu qui n'en fera peut-être rien.
+**Erreur fréquente :** Aller dessous sans ta wave pour le finir d'un coup.
 
-▶ [The Only Lane Guide (Shotty), 15:30](https://www.youtube.com/watch?v=SNmByf4pHHs&t=930s)  
-▶ [The Only Lane Guide (Shotty), 15:08](https://www.youtube.com/watch?v=SNmByf4pHHs&t=908s)  
-
-## 15. Assiège le Walker petit à petit
-
-*Avancé*
-
-Pousse la wave jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur réponse. Puis recule, et recommence à la wave suivante.
-
-**Détails :** Un petit avantage suffit : ton ult prêt, ou un défenseur blessé. Ils se cachent presque toujours derrière ses jambes ou sur le rebord à sa gauche : vise là. Au mid, attends-toi à voir toute l'équipe arriver. Une fois tombé, leurs camps de ce côté deviennent faciles à prendre.
-
-**Erreur fréquente :** Vouloir le finir d'un coup, sans ta wave : ils t'attendent dessous, plus résistants.
-
-**Corrige :** dégâts aux structures
+**Corrige :** dégâts aux structures, participation aux kills
 
 ▶ [How To Siege Walkers (AVG), 1:40](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=100s)  
 ▶ [How To Siege Walkers (AVG), 9:10](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=550s)  
@@ -247,20 +239,21 @@ Pousse la wave jusqu'au Walker : tu as 5 à 10 secondes pour frapper avant leur 
 ▶ [How To Siege Walkers (AVG), 8:15](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=495s)  
 ▶ [How To Siege Walkers (AVG), 6:45](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=405s)  
 ▶ [How To Siege Walkers (AVG), 7:15](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=435s)  
-▶ [How To Siege Walkers (AVG), 9:05](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=545s)  
-▶ [How To Siege Walkers (AVG), 8:45](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=525s)  
 ▶ [Lomein, 15 Kills In 15 Minutes, 8:48](https://www.youtube.com/watch?v=iS4OcsMWOZ0&t=528s)  
 ▶ [Why Lomein's Paradox is FEARED, 12:08](https://www.youtube.com/watch?v=IibNGGJN1eU&t=728s)  
+▶ [How To Siege Walkers (AVG), 10:27](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=627s)  
+▶ [How To Siege Walkers (AVG), 11:40](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=700s)  
+▶ [How To Siege Walkers (AVG), 12:40](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=760s)  
 
-## 16. Un ennemi seul sur un côté : allez-y à plusieurs
+## 15. Attaquer à plusieurs un ennemi seul sur une side lane
 
-*Intermédiaire*
+*Intermédiaire · Plusieurs sources*
 
-Il pousse une lane loin de son équipe ? Appelle un allié et arrivez ensemble, par surprise.
+S'il pousse loin de son équipe, appelle un allié et arrivez ensemble par le côté.
 
-**Détails :** Attends près du centre plutôt que sur une side lane : tu peux surveiller les deux côtés et arriver vite.
+**Détails :** Rester près du centre permet de surveiller les deux côtés et d'arriver vite.
 
-**Erreur fréquente :** Le laisser farmer tranquille, ou aller le défier seul.
+**Erreur fréquente :** Le laisser farmer, ou aller l'affronter seul.
 
 **Corrige :** participation aux kills
 
@@ -268,47 +261,15 @@ Il pousse une lane loin de son équipe ? Appelle un allié et arrivez ensemble, 
 ▶ [How to Position (Midknight), 15:25](https://www.youtube.com/watch?v=c32x_V3a6qk&t=925s)  
 ▶ [C9 Lomein, Paradox (Eternus), 26:00](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1560s)  
 
-## 17. Wave poussée jusqu'au Walker : décide tout de suite
+## 16. Rift : être en place avant l'ouverture
 
-*Avancé*
+*Intermédiaire · Plusieurs sources*
 
-Tu as deux bons choix : partir aider ton équipe ailleurs, ou rester battre le défenseur s'il est seul. Choisis avant qu'ils réagissent.
+Préviens ton équipe et placez-vous avant qu'il s'ouvre. Si tu es trop loin, attaque plutôt un Walker mal gardé.
 
-**Détails :** Ne compte pas trop sur des inconnus pour te suivre. Et contre de très bons joueurs, ton départ se devine : ils te suivent, et vous vous retrouvez à six contre six.
+**Détails :** En retard au score, reste au bord de la zone et tirez tous sur la même cible : Lomein gagne ainsi un Rift à 100 contre 99, puis un combat 4 à 0 avec 22 000 souls de retard. Depuis le patch du 30 novembre, l'équipe en retard a un bonus de moins : ce retour est peut-être plus dur aujourd'hui.
 
-**Erreur fréquente :** Rester là sans but : tu perds les quelques secondes que tu viens de gagner.
-
-**Corrige :** dégâts aux structures, participation aux kills
-
-▶ [How To Siege Walkers (AVG), 10:27](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=627s)  
-▶ [How To Siege Walkers (AVG), 11:40](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=700s)  
-▶ [How To Siege Walkers (AVG), 12:40](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=760s)  
-
-## 18. Leur Walker est tombé ? Vide les camps derrière
-
-*Intermédiaire*
-
-Entre tout de suite dans leur jungle, du côté du Walker tombé, et prends leurs camps.
-
-**Détails :** Les souls du Walker comptent, mais le plus gros gain est la place : ils n'ont plus d'endroit sûr de ce côté. Regarde la carte avant d'entrer.
-
-**Erreur fréquente :** Rentrer farmer ta propre jungle après avoir pris le Walker.
-
-**Corrige :** dégâts aux structures, souls à 20 min
-
-▶ [How To Siege Walkers (AVG), 6:25](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=385s)  
-▶ [How To Siege Walkers (AVG), 6:15](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=375s)  
-▶ [How To Siege Walkers (AVG), 5:18](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=318s)  
-
-## 19. Rift : soyez tous là quand il s'ouvre
-
-*Intermédiaire*
-
-Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gagner ta lane ? Vas-y directement.
-
-**Détails :** Dans la partie analysée, un Rift s'ouvre à 30:15 et l'équipe n'est pas en place. Tu es trop loin pour venir ? C'est souvent le bon moment pour un Walker : presque tout le monde regarde ailleurs. En retard au score, joue au bord de la zone : Lomein tire de loin, annonce la cible presque morte, et son équipe prend le Rift à 100 contre 99. Plus tard, avec 22 000 souls de retard, la même équipe y gagne le combat 4 à 0, à couvert et sur une seule cible à la fois, puis part au Mid Boss. Depuis le patch du 30 novembre, l'équipe en retard a un bonus de moins : ce retour est peut-être plus dur aujourd'hui.
-
-**Erreur fréquente :** Y aller seul, ou arriver quand le combat a déjà commencé.
+**Erreur fréquente :** Y aller seul, ou arriver quand le combat a commencé.
 
 ▶ [You Can't Just Farm (Midknight), 30:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1815s)  
 ▶ [You Can't Just Farm (Midknight), 9:15](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=555s)  
@@ -320,15 +281,15 @@ Préviens ton équipe au micro et placez-vous avant l'ouverture. Tu viens de gag
 ▶ [C9 Lomein, Paradox (Eternus), 18:40](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1120s)  
 ▶ [C9 Lomein, Paradox (Eternus), 19:12](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1152s)  
 
-## 20. Tu es en avance ? Quitte tes camps du fond
+## 17. En avance : jouer du côté ennemi
 
-*Avancé*
+*Avancé · Mesuré dans des parties*
 
-Sers-toi de ton avance pendant que tu l'as : va chercher un Walker, un duel ou le Rift.
+Quand ton équipe a de l'avance, laisse les camps du fond de ta jungle. Va prendre les leurs, un Walker ou le Rift.
 
-**Détails :** À avance égale à 15 min, l'équipe qui a passé le plus de temps dans la moitié ennemie de 7 à 15 min gagne plus souvent (680 parties). Le Walker est souvent le plus simple : moins disputé que le reste, il oblige l'ennemi à venir à toi. AVG assiège quand son équipe a environ 8 000 souls d'avance. À égalité, c'est celui qui défend qui a l'avantage.
+**Détails :** À avance égale à 15 minutes, l'équipe qui a passé le plus de temps dans la moitié ennemie de 7 à 15 minutes gagne plus souvent (680 parties). Le Walker est souvent l'objectif le moins disputé. AVG assiège quand son équipe a environ 8 000 souls d'avance ; à égalité, il donne l'avantage au défenseur.
 
-**Erreur fréquente :** Farmer tranquillement derrière : l'ennemi rattrape son retard.
+**Erreur fréquente :** Farmer chez toi pendant que l'ennemi rattrape son retard.
 
 **Corrige :** dégâts aux structures
 
@@ -337,29 +298,29 @@ Sers-toi de ton avance pendant que tu l'as : va chercher un Walker, un duel ou l
 ▶ [How To Siege Walkers (AVG), 3:10](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=190s)  
 ▶ [Why You Keep Losing Games (DuckFilms), 17:11](https://www.youtube.com/watch?v=YUPVyxAro2Q&t=1031s)  
 
-## 21. Après un combat, enchaîne plusieurs healing bats
+## 18. Après un combat, se soigner avec plusieurs healing bats
 
-*Intermédiaire*
+*Intermédiaire · Plusieurs sources*
 
-Au lieu de rentrer à la base, passe par des bats proches les unes des autres. Ta vie remonte en route.
+Si tu n'as rien à acheter, passe par des healing bats proches les unes des autres au lieu de rentrer à la base.
 
-**Détails :** Du côté jaune, il y en a toute une série entre la lane et la jungle. Chacune rend 14 % de ta vie. Cette vidéo parle encore de 10 % : c'était avant le patch du 30 octobre 2026.
+**Détails :** Chacune rend 14 % de ta vie. Du côté jaune, il y en a toute une série entre la lane et la jungle. La vidéo parle encore de 10 % : elle date d'avant le patch du 30 octobre 2026.
 
-**Erreur fréquente :** En chercher une seule au hasard, puis rentrer quand même.
+**Erreur fréquente :** En chercher une au hasard, puis rentrer quand même.
 
 ▶ [All About Healing Snacks In 3 Minutes, 1:11](https://www.youtube.com/watch?v=z_qu1o2SxIc&t=71s)  
 ▶ [All About Healing Snacks In 3 Minutes, 2:58](https://www.youtube.com/watch?v=z_qu1o2SxIc&t=178s)  
 ▶ [You Can't Just Farm (Midknight), 4:26](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=266s)  
 
-## 22. Kill réussi après 8 minutes ? Va frapper la machine à côté
+## 19. Après un kill, frapper le Sinner's Sacrifice d'à côté
 
-*Intermédiaire*
+*Intermédiaire · Plusieurs sources*
 
-L'ennemi vient de mourir et tu as presque toute ta vie ? Prends la machine Sinner's Sacrifice et les caisses de la pièce, puis va acheter.
+Après 8 minutes, si l'ennemi vient de mourir et que tu as presque toute ta vie, prends la machine et les caisses de la pièce, puis va acheter.
 
-**Détails :** Lomein le fait dans deux parties différentes, et encore après un Rift gagné. Une machine coûte environ 280 points de vie. Vers 16 minutes, avec 3 100 points de vie, Lomein en frappe deux, coup par coup, dans la même pièce : environ 650 souls en 14 secondes, pour 700 points de vie. Plus tôt, sans allié, côté ennemi, Holliday arrive par surprise : il reste 536 points de vie, et l'équipe doit venir aider. Un combat se prépare ? Soigne-toi d'abord : MikaelS meurt avec 420 dégâts de machine sur 3 943 reçus.
+**Détails :** Une machine coûte environ 280 points de vie. Lomein le fait dans deux parties. À 16 minutes, il en prend deux avec 3 100 points de vie : environ 650 souls en 14 secondes, pour 700 points de vie. Si un combat se prépare, soigne-toi d'abord.
 
-**Erreur fréquente :** Attendre la wave suivante sans rien faire, ou frapper deux machines seul chez eux.
+**Erreur fréquente :** Frapper deux machines seul du côté ennemi : Lomein s'y fait surprendre et finit à 536 points de vie.
 
 **Corrige :** souls à 20 min
 
@@ -370,43 +331,43 @@ L'ennemi vient de mourir et tu as presque toute ta vie ? Prends la machine Sinne
 ▶ [Why Lomein's Paradox is FEARED, 15:21](https://www.youtube.com/watch?v=IibNGGJN1eU&t=921s)  
 ▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 15:18](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=918s)  
 
-## 23. Avant d'aller aider, choisis la bonne cible
+## 20. Choisir quelle lane aller aider
 
-*Avancé*
+*Avancé · Plusieurs sources*
 
-Va vers un ennemi trop avancé ou fragile. S'il est au fond, collé à son Guardian, choisis une autre lane.
+Va vers une lane où l'ennemi est trop avancé ou fragile. S'il est collé à son Guardian, choisis une autre lane.
 
-**Détails :** Dans l'exemple d'AVG, Drifter aide à tuer au mid, puis tue un ennemi sur la lane d'après : deux lanes vont mieux d'un coup.
+**Détails :** Dans l'exemple d'AVG, Drifter aide à tuer au mid, puis tue un ennemi sur la lane suivante : deux lanes profitent du même déplacement.
 
-**Erreur fréquente :** Attaquer quelqu'un bien protégé chez lui : tu perds ton temps, et ta lane en souffre.
+**Erreur fréquente :** Attaquer un ennemi bien protégé : tu perds du temps, et ta lane aussi.
 
 **Corrige :** participation aux kills, souls à 9 min
 
 ▶ [Rank #1 Player Teaches Lane (AVG), 16:23](https://www.youtube.com/watch?v=gqufCrjMaOY&t=983s)  
 ▶ [How to Position (Midknight), 10:22](https://www.youtube.com/watch?v=c32x_V3a6qk&t=622s)  
 
-## 24. Il a disparu de ta lane ? Préviens les autres
+## 21. Prévenir quand ton adversaire quitte la lane
 
-*Général*
+*Général · Plusieurs sources*
 
-Il ne revient pas pour sa wave ? Dis-le tout de suite, au micro ou sur la carte. Il est peut-être parti attaquer une autre lane.
+S'il ne revient pas pour sa wave, dis-le tout de suite au micro ou sur la carte : il va peut-être attaquer une autre lane.
 
-**Détails :** Ça arrive surtout sur une lane calme, où il ne se passe rien. Tends l'oreille : la zipline s'entend. Lomein entend des ennemis partir et prévient aussitôt la lane visée.
+**Détails :** La zipline s'entend. Lomein entend des ennemis partir et prévient aussitôt la lane visée.
 
 **Erreur fréquente :** Le voir partir et ne rien dire.
 
 ▶ [How to Win Your Lane (Metro Deadlock), 12:06](https://www.youtube.com/watch?v=cvj2B44dt10&t=726s)  
 ▶ [C9 Lomein, Paradox (Eternus), 5:23](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=323s)  
 
-## 25. Milieu de partie : qui garde les side lanes ?
+## 22. Milieu de partie : qui garde les side lanes
 
-*Intermédiaire*
+*Intermédiaire · Une seule source*
 
-Envoie sur les côtés ceux qui nettoient vite et survivent seuls. Violet, Seven ou Deadman Danny le font bien.
+Laisse les side lanes aux héros qui nettoient vite et survivent seuls, comme Violet, Seven ou Deadman Danny.
 
-**Détails :** Tu joues Paradox ? Demande au micro à l'un d'eux de prendre ta place, et reste près du centre pour attraper un ennemi isolé.
+**Détails :** Si tu joues Paradox, demande à l'un d'eux de prendre ta place, et reste près du centre pour attraper un ennemi isolé.
 
-**Erreur fréquente :** Y laisser un héros qui n'est pas fait pour ça, comme Paradox.
+**Erreur fréquente :** Y laisser un héros qui ne sait pas fuir.
 
 **Corrige :** dégâts aux structures
 
@@ -414,29 +375,28 @@ Envoie sur les côtés ceux qui nettoient vite et survivent seuls. Violet, Seven
 ▶ [How to Position (Midknight), 17:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1030s)  
 ▶ [You Can't Just Farm (Midknight), 11:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=715s)  
 
-## 26. Joue du côté où sont tes alliés
+## 23. Jouer du côté de tes alliés
 
-*Général*
+*Général · Une seule source*
 
-Regarde où sont tes alliés sur la carte, et cherche les kills de ce côté-là.
+Regarde où ils sont sur la carte, et cherche les kills de ce côté.
 
-**Détails :** De l'autre côté, tu peux nettoyer une wave, mais sans dépasser le milieu si tu ne vois pas les ennemis : c'est là que trois ou quatre joueurs viennent te chercher.
+**Détails :** De l'autre côté, tu peux nettoyer une wave, mais sans dépasser le milieu si tu ne vois pas les ennemis : trois ou quatre joueurs peuvent venir te chercher.
 
-**Erreur fréquente :** Avancer loin du côté où il n'y a personne pour t'aider.
+**Erreur fréquente :** Avancer loin là où personne ne peut t'aider.
 
 **Corrige :** morts seul en zone ennemie, morts seul chez eux, contre plusieurs, participation aux kills
 
 ▶ [You Can't Just Farm (Midknight), 13:00](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=780s)  
-▶ [You Can't Just Farm (Midknight), 13:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=785s)  
 ▶ [You Can't Just Farm (Midknight), 13:30](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=810s)  
 
-## 27. Traverse la carte en slide, pas en courant
+## 24. Se déplacer en slide
 
-*Général*
+*Général · Mesuré dans des parties*
 
-Fais un dash, saute pendant le dash, puis maintiens accroupi juste avant de toucher le sol. Refais-le dès que ta stamina revient.
+Fais un dash, saute pendant le dash, puis maintiens accroupi juste avant de toucher le sol. Recommence dès que ta stamina revient.
 
-**Détails :** Mesuré après 7 min, hors combat : average passe 12 % de son temps en slide. Chez Violet, 77 joueurs Eternus y passent 16 %, et 160 Emissary et Oracle 13 %. En slide, ils vont à 14 m/s, contre 7 m/s en courant. Les pentes et les escaliers font aussi glisser. Garde quand même un dash si un ennemi peut être tout près.
+**Détails :** En slide, on va à 14 m/s, contre 7 m/s en courant. Après 7 minutes et hors combat, 77 joueurs Eternus de Violet y passent 16 % de leur temps, contre 13 % pour 160 Emissary et Oracle. Les pentes et les escaliers font aussi glisser. Garde un dash si un ennemi peut être tout près.
 
 **Erreur fréquente :** Faire un dash, puis finir le trajet en courant.
 
@@ -444,13 +404,13 @@ Fais un dash, saute pendant le dash, puis maintiens accroupi juste avant de touc
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 4:25](https://www.youtube.com/watch?v=qi8css3PxxQ&t=265s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 35:23](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2123s)  
 
-## 28. Après 7 minutes, sors de ta lane
+## 25. Après 7 minutes, quitter ta lane entre les waves
 
-*Intermédiaire*
+*Intermédiaire · Mesuré dans des parties*
 
-Pousse ta wave, puis pars : jungle, caisses ou une autre lane. Reviens pour la wave suivante.
+Pousse ta wave, puis va dans la jungle, aux caisses ou sur une autre lane. Reviens pour la wave suivante.
 
-**Détails :** Mesuré sur 545 parties des meilleurs joueurs de Violet et de Paradox, d'average, de Lomein et de MikaelS. De 7 à 15 min, ils passent environ 24 % de leur temps dans leur lane, 40 % dans la jungle et 23 % dans une autre lane. Quand il n'y a personne à aider, prends la jungle en chemin.
+**Détails :** Dans 545 parties de très bons joueurs de Violet et de Paradox, ils passent de 7 à 15 minutes environ 24 % de leur temps dans leur lane, 40 % dans la jungle et 23 % dans une autre lane.
 
 **Erreur fréquente :** Rester dans ta lane quand il n'y a plus de sbires à tuer.
 
@@ -458,44 +418,48 @@ Pousse ta wave, puis pars : jungle, caisses ou une autre lane. Reviens pour la w
 
 ▶ [The Only Lane Guide (Shotty), 15:51](https://www.youtube.com/watch?v=SNmByf4pHHs&t=951s)  
 
-## 29. Quel mouvement, à quel moment ?
+## 26. Choisir le mouvement le plus simple, et l'entraîner hors partie
 
-*Général*
+*Général · Une seule source*
 
-Regarde la distance et le décor devant toi, puis choisis le plus simple qui t'y amène.
+En partie, prends le mouvement le plus simple qui t'amène au bon endroit. Pour en apprendre un nouveau, répète-le 15 minutes dans le Sandbox.
 
-**Détails :** AVG le répète : aller d'un point à un autre par le plus court, pas faire du style. Hors du très haut niveau, le combat et la jungle rapportent plus que le mouvement fin : ces techniques viennent après.
+**Détails :** Ordre conseillé : dash, saut et slide, puis le muret, le rebord et le mur. Selon AVG, hors du très haut niveau, le combat et la jungle rapportent plus que les mouvements difficiles.
 
-**Erreur fréquente :** Refaire toujours le même enchaînement, ou tenter une figure quand un dash suffit.
+**Erreur fréquente :** Tenter un mouvement difficile quand un dash suffit.
 
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 30:10](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1810s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 3:10](https://www.youtube.com/watch?v=qi8css3PxxQ&t=190s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 18:55](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1135s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 32:32](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1952s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 18:26](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1106s)  
+▶ [How To Move Like A Pro In Deadlock! (AVG), 44:00](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2640s)  
+▶ [How To Move Like A Pro In Deadlock! (AVG), 10:30](https://www.youtube.com/watch?v=qi8css3PxxQ&t=630s)  
+▶ [How To Move Like A Pro In Deadlock! (AVG), 45:45](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2745s)  
+▶ [How To Move Like A Pro In Deadlock! (AVG), 4:25](https://www.youtube.com/watch?v=qi8css3PxxQ&t=265s)  
 
-## 30. Grimpe un muret sans perdre ta vitesse
+## 27. Grimper un muret sans perdre ta vitesse
 
-*Général*
+*Général · Une seule source*
 
-Garde la touche accroupi enfoncée pendant que tu grimpes : tu repars en slide en haut.
+Garde accroupi enfoncé pendant que tu grimpes : tu repars en slide en haut.
 
 **Détails :** Tu peux aussi garder saut enfoncé avant d'arriver au mur : ton héros s'accroche dès qu'il le touche.
 
-**Erreur fréquente :** Tout lâcher pendant l'escalade : tu t'arrêtes net au sommet.
+**Erreur fréquente :** Tout lâcher pendant l'escalade : tu t'arrêtes au sommet.
 
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 12:55](https://www.youtube.com/watch?v=qi8css3PxxQ&t=775s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 14:15](https://www.youtube.com/watch?v=qi8css3PxxQ&t=855s)  
 
-## 31. Rebondis sur un rebord : la vitesse d'un dash, gratuite
+## 28. Rebondir sur un rebord (edgeboost)
 
-*Intermédiaire*
+*Intermédiaire · Une seule source*
 
 Saute vers un angle ou un rebord. Au moment où tu le touches, change de direction et saute.
 
-**Détails :** On l'appelle edgeboost. Ça marche sur presque tous les angles : murets, rampes, coins de portes. Si ça rate, change ton angle d'approche, pas la vitesse de tes doigts.
+**Détails :** Tu gagnes la vitesse d'un dash sans dépenser de stamina. Cela marche sur presque tous les angles : murets, rampes, coins de portes. Si tu n'y arrives pas, change d'abord ton angle d'approche.
 
-**Erreur fréquente :** Changer de direction trop tôt, avant de toucher le rebord.
+**Erreur fréquente :** Changer de direction avant de toucher le rebord.
 
 **Corrige :** morts
 
@@ -505,28 +469,28 @@ Saute vers un angle ou un rebord. Au moment où tu le touches, change de directi
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 7:21](https://www.youtube.com/watch?v=qi8css3PxxQ&t=441s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 11:35](https://www.youtube.com/watch?v=qi8css3PxxQ&t=695s)  
 
-## 32. Rebondis le long d'un mur : lâche « avancer »
+## 29. Rebondir le long d'un mur
 
-*Intermédiaire*
+*Intermédiaire · Une seule source*
 
-Saute, lâche avancer, va vers le mur avec la touche de côté. Au contact, saute et remets avancer.
+Saute, lâche avancer et va vers le mur avec la touche de côté. Au contact, saute et remets avancer.
 
-**Détails :** Regarde déjà là où tu veux aller juste avant de toucher le mur. Tu ne rebondis pas ? Tu ne le touches pas vraiment : va plus franchement vers lui.
+**Détails :** Regarde là où tu veux aller juste avant de toucher le mur. Si tu ne rebondis pas, c'est que tu ne le touches pas : va plus franchement vers lui.
 
-**Erreur fréquente :** Garder avancer enfoncé tout le long : ton héros ne va pas assez vers le mur.
+**Erreur fréquente :** Garder avancer enfoncé tout le long.
 
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 9:31](https://www.youtube.com/watch?v=qi8css3PxxQ&t=571s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 8:45](https://www.youtube.com/watch?v=qi8css3PxxQ&t=525s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 10:00](https://www.youtube.com/watch?v=qi8css3PxxQ&t=600s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 48:00](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2880s)  
 
-## 33. Le petit saut : dash, accroupi, saut
+## 30. Le short hop : dash, accroupi, saut
 
-*Avancé*
+*Avancé · Une seule source*
 
-Coupe ton dash d'un coup très bref d'accroupi, puis saute aussitôt. Vise un rebord bas pour repartir très vite.
+Coupe ton dash d'un coup très bref d'accroupi, puis saute aussitôt. Vise un rebord bas pour repartir vite.
 
-**Détails :** On l'appelle short hop. Mets accroupi aussi sur la molette de ta souris, c'est bien plus facile. Il a fallu 1 h 30 à AVG pour le réussir : entraîne-toi hors partie.
+**Détails :** Mettre accroupi sur la molette de la souris aide beaucoup. AVG a mis 1 h 30 à le réussir.
 
 **Erreur fréquente :** Rester accroupi trop longtemps, ou sauter avant d'avoir coupé le dash.
 
@@ -536,28 +500,13 @@ Coupe ton dash d'un coup très bref d'accroupi, puis saute aussitôt. Vise un re
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 26:40](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1600s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 27:30](https://www.youtube.com/watch?v=qi8css3PxxQ&t=1650s)  
 
-## 34. Entraîne tes déplacements 15 minutes, pas en partie
+## 31. Un combat loin de toi : décider d'y aller ou non
 
-*Général*
+*Intermédiaire · Plusieurs sources*
 
-Avant de jouer, passe 15 minutes dans le Sandbox à répéter un seul mouvement.
+Si tu peux arriver à temps, vas-y. Sinon, prends quelque chose de l'autre côté : un Walker peu gardé si quatre ennemis sont visibles là-bas, ou une wave et des camps.
 
-**Détails :** Commence par dash, saut, slide. Puis le muret, le rebord, le mur. En partie, tu ne dois plus penser aux touches.
-
-**Erreur fréquente :** Essayer un nouveau mouvement en pleine partie, puis abandonner après trois ratés.
-
-▶ [How To Move Like A Pro In Deadlock! (AVG), 44:00](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2640s)  
-▶ [How To Move Like A Pro In Deadlock! (AVG), 10:30](https://www.youtube.com/watch?v=qi8css3PxxQ&t=630s)  
-▶ [How To Move Like A Pro In Deadlock! (AVG), 45:45](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2745s)  
-▶ [How To Move Like A Pro In Deadlock! (AVG), 4:25](https://www.youtube.com/watch?v=qi8css3PxxQ&t=265s)  
-
-## 35. Un combat loin de toi : y aller ou pas ?
-
-*Intermédiaire*
-
-Demande-toi si tu arriveras à temps. Non ? Prends quelque chose de l'autre côté. S'il peut leur donner le Mid Boss, vas-y.
-
-**Détails :** Avant 20 minutes, surtout si tu portes l'équipe : quatre ennemis visibles loin de toi laissent souvent un Walker peu gardé. Trop risqué, ou beaucoup de souls en poche ? Pousse la wave et prends des camps. Après 20 minutes, reste assez près pour aider : un combat perdu peut donner le Mid Boss. Quatre ennemis poussent la lane que tu quittes ? Vérifie qu'un allié y reste : MikaelS part quand même, et le Walker tombe.
+**Détails :** Après 20 minutes, reste assez près pour aider, car un combat perdu peut donner le Mid Boss. Avant de partir, vérifie qu'un allié garde la lane que tu quittes : MikaelS en laisse une face à quatre ennemis, et le Walker tombe.
 
 **Erreur fréquente :** Traverser toute la carte et arriver quand c'est fini.
 
@@ -568,13 +517,13 @@ Demande-toi si tu arriveras à temps. Non ? Prends quelque chose de l'autre côt
 ▶ [You'll Out Farm Everyone (Shotty), 9:14](https://www.youtube.com/watch?v=NNbrCxDiS4o&t=554s)  
 ▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 10:56](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=656s)  
 
-## 36. Votre meilleur joueur est mort ? Attendez-le
+## 32. Attendre le retour de votre joueur le plus riche
 
-*Intermédiaire*
+*Intermédiaire · Une seule source*
 
-Recule, garde ta jungle et tes waves. Repartez tous ensemble quand il revient.
+S'il vient de mourir, recule et prends ta jungle et tes waves. Repartez tous ensemble quand il revient.
 
-**Détails :** Même en avance, un ult de plus en face suffit à retourner un combat. Si vous défendez, perdre une structure coûte parfois moins cher qu'entrer un par un.
+**Détails :** À cinq contre six, un ult de plus en face suffit à retourner un combat, même avec de l'avance. En défense, perdre une structure coûte parfois moins cher qu'y entrer un par un.
 
 **Erreur fréquente :** Continuer à attaquer à cinq contre six parce que vous étiez en avance.
 
@@ -583,15 +532,15 @@ Recule, garde ta jungle et tes waves. Repartez tous ensemble quand il revient.
 ▶ [Your END Game Macro SUCKS (DuckFilms), 21:33](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1293s)  
 ▶ [Your END Game Macro SUCKS (DuckFilms), 23:03](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1383s)  
 
-## 37. Pas de wave avec vous ? N'entrez pas dans leur base
+## 33. Entrer dans leur base avec une wave
 
-*Général*
+*Général · Plusieurs sources*
 
-Walker tombé : attendez que vos sbires passent devant, puis entrez avec eux. Pas de wave ? Reculez et prenez autre chose.
+Après un Walker, attendez que vos sbires passent devant et entrez avec eux. S'il n'y a pas de wave, ou si leurs six joueurs sont vivants, reculez et prenez autre chose.
 
-**Détails :** Même Lomein s'y fait prendre : Walker détruit, son équipe entre sans sbires, et l'attaque tourne mal. Un allié le dit tout de suite après : « on s'est emballés ». Plus tard, la même équipe tue Holliday à l'entrée de la base, enchaîne sur le Shrine, puis gagne. Regarde aussi qui est vivant en face : dans une autre partie, Shrine pris et six ennemis debout, l'équipe reste, perd plusieurs joueurs, et ses 23 000 souls d'avance tombent à 3 000.
+**Détails :** Lomein entre une fois sans sbires, et l'attaque échoue. Plus tard, la même équipe tue Holliday à l'entrée, prend un Shrine et gagne. Dans une autre partie, une équipe reste après un Shrine face à six ennemis, et son avance passe de 23 000 à 3 000 souls.
 
-**Erreur fréquente :** Foncer sous les Shrines parce que le combat vient d'être gagné.
+**Erreur fréquente :** Entrer sans sbires parce que vous venez de gagner un combat.
 
 **Corrige :** morts, dégâts aux structures
 
@@ -602,13 +551,13 @@ Walker tombé : attendez que vos sbires passent devant, puis entrez avec eux. Pa
 ▶ [C9 Lomein, Paradox (Eternus), 30:35](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1835s)  
 ▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 33:22](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=2002s)  
 
-## 38. Vous avez le Rejuvenator : poussez ensemble
+## 34. Avec le Rejuvenator, pousser ensemble
 
-*Général*
+*Général · Plusieurs sources*
 
-Choisissez une lane où la wave est déjà loin, et attaquez-la à six. Pas de lane prête ? Poussez d'abord les waves.
+Choisissez une lane où la wave est déjà loin et attaquez-la à six. Si aucune lane n'est prête, poussez d'abord les waves.
 
-**Détails :** Le bonus dure 3 minutes. DuckFilms attaque tout de suite si une lane est prête. Paz pousse toutes les waves, vole la jungle ennemie, achète, puis se bat. Les deux sont d'accord : les waves d'abord, puis tous ensemble. Ne le gâche pas pour sauver un allié : l'équipe de Lomein plonge sous un Walker pour aider un joueur pris par Bebop, et repart avec 6 000 souls de retard.
+**Détails :** Le bonus dure 3 minutes. DuckFilms attaque tout de suite si une lane est prête. Paz pousse toutes les waves, vole la jungle ennemie, achète, puis se bat. Une équipe de Lomein l'utilise pour sauver un allié sous un Walker, et repart avec 6 000 souls de retard.
 
 **Erreur fréquente :** Partir chacun de son côté, dans votre jungle ou après un kill.
 
@@ -618,15 +567,15 @@ Choisissez une lane où la wave est déjà loin, et attaquez-la à six. Pas de l
 ▶ [COMPLETE Macro Guide (Paz), 26:54](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=1614s)  
 ▶ [C9 Lomein, Paradox (Eternus), 21:44](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1304s)  
 
-## 39. Prépare un objectif une minute avant
+## 35. Préparer un objectif une minute avant
 
-*Intermédiaire*
+*Intermédiaire · Plusieurs sources*
 
 Pour l'Urn de 10:00, achète vers 9:00 et pousse la wave du mid vers 9:30. Fais pareil avant celle de 15:00.
 
-**Détails :** Avec le mid poussé, l'ennemi doit s'en occuper et arrive en retard. Dans le plan de Paz, celui qui porte l'équipe continue de farmer et les autres préparent. Le Rift apparaît au-dessus du pont une minute avant de s'ouvrir. Il n'est pas encore sur ta minimap : lève les yeux et préviens ton équipe.
+**Détails :** Avec le mid poussé, l'ennemi doit s'en occuper et arrive en retard. Dans le plan de Paz, celui qui porte l'équipe continue de farmer et les autres préparent. Le Rift est visible au-dessus du pont une minute avant de s'ouvrir, mais pas encore sur la minimap.
 
-**Erreur fréquente :** Arriver blessé, avec tes souls encore en poche et le mid poussé chez toi.
+**Erreur fréquente :** Arriver blessé, avec tes souls en poche et leur wave qui avance au mid.
 
 **Corrige :** participation aux kills
 
@@ -635,28 +584,28 @@ Pour l'Urn de 10:00, achète vers 9:00 et pousse la wave du mid vers 9:30. Fais 
 ▶ [Your END Game Macro SUCKS (DuckFilms), 3:52](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=232s)  
 ▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 16:53](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=1013s)  
 
-## 40. Ne courez pas à six sur un seul kill
+## 36. À deux ou trois pour un kill, les autres aux waves
 
-*Intermédiaire*
+*Intermédiaire · Mesuré dans des parties*
 
-À deux ou trois, c'est souvent assez. Les autres gardent les waves et les camps.
+Si deux alliés s'occupent déjà d'un ennemi isolé, prends une wave ou un camp.
 
-**Détails :** Plus vous êtes nombreux, moins le kill paie. Seul, tu touches 125 % de sa valeur. À deux, l'équipe en touche 115 % en tout, à trois 85 % et à six 50 %. Chiffres lus dans les données du jeu en décembre 2026. Un combat pour un gros objectif reste à jouer tous ensemble.
+**Détails :** Plus vous êtes nombreux, moins le kill paie : 125 % de sa valeur seul, 115 % en tout à deux, 85 % à trois et 50 % à six (données du jeu, décembre 2026). Pour un gros objectif, venez tous.
 
-**Erreur fréquente :** Tout le monde poursuit le même ennemi, et deux lanes restent vides.
+**Erreur fréquente :** Poursuivre à six le même ennemi pendant que deux lanes sont vides.
 
 **Corrige :** souls à 20 min
 
 ▶ [Why You Win Fights but Still LOSE (Sport Guy), 1:02](https://www.youtube.com/watch?v=gRLlR4H4g1A&t=62s)  
 ▶ [When to Rotate SIMPLIFIED (Ghoul), 4:05](https://www.youtube.com/watch?v=cf85nPXOSSQ&t=245s)  
 
-## 41. Lane finie : laisse venir deux waves, puis pars
+## 37. Après la lane, tuer deux waves d'un coup puis aller dans la jungle
 
-*Intermédiaire*
+*Intermédiaire · Une seule source*
 
-Attends-les près de ton Walker et tue-les ensemble. Tu as ensuite environ une minute pour la jungle.
+Attends deux waves près de ton Walker et tue-les ensemble. Tu as ensuite environ une minute pour les camps.
 
-**Détails :** Conseil de Shotty. Une wave que personne ne tue est perdue, un camp t'attend. Si ton Walker est menacé, ou si tu veux mettre la pression chez eux, nettoie tout de suite.
+**Détails :** Conseil de Shotty. Si ton Walker est menacé, ou si tu veux mettre la pression chez eux, nettoie tout de suite.
 
 **Erreur fréquente :** Aller chercher une seule wave loin devant, puis courir après la suivante.
 
@@ -666,15 +615,15 @@ Attends-les près de ton Walker et tue-les ensemble. Tu as ensuite environ une m
 ▶ [You'll Out Farm Everyone (Shotty), 7:34](https://www.youtube.com/watch?v=NNbrCxDiS4o&t=454s)  
 ▶ [You'll Out Farm Everyone (Shotty), 8:01](https://www.youtube.com/watch?v=NNbrCxDiS4o&t=481s)  
 
-## 42. Combat gagné mais blessé ? Rentre acheter
+## 38. Combat gagné : rentrer acheter si tu es blessé
 
-*Général*
+*Général · Mesuré dans des parties*
 
-Peu de vie, compétences utilisées, souls en poche : rentre. Reviens avec ton objet et toute ta vie.
+Avec peu de vie, tes compétences en cooldown et des souls en poche, rentre. Si une structure est presque tombée et que les ennemis sont morts pour longtemps, finissez-la d'abord.
 
-**Détails :** Fais-le surtout avant un gros objectif. Si une structure est presque tombée et que les ennemis sont morts pour longtemps, finissez-la d'abord. Même sans blessure : après un Walker, avec 15 000 souls d'avance, Lomein fait rentrer toute l'équipe, car les waves sont perdues et les poches pleines. Mesuré sur Violet après 9 min, quand elle a moins de 40 % de sa vie et peut encore choisir : les Eternus rentrent 57 fois sur 100 et repartent se battre 14 fois. Les Emissary et Oracle : 44 et 24. Ça ne prouve pas que rentrer fait gagner, mais les meilleurs le font plus.
+**Détails :** Sur Violet après 9 minutes, avec moins de 40 % de vie et le temps de choisir, les Eternus rentrent 57 fois sur 100 et repartent se battre 14 fois ; les Emissary et Oracle, 44 et 24. Cela ne prouve pas que rentrer fait gagner. Lomein fait rentrer toute son équipe après un Walker, même sans blessure, quand les waves sont perdues et les poches pleines.
 
-**Erreur fréquente :** Rester pour un dernier objectif et mourir avec tes souls.
+**Erreur fréquente :** Rester pour un objectif de plus et mourir avec tes souls.
 
 **Corrige :** morts
 

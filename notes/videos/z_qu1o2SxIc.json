@@ -25,14 +25,14 @@
    "heros": "general",
    "type": "mecanique",
    "situation": "Dès le début de la phase de lane et tout au long de la partie.",
-   "conseil": "Mémoriser les timings et l'efficacité des Healing Snacks pour optimiser son sustain.",
+   "conseil": "Retiens leurs délais : première apparition à 2:30, puis retour quelques minutes après avoir été prises.",
    "erreur": "Négliger ces sources de soin gratuites et perdre l'avantage économique en quittant sa lane.",
    "passage": "They spawn at 2:30 and after someone takes it, they respawn after 3 minutes. They heal for 10% of your max HP.",
    "seconde": 0,
    "vu": null,
    "theme": "lane",
    "importance": 3,
-   "details": "Les snacks apparaissent à 02:30 de jeu. Une fois ramassés, ils réapparaissent après un délai de 3 minutes. Chaque snack soigne 10% des points de vie maximum du héros.",
+   "details": "La vidéo donne 10 % de ta vie maximale. Depuis le patch du 30 octobre 2026, c'est 14 %, et elles reviennent en 2 minutes au lieu de 3.",
    "pourquoi": "Cela permet de rester en lane pour farmer sans perdre de temps à retourner au spawn pour se soigner.",
    "phase": null,
    "etat": null
@@ -104,7 +104,7 @@
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Près de la Radio Station en Yellow lane.",
+   "situation": "Près du jump pad de la Yellow lane.",
    "conseil": "Utiliser le dash latéral pour atteindre les snacks très éloignés des rebords.",
    "erreur": "Sauter sans dash et tomber dans le vide ou rater la plateforme.",
    "passage": "You dash to the side, jump and you will get it. If they don't let you use the jump pad, you can get it from this structure.",
@@ -128,7 +128,7 @@
    "vu": "La vidéo montre le joueur emprunter le chemin de la route 'Hidden King' après un combat, utilisant ses compétences de déplacement rapide pour atteindre la zone de soin et récupérer sa vie.",
    "theme": "macro",
    "importance": 3,
-   "details": "La route consiste à enchaîner 7 snacks en suivant un chemin précis passant par les toits, les caisses et l'intérieur des bâtiments (Fairfax, Delivery).",
+   "details": "L'auteur enchaîne sept soins, avec des caisses sur le chemin, du côté du Hidden King.",
    "pourquoi": "Enchaîner les snacks est plus efficace que d'en chercher un seul, permettant de revenir au combat avec 100% de PV.",
    "phase": null,
    "etat": null
@@ -168,7 +168,7 @@
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Dans la zone de Chinatown.",
+   "situation": "Dans le quartier de Chinatown, sur la Green lane.",
    "conseil": "Exploiter la densité des snacks dans Chinatown pour maintenir une pression constante.",
    "erreur": "",
    "passage": "Chinatown, that's one, two, three, four and the last one is here.",
@@ -177,7 +177,7 @@
    "theme": "macro",
    "importance": 2,
    "details": "L'auteur montre un parcours rapide de 5 snacks situés sur les balcons et les toits rouges de Chinatown.",
-   "pourquoi": "La zone est très verticale ; savoir où sont les soins permet de gagner les duels d'usure.",
+   "pourquoi": "",
    "phase": null,
    "etat": null
   }

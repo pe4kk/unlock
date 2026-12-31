@@ -118,7 +118,8 @@ function plier(id, titre, ...contenu) {
   return d;
 }
 // Mène au conseil exact, le montre, et permet de revenir où on était.
-function versConseil(onglet, titre, texte = titre) {
+function versConseil(onglet, ancien, texte) {
+  const titre = trouver({onglet, titre: ancien})?.titre ?? ancien;
   const b = bouton("lien", () => {
     const freres = [...document.querySelectorAll("[data-vers]")].filter(x => x.dataset.vers === titre);
     if (onglet !== ouvert) retour = {ouvert, y: scrollY, titre, rang: freres.indexOf(b)};
@@ -131,12 +132,12 @@ function versConseil(onglet, titre, texte = titre) {
       (c.querySelector("summary") ?? c).focus({preventScroll: true});
       setTimeout(() => c.classList.remove("montre"), 2500);
     }
-  }, texte);
+  }, texte ?? titre);
   b.dataset.vers = titre;
   return b;
 }
 function trouver(conseil) {
-  return etat.onglets.find(o => o.nom === conseil?.onglet)?.regles.find(r => r.titre === conseil.titre);
+  return etat.onglets.find(o => o.nom === conseil?.onglet)?.regles.find(r => r.titre === conseil.titre || r.anciens?.includes(conseil.titre));  // un conseil réécrit garde ses anciens titres
 }
 
 // ---------------------------------------------------------------- objectif
@@ -829,8 +830,9 @@ const vignette = video => { const i = image(`https://i.ytimg.com/vi/${encodeURIC
 function liens(regle) {
   const videos = {};
   for (const s of regle.sources) (videos[s.video] ??= []).push(s);
-  const dit = regle.date ? `Vidéo du ${new Date(`${regle.date}T12:00:00`).toLocaleDateString(LOCALE, {day: "numeric", month: "long", year: "numeric"})}. Un patch sorti depuis a pu changer les chiffres.` : "Date de la vidéo inconnue : vérifie les chiffres en jeu.";
-  return plier(`sources-${regle.titre}`, "D'où ça vient", el("div", "videos", el("p", "note datee", dit), ...Object.values(videos).map(passages => {
+  const jour = j => new Date(`${j}T12:00:00`).toLocaleDateString(LOCALE, {day: "numeric", month: "long", year: "numeric"}), revu = regle.revu && regle.revu >= (regle.date ?? "");
+  const dit = regle.date ? revu ? `Vidéo du ${jour(regle.date)}.` : `Vidéo du ${jour(regle.date)}. Un patch sorti depuis a pu changer les chiffres.` : revu ? "Date de la vidéo inconnue." : "Date de la vidéo inconnue : vérifie les chiffres en jeu.";
+  return plier(`sources-${regle.titre}`, "D'où ça vient", el("div", "videos", el("p", "note datee", CERTITUDES[regle.certitude] ? `${CERTITUDES[regle.certitude][1]} ` : "", `${dit} `, revu ? `Relu avec les notes de patch jusqu'au ${jour(regle.revu)}.` : ""), ...Object.values(videos).map(passages => {
     const [s] = passages, v = lien(s, "vignette", vignette(s.video), el("i", "", "▶"));
     v.setAttribute("aria-label", `Voir ${s.titre} à ${horloge(s.seconde)}`);
     return el("div", "", v, el("span", "", el("b", "", s.titre), el("span", "passages", ...[...passages].sort((a, b) => a.seconde - b.seconde).slice(0, 8).map(q => lien(q, "", el("u", "", horloge(q.seconde)), ` ${q.quoi ?? "voir ce passage"}`))), notesDeLaSource(s.video)));
@@ -846,7 +848,7 @@ function detail(r, ctx) {
 const corps = (r, ctx) => el("div", ["scenes", "duel", "jauge"].includes(r.schema?.type) && r.schema.scenes.length < 3 ? "corps" : "corps large", ...detail(r, ctx));
 // Ce qui compte pour toi : ton point faible, puis tes morts récentes.
 function classer(d) {
-  const donnes = d.parties.flatMap(p => p.morts).map(m => m.conseil?.titre), reponses = r => donnes.filter(t => t === r.titre).length;
+  const donnes = d.parties.flatMap(p => p.morts).map(m => trouver(m.conseil)?.titre), reponses = r => donnes.filter(t => t === r.titre).length;
   const faibles = r => (r.pour ?? []).filter(k => d.profil[k]?.avis === "faible");
   const objectif = r => Boolean(d.objectif && r.pour?.includes(d.objectif.axe));
   const poids = r => 6 * faibles(r).length + 6 * objectif(r) + reponses(r) + (r.pour ?? []).reduce((n, k) => n + d.parties.filter(p => p.revue.includes(k)).length, 0) / 10;
@@ -868,7 +870,9 @@ function parNiveau(regles) {
   rang.setAttribute("role", "group"); rang.setAttribute("aria-label", "Niveau des conseils");
   return rang;
 }
-const etiquettes = (note, r) => [note ? el("small", "etiquette", note) : null, r.niveau ? el("small", `niveau ${r.niveau}`, NIVEAUX[r.niveau]) : null];
+// Ce qui appuie le conseil : des parties mesurées, plusieurs joueurs, ou un seul.
+const CERTITUDES = {mesure: ["Mesuré", "Vérifié aussi avec des chiffres de vraies parties."], plusieurs: ["Plusieurs sources", "Plusieurs joueurs le conseillent ou le font."], un: ["Une source", "Une seule source le dit : à essayer, sans certitude."]};
+const etiquettes = (note, r) => [note ? el("small", "etiquette", note) : null, r.niveau ? el("small", `niveau ${r.niveau}`, NIVEAUX[r.niveau]) : null, CERTITUDES[r.certitude] ? el("small", "niveau certitude", CERTITUDES[r.certitude][0]) : null];
 const etroit = () => matchMedia("(max-width:900px)").matches;
 // Sans partie analysée, rien n'est « à toi » : ce sont les conseils les plus importants pour tout le monde.
 const titrePriorites = () => etat.nombre ? "Tes 3 priorités" : "Les 3 essentiels";
@@ -1251,7 +1255,7 @@ function accueil(d) {
         el("div", "", el("b", "", "Options de lancement"), el("span", "", "-condebug"))), el("figcaption", "", "Schéma de la fenêtre « Propriétés »"))));
   }
   if (!d.parties?.length && d.onglets.length) {
-    const choix = ["Joue la vie de ton duo, pas seulement la tienne", "Pas d'information, pas de push", "Attaque le côté où ils ne sont pas"];
+    const choix = ["Comparer la vie des deux duos avant un trade", "Compter les ennemis visibles avant de pousser", "Prendre quelque chose du côté où ils ne sont pas"];
     const trois = d.onglets.flatMap(o => o.regles.map(r => ({o, r}))).filter(x => choix.includes(x.r.titre));
     if (trois.length) bloc.push(el("h2", "", "En attendant, trois conseils qui servent à tout le monde"), ...trois.map(({r}) => el("article", "priorite", el("header", "", el("h3", "", r.titre)), corps(r, contexte(monHeros(), r.icones)))));
   }

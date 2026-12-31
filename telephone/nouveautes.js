@@ -8,7 +8,7 @@
   adresseInconnue = nom => PUBLIQUE && !aSoi() && idPartie(nom) ? "Pour voir une partie, donne d'abord ton pseudo Steam dans « Parties ». Chacun ne voit que les siennes." : inconnueDuPC(nom);
 
   const date = j => { const d = new Date(`${j}T12:00:00`), s = d.toLocaleDateString(LOCALE, {weekday: "long", day: "numeric", month: "long"}); return s[0].toUpperCase() + s.slice(1); };
-  const regle = titre => etat.onglets.flatMap(o => o.regles.map(r => ({o, r}))).find(x => x.r.titre === titre);
+  const regle = titre => etat.onglets.flatMap(o => o.regles.map(r => ({o, r}))).find(x => x.r.titre === titre || x.r.anciens?.includes(titre));
 
   async function rejouer(n) {
     demo = n; retour = null;

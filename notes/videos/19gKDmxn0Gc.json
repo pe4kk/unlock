@@ -16,7 +16,7 @@
     "debut": 0,
     "fin": 300,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cette session de coaching pour Paradox se concentre sur la phase de lane et la gestion des ressources. Le coach insiste sur l'importance de combiner les capacités Kinetic Carbine et Pulse Grenade pour maximiser le burst. Un point majeur concerne le matchup contre Mo & Krill, souvent perçu comme trop résistant alors qu'il est vulnérable au poke en début de partie. L'erreur principale identifiée est l'excès d'attaques de mêlée sur les troopers, causant des pertes de PV inutiles. Pour compenser, le coach montre des routes de 'heal snacks' optimisées intégrant le ramassage de caisses. Enfin, l'importance de vider les buffs neutres pour activer leurs chronomètres de réapparition est soulignée pour améliorer la macro-économie.",
+    "resume": "Cette session de coaching pour Paradox se concentre sur la phase de lane et la gestion des ressources. Le coach insiste sur l'importance de combiner les capacités Kinetic Carbine et Pulse Grenade pour maximiser le burst. Un point majeur concerne le matchup contre Rat King, souvent perçu comme trop résistant alors qu'il est vulnérable au poke en début de partie. L'erreur principale identifiée est l'excès d'attaques de mêlée sur les troopers, causant des pertes de PV inutiles. Pour compenser, le coach montre des routes de 'heal snacks' optimisées intégrant le ramassage de caisses. Enfin, le coach conseille de commencer à retenir le retour des buffs.",
     "deroule": [
      {
       "minute": "0:00",
@@ -32,15 +32,15 @@
      },
      {
       "minute": "1:00",
-      "quoi": "Conseil sur le matchup Mo & Krill : c'est un tank mais il est faible en lane, il faut le bully."
+      "quoi": "Conseil sur le matchup Rat King : c'est un tank mais il est faible en lane, il faut le bully."
      },
      {
       "minute": "1:20",
-      "quoi": "Paradox touche Holliday avec sa Carbine. Elle recule, mais Paradox a trop peur de Mo & Krill en 2v1."
+      "quoi": "Paradox touche Holliday avec sa Carbine. Elle recule, mais Paradox a trop peur de Rat King en 2v1."
      },
      {
       "minute": "1:40",
-      "quoi": "Mo & Krill a utilisé ses cooldowns. Paradox a l'avantage de la wave et de son mur mais ne trade pas."
+      "quoi": "Rat King a utilisé ses cooldowns. Paradox a l'avantage de la wave et de son mur mais ne trade pas."
      },
      {
       "minute": "2:00",
@@ -84,7 +84,7 @@
     "debut": 300,
     "fin": 450,
     "modele": "gemini-3-flash-preview",
-    "resume": "Cet extrait se concentre sur l'optimisation de Paradox, tant au niveau de la connaissance de la carte que de son build. Le coach insiste sur l'apprentissage rigoureux des emplacements de 'Heal Snacks' pour maintenir une présence constante. Concernant l'équipement, le choix entre un build Spirit ou Weapon doit dépendre des besoins de l'équipe, bien que Paradox subisse un certain power creep face aux nouveaux héros dans la zone du Mid Boss. En combat, la mobilité via Kinetic Dash et le sustain via Healing Booster sont recommandés. Enfin, l'analyse des matchups montre que Paradox excelle contre des cibles comme Haze ou Solomon, mais peine contre la mobilité de Pocket (Racket) qui rend son Kinetic Carbine difficile à rentabiliser.",
+    "resume": "Cet extrait se concentre sur l'optimisation de Paradox, tant au niveau de la connaissance de la carte que de son build. Le coach insiste sur l'apprentissage rigoureux des emplacements de 'Heal Snacks' pour maintenir une présence constante. Pour l'équipement, le choix entre un build Spirit ou Weapon doit dépendre des besoins de l'équipe, bien que Paradox subisse un certain power creep face aux nouveaux héros dans la zone du Mid Boss. Enfin, l'analyse des matchups montre que Paradox excelle contre des cibles comme Haze ou Solomon, mais que son Kinetic Carbine sert peu contre Rat King.",
     "deroule": [
      {
       "minute": "5:00",
@@ -124,7 +124,7 @@
      },
      {
       "minute": "7:15",
-      "quoi": "Analyse du matchup Paradox contre Pocket (Racket) : difficulté à placer le Carbine."
+      "quoi": "Matchup contre Rat King : la Carbine y sert peu."
      },
      {
       "minute": "7:30",
@@ -144,19 +144,19 @@
      },
      {
       "minute": "7:45",
-      "quoi": "Paradox est sous sa tour. Le coach conseille d'utiliser le dash pour éliminer les rats de Ratnanya car elle a de la stamina en réserve."
+      "quoi": "Paradox est sous sa tour. Le coach conseille d'utiliser le dash pour éliminer les rats de Rat King : Paradox a de la stamina en réserve."
      },
      {
       "minute": "8:06",
-      "quoi": "Le jeu est mis en pause. Analyse de l'ultime de Ratnanya qui inflige 400 dégâts. Paradox aurait dû reculer pour éviter l'impact."
+      "quoi": "Le jeu est mis en pause. Analyse de l'ultime de Rat King qui inflige 400 dégâts. Paradox aurait dû reculer pour éviter l'impact."
      },
      {
       "minute": "8:18",
-      "quoi": "L'alliée Holiday (Ivy) utilise mal son ultime. Le coach explique que Paradox doit l'aider car l'ennemi va la contourner pour la tuer."
+      "quoi": "Une alliée utilise mal son ultime. Le coach s'attend à ce que l'ennemi passe derrière elle pour la tuer."
      },
      {
       "minute": "8:30",
-      "quoi": "Discussion sur la compétence 3 de Paradox (Kinetic Carbine). Son effet visuel ressemble à l'objet Plated Armor, ce qui peut induire en erreur sur ses stats."
+      "quoi": "La troisième compétence de Rat King a un effet visuel qui ressemble à l'objet Plated Armor : le coach s'y trompe."
      },
      {
       "minute": "8:43",
@@ -172,7 +172,7 @@
      },
      {
       "minute": "9:40",
-      "quoi": "Holiday (Ivy) se place devant Paradox, gênant ses tirs. Le coach qualifie cela de 'tragédie' pour le combat."
+      "quoi": "Holliday, une ennemie, saute devant la cible de Paradox. Le coach qualifie cela de 'tragédie' pour le combat."
      },
      {
       "minute": "9:55",
@@ -376,7 +376,7 @@
     "debut": 1500,
     "fin": 1800,
     "modele": "gemini-3-flash-preview",
-    "resume": "L'extrait se concentre sur la phase de fin de partie avec Paradox. Le coach analyse l'utilisation sous-optimale du Paradoxical Swap et suggère un style de jeu plus agressif sur les side lanes, similaire à celui de Pocket. Un point crucial est abordé concernant la défense des Walkers : il vaut mieux laisser tomber la structure pour faire perdre du temps aux buffs ennemis (Rejuvenator) plutôt que de mourir inutilement. La discussion s'étend aux builds, critiquant le manque de dégâts de l'allié Viscous et soulignant l'importance de la précision avec le Kinetic Carbine. Enfin, le coach mentionne un bug persistant sur les ziplines et oriente le joueur vers des objectifs macro comme le Rift après des éliminations réussies.",
+    "resume": "L'extrait se concentre sur la phase de fin de partie avec Paradox. Le coach analyse l'utilisation sous-optimale du Paradoxical Swap et conseille plutôt Pocket à ce joueur, qui aime les side lanes. Un point crucial est abordé concernant la défense des Walkers : il vaut mieux laisser tomber la structure pour faire perdre du temps aux buffs ennemis (Rejuvenator) plutôt que de mourir inutilement. La discussion s'étend aux builds, critiquant le manque de dégâts de l'alliée Violet et soulignant l'importance de la précision avec le Kinetic Carbine. Enfin, le coach mentionne un bug persistant sur les ziplines et oriente le joueur vers des objectifs macro comme le Rift après des éliminations réussies.",
     "deroule": [
      {
       "minute": "25:00",
@@ -384,11 +384,11 @@
      },
      {
       "minute": "25:15",
-      "quoi": "Comparaison du style de jeu de Paradox avec celui de Pocket : greedy sur les side lanes mais présent en teamfight."
+      "quoi": "Le style de ce joueur va mieux à Pocket : greedy sur les side lanes mais présent en teamfight."
      },
      {
       "minute": "25:30",
-      "quoi": "Éloge de la mobilité du joueur. Suggestion de jouer plus agressivement sur les côtés."
+      "quoi": "Éloge de la mobilité du joueur, qui conviendrait bien à Pocket."
      },
      {
       "minute": "25:45",
@@ -400,7 +400,7 @@
      },
      {
       "minute": "26:15",
-      "quoi": "Discussion sur l'achat de Siphon et les alternatives de dégâts comme Lucky Shot."
+      "quoi": "Discussion sur l'achat de Siphon ; le coach retire son idée de Lucky Shot."
      },
      {
       "minute": "26:30",
@@ -408,11 +408,11 @@
      },
      {
       "minute": "26:45",
-      "quoi": "Analyse de la composition ennemie : Shiv est tanky, mais le reste de l'équipe est squishy."
+      "quoi": "Analyse de la composition ennemie : Rat King est tanky, mais le reste de l'équipe est squishy."
      },
      {
       "minute": "27:00",
-      "quoi": "Le shred de Crippling Headshot est moins efficace contre Shiv à cause de ses résistances naturelles."
+      "quoi": "Crippling Headshot sert peu contre Rat King, d'après le coach."
      },
      {
       "minute": "27:15",
@@ -424,11 +424,11 @@
      },
      {
       "minute": "27:45",
-      "quoi": "Critique du build de l'allié Viscous (Violet) qui manque cruellement de dégâts."
+      "quoi": "Critique du build de l'alliée Violet, qui manque cruellement de dégâts."
      },
      {
       "minute": "28:00",
-      "quoi": "Le seul item de dégâts de Viscous est Surge of Power, ce qui est insuffisant."
+      "quoi": "Le seul item de dégâts de Violet est Surge of Power, ce qui est insuffisant."
      },
      {
       "minute": "28:15",
@@ -452,7 +452,7 @@
      },
      {
       "minute": "29:30",
-      "quoi": "Analyse du build de l'allié Violet : il n'a aucun item de dégâts sérieux."
+      "quoi": "Analyse du build de l'alliée Violet : elle n'a aucun item de dégâts sérieux."
      },
      {
       "minute": "29:45",
@@ -476,11 +476,11 @@
      },
      {
       "minute": "30:30",
-      "quoi": "Début du combat au milieu, Paradox utilise Specter Rush et Kinetic Carbine pour poke."
+      "quoi": "Début du combat au milieu, Paradox utilise Kinetic Carbine pour poke."
      },
      {
       "minute": "30:45",
-      "quoi": "Analyse de la durée de Specter Rush (6.4s) et vérification des objets comme Leech Therapy."
+      "quoi": "Durée du Spectre Rush d'une ennemie (6,4 s) et vérification des objets comme Leech Therapy."
      },
      {
       "minute": "31:00",
@@ -508,7 +508,7 @@
      },
      {
       "minute": "32:30",
-      "quoi": "Tentative de fuite par les portes du bâtiment, mais la porte ne se ferme pas derrière elle."
+      "quoi": "Tentative de fuite par les portes du bâtiment, par une porte de The Doorman qui reste ouverte."
      },
      {
       "minute": "32:45",
@@ -552,7 +552,7 @@
     "debut": 2100,
     "fin": 2400,
     "modele": "gemini-3-flash-preview",
-    "resume": "Le coach conclut la session en insistant sur la nécessité pour Paradox d'être beaucoup plus actif sur la carte. Il critique le style de jeu passif consistant à farmer de manière isolée (AFK farming), ce qui ne convient pas au rôle de ce héros. Contrairement à des personnages comme Wraith, Seven ou Infernus qui s'appuient massivement sur les dégâts d'arme (M1), Paradox doit participer davantage aux mouvements de l'équipe. Cette passivité est identifiée comme l'erreur principale ayant limité l'impact du joueur. L'activité constante est la clé pour progresser avec ce personnage. Le coach mentionne que c'est la note la plus importante de son analyse globale. Il encourage le joueur à ne pas rester inactif pour peser sur la partie. La vidéo se termine sur un message d'encouragement général pour la suite.",
+    "resume": "Le coach conclut la session en insistant sur la nécessité pour Paradox d'être beaucoup plus actif sur la carte. Il critique le style de jeu passif consistant à farmer de manière isolée (AFK farming), ce qui ne convient pas au rôle de ce héros. Cette passivité est identifiée comme l'erreur principale ayant limité l'impact du joueur. L'activité constante est la clé pour progresser avec ce personnage. Le coach mentionne que c'est la note la plus importante de son analyse globale. Il encourage le joueur à ne pas rester inactif pour peser sur la partie. La vidéo se termine sur un message d'encouragement général pour la suite.",
     "deroule": [
      {
       "minute": "35:00",
@@ -607,15 +607,15 @@
    "heros": "Paradox",
    "type": "mecanique",
    "situation": "Pendant les échanges de tirs.",
-   "conseil": "Synchronisez votre rechargement avec l'activation de Kinetic Carbine.",
-   "erreur": "Recharger au mauvais moment, perdant ainsi le bénéfice du buff de la capacité.",
+   "conseil": "Fais attention au moment où tu recharges.",
+   "erreur": "",
    "passage": "Timing with your reload is good.",
    "seconde": 53,
    "vu": null,
    "theme": "combat",
    "importance": 1,
-   "details": "Le coach valide le fait de recharger au moment où la capacité est active pour optimiser le temps.",
-   "pourquoi": "Améliore l'efficacité du DPS et la gestion des munitions.",
+   "details": "Le coach approuve le moment choisi pour recharger pendant cet échange, sans en dire plus.",
+   "pourquoi": "",
    "phase": null,
    "etat": null
   },
@@ -702,16 +702,16 @@
   {
    "heros": "general",
    "type": "build",
-   "situation": "Choix d'objets pour les héros avec du soin intégré.",
-   "conseil": "Notez que certains objets on-hit boostent le soin des capacités.",
-   "erreur": "Ignorer la synergie entre les objets à effet à l'impact et les sorts de soin.",
+   "situation": "Le coach parle des objets à effet à l'impact et des soins.",
+   "conseil": "Contre ou avec Mo & Krill, attends-toi à voir Mystic Burst et Quicksilver Reload.",
+   "erreur": "",
    "passage": "I don't think on-hit items like Mystic Burst and QSR should apply to healing on abilities.",
    "seconde": 128,
    "vu": null,
    "theme": "build",
    "importance": 1,
-   "details": "Le coach mentionne que Mo & Krill est souvent équilibré autour de Mystic Burst et Quicksilver Reload pour son Siphon Life.",
-   "pourquoi": "Ces objets sont actuellement indispensables pour certains builds de sustain.",
+   "details": "Le coach regrette que ces objets agissent aussi sur les soins des compétences (Lash, Mo & Krill) : Mo & Krill doit les acheter à chaque partie, il n'a pas le choix.",
+   "pourquoi": "Son équilibrage est fait autour de ces objets. C'est un avis sur le jeu, pas un achat conseillé.",
    "phase": null,
    "etat": null
   },
@@ -734,15 +734,15 @@
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Pour sécuriser les orbes d'âmes.",
-   "conseil": "Tirez sur les orbes pour les confirmer au lieu de tenter une mêlée risquée.",
+   "situation": "Pour prendre les souls des sbires en lane.",
+   "conseil": "Tire sur les sbires puis confirme l'orbe, au lieu de chercher le coup de mêlée.",
    "erreur": "Chercher excessivement le coup de mêlée sur les troopers.",
    "passage": "Instead of just shooting them and confirming the orb.",
    "seconde": 182,
    "vu": null,
    "theme": "lane",
    "importance": 2,
-   "details": "Confirmer l'orbe à distance est beaucoup plus sûr que de s'approcher pour un coup de mêlée qui expose aux punitions.",
+   "details": "Presque chaque coup de mêlée lui a coûté 100 PV ou plus.",
    "pourquoi": "Sécuriser l'économie sans sacrifier sa barre de vie.",
    "phase": null,
    "etat": null
@@ -750,16 +750,16 @@
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Milieu de phase de lane.",
-   "conseil": "Commencez à vider les camps de buffs neutres dès que possible.",
+   "situation": "Fin de phase de lane, à ton rang (Phantom).",
+   "conseil": "Commence à prendre les buffs et à retenir leur délai de retour.",
    "erreur": "Laisser les buffs neutres intacts trop longtemps.",
    "passage": "I'm starting to want you to get buffs down and get those timers down.",
    "seconde": 200,
    "vu": null,
    "theme": "economie",
    "importance": 2,
-   "details": "En tant que Paradox, il est temps de sécuriser les buffs pour lancer les chronomètres de réapparition.",
-   "pourquoi": "Maximiser le gain de souls et de puissance sur la durée.",
+   "details": "Le coach trouve que ce n'est pas difficile à apprendre, mais que ce n'est pas une priorité au début.",
+   "pourquoi": "",
    "phase": null,
    "etat": null
   },
@@ -831,15 +831,15 @@
    "heros": "general",
    "type": "principe",
    "situation": "Tu es en rotation entre deux lanes ou tu as besoin de te soigner sans rentrer à la base.",
-   "conseil": "Apprends par cœur l'emplacement de tous les 'Heal Snacks' (caisses et pots) de la carte.",
+   "conseil": "Apprends où se trouvent les soins de la carte.",
    "erreur": "Négliger les objets destructibles et perdre du temps à retourner à la base pour se soigner.",
    "passage": "learning all the locations would probably take you an hour and it's a huge boost to know them",
    "seconde": 300,
    "vu": null,
    "theme": "economie",
    "importance": 3,
-   "details": "Utilise des ressources comme la carte 3D de Deadshaps ou les vidéos de Boxer. Cela prend quelques heures à mémoriser mais change radicalement ta gestion de lane.",
-   "pourquoi": "Connaître ces emplacements est un boost énorme pour ton économie de souls et ta régénération de vie en mouvement.",
+   "details": "Le coach renvoie à sa vidéo sur les caisses et à une carte 3D interactive. Il estime qu'il faut environ une heure pour les retenir.",
+   "pourquoi": "Tu remontes ta vie sans rentrer à la base.",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
   },
@@ -848,13 +848,13 @@
    "type": "build",
    "situation": "Tu dois décider de ton orientation d'objets après les premiers paliers.",
    "conseil": "Choisis entre un build Spirit ou Weapon en fonction de ce que ta composition d'équipe requiert.",
-   "erreur": "Suivre un build prédéfini sans regarder si ton équipe manque de dégâts de zone ou de contrôle de cible unique.",
+   "erreur": "",
    "passage": "you could honestly play it by ear based on what your comp needs",
    "seconde": 330,
    "vu": null,
    "theme": "build",
    "importance": 2,
-   "details": "Le build Spirit est meilleur pour le 'nuking' (dégâts de zone/burst), tandis que le build Weapon (Carbine) est supérieur pour les duels et isoler des cibles.",
+   "details": "Spirit : si l'équipe manque de burst en spirit ou de force pour le Mid Boss. Le coach juge les deux builds corrects, et précise que Paradox Spirit n'est plus que moyenne au Mid Boss.",
    "pourquoi": "Paradox est polyvalente et doit s'adapter pour combler les manques de son équipe.",
    "phase": "milieu",
    "etat": "peu_importe"
@@ -911,15 +911,15 @@
    "heros": "Paradox",
    "type": "principe",
    "situation": "Tu joues contre Rat King.",
-   "conseil": "N'essaie pas de baser ton jeu sur le Kinetic Carbine contre lui, il est trop difficile à toucher.",
-   "erreur": "Gaspiller le temps de charge du Carbine sur Rat King au lieu de viser des cibles plus statiques.",
+   "conseil": "Ne compte pas sur Kinetic Carbine pour le tuer : vise plutôt ses coéquipiers.",
+   "erreur": "",
    "passage": "you pretty much can never carbine the Racket",
    "seconde": 435,
    "vu": null,
    "theme": "matchup",
    "importance": 2,
-   "details": "La mobilité et les capacités d'esquive de Rat King rendent le tir chargé de Paradox très peu fiable.",
-   "pourquoi": "Le Carbine demande une ligne de vue claire et un temps de charge que Rat King peut facilement punir ou éviter.",
+   "details": "Le coach dit que Rat King est un gros défaut pour un build Carbine, mais que la Carbine reste bonne contre le reste de cette équipe.",
+   "pourquoi": "",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
   },
@@ -927,15 +927,15 @@
    "heros": "Paradox",
    "type": "principe",
    "situation": "L'équipe adverse possède Solomon, Haze, Drifter ou Holiday.",
-   "conseil": "Priorise le build Kinetic Carbine pour punir ces héros.",
-   "erreur": "Ignorer ces cibles prioritaires pour tirer sur des tanks plus résistants.",
+   "conseil": "Le build Kinetic Carbine est un bon choix contre eux.",
+   "erreur": "",
    "passage": "you're into Solomon, Haze, Drifter, Holiday who are all great for Carbine",
    "seconde": 445,
    "vu": null,
    "theme": "matchup",
    "importance": 2,
-   "details": "Ces personnages sont des cibles idéales pour les tirs de précision de Paradox car ils ont souvent des fenêtres de vulnérabilité exploitables.",
-   "pourquoi": "Paradox excelle à 'pick' (attraper) ces héros fragiles ou prévisibles avec son arme chargée.",
+   "details": "Le coach cite Solomon quand il est en l'air, et Haze, qui a peu de vie.",
+   "pourquoi": "",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
   },
@@ -958,16 +958,16 @@
   {
    "heros": "general",
    "type": "mecanique",
-   "situation": "Tu es sous ton Guardian et des rats de Ratnanya t'attaquent alors que tu as de la stamina.",
-   "conseil": "Utilise ton dash pour éliminer rapidement les rats et nettoyer la zone.",
-   "erreur": "Garder sa stamina par peur alors qu'on est en sécurité sous structure.",
+   "situation": "Les rats de Rat King sont sur toi et tu es à ta tour avec de la stamina.",
+   "conseil": "Utilise un dash pour te débarrasser des rats.",
+   "erreur": "",
    "passage": "Dashing off the rats will also help you a bit, you had stamina to burn.",
    "seconde": 465,
    "vu": null,
    "theme": "lane",
    "importance": 1,
-   "details": "Sous ta tour, ta stamina est moins précieuse car tu es protégé. Paradox a ici de la stamina à 'brûler'.",
-   "pourquoi": "Cela évite de prendre des dégâts inutiles et nettoie la lane plus vite.",
+   "details": "Le coach trouve que les joueurs hésitent trop à le faire. Près de sa tour, dépenser cette stamina ne posait pas de problème.",
+   "pourquoi": "",
    "phase": "lane",
    "etat": "peu_importe"
   },
@@ -998,24 +998,24 @@
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Dans l'exemple, une alliée ulte mal et le coach dit que Paradox doit l'aider car l'ennemi va passer derrière elle.",
+   "details": "Une alliée utilise mal son ult. Le coach s'attend à ce que Rat King passe derrière elle pour la tuer.",
    "pourquoi": "Un allié qui rate son ultime devient souvent une cible prioritaire et facile.",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
   },
   {
-   "heros": "Paradox",
+   "heros": "general",
    "type": "mecanique",
-   "situation": "Tu utilises ta compétence 3 (Kinetic Carbine).",
-   "conseil": "Ne te fie pas à l'effet visuel 'plaqué' sur ton personnage pour juger de ta résistance réelle.",
-   "erreur": "Croire qu'on a un bonus d'armure alors que c'est juste l'animation du sort.",
+   "situation": "Tu regardes les effets visibles sur Rat King.",
+   "conseil": "Ne prends pas l'effet de sa troisième compétence pour l'objet Plated Armor.",
+   "erreur": "",
    "passage": "I don't like that his 3 gives the plated effect, it makes me think they have plated.",
    "seconde": 510,
    "vu": null,
    "theme": "reglages",
    "importance": 1,
-   "details": "L'effet visuel de la compétence ressemble à celui de l'objet Plated Armor, ce qui peut porter à confusion lors de l'analyse des stats.",
-   "pourquoi": "C'est un indicateur visuel de la compétence, pas un buff d'armure passif.",
+   "details": "Les deux effets se ressemblent. Le coach s'y trompe lui-même et vérifie ses objets.",
+   "pourquoi": "",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
   },
@@ -1070,16 +1070,16 @@
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Tu es en plein combat de tir et un allié se place devant toi.",
-   "conseil": "Décale-toi latéralement pour retrouver une ligne de vue claire et éviter que ton allié ne bloque tes projectiles.",
-   "erreur": "Continuer à tirer dans le dos de son allié.",
+   "situation": "Tu tires sur un ennemi et un autre ennemi se met devant.",
+   "conseil": "Rien à corriger ici : ton tir a été pris par quelqu'un d'autre.",
+   "erreur": "",
    "passage": "It's a tragedy that Holiday jumped in front.",
    "seconde": 580,
    "vu": null,
    "theme": "positionnement",
    "importance": 1,
-   "details": "Holliday saute devant Paradox, ce qui gâche ses tirs. C'est un manque de coordination spatiale.",
-   "pourquoi": "Les alliés ont des collisions qui bloquent les tirs alliés dans Deadlock.",
+   "details": "Holliday, une ennemie, saute devant la cible. Le coach aime l'idée du joueur et dit que ce n'est pas sa faute.",
+   "pourquoi": "",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
   },
@@ -1565,22 +1565,6 @@
   },
   {
    "heros": "general",
-   "type": "mecanique",
-   "situation": "Tu vois un message 'slot locked' alors que tu as assez d'âmes.",
-   "conseil": "Ignore ce bug visuel s'il apparaît, c'est un glitch connu qui n'empêche pas réellement l'achat.",
-   "erreur": "S'arrêter de jouer ou paniquer à cause d'une interface qui ne se met pas à jour correctement.",
-   "passage": "Fix this fucking glitch where it says slot locked if you don't have the souls.",
-   "seconde": 1205,
-   "vu": null,
-   "theme": "reglages",
-   "importance": 1,
-   "details": "Le coach exprime sa frustration face à ce bug qui indique que les slots sont verrouillés sans raison.",
-   "pourquoi": "Pour ne pas perdre de temps en boutique à essayer de comprendre un problème qui n'existe pas.",
-   "phase": "toute_la_partie",
-   "etat": "peu_importe"
-  },
-  {
-   "heros": "general",
    "type": "principe",
    "situation": "Tu vois un groupe d'ennemis regroupés et tu as toutes tes capacités.",
    "conseil": "Ne saute pas aveuglément au milieu des ennemis sans un plan de sortie ou un soutien immédiat.",
@@ -1606,24 +1590,8 @@
    "vu": null,
    "theme": "combat",
    "importance": 3,
-   "details": "L'ultime a environ 78 secondes de cooldown à ce stade. Il vaut mieux l'utiliser pour sécuriser un avantage que de le garder indéfiniment.",
+   "details": "Son ult avait environ 78 secondes de recharge. Le coach nuance : ce n'est pas vrai pour toutes les compétences, mais à cette durée, oui.",
    "pourquoi": "Il est préférable d'être safe et d'utiliser l'utilitaire plutôt que de rater un kill ou de mourir en essayant d'économiser un sort.",
-   "phase": "toute_la_partie",
-   "etat": "peu_importe"
-  },
-  {
-   "heros": "Paradox",
-   "type": "mecanique",
-   "situation": "Tu es à distance et tu charges ta Kinetic Carbine.",
-   "conseil": "Utilise le temps de charge pour te repositionner ou vérifier la minimap plutôt que de rester immobile.",
-   "erreur": "Rester statique pendant la visée, ce qui facilite les headshots adverses.",
-   "passage": "Always better to be safe and use the utility.",
-   "seconde": 1245,
-   "vu": null,
-   "theme": "combat",
-   "importance": 2,
-   "details": "La Kinetic Carbine permet de poke de loin, mais Paradox doit rester mobile pour ne pas être une cible facile.",
-   "pourquoi": "L'immobilité est la cause principale de mort contre des héros comme Grey Talon ou Vindicta.",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
   },
@@ -1670,24 +1638,8 @@
    "vu": null,
    "theme": "economie",
    "importance": 2,
-   "details": "Si personne ne farme une zone spécifique de la carte pendant plusieurs minutes, c'est de l'or perdu pour l'équipe.",
+   "details": "Le coach voit deux façons de penser : en solo queue, prendre pour soi n'est pas un mal ; mais il faut aussi créer des actions. Si un camp de ton côté attend depuis 5 minutes et que personne ne le prend, prends-le.",
    "pourquoi": "En solo queue, maximiser ton propre farm est souvent la clé pour porter la partie (carry).",
-   "phase": "milieu",
-   "etat": "peu_importe"
-  },
-  {
-   "heros": "Paradox",
-   "type": "build",
-   "situation": "Tu veux maximiser l'impact de tes sorts de zone ou de ton ultime.",
-   "conseil": "Considère l'achat de Mystic Reverb pour ajouter des effets supplémentaires à tes capacités.",
-   "erreur": "Se concentrer uniquement sur les dégâts d'arme et oublier la puissance des sorts sur Paradox.",
-   "passage": "Mystic Reverb... that seems smart.",
-   "seconde": 1328,
-   "vu": null,
-   "theme": "build",
-   "importance": 2,
-   "details": "L'objet est montré dans la boutique à ce moment précis comme un choix viable pour le build.",
-   "pourquoi": "Il augmente la puissance spirituelle et l'utilité de tes compétences en combat.",
    "phase": "milieu",
    "etat": "peu_importe"
   },
@@ -1710,15 +1662,15 @@
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Tu joues un héros capable de burst ou d'isoler une cible (Paradox, Haze, Holiday).",
-   "conseil": "Reste hors de la vision ennemie (off-vision) pour créer une pression psychologique sur toute la carte.",
-   "erreur": "Se montrer inutilement sur une lane pour tuer deux troopers, révélant ainsi ta position à toute l'équipe adverse.",
+   "situation": "Tu joues un héros qui attrape les cibles isolées (Paradox, Holliday).",
+   "conseil": "Passe hors de la vue des ennemis, après leur avoir montré au moins une fois que tu peux les attraper.",
+   "erreur": "Se montrer tout le temps sur une side lane.",
    "passage": "Every time a Paradox with ult is off vision, it creates passive pressure.",
    "seconde": 1380,
    "vu": null,
    "theme": "positionnement",
    "importance": 3,
-   "details": "Chaque fois qu'un héros dangereux n'est pas visible sur la minimap, l'ennemi doit jouer avec prudence de peur d'un gank.",
+   "details": "Ils ne savent plus s'ils peuvent être pris dans leur jungle. S'ils ne t'ont jamais vu le faire, ils s'habituent et avancent.",
    "pourquoi": "Cela réduit la pression sur tes alliés et force les adversaires à abandonner des positions agressives.",
    "phase": "milieu",
    "etat": "peu_importe"
@@ -1726,16 +1678,16 @@
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Tu joues un héros avec un sort de contrôle puissant (Lasso, Swap, Sleep).",
-   "conseil": "Coordonne tes mouvements avec un allié qui possède de gros dégâts de zone (AoE).",
-   "erreur": "Tenter des 'picks' en solo dans la jungle adverse sans aucune assistance à proximité.",
+   "situation": "Tu joues un héros qui attrape les cibles isolées et ton ult est prêt.",
+   "conseil": "Appelle un ou deux alliés et allez chercher un kill dans leur jungle.",
+   "erreur": "",
    "passage": "Hey Seven come with me, Danny come with me, let's go look for an invade.",
    "seconde": 1395,
    "vu": null,
    "theme": "macro",
    "importance": 2,
-   "details": "Le coach suggère de demander à un Seven ou un Deadman Danny de venir avec toi pour un invade.",
-   "pourquoi": "Isoler une cible ne sert à rien si tu n'as pas les dégâts pour la tuer instantanément.",
+   "details": "Le coach donne l'exemple d'un camp ennemi réapparu : quelqu'un viendra le prendre.",
+   "pourquoi": "",
    "phase": "milieu",
    "etat": "peu_importe"
   },
@@ -1773,22 +1725,6 @@
   },
   {
    "heros": "Paradox",
-   "type": "build",
-   "situation": "Tu as besoin de plus de dégâts sur la durée pour achever tes cibles.",
-   "conseil": "Prends Spirit Burn pour ajouter des dégâts de brûlure spirituelle à tes compétences.",
-   "erreur": "Manquer de dégâts de finition sur des cibles qui s'échappent avec très peu de vie.",
-   "passage": "Spirit Burn purchased.",
-   "seconde": 1460,
-   "vu": null,
-   "theme": "build",
-   "importance": 1,
-   "details": "L'objet est acheté juste après la réapparition pour renforcer le burst spirituel.",
-   "pourquoi": "Cela aide à compenser le manque de dégâts bruts si l'ennemi survit au combo initial.",
-   "phase": "milieu",
-   "etat": "peu_importe"
-  },
-  {
-   "heros": "Paradox",
    "type": "mecanique",
    "situation": "Tu es à 43 minutes de jeu et tu n'as utilisé ton Paradoxical Swap que 12 fois.",
    "conseil": "Utilise ton Paradoxical Swap beaucoup plus souvent pour créer des opportunités.",
@@ -1798,7 +1734,7 @@
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Le coach note une moyenne d'une utilisation toutes les 3 minutes, ce qui laisse de trop longs moments d'inactivité pour cette compétence clé.",
+   "details": "12 fois en 43 minutes. Le coach trouve que ce n'est pas catastrophique, mais que ça pourrait être plus.",
    "pourquoi": "C'est l'un des outils de pick les plus puissants du jeu.",
    "phase": "fin",
    "etat": "peu_importe"
@@ -1806,16 +1742,16 @@
   {
    "heros": "Paradox",
    "type": "principe",
-   "situation": "Tu as une excellente mobilité et tu aimes push les side lanes.",
-   "conseil": "Adopte un style de jeu proche de Pocket : sois 'greedy' sur les side lanes pour attirer l'attention, mais rejoins vite ton équipe pour les teamfights.",
+   "situation": "Tu aimes farmer les side lanes et arriver ensuite dans les combats.",
+   "conseil": "Regarde du côté de Pocket : ce style lui va mieux qu'à Paradox.",
    "erreur": "",
    "passage": "I think your playstyle wants to play Pocket. The greedy side lane but also be in teamfights.",
    "seconde": 1542,
    "vu": null,
    "theme": "positionnement",
    "importance": 3,
-   "details": "Paradox possède la mobilité nécessaire pour farmer loin et revenir rapidement grâce à ses sorts et sa vitesse.",
-   "pourquoi": "Cela maximise ton économie tout en maintenant une pression constante sur la carte.",
+   "details": "Le coach le redit à la fin : les side lanes ne vont pas au kit de Paradox.",
+   "pourquoi": "",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
   },
@@ -1854,32 +1790,16 @@
   {
    "heros": "Paradox",
    "type": "build",
-   "situation": "Tu as besoin de sustain en fin de partie.",
-   "conseil": "Achète Siphon, mais n'oublie pas de prioriser des items de dégâts plus spécifiques à Paradox ensuite.",
+   "situation": "Tu as un build Carbine en fin de partie et tu hésites sur l'objet suivant.",
+   "conseil": "Siphon Bullets est un bon choix ici.",
    "erreur": "",
    "passage": "I don't dislike Siphon, I just think there's more Paradox damage items.",
    "seconde": 1595,
    "vu": null,
    "theme": "build",
    "importance": 1,
-   "details": "Le joueur achète Siphon à 26:30. Le coach valide mais cherche des alternatives plus offensives.",
-   "pourquoi": "Siphon donne de la survie, mais Paradox a besoin de burst pour être efficace.",
-   "phase": "fin",
-   "etat": "peu_importe"
-  },
-  {
-   "heros": "Paradox",
-   "type": "build",
-   "situation": "Tu cherches à augmenter ton burst en late game.",
-   "conseil": "Envisage l'achat de Lucky Shot pour Paradox.",
-   "erreur": "",
-   "passage": "Lucky Shot and shit no? I think I'm getting the Shiv build conflated.",
-   "seconde": 1600,
-   "vu": null,
-   "theme": "build",
-   "importance": 2,
-   "details": "Lucky Shot permet de proc des dégâts massifs sur les tirs de Kinetic Carbine.",
-   "pourquoi": "Cela peut transformer un tir de poke en un one-shot potentiel.",
+   "details": "Le coach hésite, cherche mieux, puis conclut que c'est bien Siphon dans cette partie.",
+   "pourquoi": "",
    "phase": "fin",
    "etat": "peu_importe"
   },
@@ -2006,7 +1926,7 @@
    "vu": null,
    "theme": "macro",
    "importance": 3,
-   "details": "À 29:45, après des kills, le coach suggère de bouger vers le centre de la carte.",
+   "details": "Le coach aime le choix du Walker du milieu après les kills, puis voudrait voir l'équipe aller vers le Rift.",
    "pourquoi": "Transformer des kills en avantages structurels ou en buffs permanents est la clé pour finir la partie.",
    "phase": "fin",
    "etat": "devant"
@@ -2046,32 +1966,32 @@
   {
    "heros": "general",
    "type": "principe",
-   "situation": "Le Rejuvenator (Mid Boss) est sur le point d'apparaître au centre de la carte.",
-   "conseil": "Sois présent avec toute ton équipe exactement au moment où l'objectif spawn.",
+   "situation": "Un Rift va s'ouvrir et l'équipe vient de faire un kill.",
+   "conseil": "Soyez sur place au moment où il s'ouvre.",
    "erreur": "Ne pas être sur le point de spawn du Rift à l'apparition.",
    "passage": "Your team not being on this Rift on spawn feels really bad.",
    "seconde": 1815,
    "vu": null,
    "theme": "objectifs",
    "importance": 3,
-   "details": "Arriver en retard permet à l'ennemi de sécuriser la zone ou de commencer l'objectif sans contestation.",
-   "pourquoi": "C'est l'objectif le plus important du late game.",
+   "details": "Le coach regrette que l'équipe n'y soit pas : elle pouvait le prendre pendant qu'un ennemi était mort.",
+   "pourquoi": "",
    "phase": "fin",
    "etat": "peu_importe"
   },
   {
-   "heros": "Paradox",
+   "heros": "general",
    "type": "mecanique",
-   "situation": "Tu utilises Specter Rush (3) pour engager ou te déplacer.",
-   "conseil": "Augmente la durée de ton Specter Rush en utilisant tes autres compétences pendant l'effet.",
+   "situation": "Une ennemie utilise Spectre Rush.",
+   "conseil": "Attends-toi à ce que l'effet dure plus longtemps que prévu.",
    "erreur": "",
    "passage": "She could increase the duration of that Specter Rush... 6.4s.",
    "seconde": 1845,
    "vu": null,
    "theme": "combat",
    "importance": 1,
-   "details": "La durée peut être étendue jusqu'à 6.4 secondes si tu gères bien tes casts.",
-   "pourquoi": "Cela maximise ta mobilité et tes opportunités de dégâts.",
+   "details": "Le coach lit 6,4 secondes et pense qu'elle l'a prolongé avec une autre compétence. Il n'en est pas sûr.",
+   "pourquoi": "",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
   },
@@ -2086,8 +2006,8 @@
    "vu": "Le joueur utilise son ultime Swap alors qu'il est positionné trop près de l'action, ce qui nuit à l'efficacité du placement de l'ennemi.",
    "theme": "positionnement",
    "importance": 3,
-   "details": "Si tu es trop proche de la zone où tu veux envoyer l'ennemi, l'échange de position est moins punitif pour lui.",
-   "pourquoi": "Un Swap lointain garantit que l'ennemi est totalement hors de position et incapable de s'échapper rapidement.",
+   "details": "Trop près, le Swap n'amène pas l'ennemi assez loin du pit. Avec un peu plus de recul, l'équipe était presque sûre de prendre le Rejuvenator.",
+   "pourquoi": "",
    "phase": "fin",
    "etat": "peu_importe"
   },
@@ -2096,14 +2016,14 @@
    "type": "mecanique",
    "situation": "Tu viens de réussir un Swap et l'ennemi est maintenant dans une position désavantageuse.",
    "conseil": "Ne fais pas de Parry immédiatement après avoir swappé l'ennemi.",
-   "erreur": "Appuyer sur Parry par réflexe après l'Ult.",
+   "erreur": "",
    "passage": "No reason to parry here, you swapped him out of pit.",
    "seconde": 1907,
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "L'ennemi est souvent trop désorienté ou loin pour te frapper au corps à corps tout de suite.",
-   "pourquoi": "Le Parry te bloque dans une animation inutile alors que tu devrais tirer ou te repositionner.",
+   "details": "Le Swap vient d'envoyer l'ennemi hors du pit : il ne peut plus te frapper.",
+   "pourquoi": "",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
   },
@@ -2127,15 +2047,15 @@
    "heros": "general",
    "type": "mecanique",
    "situation": "Tu tentes de semer un poursuivant en passant par une porte de bâtiment.",
-   "conseil": "Assure-toi que la porte se ferme bien derrière toi pour bloquer la ligne de vue et le passage.",
-   "erreur": "Négliger la fermeture des portes lors d'une fuite.",
+   "conseil": "Quand The Doorman est avec toi, passe sa porte et vérifie qu'elle se referme.",
+   "erreur": "",
    "passage": "Why does he not close the door? Oh, you could have gotten hyperline there.",
    "seconde": 1950,
    "vu": null,
    "theme": "mouvement",
    "importance": 1,
-   "details": "Dans la vidéo, la porte reste ouverte, ce qui permet à l'ennemi de continuer la poursuite sans encombre.",
-   "pourquoi": "Les portes sont des éléments de décor interactifs qui peuvent sauver ta vie.",
+   "details": "Le coach se demande pourquoi l'allié n'a pas fermé la porte.",
+   "pourquoi": "",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
   },
@@ -2143,14 +2063,14 @@
    "heros": "general",
    "type": "principe",
    "situation": "Tu défends ton Patron contre une équipe entière.",
-   "conseil": "Privilégie les dégâts constants à distance (poke) plutôt que de chercher des actions risquées au corps à corps.",
-   "erreur": "Plonger dans la mêlée et mourir prématurément.",
+   "conseil": "Fais des dégâts de loin, et rentre te soigner dès que tu es à la moitié de ta vie.",
+   "erreur": "",
    "passage": "I like that you're playing for damage.",
    "seconde": 1980,
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "Paradox utilise les hauteurs et les escaliers pour rester en sécurité tout en punissant les ennemis qui s'approchent du Patron.",
+   "details": "Le coach aime que le joueur joue pour les dégâts, mais il serait déjà rentré au spawn : une ou deux morts ici font perdre la partie.",
    "pourquoi": "Ta survie est la priorité absolue pour maintenir la défense.",
    "phase": "fin",
    "etat": "derriere"
@@ -2182,8 +2102,8 @@
    "vu": null,
    "theme": "positionnement",
    "importance": 2,
-   "details": "Cela force l'ennemi à subir les dégâts de la zone de spawn et permet à tes alliés tout juste réapparus de le fondre instantanément.",
-   "pourquoi": "C'est une utilisation défensive extrêmement puissante du Swap.",
+   "details": "Prépare d'abord tes compétences dans ton spawn, puis échange ta place avec l'ennemi.",
+   "pourquoi": "Il arrive au milieu de tout ce que tu as posé.",
    "phase": "fin",
    "etat": "derriere"
   },
@@ -2255,33 +2175,17 @@
    "heros": "Paradox",
    "type": "mecanique",
    "situation": "Tu hésites à utiliser ton Swap car tu n'es pas certain que cela mènera à un kill.",
-   "conseil": "Utilise ton Swap systématiquement pour tenter des combos, même si tu as un doute.",
+   "conseil": "Si tu ne sais pas si ton Swap est nécessaire pour tuer, utilise-le, puis demande-toi après s'il le fallait.",
    "erreur": "Avoir peur de 'gâcher' son Swap.",
    "passage": "Don't be afraid to use your swap... just use it to kill them 100% and then figure out if you needed to after.",
    "seconde": 2090,
    "vu": null,
    "theme": "combat",
    "importance": 2,
-   "details": "C'est en testant les limites de ton ultime que tu apprendras quand il est réellement efficace.",
+   "details": "",
    "pourquoi": "L'expérience directe est le meilleur moyen de maîtriser le timing et la portée du Swap.",
    "phase": "toute_la_partie",
    "etat": "peu_importe"
-  },
-  {
-   "heros": "general",
-   "type": "principe",
-   "situation": "Lors de l'évaluation du rôle d'un héros dans la composition.",
-   "conseil": "Distinguez les héros s'appuyant sur les dégâts d'arme (M1) des héros utilitaires ou actifs.",
-   "erreur": "Traiter Paradox comme un pur carry de dégâts d'arme statique.",
-   "passage": "A hero that relies on gun damage, like Wraith, Seven, or Infernus.",
-   "seconde": 2101,
-   "vu": null,
-   "theme": "combat",
-   "importance": 2,
-   "details": "Le coach cite Wraith, Seven et Infernus comme des exemples de héros dont l'impact principal provient des dégâts de leur arme de base.",
-   "pourquoi": "Cela détermine si le joueur peut se permettre de se concentrer sur le farm ou s'il doit chercher l'engagement immédiat.",
-   "phase": null,
-   "etat": null
   },
   {
    "heros": "Paradox",

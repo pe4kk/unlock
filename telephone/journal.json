@@ -2,9 +2,9 @@
   "titre": "Progresse en lane et en macro",
   "popup": "Elle arrive environ 35 secondes après ta mort : qui t'a tué, l'erreur, et quoi faire. Image de test.",
   "a_voir": [
-    ["Avant 2 minutes : sbires, orbes et tirs de loin", "Lane, les toutes premières minutes"],
-    ["Une structure vaut plus qu'un kill", "Macro, quoi faire après un combat gagné"],
-    ["Attaque le côté où ils ne sont pas", "Macro, sur la vraie carte du jeu"]
+    ["Les deux premières minutes : sbires et orbes", "Lane, les toutes premières minutes"],
+    ["Après un combat gagné, prendre une structure", "Macro, quoi faire après un combat gagné"],
+    ["Prendre quelque chose du côté où ils ne sont pas", "Macro, sur la vraie carte du jeu"]
   ],
   "file": 0,
   "jours": [
@@ -12,6 +12,9 @@
       "jour": "2026-12-31",
       "resume": "Deux parties de MikaelS sur Paradox, les patchs de décembre, et une quinzaine de conseils complétés ou corrigés. Les reviews ont été vérifiées sur 268 parties, puis corrigées.",
       "points": [
+        ["Les conseils sont triés et réécrits", "158 deviennent 125, en phrases plus simples. Ceux qui disaient la même chose sont réunis."],
+        ["Chaque conseil dit ce qui l'appuie", "mesuré dans des parties, donné par plusieurs joueurs, ou par une seule source."],
+        ["Dix vidéos revues", "87 notes corrigées et 13 retirées, avec les conseils qui en venaient. Tous sont relus avec les notes de patch jusqu'au 22 décembre."],
         ["Un Walker laissé n'est plus toujours un reproche", "le replay dit si une de tes waves pouvait y arriver à temps. Si non, le reproche disparaît. Sans replay, la review dit qu'elle ne sait pas."],
         ["Les sbires se voient dans les scènes rejouées", "pour les scènes de structure, quand le replay a été lu."],
         ["Ton farm se compare selon ta lane", "aux joueurs Eternus sortis de lane dans le même état, avec le même héros. Les kills ont leur ligne, pour ne pas les prendre pour du farm."],
@@ -156,8 +159,8 @@
     ["Un bilan de lane à 9 minutes", "souls, sbires et morts face à tes adversaires directs"]
   ],
   "nouveaux": [
-    ["Retarde ta wave avec ta peinture", "Violet, corrigé après le patch de novembre"],
-    ["Pour fuir, prends de la hauteur", "Combats, complété avec trois passages"],
-    ["En défense de base, ne mourez pas un par un", "Macro, une remontée de 20 000 souls"]
+    ["Retarder ta wave avec la peinture quand tu es en avance", "Violet, corrigé après le patch de novembre"],
+    ["Fuir en hauteur", "Combats, complété avec trois passages"],
+    ["Défendre la base tous ensemble", "Macro, une remontée de 20 000 souls"]
   ]
 }

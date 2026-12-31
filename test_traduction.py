@@ -44,7 +44,7 @@ class Dictionnaire(unittest.TestCase):
             "Sur la lane jaune, côté ennemi": "In the yellow lane, on the enemy side",
             "Seul contre 2 chez eux": "Alone against 2 on their side",
             "1\u202f600 souls non dépensées": "1,600 unspent souls",
-            "À lire après : Une structure vaut plus qu'un kill": "Read later: A structure is worth more than a kill",
+            "À lire après : Après un combat gagné, prendre une structure": "Read later: After a won fight, take a structure",
             "À 3 contre 5. Vous aviez 13 % de chances de le gagner : vous étiez moins nombreux. 3 morts chez vous, 0 chez eux.":
                 "3 against 5. You had a 13% chance of winning it: you were outnumbered. 3 deaths on your side, 0 on theirs.",
             "de 25:00 à 30:00, vos 3\u202f200 souls de retard deviennent 3\u202f900 d'avance.": "from 25:00 to 30:00, your 3,200 soul deficit turns into a 3,900 soul lead."})

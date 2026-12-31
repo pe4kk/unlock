@@ -1,51 +1,51 @@
 # Violet
 
-## 1. Débloque Still Life, puis Living Ink, puis Flow State
+## 1. Ordre des compétences : Still Life, Living Ink, Flow State
 
-*Général*
+*Général · Une seule source*
 
-Prends-les dans cet ordre, puis monte Living Ink au maximum avant les autres.
+Débloque-les dans cet ordre, puis améliore Living Ink au maximum avant les autres.
 
-**Erreur fréquente :** Une fois les trois débloquées, améliorer autre chose avant Living Ink.
+**Erreur fréquente :** Améliorer autre chose avant Living Ink une fois les trois débloquées.
 
 ▶ [Violet Guide in 3 Minutes (3 Minute Deadlock), 1:48](https://www.youtube.com/watch?v=lz40rN-cGrY&t=108s)  
 
-## 2. En lane : les sbires au tir, le héros aux tirs renforcés
+## 2. En lane, garder les tirs renforcés pour le héros
 
-*Général*
+*Général · Une seule source*
 
-Achève les sbires avec ton arme, et garde tes tirs renforcés (« Empower ») pour piquer le héros d'en face.
+Achève les sbires avec ton arme normale, et tire sur le héros quand « Empower » est actif.
 
-**Détails :** Empower, c'est ta touche 1 (Living Ink) : tes 3 prochaines balles se guident et font plus mal. Chaque balle qui touche un héros recharge un peu toutes tes compétences.
+**Détails :** Empower vient de ta touche 1 (Living Ink) : tes 3 prochaines balles se guident et font plus mal. Chaque balle qui touche un héros recharge un peu toutes tes compétences.
 
-**Erreur fréquente :** Dépenser tes tirs renforcés sur les sbires.
+**Erreur fréquente :** Utiliser tes tirs renforcés sur les sbires.
 
 **Corrige :** sbires tués à 9 min, souls à 9 min
 
 ▶ [Violet Guide in 3 Minutes (3 Minute Deadlock), 2:10](https://www.youtube.com/watch?v=lz40rN-cGrY&t=130s)  
 
-## 3. Retarde ta wave avec ta peinture
+## 3. Retarder ta wave avec la peinture quand tu es en avance
 
-*Avancé*
+*Avancé · Une seule source*
 
-Tu as de l'avance en lane ? Peins juste devant tes sbires, près de ton Guardian : ils perdent environ 6 secondes. Place-toi devant la wave.
+Peins juste devant tes sbires, près de ton Guardian, au dernier moment : ils perdent environ 6 secondes. Place-toi devant ta wave.
 
-**Détails :** Depuis le patch du 26 novembre, tes sbires de mêlée cassent la peinture en cinq coups : elle retarde la wave, elle ne la bloque plus. Pose-la au dernier moment. La vidéo date d'avant. À l'inverse, si tu veux frapper le Guardian, pousse.
+**Détails :** L'ennemi doit s'avancer pour prendre ses souls. Depuis le patch du 26 novembre, tes sbires de mêlée cassent la peinture en cinq coups : elle retarde la wave, elle ne la bloque plus. La vidéo date d'avant. Si tu veux frapper le Guardian, pousse plutôt.
 
-**Erreur fréquente :** Pousser ta wave quand tu gagnes : il farme à l'abri sous son Guardian.
+**Erreur fréquente :** Pousser ta wave sans attaquer le Guardian : il farme à l'abri.
 
 **Corrige :** souls à 9 min, sbires tués à 9 min
 
 ▶ [VIOLET movement tech (pinnkpawz), 7:55](https://www.youtube.com/watch?v=WXtUARTbHW8&t=475s)  
 ▶ [VIOLET movement tech (pinnkpawz), 8:15](https://www.youtube.com/watch?v=WXtUARTbHW8&t=495s)  
 
-## 4. Cherche les combats, surtout lane gagnée
+## 4. Lane gagnée : rejoindre les combats de ton équipe
 
-*Intermédiaire*
+*Intermédiaire · Mesuré dans des parties*
 
-Pousse ta wave, puis va te battre avec ton équipe. Combat gagné ? Prenez tout de suite une structure.
+Pousse ta wave, puis va te battre avec tes alliés. Après un combat gagné, prenez une structure.
 
-**Détails :** Vérifié sur 164 parties de 23 des meilleures Violet, toutes avec une lane gagnée. De 9 à 20 min, elles sont dans 53 % des kills de leur équipe, contre 48 % pour les autres héros dans le même cas, et prennent moins de jungle que leurs coéquipiers. Celles qui restent le plus souvent seules gagnent 50 % de leurs parties, les autres 69 %.
+**Détails :** Dans 164 parties de 23 des meilleures Violet, toutes avec une lane gagnée, elles sont de 9 à 20 minutes dans 53 % des kills de leur équipe, contre 48 % pour les autres héros dans le même cas. Celles qui restent le plus souvent seules gagnent 50 % de leurs parties, les autres 69 %. C'est un lien, pas une preuve.
 
 **Erreur fréquente :** Rester seul à farmer la jungle quand tu es en avance.
 
@@ -53,75 +53,72 @@ Pousse ta wave, puis va te battre avec ton équipe. Combat gagné ? Prenez tout 
 
 ▶ [The Only Lane Guide (Shotty), 15:51](https://www.youtube.com/watch?v=SNmByf4pHHs&t=951s)  
 
-## 5. Cache-toi de leur ult derrière ta peinture
+## 5. Bloquer l'ult de Haze, Bebop ou Lash avec ta peinture
 
-*Général*
+*Général · Une seule source*
 
-Haze, Bebop ou Lash lance son ult ? Peins un mur entre lui et toi avec Living Ink.
+Quand l'un d'eux lance son ult, peins un mur entre lui et toi avec Living Ink.
 
-**Détails :** Ces ults ont besoin de te voir. Contre Lash, qui est en l'air, peins au-dessus de ta tête.
+**Détails :** Ces ults ont besoin de te voir. Lash est en l'air : contre lui, peins au-dessus de ta tête.
 
-**Erreur fréquente :** Courir tout droit : ils te gardent en vue et tu prends tout.
+**Erreur fréquente :** Courir tout droit en restant visible.
 
 **Corrige :** morts
 
 ▶ [VIOLET movement tech (pinnkpawz), 7:30](https://www.youtube.com/watch?v=WXtUARTbHW8&t=450s)  
-▶ [VIOLET movement tech (pinnkpawz), 7:40](https://www.youtube.com/watch?v=WXtUARTbHW8&t=460s)  
 ▶ [VIOLET movement tech (pinnkpawz), 7:45](https://www.youtube.com/watch?v=WXtUARTbHW8&t=465s)  
 
-## 6. Ferme la porte derrière toi avec ta peinture
+## 6. Peindre en travers d'une porte pour ralentir un poursuivant
 
-*Général*
+*Général · Une seule source*
 
-On te poursuit ? Passe la porte, puis peins en travers. Il doit s'arrêter pour la casser d'un coup de mêlée.
+Passe la porte, puis peins derrière toi avec Living Ink : il doit s'arrêter pour casser la peinture d'un coup de mêlée.
 
-**Détails :** Ça marche aussi en haut d'une corde. Face à une autre Violet, un seul coup de mêlée suffit pour passer.
+**Détails :** Cela marche aussi en haut d'une corde. Une autre Violet passe avec un seul coup de mêlée.
 
 **Erreur fréquente :** Continuer tout droit sans rien poser derrière toi.
 
 **Corrige :** morts
 
 ▶ [VIOLET movement tech (pinnkpawz), 7:10](https://www.youtube.com/watch?v=WXtUARTbHW8&t=430s)  
-▶ [VIOLET movement tech (pinnkpawz), 7:20](https://www.youtube.com/watch?v=WXtUARTbHW8&t=440s)  
 ▶ [VIOLET movement tech (pinnkpawz), 8:40](https://www.youtube.com/watch?v=WXtUARTbHW8&t=520s)  
 
-## 7. Flow State : dash, slide, puis lance-la devant toi
+## 7. Lancer Flow State après un dash et un slide
 
-*Général*
+*Général · Une seule source*
 
-Pars d'un dash, glisse, puis lance Flow State. Reste sur la peinture verte : tu glisses plus vite et plus loin.
+Pars d'un dash, glisse, puis lance Flow State devant toi. Reste sur la peinture verte : tu glisses plus vite et plus loin.
 
-**Détails :** Le pinceau suit ta caméra. Il part trop loin ? Un demi-tour très rapide le ramène vers toi. La peinture accélère aussi tes alliés.
+**Détails :** Le pinceau suit ta caméra. S'il part trop loin, un demi-tour rapide le ramène vers toi. La peinture accélère aussi tes alliés.
 
 **Erreur fréquente :** La lancer à l'arrêt, puis courir derrière.
 
 **Corrige :** participation aux kills
 
 ▶ [VIOLET movement tech (pinnkpawz), 0:33](https://www.youtube.com/watch?v=WXtUARTbHW8&t=33s)  
-▶ [VIOLET movement tech (pinnkpawz), 0:26](https://www.youtube.com/watch?v=WXtUARTbHW8&t=26s)  
 ▶ [VIOLET movement tech (pinnkpawz), 1:04](https://www.youtube.com/watch?v=WXtUARTbHW8&t=64s)  
 
-## 8. Tu descends d'une zipline ? Enchaîne avec Flow State
+## 8. Quitter une zipline avec Flow State
 
-*Intermédiaire*
+*Intermédiaire · Une seule source*
 
-Quitte la zipline d'un dash vers le bas, et lance Flow State en même temps.
+Descends de la zipline d'un dash vers le bas, et lance Flow State en même temps.
 
-**Détails :** La vitesse de la chute te garde collé au pinceau dès le départ.
+**Détails :** La vitesse de la chute te garde près du pinceau dès le départ.
 
-**Erreur fréquente :** Te laisser tomber, puis repartir de zéro.
+**Erreur fréquente :** Te laisser tomber, puis repartir à l'arrêt.
 
 ▶ [VIOLET movement tech (pinnkpawz), 1:22](https://www.youtube.com/watch?v=WXtUARTbHW8&t=82s)  
 
-## 9. Rebondis sur ta propre peinture
+## 9. Rebondir sur ta peinture (Pawboost)
 
-*Avancé*
+*Avancé · Une seule source*
 
 Dash, saute, et peins en arc devant toi puis au-dessus de ta tête. Saute au moment où tu touches la peinture.
 
-**Détails :** On l'appelle Pawboost. Commence à peindre au moment du saut : la peinture met un instant à devenir solide. Un bruit de saut contre un mur veut dire que c'est réussi.
+**Détails :** Commence à peindre au moment du saut : la peinture met un instant à devenir solide. Il existe deux boosts qui marchent, un avec le bruit d'un saut contre un mur et un sans bruit.
 
-**Erreur fréquente :** Peindre trop loin ou trop bas : tu passes à travers, ou tu ne la touches jamais.
+**Erreur fréquente :** Peindre trop loin, et te poser sur une peinture déjà solide, ou trop bas, et ne pas la toucher.
 
 ▶ [VIOLET movement tech (pinnkpawz), 2:25](https://www.youtube.com/watch?v=WXtUARTbHW8&t=145s)  
 ▶ [VIOLET movement tech (pinnkpawz), 2:43](https://www.youtube.com/watch?v=WXtUARTbHW8&t=163s)  
@@ -129,15 +126,15 @@ Dash, saute, et peins en arc devant toi puis au-dessus de ta tête. Saute au mom
 ▶ [VIOLET movement tech (pinnkpawz), 3:38](https://www.youtube.com/watch?v=WXtUARTbHW8&t=218s)  
 ▶ [VIOLET movement tech (pinnkpawz), 3:10](https://www.youtube.com/watch?v=WXtUARTbHW8&t=190s)  
 
-## 10. Plus de stamina ? Saute sur ta peinture
+## 10. Sauter sur ta peinture quand tu n'as plus de stamina
 
-*Avancé*
+*Avancé · Une seule source*
 
-Garde le pinceau vers le bas, sous tes pieds ou derrière toi, et saute dessus dès qu'il est solide.
+Garde le pinceau vers le bas, sous tes pieds ou derrière toi, et saute dessus dès que la peinture est solide.
 
 **Détails :** Pour monter très haut avec Warp Stone : regarde le sol, peins, regarde en haut, puis utilise-la sans lâcher la peinture.
 
-**Erreur fréquente :** Peindre devant toi : tu passes à travers.
+**Erreur fréquente :** Peindre devant toi : tu ne peux pas rebondir dessus.
 
 **Corrige :** morts
 
@@ -146,13 +143,13 @@ Garde le pinceau vers le bas, sous tes pieds ou derrière toi, et saute dessus d
 ▶ [VIOLET movement tech (pinnkpawz), 5:00](https://www.youtube.com/watch?v=WXtUARTbHW8&t=300s)  
 ▶ [VIOLET movement tech (pinnkpawz), 6:45](https://www.youtube.com/watch?v=WXtUARTbHW8&t=405s)  
 
-## 11. Contre les capacités, prends Spirit Resilience
+## 11. Contre les capacités, acheter Spirit Resilience
 
-*Intermédiaire*
+*Intermédiaire · Mesuré dans des parties*
 
-Garde ton build, mais regarde ce qui te tue. Si ce sont surtout des capacités, prends Spirit Resilience vers 20 à 25 min.
+Si ce sont surtout des capacités qui te tuent, prends Spirit Resilience vers 20 à 25 minutes.
 
-**Détails :** Violet de rang Phantom et plus, en décembre 2026 : ceux qui achètent Spirit Resilience entre 20 et 30 min gagnent 54 % de leurs parties (2 588 achats), contre 51 % avec les autres objets du même prix achetés au même moment. Dispel Magic contre Infernus ou Shiv et Counterspell contre Lash ne gagnent ni plus ni moins que les autres : prends-les si leurs effets sont ton vrai problème. Contre Haze, pas de Metal Skin par réflexe : 36 % (229 achats), contre 51 %, peut-être parce qu'on l'achète quand on perd déjà. C'est un indice, pas une preuve.
+**Détails :** Violet de rang Phantom et plus, en décembre 2026 : 54 % de victoires avec Spirit Resilience acheté entre 20 et 30 minutes (2 588 achats), contre 51 % avec les autres objets du même prix achetés au même moment. Dispel Magic contre Infernus ou Shiv et Counterspell contre Lash gagnent autant que les autres : prends-les si leurs effets sont ton vrai problème. Metal Skin contre Haze est à 36 % (229 achats), contre 51 %, peut-être parce qu'on l'achète quand on perd déjà. C'est un indice, pas une preuve.
 
 **Erreur fréquente :** Finir la partie sans aucun objet de défense adapté à l'équipe d'en face.
 
