@@ -1586,6 +1586,6 @@
 "Leur nombre ne se voyait pas sur ta minimap. Quand des ennemis y manquent, reste assez près d'un allié pour qu'il puisse t'aider.": "Their numbers did not show on your minimap. When enemies are missing from it, stay close enough to an ally for them to help you.",
 "À {}, ta minimap montrait l'ennemi venu dans ce combat.": "At {1}, your minimap showed the enemy who came to this fight.",
 "À {}, ta minimap ne montrait pas l'ennemi venu dans ce combat.": "At {1}, your minimap did not show the enemy who came to this fight.",
-"À {}, ta minimap montrait les {} ennemis venus dans ce combat.": "At {1}, your minimap showed all {2} enemies who came to this fight.",
+"À {}, ta minimap montrait les {} ennemis venus dans ce combat.": "At {1}, your minimap showed the {2} enemies who came to this fight.",
 "À {}, ta minimap montrait {} des {} ennemis venus dans ce combat.": "At {1}, your minimap showed {2} of the {3} enemies who came to this fight."
 }
