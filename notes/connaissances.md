@@ -762,6 +762,34 @@
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, 37 % des camps côté ennemi contre 26 % au même rang et 22 % aux rangs 71 à 86 ; 1,8 retour par 10 min contre 2,2 et 2,4
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Peu d'objets changent vraiment de valeur selon l'ennemi : 24 couples nets sur 6 459. Metal Skin gagne 2 à 3 points contre Haze et Silver, et en perd autant contre Pocket et Lady Geist ; Debuff Reducer gagne 1 point contre Lash, Seven, Apollo et Lady Geist, et en perd 1 contre Wraith, Mina, Victor et Grey Talon.** [objets-selon-ennemi]
+- Sorte : mesuré, objets
+- Quand : Avant de conseiller un objet contre un héros.
+- Limites : Mieux que d'habitude, pas meilleur achat : Metal Skin contre Haze reste sous les objets du même prix. Rien de net pour un héros joué en particulier, ni pour les achats d'avant 9 min.
+- Preuve du 2026-12-31 : deadlock-api, Emissary et plus, du 01/12 au 30/12/2026, sans les 22 au 25, écart d'un objet aux autres du même prix, même héros, contre cet ennemi puis contre tous ; même sens dans les deux moitiés du mois ; Metal Skin contre Haze +2,3 (53 267 achats), contre Silver +2,8 (14 325), contre Pocket -2,8 (8 772)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : inchangé
+
+**À 9 min, les duos qui affrontent Pocket, Venator ou Silver ont le plus de retard ; ceux qui affrontent Kelvin ou Lady Geist ont le plus d'avance.** [duels-de-lane]
+- Sorte : mesuré, lane
+- Quand : Pour juger une lane perdue : regarder d'abord qui était en face.
+- Limites : Souls des deux joueurs du duo : l'allié compte autant. Le rang de chaque joueur n'est pas comparé.
+- Preuve du 2026-12-31 : deadlock-api, Emissary et plus, du 01/12 au 30/12/2026, avance moyenne du duo à 9 min avec Pocket +628 souls, Venator +531, Silver +478 ; Lady Geist -664, Kelvin -689
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : inchangé
+
+**Les Eternus prennent d'abord le petit camp de leur lane : de 2 à 5 min, un joueur de mid sur trois ne le prend pas, contre 45 à 76 % sur les side lanes. De 5 à 9 min, ils prennent environ 2 camps, surtout après une wave.** [camps-eternus]
+- Sorte : mesuré, farm
+- Quand : Pour dire quel camp était normal à ce moment, selon l'équipe et la lane.
+- Limites : Une habitude, tous héros confondus. Les Emissary et Oracle en prennent autant : plus de camps n'est pas un but.
+- Preuve du 2026-12-31 : 450 parties d'Eternus (deadlock-api, trajets), du 01/12 au 29/12/2026, camp de mid pris par 66 à 67 % des joueurs de mid, camps des side lanes par 24 à 55 % ; 1,9 à 2,3 camps par joueur de 5 à 9 min, dont 30 % juste après une wave
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : inchangé
+
+**Violet : autour de Still Life, les Eternus lancent Living Ink avant et après. Flow State avant puis après Still Life ne se voit presque jamais.** [violet-enchainement]
+- Sorte : mesuré, héros
+- Quand : Pour conseiller un ordre de compétences en combat.
+- Limites : L'ordre joué, pas la preuve qu'il fait gagner. Les parties de rang plus bas sont trop peu nombreuses (4) pour comparer.
+- Preuve du 2026-12-31 : 19 replays de Violet Eternus, décembre 2026, 283 Still Life après 9 min avec un ennemi à moins de 40 m, Living Ink dans les 6 s d'avant 62 %, d'après 65 %, les deux 38 % ; Flow State avant et après : 1 fois ; ult lancé après le début du combat 62 % (101 ults)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : inchangé
+
 **Pocket : les parties où Barrage est monté au maximum en premier sont plus souvent gagnées que celles avec Flying Cloak.** [pocket-barrage-max]
 - Sorte : mesuré, héros
 - Pourquoi : Barrage au maximum ajoute 40 % à tous ses dégâts.
