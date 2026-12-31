@@ -39,7 +39,7 @@ def publique():
             "attendus": cfg["heros"][:1], "nombre": 0, "farm": relecture.farm(), "reperes": compagnon.REPERES, "etude": compagnon.ETUDE, "file": en_attente(cfg, vues), "profil": {}, "objectif": None, "dernier": None, "suivi": None,
             "direct": {"message": "", "partie": None, "morts": []}}
     (ICI / "public.json").write_text(json.dumps(etat, ensure_ascii=False), "utf-8")
-    (ICI / "atelier.json").write_text(json.dumps({k: c.images[k] for k in ("noms", "classes")}, ensure_ascii=False), "utf-8")
+    (ICI / "atelier.json").write_text(json.dumps({k: c.images[k] for k in ("noms", "classes", "recharges")}, ensure_ascii=False), "utf-8")
     (ICI / "vide.json").write_text("{}\n", "utf-8")
     t = page().replace('<html lang="fr">', '<html lang="fr" data-publique>')
     t = re.sub(r'<meta name="claude:search"[^>]*>', '<meta name="description" content="Un coach gratuit pour Deadlock : conseils illustrés de lane, de macro et de combat, et une explication à chaque mort.">', t)

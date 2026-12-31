@@ -8,6 +8,8 @@ Chaque conseil de `notes/regles/*.json` a, en plus du texte, ces champs. Aucun n
 - `phase` (facultatif) : quand il sert, parmi `lane` (avant 9 min), `mid` (de 9 à 20 min) et `late` (après). Rien : toute la partie. Tout l'onglet
   Lane, et les groupes « Lane » et « Après la lane », sont rangés tout seuls. Le lecteur s'en sert pour filtrer les conseils.
 - `quand` (facultatif) : les morts auxquelles il répond. La liste des faits est dans `FAITS`, en haut de `moteur.py`.
+- `corrige` (facultatif, conseils de héros) : les mesures que ce conseil améliore vraiment, parmi celles de `pour`. Sous « à 9 min, 192 souls de caisses », la page ne donne un conseil
+  de héros que s'il l'écrit ici ; sinon le conseil général parle. Exemple : `["caisses9"]` pour « Aligner les sbires, puis courir aux caisses à 3 minutes ».
 - `schema` : le dessin. Il doit montrer ce que dit le texte, et rien de plus.
 
 - `certitude` : `"mesure"` si le conseil cite des chiffres de vraies parties. Sinon ne mets rien : Unlock compte les auteurs des sources
@@ -55,6 +57,19 @@ Chaque texte affiché a aussi son anglais dans `interface/anglais/conseils.json`
 Chaque accolade est un cas où tout doit être vrai ; un seul cas suffit. Nombre : `[minimum, maximum]`, `null` = sans
 limite. Le conseil le plus utile est celui qui corrige l'erreur principale (`pour`) et décrit précisément la situation.
 Sans fait mesurable (une parade ratée, par exemple), n'écris pas `quand`.
+
+Quand le replay est lu, on sait aussi quels sorts ont servi avant la mort :
+
+```json
+"quand": [{"pret": ["Rain of Arrows"]}, {"lance": {"Flight": [10, 18]}}, {"subi": ["Slowing Hex"], "sans": ["Dispel Magic"]}]
+```
+
+- `pret` : pas lancé depuis plus longtemps que sa recharge de base, alors que tu étais touché depuis au moins 2,5 s. Pour une sortie ou une défense qui n'a pas servi.
+- `lance` : lancé tant de secondes avant la mort. Pour un sort mal choisi à ce moment (sauter seul sur trois ennemis, tomber à la fin d'un vol).
+- `subi` : un ennemi proche venait de l'utiliser. `objets`, `sans` : les objets que tu avais, ou pas.
+
+Un sort lancé peu avant une mort ne prouve pas qu'il a été gâché : « garder Flame Dash » n'est donc pas relié (22 % des morts d'Infernus à haut rang, 30 % plus bas).
+On ne sait pas non plus si un stun empêchait de lancer le sort : la review dit le fait, sans reproche. Vérifié sur 94 parties et 7 478 morts (31 décembre 2026).
 
 ## schema
 

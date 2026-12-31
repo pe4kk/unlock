@@ -13,7 +13,7 @@ def preparer(public, atelier):
     global REGLES, IMAGES, NOMS
     p, a = json.loads(public), json.loads(atelier)
     REGLES, NOMS = p["onglets"], {int(k): v for k, v in a["noms"].items()}
-    IMAGES = {**p["images"], "terrain": p["terrain"], "classes": a["classes"]}
+    IMAGES = {**p["images"], "terrain": p["terrain"], "classes": a["classes"], "recharges": a["recharges"]}
     return analyse.VERSION
 def choisir(historique):
     return json.dumps(relecture.a_analyser(json.loads(historique)))
@@ -41,7 +41,7 @@ def demander_replay(numero, maintenant):
 def lire_replay(numero, fichiers):
     """Le bilan complété, à garder."""
     b = BILANS[numero]
-    REPLAYS[numero] = replay.completer(b, [f.to_bytes() for f in fichiers], NOMS, IMAGES["classes"])
+    REPLAYS[numero] = replay.completer(b, [f.to_bytes() for f in fichiers], NOMS, IMAGES["classes"], IMAGES["recharges"])
     b |= REPLAYS[numero]
     return json.dumps(b)
 `;

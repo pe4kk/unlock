@@ -268,12 +268,14 @@ function tri(p) {
   return el("p", "tri", el("b", "", `${p.morts.length} morts : `), ...[[v, "évitable", "mal"], [e, "échangée", "bien"], [c, `perdue${c > 1 ? "s" : ""} à plusieurs`, ""], [i, "sans rien à te reprocher", ""], [reste, `en début de lane, non comptée${reste > 1 ? "s" : ""}`, ""]].filter(x => x[0])
     .map(([k, mot, ton]) => el("span", `constat ${ton}`, `${k} ${mot}${k > 1 && ton ? "s" : ""}`)));
 }
+// Le conseil vidéo, après ce que le replay a vu et qui l'amène (moteur.pourquoi).
+const leConseil = c => c ? el("p", "", ...(c.pourquoi ? [...riche(c.pourquoi), " "] : []), "Le conseil : ", versConseil(c.onglet, c.titre)) : null;
 // Ce que dit une mort : la cause, et un seul conseil. Le même que dans « Tes choix » quand un choix y mène.
 function explication(p, m) {
   const [premier, ...autres] = m.points;
   return [premier ? el("p", "", ...riche(premier.texte)) : null, Object.assign(el("p", "constats", ...riche(m.constats ?? "")), {hidden: !m.constats, mort: m.seconde}),
     autres.length ? el("p", "note", `Aussi : ${autres.map(q => q.titre[0].toLowerCase() + q.titre.slice(1)).join(", ")}.`) : null,
-    m.conseil ? el("p", "", "Le conseil : ", versConseil(m.conseil.onglet, m.conseil.titre)) : null,
+    leConseil(m.conseil),
     m.choix != null && p.choix?.[m.choix]?.carte ? el("p", "", bouton("lien", () => versChoix(m.choix, false), "Voir ce moment dans tes choix")) : null].filter(Boolean);
 }
 function morts(p) {
@@ -598,9 +600,10 @@ function structure(lane, genre, equipe) {
   return (etat.terrain?.structures ?? []).filter(s => s[2] === genre.toLowerCase() && s[3] === equipe).sort((a, b) => Math.abs(a[0] - milieu) - Math.abs(b[0] - milieu))[0];
 }
 // Le conseil qui répond le mieux à une mesure : celui du héros joué, sinon celui dont c'est le premier sujet.
+// `corrige` dit quelles mesures un conseil de héros améliore vraiment ; un héros qui s'en sert ne propose que ceux-là, sinon le conseil général parle.
 function lienPour(k, heros, texte, lane) {
-  const choix = etat.onglets.filter(o => !o.heros || o.titre === heros).flatMap(o => o.regles.filter(r => r.pour?.includes(k) && (!lane || !r.lane || r.lane === lane)).map(r =>
-    ({o, r, note: (lane && r.lane === lane ? 2 : 0) + (o.heros ? 2 : 0) + (r.pour[0] === k ? 3 : 0) + (PAR_THEME[o.nom]?.includes(k) ? 1 : 0)}))).sort((a, b) => b.note - a.note)[0];
+  const choix = etat.onglets.filter(o => !o.heros || o.titre === heros).flatMap(o => o.regles.filter(r => (o.heros && o.regles.some(x => x.corrige) ? r.corrige : r.pour)?.includes(k) && (!lane || !r.lane || r.lane === lane)).map(r =>
+    ({o, r, note: (lane && r.lane === lane ? 2 : 0) + (o.heros ? 2 : 0) + ((r.corrige ?? r.pour)[0] === k ? 3 : 0) + (PAR_THEME[o.nom]?.includes(k) ? 1 : 0)}))).sort((a, b) => b.note - a.note)[0];
   return choix ? versConseil(choix.o.nom, choix.r.titre, texte) : null;
 }
 // Comment tu traverses la carte, à côté des joueurs de très haut niveau sur le même héros. Repères : notes/reperes.json.
@@ -675,7 +678,7 @@ function choix(p) {
   const dite = consigneDe(p).c, enHautDeLaPage = dite?.de === "choix" ? dite.choix : null;  // sa carte est déjà dans la consigne : elle n'est pas montrée deux fois
   const excuse = REPONSES[p.id] === "force" ? choixDemande(p) : null, premier = p.essentiel?.choix ?? 0, ligne = i => {
     const c = p.choix[i], bouge = c.apres - c.avant, li = el("li", c.genre === "combat_gache" || i === excuse ? "" : c.bien ? "bien" : "mal", el("span", "heure", horloge(c.heure ?? c.t)), el("div", "", el("b", "", c.titre), el("p", "", ...riche(c.texte)), c.conseil ? el("p", "faire", ...riche(c.conseil)) : null,
-      c.regle ? el("p", "", "Le conseil : ", versConseil(c.regle.onglet, c.regle.titre)) : null, i === excuse ? el("p", "note", "Ta réponse : tu n'avais pas le choix. Ce moment ne compte plus comme une erreur.") : null, c.mort != null && c.conseil ? el("small", "", `C'est ta mort n° ${c.mort + 1}.`) : null,
+      leConseil(c.regle), i === excuse ? el("p", "note", "Ta réponse : tu n'avais pas le choix. Ce moment ne compte plus comme une erreur.") : null, c.mort != null && c.conseil ? el("small", "", `C'est ta mort n° ${c.mort + 1}.`) : null,
       Math.abs(bouge) >= 5 && bouge > 0 === c.bien ? el("small", "", `Chances de gagner la partie : ${c.avant} %, puis ${c.apres} % trois minutes après. Toute l'équipe y joue.`) : null), !c.carte ? null : enHautDeLaPage === i ? el("p", "suite-lien", bouton("lien", () => versChoix(i), "Voir la scène")) : carteDuChoix(p, c));
     li.dataset.choix = i; li.tabIndex = -1;
     return li;
@@ -717,9 +720,12 @@ function achats(p) {
     n ? el("p", "note", `À ${instants.map(horloge).join(", ")}. C'est une estimation : le jeu relève tes souls toutes les 3 à 5 minutes.`) : null) : null;
   const ligne = ([t, nom, prix, vendu, part, m]) => el("li", "", el("span", "heure", horloge(t)), objet(nom) ?? el("i"), el("div", "", el("b", "", nom), el("small", "", `${nombre(prix)} souls`), vendu ? el("small", "", `Vendu à ${horloge(vendu)}`) : null),
     a.parties ? el("small", "eux", part ? `${part} %, ${minute(m)}` : "moins de 10 %") : null);
+  // Le conseil qui explique un objet manquant : « Prendre Grit vers 7 minutes », jamais « Vendre… » ni « … contre Slowing Hex ».
+  const o = etat.onglets.find(o => o.heros && o.titre === p.heros), explique = nom => o?.regles.find(r => /^(Prendre|Acheter) /.test(r.titre) && r.titre.replace(/^\S+ (.* et )?/, "").startsWith(nom));
+  const raisons = [...new Set(a.manquent.map(([nom]) => explique(nom)).filter(Boolean))];
   const moments = [["Avant 9 min", 0, 540], ["De 9 à 20 min", 540, 1200], ["Après 20 min", 1200, Infinity]].map(([titre, de, fin]) => [titre, a.liste.filter(x => x[0] >= de && x[0] < fin)]).filter(([, l]) => l.length);
   return dansLaPartie("achats", "Tes achats", a.liste.length, poches,
-    a.manquent.length ? el("div", "", el("h4", "", "Souvent achetés par les Eternus, pas par toi"), el("div", "objets", ...a.manquent.map(([nom, part, m]) => el("span", "", objet(nom, 30), el("span", "", el("b", "", nom), el("small", "", `${part} %, ${minute(m)}`)))))) : null,
+    a.manquent.length ? el("div", "", el("h4", "", "Souvent achetés par les Eternus, pas par toi"), el("div", "objets", ...a.manquent.map(([nom, part, m]) => el("span", "", objet(nom, 30), el("span", "", el("b", "", nom), el("small", "", `${part} %, ${minute(m)}`))))), ...raisons.map(r => el("p", "", "Le conseil : ", versConseil(o.nom, r.titre)))) : null,
     a.parties ? el("p", "note", `À droite : combien de joueurs Eternus achètent cet objet avec ${p.heros}, et quand (${nombre(a.parties)} parties de décembre). Un autre build, ou une autre équipe en face, peut demander d'autres objets.`) : null,
     ...moments.map(([titre, l]) => el("div", "", el("h4", "", titre), el("ol", "achats", ...l.map(ligne)))));
 }
