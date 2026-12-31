@@ -5,7 +5,8 @@ const PUBLIQUE = document.documentElement.hasAttribute("data-publique");
 const FICHIERS = PUBLIQUE ? ["telephone/public.json", "telephone/exemple.json", "telephone/vide.json", "telephone/journal.json"]
   : ["etat.json", "direct.json", "images.json", "journal.json"];
 const IMAGES_LOCALES = {};
-const locale = u => IMAGES_LOCALES[u] ? `i/${IMAGES_LOCALES[u]}` : u;
+// Une petite image peut être écrite dans images.json même (« data: ») : la page privée ne peut avoir que 512 fichiers.
+const locale = u => { const l = IMAGES_LOCALES[u]; return !l ? u : l.startsWith("data:") ? l : `i/${l}`; };
 {
   const poser = Element.prototype.setAttribute, src = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, "src");
   Element.prototype.setAttribute = function (k, v) { return poser.call(this, k, k === "href" && this.localName === "image" ? locale(v) : v); };
