@@ -315,7 +315,7 @@ def constats(m, classes, vu=None):
     coups = []  # dit d'abord : c'est ce qu'on cherche en ouvrant une mort
     final, pire = (coup_dit(vu[k], classes) if vu.get(k) else None for k in ("final", "pire"))
     if final and final == pire:
-        coups.append(f"Ce qui t'a tué : {final}. C'est aussi ce qui t'a fait le plus mal : {moteur.milliers(vu['pire'][2])} dégâts dans tes 10 dernières secondes, soit {vu['pire'][3]} % de ta vie.")
+        coups += [f"Ce qui t'a tué : {final}.", f"C'est aussi ce qui t'a fait le plus mal : {moteur.milliers(vu['pire'][2])} dégâts dans tes 10 dernières secondes, soit {vu['pire'][3]} % de ta vie."]  # deux phrases : la traduction se fait phrase par phrase
     elif final:
         coups.append(f"Le coup final : {final}.")
     if pire and final != pire:
@@ -351,7 +351,7 @@ def a_travailler(b, c, dits, ou, dans):
     t, mieux = max(b["avances"], key=lambda q: q[1])
     derniere = max((p[0] for p in c["prises"] if p[1] and p[2] != "Mid Boss"), default=0)
     if not b["victoire"] and mieux >= 10000 and duree - derniere >= 300 and derniere:
-        pistes.append((12, "structures", f"vous n'avez pas su finir : aucune structure prise après {horodatage(derniere)}, soit {round((duree - derniere) / 60)} min.", None))
+        pistes.append((12, "structures", f"vous n'avez pas fini la partie : aucune structure prise après {horodatage(derniere)}, soit {round((duree - derniere) / 60)} min.", None))
     rates = sans_toi(b)
     perdus = [f for f in c["combats"] if f["debut"] >= APRES_LANE and f["perdus"] > f["tues"]]
     if len(rates) >= 2 and len(rates) > .35 * len(perdus):  # même les meilleurs manquent près d'un combat perdu sur trois
@@ -398,14 +398,14 @@ SUJET = {"nombre": "inferiorite", "renforts": "inferiorite", "vies": "morts", "s
 
 
 # La consigne d'après-partie : une situation, puis quoi faire. Les mêmes mots pour le même sujet, d'une partie à l'autre, pour qu'on la reconnaisse.
-CONSIGNES = {"vies": "Vos vies sont plus basses que les leurs ? Va te soigner avant de te battre.",
-             "souls": "Ils sont plus riches ? Évite le combat de face, prends des souls ailleurs.",
-             "terrain": "Vous êtes chez eux ? N'attaque pas de face : recule pour les faire venir.",
-             "patience": "Rien ne vous donne l'avantage ? Recule, et attends un meilleur moment.",
-             "structure": "Ils sont moins nombreux ? Une structure tout de suite, sinon pousse la wave.",
-             "rejoindre": "Un combat commence pas loin ? Pars tout de suite aider ton équipe.",
-             "seul": "Personne près de toi pour t'aider ? N'avance pas chez eux.",
-             "tard": "Plus la partie dure, plus une mort coûte cher. N'avance pas sans un allié près de toi.",
+CONSIGNES = {"vies": "Soigne-toi avant de te battre quand vos vies sont plus basses que les leurs.",
+             "souls": "Quand ils sont plus riches, prends des souls ailleurs au lieu de les combattre de face.",
+             "terrain": "Chez eux, recule pour les faire venir au lieu d'attaquer de face.",
+             "patience": "Quand rien ne vous donne l'avantage, recule et attends un meilleur moment.",
+             "structure": "Quand ils sont moins nombreux, prends une structure, ou pousse la wave si aucune n'est prenable.",
+             "rejoindre": "Quand un combat commence près de toi, pars tout de suite aider ton équipe.",
+             "seul": "N'avance pas chez eux quand aucun allié n'est assez près pour t'aider.",
+             "tard": "En fin de partie, avance avec un allié près de toi : une mort y dure plus longtemps.",
              "execution": "Revois ce combat : ta cible, tes sorts et ta place."}
 SUJETS = {"avance_perdue": "structure", "carte_ouverte": "structure", "seul_a_moins": "seul", "combat_sans_toi": "rejoindre", "combat_gache": "execution"}
 SUJETS_DES_MESURES = {"isolee": "seul", "inferiorite": "seul", "structures": "structure", "morts": "tard"}  # les mêmes sujets, vus par les chiffres
@@ -424,14 +424,14 @@ def sujet_du_choix(m):
 
 
 # Les mêmes sujets, quand la scène permet d'en dire plus : la situation exacte, puis quoi faire.
-VARIANTES = {"toi_bas": "Ta vie est basse ? Va te soigner avant de te battre.",
-             "traine": "Ta vie est basse ? Pars te soigner avant qu'un ennemi arrive.",
-             "repars": "Seul chez eux ? Repars avant qu'ils arrivent.",
-             "allie_bas": "Un allié est presque mort ? Attends qu'il se soigne avant d'attaquer.",
-             "un_riche": "Un ennemi est bien plus riche que toi ? Ne te bats pas contre lui sans un gros avantage.",
-             "allie_proche": "Un allié est tout près ? Attends-le avant d'avancer chez eux.",
-             "a_portee": "Combat gagné ? Si une wave est près d'une structure, va la frapper avant leur retour. Sinon, pousse la wave.",
-             "ouverte": "Ils sont au moins deux de moins ? Si une wave est près d'une structure, va la frapper. Sinon, pousse la wave."}
+VARIANTES = {"toi_bas": "Soigne-toi avant de te battre quand ta vie est basse.",
+             "traine": "Quand ta vie est basse, pars te soigner avant qu'un ennemi arrive.",
+             "repars": "Quand tu es seul chez eux, repars avant qu'ils arrivent.",
+             "allie_bas": "Quand un allié est presque mort, attends qu'il se soigne avant d'attaquer.",
+             "un_riche": "Évite de te battre contre un ennemi bien plus riche que toi, sauf avec un gros avantage.",
+             "allie_proche": "Quand un allié est tout près, attends-le avant d'avancer chez eux.",
+             "a_portee": "Après un combat gagné, frappe une structure avant leur retour si une wave en est proche. Sinon, pousse la wave.",
+             "ouverte": "Quand il leur manque au moins deux joueurs, frappe une structure si une wave en est proche. Sinon, pousse la wave."}
 
 
 def preciser(m):
@@ -487,7 +487,22 @@ def preciser(m):
 def raconter_choix(m):
     """Le choix en général, puis ce que cette scène a de particulier."""
     r, plus = _raconter(m), preciser(m)
-    return {**r, **plus, "texte": " ".join(filter(None, (r["texte"], plus.get("precis"))))}
+    vus, venus = m.get("minimap") or (0, 0)
+    if vus < venus and vus <= m.get("nous", 0) == 1 and m["genre"] == "mauvais_combat" and (m["raisons"] or [None])[0] in ("nombre", "renforts"):  # leur nombre ne se voyait pas : ne pas demander de les compter
+        plus = {**plus, "conseil": "Leur nombre ne se voyait pas sur ta minimap. Quand des ennemis y manquent, reste assez près d'un allié pour qu'il puisse t'aider."}
+    return {**r, **plus, "texte": " ".join(filter(None, (r["texte"], plus.get("precis"), minimap_dite(m))))}
+
+
+def minimap_dite(m):
+    """Combien des ennemis venus dans ce combat ta minimap montrait au moment du choix. Un fait, pas un reproche : les très bons joueurs en ont autant de cachés
+    (au moins un dans 78 % de leurs combats mal engagés, 82 % chez un joueur de bas rang ; 99 parties, relevé le 31 décembre 2026)."""
+    if not m.get("minimap"):
+        return None
+    (vus, venus), heure = m["minimap"], horodatage(m["t"])
+    if venus == 1:
+        return f"À {heure}, ta minimap montrait l'ennemi venu dans ce combat." if vus else f"À {heure}, ta minimap ne montrait pas l'ennemi venu dans ce combat."
+    return (f"À {heure}, ta minimap ne montrait aucun des {venus} ennemis venus dans ce combat." if not vus else f"À {heure}, ta minimap montrait les {venus} ennemis venus dans ce combat." if vus == venus
+            else f"À {heure}, ta minimap montrait {vus} des {venus} ennemis venus dans ce combat.")
 
 
 def _raconter(m):
@@ -505,7 +520,7 @@ def _raconter(m):
             solde += f" Au même moment, à {f['ailleurs'][2]:.0f} m de là, un autre combat : {morts(f['ailleurs'][0])} chez vous, {f['ailleurs'][1]} chez eux."
     if g == "mauvais_combat":
         return {"titre": "Combat mal engagé", "texte": f"À {face}. Vous aviez {chances(False)}. {solde}",
-                "conseil": MANQUE.get(f["raisons"][0] if f["raisons"] else None, "Rien ne vous donnait l'avantage : recule et attends mieux.")}
+                "conseil": MANQUE.get(f["raisons"][0] if f["raisons"] else None, "Rien ne vous donnait l'avantage : recule et attends un meilleur moment.")}
     if g == "combat_gache":
         return {"titre": "Combat gagnable, perdu", "texte": f"À {face}. Vous aviez {chances(True)}. {solde}",
                 "conseil": "Le choix d'y aller était bon. Revois ce combat : ta cible, tes sorts et ta place."}
@@ -519,11 +534,11 @@ def _raconter(m):
     if g == "combat_evite":
         return {"titre": "Bien évité", "texte": f"Même avec toi, ce combat à {f['metres']} m n'avait que {f['avec']} % de chances{' : ' + liste([CONTRE[k] for k in f['raisons']]) if f.get('raisons') else ''}. Tu n'y vas pas, et tu restes en vie.", "conseil": ""}
     if g == "avance_prise":
-        return {"titre": "Combat gagné, et converti", "texte": f"{f['tues']} morts à {f['perdus']}, puis vous prenez {butin([(0, 0, n) for n in f['prises']])}.", "conseil": ""}
+        return {"titre": "Combat gagné, puis un objectif pris", "texte": f"{f['tues']} morts à {f['perdus']}, puis vous prenez {butin([(0, 0, n) for n in f['prises']])}.", "conseil": ""}
     if g == "avance_perdue":
         apres = {"base": "tu rentres à la base", "trajet": "tu marches sans rien prendre", "combat": "tu restes au combat"}[f["suite"]]
         return {"titre": "Combat gagné, rien de pris", "texte": f"{f['tues']} morts à {f['perdus']} pour vous, puis {apres}. Aucune structure dans les 90 s.",
-                "conseil": "Combat gagné ? Une structure tout de suite, sinon pousse la wave."}
+                "conseil": "Après un combat gagné, prends une structure, ou pousse la wave si aucune n'est prenable."}
     if g == "poursuite":
         lui = (m.get("scene") or {}).get("par") or "Un ennemi"
         if m["cause"] == "blesse":
@@ -537,7 +552,7 @@ def _raconter(m):
     if g == "carte_ouverte":
         quoi = {"base": "tu rentres à la base", "trajet": "tu ne prends rien"}[f["suite"]]
         return {"titre": "Carte ouverte, rien de pris", "texte": f"Ils sont {f['plus']} de moins, et {quoi} pendant 45 s.",
-                "conseil": "Structure d'abord, sinon wave. La jungle attendra."}
+                "conseil": "Quand il leur manque des joueurs, prends une structure ou pousse une wave avant de retourner en jungle."}
     raise ValueError(g)
 
 
@@ -553,7 +568,8 @@ def monter(film, vue):
     rang = {k: n for n, k in enumerate(gardes)}
     def dedans(s):  # les sbires : un signe pour le camp, puis x et y
         return "".join(s[i:i + 5] for i in range(0, len(s), 5) if la(int(s[i + 1:i + 3], 36) / 1295, int(s[i + 3:i + 5], 36) / 1295))
-    return {**film, **({"sbires": [dedans(s) for s in film["sbires"]]} if film.get("sbires") else {}), "joueurs": [film["joueurs"][k] for k in gardes],
+    noms = {film["joueurs"][k][0]: rang[k] for k in gardes}
+    return {**film, **({"caches": {noms[h]: s for h, s in film["caches"].items() if h in noms and "1" in s}} if film.get("caches") else {}), **({"sorts": [[t, noms[h], n] for t, h, n in film["sorts"] if h in noms]} if film.get("sorts") else {}), **({"sbires": [dedans(s) for s in film["sbires"]]} if film.get("sbires") else {}), "joueurs": [film["joueurs"][k] for k in gardes],
             "morts": [[t, rang[k], x, y, film["joueurs"][q][0] if q is not None else None] for t, k, x, y, q in morts if k in rang],
             "prises": [[t, n, nous, ("jaune", "bleue", "verte")[l] if l is not None else None] for t, n, nous, l in film["prises"]]}
 

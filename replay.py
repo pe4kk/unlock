@@ -3,8 +3,10 @@
 deadlock-api.com lit le replay et ne renvoie que les lignes demandées. Le même code sert au PC et au navigateur : ici, ni réseau, ni base.
 Valve efface les replays au bout d'un mois environ (relevé le 29 décembre 2026) : sans eux, la partie garde les explications d'avant.
 """
+import functools
 import json
 import math
+import statistics
 
 import analyse
 
@@ -13,6 +15,7 @@ CADENCE = 64              # tops par seconde du jeu
 ENTITE = 0x3FFF           # le numéro d'un personnage, dans les identifiants du replay
 FENETRE = 10              # secondes avant la mort où l'on compte les dégâts
 CARTE = ("m_nEntIndex", "m_bVisibleOnMap")
+RETARD = 1                # seconde : le replay date tout une à deux secondes plus tard
 LANES = (1, 4, 6)         # les numéros des lanes jaune, bleue et verte pour les sbires
 ARRIVEE, SBIRES = 30, 2   # mètres, nombre : 34 Walkers sur 39 et 15 Guardians sur 20 sont tombés avec un sbire allié aussi près (8 replays Eternus, 31 décembre 2026)
 
@@ -44,20 +47,44 @@ def secondes_des_waves(bilan):
     return sorted({s for l in a_juger(bilan).values() for *_, de, a in l for s in range(de, a + 1, 2)} | {s for l in scenes(bilan).values() for s in l})
 
 
+def films(bilan):
+    """Toutes les scènes à rejouer : tes morts, tes choix et les combats."""
+    return [f for f in (*(m.get("film") for m in bilan["morts"]), *((m.get("plan") or {}).get("film") for m in bilan.get("moments") or ()),
+                        *(c.get("film") for c in (bilan.get("chronique") or {}).get("combats", ()))) if f]
+
+
+def etendue(film):
+    """La première et la dernière seconde d'une scène."""
+    return film["t"], film["t"] + 2 * max(0, max((len(j[2]) for j in film["joueurs"]), default=0) // 5 - 1)
+
+
+def secondes_de_la_minimap(bilan):
+    """Toutes les secondes de tes morts et de tes choix, une sur deux comme leurs images : ce que ta minimap montrait alors."""
+    return sorted({s for f in (*(m.get("film") for m in bilan["morts"]), *((m.get("plan") or {}).get("film") for m in bilan.get("moments") or ())) if f for s in range(etendue(f)[0], etendue(f)[1] + 1, 2)})
+
+
 def demande(bilan):
     """Ce qu'on envoie à /matches/demo/query. Le numéro de la partie, et rien sur le joueur."""
     secondes = [(m, *horloge(bilan, m["seconde"])) for m in bilan["morts"]]
     pres = " or ".join(f"tick between {(s - FENETRE) * CADENCE} and {(s + ecart) * CADENCE}" for _, s, ecart in secondes) or "tick<0"
     waves = [str(horloge(bilan, s)[0] * CADENCE) for s in secondes_des_waves(bilan)]
-    avant = sorted({s - analyse.RECUL + k for m, s, ecart in secondes if m.get("arrivee") for k in range(ecart)}) or [0]
+    avant = sorted({s - analyse.RECUL + k for m, s, ecart in secondes if m.get("arrivee") for k in range(ecart)} | {horloge(bilan, s)[0] + RETARD for s in secondes_de_la_minimap(bilan)}) or [0]
     camp = f'"m_iTeamNum"={bilan["equipe"] + 2}'
+    sorts = []  # les scènes se recouvrent souvent : une seule fenêtre
+    for a, z in sorted(map(etendue, films(bilan))):
+        a, z = horloge(bilan, a)[0], sum(horloge(bilan, z))
+        if sorts and a <= sorts[-1][1]:
+            sorts[-1][1] = max(z, sorts[-1][1])
+        else:
+            sorts.append([a, z])
     champs = ",".join(f'"m_vecFOWEntities__{c}" {c}' for c in CARTE)
     return {"match_id": bilan["id"], "format": "ndjson", "queries": [
         'select distinct "m_hHeroPawn" p,"m_PlayerDataGlobal__m_nHeroID" h,"m_iTeamNum" t from CCitadelPlayerController',
         f"select tick,entindex_victim v,entindex_attacker a,killer_ability_id k from HeroKilledEvent where {pres}",
         f"select tick,entindex_victim v,entindex_attacker a,ability_id k,health_lost d,victim_health_max m from DamageEvent where victim_class=1 and health_lost>0 and ({pres})",
         f"select tick,{champs} from CCitadelTeam where {camp} and tick in (select max(tick) from CCitadelTeam where {camp} and tick/{CADENCE} in ({','.join(map(str, avant))}) group by tick/{CADENCE})",
-        *([f'select tick,"m_iTeamNum" t,"m_iLane" l,"CBodyComponent__m_cellX" cx,"CBodyComponent__m_cellY" cy,"CBodyComponent__m_vecX" x,"CBodyComponent__m_vecY" y from CNPC_Trooper where "m_iHealth">0 and tick in ({",".join(waves)})'] if waves else [])]}
+        *([f'select tick,"m_iTeamNum" t,"m_iLane" l,"CBodyComponent__m_cellX" cx,"CBodyComponent__m_cellY" cy,"CBodyComponent__m_vecX" x,"CBodyComponent__m_vecY" y from CNPC_Trooper where "m_iHealth">0 and tick in ({",".join(waves)})'] if waves else []),
+        *([f"select tick,player p,ability_name n from ImportantAbilityUsedEvent where {' or '.join(f'tick between {a * CADENCE} and {z * CADENCE}' for a, z in sorts)}"] if sorts else [])]}
 
 
 def lire_waves(bilan, sbires):
@@ -81,12 +108,57 @@ def lire_waves(bilan, sbires):
     return {"arrivees": arrivees, "films": {str(t): ["".join(signe(nous, x, y) for nous, _, x, y in a(s)) for s in l] for t, l in scenes(bilan).items()}}
 
 
+def affiches(carte, heros, camp):
+    """{ennemi: affiché ou non sur ta minimap}, d'après une ligne de CCitadelTeam."""
+    entites, montres = (next((v for k, v in carte.items() if k.lower().endswith(c)), None) or () for c in ("entindex", "visibleonmap"))
+    return {heros[e][0]: bool(v) for n, v in zip(entites, montres) if n is not None and (e := n >> 1 & ENTITE) in heros and heros[e][1] != camp}
+
+
+def lire_minimap(bilan, joueurs, cartes, noms):
+    """{seconde: les ennemis cachés}, pour chaque image de tes morts et de tes choix. Une seconde sans relevé complet n'y est pas : on ne sait pas."""
+    heros, par_seconde, sortie = les_heros(joueurs, noms), {c["tick"] // CADENCE: c for c in cartes}, {}
+    for s in secondes_de_la_minimap(bilan):
+        carte = par_seconde.get(horloge(bilan, s)[0] + RETARD)
+        eux = affiches(carte, heros, bilan["equipe"] + 2) if carte else {}
+        if len(eux) == 6:
+            sortie[str(s)] = [h for h, vu in eux.items() if not vu]
+    return sortie
+
+
 def completer(bilan, fichiers, noms, classes):
-    """Ce que le replay ajoute au bilan : une ligne par mort, et les waves s'il fallait les lire."""
-    return {"replay": lire(bilan, fichiers[:4], noms, classes),
-            **({"waves": lire_waves(bilan, [json.loads(l) for l in decompresser(fichiers[4]).decode().splitlines()])} if len(fichiers) > 4 else {})}
+    """Ce que le replay ajoute au bilan : une ligne par mort, ce que ta minimap montrait, les waves s'il fallait les lire, et les sorts lancés pendant les scènes."""
+    joueurs, cartes = ([json.loads(l) for l in decompresser(fichiers[i]).decode().splitlines()] for i in (0, 3))
+    reste = [[json.loads(l) for l in decompresser(f).decode().splitlines()] for f in fichiers[4:]]
+    return {"replay": lire(bilan, fichiers[:4], noms, classes), "minimap": lire_minimap(bilan, joueurs, cartes, noms),
+            **({"waves": lire_waves(bilan, reste.pop(0))} if reste and secondes_des_waves(bilan) else {}),
+            **({"sorts": lire_sorts(bilan, reste[0], *([json.loads(l) for l in decompresser(f).decode().splitlines()] for f in fichiers[:2]), noms, classes)} if reste else {})}
 
 
+def les_heros(joueurs, noms):
+    """{numéro du personnage: (héros, équipe)}"""
+    return {j["p"] & ENTITE: (noms.get(j["h"], "?"), j["t"]) for j in joueurs if j.get("p") and j.get("h")}
+
+
+def lire_sorts(bilan, lances, joueurs, tues, noms, classes):
+    """[[seconde, héros, nom interne]] : les sorts et les objets utilisés pendant les scènes, même dans le vide. Calés sur tes morts, que l'on date des deux côtés."""
+    heros = les_heros(joueurs, noms)
+    moi = next((e for e, h in heros.items() if h == (bilan["heros"], bilan["equipe"] + 2)), None)
+    retards = []
+    for m in bilan["morts"]:
+        s, ecart = horloge(bilan, m["seconde"])
+        retards += [t["tick"] / CADENCE - s for t in tues if t["v"] == moi and -1 <= t["tick"] / CADENCE - s <= ecart][:1]
+    retard, sortie = statistics.median(retards) if retards else 1, []
+    for q in sorted(lances, key=lambda q: q["tick"]):
+        s = q["tick"] / CADENCE - retard
+        for t, d in sorted(bilan.get("pauses") or ()):  # le replay compte aussi les pauses
+            s -= d if s > t + d else 0
+        qui = heros.get((q.get("p") or 0) & ENTITE)
+        if qui and q.get("n") in classes:
+            sortie.append([round(s, 1), qui[0], q["n"]])
+    return sortie
+
+
+@functools.lru_cache(None)
 def numero(nom):
     """Le numéro que le jeu donne à un sort ou à un objet, d'après son nom interne (MurmurHash2)."""
     b, m, plein = nom.lower().encode(), 0x5BD1E995, 0xFFFFFFFF
@@ -104,7 +176,7 @@ def lire(bilan, fichiers, noms, classes):
     """fichiers : les quatre réponses, dans l'ordre des questions. Renvoie une ligne par mort : {"final": [héros, nom interne], "pire": [héros, nom interne, dégâts, part de ta vie],
     "carte": [ennemis affichés, parmi ceux qui arrivaient]}. Ce qui n'est pas sûr n'y est pas."""
     joueurs, tues, coups, cartes = [[json.loads(l) for l in decompresser(f).decode().splitlines()] for f in fichiers]
-    heros = {j["p"] & ENTITE: (noms.get(j["h"], "?"), j["t"]) for j in joueurs if j.get("p") and j.get("h")}
+    heros = les_heros(joueurs, noms)
     camp, sorts = bilan["equipe"] + 2, {numero(c): c for c in classes}
     moi = next((e for e, h in heros.items() if h == (bilan["heros"], camp)), None)
     def ennemi(e):
@@ -128,8 +200,7 @@ def lire(bilan, fichiers, noms, classes):
         voulu = (t["tick"] if t else 0) - analyse.RECUL * CADENCE
         carte = min(cartes, key=lambda c: abs(c["tick"] - voulu), default=None)
         if t and carte and mort.get("arrivee") and abs(carte["tick"] - voulu) <= 1.5 * CADENCE:
-            entites, montres = ([v for k, v in carte.items() if k.lower().endswith(c)][0] for c in ("entindex", "visibleonmap"))
-            eux = {ennemi(n >> 1 & ENTITE): v for n, v in zip(entites, montres) if ennemi(n >> 1 & ENTITE)}
+            eux = affiches(carte, heros, camp)
             vus = {h for h, v in eux.items() if v}
             if len(eux) == 6:
                 l["carte"] = [len(vus), len(vus & set(mort["arrivee"][5]))]

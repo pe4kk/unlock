@@ -84,7 +84,7 @@ Avance sur leur Guardian seulement si Willpower est prêt. Sa vitesse et sa barr
 
 Lance Last Stand quand ils te sautent dessus, ou au Rift et au Mid Boss, où ils doivent rester près de toi. Si personne n'est à portée, sers-toi de tes résistances pour partir.
 
-**Détails :** Au maximum, il rend aussi impossible à contrôler pendant la charge : fatc_dl s'en sert contre l'ult de Lash ou une charge d'Abrams. Sa portée et son soin ont baissé le 29 novembre, après cette vidéo : une raison de plus de ne pas courir après quelqu'un avec.
+**Détails :** Au maximum, il rend aussi impossible à contrôler pendant la charge : fatc_dl s'en sert contre l'ult de Lash ou une charge d'Abrams. Depuis le 29 novembre, après cette vidéo, sa portée est de 11 m au lieu de 12, et il soigne moins tant qu'il n'a pas sa deuxième amélioration : une raison de plus de ne pas courir après quelqu'un avec.
 
 **Erreur fréquente :** Ouvrir le combat avec : il met 2 secondes à partir, et les héros mobiles s'éloignent.
 

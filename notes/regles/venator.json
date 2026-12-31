@@ -4,8 +4,8 @@
   "quoi_faire": "Place-toi pour avoir l'ennemi entre toi et un mur, puis lance Gutshot. Avec deux améliorations, le stun dure assez longtemps pour une mêlée lourde.",
   "erreur": "Lancer Gutshot en plein milieu de la rue : l'ennemi recule, sans stun.",
   "pour": ["degats", "participation"],
-  "sources": [{"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 45, "quoi": "la deuxième amélioration d'abord"}, {"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 391, "quoi": "contre le mur, puis mêlée lourde"}, {"titre": "Venator full gameplay (BasimZB)", "video": "1pnA523Or_w", "date": "2026-12-08", "seconde": 201, "quoi": "à chaque occasion"}],
-  "details": "Prends ces deux améliorations tôt : elles rendent aussi la compétence 10 secondes plus vite. Dans une partie de Tinjus, le Guardian n'a pas compté comme un mur.",
+  "sources": [{"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 45, "quoi": "la deuxième amélioration d'abord"}, {"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 391, "quoi": "contre le mur, puis mêlée lourde"}, {"titre": "Venator full gameplay (BasimZB)", "video": "1pnA523Or_w", "date": "2026-12-08", "seconde": 201, "quoi": "à chaque occasion"}, {"titre": "Venator SUCKS: a constructive response (ftFades)", "video": "qebYPKpSktI", "date": "2026-12-22", "seconde": 242, "quoi": "deux points pour un coup sûr"}],
+  "details": "Prends ces deux améliorations tôt : elles rendent aussi la compétence 10 secondes plus vite. L'ennemi glisse parfois le long du mur sans être stun, un défaut du jeu selon ftFades. Dans une partie de Tinjus, le Guardian n'a pas compté comme un mur.",
   "groupe": "Combo",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Haze a la rue vide derrière elle.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 64], ["ennemi", 54, 51, "Haze"]], "fleches": [["tir toi", 51, 61, 53, 55], ["ennemi", 54.5, 47, 57, 37]]}, {"ton": "bien", "legende": "Tu te décales : le mur est derrière Haze.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 48, 56], ["ennemi", 61, 56, "Haze"]], "fleches": [["tir toi", 51, 56, 57.5, 56]]}]},
@@ -28,8 +28,8 @@
   "quoi_faire": "Dans un combat, envoie Hex-Lined Snap Trap entre toi et eux dès le début, puis pousse quelqu'un dedans avec Gutshot. Dans la mêlée, peu de joueurs pensent à tirer dessus.",
   "erreur": "Chercher l'endroit parfait, ou attendre d'être poursuivi pour les lancer.",
   "pour": ["participation", "degats"],
-  "sources": [{"titre": "Venator full gameplay (BasimZB)", "video": "1pnA523Or_w", "date": "2026-12-08", "seconde": 583, "quoi": "les lancer tout le temps"}, {"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 60, "quoi": "oubliés dans le combat"}, {"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 69, "quoi": "Gutshot vers le piège"}],
-  "details": "BasimZB voit beaucoup de Venator qui ne s'en servent presque pas. Depuis le 26 novembre, le piège ne peut plus être détruit avant d'être armé.",
+  "sources": [{"titre": "Venator full gameplay (BasimZB)", "video": "1pnA523Or_w", "date": "2026-12-08", "seconde": 583, "quoi": "les lancer tout le temps"}, {"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 60, "quoi": "oubliés dans le combat"}, {"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 69, "quoi": "Gutshot vers le piège"}, {"titre": "Venator SUCKS: a constructive response (ftFades)", "video": "qebYPKpSktI", "date": "2026-12-22", "seconde": 417, "quoi": "un ennemi peut tirer dessus"}],
+  "details": "BasimZB voit beaucoup de Venator qui ne s'en servent presque pas. ftFades juge le piège faible, parce qu'un ennemi qui le voit peut tirer dessus : n'y mets pas tes premiers points. Depuis le 26 novembre, il ne peut plus être détruit avant d'être armé.",
   "groupe": "Pendant le combat",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["Hex-Lined Snap Trap", "Lance le piège", "Entre toi et eux"], ["Gutshot", "Gutshot", "Pousse quelqu'un dedans"], ["signe balle", "Tire", "Il ne bouge plus"]]},
@@ -68,6 +68,7 @@
   "details": "Tinjus le fait après un Rift gagné, meurt seul contre quatre ou cinq, et chiffre l'erreur : il aurait eu 15 000 à 16 000 souls en rentrant dans sa jungle.",
   "groupe": "Objectifs",
   "niveau": "intermediaire",
+  "phase": ["lane"],
   "schema": {"type": "suite", "etapes": [["guardian", "Le Guardian tombe", "Regarde qui est revenu"], ["signe sortie", "Repars", "Avant qu'ils arrivent"], ["gros camp", "Un camp de ton côté", "Les souls sans le risque"]]},
   "revu": "2026-12-22"
  },
@@ -81,7 +82,7 @@
   "details": "Si un ennemi presque mort s'enfuit, n'attends pas : le dernier pieu achève les cibles très basses. Berserker face aux objets du même prix achetés au même moment, en décembre 2026 : 48,6 % contre 45,6 % aux rangs Emissary et Oracle (17 959 achats), 49,5 % contre 46,3 % à très haut rang (2 754). Un indice, pas une preuve.",
   "groupe": "Objets",
   "niveau": "intermediaire",
-  "schema": {"type": "suite", "etapes": [["Berserker", "Entre dans le combat", "Les charges montent"], ["Ira Domini", "Puis Ira Domini", "Chaque pieu fait plus mal"], ["signe croix", "Le dernier pieu achève", "Vise le plus bas"]]},
+  "schema": {"type": "suite", "etapes": [["Berserker", "Entre dans le combat", "Les charges montent"], ["Ira Domini", "Puis Ira Domini", "Chaque pieu fait plus mal"], ["signe crane", "Le dernier pieu achève", "Vise le plus bas"]]},
   "revu": "2026-12-22"
  },
  {
@@ -89,11 +90,35 @@
   "quoi_faire": "Quand un ennemi reste derrière un mur, fais rebondir la grenade près de lui : il brûle, se soigne moins, et doit bouger. De près, vise-le directement, elle explose tout de suite.",
   "erreur": "L'envoyer au hasard de loin : le rebond est difficile à prévoir.",
   "pour": ["degats", "souls9"],
-  "sources": [{"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 24, "quoi": "moins de soin, dégâts autour"}, {"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 36, "quoi": "par le rebond, derrière un mur"}, {"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 310, "quoi": "de près, elle explose tout de suite"}],
-  "details": "Le feu touche aussi les ennemis autour de celui qui brûle. Tinjus en rate beaucoup et le dit : entraîne-toi au rebond. Depuis le 26 novembre, elle ne rebondit plus sur les trottoirs et les marches.",
+  "sources": [{"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 24, "quoi": "moins de soin, dégâts autour"}, {"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 36, "quoi": "par le rebond, derrière un mur"}, {"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 310, "quoi": "de près, elle explose tout de suite"}, {"titre": "MoistCr1TiKaL plays my Venator build (Parzelion)", "video": "ydow_9F5xsM", "date": "2026-10-29", "seconde": 334, "quoi": "viser le sol"}],
+  "details": "Pour un tir plus facile, vise le sol juste devant toi. Le feu touche aussi les ennemis autour de celui qui brûle. Tinjus en rate beaucoup et le dit : entraîne-toi au rebond. Depuis le 26 novembre, elle ne rebondit plus sur les trottoirs et les marches.",
   "groupe": "Trades",
   "niveau": "general",
   "schema": {"type": "choix", "lignes": [["signe sortie", "Il se cache derrière un mur", "Consecrating Grenade", "Vise le mur d'à côté"], ["Abrams", "Il est collé à toi", "Consecrating Grenade", "Vise-le directement"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Ne pas attendre un blessé pour tirer Ira Domini au maximum",
+  "quoi_faire": "Une fois ton ult au maximum, choisis un ennemi seul, même plein de vie. Si les trois pieux touchent, il meurt ou il lui reste presque rien : finis-le avec Gutshot ou ton arme.",
+  "erreur": "Garder l'ult plusieurs minutes en attendant quelqu'un de très bas.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "MoistCr1TiKaL plays my Venator build (Parzelion)", "video": "ydow_9F5xsM", "date": "2026-10-29", "seconde": 1710, "quoi": "même sur un ennemi plein de vie"}, {"titre": "Venator SUCKS: a constructive response (ftFades)", "video": "qebYPKpSktI", "date": "2026-12-22", "seconde": 728, "quoi": "un ult capable de tuer de loin"}],
+  "details": "À très haut rang, 74 % des Venator montent Ira Domini au maximum en premier (décembre 2026). Contre quelqu'un qui a beaucoup d'objets verts, cela peut ne pas suffire.",
+  "groupe": "Attaquer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Haze", "Un ennemi seul", "Même plein de vie"], ["Ira Domini", "Trois pieux", "Un par seconde environ"], ["Gutshot", "Finis-le", "S'il lui reste un peu de vie"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Pousser les lanes de côté avant de rejoindre les combats",
+  "quoi_faire": "Jusqu'à 18 min environ, prends les waves des lanes de côté et les camps proches. Rejoins un combat après avoir poussé ta wave, quand ton ult est prêt.",
+  "erreur": "Courir à chaque combat au milieu et laisser deux ou trois waves mourir sous ton Guardian.",
+  "pour": ["souls20", "morts"],
+  "sources": [{"titre": "MoistCr1TiKaL plays my Venator build (Parzelion)", "video": "ydow_9F5xsM", "date": "2026-10-29", "seconde": 2040, "quoi": "les lanes de côté jusqu'à 18 à 25 min"}, {"titre": "MoistCr1TiKaL plays my Venator build (Parzelion)", "video": "ydow_9F5xsM", "date": "2026-10-29", "seconde": 900, "quoi": "ce qu'il perd en restant au milieu"}, {"titre": "Venator SUCKS: a constructive response (ftFades)", "video": "qebYPKpSktI", "date": "2026-12-22", "seconde": 752, "quoi": "difficile de revenir"}],
+  "details": "ftFades prévient que Venator a du mal à revenir quand il est en retard : il est lent et doit s'approcher. Un kill partagé à trois ou quatre rapporte souvent moins qu'une grosse wave.",
+  "groupe": "Après la lane",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["vague", "Une grosse wave arrive", "caisse", "Prends-la d'abord"], ["Ira Domini", "Wave poussée, ult prêt", "signe balle", "Va au combat"]]},
   "revu": "2026-12-22"
  }
 ]

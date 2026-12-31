@@ -35,11 +35,33 @@ class Patchs(unittest.TestCase):
 
     def test_page_d_un_heros(self):
         o = self.onglets(conseil("Poser Time Wall"), conseil("Paradox garde sa bombe"), heros=True)
-        self.assertEqual(self.titres(o, "- Paradox: Time Wall - Cooldown reduced from 9s to 8s"), ["Poser Time Wall"])
+        self.assertEqual(self.titres(o, "- Paradox: Time Wall - Cooldown reduced from 9s to 5s"), ["Poser Time Wall"])
 
     def test_seulement_depuis_la_relecture(self):
         o = self.onglets(conseil("Les caisses", revu="2026-11-29"), conseil("Encore des caisses", revu="2026-11-28"))
         self.assertEqual(self.titres(o, "- Crates: less souls"), ["Encore des caisses"])
+
+    def test_cite_en_passant(self):
+        """Presque tous les conseils parlent de sbires ou de Walker : il faut que ce soit leur sujet, ou un chiffre du même genre."""
+        o = self.onglets(conseil("Se battre depuis une hauteur", "Puis va au Walker avec tes sbires."), conseil("Attaquer un Walker en plusieurs fois"))
+        self.assertEqual(self.titres(o, "- Walkers health increased from 100 to 200"), ["Attaquer un Walker en plusieurs fois"])
+
+    def test_petit_changement(self):
+        """Un petit changement ne touche que la phrase qui en donne un chiffre du même genre."""
+        o = self.onglets(conseil("Les caisses, loin de la lane"), conseil("Farmer", details="Les caisses reviennent après 3 minutes."),
+                         conseil("Avancer", details="Dix secondes de caisses, puis 15 secondes de combat."))
+        self.assertEqual(self.titres(o, "- Crates: Respawn time reduced from 200s to 190s"), ["Farmer"])
+        self.assertEqual(self.titres(o, "- Crates: growth increased from 1% to 2% (~4% more souls)"), [])
+
+    def test_surnom_d_une_competence(self):
+        o = self.onglets(conseil("Retarder ta wave avec la peinture"), conseil("Lancer Still Life"), heros=True)
+        self.assertEqual(self.titres(o, "- Violet: Living Ink - Now breaks after 9 hits"), ["Retarder ta wave avec la peinture"])
+
+    def test_apres_la_lane(self):
+        o = self.onglets(conseil("Tirer sur le Guardian"))
+        self.assertEqual(self.titres(o, "- Guardians are weaker after 15m"), ["Tirer sur le Guardian"])
+        o[0]["nom"] = "lane"
+        self.assertEqual(self.titres(o, "- Guardians are weaker after 15m"), [])
 
     def test_ancien_chiffre(self):
         ligne = "- Crates: Respawn time reduced from 200s to 100s"

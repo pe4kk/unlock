@@ -3,9 +3,10 @@ import bisect
 import math
 import statistics
 
+import achats
 from communs import Erreur, horodatage
 
-VERSION = 27              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 29              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -465,6 +466,7 @@ def juger_les_choix(info, moi, trajets, lieux, noms, combats, chutes):
         s = m["scene"]
         s |= {k: noms.get(s[k], "?") for k in ("par",) if s.get(k)} | {k: [noms.get(s[k][0], "?"), *s[k][1:]] for k in ("riche", "tueur") if s.get(k)}
         s |= {"eux": [noms.get(h, "?") for h in s["eux"]], "allies": [[v, noms.get(h, "?")] for v, h in s["allies"]]} if "eux" in s else {}
+        s |= {"venus": [noms.get(h, "?") for h in s["venus"]]} if "venus" in s else {}
     return {"moments": moments, "reproches": reproches, "occasions": ratees, "risques": risques, "fautes": decisions.compter(trouves) if fil else None, "farm": decisions.farmer(fil)}
 
 
@@ -559,6 +561,7 @@ def analyser(partie, compte, noms):
         "deplacements": deplacements(moi, trajets, duree),
         "chronique": chronique,
         "degats_subis": degats_subis(info, moi["player_slot"], noms),
+        "achats": achats.relever(moi, duree),
         "phases": phases(info, moi), "mesures": mesures, **choix,
         "morts": [{**m, "temps": horodatage(m["seconde"]),
                    "autour": [[noms.get(h, "?"), *reste] for h, *reste in m["autour"]],

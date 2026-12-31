@@ -9,7 +9,7 @@ and learns from YouTube videos.
 
 **See it online, even on a phone: <https://pe4kk.github.io/unlock/>**
 Give your Steam name there: your games are analysed in your browser, and stay there. Your name is only used to ask deadlock-api.com for your games. If you paste a custom Steam link (`/id/name`), an online service (Cloudflare) asks Steam which player it is, and keeps nothing about you.
-Only if you turn on sharing in Settings, your opinions on the instructions and your settings go through an online service (Cloudflare) to follow you across devices.
+Only if you turn on sharing in Settings, your opinions on the instructions, your answers to the questions and your settings go through an online service (Cloudflare) to follow you across devices.
 
 The page opens in English if your browser isn't in French. You can change the language in the Settings, top right.
 

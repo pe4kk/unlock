@@ -20,7 +20,7 @@
   "details": "Ils parent surtout quand tu arrives avec Rising Ram et quand Chain Gang les attire : c'est le moment d'attendre. bW Gaming ne fait jamais de mêlée lourde ; Adam en fait une juste après la parade.",
   "groupe": "Pendant le combat",
   "niveau": "general",
-  "schema": {"type": "suite", "etapes": [["Billy", "Colle-toi à lui", "Tire, une mêlée légère de temps en temps"], ["signe croix", "Il pare dans le vide", "Souvent dès ton arrivée"], ["Melee Charge", "Mêlée lourde", "Il ne peut plus parer"]]},
+  "schema": {"type": "suite", "etapes": [["Billy", "Colle-toi à lui", "Tire, une mêlée légère de temps en temps"], ["signe rate", "Il pare dans le vide", "Souvent dès ton arrivée"], ["Melee Charge", "Mêlée lourde", "Il ne peut plus parer"]]},
   "revu": "2026-12-22"
  },
  {
@@ -32,6 +32,7 @@
   "details": "Son rayon est petit au début : colle-toi à eux et reste en vue, sinon la chaîne se casse. D'après bW Gaming, ce plan commence quand Bashdown et Blasted sont au maximum, avec un point dans Chain Gang et de quoi encaisser.",
   "groupe": "Pendant le combat",
   "niveau": "intermediaire",
+  "phase": ["mid", "late"],
   "schema": {"type": "choix", "lignes": [["Chain Gang", "Ton ult est prêt", "Rising Ram", "Entre et ramène-les"], ["mort Billy", "Il est en cooldown", "Bashdown", "Protège tes tireurs"]]},
   "revu": "2026-12-22"
  },
@@ -56,7 +57,7 @@
   "details": "Adam explique ainsi un combat perdu : charge ratée, les deux Bashdown ratés ensuite, et plus rien de prêt. Mieux valait s'écarter et tirer.",
   "groupe": "Compétences",
   "niveau": "intermediaire",
-  "schema": {"type": "choix", "lignes": [["Rising Ram", "Elle a touché", "Bashdown", "Continue ton combo"], ["signe croix", "Elle a raté", "Blasted", "Écarte-toi et tire"]]},
+  "schema": {"type": "choix", "lignes": [["Rising Ram", "Elle a touché", "Bashdown", "Continue ton combo"], ["signe rate", "Elle a raté", "Blasted", "Écarte-toi et tire"]]},
   "revu": "2026-12-22"
  },
  {

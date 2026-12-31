@@ -5,11 +5,13 @@ Le même code sert au compagnon sur PC et à la page publique, où il tourne dan
 import collections
 import math
 
+import achats
 import analyse
 import decisions
 import moteur
 import pertinence
 import recit
+import replay
 
 HISTORIQUE = 100          # parties analysées au premier lancement
 HABITUDE = 10             # parties regardées pour dire qu'une erreur revient
@@ -51,6 +53,39 @@ def avec_les_waves(b):
     return {**{k: v for k, v in b.items() if k != "waves"}, "moments": moments, "fautes": fautes, "waves_lues": True,
             "morts": [{k: rangs.get(v) if k == "choix" else v for k, v in m.items()} for m in b["morts"]],
             "chronique": c and {**c, "combats": [{**f, "occasions": []} if f.get("occasions") and impossible(f["fin"]) else f for f in c["combats"]]}}
+
+
+def avec_les_sorts(b, classes):
+    """Le bilan, avec dans chaque scène les sorts et les objets utilisés : [[seconde, héros, nom]]. Sans replay, rien ne change."""
+    if not b.get("sorts"):
+        return b
+    def remplir(porteur):
+        film = porteur and porteur.get("film")
+        if not film:
+            return porteur
+        a, z = replay.etendue(film)
+        return {**porteur, "film": {**film, "sorts": [[t, h, classes[n][0]] for t, h, n in b["sorts"] if a <= t <= z and n in classes]}}
+    c = b.get("chronique")
+    return {**b, "morts": [remplir(m) for m in b["morts"]], "moments": [{**m, "plan": remplir(m["plan"])} if m.get("plan") else m for m in b.get("moments") or []],
+            "chronique": c and {**c, "combats": [remplir(f) for f in c["combats"]]}}
+
+
+def avec_la_minimap(b):
+    """Le bilan, avec dans chaque scène les ennemis que ta minimap ne montrait pas, et pour chaque combat combien elle en montrait au moment du choix. Sans replay, rien ne change."""
+    if not b.get("minimap"):
+        return b
+    def remplir(porteur):
+        film = porteur and porteur.get("film")
+        if not film:
+            return porteur
+        a, z = replay.etendue(film)
+        lues = [b["minimap"].get(str(s)) for s in range(a, z + 1, 2)]
+        return {**porteur, "film": {**film, "caches": {h: "".join("-" if l is None else "01"[h in l] for l in lues) for h, qui, _ in film["joueurs"] if qui == "ennemi"}}}
+    def choix(m):
+        venus, t = (m.get("scene") or {}).get("venus"), m["t"]
+        caches = next((b["minimap"][str(s)] for s in (t, t - 1, t + 1) if str(s) in b["minimap"]), None)
+        return {**m, "plan": remplir(m.get("plan")), **({"minimap": [sum(h not in caches for h in venus), len(venus)]} if venus and caches is not None else {})}
+    return {**b, "morts": [remplir(m) for m in b["morts"]], "moments": [choix(m) for m in b.get("moments") or []]}
 
 
 def expliquer(faits, carte, sud, regles, deja, terrain, choix=None, perdue=False):
@@ -95,7 +130,7 @@ def habitudes(bilan, bilans=()):
 WAVE_INCONNUE = .3        # ce que pèse une structure laissée quand on ne sait pas si une wave pouvait y arriver : sur 14 reproches faits à des Eternus, 4 restent une fois la wave lue
 
 
-def consignes(choix, morts, histoire, habitude=None):
+def consignes(choix, morts, histoire, habitude=None, poche=None):
     """Quoi faire à la prochaine partie, de la meilleure consigne à la moins bonne : trois sujets différents au plus. La page n'en montre qu'une,
     et passe à la suivante si le joueur n'est pas d'accord. Un sujet pèse par ce qu'il a coûté ici, et par ce qui te sépare des meilleurs :
     de deux fois moins, s'ils le ratent plus souvent que toi, à trois fois plus."""
@@ -120,6 +155,8 @@ def consignes(choix, morts, histoire, habitude=None):
         s = recit.SUJETS_DES_MESURES.get(l.get("mesure"))
         if l["nom"] == "À travailler" and l.get("mesure") and s not in [c["sujet"] for c in liste]:  # refusé une fois, un sujet ne revient pas sous un autre nom
             liste.append({"sujet": s or f"mesure-{l['mesure']}", "de": "mesure", "phrase": recit.CONSIGNES.get(s), "mesure": l["mesure"], "texte": l["texte"], "choix": None, "mort": None, "parties": None})
+    if poche:  # trop de morts les poches pleines (achats.py) : après ce qui a coûté des combats
+        liste.append(poche)
     if "execution" in sujets:  # y aller était bon : seulement faute de mieux
         liste.append(en_consigne("execution"))
     return liste[:3]
@@ -141,9 +178,9 @@ def rappel(bilan, bilans=()):
     return [len(bilan["risques"]), *max(bilan["risques"], key=lambda r: r[2] - r[1])] if montre else None
 
 
-def essentiel(choix, morts, histoire, habitude=None):
+def essentiel(choix, morts, histoire, habitude=None, poche=None):
     """Ce qu'il faut voir d'abord : {choix, mort, consignes}. La scène et la mort suivent la première consigne."""
-    liste = consignes(choix, morts, histoire, habitude)
+    liste = consignes(choix, morts, histoire, habitude, poche)
     premiere = liste[0] if liste else {}
     i, n = premiere.get("choix"), premiere.get("mort")
     if i is None:
@@ -166,9 +203,14 @@ def sans_double(histoire, choix):
 
 def relire(bilan, regles, images, direct_vu=(), bilans=()):
     """Tout ce que la page montre d'une partie finie. Ce qui a été vu en direct est plus précis : on s'en sert. bilans : ses autres parties, pour savoir ce qui revient."""
-    bilan = avec_les_waves(bilan)
+    classes = images.get("classes", {})
+    bilan = avec_la_minimap(avec_les_sorts(avec_les_waves(bilan), classes))
+    achetes = achats.raconter(bilan, {replay.numero(c): v for c, v in classes.items() if c.startswith("upgrade_")}) if bilan.get("comptee") else None
+    a_montrer = {o[0] for o in achetes["manquent"]} | {o[1] for o in achetes["liste"]} if achetes else set()
+    utilises = {n for *_, n in bilan.get("sorts") or ()}
+    icones = {v[0]: v[1] for c, v in classes.items() if v[1] and (c in utilises or v[0] in a_montrer and c.startswith("upgrade_"))}
     deja, morts, choix = [], [], raconter_les_choix(bilan.get("moments") or [], bilan.get("sud"), images.get("terrain"))
-    replay = bilan.get("replay") or []  # une ligne par mort, vide tant que le replay n'a pas été lu (replay.py)
+    lus = bilan.get("replay") or []  # une ligne par mort, vide tant que le replay n'a pas été lu (replay.py)
     for rang, m in enumerate(bilan["morts"]):
         vus = next((d for d in direct_vu if abs(d["seconde"] - m["seconde"]) <= 4), {})
         faits = {**m["faits"], **{k: v for k, v in vus.items() if v is not None and not (m["faits"].get("verdict") and k in ("verdict", "allies", "ennemis", "chez_eux"))}, "heros": bilan["heros"],
@@ -177,12 +219,11 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
         faute = choix[m["choix"]] if m.get("choix") is not None and not choix[m["choix"]]["bien"] else None
         morts.append({k: v for k, v in m.items() if k not in ("faits", "film", "coup", "arrivee")} | ({"cadre": cadre, "film": recit.monter(m.get("film"), cadre)} if cadre else {})
                      | expliquer(faits, m["carte"], bilan.get("sud"), regles, deja, images.get("terrain"), faute, not bilan.get("victoire", True) and ((bilan.get("chronique") or {}).get("duree") or math.inf) - m["seconde"] <= PERDUE))
-        morts[-1]["constats"] = recit.constats(m, images.get("classes", {}), replay[rang] if rang < len(replay) else None)
+        morts[-1]["constats"] = recit.constats(m, classes, lus[rang] if rang < len(lus) else None)
         if faute:
             faute["regle"] = morts[-1]["conseil"]  # un seul conseil pour la mort et pour le choix
     subis = bilan.get("degats_subis")
     if subis:
-        classes = images.get("classes", {})
         subis = {**subis, "sources": [[h, *classes.get(n, [None, None]), d] for h, n, d in subis["sources"]]}
     rates, eux = sum((bilan.get("fautes") or {}).values()), sum(n * (WAVE_INCONNUE if s == "structure" and bilan.get("waves_lues") else 1) for s, n in decisions.des_meilleurs((bilan.get("chronique") or {}).get("duree") or 0).items())  # avec leurs waves, eux aussi en rateraient moins
     histoire, phases = sans_double(recit.raconter(bilan, images.get("terrain")), choix), recit.raconter_phases(bilan, choix, morts)
@@ -190,8 +231,8 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
     if histoire and bilan.get("fautes") is not None and not rates:  # aucun choix raté : rien à corriger, sauf une phase vraiment en retard
         histoire["lignes"] = [l for l in histoire["lignes"] if l["nom"] != "À travailler"]
         pistes = {"lignes": [{"nom": "À travailler", **l} for f in phases for l in f["moins"] if l.get("mesure")]}
-    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "farm", "replay", "waves", "equipe")}, "occasions": len(bilan.get("occasions") or ()), "replay": True if "replay" in bilan else None, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
-            "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "phases": phases, "rappel": rappel(bilan, bilans) if bilan.get("comptee") else None, "essentiel": essentiel(choix, morts, pistes, habitudes(bilan, bilans)), "farm_lu": recit.raconter_farm(bilan)}
+    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "farm", "replay", "waves", "sorts", "minimap", "achats", "equipe")}, "occasions": len(bilan.get("occasions") or ()), "replay": True if "replay" in bilan else None, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
+            "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "phases": phases, "rappel": rappel(bilan, bilans) if bilan.get("comptee") else None, "essentiel": essentiel(choix, morts, pistes, habitudes(bilan, bilans), achats.consigne(bilan) if bilan.get("comptee") else None), "farm_lu": recit.raconter_farm(bilan), "achats_lus": achetes, "icones": icones}
 
 
 def resumer(bilan, suivis, derniere=None):

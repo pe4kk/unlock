@@ -52,7 +52,7 @@ Contre Paradox, Vindicta ou Grey Talon, évite les échanges où tu dois aller l
 
 Passe derrière l'ennemi en Ava, donne une mêlée lourde, puis lance Gloom Bombs. Il va dasher pour fuir : c'est là que Leaping Slash le rattrape.
 
-**Détails :** Même si le kill rate, il doit se retourner vers toi et ne regarde plus tes alliés.
+**Détails :** Même si le kill rate, il doit se retourner vers toi et ne regarde plus tes alliés. Depuis le patch du 26 novembre, Leaping Slash s'arrête au premier héros ennemi sur son chemin : vérifie que personne n'est entre vous.
 
 **Erreur fréquente :** Lancer tes compétences de loin et de face : il te voit et recule.
 
@@ -86,7 +86,7 @@ Quand les Sinner's Sacrifice apparaissent, laisse la wave à ton équipe et va d
 
 Avec deux améliorations, chaque bombe qui touche baisse sa résistance à la mêlée. Après un combat gagné, lance Gloom Bombs sur le Mid Boss et demande à l'équipe de le frapper en mêlée.
 
-**Détails :** Fragmaz le propose vers 20 min, quand la compétence a ses deux points. Dans la partie de Deathy, c'est ce qui rend possible un Mid Boss plus tôt que d'habitude, avec deux ennemis morts et les waves poussées.
+**Détails :** Fragmaz le propose vers 20 min, quand la compétence a ses deux points. Dans la partie de Deathy, c'est ce qui rend possible un Mid Boss plus tôt que d'habitude, avec deux ennemis morts et les waves poussées. Depuis le patch du 30 octobre, les baisses de résistance ne comptent que pour moitié sur le Mid Boss : la mêlée aide, mais ne remplace pas deux ennemis morts.
 
 **Erreur fréquente :** Laisser l'équipe tirer sans lui dire de passer en mêlée.
 

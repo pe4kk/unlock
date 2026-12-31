@@ -7,6 +7,15 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
   try { chezToi.compte = JSON.parse(localStorage.getItem(CLE)); } catch { /* rien de gardé */ }
   if (!chezToi.compte?.id) chezToi.compte = null;
 
+  // Une panne : trois nouveaux essais, de plus en plus espacés, puis à la prochaine visite. Tout ce qui est déjà lu reste affiché.
+  const DELAIS = [1, 5, 20];  // minutes
+  let essais = 0, prochain = 0;
+  function retenter() {
+    clearTimeout(prochain);
+    if (essais < DELAIS.length) prochain = setTimeout(() => { if (chezToi.compte && !chezToi.travail) chezToi.lire(); }, DELAIS[essais++] * 60e3);
+  }
+  addEventListener("online", () => { if (chezToi.compte && chezToi.erreur && !chezToi.travail) chezToi.lire(); });
+
   function parler(message) {
     if (!atelier) {
       atelier = new Worker(`telephone/atelier.js?v=${document.documentElement.dataset.version}`, {type: "module"});
@@ -16,6 +25,7 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
         if (data.etat) chezToi.etat = data.etat;
         for (const k of ["travail", "fini", "lues"]) if (k in data) chezToi[k] = data[k];
         chezToi.erreur = data.erreur ?? "";
+        if (data.retenter) retenter(); else if (data.fini) essais = 0;
         premier();
         (data.etat || !chezToi.etat?.parties.length ? actualiser() : Promise.resolve()).then(etatDuCompte);
       };
@@ -23,7 +33,7 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
     }
     atelier.postMessage(message);
   }
-  chezToi.lire = () => { derniere = Date.now(); chezToi.fini = false; chezToi.erreur = ""; chezToi.travail ||= "Préparation de l'analyse…"; parler({faire: "lire", compte: chezToi.compte.id}); };
+  chezToi.lire = () => { clearTimeout(prochain); derniere = Date.now(); chezToi.fini = false; chezToi.erreur = ""; chezToi.travail ||= "Préparation de l'analyse…"; parler({faire: "lire", compte: chezToi.compte.id}); };
   chezToi.detail = id => new Promise((ok, non) => { attentes.set(++numero, d => d.erreur ? non(new Error("analyse")) : ok(d.detail)); parler({faire: "detail", id: Number(id), compte: chezToi.compte.id, numero}); });
   // Ce que seul le replay sait, demandé quand on ouvre la partie. null : rien de plus à dire.
   window.lireLeReplay = id => chezToi.compte ? new Promise((ok, non) => { attentes.set(++numero, d => d.erreur ? non(new Error("replay")) : ok(d.detail)); parler({faire: "replay", id: Number(id), compte: chezToi.compte.id, numero}); }) : null;
@@ -116,7 +126,7 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
     document.getElementById("compte")?.remove();
     document.body.classList.toggle("exemple", !chezToi.compte);
     if (ouvert !== "parties" || demo) return;
-    const {compte, travail, erreur, etat, fini} = chezToi, b = compte ? el("section", "compte", el("p", "", el("b", "", compte.nom), el("small", "", erreur || (travail ? /\//.test(travail) ? `Lecture des parties : ${travail}` : travail : fini && !etat?.parties.length ? "Aucune partie normale trouvée pour ce compte." : "À jour"))),
+    const {compte, travail, erreur, etat, fini} = chezToi, b = compte ? el("section", "compte", el("p", "", el("b", "", compte.nom), el("small", "", erreur ? etat?.parties.length ? `${erreur} Tes parties déjà lues restent là.` : erreur : (travail ? /\//.test(travail) ? `Lecture des parties : ${travail}` : travail : fini && !etat?.parties.length ? "Aucune partie normale trouvée pour ce compte." : "À jour"))),
       el("div", "", Object.assign(bouton("second", () => { chezToi.lire(); etatDuCompte(); }, "Actualiser"), {disabled: Boolean(travail)}), bouton("second", oublier, "Changer de compte"))) : formulaire();
     b.id = "compte"; ($("demo") ?? $("direct")).before(b);
     document.body.classList.toggle("sans-partie", Boolean(compte && !etat?.parties.length && (erreur || fini)));

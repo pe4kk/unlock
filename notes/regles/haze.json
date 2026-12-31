@@ -20,6 +20,7 @@
   "details": "Fixation monte aussi de loin : BasimZB fait des milliers de dégâts sans s'approcher. Va au contact pour une cible isolée, pas au milieu de leur équipe.",
   "groupe": "Combat",
   "niveau": "general",
+  "phase": ["mid", "late"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu es devant : ils te visent tous les deux.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 57, 54, null, null, 30], ["allie", 47, 72, "Abrams"], ["ennemi", 53, 34, "Warden"], ["ennemi", 68, 36, "Seven"]], "fleches": [["tir ennemi", 54, 40, 56, 48], ["tir ennemi", 65.5, 41, 59.5, 49]]}, {"ton": "bien", "legende": "Abrams est devant. Tu tires par-dessus, à l'abri derrière lui.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 47, 73, null, null, 90], ["allie", 56, 56, "Abrams", null, 75], ["ennemi", 54, 33, "Warden"], ["ennemi", 69, 36, "Seven", null, 45]], "fleches": [["tir toi", 51, 68.5, 66, 41]]}]},
   "revu": "2026-12-22"
  },
@@ -45,6 +46,7 @@
   "details": "Conseil de décembre 2026. Aux rangs Emissary et Oracle, Haze gagne 56 % de ses parties quand elle achète Ricochet (41 990 achats), contre 61 % avec les autres objets du même prix achetés au même moment. C'est un indice, pas une preuve : celles qui l'achètent jouent peut-être autrement.",
   "groupe": "Objets",
   "niveau": "intermediaire",
+  "phase": ["mid"],
   "schema": {"type": "choix", "lignes": [["camp", "Tu farmes jusqu’à 20 min", "Ricochet", "Ricochet touche plusieurs monstres"], ["signe balle", "Tu cherches des kills", "Silence Wave", "Silence Wave, pour une cible isolée"]]},
   "revu": "2026-12-22"
  },
@@ -70,6 +72,7 @@
   "details": "Chaque charge augmente les dégâts des balles suivantes. Si la lane est trop dure, arrête de forcer et farme les camps et les caisses.",
   "groupe": "Lane",
   "niveau": "general",
+  "phase": ["lane"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu attends d'être tout près : tes premières balles font peu de dégâts.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 55, 55], ["ennemi", 61, 38, "Seven", null, 95]], "fleches": [["tir toi", 56.5, 49.5, 59.5, 43.5]]}, {"ton": "bien", "legende": "Tu l'as déjà touché de loin : Fixation est prête quand il approche.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 49, 73], ["ennemi", 63, 36, "Seven", null, 65]], "fleches": [["tir toi", 51.5, 67, 61, 42]]}]},
   "revu": "2026-12-22"
  }

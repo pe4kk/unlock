@@ -221,7 +221,7 @@ class DansLeNavigateur(unittest.TestCase):
         noms = {m[:-3] for m in modules if m.endswith(".py")}
         for m in noms:
             for nom in re.findall(r"^ *(?:import|from) (\w+)", (ici / f"{m}.py").read_text("utf-8"), re.M):
-                self.assertIn(nom, noms | {"bisect", "collections", "json", "math", "pathlib", "re", "statistics"}, m)
+                self.assertIn(nom, noms | {"bisect", "collections", "functools", "json", "math", "pathlib", "re", "statistics"}, m)
 
 
 class Page(unittest.TestCase):

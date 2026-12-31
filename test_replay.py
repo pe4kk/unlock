@@ -76,7 +76,8 @@ class Replay(unittest.TestCase):
             u, v = (x * 2 - 1) * 10752 + metres * 39.37, (1 - y * 2) * 10752
             cx, cy = (int((w + 32768) // 512) for w in (u, v))
             return {"tick": (s + 40) * 64, "t": camp + 2, "l": lane, "cx": cx, "cy": cy, "x": u + 32768 - 512 * cx, "y": v + 32768 - 512 * cy}
-        lire = lambda *l: replay.completer(bilan, [brut([]), brut([]), brut([]), brut([]), brut(list(l))], self.NOMS, self.CLASSES)["waves"]
+        self.assertIn("ImportantAbilityUsedEvent", demande[5])
+        lire = lambda *l: replay.completer(bilan, [brut([]), brut([]), brut([]), brut([]), brut(list(l)), brut([])], self.NOMS, self.CLASSES)["waves"]
         deux = [sbire(614, 0, 4, 10), sbire(614, 0, 4, 20)]
         self.assertEqual(lire(*deux)["arrivees"], {"600": ["walker", 100, 614]})
         for ratees in ([sbire(614, 0, 4, 10)], [sbire(614, 1, 4, 10), sbire(614, 1, 4, 20)], [sbire(614, 0, 1, 10), sbire(614, 0, 1, 20)], [sbire(614, 0, 4, 60), sbire(614, 0, 4, 70)]):
@@ -90,6 +91,51 @@ class Replay(unittest.TestCase):
         self.assertEqual((sans["moments"], sans["fautes"], sans["morts"], sans["chronique"]["combats"][0]["occasions"]), ([], {}, [{"choix": None}, {"choix": None}], []))
         self.assertEqual(relecture.avec_les_waves(sans), sans)
         self.assertIs(relecture.avec_les_waves(bilan), bilan)
+
+    def test_sorts(self):
+        """Les sorts des scènes seulement, calés sur ta mort que le replay date une seconde plus tard, même quand il n'y a pas de wave à lire."""
+        film = {"t": 590, "joueurs": [["Violet", "toi", "i0i0z" * 6], ["Seven", "ennemi", "i0i0z" * 6], ["Haze", "ennemi", "i0i0z" * 6]]}
+        bilan = {**self.bilan, "pauses": [[700, 30]], "morts": [{"seconde": 600, "arrivee": None, "film": film}, {"seconde": 900, "arrivee": None, "film": {**film, "t": 894}}]}
+        demande = replay.demande(bilan)["queries"]
+        self.assertEqual(len(demande), 5)
+        self.assertIn(f"between {590 * 64} and ", demande[4])
+        self.assertIn(f"between {924 * 64} and ", demande[4])
+        joueurs = [{"p": 0x4000 + 70 + h, "h": h, "t": 2 if h == 1 else 3} for h in self.NOMS]
+        lances = [{"tick": 596 * 64, "p": 0x4000 + 72, "n": "ability_power_surge"}, {"tick": 929 * 64, "p": 0x4000 + 73, "n": "citadel_weapon_haze_set"},
+                  {"tick": 597 * 64, "p": 0x4000 + 72, "n": "inconnu"}, {"tick": 597 * 64, "p": None, "n": "ability_power_surge"}]
+        lu = replay.completer(bilan, [brut(joueurs), brut([{"tick": 601 * 64, "v": 71, "a": 72, "k": 1}]), brut([]), brut([]), brut(lances)], self.NOMS, self.CLASSES)
+        self.assertEqual(lu["sorts"], [[595, "Seven", "ability_power_surge"], [898, "Haze", "citadel_weapon_haze_set"]])
+        self.assertNotIn("waves", lu)
+        une, deux = relecture.avec_les_sorts({**bilan, **lu}, self.CLASSES)["morts"]
+        self.assertEqual((une["film"]["sorts"], deux["film"]["sorts"]), ([[595, "Seven", "Power Surge"]], [[898, "Haze", "Censure"]]))
+        monte = recit.monter({**une["film"], "morts": [], "prises": []}, [0, 0, 1, 1])
+        self.assertEqual(monte["sorts"], [[595, 1, "Power Surge"]])
+
+    def test_minimap(self):
+        """Ce que ta minimap montrait pendant tes scènes : qui est caché, image par image, et combien de ceux qui sont venus on voyait au moment du choix."""
+        film = {"t": 590, "joueurs": [["Violet", "toi", "i0i0z" * 3], ["Seven", "ennemi", "i0i0z" * 3], ["Haze", "ennemi", "i0i0z" * 3]], "morts": [], "prises": []}
+        choix = {"t": 592, "heure": 602, "genre": "mauvais_combat", "bien": False, "cote": 20, "nous": 1, "eux": 1, "vies": [90, 90], "tues": 0, "perdus": 1, "raisons": ["nombre"],
+                 "scene": {"venus": ["Seven", "Haze"], "eux": [], "allies": [], "vie": None}, "plan": {"pions": [], "chemin": [], "film": film}}
+        bilan = {**self.bilan, "pauses": [[100, 40]], "morts": [], "moments": [choix]}
+        demande = replay.demande(bilan)["queries"]
+        for s in (590, 592, 594):
+            self.assertIn(str(s + 40 + replay.RETARD), demande[3])
+        joueurs = [{"p": 0x4000 + 70 + h, "h": h, "t": 2 if h == 1 else 3} for h in self.NOMS]
+        carte = lambda s, montres: {"tick": (s + 40 + replay.RETARD) * 64 + 60, "m_nentindex": [2 * (70 + h) for h in self.NOMS] + [None], "m_bvisibleonmap": [h in montres for h in self.NOMS] + [True]}
+        lu = replay.completer(bilan, [brut(joueurs), brut([]), brut([]), brut([carte(590, {2, 3}), carte(592, {3})]), brut([])], self.NOMS, self.CLASSES)
+        vu = relecture.avec_la_minimap({**bilan, **lu})
+        m = vu["moments"][0]
+        self.assertEqual(m["minimap"], [1, 2])
+        self.assertEqual(m["plan"]["film"]["caches"], {"Seven": "01-", "Haze": "00-"})  # la dernière image n'a pas été lue : on ne sait pas
+        self.assertEqual(recit.monter(m["plan"]["film"], [0, 0, 1, 1])["caches"], {1: "01-"})
+        dit = recit.raconter_choix(m)
+        self.assertIn("À 9:52, ta minimap montrait 1 des 2 ennemis venus dans ce combat.", dit["texte"])
+        self.assertIn("minimap", dit["conseil"])
+        for minimap, attendu in (([2, 2], "À 9:52, ta minimap montrait les 2 ennemis venus dans ce combat."), ([0, 2], "À 9:52, ta minimap ne montrait aucun des 2 ennemis venus dans ce combat."),
+                                 ([0, 1], "À 9:52, ta minimap ne montrait pas l'ennemi venu dans ce combat."), ([1, 1], "À 9:52, ta minimap montrait l'ennemi venu dans ce combat.")):
+            self.assertIn(attendu, recit.raconter_choix({**m, "minimap": minimap})["texte"])
+        self.assertNotIn("minimap", recit.raconter_choix(choix)["texte"])
+        self.assertIs(relecture.avec_la_minimap(bilan), bilan)
 
     def test_la_demande_ne_dit_rien_du_joueur(self):
         d = json.dumps(replay.demande(self.bilan))
@@ -129,6 +175,9 @@ class Replay(unittest.TestCase):
         for final, attendu in ((["Haze", "citadel_weapon_haze_set"], "The final blow: gunfire from Haze."), (["Warden", "citadel_ability_melee_warden"], "melee from Warden")):
             self.assertIn(attendu, langue.livre().traduire(recit.constats({}, self.CLASSES, {"final": final})))
         self.assertIn("Ce qui t'a tué : la mêlée de Warden. C'est aussi ce qui t'a fait le plus mal : 700 dégâts", recit.constats({}, {"citadel_ability_melee_warden": ["Melee", ""]}, vu))
+        # au milieu d'autres phrases, chacune doit encore se traduire
+        entier = langue.livre().traduire(recit.constats(self.bilan["morts"][0], self.CLASSES, {**vu, "carte": [2, 1]}))
+        self.assertIsNone(langue.FRANCAIS.search(entier), entier)
 
 
 if __name__ == "__main__":

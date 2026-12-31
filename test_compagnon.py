@@ -603,7 +603,7 @@ class ReglesEnLigne(unittest.TestCase):
         self.reponses = {"paradox.json": [{**REGLE, "en_trop": 1}], "general.json": [REGLE]}
         self.comp.actualiser_regles()
         self.comp.actualiser_regles()  # trop tôt : pas de nouvelle demande
-        self.assertEqual(self.demandes, ["lane.json", "macro.json", "combat.json", "paradox.json", *(f"{h.lower()}.json" for h in c.AUTRES_HEROS), "general.json", "conseils.json"])
+        self.assertEqual(self.demandes, ["lane.json", "macro.json", "combat.json", "paradox.json", *(f"{coach.slug(h)}.json" for h in c.AUTRES_HEROS), "general.json", "conseils.json"])
         attendu = {"paradox.json": [{**REGLE, "certitude": "un"}], "general.json": [{**REGLE, "certitude": "un"}]}  # une seule vidéo
         self.assertEqual(self.en_place(), attendu)
         for r in (urllib.error.HTTPError("u", 404, "r", {}, None), urllib.error.URLError("x"),
@@ -618,11 +618,16 @@ class ReglesEnLigne(unittest.TestCase):
         self.assertEqual(self.demandes, ["lane.json"])
         self.assertLess(self.comp.prochaines_regles, time.time() + 600)
 
+    def test_phase(self):
+        """Un conseil dit quand il sert ; sans phase, celle de son groupe, sinon toute la partie."""
+        lire = lambda **k: c.regles_valides(json.dumps([{**REGLE, **k}]).encode())[0].get("phase")
+        self.assertEqual((lire(phase=["mid", "late"]), lire(groupe="Lane"), lire(groupe="Survivre")), (["mid", "late"], ["lane"], None))
+
     def test_forme_stricte(self):
         source = REGLE["sources"][0]
         mauvaises = [[{**REGLE, "pour": ["inconnu"]}], [{**REGLE, "pour": [[]]}], [{**REGLE, "details": 3}], {}, None, [], [1], [REGLE] * 91, [{**REGLE, "titre": ""}], [{**REGLE, "erreur": 3}],
                      [{**REGLE, "quoi_faire": "x" * 3001}], [{**REGLE, "sources": []}], [{**REGLE, "sources": "x"}],
-                     [{k: v for k, v in REGLE.items() if k != "erreur"}], [REGLE, {**REGLE, "sources": [1]}]]
+                     [{k: v for k, v in REGLE.items() if k != "erreur"}], [REGLE, {**REGLE, "sources": [1]}], [{**REGLE, "phase": ["debut"]}], [{**REGLE, "phase": "lane"}]]
         mauvaises += [[{**REGLE, "sources": [{**source, **k}]}] for k in (
             {"video": "court"}, {"video": "abcdefghij\n"}, {"video": "a&b=cdefghi"}, {"seconde": "12"},
             {"seconde": 1.5}, {"seconde": True}, {"seconde": -1}, {"titre": None}, {"date": "décembre"})]

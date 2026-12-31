@@ -12,6 +12,13 @@
       "jour": "2026-12-31",
       "resume": "Deux parties de MikaelS sur Paradox, les patchs de décembre, et une quinzaine de conseils complétés ou corrigés. Les reviews ont été vérifiées sur 268 parties, puis corrigées.",
       "points": [
+        ["Ta minimap dans les scènes", "une fois le replay lu, les ennemis qu'elle ne montrait pas sont en pâle, et le texte dit combien de ceux qui sont venus tu pouvais voir. C'est une information, pas un reproche : les très bonnes Violet en ont autant de cachés."],
+        ["Tes achats dans la review", "l'ordre de tes objets, à côté de ce qu'achètent les Eternus avec le même héros, et tes morts avec trop de souls en poche."],
+        ["Les sorts se voient dans les scènes rejouées", "quand le replay a été lu : l'image du sort à côté du héros, et son nom sous la carte."],
+        ["Une question, si tu veux", "sur le moment clé d'une partie récente. Si tu ne pouvais pas faire autrement, ce n'est plus compté comme une erreur."],
+        ["Les reviews sont écrites plus simplement", "les consignes sont des phrases ordinaires, sans question suivie de sa réponse."],
+        ["Trouver un conseil plus vite", "deux nouveaux tris : le moment de la partie, et ce qui prouve le conseil."],
+        ["Une panne ne vide plus la page", "si le service qui donne les parties tombe, celles déjà lues restent là, et Unlock réessaie tout seul."],
         ["Une page « Adversaires » dans Lane", "choisis le héros d'en face : son danger, quand avancer, quoi acheter, et si ton duel est plus dur que d'habitude. Pour les 44 héros."],
         ["Tes objets contre leur équipe", "choisis jusqu'à six ennemis : la page montre les objets qui font mieux ou moins bien contre eux. Peu d'écarts sont nets, et elle le dit."],
         ["La carte des camps", "dans Macro, page Farm : les camps que prennent les Eternus, par équipe, par lane et par moment."],

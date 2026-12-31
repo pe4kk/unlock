@@ -68,6 +68,7 @@
   "details": "Coaching d'un Infernus Eternus : trois kills en lane, mais leur Guardian debout. Midknight y voit le début de toutes les erreurs suivantes.",
   "groupe": "Farmer",
   "niveau": "intermediaire",
+  "phase": ["lane", "mid"],
   "schema": {"type": "suite", "etapes": [["camp", "Tes camps sont vides", "Et ta lane est gagnée"], ["guardian", "Prends leur Guardian", "À deux, avec la wave"], ["gros camp", "Farme derrière", "Ta lane reste gardée"]]},
   "revu": "2026-12-22"
  }

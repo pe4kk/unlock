@@ -45,6 +45,7 @@
   "details": "Pour le build spirit seulement, en décembre 2026. Aux rangs Emissary et Oracle, face aux objets du même prix achetés au même moment : Magic Carpet 64 % contre 59 % (11 665 achats), Spirit Burn 60 % contre 56 % (19 010), Boundless Spirit 56 % contre 59 % (29 766). C'est un indice, pas une preuve. Si toutes tes places sont prises, AShires prend quand même Boundless Spirit.",
   "groupe": "Objets",
   "niveau": "intermediaire",
+  "phase": ["mid", "late"],
   "schema": {"type": "choix", "lignes": [["signe sortie", "Tu joues pour ton ult", "Magic Carpet", "Magic Carpet"], ["signe flamme", "Tu joues les dégâts", "Spirit Burn", "Spirit Burn"], ["signe eclair", "Tu as déjà l’un des deux", "Boundless Spirit", "Boundless Spirit"]]},
   "revu": "2026-12-22"
  },
@@ -57,6 +58,7 @@
   "details": "Pour le build spirit : tu ne tires presque plus après la lane, donc sa cadence de tir et sa recharge ne servent à rien. Avec un build d'arme, ce conseil ne vaut pas.",
   "groupe": "Objets",
   "niveau": "intermediaire",
+  "phase": ["late"],
   "schema": {"type": "suite", "etapes": [["Quicksilver Reload", "En lane", "Flog fait plus de dégâts et te soigne plus"], ["boutique", "Tes places sont pleines", "Vers 23 000 souls"], ["Unstoppable", "Remplace-le", "Par Unstoppable, par exemple"]]},
   "revu": "2026-12-22"
  },
@@ -69,6 +71,7 @@
   "details": "AShires montre sa propre erreur : ult et Refresher lancés trop tôt, puis leurs deux Shrines perdus. À haut niveau, l'ult sert surtout quand on se bat pour un objectif.",
   "groupe": "Objectifs",
   "niveau": "avance",
+  "phase": ["late"],
   "schema": {"type": "suite", "etapes": [["shrine", "Ils arrivent", "Reste en hauteur, ult prêt"], ["Death Slam", "Fais-les hésiter", "Ne le lance pas tout de suite", "4"], ["mort Haze", "Un vrai gain", "Ils s’engagent, ou une structure va tomber"]]},
   "revu": "2026-12-22"
  }

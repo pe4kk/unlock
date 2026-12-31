@@ -3,6 +3,7 @@ import contextlib
 import io
 import json
 import os
+import re
 import tempfile
 import time
 import unittest
@@ -275,6 +276,19 @@ class Orchestre(Fichiers):
         r = {"titre": "Pulse Grenades d'abord", "quoi_faire": "Puis Metal Skins, pas Metal Skinned", "erreur": "e"}
         self.assertEqual([o[0] for o in compagnon.cites(r, {k: v for k, v in objets.items() if k != "Skin"})],
                          ["Pulse Grenade", "Metal Skin"])
+
+    def test_signes_des_schemas_connus(self):
+        """Un signe qui n'existe pas laisserait une case vide sur la page."""
+        ici = Path(__file__).parent
+        connus = set(re.findall(r"(\w+): \[\"#", re.search(r"const SIGNES = \{(.*?)\n\};", (ici / "interface/schemas.js").read_text(encoding="utf-8"), re.S)[1]))
+        cites = {(f.name, s) for f in (ici / "notes/regles").glob("*.json") for s in re.findall(r'"signe (\w+)"', f.read_text(encoding="utf-8"))}
+        self.assertEqual({(f, s) for f, s in cites if s not in connus}, set())
+
+    def test_nom_contenu_dans_un_plus_long(self):
+        """« Grapple Arm » (Bebop) n'affiche pas aussi « Grapple » (Lash)."""
+        objets = {"Grapple": ["", ""], "Grapple Arm": ["", ""]}
+        self.assertEqual([o[0] for o in compagnon.cites({"titre": "Lance Grapple Arm"}, objets)], ["Grapple Arm"])
+        self.assertEqual([o[0] for o in compagnon.cites({"titre": "Grapple puis Grapple Arm"}, objets)], ["Grapple", "Grapple Arm"])
 
 
 if __name__ == "__main__":
