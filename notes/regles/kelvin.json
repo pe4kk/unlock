@@ -1,0 +1,79 @@
+[
+ {
+  "titre": "Te mettre sur Ice Path avant de lancer tes sorts",
+  "quoi_faire": "Au dernier point, Ice Path te donne 30 % de spirit et 20 de plus tant que tu es dessus. Pose la glace, reste dessus, puis lance Frost Grenade et Arctic Beam.",
+  "erreur": "Lancer tes sorts d'abord et garder Ice Path pour te déplacer.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Kelvin Is NOT a Support (Jamo)", "video": "igWwuSMrc5E", "date": "2026-11-22", "seconde": 142, "quoi": "rester sur la glace garde le bonus"}, {"titre": "THIS IS WHY KELVIN HAS A 55% WR (Piggy)", "video": "jzLey3Kuy6I", "date": "2026-11-12", "seconde": 161, "quoi": "beaucoup de spirit avec la glace"}, {"titre": "Kelvin is Amazing (earplug)", "video": "bR2vPGWmyYA", "date": "2026-12-26", "seconde": 206, "quoi": "30 % depuis novembre"}, {"titre": "The OFFICIAL Deadlock Counter Guide (Paz)", "video": "X5KmzW3tbYI", "date": "2026-12-11", "seconde": 2556, "quoi": "Knockdown l'arrête"}],
+  "details": "La glace reste 18 secondes : Jamo garde le bonus en se tenant dessus même quand le sort est fini. Les ennemis peuvent te faire tomber avec Knockdown.",
+  "groupe": "Combo",
+  "niveau": "general",
+  "phase": ["mid", "late"],
+  "schema": {"type": "suite", "etapes": [["Ice Path", "Pose la glace", "Reste dessus"], ["Frost Grenade", "Lance tes grenades", "Dégâts et soins plus forts"], ["Arctic Beam", "Puis le rayon", "Toujours sur la glace"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Lancer Frost Grenade au sol quand l'ennemi est sur toi",
+  "quoi_faire": "La même grenade blesse l'ennemi et te soigne, toi et ton allié : 60 de vie dès le premier point. Vise le sol entre vous pour toucher tout le monde.",
+  "erreur": "La lancer loin sur l'ennemi seul, alors que ton allié est blessé à côté.",
+  "pour": ["morts9", "degats", "souls9"],
+  "sources": [{"titre": "Why I Max Nades on Kelvin (Kmagne)", "video": "LUV3wOr4kx4", "date": "2026-12-01", "seconde": 130, "quoi": "au sol, soin et dégâts"}, {"titre": "Kelvin is Amazing (earplug)", "video": "bR2vPGWmyYA", "date": "2026-12-26", "seconde": 153, "quoi": "soigner et blesser en même temps"}, {"titre": "Kelvin is Amazing (earplug)", "video": "bR2vPGWmyYA", "date": "2026-12-26", "seconde": 129, "quoi": "60 de vie dès le début"}],
+  "details": "À très haut rang, environ trois Kelvin sur quatre montent Frost Grenade au maximum en premier (décembre 2026). Avec le deuxième point, elle empêche aussi l'ennemi de récupérer son endurance.",
+  "groupe": "Trades",
+  "niveau": "general",
+  "phase": ["lane"],
+  "schema": {"type": "suite", "etapes": [["signe crane", "L'ennemi est sur vous", "Attends qu'il soit près"], ["Frost Grenade", "Vise le sol", "Entre lui et vous"], ["signe coeur", "Tu te soignes", "Et lui est ralenti"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Garder Arctic Beam pour celui qui tire le plus",
+  "quoi_faire": "Le rayon ralentit la cadence de tir, encore plus avec le premier point. Vise le héros d'arme qui attaque ton équipe et garde-le sur lui au moins 2,5 secondes.",
+  "erreur": "Changer de cible sans arrêt : depuis le 29 novembre, le rayon commence à un quart de sa force et met 2,5 secondes à monter.",
+  "pour": ["participation", "morts"],
+  "sources": [{"titre": "Why I Max Nades on Kelvin (Kmagne)", "video": "LUV3wOr4kx4", "date": "2026-12-01", "seconde": 203, "quoi": "un point tôt contre une arme"}, {"titre": "Why I Max Nades on Kelvin (Kmagne)", "video": "LUV3wOr4kx4", "date": "2026-12-01", "seconde": 310, "quoi": "il sauve son allié"}, {"titre": "Kelvin Is NOT a Support (Jamo)", "video": "igWwuSMrc5E", "date": "2026-11-22", "seconde": 502, "quoi": "viser Haze, Venator ou Wraith"}, {"titre": "Kelvin is Amazing (earplug)", "video": "bR2vPGWmyYA", "date": "2026-12-26", "seconde": 294, "quoi": "ni saut ni dash"}],
+  "details": "Pendant le rayon, tu ne peux ni sauter ni faire de dash : lance Ice Path avant si tu dois bouger.",
+  "groupe": "Combat",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["Haze", "Elle tire sur ton allié", "Arctic Beam", "Garde-le 2,5 secondes"], ["signe sortie", "Tu dois bouger avec", "Ice Path", "Lance-le avant"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Fermer Frozen Shelter contre Lash, Grey Talon ou Abrams",
+  "quoi_faire": "Le dôme arrête leurs ults : Lash ne peut plus soulever tes alliés, l'oiseau de Grey Talon ne passe pas, Abrams ne peut plus écraser. Lance-le quand tu les vois partir.",
+  "erreur": "Le lancer tôt pour un petit soin : il met plus de 2 minutes à revenir.",
+  "pour": ["participation", "morts"],
+  "sources": [{"titre": "Kelvin Is NOT a Support (Jamo)", "video": "igWwuSMrc5E", "date": "2026-11-22", "seconde": 340, "quoi": "l'oiseau de Grey Talon, le saut d'Abrams"}, {"titre": "The OFFICIAL Deadlock Counter Guide (Paz)", "video": "X5KmzW3tbYI", "date": "2026-12-11", "seconde": 2722, "quoi": "empêche Lash de soulever"}, {"titre": "The OFFICIAL Deadlock Counter Guide (Paz)", "video": "X5KmzW3tbYI", "date": "2026-12-11", "seconde": 2731, "quoi": "rester près de Kelvin"}],
+  "details": "Reste près de tes alliés quand Lash a son ult : le dôme ne couvre que 10 mètres.",
+  "groupe": "Défendre",
+  "niveau": "general",
+  "phase": ["mid", "late"],
+  "schema": {"type": "choix", "lignes": [["Lash", "Son ult part", "Frozen Shelter", "Sur tes alliés visés"], ["Grey Talon", "L'oiseau arrive", "Frozen Shelter", "Il ne passe pas"], ["Abrams", "Il monte pour écraser", "Frozen Shelter", "Ferme le dôme"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Savoir quelles ults traversent le dôme",
+  "quoi_faire": "Les ults de Dynamo, Seven, Rem et Paige touchent aussi à l'intérieur. Contre elles, éloigne tes alliés ou stoppe le lanceur, au lieu de les enfermer.",
+  "erreur": "Enfermer ton équipe dans le dôme sous l'ult de Seven.",
+  "pour": ["morts", "participation"],
+  "sources": [{"titre": "Which Skills Can Pierce Kelvin's Shelter? (Remmy-)", "video": "YKnEZn0NZew", "date": "2026-11-30", "seconde": 102, "quoi": "l'ult de Dynamo"}, {"titre": "Which Skills Can Pierce Kelvin's Shelter? (Remmy-)", "video": "YKnEZn0NZew", "date": "2026-11-30", "seconde": 246, "quoi": "l'ult de Paige"}, {"titre": "Which Skills Can Pierce Kelvin's Shelter? (Remmy-)", "video": "YKnEZn0NZew", "date": "2026-11-30", "seconde": 298, "quoi": "l'ult de Rem"}, {"titre": "Which Skills Can Pierce Kelvin's Shelter? (Remmy-)", "video": "YKnEZn0NZew", "date": "2026-11-30", "seconde": 307, "quoi": "l'ult de Seven"}],
+  "details": "Testé par Remmy- le 30 novembre 2026, avec un Kelvin près du bord. Certaines n'atteignent pas toujours le centre, et un patch peut changer la liste.",
+  "groupe": "Défendre",
+  "niveau": "intermediaire",
+  "phase": ["mid", "late"],
+  "schema": {"type": "choix", "lignes": [["Seven", "Il lance son ult", "signe sortie", "Sors de sa vue"], ["Dynamo", "Son ult t'attire", "signe rate", "Le dôme ne l'arrête pas"], ["Lash", "Il vise tes alliés", "Frozen Shelter", "Là, le dôme marche"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Suivre ton carry et retourner son combat avec le dôme",
+  "quoi_faire": "Avec le dernier point de ton ult, accompagne ton allié le plus fort dans leur jungle. S'il perd l'échange, lance Frozen Shelter sur lui : il se soigne très vite et l'ennemi est enfermé avec lui.",
+  "erreur": "Le lancer sur un ennemi plus fort que vous : c'est vous qui êtes enfermés.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "THIS IS WHY KELVIN HAS A 55% WR (Piggy)", "video": "jzLey3Kuy6I", "date": "2026-11-12", "seconde": 102, "quoi": "accompagner son carry"}, {"titre": "THIS IS WHY KELVIN HAS A 55% WR (Piggy)", "video": "jzLey3Kuy6I", "date": "2026-11-12", "seconde": 116, "quoi": "plein de vie en deux secondes"}, {"titre": "The OFFICIAL Deadlock Counter Guide (Paz)", "video": "X5KmzW3tbYI", "date": "2026-12-11", "seconde": 2532, "quoi": "Pocket annule le soin"}],
+  "details": "Sans ce dernier point, le soin est trop lent pour ça. Il retire aussi les effets négatifs, sauf ceux des ults. Pocket avec son ult au maximum annule ce soin.",
+  "groupe": "Pendant le combat",
+  "niveau": "intermediaire",
+  "phase": ["mid", "late"],
+  "schema": {"type": "suite", "etapes": [["signe vitesse", "Va avec ton carry", "Dans leur jungle"], ["signe goutte", "Il perd l'échange", "Il lui reste peu de vie"], ["Frozen Shelter", "Lance-le sur lui", "Il se soigne, l'ennemi est coincé"]]},
+  "revu": "2026-12-22"
+ }
+]

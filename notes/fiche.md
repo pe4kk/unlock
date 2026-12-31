@@ -74,12 +74,19 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Wraith : le 26 novembre 2026, elle a perdu de la vitesse, et ses cartes viennent 20 % moins vite. [wraith-nerf-novembre]
 - Viscous : The Cube arrête les balles et les projectiles, pas les effets de zone. (probable) [viscous-cube-zones]
 - Lady Geist : depuis le 26 novembre 2026, Essence Bomb lui coûte 50 % de ses dégâts et met 0,8 seconde à exploser. [geist-bombe-novembre]
+- Yamato : Power Slash fait 30 %, 50 % ou 100 % de ses dégâts selon la charge, sans palier entre eux. [yamato-power-slash-paliers]
+- Yamato : depuis le 30 octobre 2026, son ult met 160 secondes à revenir au départ, 130 au deuxième point. [yamato-ult-160]
+- McGinnis : ses tourelles visent en priorité le héros sur qui McGinnis tire. (probable) [mcginnis-tourelles-cible]
+- Kelvin : les ults de Dynamo, Seven, Rem et Paige touchent à l'intérieur de son dôme. (probable) [kelvin-dome-traverse]
+- Kelvin : depuis le 29 novembre 2026, Arctic Beam commence à 25 % de sa force et arrive au maximum en 2,5 secondes. [kelvin-rayon-novembre]
 
 ### Objets
 
 - Fortitude rend 2,25 % de la vie maximale par seconde après 10 secondes sans dégât. [fortitude]
 - Du 22 au 25 décembre 2026, le Broker donnait des objets gratuits en partie normale et classée, à 7, 14, 21 et 28 minutes. (probable) [broker-fetes]
 - Dispel Magic retire la Sticky Bomb de Bebop posée sur soi, comme la marque de Drifter. [dispel-sticky-bomb]
+- McGinnis : Healing Tempo accélère aussi les tourelles placées dans son soin. (probable) [mcginnis-healing-tempo]
+- Recharging Rush rend une charge à chaque compétence à charges après 200 dégâts de tir en 3,5 secondes, toutes les 25 secondes. [holliday-recharging-rush]
 
 ## Vu dans les parties
 
@@ -171,6 +178,8 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Billy est faible en début de lane quand l'ennemi le tient à distance : il peine à venir jusqu'à la wave. (probable) [billy-lane]
 - Venator : le Guardian ne compterait pas comme un mur pour le stun de Gutshot. (contesté) [venator-guardian-mur]
 - Venator : les joueurs ne sont pas d'accord sur Hex-Lined Snap Trap. (contesté) [venator-piege]
+- Yamato : les bons joueurs ne sont pas d'accord sur le build Power Slash. (contesté) [yamato-build]
+- Holliday : astro préfère le build spirit depuis les baisses de novembre. (probable) [holliday-spirit-ou-tir]
 
 ### Objets
 
@@ -210,3 +219,8 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Lady Geist : Mystic Reverb est pris dans 3 parties sur 4, mais il perd face aux objets du même prix. (contesté) [geist-mystic-reverb]
 - Lady Geist : Arcane Surge est conseillé tôt, mais ses chiffres sont mauvais. (contesté) [geist-arcane-surge]
 - Lady Geist : Warp Stone sert à s'approcher pour Soul Exchange ou à fuir, mais les mesures ne sont pas d'accord à très haut rang. (contesté) [geist-warp-stone]
+- Yamato : Berserker a de très bons chiffres avec un build de tir et de mêlée. (probable) [yamato-berserker]
+- Yamato : Refresher après l'ult est aimé des spécialistes, mais les mesures se contredisent. (contesté) [yamato-refresher]
+- McGinnis : Titanic Magazine tôt en lane est aimé de deux spécialistes, mais ses chiffres sont mauvais. (contesté) [mcginnis-titanic]
+- Holliday : Slowing Hex, Counterspell, Sharpshooter et Stamina Mastery sont conseillés, mais leurs chiffres sont mauvais ou nuls. (contesté) [holliday-objets-contestes]
+- Kelvin : Slowing Hex, Escalating Exposure, Suppressor et Trophy Collector sont conseillés, mais leurs chiffres sont mauvais ou nuls. (contesté) [kelvin-objets-contestes]

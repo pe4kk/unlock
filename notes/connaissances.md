@@ -341,6 +341,39 @@
 - Preuve du 2026-12-15 : [Tinjus (Mina), 34:10](https://youtu.be/qSHK63YZW9A?t=2050), attrapée par Bebop, elle retire la bombe avec Dispel Magic
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : inchangé
 
+**Yamato : Power Slash fait 30 %, 50 % ou 100 % de ses dégâts selon la charge, sans palier entre eux.** [yamato-power-slash-paliers]
+- Sorte : règle, héros
+- Pourquoi : Relâché juste avant la fin, il ne fait que la moitié.
+- Quand : Laisser finir la charge de 1,4 seconde.
+- Preuve du 2026-10-31 : [Fred the Finch, 1:04](https://youtu.be/QgjpfJELR3E?t=64), 30, 50 puis 100 %
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), ShortChargeDamagePct 30, MediumChargeDamagePct 50, charge 1,4 s
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Yamato : depuis le 30 octobre 2026, son ult met 160 secondes à revenir au départ, 130 au deuxième point.** [yamato-ult-160]
+- Sorte : règle, héros
+- Pourquoi : Avant : 150 secondes.
+- Quand : Prévoir l'ult pour le premier Rift.
+- Preuve du 2026-10-30 : Notes de patch Valve, Shadow Transformation - Cooldown increased from 150s to 160s (moved to T2)
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), recharge 160, -30 au deuxième point
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Recharging Rush rend une charge à chaque compétence à charges après 200 dégâts de tir en 3,5 secondes, toutes les 25 secondes.** [holliday-recharging-rush]
+- Sorte : règle, objets
+- Pourquoi : Sur Holliday, un Crackshot rend un baril et un pad.
+- Quand : Tirer avant de relancer ses sorts.
+- Limites : 93 % des Holliday de très haut rang l'ont : pas de comparaison utile.
+- Preuve du 2026-10-09 : [astro, 13:29](https://youtu.be/z343Z69eR38?t=809), un baril et un pad après un Crackshot
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), DamageThreshold 200, DamageWindow 3,5, recharge 25
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Kelvin : depuis le 29 novembre 2026, Arctic Beam commence à 25 % de sa force et arrive au maximum en 2,5 secondes.** [kelvin-rayon-novembre]
+- Sorte : règle, héros
+- Pourquoi : Dégâts, ralentissement et cadence de tir montent ensemble.
+- Quand : Garder le rayon sur la même cible.
+- Preuve du 2026-11-29 : Notes de patch Valve, ramps up from 25% to 100% DPS at 2.5s
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), MinEffectivenessPercent 25, MaxSlowTime 2,5
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Probable
 
 **Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond.** [melee-sbires]
@@ -963,6 +996,50 @@
 - Preuve du 2026-12-31 : replays deadlock-api, 32 parties, les 12 joueurs, décembre 2026, à 13 et 14 m/s, 98 à 99 % des 23 460 appuis au sol glissent ; de 5 à 8 m/s, 64 % des 7 703
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : inchangé
 
+**Yamato : Berserker a de très bons chiffres avec un build de tir et de mêlée.** [yamato-berserker]
+- Sorte : avis, objets
+- Pourquoi : Pineapple Juice (3e en Océanie) et jck (4e en Amérique) l'ont dans leur build.
+- Quand : Avec un build de tir seulement.
+- Limites : Aucune vidéo trouvée qui l'explique, donc pas de conseil. Ceux qui l'achètent jouent un autre build que les autres.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +7,9 points (±2,3, 1 782 achats) aux rangs 71 à 86, +7,7 (±3,2) à très haut rang ; +1,9 et +2,6 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**McGinnis : ses tourelles visent en priorité le héros sur qui McGinnis tire.** [mcginnis-tourelles-cible]
+- Sorte : règle, héros
+- Pourquoi : On peut concentrer leurs dégâts.
+- Quand : En combat et en lane.
+- Limites : Une seule vidéo, pas écrit dans la fiche du jeu.
+- Preuve du 2026-11-18 : [TheBrakeTrain, 0:31](https://youtu.be/aQHliuSOjp0?t=31), elles visent le héros touché
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**McGinnis : Healing Tempo accélère aussi les tourelles placées dans son soin.** [mcginnis-healing-tempo]
+- Sorte : règle, objets
+- Pourquoi : RosaliaDL l'achète seulement pour ça.
+- Quand : En fin de partie, tourelles dans la zone de soin.
+- Limites : Trop peu d'achats pour mesurer à très haut rang.
+- Preuve du 2026-12-26 : [RosaliaDL, 13:00](https://youtu.be/4gm274hf65o?t=780), seulement pour les tourelles
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +1,3 point (±2,4, 1 587 achats) aux rangs 71 à 86
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), 35 % de cadence de tir pendant 7 s
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Holliday : astro préfère le build spirit depuis les baisses de novembre.** [holliday-spirit-ou-tir]
+- Sorte : avis, héros
+- Pourquoi : Le tir a perdu 2 balles et des dégâts, et les parties durent moins longtemps.
+- Quand : Choisir son build.
+- Limites : astro joue surtout spirit.
+- Preuve du 2026-12-05 : [astro, 2:00](https://youtu.be/9CRLp4oMc3I?t=120), le spirit en ce moment
+- Preuve du 2026-11-26 : Notes de patch Valve, Ammo reduced from 10 to 8 ; Bullet damage per boon reduced from 1.144 to 1.05
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Kelvin : les ults de Dynamo, Seven, Rem et Paige touchent à l'intérieur de son dôme.** [kelvin-dome-traverse]
+- Sorte : règle, héros
+- Pourquoi : Elles passent à travers les murs ou agissent dans une zone.
+- Quand : Avant d'enfermer ses alliés.
+- Limites : Testé près du bord du dôme ; un patch peut le changer. Celle de Venator ne passe plus.
+- Preuve du 2026-11-30 : [Remmy-, 1:42](https://youtu.be/YKnEZn0NZew?t=102), l'ult de Dynamo traverse
+- Preuve du 2026-12-01 : [Kmagne, 8:20](https://youtu.be/LUV3wOr4kx4?t=500), l'ult de Dynamo dans son dôme
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Contesté
 
 **Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.** [haze-active-reload]
@@ -1203,6 +1280,50 @@
 - Limites : L'écart est net aux rangs Emissary et Oracle seulement.
 - Preuve du 2026-11-29 : [TheBrakeTrain, 2:41](https://youtu.be/vvAqKE_ApUQ?t=161), s'approcher pour l'échange, ou sortir d'un danger
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, face aux objets du même prix : 55,0 % contre 52,1 (20 035 achats) aux rangs 71 à 86, 52,9 contre 52,8 à très haut rang ; valeur ajoutée +2,0 (±0,8) et +3,0 (±2,3)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Yamato : les bons joueurs ne sont pas d'accord sur le build Power Slash.** [yamato-build]
+- Sorte : avis, héros
+- Pourquoi : Fred the Finch le trouve le plus faible des trois, Rumple le conseille.
+- Quand : Ne pas conseiller un build plutôt qu'un autre.
+- Limites : Paz trouve aussi que Yamato fait moins de dégâts en fin de partie.
+- Preuve du 2026-10-31 : [Fred the Finch, 5:42](https://youtu.be/QgjpfJELR3E?t=342), la version la plus faible en ce moment
+- Preuve du 2026-12-06 : [Rumple, 0:47](https://youtu.be/N1vN60WrDA8?t=47), Power Slash au maximum d'abord
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, Power Slash monté en premier par 67 % à très haut rang (48,4 % de victoires), Flying Slash par 26 % (51,2 %)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Yamato : Refresher après l'ult est aimé des spécialistes, mais les mesures se contredisent.** [yamato-refresher]
+- Sorte : avis, objets
+- Pourquoi : Il rend tous les sorts et l'ult une seconde fois.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Acheté vers 31 minutes, souvent dans des parties déjà gagnées.
+- Preuve du 2026-12-06 : [Rumple, 6:35](https://youtu.be/N1vN60WrDA8?t=395), une fois l'ult et les sorts utilisés
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +6,4 points (±1,4, 4 583 achats) aux rangs 71 à 86, +6,2 (±3,6) à très haut rang ; -1,6 et -0,9 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**McGinnis : Titanic Magazine tôt en lane est aimé de deux spécialistes, mais ses chiffres sont mauvais.** [mcginnis-titanic]
+- Sorte : avis, objets
+- Pourquoi : RosaliaDL et Squawk (1er en Amérique) veulent garder des balles après la wave.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Peu d'achats à très haut rang (46).
+- Preuve du 2026-12-26 : [RosaliaDL, 2:26](https://youtu.be/4gm274hf65o?t=146), garder des balles après la wave
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -5,8 points (±3,0, 1 070 achats) aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Holliday : Slowing Hex, Counterspell, Sharpshooter et Stamina Mastery sont conseillés, mais leurs chiffres sont mauvais ou nuls.** [holliday-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : Skettypup (6e en Amérique) les a dans son build.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Certains s'achètent en réponse à une équipe difficile.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Slowing Hex -1,8 et -4,6 ; Counterspell -1,3 et -1,2 ; Sharpshooter -1,2 et -1,3 ; Stamina Mastery -0,7 et -0,8
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Kelvin : Slowing Hex, Escalating Exposure, Suppressor et Trophy Collector sont conseillés, mais leurs chiffres sont mauvais ou nuls.** [kelvin-objets-contestes]
+- Sorte : avis, objets
+- Pourquoi : CokE (3e en Europe) achète Slowing Hex à chaque partie.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Peu d'achats à très haut rang.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, aux rangs 71 à 86 puis à très haut rang : Slowing Hex -2,4 et -3,7 ; Escalating Exposure -2,1 et -7,4 ; Suppressor -3,3 et -1,6 ; Trophy Collector -0,5 et -0,2
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit
