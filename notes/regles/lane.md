@@ -749,3 +749,35 @@ S'ils laissent leurs sbires près de chez eux sans pousser, attends ton allié a
 **Corrige :** morts seul en zone ennemie, morts seul chez eux, contre plusieurs, morts avant 9 min
 
 ▶ [The Only Lane Guide (Shotty), 11:34](https://www.youtube.com/watch?v=SNmByf4pHHs&t=694s)  
+
+## 43. À partir de 4:30, repérer qui manque en face
+
+*Général · Une seule source*
+
+À partir de 4:30, regarde ta minimap avant chaque combat. Si un ennemi d'une autre lane a disparu, compte-le comme présent et ne dépasse pas ta wave.
+
+**Détails :** Sur environ 3 000 parties classées, 90 % des morts en lane causées par un joueur d'une autre lane arrivent après 5:00. Près de 4 sur 10 viennent d'un joueur passé près d'un bonus du pont la minute d'avant. Du pont à une lane, il faut environ 10 secondes.
+
+**Erreur fréquente :** Dépasser ta wave à 5:00 sans savoir où sont les autres.
+
+**Corrige :** morts avant 9 min
+
+▶ [What the Best Laner in Deadlock Does Differently (ddkextra), 1:23](https://www.youtube.com/watch?v=VoJ7Fc_k6YU&t=83s)  
+▶ [What the Best Laner in Deadlock Does Differently (ddkextra), 1:43](https://www.youtube.com/watch?v=VoJ7Fc_k6YU&t=103s)  
+▶ [What the Best Laner in Deadlock Does Differently (ddkextra), 2:19](https://www.youtube.com/watch?v=VoJ7Fc_k6YU&t=139s)  
+
+## 44. Ton allié est parti : ne pas engager de combat
+
+*Général · Une seule source*
+
+Quand ton allié rentre à la base ou va aux caisses, casse des caisses toi aussi, ou prends tes sbires sans dépasser ta wave.
+
+**Détails :** Sur environ 3 000 parties classées, le risque de mourir face à un ennemi de plus est six fois plus grand en combat sans ton allié, et trois fois plus grand quand tu as largement dépassé ta wave. C'est un lien, pas une preuve.
+
+**Erreur fréquente :** Avancer sur les deux ennemis comme si ton allié était encore là.
+
+**Corrige :** morts avant 9 min, morts seul chez eux, contre plusieurs
+
+▶ [What the Best Laner in Deadlock Does Differently (ddkextra), 3:08](https://www.youtube.com/watch?v=VoJ7Fc_k6YU&t=188s)  
+▶ [What the Best Laner in Deadlock Does Differently (ddkextra), 3:16](https://www.youtube.com/watch?v=VoJ7Fc_k6YU&t=196s)  
+▶ [What the Best Laner in Deadlock Does Differently (ddkextra), 4:31](https://www.youtube.com/watch?v=VoJ7Fc_k6YU&t=271s)  
