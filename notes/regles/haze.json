@@ -108,6 +108,7 @@
   "quoi_faire": "Lance Smoke Bomb, passe tout de suite derrière un mur, puis garde toujours un mur entre eux et toi.",
   "erreur": "Courir tout droit dans la rue en comptant sur l'invisibilité.",
   "pour": ["morts", "isolee"],
+  "quand": [{"pret": ["Smoke Bomb"]}],
   "sources": [{"titre": "Haze is Simply Too Strong (Tinjus)", "video": "JRGoAIpMGVs", "date": "2026-12-01", "seconde": 797, "quoi": "tourner derrière les murs"}, {"titre": "Haze is Simply Too Strong (Tinjus)", "video": "JRGoAIpMGVs", "date": "2026-12-01", "seconde": 804, "quoi": "plus rapide avec Smoke Bomb"}, {"titre": "Haze is Simply Too Strong (Tinjus)", "video": "JRGoAIpMGVs", "date": "2026-12-01", "seconde": 1225, "quoi": "invisible, puis repartir"}],
   "details": "Il faut 1,5 seconde pour disparaître, chaque dégât reçu te montre de nouveau, et un ennemi à moins de 18 mètres te voit. Derrière un mur, ils ne peuvent plus te tirer dessus, et tu finis par les distancer.",
   "groupe": "Combat",
