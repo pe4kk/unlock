@@ -842,6 +842,40 @@
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, 1,7 mort par 10 min entre 9 et 20 min, contre 2,4 au même rang ; un combat sur trois suit un autre combat, contre un sur quatre
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Abrams : Berserker gagne plus que les objets du même prix.** [abrams-berserker]
+- Sorte : mesuré, objets
+- Pourquoi : Il encaisse beaucoup de balles, donc les charges montent vite.
+- Quand : En avance, avec assez de vie.
+- Limites : Il est surtout acheté en avance, ce qui gonfle l'écart.
+- Preuve du 2026-11-20 : [Prez, 26:40](https://youtu.be/sy6PwXGMeyU?t=1600), seulement en avance, selon Beef Universe
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +4,6 points (±0,7, 18 020 achats) aux rangs 71 à 86, +3,5 (±1,8, 2 765) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Avec un Rejuvenator, attaquer la base peut être plus facile que de prendre le dernier Walker.** [base-ou-dernier-walker]
+- Sorte : avis, macro
+- Pourquoi : Le dernier Walker a beaucoup de vie, et le Rejuvenator ne dure que 3 minutes.
+- Quand : Deux Walkers déjà détruits et un Rejuvenator actif.
+- Limites : Un seul joueur, au rang inconnu. Sa vie exacte n'a pas été mesurée.
+- Preuve du 2026-12-21 : [cosmetical, 24:17](https://youtu.be/8hl3X8unEZg?t=1457), beaucoup gaspillent le Rejuvenator sur le dernier Walker
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**En lane, deux mêlées légères de suite passent souvent avant que l'adversaire pense à parer.** [deux-melees-legeres]
+- Sorte : avis, lane
+- Pourquoi : La plupart attendent le bruit d'une mêlée lourde.
+- Quand : Contre quelqu'un qui pare au hasard ; s'il commence à parer, attendre sa parade ratée.
+- Limites : Un seul joueur, au rang pas confirmé.
+- Preuve du 2026-12-05 : [JAW, 1:08](https://youtu.be/eAVaSUS2hiA?t=68), deux légères, puis attendre la parade
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Un carry gagne plus à pousser les lanes de côté qu'à se battre au milieu, jusqu'à 18 à 25 min.** [carry-lanes-de-cote]
+- Sorte : avis, macro
+- Pourquoi : Un kill partagé à trois ou quatre rapporte souvent moins qu'une grosse wave.
+- Quand : Carry, sortie de lane, pas d'objectif en jeu.
+- Limites : Les combats près d'un objectif comptent quand même. Pas mesuré pour chaque héros.
+- Preuve du 2026-10-29 : [Parzelion, 34:00](https://youtu.be/ydow_9F5xsM?t=2040), le plus fort possible dans les lanes de côté
+- Preuve du 2026-10-29 : [Parzelion, 21:25](https://youtu.be/ydow_9F5xsM?t=1285), les waves d'abord, même quand l'équipe se bat
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Contesté
 
 **Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.** [haze-active-reload]
@@ -934,15 +968,6 @@
 - Preuve du 2026-12-09 : [Tinjus, 10:25](https://youtu.be/fYAnjrHmCJk?t=625), pas de stun contre le Guardian
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
-**Pocket : Cultist Sacrifice est pris par presque tous, mais ses chiffres sont mauvais.** [pocket-cultist-sacrifice]
-- Sorte : avis, objets
-- Pourquoi : Il rapporte des souls sur un gros camp dès 8 min et renforce l'arme.
-- Quand : Ne rien conseiller pour l'instant.
-- Limites : 82 % des Pocket à très haut rang l'ont : ceux qui s'en passent jouent autrement. On l'achète aussi très tôt.
-- Preuve du 2026-12-02 : [Tangerine, 5:41](https://youtu.be/lDyUha-dFXE?t=341), l'acheter vers 8 min pour un gros camp
-- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -6,0 points (±0,6, 29 300 achats) aux rangs 71 à 86, -13,0 (±2,0) à très haut rang ; -1,8 en valeur ajoutée aux rangs 71 à 86
-- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
-
 **Vyper : les meilleurs ne sont pas d'accord sur Mercurial Magnum.** [vyper-mercurial-magnum]
 - Sorte : avis, objets
 - Pourquoi : verno (1er en Amérique) et sc129 (2e en Europe) le disent indispensable, MemeFrug (1er en Océanie) horrible.
@@ -967,6 +992,44 @@
 - Quand : Ne rien conseiller pour l'instant.
 - Limites : Ceux qui s'en passent sont peu nombreux.
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -1,3 point (±0,7, 19 997 achats) aux rangs 71 à 86, -3,1 (±1,7) à très haut rang ; +1,2 et -1,7 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Pocket : Cultist Sacrifice est pris par presque tous, mais ses chiffres sont mauvais.** [pocket-cultist-sacrifice]
+- Sorte : avis, objets
+- Pourquoi : Il rapporte des souls sur un gros camp dès 8 min et renforce l'arme.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : 82 % des Pocket à très haut rang l'ont : ceux qui s'en passent jouent autrement. On l'achète aussi très tôt.
+- Preuve du 2026-12-02 : [Tangerine, 5:41](https://youtu.be/lDyUha-dFXE?t=341), l'acheter vers 8 min pour un gros camp
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -6,0 points (±0,6, 29 300 achats) aux rangs 71 à 86, -13,0 (±2,0) à très haut rang ; -1,8 en valeur ajoutée aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Abrams : trois guides mettent Hunter's Aura parmi ses meilleurs objets, mais ses chiffres sont un peu en dessous.** [abrams-hunters-aura]
+- Sorte : avis, objets
+- Pourquoi : Il baisse la résistance aux balles et la cadence de celui qu'Abrams charge.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : La moitié des Abrams l'achètent, souvent au même moment que d'autres objets forts.
+- Preuve du 2026-11-20 : [Prez, 25:47](https://youtu.be/sy6PwXGMeyU?t=1547), l'objet d'où viennent ses dégâts, selon Beef Universe
+- Preuve du 2026-11-01 : [Elliottgiga, 16:07](https://youtu.be/IQ40b628VaM?t=967), moins de résistance et de cadence pour la cible
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -1,0 point (±0,4, 48 056 achats) aux rangs 71 à 86, -2,2 (±1,0, 9 356) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Vindicta : Cashcoryy fait un build autour de Spirit Burn, mais les chiffres se contredisent.** [vindicta-spirit-burn]
+- Sorte : avis, objets
+- Pourquoi : Crow Familiar, Mystic Shot et Mercurial Magnum suffisent à le déclencher, et la cible ne se soigne presque plus.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Il ne l'utilise pas dans sa partie suivante, le 21 décembre.
+- Preuve du 2026-12-19 : [Cashcoryy, 2:12](https://youtu.be/4KNbNxAob08?t=132), ce qui le déclenche
+- Preuve du 2026-12-21 : [Cashcoryy, 1:29](https://youtu.be/mb9VD13NbJY?t=89), pas encore assez à l'aise pour le jouer
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -4,0 points (±2,5, 1 578 achats) aux rangs 71 à 86, +10,5 (±7,0) à très haut rang mais 174 achats seulement
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Venator : les joueurs ne sont pas d'accord sur Hex-Lined Snap Trap.** [venator-piege]
+- Sorte : avis, héros
+- Pourquoi : Un ennemi qui le voit peut tirer dessus ; dans la mêlée, peu y pensent.
+- Quand : Le lancer pendant un combat, sans y mettre ses premiers points.
+- Limites : ftFades dit avoir été 1er Venator en Amérique ; ce n'est pas confirmé.
+- Preuve du 2026-12-22 : [ftFades, 6:07](https://youtu.be/qebYPKpSktI?t=367), la pire compétence du jeu, on peut la détruire
+- Preuve du 2026-12-08 : [BasimZB, 9:43](https://youtu.be/1pnA523Or_w?t=583), les lancer tout le temps
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit

@@ -68,11 +68,11 @@ Quand il s'avance trop près de ton Guardian, plante Stake à ses pieds. Il ne p
 
 ## 5. Commencer par Crow Familiar avant de tirer
 
-*Général · Une seule source*
+*Général · Plusieurs sources*
 
 Touche avec Crow Familiar au début de l'échange, puis tire. La cible perd de la vie et de la résistance aux balles, et avec le premier point, elle se soigne moins.
 
-**Détails :** Il fait donc le plus mal sur un ennemi plein de vie et résistant. Pour finir, c'est Assassinate qui convient.
+**Détails :** Il fait donc le plus mal sur un ennemi plein de vie et résistant. Avec deux points, il revient en 15 secondes environ. Pour finir, c'est Assassinate qui convient.
 
 **Erreur fréquente :** Le garder pour finir un ennemi : ses dégâts dépendent de la vie qu'il lui reste.
 
@@ -80,6 +80,8 @@ Touche avec Crow Familiar au début de l'échange, puis tire. La cible perd de l
 
 ▶ [How to Play Vindicta (TheBrakeTrain), 1:08](https://www.youtube.com/watch?v=rJsQ8a33RvU&t=68s)  
 ▶ [How to Play Vindicta (TheBrakeTrain), 1:32](https://www.youtube.com/watch?v=rJsQ8a33RvU&t=92s)  
+▶ [Another broken Vindicta build (Cashcoryy), 2:52](https://www.youtube.com/watch?v=4KNbNxAob08&t=172s)  
+▶ [Another broken Vindicta build (Cashcoryy), 3:46](https://www.youtube.com/watch?v=4KNbNxAob08&t=226s)  
 
 ## 6. Tirer sur un ennemi qui monte dans un conduit d'air
 
@@ -95,3 +97,19 @@ Quand un ennemi prend un conduit d'air pour monter, tire dessus : il tombe et re
 
 ▶ [Rank 1 Vindicta Explains every decision (Cashcoryy), 10:37](https://www.youtube.com/watch?v=jtIaoljyTCk&t=637s)  
 ▶ [Rank 1 Vindicta Explains every decision (Cashcoryy), 10:45](https://www.youtube.com/watch?v=jtIaoljyTCk&t=645s)  
+
+## 7. Regarder les Sinner's Sacrifice pour finir celui qui les frappe
+
+*Intermédiaire · Une seule source*
+
+À partir de 8 min, passe près des Sinner's Sacrifice de la carte et écoute : les coups s'entendent. Celui qui en frappe une perd de la vie à chaque coup, et ton Assassinate chargé peut le finir.
+
+**Détails :** Chaque coup coûte 80 dégâts et 1 % de la vie maximale. C'est surtout vrai en début de partie, quand peu de joueurs ont acheté de la vie.
+
+**Erreur fréquente :** Tirer dès que tu entends les coups : attends les derniers, il aura moins de vie.
+
+**Corrige :** participation aux kills, souls à 20 min
+
+▶ [Another broken Vindicta build (Cashcoryy), 16:10](https://www.youtube.com/watch?v=4KNbNxAob08&t=970s)  
+▶ [Another broken Vindicta build (Cashcoryy), 16:27](https://www.youtube.com/watch?v=4KNbNxAob08&t=987s)  
+▶ [Another broken Vindicta build (Cashcoryy), 15:34](https://www.youtube.com/watch?v=4KNbNxAob08&t=934s)  

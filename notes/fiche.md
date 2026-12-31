@@ -133,6 +133,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Peu d'objets changent vraiment de valeur selon l'ennemi : 24 couples nets sur 6 459. Metal Skin gagne 2 à 3 points contre Haze et Silver, et en perd autant contre Pocket et Lady Geist ; Debuff Reducer gagne 1 point contre Lash, Seven, Apollo et Lady Geist, et en perd 1 contre Wraith, Mina, Victor et Grey Talon. (probable) [objets-selon-ennemi]
 - Vyper : les spécialistes prennent Stamina Mastery deux fois plus souvent. (probable) [vyper-stamina-mastery]
 - Bebop : à très haut rang, presque personne n'achète le spirit de base, et ces objets gagnent moins. (probable) [bebop-pas-spirit]
+- Abrams : Berserker gagne plus que les objets du même prix. (probable) [abrams-berserker]
 
 ## Avis de bons joueurs et déductions
 
@@ -141,6 +142,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond. (probable) [melee-sbires]
 - Au mid, un joueur sur le pont et un dessous pendant les deux premières minutes. (probable) [mid-pont]
 - Pousser la wave dès qu'elle arrive laisse ensuite le choix : caisses, structure, combat ou camp ennemi. (probable) [wave-des-son-arrivee]
+- En lane, deux mêlées légères de suite passent souvent avant que l'adversaire pense à parer. (probable) [deux-melees-legeres]
 
 ### Objectifs
 
@@ -150,12 +152,15 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 
 - À moins de 40 % de vie et hors de danger, mieux vaut rentrer à la base que repartir se battre. (probable) [vie-basse-rentrer]
 - Une fois la wave poussée, prendre le choix le plus agressif qui reste possible : le Guardian ou les caisses ennemies plutôt que son propre côté. (probable) [option-agressive]
+- Avec un Rejuvenator, attaquer la base peut être plus facile que de prendre le dernier Walker. (probable) [base-ou-dernier-walker]
+- Un carry gagne plus à pousser les lanes de côté qu'à se battre au milieu, jusqu'à 18 à 25 min. (probable) [carry-lanes-de-cote]
 
 ### Héros
 
 - Silver est très forte en lane. (probable, à revérifier) [silver-lane]
 - Billy est faible en début de lane quand l'ennemi le tient à distance : il peine à venir jusqu'à la wave. (probable) [billy-lane]
 - Venator : le Guardian ne compterait pas comme un mur pour le stun de Gutshot. (contesté) [venator-guardian-mur]
+- Venator : les joueurs ne sont pas d'accord sur Hex-Lined Snap Trap. (contesté) [venator-piege]
 
 ### Objets
 
@@ -178,7 +183,9 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Drifter : Spirit Snatch est le palier de Tinjus, mais les chiffres sont mauvais. (contesté) [drifter-spirit-snatch]
 - Venator : Cultist Sacrifice est pris par presque tous, mais les mesures se contredisent. (contesté) [venator-cultist-sacrifice]
 - Dynamo : acheter Refresher très tôt n'est pas soutenu par les chiffres. (contesté) [dynamo-refresher]
-- Pocket : Cultist Sacrifice est pris par presque tous, mais ses chiffres sont mauvais. (contesté) [pocket-cultist-sacrifice]
 - Vyper : les meilleurs ne sont pas d'accord sur Mercurial Magnum. (contesté) [vyper-mercurial-magnum]
 - Paige : Vortex Web est aimé des guides, mais ses chiffres sont mauvais. (contesté) [paige-vortex-web]
 - Mo & Krill : Quicksilver Reload est pris par 9 joueurs sur 10, mais ses chiffres se contredisent. (contesté) [mo-krill-quicksilver]
+- Pocket : Cultist Sacrifice est pris par presque tous, mais ses chiffres sont mauvais. (contesté) [pocket-cultist-sacrifice]
+- Abrams : trois guides mettent Hunter's Aura parmi ses meilleurs objets, mais ses chiffres sont un peu en dessous. (contesté) [abrams-hunters-aura]
+- Vindicta : Cashcoryy fait un build autour de Spirit Burn, mais les chiffres se contredisent. (contesté) [vindicta-spirit-burn]
