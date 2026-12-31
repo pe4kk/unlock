@@ -22,7 +22,7 @@
   },
   {
    "jour": "2026-12-31",
-   "secondes": 2420
+   "secondes": 4760
   }
  ],
  "videos": [
@@ -1618,12 +1618,49 @@
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 1800,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait de début de partie sur Deadlock, le joueur incarne Paradox sur une solo lane face à un Bebop ennemi. Dès les premières minutes, il met l'accent sur la prise de hauteur stratégique via les passerelles et le pont au-dessus de la lane, tout en s'assurant d'optimiser le dépilement des vagues de minions à l'aide de sa compétence Pulse Grenade. Conscients des risques d'attraper (Grapple Arm) inhérents au matchup contre Bebop, il surveille constamment ses points de vie et recule sous le seuil critique des 300 HP en exploitant la zipline pour se repositionner. Côté économie, il optimise ses temps morts en fouillant les bâtiments adjacents et les toits pour y briser les caisses à souls tout en complétant un farm d'objets axé sur le contrôle de lane (Headshot Booster, High-Velocity Rounds puis Battle Vest)."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait, le joueur incarne Paradox pendant le milieu de partie (de 2 min à 7 min de temps de jeu réel). Il privilégie la prise de hauteur sur les passerelles pour balancer son Time Wall et maximiser les dégâts de Kinetic Carbine à distance. Entre les phases de regroupement et de défense près des structures, il optimise ses déplacements sur les toits et dans les bâtiments pour détruire les cadeaux, caisses et Sinner's Sacrifice afin de maintenir son avance économique. La séquence montre également une réflexion poussée sur son build d'objets au shop, hésitant à acheter Sharpshooter à cause du malus de mobilité par rapport à Long Range, avant de conclure que la réduction du fall-off en vaut la peine."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-3.8-flash",
+     "resume": "Dans cet extrait de milieu de partie, MikaelS pilote Paradox en alternant entre des phases de poke agressif à la Kinetic Carbine et un cycle de farm rigoureux entre les vagues de Broadway et la jungle. Après avoir contesté l'avancée ennemie et pris un kill à 10:15, il optimise son build en investissant dans Weakening Headshot pour amplifier ses dégâts d'arme. Il coordonne ensuite ses contrôles avec son équipe, préparant des embuscades grâce à la menace de son Paradoxical Swap. Une tentative de duel trop gourmande contre Mirage dans un espace confiné conduit à sa mort face à une contre-attaque ennemie. MikaelS met à profit son temps de réapparition pour adapter ses objets avec Dispel Magic, avant de revenir immédiatement sur Broadway pour convertir un avantage numérique en prenant le Walker ennemi plutôt que de s'éparpiller dans des combats de jungle stériles."
+    },
+    {
+     "debut": 900,
+     "fin": 1200,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait, le joueur contrôlant Paradox participe à la prise d'un Walker ennemi sur la lane bleue, ce qui permet à toute son équipe de débloquer un slot d'équipement supplémentaire. Après avoir payé de sa vie cette prise de structure, il réapparaît et orchestre une rotation rapide vers la fosse du Mid-Boss. Son équipe parvient à faire fondre l'objectif et à sécuriser les cristaux de Rejuvenator en plein teamfight. Grâce à l'avantage accumulé, Paradox capture ensuite un Unstable Rift puis achète l'objet Tier 3 Tankbuster pour contrer la résistance adverse. Bien qu'il se fasse punir plus tard lors d'un engagement risqué dans la plaza centrale, le joueur profite de son temps de réapparition pour analyser la composition ennemie avant de repartir à l'assaut de la base adverse."
+    },
+    {
+     "debut": 1200,
+     "fin": 1500,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait de fin de partie (20:00 à 25:00), le joueur aux commandes de Paradox mène l'assaut final sur la base ennemie avec son équipe. En exploitant la mobilité de Kinetic Carbine sur les toits et la menace de son Paradoxical Swap, il maintient une pression constante sur les défenseurs. Après plusieurs éliminations clés (Lash, Paige) et un achat stratégique au Curiosity Shop (Crippling Headshot), l'équipe réagit à une tentative ennemie sur le Mid Boss. Paradox fait preuve d'un excellent shotcalling : il pousse à contester la fosse quand l'équipe est forte, ordonne un désengagement propre lorsque les ennemis renoncent, puis continue de guider ses coéquipiers pendant son court temps de respawn. Un regroupement ultime sur le Patron (Archmother) scelle la victoire à la 24e minute."
+    },
+    {
+     "debut": 1500,
+     "fin": 1800,
+     "modele": "gemini-3.6-flash",
+     "resume": "L'extrait montre le tableau de score de fin de partie avec la victoire de l'équipe Hidden King contre l'équipe ArchMother. Les statistiques détaillées (kills, morts, assistances, souls et objets) de chaque héros des deux équipes y sont présentées."
+    }
+   ]
   },
   {
    "id": "lz40rN-cGrY",
@@ -1688,11 +1725,11 @@
    "publiee": "2026-12-21",
    "duree": null,
    "vues": 91526,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 2100,
+   "vu_jusqua": 2400,
    "resumes": [
     {
      "debut": 0,
@@ -1735,6 +1772,12 @@
      "fin": 2100,
      "modele": "gemini-helium",
      "resume": "Dans cet extrait de fin de partie (environ 31 à 36 minutes de jeu), on suit une Paradox d'abord morte après un combat perdu alors que les équipes sont à égalité (209k vs 210k souls), puis au cœur de la défense et du push final. Pendant son temps mort, elle analyse le panneau Incoming Damage (dominé par Rat King et Venator), surveille Warp Stone et alerte son équipe sur un possible push mid. Dès sa réapparition, elle utilise systématiquement Kinetic Carbine pour accélérer ses rotations, force Infernus à quitter un combat sans le sur-chasser, puis punit Venator isolé. Après ce pick, elle prend la décision disciplinée de revenir défendre plutôt que de mourir séparée près de la base ennemie, ce qui permet de tenir le Friendly Shrine et de renverser la dynamique autour du Rejuvenator. Sur la lancée, elle améliore Superior Cooldown en Transcendent Cooldown, coordonne l'équipe et pousse devant la base ennemie (243k vs 229k souls). Une erreur de tempo apparaît toutefois sur le siège : elle entre frapper l'Enemy Shrine avant l'arrivée de sa wave, encaisse beaucoup de dégâts et finit par mourir avant de revivre via le Rejuvenator. Enfin, bien qu'elle se fasse attraper par la Singularity de Dynamo en reculant, elle réagit proprement avec un Time Wall transversal qui assure l'élimination de Dynamo, avant de repartir traquer Haze dans la base ennemie."
+    },
+    {
+     "debut": 2100,
+     "fin": 2400,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de fin de partie (à partir de ~39:29 de jeu, avec une avance d'environ 21k souls : 262k contre 241k), MikaelS joue Paradox en classé Eternus VI et mène le siège final contre le Hidden King ennemi. Après un premier repli devant la porte ennemie, il temporise juste assez longtemps pour réengager et tente un Paradoxical Swap sur Haze en oubliant qu'il est seul sur son angle. Il corrige immédiatement son erreur en fuyant dans le couloir latéral et en fermant le passage avec son Time Wall, ce qui permet à son équipe de retourner la situation et d'éliminer Haze ainsi qu'un autre défenseur. De retour sur les marches, il garde la discipline du siège en protégeant les sbires avec le Time Wall, en annonçant quand son ultim est prêt (« I have swap, look ») et en jouant les angles latéraux grâce à Warp Stone. Dès qu'il ne reste que 3 ennemis vivants, il force l'accélération du combat (« fight fast »), fait punir une cible en l'air sans Unstoppable, puis utilise Warp Stone et une position surélevée à droite du Patron pour le sécuriser et décrocher la victoire (288k contre 245k souls)."
     }
    ]
   },

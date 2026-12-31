@@ -16,6 +16,7 @@ Après un combat gagné, pousse la wave, puis prends un objectif. Et ne lâche p
 ▶ [How to Position (Midknight), 13:18](https://www.youtube.com/watch?v=c32x_V3a6qk&t=798s)  
 ▶ [You Can't Just Farm (Midknight), 29:42](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1782s)  
 ▶ [Why You Win Fights but Still LOSE (Sport Guy), 2:31](https://www.youtube.com/watch?v=gRLlR4H4g1A&t=151s)  
+▶ [Am I washed on Paradox? (MikaelS), 14:52](https://www.youtube.com/watch?v=lxMAHWoHfp0&t=892s)  
 
 ## 2. Pas d'information, pas de push
 
@@ -86,6 +87,7 @@ Lance-le quand vous êtes plus nombreux et que les lanes avancent.
 ▶ [C9 Lomein, Paradox (Eternus), 19:49](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1189s)  
 ▶ [C9 Lomein, Paradox (Eternus), 28:22](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1702s)  
 ▶ [C9 Lomein, Paradox (Eternus), 28:56](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1736s)  
+▶ [Am I washed on Paradox? (MikaelS), 23:23](https://www.youtube.com/watch?v=lxMAHWoHfp0&t=1403s)  
 
 ## 6. Le boss va tomber ? Garde un stun pour le voleur
 

@@ -31,6 +31,7 @@ Seul contre seul, vas-y si tes compétences sont prêtes, s'il a déjà utilisé
 ▶ [You Can't Just Farm (Midknight), 19:01](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1141s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 32:35](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1955s)  
 ▶ [How to Position (Midknight), 8:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=495s)  
+▶ [Am I washed on Paradox? (MikaelS), 14:05](https://www.youtube.com/watch?v=lxMAHWoHfp0&t=845s)  
 
 ## 3. Bats-toi depuis les hauteurs
 

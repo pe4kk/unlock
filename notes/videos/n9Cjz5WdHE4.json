@@ -6,11 +6,11 @@
   "publiee": "2026-12-21",
   "duree": null,
   "vues": 91526,
-  "statut": "a_voir",
+  "statut": "vue",
   "essais": 0,
   "erreur": null,
   "imposee": 1,
-  "vu_jusqua": 2100,
+  "vu_jusqua": 2400,
   "resumes": [
    {
     "debut": 0,
@@ -613,6 +613,74 @@
      {
       "minute": "34:47",
       "quoi": "Alors que le Hidden King est déjà bien entamé, Paradox remonte vers la base ennemie pour traquer Haze (« look on haze ») et engage le duel dans le couloir jusqu'à la fin de l'extrait à 35:00."
+     }
+    ]
+   },
+   {
+    "debut": 2100,
+    "fin": 2400,
+    "modele": "gemini-helium",
+    "resume": "Dans cet extrait de fin de partie (à partir de ~39:29 de jeu, avec une avance d'environ 21k souls : 262k contre 241k), MikaelS joue Paradox en classé Eternus VI et mène le siège final contre le Hidden King ennemi. Après un premier repli devant la porte ennemie, il temporise juste assez longtemps pour réengager et tente un Paradoxical Swap sur Haze en oubliant qu'il est seul sur son angle. Il corrige immédiatement son erreur en fuyant dans le couloir latéral et en fermant le passage avec son Time Wall, ce qui permet à son équipe de retourner la situation et d'éliminer Haze ainsi qu'un autre défenseur. De retour sur les marches, il garde la discipline du siège en protégeant les sbires avec le Time Wall, en annonçant quand son ultim est prêt (« I have swap, look ») et en jouant les angles latéraux grâce à Warp Stone. Dès qu'il ne reste que 3 ennemis vivants, il force l'accélération du combat (« fight fast »), fait punir une cible en l'air sans Unstoppable, puis utilise Warp Stone et une position surélevée à droite du Patron pour le sécuriser et décrocher la victoire (288k contre 245k souls).",
+    "deroule": [
+     {
+      "minute": "35:00",
+      "quoi": "Fin de partie (~39:29 de jeu), l'équipe de Paradox mène en souls (262k contre 241k) et assiège le Hidden King ennemi déjà entamé. Paradox recule avec Kinetic Carbine chargée en perdant de la vie (1613 vers 1412 PV) sous le feu ennemi. MikaelS dit « no way »."
+     },
+     {
+      "minute": "35:05",
+      "quoi": "Un allié meurt près de la porte ennemie et Paradox descend à 1168 PV en reculant en bas des marches. Plutôt que de rentrer loin, MikaelS temporise et dit « still fight still fight » (35:09) en attendant le retour de ses cooldowns."
+     },
+     {
+      "minute": "35:11",
+      "quoi": "Paradox pose un Time Wall devant l'entrée de la base ennemie, repère Haze exposée et crie « HAZE HAZE HAZE » (35:12). Elle utilise Paradoxical Swap (47 s de cooldown) à 35:12-35:13 puis se rend compte qu'aucun allié ne suit sur cet angle (« I'm alone », « ok gg » à 35:15)."
+     },
+     {
+      "minute": "35:16",
+      "quoi": "Paradox fuit immédiatement dans le couloir latéral à droite de la lane, pose un Time Wall en travers du passage et attire les poursuivants. Un allié rejoint le couloir ; Haze est étourdie (Stunned) dans le couloir (35:20), MikaelS dit « haze » et elle meurt peu après (ASSIST +425 souls à 35:24)."
+     },
+     {
+      "minute": "35:25",
+      "quoi": "Paradox contourne par le couloir vers la rue principale tout en chargeant Kinetic Carbine. L'équipe enchaîne un autre kill sur la lane (souls passées à 267k contre 244k)."
+     },
+     {
+      "minute": "35:31",
+      "quoi": "Paradox retourne directement vers l'entrée de la base ennemie au lieu de farmer. Elle aide à tomber un autre défenseur (ASSIST +211 à 35:38) juste à côté de Lash (Psychopath) qui charge devant elle dans la porte."
+     },
+     {
+      "minute": "35:43",
+      "quoi": "Un coéquipier prévient en vocal de regarder la zipline à l'entrée gauche (« Look on zipline, left entrance »). Paradox se place sur les marches centrales devant le Hidden King et déploie un grand Time Wall à 35:48-35:52 pour couvrir l'avancée des sbires alliés."
+     },
+     {
+      "minute": "35:54",
+      "quoi": "Un coéquipier tombe et le Hidden King attaque la porte. Paradox recule d'un pas hors de portée en chargeant Kinetic Carbine. À 36:01, son ultim revient et MikaelS annonce « I have swap, look »."
+     },
+     {
+      "minute": "36:04",
+      "quoi": "Paradox contourne par le côté gauche de l'avenue principale pour changer d'angle, utilise Warp Stone et pose un Time Wall à travers l'entrée (36:08). Paradoxical Swap passe à nouveau en cooldown (47 s)."
+     },
+     {
+      "minute": "36:12",
+      "quoi": "Il ne reste plus que 3 ennemis vivants dans la barre du haut. MikaelS appelle « only 3 alive, fight fast fight fast » et remonte immédiatement l'escalier central en chargeant Kinetic Carbine. Un ennemi tombe peu après (ASSIST +258)."
+     },
+     {
+      "minute": "36:21",
+      "quoi": "Un ennemi saute en l'air au-dessus des marches de la base. MikaelS annonce « no unstoppable, kill him ». L'ennemi se fait étourdir en plein vol (halo doré, Stunned à 36:23) et est abattu (ASSIST +289 à 36:24)."
+     },
+     {
+      "minute": "36:26",
+      "quoi": "La majorité des défenseurs étant morts, Paradox fonce vers le Hidden King, esquive une zone au sol avec Warp Stone (36:32), se place sur la rampe latérale droite surélevée et pose un Time Wall devant lui pour taper le Patron en sécurité."
+     },
+     {
+      "minute": "36:39",
+      "quoi": "Le Hidden King tombe rapidement sous les tirs de l'équipe. Paradox encaisse les derniers dégâts et un malus CURSED (204 PV) à 36:42. Victoire ArchMother (score final 288k contre 245k souls)."
+     },
+     {
+      "minute": "36:45",
+      "quoi": "Un ennemi écrit « nice matchmaking » dans le chat. MikaelS répond vocalement qu'il y avait 3 Ascendants de son côté contre 1 en face mais précise que les ennemis gagnaient au début de la partie, puis dit « gg »."
+     },
+     {
+      "minute": "36:56",
+      "quoi": "Affichage rapide du profil (Eternus VI, 24 730 pts, +420 pts, série de 3 victoires) et des cartes de victoire : Mina (zepe~), Lash (Psychopath) et Paradox (MikaelS, Key Player avec 30 assists et 60k dégâts)."
      }
     ]
    }
@@ -2746,6 +2814,182 @@
    "pourquoi": "Time Wall retourne instantanément l'avantage sur une avenue étroite en stoppant les projectiles et en freinant les cibles exposées.",
    "phase": "fin",
    "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Fin de partie (~39:30), ton équipe mène en souls (262k contre 241k) et assiège le Hidden King, mais un allié vient de mourir et ta vie tombe vers 1170 PV sous la porte ennemie.",
+   "conseil": "Recule juste hors de la porte ennemie le temps de laisser tes cooldowns revenir et de te regrouper, mais ne rentre pas loin vers ta base. Reste au seuil des marches pour reprendre le siège dès que ton équipe se stabilise.",
+   "erreur": "Battre en retraite trop loin jusqu'au milieu de la carte au premier allié tombé alors que l'équipe a encore 20k souls d'avance.",
+   "passage": "Dit : « still fight still fight »",
+   "seconde": 2105,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Vers 39:35 de jeu, Paradox passe de 1613 PV à 1168 PV, recule au bas des escaliers, mais ne quitte pas la zone du combat (« still fight still fight » à 35:09). Elle garde Kinetic Carbine chargée et réengage dès 35:11 avec son Time Wall. À copier : oui.",
+   "pourquoi": "Abandonner complètement le siège ferait perdre toute la pression et laisserait les ennemis se soigner et repousser la wave.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "En sortie de siège devant la base ennemie avec environ 1180 PV, Haze ennemie se montre exposée sur la lane devant toi.",
+   "conseil": "Pose un Time Wall entre toi et les tirs ennemis pour isoler ta cible, appelle son nom en vocal pour concentrer le focus et vérifie toujours qu'un allié peut suivre avant d'engager ton Paradoxical Swap.",
+   "erreur": "Lancer son Paradoxical Swap par réflexe sur une cible prioritaire sans vérifier que tes alliés sont à portée de suivi.",
+   "passage": "Dit : « HAZE HAZE HAZE » puis « I'm alone, ok gg »",
+   "seconde": 2112,
+   "vu": "L'action montre le joueur placer un Time Wall entre lui et les ennemis, puis utiliser son Paradoxical Swap pour engager l'ennemi Haze tout en communiquant en vocal.",
+   "theme": "combat",
+   "importance": 2,
+   "details": "À 35:11-35:13, Paradox pose son Time Wall, crie « HAZE HAZE HAZE » et claque Paradoxical Swap (47 s de cooldown) sur Haze. Il réalise aussitôt qu'il n'a aucun allié immédiat autour de lui (« I'm alone » à 35:15) et manque de mourir sans cette correction immédiate. À copier : difficile, ne lance pas le Swap sans avoir vérifié la position de tes alliés.",
+   "pourquoi": "Le Swap est mortel quand ton équipe attend la cible à l'arrivée, mais très risqué si tu t'isoles seul.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu viens de lancer un engage isolé et des ennemis te poursuivent juste devant leur base alors que tu es à ~1500 PV.",
+   "conseil": "Fuis immédiatement par un couloir latéral plutôt qu'en terrain ouvert. Pose un Time Wall en travers du passage pour ralentir les poursuivants et profite du renfort d'un allié pour retourner le combat sur le premier ennemi qui force l'entrée.",
+   "erreur": "Reculer en ligne droite sur une grande avenue ouverte où tous les ennemis peuvent te tirer dessus en même temps.",
+   "passage": "Vu : Paradox s'engouffre dans le couloir latéral et place un Time Wall qui piège Haze.",
+   "seconde": 2116,
+   "vu": "Le joueur fuit par un couloir latéral, pose un Time Wall pour ralentir ses poursuivants et retourne le combat dès l'arrivée d'un allié.",
+   "theme": "positionnement",
+   "importance": 3,
+   "details": "De 35:16 à 35:24, après son Swap isolé, Paradox bifurque à droite dans le bâtiment/couloir latéral et pose un Time Wall perpendiculaire. Un allié arrive, Haze s'y retrouve étourdie (Stunned à 35:20) et est éliminée (ASSIST +425 souls à 35:24). À copier : oui.",
+   "pourquoi": "Un couloir étroit empêche les ennemis de t'encercler et rend le Time Wall presque impossible à contourner.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de remporter une escarmouche dans un couloir latéral près de la base ennemie (ASSIST +425) et un second défenseur tombe dans la foulée (267k contre 244k souls).",
+   "conseil": "Traverse immédiatement vers la rue principale et reprends la pression sur l'entrée de la base ennemie avec tes alliés. Ne t'arrête ni pour farmer ni pour reculer tant que l'ennemi est en infériorité numérique.",
+   "erreur": "Perdre du temps à nettoyer des camps ou retourner acheter juste après avoir tué deux défenseurs devant leur base.",
+   "passage": "Vu : immédiatement après les assists du couloir, Paradox ressort vers la base ennemie avec Lash.",
+   "seconde": 2125,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Entre 35:25 et 35:38, Paradox ne reste pas dans le couloir après le kill sur Haze ; il sort vers la lane principale, rejoint Lash (Psychopath) et aide à abattre un autre défenseur (+211 souls) juste devant les marches du Hidden King. À copier : oui.",
+   "pourquoi": "En fin de partie (~40 min), les temps de respawn sont longs et chaque kill ouvre une fenêtre immédiate pour entrer dans la base.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Siège devant la porte principale du Hidden King, plusieurs alliés et sbires poussent les marches pendant qu'un coéquipier alerte sur une menace côté zipline gauche.",
+   "conseil": "Place-toi à mi-distance sur les marches centrales et déploie ton Time Wall en largeur pour protéger l'avancée des sbires. Garde un œil sur l'entrée latérale signalée par ton équipe pour éviter d'être pris à revers.",
+   "erreur": "Foncer devant les sbires sans protection ou ignorer les alertes vocales sur les entrées latérales.",
+   "passage": "Dit : « Look on zipline, left entrance » puis Vu : pose du Time Wall sur les marches.",
+   "seconde": 2143,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "À 35:43 un allié avertit « Look on zipline, left entrance ». Paradox reste sur les marches et déploie un grand Time Wall de 35:48 à 35:52 devant la vague de sbires alliés qui rentrent dans la base. À copier : oui.",
+   "pourquoi": "Le Time Wall sécurise l'entrée des sbires et force les défenseurs à reculer ou traverser le mur pour contester.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Le siège est temporairement ralenti devant la porte ennemie après la mort d'un allié et tu recules d'un pas en chargeant Kinetic Carbine.",
+   "conseil": "Annonce clairement à ton équipe dès que ton Paradoxical Swap redevient disponible. Attends de voir tes alliés prêts sur l'angle avant de jouer ton échange.",
+   "erreur": "Rester silencieux quand son ultim revient en fin de partie et l'utiliser sans prévenir ses coéquipiers.",
+   "passage": "Dit : « I have swap, look »",
+   "seconde": 2161,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "À 35:12, Paradoxical Swap est passé à 47 s de cooldown. Dès qu'il revient prêt à 36:01, MikaelS le dit immédiatement au micro (« I have swap, look ») afin de préparer l'action suivante. À copier : oui.",
+   "pourquoi": "Contrairement au Swap isolé de 35:13, prévenir l'équipe en avance permet à tout le monde de garder un œil sur le point d'arrivée pour éliminer la cible instantanément.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Le centre des marches devant la base ennemie est bloqué et dangereux pendant le siège.",
+   "conseil": "Décale sur la gauche de l'avenue principale pour créer un angle de tir latéral, puis utilise Warp Stone si nécessaire pour te repositionner vite tout en posant un nouveau Time Wall devant l'entrée.",
+   "erreur": "Rester figé au même endroit dans l'axe central des marches pendant tout le siège.",
+   "passage": "Vu : Paradox décale à gauche de la porte et utilise Warp Stone avec Time Wall.",
+   "seconde": 2165,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 1,
+   "details": "À 36:04-36:10, Paradox quitte le centre des marches, monte vers le côté gauche, déclenche Warp Stone (message visible à 36:08) avec un Time Wall et lance son Paradoxical Swap (qui repasse à 47 s de cooldown). À copier : difficile, demande une exécution rapide entre Warp Stone, Time Wall et Swap.",
+   "pourquoi": "Changer d'angle casse les lignes de tir préparées par les défenseurs sur la porte centrale.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Fin de partie (~40 min), la barre des portraits en haut montre que 3 ennemis sont morts et qu'il ne reste que 3 défenseurs vivants.",
+   "conseil": "Surveille en permanence le nombre d'ennemis encore vivants en haut de l'écran. Dès qu'il n'en reste plus que 3 en fin de partie, accélère immédiatement le combat sans temporiser pour briser la défense avant les respawns.",
+   "erreur": "Continuer à poke lentement de loin alors que l'adversaire est à 3 contre 5 ou 3 contre 6.",
+   "passage": "Dit : « only 3 alive, fight fast fight fast »",
+   "seconde": 2172,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "À 36:12, MikaelS lit la barre du haut, crie « only 3 alive, fight fast fight fast » et remonte tout de suite l'escalier central en chargeant Kinetic Carbine. Deux ennemis meurent dans les 12 secondes qui suivent (ASSIST +258 puis +289), ouvrant le Hidden King. À copier : oui.",
+   "pourquoi": "Si tu attends trop en fin de partie, les premiers morts reviennent défendre et t'obligent à rejouer un teamfight complet.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Un défenseur ennemi saute en l'air au-dessus des marches de la base sans immunité aux contrôles active.",
+   "conseil": "Repère si une cible clé n'a pas son Unstoppable disponible, annonce-le aussitôt à ton équipe et investis immédiatement tes contrôles pour l'étourdir et l'abattre avant qu'elle ne retombe en sécurité.",
+   "erreur": "Ignorer une cible mobile en l'air ou oublier de signaler qu'elle n'a pas son Unstoppable.",
+   "passage": "Dit : « no unstoppable, kill him »",
+   "seconde": 2181,
+   "vu": "Le joueur repère un ennemi sans immunité, le signale vocalement et utilise un étourdissement pour l'abattre pendant qu'il est en l'air.",
+   "theme": "combat",
+   "importance": 2,
+   "details": "À 36:21-36:24, un ennemi est en plein air devant l'entrée. Paradoxical Swap étant encore en cooldown (~31 s), MikaelS appelle « no unstoppable, kill him ». L'ennemi est étourdi en plein vol (halo doré, Stunned à 36:23) et éliminé (ASSIST +289 à 36:24). À copier : oui.",
+   "pourquoi": "Un ennemi sans immunité aux contrôles est une cible gratuite en fin de siège s'il est focus instantanément.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "La quasi-totalité des défenseurs ennemis sont morts, le Hidden King est vulnérable mais déclenche ses attaques de zone autour de lui.",
+   "conseil": "Utilise Warp Stone pour traverser et esquiver la zone dangereuse au sol, monte sur la plateforme latérale surélevée et place ton Time Wall devant toi pour continuer à taper le Patron jusqu'à la victoire.",
+   "erreur": "Rester au milieu des zones rouges sous le Patron au risque de se faire éliminer avant le coup fatal.",
+   "passage": "Vu : Paradox passe sur la rampe droite grâce à Warp Stone, pose son Time Wall et termine le Hidden King.",
+   "seconde": 2186,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "À 36:32, Paradox utilise Warp Stone pour se positionner sur la rampe droite surélevée à côté du Hidden King, déploie son Time Wall (36:34) et tire sans s'arrêter jusqu'à la destruction du Patron à 36:45 (en encaissant le CURSED final à 204 PV à 36:42). À copier : oui.",
+   "pourquoi": "Se placer sur le côté surélevé avec un Time Wall te permet d'infliger un maximum de dégâts au Patron tout en limitant les risques de mourir bêtement sur ses zones ou le dernier défenseur.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'équipe adverse a pris l'avantage en début de match ou te provoque dans le chat en fin de partie (ici « nice matchmaking »).",
+   "conseil": "Reste concentré sur tes décisions et garde ton calme même si tu es mené en début de partie. Un mauvais early game ne décide pas de la victoire si tu restes discipliné dans les fights décisifs.",
+   "erreur": "Abandonner mentalement après un début de partie difficile ou entrer dans un conflit dans le chat.",
+   "passage": "Dit : « they were winning at the start too » puis « gg »",
+   "seconde": 2205,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 1,
+   "details": "À la fin du match remporté 288k à 245k souls, MikaelS répond calmement aux critiques du chat sur le matchmaking en rappelant que les ennemis gagnaient au début (« they were winning at the start too ») avant de conclure par « gg ». À copier : oui.",
+   "pourquoi": "Tilter ou répondre longuement au chat fait perdre la concentration nécessaire pour remporter une partie disputée.",
+   "phase": "toute_la_partie",
+   "etat": "derriere"
   }
  ]
 }

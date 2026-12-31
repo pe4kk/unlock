@@ -176,20 +176,36 @@
   "empreinte": "0caa3cecbfb0"
  },
  {
+  "id": "lxMAHWoHfp0",
+  "titre": "Am I washed on Paradox?",
+  "chaine": "MikaelS",
+  "publiee": "",
+  "duree": null,
+  "vu": 1800,
+  "statut": "vue",
+  "notes": 72,
+  "themes": [
+   "combat",
+   "build",
+   "positionnement"
+  ],
+  "empreinte": "244aa3e0ce4f"
+ },
+ {
   "id": "n9Cjz5WdHE4",
   "titre": "Screw Carbine, I'm Bombmaxxing now",
   "chaine": "MikaelS",
   "publiee": "2026-12-21",
   "duree": null,
-  "vu": 2100,
-  "statut": "a_voir",
-  "notes": 133,
+  "vu": 2400,
+  "statut": "vue",
+  "notes": 144,
   "themes": [
    "combat",
    "macro",
    "positionnement"
   ],
-  "empreinte": "5d6b0b2220ed"
+  "empreinte": "0c0e3d8885a9"
  },
  {
   "id": "qdhDH57b-vw",
