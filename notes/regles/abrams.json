@@ -1,0 +1,112 @@
+[
+ {
+  "titre": "Deux points dans Shoulder Charge avant la mêlée lourde",
+  "certitude": "mesure",
+  "quoi_faire": "Monte Shoulder Charge en premier. Avec deux améliorations, le stun contre un mur dure assez longtemps pour une mêlée lourde. Avant, contente-toi de tirer et d'une mêlée légère.",
+  "erreur": "Tenter la mêlée lourde avec un seul point : l'ennemi a le temps de parer.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Abrams guide (Incon)", "video": "qcaEb2Vl0r8", "date": "2026-12-30", "seconde": 268, "quoi": "pas de mêlée lourde avant"}, {"titre": "How to Play Abrams (TheBrakeTrain)", "video": "ycSukac_djc", "date": "2026-11-06", "seconde": 57, "quoi": "la deuxième amélioration"}, {"titre": "Melee Abrams (Jimmymacawoo)", "video": "MSmy2YIsLy0", "date": "2026-12-05", "seconde": 145, "quoi": "juste assez de temps"}, {"titre": "Abrams gameplay (Tinjus)", "video": "ium3DULBjNI", "date": "2026-11-21", "seconde": 426, "quoi": "la charge au rang 2"}],
+  "details": "C'est le premier sort au maximum dans 96 % des parties d'Abrams à très haut rang, et 93 % aux rangs Emissary et Oracle (décembre 2026). Ta première compétence, elle, reste Infernal Resilience, pour tenir en lane.",
+  "groupe": "Combo",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Shoulder Charge", "Pousse-le dans un mur", "Deux améliorations prises"], ["Melee Charge", "Mêlée lourde", "Pendant le stun"], ["signe balle", "Tire de près", "Avec Siphon Life"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "En lane, charger seulement après leur compétence",
+  "quoi_faire": "Reste derrière un mur et garde plus de vie qu'eux. Quand l'un d'eux vient de dépenser sa compétence de contrôle ou de fuite, charge-le.",
+  "erreur": "Charger le premier, au milieu de la rue, avec moins de vie qu'eux.",
+  "pour": ["morts9", "souls9"],
+  "sources": [{"titre": "5 tips for Abrams (bW Gaming)", "video": "iw84tU22oxc", "date": "2026-11-07", "seconde": 42, "quoi": "se couvrir avec les murs"}, {"titre": "Abrams gameplay (Tinjus)", "video": "ium3DULBjNI", "date": "2026-11-21", "seconde": 283, "quoi": "trop avancé, sans couverture"}, {"titre": "Abrams gameplay (Tinjus)", "video": "ium3DULBjNI", "date": "2026-11-21", "seconde": 357, "quoi": "juste après Gutshot"}, {"titre": "Abrams gameplay (Tinjus)", "video": "ium3DULBjNI", "date": "2026-11-21", "seconde": 370, "quoi": "punir, pas attaquer le premier"}],
+  "details": "Le début de partie est le moment le plus faible d'Abrams et il est facile à toucher. Tinjus montre les deux : ses charges trop pressées le tuent, puis un ennemi se fait punir juste après son Gutshot.",
+  "groupe": "Lane",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["Venator", "Gutshot est prêt", "signe sortie", "Reste à couvert"], ["Venator", "Il vient de l'utiliser", "Shoulder Charge", "Charge-le"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Commencer une mêlée lourde et la détourner pour faire parer",
+  "quoi_faire": "Face à quelqu'un qui pare au son, commence une mêlée lourde en le regardant, puis tourne-toi sur le côté. Dès qu'il a paré, tu as quelques secondes pour frapper pour de vrai.",
+  "erreur": "Enchaîner les mêlées lourdes sans savoir s'il a encore sa parade.",
+  "pour": ["morts", "degats"],
+  "sources": [{"titre": "Melee Abrams (Jimmymacawoo)", "video": "MSmy2YIsLy0", "date": "2026-12-05", "seconde": 325, "quoi": "la feinte sur le côté"}, {"titre": "Melee Abrams (Jimmymacawoo)", "video": "MSmy2YIsLy0", "date": "2026-12-05", "seconde": 272, "quoi": "après une parade ratée"}, {"titre": "5 tips for Abrams (bW Gaming)", "video": "iw84tU22oxc", "date": "2026-11-07", "seconde": 48, "quoi": "frapper après leur parade"}],
+  "details": "Une fois paré, tu perds presque toute ta vie. Teste d'abord : un ennemi qui ne réagit jamais à tes feintes ne pare peut-être pas du tout.",
+  "groupe": "Pendant le combat",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Melee Charge", "Commence une mêlée lourde", "En le regardant"], ["signe sortie", "Tourne-toi", "Il pare dans le vide"], ["Melee Charge", "Frappe", "Il ne peut plus parer"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Après le bridge buff de 5 min, attaquer la lane voisine par derrière",
+  "quoi_faire": "Pousse ta wave, prends le bridge buff, puis regarde la lane d'à côté. Si quelqu'un avance trop, arrive dans son dos sans te montrer et charge-le vers tes alliés.",
+  "erreur": "Partir sans pousser ta wave, ou viser un ennemi qui s'échappe facilement.",
+  "pour": ["participation", "souls9", "morts9"],
+  "sources": [{"titre": "5 tips for Abrams (bW Gaming)", "video": "iw84tU22oxc", "date": "2026-11-07", "seconde": 90, "quoi": "prendre les bridge buffs"}, {"titre": "5 tips for Abrams (bW Gaming)", "video": "iw84tU22oxc", "date": "2026-11-07", "seconde": 138, "quoi": "par derrière, vers tes alliés"}, {"titre": "5 tips for Abrams (bW Gaming)", "video": "iw84tU22oxc", "date": "2026-11-07", "seconde": 161, "quoi": "la wave d'abord"}, {"titre": "5 tips for Abrams (bW Gaming)", "video": "iw84tU22oxc", "date": "2026-11-07", "seconde": 210, "quoi": "ne pas être vu"}],
+  "details": "Sur le pont, l'espace est étroit : c'est là que Shoulder Charge est la plus facile à toucher. S'ils t'ont vu, laisse tomber, ils vont reculer.",
+  "groupe": "Attaquer",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu charges de face : Haze recule vers son camp.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 66], ["allie", 44, 68, "Vindicta"], ["ennemi", 58, 49, "Haze"]], "fleches": [["toi", 51.5, 62.5, 56, 54], ["ennemi", 59, 45, 62, 35]]}, {"ton": "bien", "legende": "Tu arrives dans son dos et tu l’amènes à ton allié.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 63, 36], ["allie", 44, 68, "Vindicta"], ["ennemi", 58, 49, "Haze"]], "fleches": [["toi", 62, 39.5, 59, 45.5], ["ennemi", 56, 52.5, 48, 63.5]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Prendre plus de Sinner's Sacrifice que les autres",
+  "quoi_faire": "Dès qu'elles apparaissent, frappe-les : Infernal Resilience rend une partie de la vie perdue. Si tu peux chasser l'ennemi des siennes, prends celles-là et laisse les tiennes à ton équipe.",
+  "erreur": "Rester à farmer des sbires en lane, visible de tous.",
+  "pour": ["souls20", "jungle9"],
+  "sources": [{"titre": "5 tips for Abrams (bW Gaming)", "video": "iw84tU22oxc", "date": "2026-11-07", "seconde": 285, "quoi": "deux façons de s'enrichir"}, {"titre": "5 tips for Abrams (bW Gaming)", "video": "iw84tU22oxc", "date": "2026-11-07", "seconde": 305, "quoi": "la passive rend la vie"}, {"titre": "5 tips for Abrams (bW Gaming)", "video": "iw84tU22oxc", "date": "2026-11-07", "seconde": 314, "quoi": "prendre les leurs"}],
+  "details": "Abrams farme mal la jungle et vit de surprises. Les Sinner's Sacrifice et les caisses paient ses objets sans le montrer sur la carte.",
+  "groupe": "Farmer",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["coffre", "Vers 8 min", "Va aux Sinner's Sacrifice"], ["Infernal Resilience", "Frappe-les", "Ta vie revient ensuite"], ["caisse", "Puis les caisses", "En restant caché"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Faire tomber un héros qui vole avec Seismic Impact",
+  "quoi_faire": "Contre Vindicta ou Mina en l'air, monte au-dessus avec Seismic Impact et retombe sur elles : l'impact les ramène au sol, stun, à portée de tes poings.",
+  "erreur": "Attendre au sol qu'elles redescendent.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "How to Play Abrams (TheBrakeTrain)", "video": "ycSukac_djc", "date": "2026-11-06", "seconde": 111, "quoi": "ramener ceux qui volent"}, {"titre": "Melee Abrams (Jimmymacawoo)", "video": "MSmy2YIsLy0", "date": "2026-12-05", "seconde": 191, "quoi": "depuis au-dessus"}, {"titre": "Abrams guide (Incon)", "video": "qcaEb2Vl0r8", "date": "2026-12-30", "seconde": 1030, "quoi": "Phantom Strike aussi"}, {"titre": "5 tips for Abrams (bW Gaming)", "video": "iw84tU22oxc", "date": "2026-11-07", "seconde": 370, "quoi": "l'ult absent au Mid Boss"}],
+  "details": "Phantom Strike fait la même chose sans utiliser l'ult. L'ult met plus de 3 minutes à revenir : garde-le plutôt si un Rift ou un Mid Boss approche.",
+  "groupe": "Attaquer",
+  "niveau": "intermediaire",
+  "schema": {"type": "choix", "lignes": [["Vindicta", "Elle vole, pas d'objectif proche", "Seismic Impact", "Retombe dessus"], ["Vindicta", "Un Rift arrive", "Phantom Strike", "Garde l'ult"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Avec l'ult au maximum, frapper sans craindre la parade",
+  "quoi_faire": "Au maximum, Seismic Impact te rend impossible à contrôler pendant 5 secondes. Atterris au milieu d'eux et enchaîne les mêlées lourdes : une parade arrête le coup, mais ne te stun plus.",
+  "erreur": "Hésiter ou feinter pendant ces 5 secondes.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Abrams guide (Incon)", "video": "qcaEb2Vl0r8", "date": "2026-12-30", "seconde": 571, "quoi": "frapper sans s'arrêter"}, {"titre": "Abrams guide (Incon)", "video": "qcaEb2Vl0r8", "date": "2026-12-30", "seconde": 1136, "quoi": "voler le Mid Boss"}],
+  "details": "Incon s'en sert aussi pour voler un Mid Boss : atterrir juste avant sa mort, puis frapper les Rejuvenators. Les 5 secondes partent dès le lancement, donc retombe vite. Une seule source, pas revérifiée en partie.",
+  "groupe": "Combo",
+  "niveau": "avance",
+  "schema": {"type": "suite", "etapes": [["Seismic Impact", "Lance l'ult", "Et retombe tout de suite"], ["Melee Charge", "Mêlées lourdes", "Sans feinter"], ["signe sortie", "Après 5 secondes", "Repars ou refais des feintes"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Se rapprocher avec Warp Stone ou Phantom Strike avant de charger",
+  "quoi_faire": "Contre un ennemi mobile, utilise d'abord ton objet pour arriver sur lui, puis lance Shoulder Charge de tout près.",
+  "erreur": "Charger de loin : il saute sur le côté et tu passes à travers.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Abrams gameplay (Tinjus)", "video": "ium3DULBjNI", "date": "2026-11-21", "seconde": 961, "quoi": "Warp Stone, puis la charge"}, {"titre": "Abrams guide (Incon)", "video": "qcaEb2Vl0r8", "date": "2026-12-30", "seconde": 1009, "quoi": "Phantom Strike, puis la charge"}, {"titre": "How to Play Abrams (TheBrakeTrain)", "video": "ycSukac_djc", "date": "2026-11-06", "seconde": 159, "quoi": "contre les héros mobiles"}],
+  "details": "Tinjus rate une charge sur Venator et corrige : l'objet d'abord. Pour Incon, Phantom Strike est indispensable ; les chiffres d'achat ne le montrent pas, donc prends-le pour ce geste, contre des ennemis qui s'échappent.",
+  "groupe": "Attaquer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Warp Stone", "L'objet d'abord", "Tu es à côté de lui"], ["Shoulder Charge", "Puis la charge", "Il n'a pas le temps de sauter"], ["Melee Charge", "Mêlée lourde", "S'il touche un mur"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Prendre Superior Duration pour un stun plus long",
+  "certitude": "mesure",
+  "quoi_faire": "Vers le milieu de partie, achète Superior Duration : le stun contre un mur, Siphon Life et ton ult durent tous plus longtemps.",
+  "erreur": "Ne prendre que de la résistance quand tu es en retard.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "Abrams guide (Incon)", "video": "qcaEb2Vl0r8", "date": "2026-12-30", "seconde": 1428, "quoi": "tout ce qu'il allonge"}],
+  "details": "Incon l'achète dans une partie très mal engagée. Face aux objets du même prix achetés au même moment, en décembre 2026 : 56,7 % contre 52,6 % aux rangs Emissary et Oracle (31 867 achats), 56,3 % contre 52,0 % à très haut rang (6 337). C'est un des écarts les plus nets parmi les objets d'Abrams regardés, mais un indice, pas une preuve.",
+  "groupe": "Objets",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Shoulder Charge", "Un stun plus long", "Contre un mur"], ["Siphon Life", "Plus de vie volée", "Siphon Life dure plus"], ["Seismic Impact", "Un ult plus fort", "Le stun de l'impact aussi"]]},
+  "revu": "2026-12-22"
+ }
+]

@@ -102,6 +102,8 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Seven : Power Surge se monte au maximum en premier. (probable) [seven-power-surge-max]
 - Silver : Lycan Curse se monte au maximum en premier. (probable) [silver-lycan-curse-max]
 - Infernus : aucun ordre de compétences ne s'impose après le premier point dans Afterburn. (contesté) [infernus-ordre-competences]
+- Mina : Rake se monte au maximum en premier. (probable) [mina-rake-max]
+- Mina : ceux qui gagnent le plus prennent plus de camps chez l'ennemi et rentrent moins à la base. (probable) [mina-camps-ennemis]
 
 ### Objets
 
@@ -114,6 +116,9 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Shiv : Radiant Regeneration n'est plus un bon achat depuis le patch du 30 octobre 2026. (probable) [shiv-radiant-regeneration]
 - Shiv : Close Quarters puis Battle Vest est le début d'arme le plus courant chez les spécialistes. (probable) [shiv-close-quarters]
 - Vindicta : Titanic Magazine gagne un peu plus que les objets du même prix. (probable) [vindicta-titanic-magazine]
+- Abrams : Superior Duration gagne plus que les objets du même prix. (probable) [abrams-superior-duration]
+- Warden : Spiritual Overflow gagne un peu plus que les objets à 6 400 achetés au même moment. (probable) [warden-spiritual-overflow]
+- Venator : Berserker gagne plus que les objets du même prix. (probable) [venator-berserker]
 
 ## Avis de bons joueurs et déductions
 
@@ -136,6 +141,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 
 - Silver est très forte en lane. (probable, à revérifier) [silver-lane]
 - Billy est faible en début de lane quand l'ennemi le tient à distance : il peine à venir jusqu'à la wave. (probable) [billy-lane]
+- Venator : le Guardian ne compterait pas comme un mur pour le stun de Gutshot. (contesté) [venator-guardian-mur]
 
 ### Objets
 
@@ -156,3 +162,5 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Cultist Sacrifice sur Seven et Billy : conseillé par les spécialistes, les chiffres se contredisent. (contesté) [cultist-sacrifice-seven-billy]
 - Vindicta : Rapid Recharge reste dans la plupart des builds, mais Cashcoryy l'a testé sans et les chiffres sont mauvais. (contesté) [vindicta-rapid-recharge]
 - Drifter : Spirit Snatch est le palier de Tinjus, mais les chiffres sont mauvais. (contesté) [drifter-spirit-snatch]
+- Venator : Cultist Sacrifice est pris par presque tous, mais les mesures se contredisent. (contesté) [venator-cultist-sacrifice]
+- Dynamo : acheter Refresher très tôt n'est pas soutenu par les chiffres. (contesté) [dynamo-refresher]

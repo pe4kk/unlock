@@ -1,0 +1,99 @@
+[
+ {
+  "titre": "Alchemical Flask avant Binding Word",
+  "quoi_faire": "Lance une ou deux Alchemical Flask d'abord : dès la première amélioration, chacune enlève une endurance. Quand l'ennemi n'en a presque plus, lance Binding Word, il ne peut plus sortir du cercle.",
+  "erreur": "Lancer Binding Word sur un ennemi qui a toute son endurance.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "How to Play Warden (TheBrakeTrain)", "video": "QA2wbLG9l74", "date": "2026-12-02", "seconde": 87, "quoi": "la fiole d'abord"}, {"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 798, "quoi": "plus d'endurance, Dispel utilisé"}, {"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 975, "quoi": "une ou deux fioles"}],
+  "details": "S'il est obligé d'utiliser Dispel Magic ou une compétence pour sortir, c'est déjà gagné : il ne l'aura plus pour la suite.",
+  "groupe": "Combo",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Alchemical Flask", "Une ou deux fioles", "Son endurance baisse"], ["Binding Word", "Binding Word", "Il ne peut plus sortir"], ["signe balle", "Tire", "Il est bloqué"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Pendant Binding Word, faire parer dans le vide",
+  "quoi_faire": "Dès que le cercle est posé, commence une mêlée lourde vers l'ennemi et détourne-la au dernier moment. S'il pare, il perd le temps de sortir et ne peut plus parer le coup suivant.",
+  "erreur": "Frapper tout droit : s'il pare, c'est toi qui es bloqué.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 598, "quoi": "ils sont forcés de parer"}, {"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 646, "quoi": "la mêlée détournée"}, {"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 669, "quoi": "plus de parade, coup lourd"}, {"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 693, "quoi": "après une parade"}],
+  "details": "Marche aussi dans l'autre sens : après une parade réussie de ta part, lance Binding Word tout de suite, il est presque sûr de toucher.",
+  "groupe": "Combo",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Binding Word", "Pose le cercle", "Il lui reste peu d'endurance"], ["Melee Charge", "Mêlée lourde, détournée", "Il pare dans le vide"], ["Melee Charge", "Vraie mêlée lourde", "Il est encore dans le cercle"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Frapper en mêlée un ennemi qui grimpe un rebord",
+  "quoi_faire": "Quand quelqu'un s'enfuit et s'accroche à un rebord, donne une mêlée : il est ralenti. Lance Binding Word pendant qu'il grimpe.",
+  "erreur": "Lancer Binding Word quand il est déjà en haut et repart.",
+  "pour": ["participation"],
+  "sources": [{"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 723, "quoi": "ralenti pendant qu'il grimpe"}, {"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 746, "quoi": "mêlée, puis Binding Word"}],
+  "details": "La mêlée légère suffit. Le ralentissement vaut pour tous les héros, mais il aide surtout Warden, qui a besoin que l'ennemi reste dans le cercle.",
+  "groupe": "Attaquer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["signe saut", "Il grimpe un rebord", "Reste au contact"], ["Melee Charge", "Une mêlée légère", "Il est ralenti"], ["Binding Word", "Binding Word", "Avant qu'il soit en haut"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Lancer Alchemical Flask sur leur wave groupée",
+  "quoi_faire": "Quand leurs quatre sbires sont serrés, lance Alchemical Flask dessus : ils font moins de dégâts et les tiens gagnent la wave.",
+  "erreur": "La garder seulement pour les héros quand ta wave est en train de perdre.",
+  "pour": ["sbires9", "souls9"],
+  "sources": [{"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 492, "quoi": "la wave gagnée"}, {"titre": "How to Play Warden (TheBrakeTrain)", "video": "QA2wbLG9l74", "date": "2026-12-02", "seconde": 44, "quoi": "contre une grosse wave"}],
+  "details": "Si tu peux toucher un héros en même temps, c'est encore mieux. Utile aussi contre la grosse wave qui suit un Rift.",
+  "groupe": "Lane",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["vague", "Leurs sbires sont serrés", "Attends qu'ils s'arrêtent"], ["Alchemical Flask", "Une fiole au milieu", "Ils frappent moins fort"], ["caisse", "Ta wave avance", "Tu as le temps pour les caisses"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Garder Willpower pour repartir de sous leur Guardian",
+  "quoi_faire": "Avance sur leur Guardian seulement si Willpower est prêt. Sa vitesse et sa barrière servent à ressortir quand un ennemi arrive.",
+  "erreur": "L'utiliser pour arriver plus vite : tu n'as plus rien pour ressortir.",
+  "pour": ["morts9", "structures"],
+  "sources": [{"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 543, "quoi": "jamais le Guardian sans elle"}, {"titre": "How to Play Warden (TheBrakeTrain)", "video": "QA2wbLG9l74", "date": "2026-12-02", "seconde": 68, "quoi": "la garder pour fuir ou poursuivre"}],
+  "details": "Warden n'a aucune compétence de déplacement : c'est sa seule sortie rapide. Au maximum, elle réduit aussi la durée des contrôles.",
+  "groupe": "Survivre",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["guardian", "Willpower est prêt", "signe balle", "Tire sur le Guardian"], ["guardian", "Willpower n'est pas prêt", "vague", "Reste sur ta wave"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Garder Last Stand pour se défendre ou tenir un objectif",
+  "quoi_faire": "Lance Last Stand quand ils te sautent dessus, ou au Rift et au Mid Boss, où ils doivent rester près de toi. Si personne n'est à portée, sers-toi de tes résistances pour partir.",
+  "erreur": "Ouvrir le combat avec : il met 2 secondes à partir, et les héros mobiles s'éloignent.",
+  "pour": ["morts", "structures"],
+  "sources": [{"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 1001, "quoi": "plutôt pour se défendre"}, {"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 1024, "quoi": "Rift et Mid Boss"}, {"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 1072, "quoi": "s'en sortir vivant suffit"}, {"titre": "How to Play Warden (TheBrakeTrain)", "video": "QA2wbLG9l74", "date": "2026-12-02", "seconde": 131, "quoi": "quand ils sont engagés"}],
+  "details": "Au maximum, il rend aussi impossible à contrôler pendant la charge : fatc_dl s'en sert contre l'ult de Lash ou une charge d'Abrams. Sa portée et son soin ont baissé le 29 novembre, après cette vidéo : une raison de plus de ne pas courir après quelqu'un avec.",
+  "groupe": "Pendant le combat",
+  "niveau": "intermediaire",
+  "schema": {"type": "choix", "lignes": [["Mina", "Elle peut s'éloigner vite", "Binding Word", "Garde l'ult, bloque-la d'abord"], ["rejuvenator", "Ils doivent rester sur place", "Last Stand", "Lance l'ult"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Farmer de ton côté plutôt que pousser seul une lane",
+  "quoi_faire": "Entre deux objectifs, prends tes waves, tes camps et tes caisses. N'avance pas seul jusqu'à un Walker si tu ne vois pas qui peut venir.",
+  "erreur": "Pousser loin pour prendre un Walker : Warden le tue lentement et repart mal.",
+  "pour": ["souls20", "morts", "isolee"],
+  "sources": [{"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 2553, "quoi": "pris à deux contre un"}, {"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 2578, "quoi": "presque jamais seul en lane"}, {"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 2627, "quoi": "farmer jusqu'au Mid Boss"}, {"titre": "Warden full gameplay (BasimZB)", "video": "6v0MWPL001k", "date": "2026-11-02", "seconde": 921, "quoi": "éviter un duel à égalité"}],
+  "details": "fatc_dl, 4e en Amérique, a presque arrêté de le faire et montre une fois où il meurt à deux contre un pendant un Rift. Il se regroupe vers 18 à 20 min pour le Mid Boss. BasimZB joue pareil : pas de combat à égalité, des souls d'abord.",
+  "groupe": "Farmer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["vague", "Prends ta wave", "Sans aller jusqu'au Walker"], ["camp", "Camps et caisses", "De ton côté"], ["rejuvenator", "Rejoins l'équipe", "Pour le Mid Boss ou le Rift"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Prendre Spiritual Overflow en milieu de partie",
+  "certitude": "mesure",
+  "quoi_faire": "Une fois tes objets d'arme posés, prends Spiritual Overflow comme gros achat à 6 400.",
+  "erreur": "Accumuler les petits objets sans prendre de gros palier.",
+  "pour": ["degats", "souls20"],
+  "sources": [{"titre": "Warden full gameplay (BasimZB)", "video": "6v0MWPL001k", "date": "2026-11-02", "seconde": 1287, "quoi": "un de ses objets préférés"}],
+  "details": "BasimZB l'achète vers 21 min, et il est dans le cœur du build de fatc_dl du 14 décembre. Face aux objets du même prix achetés au même moment, en décembre 2026 : 58,0 % contre 56,3 % aux rangs Emissary et Oracle (26 549 achats), 59,2 % contre 57,3 % à très haut rang (5 641). Un indice, pas une preuve.",
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Titanic Magazine", "Tes objets d'arme", "Titanic Magazine, Fleetfoot"], ["Spiritual Overflow", "Spiritual Overflow", "Vers 25 min"]]},
+  "revu": "2026-12-22"
+ }
+]

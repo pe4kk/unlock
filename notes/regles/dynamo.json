@@ -1,0 +1,75 @@
+[
+ {
+  "titre": "Tirer sur un ennemi projeté par Kinetic Pulse",
+  "quoi_faire": "Lance Kinetic Pulse quand l'ennemi avance, puis tire tout de suite : en l'air, il ne peut ni bouger ni dasher. Deux améliorations baissent aussi sa résistance aux balles, pour toi et ton équipe.",
+  "erreur": "La lancer de loin pour ses seuls dégâts, sans personne pour tirer derrière.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Why is Cloud9 spamming Gun Dynamo?!", "video": "qlRK8rrn55M", "date": "2026-12-07", "seconde": 160, "quoi": "coincée en l'air, puis touchée"}, {"titre": "Why is Cloud9 spamming Gun Dynamo?!", "video": "qlRK8rrn55M", "date": "2026-12-07", "seconde": 844, "quoi": "en l'air, pas de dash"}, {"titre": "Why is Cloud9 spamming Gun Dynamo?!", "video": "qlRK8rrn55M", "date": "2026-12-07", "seconde": 590, "quoi": "moins de résistance aux balles"}, {"titre": "How to Play Dynamo (TheBrakeTrain)", "video": "omSKT9yAr_U", "date": "2026-12-15", "seconde": 42, "quoi": "depuis une hauteur"}],
+  "details": "Yinliner, 1er en Amérique, note dans son build que Headhunter va bien avec cette compétence, et de ne pas la gâcher sur un camp, sauf pour en voler un. Depuis un toit, l'onde part de façon moins prévisible.",
+  "groupe": "Combo",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Kinetic Pulse", "Lance l'onde", "Quand il avance vers toi"], ["signe saut", "Il est en l'air", "Il ne peut pas dasher"], ["signe balle", "Tire", "Vise la tête"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Sortir un allié en danger avec Quantum Entanglement",
+  "quoi_faire": "Avec la touche alternative, tu emmènes les alliés proches avec toi, même à travers un mur ou un étage. Garde la compétence quand un allié fragile est en avant, puis éloignez-vous et soigne-le.",
+  "erreur": "S'en servir pour avancer seul, puis voir un allié mourir à côté de toi.",
+  "pour": ["participation"],
+  "sources": [{"titre": "Why is Cloud9 spamming Gun Dynamo?!", "video": "qlRK8rrn55M", "date": "2026-12-07", "seconde": 520, "quoi": "à travers les murs"}, {"titre": "Why is Cloud9 spamming Gun Dynamo?!", "video": "qlRK8rrn55M", "date": "2026-12-07", "seconde": 556, "quoi": "depuis l'étage du dessus"}, {"titre": "Why is Cloud9 spamming Gun Dynamo?!", "video": "qlRK8rrn55M", "date": "2026-12-07", "seconde": 1070, "quoi": "ramener, puis soigner"}, {"titre": "How to Play Dynamo (TheBrakeTrain)", "video": "omSKT9yAr_U", "date": "2026-12-15", "seconde": 50, "quoi": "sauver un allié mal placé"}],
+  "details": "Rejuvenating Aurora juste après le remet en état. Les exemples viennent d'un match entre joueurs pros : le geste est le même, pas forcément la situation.",
+  "groupe": "Défendre",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu avances seul et Haze tue ton allié.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 61, 42], ["allie", 48, 60, "Vindicta", null, 20], ["ennemi", 41, 50, "Haze"]], "fleches": [["toi", 55, 52, 60, 45], ["tir ennemi", 42.5, 52, 46.5, 57.5]]}, {"ton": "bien", "legende": "Tu l’emmènes avec toi, loin de Haze.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 55, 72], ["allie", 48, 73, "Vindicta", null, 20], ["ennemi", 41, 46, "Haze"]], "fleches": [["toi", 52, 57, 54.5, 68]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Dasher d'abord, puis Quantum Entanglement",
+  "quoi_faire": "Pour fuir ou arriver vite, utilise ton endurance et ton saut en l'air avant la compétence. Elle rend l'endurance et les sauts : tu peux repartir aussitôt.",
+  "erreur": "Commencer par Quantum Entanglement avec toute ton endurance : tu ne récupères rien.",
+  "pour": ["morts", "participation"],
+  "sources": [{"titre": "How to Play Dynamo (TheBrakeTrain)", "video": "omSKT9yAr_U", "date": "2026-12-15", "seconde": 67, "quoi": "les sauts et les dashes rendus"}, {"titre": "How to Play Dynamo (TheBrakeTrain)", "video": "omSKT9yAr_U", "date": "2026-12-15", "seconde": 50, "quoi": "éviter une compétence dangereuse"}],
+  "details": "La fiche du jeu dit la même chose : la compétence rend l'endurance. Si on te vise déjà avec un ult, lance-la tout de suite, tu es intouchable un instant.",
+  "groupe": "Te déplacer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["signe dash", "Dash", "Vide ton endurance"], ["Quantum Entanglement", "Quantum Entanglement", "L'endurance revient"], ["signe dash", "Dash encore", "Et saute à nouveau"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Se soigner tout en frappant Sinner's Sacrifice ou le Mid Boss",
+  "quoi_faire": "Lance Rejuvenating Aurora, puis continue à frapper en mêlée : la mêlée et le dash ne coupent pas le soin. Reste près de tes alliés, ils en profitent aussi.",
+  "erreur": "Tirer pendant le soin : tant qu'il n'est pas au maximum, ça le coupe.",
+  "pour": ["jungle9", "structures"],
+  "sources": [{"titre": "How to Play Dynamo (TheBrakeTrain)", "video": "omSKT9yAr_U", "date": "2026-12-15", "seconde": 92, "quoi": "pendant Sinner's Sacrifice"}, {"titre": "Why is Cloud9 spamming Gun Dynamo?!", "video": "qlRK8rrn55M", "date": "2026-12-07", "seconde": 694, "quoi": "l'équipe remise en état"}, {"titre": "How to Play Dynamo (TheBrakeTrain)", "video": "omSKT9yAr_U", "date": "2026-12-15", "seconde": 67, "quoi": "mêlée et dash autorisés"}],
+  "details": "Après un combat gagné, ton équipe peut ainsi enchaîner sur le Mid Boss sans rentrer. Vérifie d'abord qu'ils ne peuvent pas revenir vite.",
+  "groupe": "Objectifs",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Rejuvenating Aurora", "Lance le soin", "Tes alliés restent près de toi"], ["Melee Charge", "Frappe en mêlée", "Sans tirer"], ["rejuvenator", "Pas besoin de rentrer", "Vous gardez l'avantage"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Lancer Singularity sur une ou deux cibles importantes",
+  "quoi_faire": "N'attends pas d'avoir les six ennemis. Dès qu'un ou deux joueurs importants sont à portée et que ton équipe peut tirer, lance l'ult.",
+  "erreur": "Garder l'ult toute la partie pour le moment parfait.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "How to Play Dynamo (TheBrakeTrain)", "video": "omSKT9yAr_U", "date": "2026-12-15", "seconde": 112, "quoi": "pas besoin des six"}, {"titre": "Dynamo Refresher rush (Midlock)", "video": "11nj1pcNMJA", "date": "2026-12-21", "seconde": 385, "quoi": "un kill dans une autre lane"}],
+  "details": "Quand il vient d'être prêt et que ta wave est poussée, Midlock va aussi l'utiliser dans une autre lane, si son allié peut tenir seul.",
+  "groupe": "Attaquer",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Haze", "Leur carry est à portée", "Ton équipe peut tirer dessus"], ["Singularity", "Lance l'ult", "Même sur une seule cible"], ["signe croix", "Ils ne sont plus que cinq", "Allez prendre un objectif"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Prendre Superior Duration pour allonger l'ult",
+  "certitude": "mesure",
+  "quoi_faire": "En milieu de partie, passe de Duration Extender à Superior Duration : Singularity et Rejuvenating Aurora durent plus longtemps.",
+  "erreur": "Laisser Duration Extender sans l'améliorer jusqu'à la fin.",
+  "pour": ["participation"],
+  "sources": [{"titre": "How to Play Dynamo (TheBrakeTrain)", "video": "omSKT9yAr_U", "date": "2026-12-15", "seconde": 155, "quoi": "Duration Extender et ses améliorations"}],
+  "details": "Yinliner, 1er en Amérique, l'appelle la meilleure des améliorations dans son build du 21 décembre. Face aux objets du même prix achetés au même moment, en décembre 2026 : 56,5 % contre 54,1 % aux rangs Emissary et Oracle (24 811 achats), 58,1 % contre 57,4 % à très haut rang (3 034, écart trop petit pour conclure). Un indice, pas une preuve.",
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Duration Extender", "Duration Extender", "Vers 18 min"], ["Superior Duration", "Superior Duration", "Vers 25 min"], ["Singularity", "Un ult plus long", "Ton équipe a le temps de tirer"]]},
+  "revu": "2026-12-22"
+ }
+]

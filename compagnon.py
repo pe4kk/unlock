@@ -192,7 +192,7 @@ def regles_valides(brut):
     return [{**r, "certitude": certitude(r)} for r in regles]
 
 
-AUTRES_HEROS = ("Haze", "Lash", "Shiv", "Drifter", "Seven", "Billy", "Silver", "Infernus", "Vindicta")  # leurs conseils sont montrés à tous ; Gemini, lui, ne cherche que les héros de config.toml
+AUTRES_HEROS = ("Haze", "Lash", "Shiv", "Drifter", "Seven", "Billy", "Silver", "Infernus", "Vindicta", "Mina", "Dynamo", "Warden", "Calico", "Venator", "Abrams")  # leurs conseils sont montrés à tous ; Gemini, lui, ne cherche que les héros de config.toml
 
 
 def telecharger_regles(heros, dossier):

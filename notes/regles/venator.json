@@ -1,0 +1,99 @@
+[
+ {
+  "titre": "Pousser contre un mur avec Gutshot, puis mêlée lourde",
+  "quoi_faire": "Place-toi pour avoir l'ennemi entre toi et un mur, puis lance Gutshot. Avec deux améliorations, le stun dure assez longtemps pour une mêlée lourde.",
+  "erreur": "Lancer Gutshot en plein milieu de la rue : l'ennemi recule, sans stun.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 45, "quoi": "la deuxième amélioration d'abord"}, {"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 391, "quoi": "contre le mur, puis mêlée lourde"}, {"titre": "Venator full gameplay (BasimZB)", "video": "1pnA523Or_w", "date": "2026-12-08", "seconde": 201, "quoi": "à chaque occasion"}],
+  "details": "Prends ces deux améliorations tôt : elles rendent aussi la compétence 10 secondes plus vite. Dans une partie de Tinjus, le Guardian n'a pas compté comme un mur.",
+  "groupe": "Combo",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Haze a la rue vide derrière elle.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 64], ["ennemi", 54, 51, "Haze"]], "fleches": [["tir toi", 51, 61, 53, 55], ["ennemi", 54.5, 47, 57, 37]]}, {"ton": "bien", "legende": "Tu te décales : le mur est derrière Haze.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 48, 56], ["ennemi", 61, 56, "Haze"]], "fleches": [["tir toi", 51, 56, 57.5, 56]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Attendre que l'ennemi ait dépensé son esquive avant Gutshot",
+  "quoi_faire": "Dans un duel, tire d'abord. Garde Gutshot pour le moment où l'ennemi vient d'utiliser sa compétence de déplacement ou de contrôle, puis pousse-le contre un mur.",
+  "erreur": "Tout lancer dès le début : si Gutshot rate, tu n'as plus rien pour te défendre de près.",
+  "pour": ["morts9", "degats"],
+  "sources": [{"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 285, "quoi": "attendre l'uppercut"}, {"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 328, "quoi": "être patient avec ses compétences"}, {"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 141, "quoi": "exposé si Gutshot rate"}],
+  "details": "Venator est lent et n'a pas de vraie fuite. Tinjus perd un combat contre Bebop en lançant Gutshot avant son uppercut.",
+  "groupe": "Trades",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["signe balle", "Tire", "Garde Gutshot"], ["Bebop", "Il dépense sa compétence", "Uppercut, dash ou saut"], ["Gutshot", "Gutshot", "Contre le mur"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Lancer ses pièges pendant le combat, pas les garder",
+  "quoi_faire": "Dans un combat, envoie Hex-Lined Snap Trap entre toi et eux dès le début, puis pousse quelqu'un dedans avec Gutshot. Dans la mêlée, peu de joueurs pensent à tirer dessus.",
+  "erreur": "Chercher l'endroit parfait, ou attendre d'être poursuivi pour les lancer.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "Venator full gameplay (BasimZB)", "video": "1pnA523Or_w", "date": "2026-12-08", "seconde": 583, "quoi": "les lancer tout le temps"}, {"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 60, "quoi": "oubliés dans le combat"}, {"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 69, "quoi": "Gutshot vers le piège"}],
+  "details": "BasimZB voit beaucoup de Venator qui ne s'en servent presque pas. Depuis le 26 novembre, le piège ne peut plus être détruit avant d'être armé.",
+  "groupe": "Pendant le combat",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Hex-Lined Snap Trap", "Lance le piège", "Entre toi et eux"], ["Gutshot", "Gutshot", "Pousse quelqu'un dedans"], ["signe balle", "Tire", "Il ne bouge plus"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Alterner une wave et un camp",
+  "quoi_faire": "Pousse ta wave, prends le camp le plus proche, puis reviens pour la wave suivante. Si tu as Cultist Sacrifice, utilise-le sur un gros camp dès 8 min, le leur s'il est libre.",
+  "erreur": "Rester en lane à chercher un kill entre deux waves.",
+  "pour": ["souls9", "jungle9", "souls20"],
+  "sources": [{"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 462, "quoi": "wave, camp, wave"}, {"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 500, "quoi": "le gros camp avec Cultist Sacrifice"}, {"titre": "How I Climb Ranked With Venator (fineokay)", "video": "rFwmwQkhpl8", "date": "2026-11-09", "seconde": 548, "quoi": "la jungle pendant que la wave revient"}, {"titre": "Venator full gameplay (BasimZB)", "video": "1pnA523Or_w", "date": "2026-12-08", "seconde": 443, "quoi": "prendre le leur"}],
+  "details": "Tinjus et fineokay font pareil, avec Fortitude ou Enduring Speed pour rester sur la carte. Sur Cultist Sacrifice lui-même, les chiffres se contredisent : on ne te dit pas de l'acheter.",
+  "groupe": "Farmer",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["vague", "Pousse ta wave", "Elle repart vers eux"], ["camp", "Un camp proche", "Pas plus loin"], ["vague", "La wave suivante", "Tu arrives à temps"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Tirer sur un camp pour le grouper, puis le finir en mêlée lourde",
+  "quoi_faire": "Tire une fois sur chaque monstre en reculant : ils viennent vers toi et se rapprochent. Donne alors une mêlée lourde qui les touche tous.",
+  "erreur": "Les tuer un par un au pistolet, chacun dans son coin.",
+  "pour": ["jungle9", "souls20"],
+  "sources": [{"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 236, "quoi": "les regrouper, puis frapper"}, {"titre": "How I Climb Ranked With Venator (fineokay)", "video": "rFwmwQkhpl8", "date": "2026-11-09", "seconde": 854, "quoi": "groupés, puis en mêlée"}, {"titre": "How I Climb Ranked With Venator (fineokay)", "video": "rFwmwQkhpl8", "date": "2026-11-09", "seconde": 1030, "quoi": "déplacer les camps"}],
+  "details": "Avec l'habitude, tu peux même les amener vers le camp suivant ou vers ta wave.",
+  "groupe": "Farmer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["camp", "Tire sur chacun", "En reculant"], ["signe vitesse", "Ils viennent à toi", "Attends qu'ils soient serrés"], ["Melee Charge", "Mêlée lourde", "Tous en même temps"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Après leur Guardian, repartir au lieu d'aller au Walker",
+  "quoi_faire": "En début de partie, les morts reviennent vite. Une fois le Guardian tombé, repars prendre un camp, sauf si vous êtes plusieurs et que tu vois où ils sont.",
+  "erreur": "Continuer à deux jusqu'au Walker : Venator court lentement et ne s'échappe pas.",
+  "pour": ["morts", "structures", "souls20"],
+  "sources": [{"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 784, "quoi": "ils sont déjà revenus"}, {"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 825, "quoi": "le Guardian, puis repartir"}, {"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 1045, "quoi": "trop lent pour se faire prendre"}],
+  "details": "Tinjus le fait après un Rift gagné, meurt seul contre quatre ou cinq, et chiffre l'erreur : il aurait eu 15 000 à 16 000 souls en rentrant dans sa jungle.",
+  "groupe": "Objectifs",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["guardian", "Le Guardian tombe", "Regarde qui est revenu"], ["signe sortie", "Repars", "Avant qu'ils arrivent"], ["gros camp", "Un camp de ton côté", "Les souls sans le risque"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Avec Berserker, tirer Ira Domini une fois les charges montées",
+  "certitude": "mesure",
+  "quoi_faire": "Berserker augmente tes dégâts quand on te tire dessus. Entre dans le combat au pistolet, puis sors Ira Domini quand les charges sont hautes.",
+  "erreur": "Utiliser Ira Domini en premier, avant d'avoir pris un seul coup.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 1055, "quoi": "l'objet qu'il aime sur Venator"}, {"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 1070, "quoi": "l'ult avec les charges"}, {"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 85, "quoi": "achever sous 8 % de vie"}],
+  "details": "Si un ennemi presque mort s'enfuit, n'attends pas : le dernier pieu achève les cibles très basses. Berserker face aux objets du même prix achetés au même moment, en décembre 2026 : 48,6 % contre 45,6 % aux rangs Emissary et Oracle (17 959 achats), 49,5 % contre 46,3 % à très haut rang (2 754). Un indice, pas une preuve.",
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Berserker", "Entre dans le combat", "Les charges montent"], ["Ira Domini", "Puis Ira Domini", "Chaque pieu fait plus mal"], ["signe croix", "Le dernier pieu achève", "Vise le plus bas"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Faire sortir un ennemi de sa cachette avec Consecrating Grenade",
+  "quoi_faire": "Quand un ennemi reste derrière un mur, fais rebondir la grenade près de lui : il brûle, se soigne moins, et doit bouger. De près, vise-le directement, elle explose tout de suite.",
+  "erreur": "L'envoyer au hasard de loin : le rebond est difficile à prévoir.",
+  "pour": ["degats", "souls9"],
+  "sources": [{"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 24, "quoi": "moins de soin, dégâts autour"}, {"titre": "How to Play Venator (TheBrakeTrain)", "video": "CyvVE0U08pw", "date": "2026-10-24", "seconde": 36, "quoi": "par le rebond, derrière un mur"}, {"titre": "Venator gameplay (Tinjus)", "video": "fYAnjrHmCJk", "date": "2026-12-09", "seconde": 310, "quoi": "de près, elle explose tout de suite"}],
+  "details": "Le feu touche aussi les ennemis autour de celui qui brûle. Tinjus en rate beaucoup et le dit : entraîne-toi au rebond. Depuis le 26 novembre, elle ne rebondit plus sur les trottoirs et les marches.",
+  "groupe": "Trades",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["signe sortie", "Il se cache derrière un mur", "Consecrating Grenade", "Vise le mur d'à côté"], ["Abrams", "Il est collé à toi", "Consecrating Grenade", "Vise-le directement"]]},
+  "revu": "2026-12-22"
+ }
+]

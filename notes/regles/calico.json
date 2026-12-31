@@ -1,0 +1,100 @@
+[
+ {
+  "titre": "En lane, lancer Leaping Slash deux fois par wave",
+  "quoi_faire": "Leaping Slash revient en 13 secondes et une wave arrive toutes les 30 secondes : touche l'ennemi avec dès qu'il est à portée, puis recule. Chaque coup fait des dégâts et te soigne.",
+  "erreur": "La garder prête pendant toute une wave en attendant le bon moment.",
+  "pour": ["souls9", "sbires9", "degats"],
+  "sources": [{"titre": "Eternus Calico, every thought explained (Deathy)", "video": "3k2qqBts5X0", "date": "2026-11-29", "seconde": 84, "quoi": "pas assez utilisée"}, {"titre": "Eternus Calico, every thought explained (Deathy)", "video": "3k2qqBts5X0", "date": "2026-11-29", "seconde": 92, "quoi": "deux fois par wave"}],
+  "details": "C'est l'erreur que Deathy, 19e en Amérique, voit le plus souvent. Si l'ennemi vient de te refuser des sbires et a un objet de plus, sois plus prudent.",
+  "groupe": "Lane",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["vague", "La wave arrive", "Il s'approche des sbires"], ["Leaping Slash", "Touche-le", "Dégâts et soin"], ["signe sortie", "Recule", "13 s, puis recommence"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Contre un héros de courte portée, frapper quand il vient chercher ses sbires",
+  "quoi_faire": "Contre Abrams, Billy, Yamato ou Shiv, attends qu'il avance pour prendre un sbire, puis lance Leaping Slash. Avec Melee Lifesteal, tu récupères aussi beaucoup de vie.",
+  "erreur": "Aller le chercher derrière ses sbires, là où il t'attend.",
+  "pour": ["souls9", "morts9"],
+  "sources": [{"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 123, "quoi": "quand ils viennent aux sbires"}, {"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 224, "quoi": "l'exemple contre Abrams"}],
+  "details": "Il est occupé par le sbire et ne peut pas répondre tout de suite. Repars dès le coup donné.",
+  "groupe": "Trades",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu vas le chercher derrière ses sbires.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 56, 46], ["ennemi", 61, 36, "Abrams"], ["sbires_e", 53, 38], ["sbires", 47, 62]], "fleches": [["toi", 49, 64, 54.5, 49.5]]}, {"ton": "bien", "legende": "Il s’avance pour un sbire : tu frappes à ce moment.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 64], ["ennemi", 57, 49, "Abrams"], ["sbires_e", 60, 37], ["sbires", 44, 55]], "fleches": [["ennemi", 60.5, 40, 57.8, 45], ["toi", 51.5, 61, 55.5, 53]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Contre des tireurs de loin, mettre deux points dans Ava pour se soigner",
+  "quoi_faire": "Contre Paradox, Vindicta ou Grey Talon, évite les échanges où tu dois aller les chercher. Garde ta vie, prends les deux premières améliorations d'Ava, puis soigne-toi en faisant des caisses.",
+  "erreur": "Lancer Leaping Slash de trop loin : si elle rate, ils te touchent pendant que tu recules.",
+  "pour": ["morts9", "caisses9", "souls9"],
+  "sources": [{"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 145, "quoi": "ne pas trop avancer"}, {"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 173, "quoi": "garder sa vie jusqu'aux deux points"}, {"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 196, "quoi": "se soigner, puis les caisses"}],
+  "details": "S'ils avancent dans ta wave, frappe-les quand même. Le reste du temps, l'important est de rester en lane.",
+  "groupe": "Lane",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Vindicta", "Ils touchent de loin", "Garde ta vie"], ["Ava", "Deux points dans Ava", "Elle te soigne"], ["caisse", "Fais les caisses en Ava", "Puis reviens à la wave"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Arriver par derrière en Ava et garder Leaping Slash pour rattraper",
+  "quoi_faire": "Passe derrière l'ennemi en Ava, donne une mêlée lourde, puis lance Gloom Bombs. Il va dasher pour fuir : c'est là que Leaping Slash le rattrape.",
+  "erreur": "Lancer tes compétences de loin et de face : il te voit et recule.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Eternus Calico coaching (Natan)", "video": "iMz1HzaSwow", "date": "2026-10-21", "seconde": 268, "quoi": "mêlée lourde dans le dos"}, {"titre": "Eternus Calico coaching (Natan)", "video": "iMz1HzaSwow", "date": "2026-10-21", "seconde": 354, "quoi": "se faufiler derrière"}, {"titre": "Eternus Calico coaching (Natan)", "video": "iMz1HzaSwow", "date": "2026-10-21", "seconde": 371, "quoi": "Leaping Slash pour poursuivre"}, {"titre": "Eternus Calico coaching (Natan)", "video": "iMz1HzaSwow", "date": "2026-10-21", "seconde": 429, "quoi": "de trop loin, rien ne se passe"}],
+  "details": "Même si le kill rate, il doit se retourner vers toi et ne regarde plus tes alliés.",
+  "groupe": "Attaquer",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Ava", "Passe derrière lui", "En Ava, hors de sa vue"], ["Melee Charge", "Mêlée lourde", "Puis Gloom Bombs"], ["Leaping Slash", "Il dashe", "Leaping Slash le rattrape"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Vers 8 min, chercher un ennemi seul à leur Sinner's Sacrifice",
+  "certitude": "mesure",
+  "quoi_faire": "Quand les Sinner's Sacrifice apparaissent, laisse la wave à ton équipe et va de leur côté en Ava. S'il y a quelqu'un, attaque ; s'il n'y a personne, prends-les et repars.",
+  "erreur": "Faire ceux de ton côté comme un carry : Calico farme lentement, tes alliés en ont plus besoin.",
+  "pour": ["souls20", "participation", "jungle9"],
+  "sources": [{"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 434, "quoi": "chercher les ennemis aux camps"}, {"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 488, "quoi": "personne : prendre et repartir"}, {"titre": "Eternus Calico coaching (Natan)", "video": "iMz1HzaSwow", "date": "2026-10-21", "seconde": 472, "quoi": "laisser les tiens aux alliés"}, {"titre": "Eternus Calico coaching (Natan)", "video": "iMz1HzaSwow", "date": "2026-10-21", "seconde": 1262, "quoi": "une Haze pleine de vie tombe"}],
+  "details": "Les Calico qui gagnent le plus à très haut rang prennent 38 % de leurs camps chez l'ennemi, contre 27 % aux rangs Emissary et Oracle (18 et 160 joueurs, décembre 2026). C'est cohérent, mais ça ne prouve pas que c'est la cause.",
+  "groupe": "Attaquer",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["vague", "Vers 8 min", "Laisse la wave à un allié"], ["Ava", "Va de leur côté", "Ava n'est pas sur la minimap"], ["Haze", "Quelqu'un frappe seul", "Attaque par derrière"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Lancer Gloom Bombs sur le Mid Boss, puis tous en mêlée",
+  "quoi_faire": "Avec deux améliorations, chaque bombe qui touche baisse sa résistance à la mêlée. Après un combat gagné, lance Gloom Bombs sur le Mid Boss et demande à l'équipe de le frapper en mêlée.",
+  "erreur": "Laisser l'équipe tirer sans lui dire de passer en mêlée.",
+  "pour": ["structures", "participation"],
+  "sources": [{"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 611, "quoi": "deux points, puis le Mid Boss"}, {"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 634, "quoi": "toute l'équipe en mêlée"}, {"titre": "Eternus Calico, every thought explained (Deathy)", "video": "3k2qqBts5X0", "date": "2026-11-29", "seconde": 1115, "quoi": "6 % par bombe"}],
+  "details": "Fragmaz le propose vers 20 min, quand la compétence a ses deux points. Dans la partie de Deathy, c'est ce qui rend possible un Mid Boss plus tôt que d'habitude, avec deux ennemis morts et les waves poussées.",
+  "groupe": "Objectifs",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["signe croix", "Combat gagné", "Waves poussées"], ["Gloom Bombs", "Gloom Bombs dessus", "Toutes les bombes"], ["rejuvenator", "Tous en mêlée", "Il tombe plus vite"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Le combo de fin de partie : Ava, Leaping Slash, Arctic Blast, Gloom Bombs, ult",
+  "quoi_faire": "Arrive en Ava pour gagner jusqu'à 18 % de dégâts, touche avec Leaping Slash, bloque avec Arctic Blast, lance Gloom Bombs à ses pieds, puis Return to Shadows.",
+  "erreur": "Lancer Gloom Bombs sur un ennemi libre de bouger : la moitié des bombes ratent.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 716, "quoi": "une cible fragile"}, {"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 727, "quoi": "l'ordre des compétences"}],
+  "details": "Choisis une cible fragile. Le bonus d'Ava demande sa dernière amélioration, et le tout suppose un build spirit avec Boundless Spirit.",
+  "groupe": "Combo",
+  "niveau": "avance",
+  "schema": {"type": "suite", "etapes": [["Ava", "Ava", "Le bonus de dégâts monte"], ["Leaping Slash", "Leaping Slash", "Tu es au contact"], ["Arctic Blast", "Arctic Blast", "Il ne bouge plus"], ["Gloom Bombs", "Gloom Bombs", "À ses pieds, puis l'ult"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Au Rift, ne lancer Leaping Slash que pour toucher",
+  "certitude": "mesure",
+  "quoi_faire": "Au maximum, Leaping Slash revient en 5 secondes environ si elle touche un héros, en 13 si elle rate. Attends d'être assez près, puis enchaîne : avec Lifestrike, tu te soignes à chaque fois.",
+  "erreur": "S'en servir pour arriver plus vite : tu restes 13 secondes sans soin au milieu d'eux.",
+  "pour": ["participation", "morts", "degats"],
+  "sources": [{"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 587, "quoi": "au maximum pour le premier Rift"}, {"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 600, "quoi": "13 secondes si elle rate"}, {"titre": "Calico guide (Fragmaz)", "video": "OLCLYR2bHns", "date": "2026-12-27", "seconde": 691, "quoi": "enchaîner pour gagner le combat"}],
+  "details": "Monte-la en premier : c'est le choix dans 65 % des parties de Calico à très haut rang en décembre 2026. Un choix fréquent, pas une preuve.",
+  "groupe": "Pendant le combat",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["Haze", "Il est à portée", "Leaping Slash", "Touche, puis recommence"], ["signe vitesse", "Il est trop loin", "Ava", "Approche en Ava"]]},
+  "revu": "2026-12-22"
+ }
+]

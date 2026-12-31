@@ -708,6 +708,51 @@
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +2,1 points (±0,6, 26 511 achats) aux rangs 71 à 86, +2,2 (±1,6, 3 705) à très haut rang
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Abrams : Superior Duration gagne plus que les objets du même prix.** [abrams-superior-duration]
+- Sorte : mesuré, objets
+- Pourquoi : Il allonge le stun contre un mur, Siphon Life et le stun de l'ult.
+- Quand : En milieu de partie, vers 24 min.
+- Limites : Ceux qui l'achètent jouent peut-être d'autres parties.
+- Preuve du 2026-12-30 : [Incon, 23:48](https://youtu.be/qcaEb2Vl0r8?t=1428), très, très bon sur Abrams
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +4,1 points (±0,5, 31 867 achats) aux rangs 71 à 86, +4,3 (±1,2, 6 337) à très haut rang ; +0,8 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Warden : Spiritual Overflow gagne un peu plus que les objets à 6 400 achetés au même moment.** [warden-spiritual-overflow]
+- Sorte : mesuré, objets
+- Pourquoi : Il donne de la cadence et des dégâts à un héros qui tire longtemps.
+- Quand : Vers 26 min.
+- Limites : L'écart est petit.
+- Preuve du 2026-11-02 : [BasimZB, 21:27](https://youtu.be/6v0MWPL001k?t=1287), un de ses objets préférés
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +1,8 point (±0,6, 26 549 achats) aux rangs 71 à 86, +1,9 (±1,3, 5 641) à très haut rang ; +1,1 et +2,7 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Venator : Berserker gagne plus que les objets du même prix.** [venator-berserker]
+- Sorte : mesuré, objets
+- Pourquoi : Venator prend beaucoup de coups, et ses charges augmentent les dégâts d'Ira Domini.
+- Quand : Vers 21 min.
+- Limites : La valeur ajoutée est positive mais trop petite pour être sûre.
+- Preuve du 2026-12-09 : [Tinjus, 17:35](https://youtu.be/fYAnjrHmCJk?t=1055), le moment idéal pour l'ult, avec les charges
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +3,0 points (±0,7, 17 959 achats) aux rangs 71 à 86, +3,3 (±1,9, 2 754) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Mina : Rake se monte au maximum en premier.** [mina-rake-max]
+- Sorte : mesuré, héros
+- Pourquoi : Moins d'attente, plus de soin et plus de dégâts sur un ennemi blessé.
+- Quand : Dès les premiers points.
+- Limites : Un choix fréquent n'est pas une preuve qu'il est meilleur.
+- Preuve du 2026-11-17 : [Ants, 9:40](https://youtu.be/q_see3bUa8A?t=580), Rake d'abord
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, premier au maximum dans 99 % des parties à très haut rang, 96 % aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Mina : ceux qui gagnent le plus prennent plus de camps chez l'ennemi et rentrent moins à la base.** [mina-camps-ennemis]
+- Sorte : mesuré, héros
+- Pourquoi : Elle s'échappe vite et se soigne sur les camps.
+- Quand : Après la lane.
+- Limites : On va peut-être plus chez l'ennemi parce qu'on gagne déjà. 18 joueurs seulement dans le groupe du haut.
+- Preuve du 2026-10-23 : [TheBrakeTrain, 3:11](https://youtu.be/ds0IrAPaQME?t=191), voler leurs camps
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, 37 % des camps côté ennemi contre 26 % au même rang et 22 % aux rangs 71 à 86 ; 1,8 retour par 10 min contre 2,2 et 2,4
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Contesté
 
 **Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.** [haze-active-reload]
@@ -772,6 +817,32 @@
 - Limites : Les builds spirit et arme sont mélangés.
 - Preuve du 2026-12-12 : [CallMeKimbo, 13:00](https://youtu.be/Is9E4HgB9Ig?t=780), Afterburn, puis Napalm, Flame Dash en dernier
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, premier au maximum à très haut rang : Flame Dash 44 %, Afterburn 40 %, Napalm 14 % ; aux rangs 71 à 86 : 38, 56 et 5 %
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Venator : Cultist Sacrifice est pris par presque tous, mais les mesures se contredisent.** [venator-cultist-sacrifice]
+- Sorte : avis, objets
+- Pourquoi : Il accélère le farm, et on l'achète tôt, quand peu d'objets du même prix servent de comparaison.
+- Quand : Ne rien conseiller tant que la mesure n'est pas propre.
+- Limites : 78 % des parties à très haut rang l'ont : ceux qui s'en passent jouent autrement.
+- Preuve du 2026-12-09 : [Tinjus, 8:06](https://youtu.be/fYAnjrHmCJk?t=486), l'utiliser sur le gros camp dès 8 min
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -8,2 points (±0,5, 39 340 achats) au même prix aux rangs 71 à 86, mais +2,2 (±1,9) en valeur ajoutée à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Dynamo : acheter Refresher très tôt n'est pas soutenu par les chiffres.** [dynamo-refresher]
+- Sorte : avis, objets
+- Pourquoi : Deux Singularity de suite, mais moins de dégâts et de résistance avant.
+- Quand : Ne rien conseiller sur le moment.
+- Limites : La mesure porte surtout sur des achats vers 26 min, pas sur un achat à 11 min.
+- Preuve du 2026-12-21 : [Midlock, 29:10](https://youtu.be/11nj1pcNMJA?t=1750), tu sacrifies un peu tes dégâts
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -2,8 points (±0,6, 26 754 achats) aux rangs 71 à 86, -2,2 (±1,6) à très haut rang ; +0,5 en valeur ajoutée aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Venator : le Guardian ne compterait pas comme un mur pour le stun de Gutshot.** [venator-guardian-mur]
+- Sorte : avis, héros
+- Pourquoi : Vu une seule fois, sur un tir.
+- Quand : À vérifier dans le bac à sable.
+- Limites : Une seule partie, et le tir a pu simplement manquer le mur.
+- Preuve du 2026-12-09 : [Tinjus, 10:25](https://youtu.be/fYAnjrHmCJk?t=625), pas de stun contre le Guardian
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit
