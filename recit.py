@@ -315,7 +315,7 @@ def constats(m, classes, vu=None):
     coups = []  # dit d'abord : c'est ce qu'on cherche en ouvrant une mort
     final, pire = (coup_dit(vu[k], classes) if vu.get(k) else None for k in ("final", "pire"))
     if final and final == pire:
-        coups.append(f"Ce qui t'a tué : {final}. C'est aussi ce qui t'a fait le plus mal : {moteur.milliers(vu['pire'][2])} dégâts dans tes 10 dernières secondes, soit {vu['pire'][3]} % de ta vie.")
+        coups += [f"Ce qui t'a tué : {final}.", f"C'est aussi ce qui t'a fait le plus mal : {moteur.milliers(vu['pire'][2])} dégâts dans tes 10 dernières secondes, soit {vu['pire'][3]} % de ta vie."]  # deux phrases : la traduction se fait phrase par phrase
     elif final:
         coups.append(f"Le coup final : {final}.")
     if pire and final != pire:
