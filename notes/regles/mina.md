@@ -37,9 +37,9 @@ Affaiblis plusieurs sbires ou un petit camp, puis finis-les d'un seul Rake : cha
 
 *Général · Plusieurs sources*
 
-Au premier dégât, bouge et reste près d'un mur. Lance Sanguine Retreat quand un ennemi a dépensé sa compétence pour t'attraper : tu l'évites, et il n'en a plus.
+Quand on te tire dessus, ne l'utilise pas tout de suite. Lance Sanguine Retreat quand un ennemi a dépensé sa compétence pour t'attraper : tu l'évites, et il n'en a plus.
 
-**Détails :** Sans Sanguine Retreat, n'avance que pour un kill sûr. Tinjus laisse même filer un ennemi presque mort pour le garder avant un Rift.
+**Détails :** Sans Sanguine Retreat, n'avance que pour un kill sûr. Tinjus renonce même à poursuivre un ennemi pour le garder avant un Rift.
 
 **Erreur fréquente :** Partir en chauves-souris dès qu'on te tire dessus. Le vrai engagement arrive ensuite et tu n'as plus de sortie.
 
@@ -88,7 +88,7 @@ Dès que Nox Nostra est débloqué, chaque Love Bites déclenché sur un héros 
 
 Si Slowing Hex te touche et qu'une cachette est proche, passe derrière un mur ou sous terre. Garde Dispel Magic et Sanguine Retreat pour le cas où ils te suivent.
 
-**Détails :** Dispel Magic met longtemps à revenir. S'ils sont déjà sur toi, utilise-le : cette règle vaut quand tu as le temps de te cacher.
+**Détails :** Slowing Hex bloque les compétences de déplacement : retire-le avant de lancer Sanguine Retreat. Dispel Magic met longtemps à revenir. S'ils sont déjà sur toi, utilise-le : cette règle vaut quand tu as le temps de te cacher.
 
 **Erreur fréquente :** Utiliser Dispel Magic et Sanguine Retreat en même temps, par réflexe.
 

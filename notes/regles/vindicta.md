@@ -4,7 +4,7 @@
 
 *Général · Une seule source*
 
-Après la lane, suis les combats et les objectifs. Prends les waves, les caisses et un Sinner's Sacrifice en chemin, et laisse le reste à tes alliés : tes kills avec Assassinate te font progresser.
+Après la lane, suis les combats et les objectifs. Prends les caisses et un Sinner's Sacrifice en chemin, et laisse le reste à tes alliés : tes kills avec Assassinate te font progresser.
 
 **Détails :** Chaque kill avec Assassinate augmente les dégâts de ton arme jusqu'à la fin. Cashcoryy lance rarement le combat et arrive quand il a commencé. Vidéo d'octobre, avant les patchs suivants.
 

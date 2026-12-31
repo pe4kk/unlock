@@ -21,7 +21,7 @@ Mets tes points dans Lycan Curse dès que tu peux. Au maximum, tuer un héros en
 
 Jusqu'à 3 700 souls environ, prends les sbires, le camp et les caisses, et reste en vie. Avec Lycan Curse, joue agressif et cherche un kill.
 
-**Détails :** Tangerine achète Stalker juste après la première transformation. Sans son ult, Silver a peu de vie et aucune résistance, même plus tard.
+**Détails :** Tangerine achète Stalker juste après la première transformation. Tant qu'elle n'a que des objets d'arme, Silver meurt vite sans son ult.
 
 **Erreur fréquente :** Tenter un dive avant : une mort retarde ton ult, et l'adversaire a le sien d'abord.
 
@@ -88,7 +88,7 @@ Une fois transformée, choisis celui qui a le moins de vie, même s'il n'est pas
 
 Boot Kick envoie l'ennemi dans la direction où tu regardes juste après le coup. Tourne-toi vers tes alliés ou ton Guardian pour l'y envoyer.
 
-**Détails :** Attends d'être à bonne distance avant de lancer : Tangerine explique plusieurs trades perdus par un Boot Kick raté. Tire ensuite, la cible marquée prend plus de dégâts.
+**Détails :** Attends d'être à bonne distance avant de lancer : quand Tangerine rate le sien, les tirs de Slam Fire sont perdus aussi. Tire ensuite, la cible marquée prend plus de dégâts.
 
 **Erreur fréquente :** Garder la caméra droite : tu l'aides à s'éloigner.
 

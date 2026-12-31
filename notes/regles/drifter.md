@@ -38,11 +38,11 @@ Touche avec Stalker's Mark, réactive-le pour apparaître dans le dos de l'ennem
 
 *Intermédiaire · Une seule source*
 
-Contre un ennemi mobile, tire d'abord. Lance Stalker's Mark quand il vient d'utiliser son double saut, son dash ou sa compétence de déplacement.
+Contre un ennemi mobile, garde Stalker's Mark. Lance-le quand il vient d'utiliser son double saut, son dash ou sa compétence de déplacement.
 
-**Détails :** Tinjus rate Paradox sur son double saut, puis attend que Billy ait utilisé Rising Ram et le tue. Regarde aussi le décor : un rebord de toit arrête la marque.
+**Détails :** Tinjus rate Paradox sur son double saut, puis attend que Billy ait utilisé Rising Ram et le tue. Tinjus se demande aussi si marquer Paradox tout de suite, avant toute réaction, aurait marché. Un mur arrête la marque : regarde le décor.
 
-**Erreur fréquente :** Lancer la marque dès que tu le vois : il saute, elle passe à côté et tu dois reculer.
+**Erreur fréquente :** Lancer la marque alors qu'il peut encore sauter, elle passe à côté et tu dois reculer.
 
 **Corrige :** dégâts aux héros, participation aux kills
 
@@ -71,9 +71,9 @@ Stalker's Mark sert aussi à partir. Marque quelqu'un qui est loin du danger, pu
 
 *Intermédiaire · Une seule source*
 
-S'ils ont Lash, Holliday ou un autre héros souvent en l'air, prends le build d'arme : tu touches de loin. Sinon, et si ton équipe a déjà un tireur, Tinjus joue la mêlée.
+S'ils ont Lash, Holliday ou un autre héros souvent en l'air, prends le build d'arme : tu touches de loin. Sinon, la mêlée marche bien aussi, surtout si ton équipe a déjà un tireur.
 
-**Détails :** C'est surtout une affaire de goût, selon Tinjus. La mêlée prend plus vite l'avantage quand ils gâchent leurs parades.
+**Détails :** C'est surtout une affaire de goût, selon Tinjus. Dans sa vidéo du 27 décembre, Tinjus dit jouer l'arme bien plus souvent, parce qu'elle touche de loin. La mêlée prend plus vite l'avantage quand ils gâchent leurs parades.
 
 **Erreur fréquente :** Prendre le build de mêlée contre une équipe que tu n'arrives jamais à approcher.
 

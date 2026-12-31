@@ -25,14 +25,14 @@
  },
  {
   "titre": "Attendre le saut ou la charge de la cible avant Stalker's Mark",
-  "quoi_faire": "Contre un ennemi mobile, tire d'abord. Lance Stalker's Mark quand il vient d'utiliser son double saut, son dash ou sa compétence de déplacement.",
-  "erreur": "Lancer la marque dès que tu le vois : il saute, elle passe à côté et tu dois reculer.",
+  "quoi_faire": "Contre un ennemi mobile, garde Stalker's Mark. Lance-le quand il vient d'utiliser son double saut, son dash ou sa compétence de déplacement.",
+  "erreur": "Lancer la marque alors qu'il peut encore sauter, elle passe à côté et tu dois reculer.",
   "pour": ["degats", "participation"],
   "sources": [{"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 566, "quoi": "ratée sur un double saut"}, {"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 580, "quoi": "trop pressé"}, {"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 623, "quoi": "Billy a déjà chargé"}, {"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 698, "quoi": "arrêtée par un mur"}],
-  "details": "Tinjus rate Paradox sur son double saut, puis attend que Billy ait utilisé Rising Ram et le tue. Regarde aussi le décor : un rebord de toit arrête la marque.",
+  "details": "Tinjus rate Paradox sur son double saut, puis attend que Billy ait utilisé Rising Ram et le tue. Tinjus se demande aussi si marquer Paradox tout de suite, avant toute réaction, aurait marché. Un mur arrête la marque : regarde le décor.",
   "groupe": "Attaquer",
   "niveau": "intermediaire",
-  "schema": {"type": "choix", "lignes": [["Paradox", "Elle a encore ses sauts", "Drifter", "Tire et attends"], ["Billy", "Il vient de charger", "Stalker's Mark", "Marque-le maintenant"]]},
+  "schema": {"type": "choix", "lignes": [["Paradox", "Elle a encore ses sauts", "Drifter", "Garde la marque"], ["Billy", "Il vient de charger", "Stalker's Mark", "Marque-le maintenant"]]},
   "revu": "2026-12-22"
  },
  {
@@ -49,11 +49,11 @@
  },
  {
   "titre": "Contre des ennemis qui volent, jouer Drifter à l'arme",
-  "quoi_faire": "S'ils ont Lash, Holliday ou un autre héros souvent en l'air, prends le build d'arme : tu touches de loin. Sinon, et si ton équipe a déjà un tireur, Tinjus joue la mêlée.",
+  "quoi_faire": "S'ils ont Lash, Holliday ou un autre héros souvent en l'air, prends le build d'arme : tu touches de loin. Sinon, la mêlée marche bien aussi, surtout si ton équipe a déjà un tireur.",
   "erreur": "Prendre le build de mêlée contre une équipe que tu n'arrives jamais à approcher.",
   "pour": [],
   "sources": [{"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 75, "quoi": "arme contre ceux qui volent"}, {"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 112, "quoi": "la mêlée quand ça marche"}, {"titre": "This is why Gun Drifter is overpowered (Tinjus)", "video": "ZndOTe3LtAQ", "date": "2026-12-27", "seconde": 1891, "quoi": "tuer de loin"}],
-  "details": "C'est surtout une affaire de goût, selon Tinjus. La mêlée prend plus vite l'avantage quand ils gâchent leurs parades.",
+  "details": "C'est surtout une affaire de goût, selon Tinjus. Dans sa vidéo du 27 décembre, Tinjus dit jouer l'arme bien plus souvent, parce qu'elle touche de loin. La mêlée prend plus vite l'avantage quand ils gâchent leurs parades.",
   "groupe": "Objets",
   "niveau": "intermediaire",
   "schema": {"type": "choix", "lignes": [["Lash", "Ils volent ou sautent beaucoup", "Rapid Rounds", "Build d'arme"], ["Drifter", "Tu peux les approcher", "Melee Lifesteal", "Build de mêlée"]]},

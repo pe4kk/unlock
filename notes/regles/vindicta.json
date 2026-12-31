@@ -1,7 +1,7 @@
 [
  {
   "titre": "Aller aux combats plutôt que vider la jungle",
-  "quoi_faire": "Après la lane, suis les combats et les objectifs. Prends les waves, les caisses et un Sinner's Sacrifice en chemin, et laisse le reste à tes alliés : tes kills avec Assassinate te font progresser.",
+  "quoi_faire": "Après la lane, suis les combats et les objectifs. Prends les caisses et un Sinner's Sacrifice en chemin, et laisse le reste à tes alliés : tes kills avec Assassinate te font progresser.",
   "erreur": "Rester trois minutes dans la jungle pendant que ton équipe se bat.",
   "pour": ["participation"],
   "sources": [{"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 915, "quoi": "les combats d'abord"}, {"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 938, "quoi": "le farm aux alliés"}, {"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 957, "quoi": "quoi prendre quand même"}, {"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 1889, "quoi": "ne pas commencer"}],
@@ -9,7 +9,7 @@
   "groupe": "Après la lane",
   "niveau": "general",
   "phase": ["mid"],
-  "schema": {"type": "suite", "etapes": [["caisse", "Farme en chemin", "Waves, caisses, une machine"], ["signe sortie", "Un combat commence", "Arrive juste après"], ["Assassinate", "Finis un blessé", "Ton arme gagne des dégâts"]]},
+  "schema": {"type": "suite", "etapes": [["caisse", "Farme en chemin", "Caisses et une machine"], ["signe sortie", "Un combat commence", "Arrive juste après"], ["Assassinate", "Finis un blessé", "Ton arme gagne des dégâts"]]},
   "revu": "2026-12-22"
  },
  {

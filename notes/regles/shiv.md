@@ -6,7 +6,7 @@
 
 Mets tes points dans Serrated Knives dès que tu peux, et reste près de ta lane pour les gagner vite. Une fois au maximum, pousse les waves et attaque ceux qui viennent t'arrêter.
 
-**Détails :** C'est le moment où Shiv est le plus fort, et ça ne dure pas : il ralentit en milieu de partie, puis revient vers 30 à 40 min grâce à son ult. À très haut rang, 95 % des Shiv montent cette compétence au maximum en premier.
+**Détails :** C'est le moment où Shiv est le plus fort, et ça ne dure pas : il ralentit en milieu de partie, puis redevient un peu plus fort vers 30 à 40 min, grâce à son ult. À très haut rang, 95 % des Shiv montent cette compétence au maximum en premier.
 
 **Erreur fréquente :** Quitter ta lane pour aider ailleurs alors que tes couteaux sont encore faibles.
 
@@ -16,6 +16,7 @@ Mets tes points dans Serrated Knives dès que tu peux, et reste près de ta lane
 ▶ [How I review your Shiv games (arkii), 30:51](https://www.youtube.com/watch?v=3BJCQ_r3hJo&t=1851s)  
 ▶ [How I review your Shiv games (arkii), 13:17](https://www.youtube.com/watch?v=3BJCQ_r3hJo&t=797s)  
 ▶ [How I review your Shiv games (arkii), 40:07](https://www.youtube.com/watch?v=3BJCQ_r3hJo&t=2407s)  
+▶ [How I review your Shiv games (arkii), 34:09](https://www.youtube.com/watch?v=3BJCQ_r3hJo&t=2049s)  
 
 ## 2. Avoir 4 800 souls en spirit quand les couteaux sont au maximum
 
