@@ -24,8 +24,8 @@ def page():
     t = t.replace("<!doctype html>", "<!DOCTYPE html>").replace('href="/"', 'href="#nouveautes"').replace("Connexion…", "Chargement…")
     t = t.replace('<link rel="stylesheet" href="/interface/page.css">', '<link rel="stylesheet" href="page.css">\n<link rel="stylesheet" href="nouveautes.css">')
     t = t.replace('"/interface/apparence.', '"apparence.').replace('"/interface/langue.js"', '"langue.js"')
-    t = t.replace('<script src="/interface/schemas.js"></script>\n<script src="/interface/page.js"></script>',
-                  "\n".join(f'<script src="{f}"></script>' for f in ("avant.js", "schemas.js", "page.js", "nouveautes.js")))
+    t = t.replace('<script src="/interface/schemas.js"></script>\n<script src="/interface/routes.js"></script>\n<script src="/interface/page.js"></script>',
+                  "\n".join(f'<script src="{f}"></script>' for f in ("avant.js", "schemas.js", "routes.js", "page.js", "nouveautes.js")))
     t = t.replace('<script src="/interface/pc.js"></script>\n', "")  # les réglages du PC n'ont rien à faire ici
     assert "/interface/" not in t, "page.html a changé : adapter construire.py"
     return t
@@ -43,7 +43,7 @@ def publique():
     (ICI / "vide.json").write_text("{}\n", "utf-8")
     t = page().replace('<html lang="fr">', '<html lang="fr" data-publique>')
     t = re.sub(r'<meta name="claude:search"[^>]*>', '<meta name="description" content="Un coach gratuit pour Deadlock : conseils illustrés de lane, de macro et de combat, et une explication à chaque mort.">', t)
-    for f in ("page.css", "apparence.css", "langue.js", "apparence.js", "schemas.js", "page.js"): t = t.replace(f'"{f}"', f'"interface/{f}"')
+    for f in ("page.css", "apparence.css", "langue.js", "apparence.js", "schemas.js", "routes.js", "page.js"): t = t.replace(f'"{f}"', f'"interface/{f}"')
     for f in ("nouveautes.css", "avant.js", "nouveautes.js"): t = t.replace(f'"{f}"', f'"telephone/{f}"')
     t = t.replace('<link rel="stylesheet"', '<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">\n<link rel="manifest" href="manifest.webmanifest">\n'
                   '<meta name="theme-color" content="#260f15">\n<meta name="apple-mobile-web-app-title" content="Unlock">\n<link rel="stylesheet"', 1)

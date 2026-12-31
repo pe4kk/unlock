@@ -106,12 +106,12 @@ def chaines_py(t):
 
 
 # Les fichiers dont les textes se voient. Le reste (nuage.py, regles.py…) ne parle qu'à ceux qui tiennent le projet.
-CODE = ("page.html", "interface/page.js", "interface/schemas.js", "interface/apparence.js", "interface/pc.js", "telephone/chez-toi.js", "telephone/nouveautes.js", "telephone/avis.js", "telephone/partage.js",
+CODE = ("page.html", "interface/page.js", "interface/schemas.js", "interface/routes.js", "interface/apparence.js", "interface/pc.js", "telephone/chez-toi.js", "telephone/nouveautes.js", "telephone/avis.js", "telephone/partage.js",
         "telephone/atelier.js", "analyse.py", "communs.py", "relecture.py", "decisions.py", "pertinence.py", "moteur.py", "recit.py", "popup.py", "direct.py",
         "compagnon.py", "reglages.py", "installation.py")
 JAMAIS_VUS = re.compile(  # pour les journaux et les vérifications : des textes français que le joueur ne lit pas
     r"« quand »|chaque cas de|invalide|fichier trop gros|liste vide|^Direct \{\} :|^Règles |^Anglais non|^Historique indisponible|^Images? indisponibles?|^Pop-up impossible"
-    r"|^Partie \{\} (:|analysée)|Compagnon lancé|installation automatique est prévue|^Langue · |^combats forcés mal$|^ol\.|\(\?!")
+    r"|^Partie \{\} (:|analysée)|Compagnon lancé|installation automatique est prévue|^Langue · |^combats forcés mal$|^ol\.|\(\?!|^(?=.*\d)[\w-]{11}$")  # le dernier : le numéro d'une vidéo
 
 
 def textes_du_code():

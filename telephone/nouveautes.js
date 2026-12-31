@@ -40,18 +40,18 @@
     return c;
   }
 
-  const replie = (id, titre, ...contenu) => { const p = plier(id, titre, ...contenu); p.classList.add("projet"); return p; };
+  const replie = (id, titre, ...contenu) => { const p = plier(id, titre, ...contenu); p.classList.add("projet", "rubrique"); return p; };
   const points = liste => liste.map(([gras, suite]) => el("li", "", el("b", "", `${gras} : `), suite));
   function page(d) {
     const j = d.journal, n = d.onglets.reduce((n, o) => n + o.regles.length, 0), vues = new Set(d.onglets.flatMap(o => o.regles.flatMap(r => r.sources.map(s => s.video)))), heros = monHeros(), p = d.parties[0], ma = aSoi() && p;
     const fond = [image(d.images.fonds?.[heros], null, "fond"), image(d.images.cartes?.[heros], null, "affiche")];
     // D'abord quoi faire maintenant. Le visiteur, lui, voit à quoi sert la page.
     const tete = ma ? el("header", "bandeau heros accroche", ...fond, el("div", "", ...objectif(d)))
-      : el("header", "bandeau heros accroche", ...fond, el("div", "", el("h1", "", j.titre), el("p", "", `Le coach gratuit pour Deadlock : il t'explique tes morts et quoi faire la prochaine fois. ${n} conseils illustrés, tirés de ${vues.size} vidéos. `), el("div", "choix", bouton("principal", () => { aller("parties"); enHaut(0); }, "Voir mes parties"), exemple() ? bouton("second", () => { retour = null; aller(`partie-${exemple()}`); enHaut(0); }, "Voir un exemple") : null),
-        aSoi() ? null : el("p", "ou", "Donne ton pseudo Steam dans « Parties » : l'analyse se fait sur ton appareil, et personne d'autre ne la voit.")));
+      : el("header", "bandeau heros accroche", ...fond, el("div", "", el("h1", "", j.titre), el("p", "", `Le coach gratuit pour Deadlock : il t'explique tes morts et quoi faire la prochaine fois. ${n} conseils illustrés, tirés de ${vues.size} vidéos. `), ...(aSoi() ? [bouton("principal", () => { aller("parties"); enHaut(0); }, "Voir mes parties")] : [...chezToi.champs(), el("p", "ou", "L'analyse se fait sur ton appareil, et personne d'autre ne la voit.")]),
+        exemple() ? bouton("second", () => { retour = null; aller(`partie-${exemple()}`); enHaut(0); }, "Voir un exemple") : null));
     const derniere = ma && derniereEnLigne(d) || ma && carte(portrait(p.heros, 84), `${p.heros}, ${p.victoire ? "victoire" : "défaite"}, ${jour(p)}`, p.recit?.titre ?? "Voir ce qu'elle t'apprend", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); });
     const cartes = liste => liste.map(([titre, texte]) => versRegle(titre, texte)).filter(Boolean), nouveaux = cartes((ma ? j.nouveaux : j.a_voir) ?? []).slice(0, 3), [recent, ...avant] = j.jours;
-    return [tete,
+    return [ma ? el("h1", "cache", "Accueil") : null, tete,
       ...(derniere ? [el("h2", "", "Ta dernière partie"), derniere, saConsigne(p)].filter(Boolean) : []),
       ...(nouveaux.length ? [el("h2", "", ma ? "Trois conseils récents" : "Pour bien commencer"), el("div", "cartes", ...nouveaux)] : []),
       el("h2", "", "Aller plus loin"), el("div", "cartes", versCarnet()),
@@ -62,7 +62,7 @@
         el("p", "", bouton("second", () => rejouer(1), "Voir une démonstration"))),
       replie("journal", "Ce qui a changé", el("section", "journee", el("h3", "", date(recent.jour)), el("p", "note", recent.resume), el("ul", "", ...points(recent.points.slice(0, 3)))),
         avant.length || recent.points.length > 3 ? plier("journal-avant", "Tout l'historique", ...[{...recent, points: recent.points.slice(3)}, ...avant].filter(q => q.points.length).map(q => el("section", "journee", el("h3", "", date(q.jour)), el("ul", "", ...points(q.points))))) : null),
-      replie("suite", "Ce qui arrive ensuite", el("ul", "", ...points(j.suite)))];
+      replie("suite", "Ce qui arrive ensuite", el("ul", "", ...points(j.suite)))].filter(Boolean);
   }
   // La partie inventée que la page publique montre en entier.
   const exemple = () => PUBLIQUE && !aSoi() && etat.toutes?.[0]?.id;

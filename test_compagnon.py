@@ -846,6 +846,16 @@ class Reglages(unittest.TestCase):
 class Images3D(unittest.TestCase):
     """Les trois lanes en 3D : un fichier manquant laisserait un trou dans tous les schémas de lane."""
 
+    def test_box_routes(self):
+        js = (coach.ICI / "interface/routes.js").read_text("utf-8")
+        titres = {r["titre"] for r in json.loads((coach.ICI / "notes/regles/lane.json").read_text("utf-8"))}
+        lies = re.findall(r'"([^"]+)"', re.search(r"liens-route\"\}?, \.\.\.\[(.*?)\]\.filter", js)[1])
+        self.assertEqual(3, len(lies))
+        self.assertLessEqual(set(lies), titres)  # un conseil renommé disparaîtrait de la page sans rien dire
+        for cle in (f"{e}-{l}" for e in ("hk", "ar") for l in ("jaune", "bleue", "verte")):  # chaque lane a sa vidéo, son passage et ses bats
+            for forme in (f'"{cle}": [[', f'ou: "{cle}"', f'  ["{cle}", '):
+                self.assertIn(forme, js)
+
     def test_les_images_existent_et_ont_la_taille_annoncee(self):
         import struct
         dossier = coach.ICI / "interface"; js = (dossier / "schemas.js").read_text("utf-8")
