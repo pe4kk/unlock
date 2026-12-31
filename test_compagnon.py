@@ -603,7 +603,7 @@ class ReglesEnLigne(unittest.TestCase):
         self.reponses = {"paradox.json": [{**REGLE, "en_trop": 1}], "general.json": [REGLE]}
         self.comp.actualiser_regles()
         self.comp.actualiser_regles()  # trop tôt : pas de nouvelle demande
-        self.assertEqual(self.demandes, ["lane.json", "macro.json", "combat.json", "paradox.json", *(f"{h.lower()}.json" for h in c.AUTRES_HEROS), "general.json", "conseils.json"])
+        self.assertEqual(self.demandes, ["lane.json", "macro.json", "combat.json", "paradox.json", *(f"{coach.slug(h)}.json" for h in c.AUTRES_HEROS), "general.json", "conseils.json"])
         attendu = {"paradox.json": [{**REGLE, "certitude": "un"}], "general.json": [{**REGLE, "certitude": "un"}]}  # une seule vidéo
         self.assertEqual(self.en_place(), attendu)
         for r in (urllib.error.HTTPError("u", 404, "r", {}, None), urllib.error.URLError("x"),

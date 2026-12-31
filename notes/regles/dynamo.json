@@ -56,7 +56,7 @@
   "details": "Quand il vient d'être prêt et que ta wave est poussée, Midlock va aussi l'utiliser dans une autre lane, si son allié peut tenir seul.",
   "groupe": "Attaquer",
   "niveau": "general",
-  "schema": {"type": "suite", "etapes": [["Haze", "Leur carry est à portée", "Ton équipe peut tirer dessus"], ["Singularity", "Lance l'ult", "Même sur une seule cible"], ["signe croix", "Ils ne sont plus que cinq", "Allez prendre un objectif"]]},
+  "schema": {"type": "suite", "etapes": [["Haze", "Leur carry est à portée", "Ton équipe peut tirer dessus"], ["Singularity", "Lance l'ult", "Même sur une seule cible"], ["signe crane", "Ils ne sont plus que cinq", "Allez prendre un objectif"]]},
   "revu": "2026-12-22"
  },
  {

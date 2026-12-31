@@ -20,7 +20,7 @@
   "details": "Ils parent surtout quand tu arrives avec Rising Ram et quand Chain Gang les attire : c'est le moment d'attendre. bW Gaming ne fait jamais de mêlée lourde ; Adam en fait une juste après la parade.",
   "groupe": "Pendant le combat",
   "niveau": "general",
-  "schema": {"type": "suite", "etapes": [["Billy", "Colle-toi à lui", "Tire, une mêlée légère de temps en temps"], ["signe croix", "Il pare dans le vide", "Souvent dès ton arrivée"], ["Melee Charge", "Mêlée lourde", "Il ne peut plus parer"]]},
+  "schema": {"type": "suite", "etapes": [["Billy", "Colle-toi à lui", "Tire, une mêlée légère de temps en temps"], ["signe rate", "Il pare dans le vide", "Souvent dès ton arrivée"], ["Melee Charge", "Mêlée lourde", "Il ne peut plus parer"]]},
   "revu": "2026-12-22"
  },
  {
@@ -56,7 +56,7 @@
   "details": "Adam explique ainsi un combat perdu : charge ratée, les deux Bashdown ratés ensuite, et plus rien de prêt. Mieux valait s'écarter et tirer.",
   "groupe": "Compétences",
   "niveau": "intermediaire",
-  "schema": {"type": "choix", "lignes": [["Rising Ram", "Elle a touché", "Bashdown", "Continue ton combo"], ["signe croix", "Elle a raté", "Blasted", "Écarte-toi et tire"]]},
+  "schema": {"type": "choix", "lignes": [["Rising Ram", "Elle a touché", "Bashdown", "Continue ton combo"], ["signe rate", "Elle a raté", "Blasted", "Écarte-toi et tire"]]},
   "revu": "2026-12-22"
  },
  {

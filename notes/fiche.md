@@ -65,6 +65,9 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Time Wall de Paradox arrête les tirs ennemis et rend les tirs alliés plus rapides et plus forts ; les ennemis, eux, passent, ralentis. (probable) [time-wall-effet]
 - Les sbires de mêlée cassent la peinture de Violet (Living Ink) qui leur barre la route : cinq coups, environ 6 secondes. (probable) [violet-peinture-sbires]
 - Paradox court 25 % plus vite pendant qu'elle charge Kinetic Carbine, et plus encore avec la deuxième amélioration et du spirit. [carbine-vitesse]
+- Vyper : un ennemi pétrifié par Petrifying Bola ne prend presque aucun dégât, mais Lethal Venom continue d'agir. (probable) [vyper-statue]
+- Apollo : Riposte se déclenche sur les compétences, les objets et les mêlées, plus sur les balles. [apollo-riposte-declencheurs]
+- Apollo : la cible de Itani Lo Sahn prend 70 % de dégâts en moins pendant l'ult. (probable) [apollo-ult-protege]
 
 ### Objets
 
@@ -104,6 +107,8 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Infernus : aucun ordre de compétences ne s'impose après le premier point dans Afterburn. (contesté) [infernus-ordre-competences]
 - Mina : Rake se monte au maximum en premier. (probable) [mina-rake-max]
 - Mina : ceux qui gagnent le plus prennent plus de camps chez l'ennemi et rentrent moins à la base. (probable) [mina-camps-ennemis]
+- Pocket : les parties où Barrage est monté au maximum en premier sont plus souvent gagnées que celles avec Flying Cloak. (probable) [pocket-barrage-max]
+- Mo & Krill : ceux qui gagnent le plus meurent moins et restent dans les combats qui s'enchaînent. (probable) [mo-krill-moins-de-morts]
 
 ### Objets
 
@@ -119,6 +124,8 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Abrams : Superior Duration gagne plus que les objets du même prix. (probable) [abrams-superior-duration]
 - Warden : Spiritual Overflow gagne un peu plus que les objets à 6 400 achetés au même moment. (probable) [warden-spiritual-overflow]
 - Venator : Berserker gagne plus que les objets du même prix. (probable) [venator-berserker]
+- Vyper : les spécialistes prennent Stamina Mastery deux fois plus souvent. (probable) [vyper-stamina-mastery]
+- Bebop : à très haut rang, presque personne n'achète le spirit de base, et ces objets gagnent moins. (probable) [bebop-pas-spirit]
 
 ## Avis de bons joueurs et déductions
 
@@ -164,3 +171,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Drifter : Spirit Snatch est le palier de Tinjus, mais les chiffres sont mauvais. (contesté) [drifter-spirit-snatch]
 - Venator : Cultist Sacrifice est pris par presque tous, mais les mesures se contredisent. (contesté) [venator-cultist-sacrifice]
 - Dynamo : acheter Refresher très tôt n'est pas soutenu par les chiffres. (contesté) [dynamo-refresher]
+- Pocket : Cultist Sacrifice est pris par presque tous, mais ses chiffres sont mauvais. (contesté) [pocket-cultist-sacrifice]
+- Vyper : les meilleurs ne sont pas d'accord sur Mercurial Magnum. (contesté) [vyper-mercurial-magnum]
+- Paige : Vortex Web est aimé des guides, mais ses chiffres sont mauvais. (contesté) [paige-vortex-web]
+- Mo & Krill : Quicksilver Reload est pris par 9 joueurs sur 10, mais ses chiffres se contredisent. (contesté) [mo-krill-quicksilver]

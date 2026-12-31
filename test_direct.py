@@ -268,3 +268,9 @@ class Orchestre(Fichiers):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_nom_contenu_dans_un_plus_long(self):
+        """« Grapple Arm » (Bebop) n'affiche pas aussi « Grapple » (Lash)."""
+        objets = {"Grapple": ["", ""], "Grapple Arm": ["", ""]}
+        self.assertEqual([o[0] for o in compagnon.cites({"titre": "Lance Grapple Arm"}, objets)], ["Grapple Arm"])
+        self.assertEqual([o[0] for o in compagnon.cites({"titre": "Grapple puis Grapple Arm"}, objets)], ["Grapple", "Grapple Arm"])

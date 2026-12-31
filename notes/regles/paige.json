@@ -1,0 +1,87 @@
+[
+ {
+  "titre": "Mettre tes deux premiers points dans Plot Armor",
+  "quoi_faire": "Récupère toute la première wave, améliore Plot Armor et prends High-Velocity Rounds. Vers 30 secondes, ton barrier donne aussi des dégâts et de la cadence : utilise-le pour attaquer.",
+  "erreur": "Garder Plot Armor pour quand tu n'as presque plus de vie.",
+  "pour": ["souls9", "degats"],
+  "sources": [{"titre": "Dominate lanes and 3v3s on Paige (bW Gaming)", "video": "4o2MeOAbWzQ", "date": "2026-11-14", "seconde": 32, "quoi": "prendre toute la première wave"}, {"titre": "Dominate lanes and 3v3s on Paige (bW Gaming)", "video": "4o2MeOAbWzQ", "date": "2026-11-14", "seconde": 48, "quoi": "le barrier et ses bonus"}, {"titre": "Dominate lanes and 3v3s on Paige (bW Gaming)", "video": "4o2MeOAbWzQ", "date": "2026-11-14", "seconde": 64, "quoi": "des tirs plus rapides"}, {"titre": "How to Play Paige (TheBrakeTrain)", "video": "bVMp0J0R6m4", "date": "2026-10-25", "seconde": 159, "quoi": "attaquer avec le barrier"}],
+  "details": "bW Gaming le conseille sauf si la lane adverse est trop forte. À très haut rang, 95 % des Paige commencent par Plot Armor et 95 % achètent High-Velocity Rounds (décembre 2026).",
+  "groupe": "Trades",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["vague", "Toute la première wave", "Ne laisse aucune soul"], ["Plot Armor", "Deux points", "Un barrier et plus de dégâts"], ["signe balle", "Avance et tire", "Tant que le barrier tient"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Donner Plot Armor à un allié qui tire, même plein de vie",
+  "quoi_faire": "Le barrier augmente les dégâts des balles tant qu'il est actif. En lane, partage-le avec ton partenaire. Plus tard, donne-le à Haze ou à un autre carry au début du combat.",
+  "erreur": "Le garder seulement pour sauver un allié presque mort.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "Paige guide (Lucid)", "video": "KoXXVCFjbk8", "date": "2026-11-08", "seconde": 870, "quoi": "un bonus de dégâts de balles"}, {"titre": "Paige guide (Lucid)", "video": "KoXXVCFjbk8", "date": "2026-11-08", "seconde": 877, "quoi": "un carry presque plein de vie"}, {"titre": "Dominate lanes and 3v3s on Paige (bW Gaming)", "video": "4o2MeOAbWzQ", "date": "2026-11-14", "seconde": 97, "quoi": "penser à ton partenaire"}],
+  "details": "Au maximum, deux alliés proches le reçoivent aussi.",
+  "groupe": "Combat",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["Haze", "Elle commence à tirer", "Plot Armor", "Pour les dégâts"], ["signe goutte", "Un allié perd sa vie", "Plot Armor", "Pour le protéger"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Aligner les sbires, puis courir aux caisses à 3 minutes",
+  "quoi_faire": "Tes balles traversent les ennemis. Place-toi dans l'axe de la wave pour toucher plusieurs sbires, ajoute Bookwyrm, puis pars aux caisses quand la wave est poussée.",
+  "erreur": "Tirer de côté sur un sbire à la fois.",
+  "pour": ["caisses9", "sbires9"],
+  "sources": [{"titre": "Dominate lanes and 3v3s on Paige (bW Gaming)", "video": "4o2MeOAbWzQ", "date": "2026-11-14", "seconde": 135, "quoi": "toucher plusieurs sbires"}, {"titre": "Dominate lanes and 3v3s on Paige (bW Gaming)", "video": "4o2MeOAbWzQ", "date": "2026-11-14", "seconde": 150, "quoi": "les souls faciles à voler"}, {"titre": "Dominate lanes and 3v3s on Paige (bW Gaming)", "video": "4o2MeOAbWzQ", "date": "2026-11-14", "seconde": 168, "quoi": "les caisses à 3 minutes"}, {"titre": "How to Play Paige (TheBrakeTrain)", "video": "bVMp0J0R6m4", "date": "2026-10-25", "seconde": 167, "quoi": "les balles traversent"}],
+  "details": "Paige récupère mal les souls en l'air : si un ennemi est proche, laisse ton partenaire tirer dessus. Aligne aussi un héros derrière un sbire.",
+  "groupe": "Farmer",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["vague", "Mets-toi dans l'axe", "Tes balles traversent"], ["Bookwyrm", "Ajoute le dragon", "La wave tombe vite"], ["signe sortie", "Va aux caisses", "À partir de 3 minutes"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Rester caché, puis sauver l'allié quand l'ennemi s'engage",
+  "quoi_faire": "Reste hors de vue près d'un allié exposé. Quand un ennemi avance pour le finir, lance Plot Armor puis Captivating Read : c'est lui qui est trop loin de son équipe.",
+  "erreur": "Marcher à côté de ton allié, bien visible : l'ennemi ne s'engage plus.",
+  "pour": ["participation"],
+  "sources": [{"titre": "Dominate lanes and 3v3s on Paige (bW Gaming)", "video": "4o2MeOAbWzQ", "date": "2026-11-14", "seconde": 276, "quoi": "ils avancent trop près d'un kill"}, {"titre": "Dominate lanes and 3v3s on Paige (bW Gaming)", "video": "4o2MeOAbWzQ", "date": "2026-11-14", "seconde": 298, "quoi": "ne pas être vu, puis agir"}, {"titre": "How to Play Paige (TheBrakeTrain)", "video": "bVMp0J0R6m4", "date": "2026-10-25", "seconde": 65, "quoi": "punir ceux qui n'ont plus de stamina"}],
+  "details": "Ne tarde pas trop : ton allié doit survivre. Dis-lui que ton barrier est prêt.",
+  "groupe": "Défendre",
+  "niveau": "intermediaire",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Lash te voit et reste loin.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 51, 60], ["allie", 58, 57, "Haze", null, 30], ["ennemi", 58, 38, "Lash"]], "fleches": [["ennemi", 58, 41, 58, 36]]}, {"ton": "bien", "legende": "Lash avance : tu protèges Haze et tu le bloques.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 46, 66], ["allie", 58, 57, "Haze", null, 30], ["ennemi", 58, 49, "Lash"]], "fleches": [["ennemi", 58, 40, 58, 46], ["toi", 48, 65, 55, 59]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Poser Captivating Read, puis Bookwyrm",
+  "quoi_faire": "Captivating Read éclate environ 1,25 seconde après l'avoir posé, et bloque ceux qui sont dedans. Pose-le là où l'ennemi va passer, puis envoie Bookwyrm sur lui.",
+  "erreur": "Le poser sous les pieds d'un ennemi qui a encore toute sa stamina.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "Paige guide (Lucid)", "video": "KoXXVCFjbk8", "date": "2026-11-08", "seconde": 436, "quoi": "1,25 seconde"}, {"titre": "Paige guide (Lucid)", "video": "KoXXVCFjbk8", "date": "2026-11-08", "seconde": 476, "quoi": "puis Bookwyrm"}, {"titre": "How to Play Paige (TheBrakeTrain)", "video": "bVMp0J0R6m4", "date": "2026-10-25", "seconde": 65, "quoi": "suivre le stun d'un allié"}, {"titre": "How to Play Paige (TheBrakeTrain)", "video": "bVMp0J0R6m4", "date": "2026-10-25", "seconde": 199, "quoi": "fort au Rift et au Mid Boss"}],
+  "details": "Le plus sûr : sur un ennemi déjà ralenti ou stun par un allié, ou sans stamina. Dans un Rift ou au Mid Boss, l'espace est petit et il est dur d'en sortir.",
+  "groupe": "Combo",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Captivating Read", "Pose-le sur son chemin", "Il éclate en 1,25 seconde"], ["Captivating Read", "Il est bloqué", "Un court instant"], ["Bookwyrm", "Envoie le dragon", "Il ne peut pas l'éviter"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Prendre Greater Expansion pour Bookwyrm",
+  "certitude": "mesure",
+  "quoi_faire": "Vers 24 minutes, achète Greater Expansion et mets-le sur Bookwyrm : le dragon va plus loin et son feu est plus large, donc plus dur à éviter.",
+  "erreur": "Choisir Knockdown par habitude quand personne ne vole en face.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Paige guide (Lucid)", "video": "KoXXVCFjbk8", "date": "2026-11-08", "seconde": 355, "quoi": "plus long et plus large"}],
+  "details": "Face aux objets du même prix achetés au même moment, en décembre 2026 : 56,6 % contre 55,2 % aux rangs Emissary et Oracle (36 926 achats), 53,3 % contre 52,7 % à très haut rang (4 236). L'écart est petit, et à très haut rang il peut être dû au hasard.",
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Bookwyrm", "Le dragon va plus loin", "Et son feu est plus large"], ["Greater Expansion", "À mettre sur Bookwyrm", "Vers 24 minutes"], ["Bookwyrm", "Plus dur à éviter", "Même de loin"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Utiliser Divine Barrier pour retirer un effet à un allié",
+  "quoi_faire": "Divine Barrier donne un barrier et retire les effets négatifs qui ne sont pas des stuns, même Affliction de Pocket. Garde-le pour un allié touché par ce genre de compétence.",
+  "erreur": "Le lancer en même temps que Plot Armor sur un allié sans aucun effet.",
+  "pour": ["participation", "morts"],
+  "sources": [{"titre": "Paige guide (Lucid)", "video": "KoXXVCFjbk8", "date": "2026-11-08", "seconde": 919, "quoi": "retire presque tout"}, {"titre": "Paige guide (Lucid)", "video": "KoXXVCFjbk8", "date": "2026-11-08", "seconde": 927, "quoi": "même Affliction"}],
+  "details": "zirbzy, 1er en Amérique, note dans son build du 31 décembre que cet objet retire tout. À l'achat, les chiffres ne montrent pas d'écart clair avec les autres objets du même prix : prends-le si l'équipe d'en face a de tels effets.",
+  "groupe": "Défendre",
+  "niveau": "intermediaire",
+  "schema": {"type": "choix", "lignes": [["Affliction", "Un allié a Affliction", "Divine Barrier", "Retire l'effet"], ["signe balle", "Un allié se fait tirer dessus", "Plot Armor", "Plot Armor suffit"]]},
+  "revu": "2026-12-22"
+ }
+]

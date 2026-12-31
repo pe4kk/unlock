@@ -305,6 +305,15 @@
 - Preuve du 2026-12-28 : [Nathan (Skill Capped), 11:23](https://youtu.be/PVwiEUFzBS0?t=683), 8e point à 6,6k souls, 11 points à 9k
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Apollo : Riposte se déclenche sur les compétences, les objets et les mêlées, plus sur les balles.** [apollo-riposte-declencheurs]
+- Sorte : règle, héros
+- Pourquoi : Il renvoie les balles sans pouvoir foncer sur le tireur, et ne fonce que sur celui qui l'a touché.
+- Quand : Contre une compétence ou un objet, pas contre un tireur.
+- Limites : Change souvent : modifié les 5, 26, 27 et 29 novembre 2026.
+- Preuve du 2026-11-27 : Notes de patch Valve, 26/11 : plus sur les balles, seulement compétences et objets ; 27/11 : aussi sur les mêlées
+- Preuve du 2026-12-03 : [pot_dl, 3:43](https://youtu.be/hpkTZGcqvT8?t=223), les balles ne comptent plus
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Probable
 
 **Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond.** [melee-sbires]
@@ -753,6 +762,58 @@
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, 37 % des camps côté ennemi contre 26 % au même rang et 22 % aux rangs 71 à 86 ; 1,8 retour par 10 min contre 2,2 et 2,4
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Pocket : les parties où Barrage est monté au maximum en premier sont plus souvent gagnées que celles avec Flying Cloak.** [pocket-barrage-max]
+- Sorte : mesuré, héros
+- Pourquoi : Barrage au maximum ajoute 40 % à tous ses dégâts.
+- Quand : En sortie de lane.
+- Limites : Un joueur sur cinq seulement : ce sont peut-être de meilleurs joueurs, ou des parties déjà en avance.
+- Preuve du 2026-11-26 : [Awiimot, 7:10](https://youtu.be/lgHen5ZtxOk?t=430), pour prendre le contrôle de la partie
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, 50,1 % contre 45,3 % à très haut rang (21 % des parties), 46,9 % contre 44,8 % aux rangs 71 à 86 (25 %)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Vyper : les spécialistes prennent Stamina Mastery deux fois plus souvent.** [vyper-stamina-mastery]
+- Sorte : mesuré, objets
+- Pourquoi : Plus de stamina pour relancer ses slides.
+- Quand : Vers 17 min.
+- Limites : Ses chiffres ne sont pas meilleurs que ceux des objets du même prix : c'est peut-être leur style.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, 84 % des parties des spécialistes (22 joueurs) contre 43 % aux rangs 71 à 86 ; +1,1 point (±0,9) aux rangs 71 à 86, -0,8 (±1,7) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Vyper : un ennemi pétrifié par Petrifying Bola ne prend presque aucun dégât, mais Lethal Venom continue d'agir.** [vyper-statue]
+- Sorte : règle, héros
+- Pourquoi : Pétrifier la cible que ton équipe tue la protège.
+- Quand : Choisir une autre cible que celle qu'on est en train de tuer.
+- Limites : Pas revérifié en partie.
+- Preuve du 2026-11-10 : [TheBrakeTrain, 1:55](https://youtu.be/9hCHpMeRMh4?t=115), immunisé à presque tous les dégâts
+- Preuve du 2026-12-26 : [Kimbo, 4:30](https://youtu.be/Fnb3igNJ5H4?t=270), bloque les dégâts reçus
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Bebop : à très haut rang, presque personne n'achète le spirit de base, et ces objets gagnent moins.** [bebop-pas-spirit]
+- Sorte : mesuré, objets
+- Pourquoi : Ses meilleurs builds passent par la mêlée, le tir et les résistances.
+- Quand : En lane et en milieu de partie.
+- Limites : Le build bombe reste joué et aimé ; ici, tous les builds sont mélangés.
+- Preuve du 2026-12-17 : [SadAlcoholic7000bc, 2:29](https://youtu.be/C3GkUfl98DE?t=149), construire pour l'ult, le pire choix
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, Extra Spirit : 7 % des parties contre 31 % aux rangs 71 à 86. Improved Spirit : -1,7 et -4,1 en valeur ajoutée. Mystic Burst : -2,4 points (±0,5) aux rangs 71 à 86, -2,7 (±2,2) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Apollo : la cible de Itani Lo Sahn prend 70 % de dégâts en moins pendant l'ult.** [apollo-ult-protege]
+- Sorte : règle, héros
+- Pourquoi : Le lancer pendant l'ult de Lash ou de Dynamo fait perdre des dégâts à l'équipe.
+- Quand : Attendre la fin du contrôle d'un allié.
+- Limites : Dit par deux joueurs classés, pas lu dans les notes de patch.
+- Preuve du 2026-11-09 : [Cac, 12:24](https://youtu.be/61SXeaQy4Og?t=744), 70 % de dégâts en moins
+- Preuve du 2026-12-03 : [pot_dl, 20:55](https://youtu.be/hpkTZGcqvT8?t=1255), les ennemis prennent moins de dégâts
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Mo & Krill : ceux qui gagnent le plus meurent moins et restent dans les combats qui s'enchaînent.** [mo-krill-moins-de-morts]
+- Sorte : mesuré, héros
+- Pourquoi : Ils soutiennent leur équipe sans être le premier à tomber.
+- Quand : Après la lane.
+- Limites : Huit joueurs seulement : trop peu pour en faire un conseil.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, 1,7 mort par 10 min entre 9 et 20 min, contre 2,4 au même rang ; un combat sur trois suit un autre combat, contre un sur quatre
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Contesté
 
 **Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.** [haze-active-reload]
@@ -843,6 +904,41 @@
 - Quand : À vérifier dans le bac à sable.
 - Limites : Une seule partie, et le tir a pu simplement manquer le mur.
 - Preuve du 2026-12-09 : [Tinjus, 10:25](https://youtu.be/fYAnjrHmCJk?t=625), pas de stun contre le Guardian
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Pocket : Cultist Sacrifice est pris par presque tous, mais ses chiffres sont mauvais.** [pocket-cultist-sacrifice]
+- Sorte : avis, objets
+- Pourquoi : Il rapporte des souls sur un gros camp dès 8 min et renforce l'arme.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : 82 % des Pocket à très haut rang l'ont : ceux qui s'en passent jouent autrement. On l'achète aussi très tôt.
+- Preuve du 2026-12-02 : [Tangerine, 5:41](https://youtu.be/lDyUha-dFXE?t=341), l'acheter vers 8 min pour un gros camp
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -6,0 points (±0,6, 29 300 achats) aux rangs 71 à 86, -13,0 (±2,0) à très haut rang ; -1,8 en valeur ajoutée aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Vyper : les meilleurs ne sont pas d'accord sur Mercurial Magnum.** [vyper-mercurial-magnum]
+- Sorte : avis, objets
+- Pourquoi : verno (1er en Amérique) et sc129 (2e en Europe) le disent indispensable, MemeFrug (1er en Océanie) horrible.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : C'est souvent le premier objet à 6 400 : la comparaison au même moment lui est défavorable.
+- Preuve du 2026-11-10 : [TheBrakeTrain, 2:45](https://youtu.be/9hCHpMeRMh4?t=165), très bon sur Screwjab Dagger
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -6,9 points (±0,7, 17 273 achats) aux rangs 71 à 86, -6,2 (±1,5) à très haut rang ; +0,3 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Paige : Vortex Web est aimé des guides, mais ses chiffres sont mauvais.** [paige-vortex-web]
+- Sorte : avis, objets
+- Pourquoi : Il regroupe les ennemis dans Captivating Read.
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : C'est souvent un premier objet à 6 400.
+- Preuve du 2026-11-08 : [Lucid, 8:12](https://youtu.be/KoXXVCFjbk8?t=492), regrouper les ennemis sous l'épée
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -3,5 points (±0,7, 18 886 achats) aux rangs 71 à 86, -4,7 (±1,7) à très haut rang ; -0,2 et -1,8 en valeur ajoutée
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Mo & Krill : Quicksilver Reload est pris par 9 joueurs sur 10, mais ses chiffres se contredisent.** [mo-krill-quicksilver]
+- Sorte : avis, objets
+- Pourquoi : Il augmente le soin de Scorn, selon Pause Inspector (1er en Océanie).
+- Quand : Ne rien conseiller pour l'instant.
+- Limites : Ceux qui s'en passent sont peu nombreux.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -1,3 point (±0,7, 19 997 achats) aux rangs 71 à 86, -3,1 (±1,7) à très haut rang ; +1,2 et -1,7 en valeur ajoutée
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit

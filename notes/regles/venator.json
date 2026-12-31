@@ -81,7 +81,7 @@
   "details": "Si un ennemi presque mort s'enfuit, n'attends pas : le dernier pieu achève les cibles très basses. Berserker face aux objets du même prix achetés au même moment, en décembre 2026 : 48,6 % contre 45,6 % aux rangs Emissary et Oracle (17 959 achats), 49,5 % contre 46,3 % à très haut rang (2 754). Un indice, pas une preuve.",
   "groupe": "Objets",
   "niveau": "intermediaire",
-  "schema": {"type": "suite", "etapes": [["Berserker", "Entre dans le combat", "Les charges montent"], ["Ira Domini", "Puis Ira Domini", "Chaque pieu fait plus mal"], ["signe croix", "Le dernier pieu achève", "Vise le plus bas"]]},
+  "schema": {"type": "suite", "etapes": [["Berserker", "Entre dans le combat", "Les charges montent"], ["Ira Domini", "Puis Ira Domini", "Chaque pieu fait plus mal"], ["signe crane", "Le dernier pieu achève", "Vise le plus bas"]]},
   "revu": "2026-12-22"
  },
  {
