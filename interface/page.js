@@ -808,16 +808,16 @@ function raccourcis(d) {
 // ---------------------------------------------------------------- conseils
 
 // Le moment exact, lu sur place : rien ne vient de YouTube avant d'appuyer. Une page qui ne peut pas l'afficher ouvre YouTube.
-function lecteur(s, titre = "Voir le vrai moment", fond = null) {
+function lecteur(s, titre = "Voir le vrai moment", fond = null, format = "") {
   if (!s) return null;
   fond?.querySelector("svg")?.setAttribute("preserveAspectRatio", "xMidYMid slice");
-  const video = encodeURIComponent(s.video), a = el("a", "lecteur", fond ?? image(`https://i.ytimg.com/vi/${video}/hq2.jpg`, 480, "", ""), el("i", "", "▶"), el("span", "", el("b", "", titre), el("small", "", `${s.titre}, à ${horloge(s.seconde)}`)));
+  const video = encodeURIComponent(s.video), a = el("a", `lecteur ${format}`, fond ?? image(`https://i.ytimg.com/vi/${video}/hq2.jpg`, 480, "", ""), el("i", "", "▶"), el("span", "", el("b", "", titre), el("small", "", s.seconde ? `${s.titre}, à ${horloge(s.seconde)}` : s.titre)));
   a.href = `https://www.youtube.com/watch?v=${video}&t=${Number(s.seconde)}s`; a.target = "_blank"; a.rel = "noopener";
   if (/^(127\.0\.0\.1|localhost|.+\.github\.io)$/.test(location.hostname)) a.addEventListener("click", e => {
     if (e.ctrlKey || e.metaKey || e.shiftKey) return;
     e.preventDefault();
     const f = document.createElement("iframe");
-    f.className = "lecteur"; f.title = s.titre; f.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture"; f.allowFullscreen = true; f.referrerPolicy = "strict-origin-when-cross-origin";
+    f.className = `lecteur ${format}`; f.title = s.titre; f.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture"; f.allowFullscreen = true; f.referrerPolicy = "strict-origin-when-cross-origin";
     f.src = `https://www.youtube.com/embed/${video}?start=${Math.max(0, Number(s.seconde) - 3)}&autoplay=1&playsinline=1&rel=0`;
     a.replaceWith(f); f.focus();
   });
@@ -1156,7 +1156,7 @@ function enPreparation(nom, siens = []) {
 
 // ---------------------------------------------------------------- le farm, dans Macro et dans chaque héros
 
-const siFarm = nom => /^(.+)-farm$/.exec(nom)?.[1];
+const siFarm = nom => /^(.+)-farm$|^(lane)-routes$/.exec(nom)?.slice(1).find(Boolean);  // une page à côté des conseils : « Farm », ou « Box routes » en lane
 const MOMENTS_FARM = ["Avant 9 min", "9 à 15 min", "15 à 25 min", "25 à 35 min"], DEUX = v => v.toLocaleString(LOCALE, {maximumFractionDigits: 2});
 const LIGNES_FARM = [["souls", "Souls par minute", nombre], ["sbires", "Souls des sbires, par minute", nombre], ["jungle", "Souls de la jungle, par minute", nombre], ["caisses", "Souls des caisses, par minute", nombre],
   ["camps", "Camps par minute", DEUX], ["camps_eux", "dont camps chez eux", DEUX], ["trou", "Temps entre deux farms", v => `${Math.round(v)} s`], ["apres_jungle", "En jungle après une wave", v => `${Math.round(v)} %`]];
@@ -1298,7 +1298,7 @@ let adresseInconnue = nom => idPartie(nom) ? "Cette partie n'est pas dans ta lis
 function ouvrir(nom) {
   // Une vidéo du carnet n'a pas son propre onglet : c'est celui du carnet qui reste allumé.
   const noms = rubriques(), connue = noms.find(o => o.nom === nom), leFarm = siFarm(nom) && noms.find(o => o.nom === siFarm(nom));
-  const o = connue ?? (leFarm ? {...leFarm, nom, farm: true} : idCarnet(nom) ? {nom, titre: "Carnet"} : nom === "profil" && etat.parties?.length ? {nom, titre: "Parties"} : etat.toutes?.some(p => String(p.id) === idPartie(nom)) ? {nom, titre: "Parties"} : noms[0]);
+  const o = connue ?? (leFarm ? {...leFarm, nom, [nom === "lane-routes" ? "routes" : "farm"]: true} : idCarnet(nom) ? {nom, titre: "Carnet"} : nom === "profil" && etat.parties?.length ? {nom, titre: "Parties"} : etat.toutes?.some(p => String(p.id) === idPartie(nom)) ? {nom, titre: "Parties"} : noms[0]);
   if (o.nom !== nom) perdu = adresseInconnue(nom);
   $("avis").hidden = !perdu; $("avis").textContent = perdu;
   ouvert = o.nom;
@@ -1325,8 +1325,9 @@ function ouvrir(nom) {
   for (const b of document.querySelectorAll("#raccourcis [data-page]")) b.toggleAttribute("aria-current", b.dataset.page === ouvert);
   if (idPartie(ouvert)) montrerPartie(idPartie(ouvert));
   if (allume === "recherche") $("conseils").setAttribute("aria-label", "Chercher"); else $("conseils").setAttribute("aria-labelledby", `onglet-${allume}`);
-  const contenu = desParties ? [] : o.farm ? pageFarm(o) : o.attendu || o.heros && o.regles.length < 5 ? enPreparation(o.titre, o.regles) : conseils(etat, o);
+  const contenu = desParties ? [] : o.farm ? pageFarm(o) : o.routes ? pageRoutes(o) : o.attendu || o.heros && o.regles.length < 5 ? enPreparation(o.titre, o.regles) : conseils(etat, o);
   if (!o.farm && (o.nom === "macro" || o.heros)) contenu.splice(1, 0, versFarm(o));
+  if (o.nom === "lane") contenu.splice(1, 0, versRoutes(false));
   if (ici && heros.length > 1) contenu.unshift(el("nav", "bascule", ...[...heros].sort((a, b) => (b.titre === monHeros()) - (a.titre === monHeros())).map(h => {
     const b = bouton("", () => { retour = null; aller(siFarm(ouvert) ? `${h.nom}-farm` : h.nom); enHaut(0); }, portrait(h.titre, 30), h.titre);
     if (h === ici) b.setAttribute("aria-current", "page");
