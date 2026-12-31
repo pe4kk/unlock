@@ -1,6 +1,4 @@
 {
-"Chaque Walker ouvre un emplacement d'objet": "Each Walker opens an item slot",
-"9 au départ, 12 avec trois Walkers, vérifié dans 500 parties de haut niveau. À 25 minutes, un joueur sur quatre a tout plein et encore un Walker à prendre.": "9 at the start, 12 with three Walkers, checked in 500 high-level games. At 25 minutes, one player in four is full and still has a Walker to take.",
 "Les trois patchs de décembre sont lus": "The three December patches are read",
 "rien ne change en partie classée. Seule exception, les objets gratuits du Broker du 22 au 25 décembre : ces jours-là, les statistiques ne se comparent pas aux autres.": "nothing changes in ranked games. The only exception is the Broker's free items from December 22 to 25: statistics from those days can't be compared with the others.",
 "Violet : la peinture n'arrête plus une wave": "Violet: paint no longer stops a wave",
@@ -9,7 +7,6 @@
 "ils tombent à des places qui changent, 6,5 secondes après la mort du boss. Un mur ou un joueur n'en garde qu'un.": "they fall in changing spots, 6.5 seconds after the boss dies. A wall or a player only guards one.",
 "Fuir par un couloir étroit": "Running away through a narrow corridor",
 "MikaelS y meurt deux fois dans la même partie. La troisième fois, il sort par le plafond et survit.": "MikaelS dies there twice in the same game. The third time, he gets out through the ceiling and survives.",
-"Macro, vérifié dans 500 parties": "Macro, checked in 500 games",
 "Violet, corrigé après le patch de novembre": "Violet, corrected after the November patch",
 "Combats, complété avec trois passages": "Fights, completed with three clips",
 "Macro, une remontée de 20 000 souls": "Macro, coming back from 20,000 souls behind",
@@ -263,5 +260,5 @@
 "mourir peu après un retour arrive autant aux Eternus, la règle est retirée. Aucun conseil n'est donné après une mort s'il ne décrit pas la situation.": "dying soon after a respawn happens just as often to Eternus players, so the rule is gone. No tip is given after a death unless it matches the situation.",
 "Ranked d'abord": "Ranked first",
 "dès 20 parties ranked, le profil et l'objectif ne regardent qu'elles.": "from 20 ranked matches, the profile and the goal only look at those.",
-"Deux parties de MikaelS sur Paradox, les patchs de décembre, et 500 parties pour vérifier. Un nouveau conseil, une quinzaine complétés ou corrigés. Les reviews ont été vérifiées sur 268 parties, puis corrigées.": "Two MikaelS games on Paradox, the December patches, and 500 games to check. One new tip, about fifteen completed or corrected. The reviews were checked on 268 matches, then corrected."
+"Deux parties de MikaelS sur Paradox, les patchs de décembre, et une quinzaine de conseils complétés ou corrigés. Les reviews ont été vérifiées sur 268 parties, puis corrigées.": "Two MikaelS games on Paradox, the December patches, and about fifteen tips completed or corrected. The reviews were checked on 268 matches, then corrected."
 }
