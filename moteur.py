@@ -24,7 +24,7 @@ FAITS = {  # tout ce qu'une règle peut demander. Un fait inconnu dans une parti
     "tueur": (TEXTE, "le héros qui t'a tué"),
     "allies": (NOMBRE, "alliés à moins de 35 m, dix secondes avant la mort"),
     "ennemis": (NOMBRE, "ennemis à moins de 35 m"),
-    "raison": (TEXTE, "ce qui rendait le combat mauvais : nombre, renforts, vies, souls ou terrain ; ou retour_trop_vite, seul_a_moins"),
+    "raison": (TEXTE, "ce qui rendait le combat mauvais : nombre, renforts, vies, souls ou terrain ; ou seul_a_moins"),
     "verdict": (TEXTE, "evitable, echangee, ensemble ou indecise"),
     "ecart": (NOMBRE, "ennemis de plus que ton groupe, toi compris"),
     "chez_eux": (OUI_NON, "du côté ennemi de la carte"),
@@ -107,8 +107,6 @@ def points(faits):
         elif allies == 0 and f.get("chez_eux") and (ennemis or verdict):
             dire("isolee", f"Seul contre {ennemis} chez eux" if ennemis > 1 else "Seul en zone ennemie",
                  "Compté 10 s avant ta mort, quand tu pouvais encore partir. Avant d'avancer, vérifie qu'un allié peut venir t'aider.")
-    if f.get("revenu") and duree < 90 and f.get("verdict") not in ("echangee", "ensemble"):
-        dire("enchainee", f"Mort {5 * round(duree / 5)} s après ton retour", "Rejoins d'abord un allié avant de te battre.")
     if f.get("souls", 0) >= 1600 and f.get("part_souls", 0) >= 15:
         dire("souls20", f"{milliers(f['souls'])} souls non dépensées", "Achète avant de repartir te battre.")
     if duree > 15 and 0 < f.get("vie", 100) < 40 and f.get("verdict") != "echangee":  # rester avec peu de vie a payé cette fois
@@ -166,9 +164,9 @@ def correspond(cas, faits):
 
 
 def choisir(onglets, faits, erreurs, deja=()):
-    """Le conseil le plus utile pour cette mort. deja : les titres déjà montrés, pour varier.
+    """Le conseil le plus utile pour cette mort, ou None : mieux vaut aucun conseil qu'un conseil à côté. deja : les titres déjà montrés, pour varier.
 
-    Répondre à l'erreur principale passe toujours avant, puis vient décrire exactement la situation."""
+    Il doit décrire cette situation (« quand »). Répondre aussi à l'erreur principale passe devant."""
     f, notes = completer(faits), []
     for o in onglets:
         if o["heros"] and o["titre"] != f.get("heros"):
@@ -180,9 +178,9 @@ def choisir(onglets, faits, erreurs, deja=()):
                 continue  # un conseil de lane n'aide plus à 30 minutes
             if erreurs and 0 not in rangs and r.get("pour"):
                 continue  # il corrige autre chose que la cause affichée en grand
-            if not justes and (not rangs or r.get("quand")):  # « quand » écrit mais faux : ce n'est pas le sujet
+            if not justes:  # rien ne dit que cette mort est son sujet
                 continue
-            note = 10 * max(justes, default=0) + 4 * o["heros"] + sum((0, 8, 4)[i] for i in rangs)
+            note = 10 * max(justes) + 4 * o["heros"] + sum((0, 8, 4)[i] for i in rangs)
             notes.append((0 not in rangs, 15 * deja.count(r["titre"]) - note, n, o["nom"], r["titre"]))
     if not notes:
         return None

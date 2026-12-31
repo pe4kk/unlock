@@ -63,7 +63,10 @@ class Dictionnaire:
     def _essayer(self, s, fond):
         if s in self.exacts:
             return self.exacts[s], True
-        mieux = None
+        mieux, phrases = None, PHRASES.split(s) if fond < 6 else []
+        une = [self.morceau(p, fond + 1) for p in phrases] if len(phrases) > 1 else []
+        if une and all(ok for _, ok in une):  # phrase par phrase d'abord : plus sûr, et bien plus rapide
+            return " ".join(t for t, _ in une), True
         if fond < 6:
             for fixe, long, en, forme in self.motifs:
                 if long not in s or not (m := forme.fullmatch(s)):
@@ -73,12 +76,8 @@ class Dictionnaire:
                 if r[1]:
                     return r
                 mieux = mieux or (r if fixe <= -12 or fixe <= -4 and not any(map(FRANCAIS.search, m.groups())) else None)  # trop peu de mots sûrs : mieux vaut tout le français qu'un mélange
-            phrases = PHRASES.split(s)
-            if len(phrases) > 1:
-                l = [self.morceau(p, fond + 1) for p in phrases]
-                bons = sum(ok for _, ok in l)
-                if bons == len(l) or not mieux or bons * 2 >= len(l):
-                    return " ".join(t for t, _ in l), bons == len(l)
+            if une and (not mieux or 2 * sum(ok for _, ok in une) >= len(une)):
+                return " ".join(t for t, _ in une), False
         # Un « s » de pluriel, un nom de héros, ou des mots déjà anglais.
         if re.fullmatch("e?[sx]?", s) or not FRANCAIS.search(s) and self.mots.issuperset(MINUSCULES.findall(s)):
             return nombres(s), True

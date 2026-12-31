@@ -322,6 +322,9 @@ function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
     const i = Math.min(j.images.length - 1, Math.floor(t / IMAGE)), a = j.images[i], b = j.images[i + 1], k = t / IMAGE - i;
     return !a ? null : !b || Math.hypot(a.x - b.x, a.y - b.y) > SAUT ? a : {x: a.x + (b.x - a.x) * k, y: a.y + (b.y - a.y) * k, vie: a.vie + (b.vie - a.vie) * k};
   };
+  // Les sbires des deux équipes, lus dans le replay : par image, cinq signes chacun (n : à vous, e : à eux ; puis x et y).
+  const sbires = (film.sbires ?? []).map(s => (s.match(/.{5}/g) ?? []).map(m => ({nous: m[0] === "n", x: parseInt(m.slice(1, 3), 36) / 1295, y: parseInt(m.slice(3, 5), 36) / 1295})));
+  let vagues;
   let svg, calque, trace, pions, t = Math.min(duree, Math.max(0, depart - film.t)), marche = 0, touche = false;
   const cadre = el("div", "ecran", figee), curseur = el("input", "curseur"), temps = el("output", "", horloge(film.t + t)), jouer = bouton("lire", () => marche ? arreter() : lancer(), "▶");
   Object.assign(curseur, {type: "range", min: 0, max: duree, step: .5, value: t});
@@ -340,8 +343,8 @@ function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
     b.setAttribute("aria-label", `${horloge(film.t + f.t)}, ${f.mot}`); b.title = f.mot; return b; });
   function ouvrir() {  // la carte vide et les pions ne sont dessinés qu'au premier geste
     svg = scene({...fond, vue, hauteur: H, pions: [], fleches: [], legende: "La scène rejouée"}, ctx);
-    const defs = trait("defs", {}), id = `f${++numeroSvg}`; calque = trait("g", {}); trace = trait("polyline", {fill: "none", stroke: COULEURS.toi, "stroke-width": 3.5, "stroke-linejoin": "round", "stroke-linecap": "round", opacity: .75});
-    svg.append(defs, trace, calque);
+    const defs = trait("defs", {}), id = `f${++numeroSvg}`; calque = trait("g", {}); vagues = trait("g", {}); trace = trait("polyline", {fill: "none", stroke: COULEURS.toi, "stroke-width": 3.5, "stroke-linejoin": "round", "stroke-linecap": "round", opacity: .75});
+    svg.append(defs, vagues, trace, calque);
     pions = joueurs.map((j, n) => {
       return {j, ...jeton(j.qui, j.nom, j.qui === "toi" ? 14 : 12.5, ctx, defs, `${id}-${n}`)};
     });
@@ -349,7 +352,8 @@ function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
     cadre.replaceChildren(svg, dit);
   }
   function dessiner() {
-    const vus = [];
+    const vus = [], ceux = sbires[Math.min(sbires.length - 1, Math.round(t / IMAGE))] ?? [];
+    vagues.replaceChildren(...ceux.map(s => trait("circle", {cx: X(s.x).toFixed(1), cy: Y(s.y).toFixed(1), r: 4, fill: s.nous ? COULEURS.allie : COULEURS.ennemi, stroke: "#10171a", "stroke-width": 1.5})));
     for (const [n, p] of pions.entries()) {
       const chute = film.morts.findLast(m => m[1] === n && m[0] - film.t <= t), ici = place(p.j, t), depuis = chute && t - (chute[0] - film.t);
       const mort = chute && (!ici || depuis < 3), lieu = mort ? {x: chute[2], y: chute[3], vie: 0} : ici;

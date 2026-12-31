@@ -61,7 +61,7 @@ Good to know:
 
 - The data shows neither aim nor the abilities used.
 - Positions are corrected, but remain off by more than 35 m in about 2 to 3% of cases (9,614 positions checked).
-- Unlock mostly compares you with your teammates, not yet with the same hero at your level.
+- Unlock compares you with your teammates, taking the heroes into account, not yet with the same hero at your level.
 - The AI can be wrong about a video: open the link before adopting a rule.
 
 ## Privacy and security

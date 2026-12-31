@@ -386,7 +386,7 @@ Mieux vaut un aller-retour à la base que mourir sous ton Guardian.
 
 **Erreur fréquente :** Rester avec très peu de vie : tu invites l'ennemi à venir te tuer.
 
-**Corrige :** morts avant 9 min, morts à peine revenu
+**Corrige :** morts avant 9 min
 
 ▶ [You Can't Just Farm (Midknight), 3:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=225s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 34:45](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2085s)  

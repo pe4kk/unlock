@@ -17,6 +17,7 @@ import analyse as a
 import carnet
 import coach
 import compagnon as c
+import decisions
 import installation
 import reglages
 import recit
@@ -119,8 +120,29 @@ class Analyse(unittest.TestCase):
         self.assertEqual(self.genre(*[joueur(p, 1, 215) for p in (7, 8, 9)], moi=210), ("indecise", []))  # seul, mais au milieu : pareil chez les meilleurs
         self.assertEqual(self.genre(*[joueur(p, 1, 310) for p in (7, 8, 9)]), ("evitable", ["isolee", "inferiorite"]))
 
-    def test_morts_enchainees(self):
-        self.assertEqual(self.erreurs([mort(600), mort(700), mort(900)], joueur(2, 0, 280)), [[], ["enchainee"], []])
+    def test_mourir_peu_apres_un_retour_n_est_pas_une_faute(self):
+        """31/12/2026 : dans les 90 s, cela suit 30 % des retours des Eternus et 26 % de ceux des joueurs de bas rang."""
+        self.assertEqual(self.erreurs([mort(600), mort(700), mort(900)], joueur(2, 0, 280)), [[], [], []])
+
+    def test_premiere_barre_du_patron(self):
+        """Quand elle tombe, les défenseurs déjà morts reviennent 20 s plus tôt, jamais moins de 10 s après. Les autres morts ne changent pas."""
+        info = {"objectives": [{"team": 1, "team_objective_id": 9, "destroyed_time_s": 1000}],
+                "players": [{"team": e, "death_details": [{"game_time_s": t, "death_duration_s": d} for t, d in ((900, 60), (980, 70), (985, 30), (992, 15), (1010, 60))]} for e in (0, 1)]}
+        durees = lambda j: [m["death_duration_s"] for m in j["death_details"]]
+        nous, eux = a.retours_reels(info)["players"]
+        self.assertEqual((durees(nous), durees(eux)), ([60, 70, 30, 15, 60], [60, 50, 25, 15, 60]))
+
+    def test_a_heros_egal(self):
+        """Deux joueurs qui font chacun ce que fait d'habitude leur héros sont à égalité."""
+        with mock.patch.dict(decisions.MEILLEURS, {"poids_des_heros": {"Dynamo": {"degats": .8}, "Haze": {"degats": 1.25}}}):
+            lui, elle = {"hero_id": 5}, {"hero_id": 6}
+            noms = {5: "Dynamo", 6: "Haze"}
+            self.assertAlmostEqual(a.a_heros_egal(noms, lui, "degats", [(elle, 25000)]), 16000)
+            self.assertAlmostEqual(a.a_heros_egal(noms, lui, "structures", [(elle, 25000)]), 25000)  # rien de connu : rien ne change
+
+    def test_ranked_d_abord(self):
+        ranked, normales = [{"classee": True}] * 20, [{"classee": False}] * 3
+        self.assertEqual((len(a.ranked_d_abord(ranked + normales)), len(a.ranked_d_abord(ranked[1:] + normales))), (20, 22))
 
     def test_trajet_en_retard_recale(self):
         """Audit : le trajet d'un allié a 40 s de retard ; ses morts permettent de le recaler."""
@@ -180,6 +202,7 @@ class Analyse(unittest.TestCase):
         self.assertEqual((genre(0, 1), genre(1, 2)), ("echangee", "echangee"))
         self.assertNotEqual(genre(1, 1), "echangee")  # deux morts chez vous, une chez eux
 
+    @mock.patch.dict(decisions.MEILLEURS, {"poids_des_heros": {}})
     def test_mesures(self):
         b = analyser(partie([joueur(1, 0, 300, degats=900), joueur(2, 0, 280, degats=300)]))
         self.assertEqual(b["mesures"]["structures"], [900, 200])  # l'allié resté à la base fait 100
@@ -211,6 +234,7 @@ class Analyse(unittest.TestCase):
         allie["stats"][-1] |= {"gold_neutral_creep": 1000}
         self.assertEqual(analyser(partie([moi, allie]))["souls"]["jungle"], [600, 500])  # l'autre allié n'a rien
 
+    @mock.patch.dict(decisions.MEILLEURS, {"poids_des_heros": {}})
     def test_lane_comparee_aux_adversaires_directs(self):
         lane = [joueur(1, 0, 300, assigned_lane=1), joueur(2, 0, 300, assigned_lane=1),
                 joueur(7, 1, 310, assigned_lane=1), joueur(9, 1, 310, assigned_lane=4)]
@@ -242,14 +266,14 @@ class Analyse(unittest.TestCase):
 
     def test_revue_seulement_ce_qui_a_manque(self):
         self.assertEqual(a.revue({"structures": [1000, 4000], "degats": [900, 1000], "souls20": [700, 1000],
-                                  "isolee": [1, 0.2], "enchainee": [4, 1], "morts": [9, 1]}),
-                         ["structures", "enchainee", "souls20"])
+                                  "isolee": [4, 1], "morts": [9, 1]}),
+                         ["structures", "isolee", "souls20"])
 
 
-def bilan(date, isolee=0, enchainee=0, structures=(100, 100), **k):
+def bilan(date, isolee=0, inferiorite=0, structures=(100, 100), **k):
     return {"id": date, "date": date, "comptee": True, "heros": "Paradox", "victoire": True, "kda": [1, 1, 1],
             "duree": "30:00", "morts": [], "mesures": {
-                "isolee": [isolee, 1], "inferiorite": [0, 1], "enchainee": [enchainee, 1],
+                "isolee": [isolee, 1], "inferiorite": [inferiorite, 1],
                 "structures": list(structures)}, **k}
 
 

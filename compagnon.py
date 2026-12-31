@@ -496,8 +496,8 @@ class Compagnon:
                 time.sleep(5 if n < 6 else 15) if n else None
                 suivi |= api(f"/matches/demo/query/{suivi['job_id']}")
             if suivi.get("result_urls"):
-                fini = replay.lire(bilan, [telecharger(u) for u in suivi["result_urls"]], self.noms, self.images.get("classes", {}))
-                bilan["replay"] = fini
+                bilan |= replay.completer(bilan, [telecharger(u) for u in suivi["result_urls"]], self.noms, self.images.get("classes", {}))
+                fini = True
                 memoire = Memoire(coach.DONNEES / "coach.db")  # ce fil a besoin de sa propre connexion
                 memoire.ajouter(compte, bilan)
                 memoire.base.close()

@@ -285,8 +285,8 @@ function morts(p) {
 // Le replay dit quel coup t'a tué et ce que montrait ta minimap. Il se lit en quelques minutes, une fois par partie : la page s'affiche tout de suite, et ces phrases arrivent ensuite.
 const REPLAYS = new Map();  // ceux demandés depuis l'ouverture de la page
 function attendreLeReplay(p) {
-  if (typeof lireLeReplay !== "function" || p.replay != null || p.inventee || !p.morts.length || Date.now() / 1000 - p.date > 29 * 86400) return null;
-  const mot = el("p", "note replay", "Je lis le replay pour savoir quel coup t'a tué. Cela prend quelques minutes, tu peux continuer.");
+  if (typeof lireLeReplay !== "function" || p.replay != null || p.inventee || !p.morts.length && !p.occasions || Date.now() / 1000 - p.date > 29 * 86400) return null;
+  const mot = el("p", "note replay", p.occasions ? "Je lis le replay pour savoir quel coup t'a tué, et si tes waves pouvaient arriver aux structures. Cela prend quelques minutes, tu peux continuer." : "Je lis le replay pour savoir quel coup t'a tué. Cela prend quelques minutes, tu peux continuer.");
   mot.setAttribute("role", "status");
   if (!REPLAYS.has(p.id)) REPLAYS.set(p.id, Promise.resolve(lireLeReplay(p.id)).catch(() => null));
   REPLAYS.get(p.id).then(neuve => {
@@ -297,7 +297,9 @@ function attendreLeReplay(p) {
       const texte = neuve.morts.find(m => m.seconde === c.mort)?.constats;
       c.replaceChildren(...riche(texte ?? "")); c.hidden = !texte;
     }
-    mot.textContent = "Replay lu : le détail de chaque mort est complété.";
+    const change = JSON.stringify([neuve.choix, neuve.essentiel, neuve.recit]) !== JSON.stringify([p.choix, p.essentiel, p.recit]);
+    mot.textContent = change ? "Replay lu : le détail de chaque mort est complété, et tes choix ont été revus avec la place des waves." : "Replay lu : le détail de chaque mort est complété.";
+    if (change) mot.append(" ", bouton("lien", () => { $("partie").replaceChildren(...pageDePartie(neuve)); enHaut(0); }, "Voir la partie à jour"));
   });
   return mot;
 }
@@ -560,7 +562,7 @@ function revue(p) {
 function bilan(p) {
   return el("div", "bilan", el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"),
     ...[["Kills, morts, assists", p.kda.join(" / ")], ["Durée", p.duree],
-      ...["structures", "degats"].filter(k => p.mesures[k]).map(k => [MESURES[k], nombre(p.mesures[k][0]), `coéquipiers : ${nombre(p.mesures[k][1])}`])].map(([n, v, ref]) => el("span", "", el("b", "", v), el("small", "", n), ref ? el("small", "", ref) : null)));
+      ...["structures", "degats"].filter(k => p.mesures[k]).map(k => [MESURES[k], nombre(p.mesures[k][0]), `à héros égal : ${nombre(p.mesures[k][1])}`])].map(([n, v, ref]) => el("span", "", el("b", "", v), el("small", "", n), ref ? el("small", "", ref) : null)));
 }
 // La mini-map d'un choix : qui était où, ton trajet, qui meurt. Préparée par recit.carte_du_choix.
 function carteDuChoix(p, c) {
@@ -582,7 +584,7 @@ function carteDuChoix(p, c) {
   const s = scene({vue: k.vue, hauteur: 360, pions, zones: k.zones.map(z => z.slice(0, 4)), textes, fleches, legende: `La mini-map à ${k.temps}. ${k.legende}`, tombees}, {...contexte(p.heros), equipe: camp(p)});
   const fond = {zones: k.zones.filter(z => z[0] !== "neutre").map(z => z.slice(0, 4)), textes: textes.filter((_, i) => k.zones[i][0] !== "neutre"), tombees};
   const rejeu = k.film ? rejouer({film: k.film, vue: k.vue, depart: k.heure ?? k.t, figee: s, fond}, {...contexte(p.heros), equipe: camp(p)}, horloge) : [s];
-  return el("figure", "carte", ...rejeu, el("figcaption", "", el("span", "", k.legende, k.lieu ? ` Tu es ${k.lieu}.` : "")));
+  return el("figure", "carte", ...rejeu, el("figcaption", "", el("span", "", k.legende, k.lieu ? ` Tu es ${k.lieu}.` : "", k.film?.sbires?.some(Boolean) ? " Rejoue la scène : les petits points sont les sbires, en bleu les vôtres, en rouge les leurs." : "")));
 }
 const CLES = [["toi", "toi"], ["allie", "alliés"], ["ennemi", "ennemis"], ["trajet", "ton trajet"], ["saut", "téléportation"], ["croix", "meurt dans ce combat"], ["detruite", "structure détruite"], ["vie", "vie"]];
 // Tes choix, jugés sur ce qui était visible avant (decisions.py). Le plus important d'abord, les autres repliés.
@@ -618,14 +620,16 @@ function versChoix(i) {
   for (let d = c; d; d = d.parentElement?.closest("details")) if (d.localName === "details") d.open = true;
   c.scrollIntoView({block: "start"}); c.focus({preventScroll: true});
 }
-const FARM = [["souls", "Souls par minute", nombre], ["jungle", "dont jungle", nombre], ["caisses", "dont caisses", nombre], ["camps", "Camps par minute", v => v.toLocaleString(LOCALE, {maximumFractionDigits: 2})], ["trou", "Entre deux farms", v => `${Math.round(v)} s`]];
+const FARM = [["souls", "Souls par minute", nombre], ["jungle", "dont jungle", nombre], ["caisses", "dont caisses", nombre], ["kills", "dont kills", nombre], ["camps", "Camps par minute", v => v.toLocaleString(LOCALE, {maximumFractionDigits: 2})], ["trou", "Entre deux farms", v => `${Math.round(v)} s`]];
+// Dans quel état tu sors de la lane, d'après les souls des deux duos à 9 min : on compare aux meilleurs dans le même état (recit.farm_selon_la_lane).
+const SORTIES = {perdue_net: "Ta lane est largement perdue.", perdue: "Ta lane est perdue.", egale: "Ta lane est à égalité.", gagnee: "Ta lane est gagnée.", gagnee_net: "Ta lane est largement gagnée."};
 function farm(p) {
   if (!p.comptee || !p.farm_lu?.lignes?.length) return null;
-  const {lignes, qui, mots} = p.farm_lu, net = (k, a, b) => b && Math.abs(a - b) / b >= .15 ? (a > b) === (k !== "trou") ? "bien" : "mal" : "";
+  const {lignes, qui, mots, lane} = p.farm_lu, net = (k, a, b) => b && Math.abs(a - b) / b >= .15 ? (a > b) === (k !== "trou") ? "bien" : "mal" : "";
   const table = el("div", "table", el("table", "farm", el("thead", "", el("tr", "", el("th"), ...lignes.map(l => el("th", "", l.quand)))),
     el("tbody", "", ...FARM.filter(([k]) => lignes.some(l => l[k])).map(([k, nom, ecrire]) => el("tr", "", el("td", "", nom), ...lignes.map(l => el("td", net(k, ...(l[k] ?? [0, 0])), l[k] ? ecrire(l[k][0]) : "–", l[k] ? el("small", "", ecrire(l[k][1])) : null)))))));
   const t = Object.assign(el("section", "tuile large", el("h3", "", "Ton farm"), ...(mots.length ? mots : ["Rien de net à corriger dans ton farm."]).map(m => el("p", "", ...riche(m))),
-    plier("farm", "Voir les chiffres", el("p", "note", `En grand : toi. En petit : ${qui}.`), table)), {id: "p-farm"});
+    plier("farm", "Voir les chiffres", el("p", "note", `En grand : toi. En petit : ${qui}.`), lane ? el("p", "note", SORTIES[lane[0]], ` Après 9 min, les souls, la jungle, les caisses et les kills sont comparés à ${nombre(lane[1])} joueurs Eternus sortis de lane dans le même état, avec le même héros.`) : null, table)), {id: "p-farm"});
   t.dataset.preuve = "farm";
   return t;
 }
@@ -669,7 +673,7 @@ function jauge(q) {
 const motsCles = mots => el("span", "mots-cles", ...(mots ?? []).map(([mot, ton, sens]) => Object.assign(el("span", ton, mot), {title: sens})));
 const travaille = h => (etat.profil_de?.length ? etat.profil_de : etat.onglets.filter(o => o.heros).map(o => o.titre)).includes(h);  // les héros que tu travailles d'abord
 function rangee(p) {
-  const b = bouton("rangee", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, portrait(p.heros, 44), el("span", "", el("b", "", p.heros), el("small", "", jour(p))),
+  const b = bouton("rangee", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, portrait(p.heros, 44), el("span", "", el("b", "", p.heros), el("small", "", p.classee ? "Ranked, " : "", jour(p))),
     el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", p.lecon ? `${p.lecon.mot[0].toUpperCase()}${p.lecon.mot.slice(1)} : ${p.lecon.texte[0].toLowerCase()}${p.lecon.texte.slice(1)}` : p.mot || "Voir les explications"));
   if (p.mots_cles?.length) b.append(motsCles(p.mots_cles));
   if (p.pertinence && p.comptee) b.append(jauge(p.pertinence));
@@ -718,7 +722,7 @@ function pageDePartie(p) {
   const pas = () => el("nav", "pas-a-pas", ...(parUtilite() ? [vers(avant, "← Plus utile"), bouton("second", versListe, "Toutes"), vers(l[i + 1], "Suivante à revoir →")]
     : [vers(l[i + 1], "← Plus ancienne"), bouton("second", versListe, "Toutes"), vers(avant, "Plus récente →")]));
   const blocs = partie(p, l[i]), seule = l.length < 2;  // la page publique n'a qu'un exemple : pas de voisine
-  return [seule ? null : pas(), p.inventee ? el("p", "avis-exemple", "Partie inventée, pour te montrer. Les tiennes auront la même page.") : null, el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", p.heros), el("p", "note", jour(p))), bilan(p)), aRetenir(p, l[i]), sommaire(blocs), ...blocs, seule ? bouton("second", versListe, p.inventee ? "Voir mes parties" : "Toutes") : pas()].filter(Boolean);
+  return [seule ? null : pas(), p.inventee ? el("p", "avis-exemple", "Partie inventée, pour te montrer. Les tiennes auront la même page.") : null, el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", p.heros), el("p", "note", p.classee ? "Ranked, " : "", jour(p))), bilan(p)), aRetenir(p, l[i]), sommaire(blocs), ...blocs, seule ? bouton("second", versListe, p.inventee ? "Voir mes parties" : "Toutes") : pas()].filter(Boolean);
 }
 function versListe() {
   const id = idPartie(ouvert);
@@ -767,9 +771,9 @@ function profil(d) {
   return [el("h2", "", "Ton profil"), progres(d),
     tous.length > 1 ? el("div", "tri-heros", ...tous.map((g, i) => choisir("qui", i, d.images?.heros?.[g.nom] ? portrait(g.nom, 30) : null, g.nom, el("small", "", String(g.periodes[0].nombre))))) : null,
     groupe.periodes.length > 1 ? el("div", "ranger tri-resultat", ...groupe.periodes.map((q, i) => choisir("quand", i, i ? `Les ${q.nombre} dernières` : "Toutes"))) : null,
-    el("p", "note", `${groupe.nom ? `${groupe.nom}, ` : ""}${pluriel(n, "partie")}.`),
+    el("p", "note", `${groupe.nom ? `${groupe.nom}, ` : ""}${pluriel(n, "partie")}.`, d.ranked ? " Seulement tes parties ranked." : ""),
     el("div", "tuiles", tuile(bas, bas === but ? "À surveiller : ton objectif" : net(bas, "faible") ? "Ton point faible" : "Le plus à surveiller", "faible"), tuile(haut, net(haut, "fort") ? "Ton point fort" : "Ce que tu fais le mieux", "fort")),
-    plier("profil", `Voir les ${cles.length} mesures`, el("div", "table", table), el("p", "note", "Moyennes par partie. « Eux » : tes adversaires de lane pour les chiffres à 9 min, tes coéquipiers pour les autres. Le héros joué compte aussi : certains frappent naturellement plus les structures.")),
+    plier("profil", `Voir les ${cles.length} mesures`, el("div", "table", table), el("p", "note", "Moyennes par partie. « Eux » : tes adversaires de lane pour les chiffres à 9 min, tes coéquipiers pour les autres. Sauf pour les morts, leurs chiffres sont ramenés à ton héros : certains frappent naturellement plus les structures.")),
     pas.length ? plier("pas", "Bonus : tes déplacements", el("div", "tuiles paires", ...pas.map(([h, m]) => deplacements(m, h, m.parties)))) : null].filter(Boolean);
 }
 // En haut de l'onglet : ses parties d'un côté, son profil de l'autre, et l'objectif en une ligne.

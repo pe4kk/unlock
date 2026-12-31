@@ -83,7 +83,6 @@
   "titre": "En défense de base, ne mourez pas un par un",
   "quoi_faire": "Attends ton équipe et joue depuis les hauteurs. À moitié vie, va te soigner au spawn.",
   "erreur": "Revenir se battre seul dès que tu réapparais.",
-  "pour": ["enchainee"],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1985, "quoi": "mourir un par un"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1992, "quoi": "se soigner au spawn"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2035, "quoi": "tenir la hauteur"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1990, "quoi": "attendre ton équipe"}, {"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 1602, "quoi": "attendre l'ennemi au Shrine"}, {"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 1696, "quoi": "trente secondes pour contre-attaquer"}, {"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 1731, "quoi": "un Shrine pris, puis repli"}],
   "groupe": "Défendre",
   "niveau": "general",
@@ -297,12 +296,12 @@
   "quoi_faire": "Regarde où sont tes alliés sur la carte, et cherche les kills de ce côté-là.",
   "erreur": "Avancer loin du côté où il n'y a personne pour t'aider.",
   "details": "De l'autre côté, tu peux nettoyer une wave, mais sans dépasser le milieu si tu ne vois pas les ennemis : c'est là que trois ou quatre joueurs viennent te chercher.",
-  "pour": ["isolee", "inferiorite", "participation", "enchainee"],
+  "pour": ["isolee", "inferiorite", "participation"],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 780, "quoi": "le côté avec tes alliés"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 785, "quoi": "prudence de l'autre côté"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 810, "quoi": "deviner où ils sont"}],
   "groupe": "Aller aider",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu avances à droite, tout ton camp est à gauche.", "vue": [0.5, 0.45, 1.05], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.86, 0.36], ["allie", 0.2, 0.52], ["allie", 0.27, 0.5], ["allie", 0.24, 0.58], ["?", 0.76, 0.28], ["?", 0.8, 0.2]], "fleches": [["toi", 0.86, 0.32, 0.83, 0.25]]}, {"ton": "bien", "legende": "Tu rejoins tes trois alliés et vous attaquez ensemble.", "vue": [0.5, 0.45, 1.05], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.36, 0.52], ["allie", 0.2, 0.52], ["allie", 0.27, 0.5], ["allie", 0.24, 0.58], ["ennemi", 0.2, 0.34]], "fleches": [["toi", 0.33, 0.5, 0.25, 0.42]]}]},
-  "quand": [{"raison": ["terrain", "retour_trop_vite", "seul_a_moins"]}]
+  "quand": [{"raison": ["terrain", "seul_a_moins"]}]
  },
  {
   "titre": "Traverse la carte en slide, pas en courant",
@@ -473,7 +472,7 @@
   "titre": "Combat gagné mais blessé ? Rentre acheter",
   "quoi_faire": "Peu de vie, compétences utilisées, souls en poche : rentre. Reviens avec ton objet et toute ta vie.",
   "erreur": "Rester pour un dernier objectif et mourir avec tes souls.",
-  "pour": ["morts", "enchainee"],
+  "pour": ["morts"],
   "sources": [{"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 715, "quoi": "rentrer après un combat gagné"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3243, "quoi": "acheter avant de rejoindre"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 965, "quoi": "tout le monde rentre acheter"}],
   "details": "Fais-le surtout avant un gros objectif. Si une structure est presque tombée et que les ennemis sont morts pour longtemps, finissez-la d'abord. Même sans blessure : après un Walker, avec 15 000 souls d'avance, Lomein fait rentrer toute l'équipe, car les waves sont perdues et les poches pleines. Mesuré sur Violet après 9 min, quand elle a moins de 40 % de sa vie et peut encore choisir : les Eternus rentrent 57 fois sur 100 et repartent se battre 14 fois. Les Emissary et Oracle : 44 et 24. Ça ne prouve pas que rentrer fait gagner, mais les meilleurs le font plus.",
   "groupe": "Farmer et acheter",

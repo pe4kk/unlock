@@ -28,7 +28,7 @@ class Points(unittest.TestCase):
         self.assertEqual(self.titres(allies=0, ennemis=3, chez_eux=True), ["Seul contre 3 chez eux"])
         self.assertEqual(self.titres(allies=1, ennemis=4), [])  # avec un allié à côté : un risque normal
         self.assertEqual(self.titres(allies=0, ennemis=3, chez_eux=True, seconde=200), [])  # en lane, c'est normal
-        self.assertEqual(self.titres(revenu=True, duree=40), ["Mort 40 s après ton retour"])
+        self.assertEqual(self.titres(revenu=True, duree=40), [])  # arrive autant aux meilleurs
         self.assertEqual(self.titres(vie=30.4), ["Déjà à 30 % de vie"])
         self.assertEqual(self.titres(), [])
 
@@ -65,14 +65,18 @@ class Choisir(unittest.TestCase):
         self.assertIsNone(self.choix([ivy]))  # un fait inconnu ne correspond jamais
 
     def test_erreur_principale_d_abord(self):
-        nombre = regle("Compte les ennemis", ["isolee"])
+        nombre = regle("Compte les ennemis", ["isolee"], [{"allies": [0, 0]}])
         structure = regle("Frappe", ["structures"], [{"structures": [0, 0], "minute": [12, None]}])
         self.assertEqual(self.choix([structure, nombre], allies=0, ennemis=3, chez_eux=True, structures=0), "Compte les ennemis")
 
     def test_varie(self):
-        a, b = regle("A", ["isolee"]), regle("B", ["isolee"])
+        a, b = (regle(t, ["isolee"], [{"allies": [0, 0]}]) for t in "AB")
         self.assertEqual(self.choix([a, b], allies=0, ennemis=3, chez_eux=True), "A")
         self.assertEqual(self.choix([a, b], ["A"], allies=0, ennemis=3, chez_eux=True), "B")
+
+    def test_aucun_conseil_plutot_qu_un_conseil_a_cote(self):
+        """31/12/2026 : « Combat gagné mais blessé ? Rentre acheter » était donné 60 fois pour une mort qui n'avait rien à voir."""
+        self.assertIsNone(self.choix([regle("Rentre acheter", ["isolee"])], allies=0, ennemis=3, chez_eux=True))
 
     def test_heros_et_lane(self):
         faits = {"seconde": 1200, "heros": "Violet", "allies": 0, "ennemis": 3}

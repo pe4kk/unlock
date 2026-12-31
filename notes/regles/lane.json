@@ -269,7 +269,7 @@
   "titre": "Trop bas en PV : rentre",
   "quoi_faire": "Mieux vaut un aller-retour à la base que mourir sous ton Guardian.",
   "erreur": "Rester avec très peu de vie : tu invites l'ennemi à venir te tuer.",
-  "pour": ["morts9", "enchainee"],
+  "pour": ["morts9"],
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 225, "quoi": "rentrer à temps"}, {"titre": "Rank #1 Player Teaches Lane (AVG)", "video": "gqufCrjMaOY", "seconde": 2085, "quoi": "revenir avec toute ta vie"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 500, "quoi": "à moitié vie chez eux"}],
   "groupe": "Trades",
   "niveau": "general",

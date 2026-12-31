@@ -87,7 +87,7 @@ Unlock ne demande aucune clé aux joueurs : ton PC télécharge seulement les co
 
 - Les données ne montrent ni la visée, ni les compétences utilisées : un Swap raté ne se voit pas.
 - Les positions sont recalées, mais restent fausses de plus de 35 m dans environ 2 à 3 % des cas (9 614 positions vérifiées).
-- Un même geste n'a pas la même valeur pour tous les héros : Unlock te compare surtout à tes coéquipiers, pas encore au même héros à ton niveau.
+- Un même geste n'a pas la même valeur pour tous les héros : Unlock te compare à tes coéquipiers en tenant compte des héros joués, pas encore au même héros à ton niveau.
 - L'IA peut se tromper sur une vidéo : ouvre le lien avant d'adopter une règle.
 
 ## Vie privée et sécurité

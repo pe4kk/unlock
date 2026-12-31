@@ -5,6 +5,7 @@ import unittest
 
 import langue
 import recit
+import relecture
 import replay
 
 COMPRESSE = (
@@ -58,6 +59,37 @@ class Replay(unittest.TestCase):
         self.assertTrue(replay.a_lire(self.bilan, 1000 + 86400))
         self.assertFalse(replay.a_lire(self.bilan, 1000 + 31 * 86400))
         self.assertFalse(replay.a_lire(self.bilan | {"replay": [{}]}, 1000 + 86400))
+
+    def test_waves(self):
+        """Un Walker prenable à 100 m : ta wave y arrive-t-elle avant leur retour ? Deux sbires à vous, de la bonne lane, à moins de 30 m."""
+        x, y = .5, .3
+        cible = [x, y, "walker", 1, 100, 610, 620]
+        bilan = {"id": 1, "date": 1000, "equipe": 0, "heros": "Violet", "morts": [], "pauses": [[100, 40]], "occasions": [[600, [cible]]],
+                 "moments": [{"t": 600, "genre": "avance_perdue", "bien": False, "occasions": [cible], "plan": {"cibles": [], "film": {"t": 598, "joueurs": [["Violet", "toi", "i0i0z" * 3]]}}}],
+                 "fautes": {"structure": 1}, "chronique": {"combats": [{"fin": 600, "occasions": [cible]}]}}
+        self.assertTrue(replay.a_lire(bilan, 2000))
+        self.assertFalse(replay.a_lire({**bilan, "occasions": [], "chronique": None}, 2000))
+        demande = replay.demande(bilan)["queries"]
+        self.assertIn(f"{(610 + 40) * 64}", demande[4])
+        self.assertEqual(len(replay.demande({**bilan, "occasions": [], "chronique": None, "moments": []})["queries"]), 4)
+        def sbire(s, camp, lane, metres):
+            u, v = (x * 2 - 1) * 10752 + metres * 39.37, (1 - y * 2) * 10752
+            cx, cy = (int((w + 32768) // 512) for w in (u, v))
+            return {"tick": (s + 40) * 64, "t": camp + 2, "l": lane, "cx": cx, "cy": cy, "x": u + 32768 - 512 * cx, "y": v + 32768 - 512 * cy}
+        lire = lambda *l: replay.completer(bilan, [brut([]), brut([]), brut([]), brut([]), brut(list(l))], self.NOMS, self.CLASSES)["waves"]
+        deux = [sbire(614, 0, 4, 10), sbire(614, 0, 4, 20)]
+        self.assertEqual(lire(*deux)["arrivees"], {"600": ["walker", 100, 614]})
+        for ratees in ([sbire(614, 0, 4, 10)], [sbire(614, 1, 4, 10), sbire(614, 1, 4, 20)], [sbire(614, 0, 1, 10), sbire(614, 0, 1, 20)], [sbire(614, 0, 4, 60), sbire(614, 0, 4, 70)]):
+            self.assertEqual(lire(*ratees)["arrivees"], {"600": None})
+        self.assertEqual(lire()["arrivees"], {})  # rien de relevé : on ne sait pas
+        self.assertEqual([len(i) for i in lire(sbire(600, 0, 4, 10), sbire(600, 1, 4, 90))["films"]["600"]], [0, 10, 0])
+
+        venue = relecture.avec_les_waves({**bilan, "waves": lire(*deux)})
+        self.assertEqual((venue["moments"][0]["wave"], venue["fautes"], venue["moments"][0]["plan"]["cibles"]), (["walker", 100, 614], {"structure": 1}, [[x, y, "walker", 100]]))
+        sans = relecture.avec_les_waves({**bilan, "morts": [{"choix": 0}, {"choix": None}], "waves": lire(sbire(614, 1, 4, 10))})
+        self.assertEqual((sans["moments"], sans["fautes"], sans["morts"], sans["chronique"]["combats"][0]["occasions"]), ([], {}, [{"choix": None}, {"choix": None}], []))
+        self.assertEqual(relecture.avec_les_waves(sans), sans)
+        self.assertIs(relecture.avec_les_waves(bilan), bilan)
 
     def test_la_demande_ne_dit_rien_du_joueur(self):
         d = json.dumps(replay.demande(self.bilan))

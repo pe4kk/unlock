@@ -5,7 +5,7 @@ import statistics
 
 from communs import Erreur, horodatage
 
-VERSION = 26              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 27              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -14,9 +14,9 @@ ECHANGE, RECUL = 20, 10  # secondes : un kill vaut échange à 20 s près ; le d
 POIDS = {"Guardian": 1, "Base Guardian": 1, "Walker": 2, "Shrine": 3, "Patron": 4, "Mid Boss": 3}
 FIN_DE_LANE = 8 * 60
 BILAN_DE_LANE = 9 * 60    # Valve fait un relevé à cette minute
-MORTS = ("isolee", "inferiorite", "enchainee")
+MORTS = ("isolee", "inferiorite")
 MESURES = {  # nom : vrai si plus haut veut dire mieux
-    "isolee": False, "inferiorite": False, "enchainee": False, "morts": False,
+    "isolee": False, "inferiorite": False, "morts": False,
     "structures": True, "degats": True, "participation": True, "souls20": True,
     "souls9": True, "sbires9": True, "morts9": False, "caisses9": True, "jungle9": True, "structures9": True,
 }
@@ -207,15 +207,12 @@ def entourage(moi, t, joueurs, trajets, lieux):
     return {"allies": n[True], "ennemis": n[False], "chez_eux": math.dist(ici, a) - math.dist(ici, b) > MILIEU * math.dist(a, b)}
 
 
-FAUTES = ("mauvais_combat", "poursuite", "retour_trop_vite", "seul_a_moins")      # le choix était mauvais : la mort pouvait s'éviter
+FAUTES = ("mauvais_combat", "poursuite", "seul_a_moins")      # le choix était mauvais : la mort pouvait s'éviter
 REUSSITES = ("combat_arrache", "combat_rejoint", "avance_prise")
 
 
 def accorder(morts, moments):
     """Une mort et le choix qui y mène disent la même chose : un seul verdict, repris partout. Change les morts et les moments."""
-    for m in morts:
-        if m["verdict"] and m["verdict"]["genre"] == "indecise" and "enchainee" in m["erreurs"]:
-            m["verdict"]["genre"] = "evitable"
     for n, c in enumerate(moments):
         fin = c.get("fin", c["heure"]) + 5 * ("fin" in c)
         i = next((i for i, m in enumerate(morts) if c["heure"] - 1 <= m["seconde"] <= fin and m["verdict"] and "choix" not in m), None)
@@ -261,8 +258,6 @@ def morts_de(moi, joueurs, trajets, lieux, prises=()):
         verdict = juger(m, moi, joueurs, trajets, lieux, prises) if t >= FIN_DE_LANE and allies is not None else None
         if verdict and verdict["genre"] == "evitable":
             erreurs += ["isolee"] * verdict["seul"] + ["inferiorite"] * verdict["moins"]
-        if retour is not None and t - retour < 90 and (not verdict or verdict["genre"] in ("evitable", "indecise")):
-            erreurs.append("enchainee")
         duree = t - (retour or 0)
         retour_avant, retour = retour is not None, t + (m.get("death_duration_s") or 0)
         morts.append({"seconde": t, "allies": allies, "ennemis": ennemis, "avance": avance,
@@ -456,10 +451,14 @@ def juger_les_choix(info, moi, trajets, lieux, noms, combats, chutes):
         return film
     if fil:  # les scènes à rejouer : chaque combat, et chacune de tes morts
         for c in combats:
+            fin = min(fil.duree, int(c["fin"]))
+            c["occasions"] = decisions.occasions(fil, fin) if c["tues"] - c["perdus"] >= 2 and fil.vivant(fil.moi, fin) else []
             c["film"] = nommer(decisions.filmer(fil, c["debut"] - 10, min(c["fin"] + 8, c["debut"] + 60)))
         for m in chutes:
             m["film"] = nommer(decisions.filmer(fil, m["seconde"] - 14, m["seconde"] + 4))
-    trouves, risques = decisions.trouver(fil, [m["seconde"] for m in chutes if m["verdict"] and m["verdict"]["genre"] in ("echangee", "ensemble")])
+    trouves, risques = decisions.trouver(fil)
+    ratees = [[m["t"], m["occasions"]] for m in trouves if "occasions" in m]
+    reproches = [(m["heure"] - 1, m.get("fin", m["heure"]) + 5 * ("fin" in m)) for m in trouves if not m["bien"]]
     moments = decisions.moments(fil, trouves=trouves)
     for m in moments:
         nommer(m["plan"]["film"])
@@ -468,11 +467,36 @@ def juger_les_choix(info, moi, trajets, lieux, noms, combats, chutes):
         s = m["scene"]
         s |= {k: noms.get(s[k], "?") for k in ("par",) if s.get(k)} | {k: [noms.get(s[k][0], "?"), *s[k][1:]] for k in ("riche", "tueur") if s.get(k)}
         s |= {"eux": [noms.get(h, "?") for h in s["eux"]], "allies": [[v, noms.get(h, "?")] for v, h in s["allies"]]} if "eux" in s else {}
-    return {"moments": moments, "risques": risques, "fautes": decisions.compter(trouves) if fil else None, "farm": decisions.farmer(fil)}
+    return {"moments": moments, "reproches": reproches, "occasions": ratees, "risques": risques, "fautes": decisions.compter(trouves) if fil else None, "farm": decisions.farmer(fil)}
+
+
+def a_heros_egal(noms, moi, mesure, valeurs):
+    """La moyenne des autres, ramenée à ton héros. Dynamo fait 27 % de dégâts de moins que la moyenne des héros à tous les niveaux : ce n'est pas un point faible.
+    valeurs : [(joueur, sa valeur)]. notes/meilleurs.json (poids_des_heros) : ce que fait chaque héros, 1 pour la moyenne des coéquipiers."""
+    import decisions
+    tous = (decisions.MEILLEURS or {}).get("poids_des_heros") or {}
+    poids = lambda j: (tous.get(noms.get(j["hero_id"])) or {}).get(mesure) or 1
+    return statistics.mean(v / poids(j) for j, v in valeurs) * poids(moi)
+
+
+PATRON = 9                # numéro de Valve : la première barre de vie du Patron
+RACCOURCI, AU_MOINS_MORT = 20, 10  # secondes
+
+
+def retours_reels(info):
+    """La même partie, avec les vraies durées de mort. Valve donne la durée prévue, mais quand la première barre d'un Patron tombe, ses défenseurs
+    déjà morts reviennent 20 s plus tôt, jamais moins de 10 s après (vérifié sur 150 parties, le 30 décembre 2026)."""
+    chutes = {o["team"]: o["destroyed_time_s"] for o in info.get("objectives") or [] if o.get("team_objective_id") == PATRON and o.get("destroyed_time_s")}
+    def corriger(m, chute):
+        t, d = m["game_time_s"], m.get("death_duration_s") or 0
+        reste = t + d - chute
+        return {**m, "death_duration_s": chute - t + max(AU_MOINS_MORT, reste - RACCOURCI)} if t <= chute and reste > AU_MOINS_MORT else m
+    return {**info, "players": [{**j, "death_details": [corriger(m, chutes[j["team"]]) for m in j["death_details"]]} if j["team"] in chutes and j.get("death_details") else j
+                                for j in info["players"]]}
 
 
 def analyser(partie, compte, noms):
-    info = partie.get("match_info") or partie
+    info = retours_reels(partie.get("match_info") or partie)
     joueurs = info["players"]
     moi = next((j for j in joueurs if j.get("account_id") == compte), None)
     if moi is None:
@@ -492,13 +516,13 @@ def analyser(partie, compte, noms):
                 "structures": releve(j, duree, "boss_damage"), "degats": releve(j, duree, "player_damage"),
                 "participation": 100 * ((j.get("kills") or 0) + (j.get("assists") or 0)) / kills,
                 "souls20": releve(j, 1200) if duree >= 1200 else None}
-    a_moi, autres = mesurer(moi), [mesurer(j) for j in equipe if j is not moi]
-    mesures = {k: [v, statistics.mean(x[k] for x in autres)] for k, v in a_moi.items()
+    a_moi, autres = mesurer(moi), [(j, mesurer(j)) for j in equipe if j is not moi]
+    mesures = {k: [v, a_heros_egal(noms, moi, k, [(j, x[k]) for j, x in autres])] for k, v in a_moi.items()
                if v is not None and autres}
     for k, champs in FACE_A_FACE.items():
         if lane:
             total = lambda j: sum(releve(j, BILAN_DE_LANE, c) for c in champs)
-            mesures[k] = [total(moi), statistics.mean(total(j) for j in lane)]
+            mesures[k] = [total(moi), a_heros_egal(noms, moi, k, [(j, total(j)) for j in lane])]
     # La lane se gagne à deux : la moyenne de ton duo, et celle du duo d'en face.
     duo = [statistics.mean(releve(j, BILAN_DE_LANE) for j in l) for l in ([j for j in equipe if j.get("assigned_lane") == moi["assigned_lane"]], lane)] if lane else None
     # Une équipe réduite pendant plus de la moitié de la partie : elle ne dit rien de ton jeu, gagnée ou perdue.
@@ -517,9 +541,11 @@ def analyser(partie, compte, noms):
     chronique = raconter_faits(info, moi, trajets, noms)
     choix = juger_les_choix(info, moi, trajets, lieux, noms, (chronique or {}).get("combats", ()), miennes)
     accorder(miennes, choix["moments"])  # après les mesures : elles comparent des joueurs jugés de la même façon
+    if choix["fautes"] is not None and (seules := sum(m["verdict"] is not None and m["verdict"]["genre"] == "evitable" and "choix" not in m and not any(a <= m["seconde"] <= z for a, z in choix["reproches"]) for m in miennes)):
+        choix["fautes"]["seul"] = choix["fautes"].get("seul", 0) + seules  # une mort évitable est un choix raté, même sans autre reproche : la page ne se contredit plus
     return {
         "id": info["match_id"], "date": info.get("start_time") or 0, "duree": horodatage(duree),
-        "heros": noms.get(moi["hero_id"], "?"), "equipe": moi["team"], "pauses": [[p["game_time_s"], p["pause_duration_s"]] for p in info.get("match_pauses") or [] if p.get("pause_duration_s")], "victoire": victoire,
+        "heros": noms.get(moi["hero_id"], "?"), "equipe": moi["team"], "classee": info.get("match_mode") == 4, "pauses": [[p["game_time_s"], p["pause_duration_s"]] for p in info.get("match_pauses") or [] if p.get("pause_duration_s")], "victoire": victoire,
         "kda": [moi.get("kills") or 0, moi.get("deaths") or 0, moi.get("assists") or 0],
         # Street Brawl, bots, parties privées, annulées ou abandonnées : montrées, mais hors statistiques.
         "comptee": (info.get("game_mode", 1) == 1 and info.get("match_mode", 1) in (1, 4)
@@ -563,6 +589,15 @@ def des_siens(bilans, suivis):
     return (siens, [h for h in suivis if any(b["heros"] == h for b in siens)]) if len(siens) >= 5 else (bilans, [])
 
 
+ASSEZ_DE_RANKED = 20       # parties : en dessous, le profil et l'objectif regardent aussi les parties normales
+
+
+def ranked_d_abord(bilans, assez=ASSEZ_DE_RANKED):
+    """Tes parties ranked s'il y en a assez, sinon toutes : beaucoup de joueurs n'ont pas encore débloqué la ranked."""
+    ranked = [b for b in bilans if b.get("classee")]
+    return ranked if len(ranked) >= assez else bilans
+
+
 def profil(bilans):
     """Compare le joueur à ses coéquipiers des mêmes parties : ça neutralise victoires et défaites. Avec peu de parties, il faut un écart plus net."""
     lignes = {}
@@ -584,7 +619,7 @@ def nouvel_objectif(bilans, dernier=None, suivis=()):
     """Sur 5 parties des héros que tu travailles : le point faible le plus net, sinon l'erreur la plus fréquente."""
     if len(bilans) < 3:
         return None
-    siens, heros = des_siens(bilans, suivis)
+    siens, heros = des_siens(ranked_d_abord(bilans), suivis)
     recents = siens[-30:]
     forces = profil(recents)
     choix = []
@@ -623,7 +658,7 @@ def suivre(bilans, objectif):
 
 def mettre_a_jour(bilans, actuel, dernier, suivis=()):
     """Renvoie (objectif en cours, dernier objectif terminé)."""
-    if actuel and "heros" in actuel:  # sans héros : un objectif d'une ancienne version, calculé sur toutes les parties
+    if actuel and "heros" in actuel and actuel["axe"] in MESURES:  # sans héros, ou sur une mesure retirée : un objectif d'une ancienne version
         s = suivre(bilans, actuel)
         if not s["fini"]:
             return actuel, dernier

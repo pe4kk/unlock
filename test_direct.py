@@ -148,7 +148,7 @@ class Morts(unittest.TestCase):
         self.p.etat[1] |= {"vivant": True, "vie": 1000}
         self.p.avancer(1112, 1120)
         self.p.mourir(1120)
-        self.assertEqual(self.titres(), ["Mort 10 s après ton retour"])
+        self.assertEqual(self.titres(), [])  # mourir peu après un retour arrive autant aux meilleurs
 
     def test_donnees_deja_recues_avant_une_coupure(self):
         self.p.avancer(700, 760)
@@ -243,7 +243,7 @@ class Orchestre(Fichiers):
         self.assertIn("oups", sortie.getvalue())
 
     def test_pop_up_avec_noms_et_conseil(self):
-        regle = {"titre": "Reste groupé", "quoi_faire": "q", "erreur": "e", "pour": ["isolee"],
+        regle = {"titre": "Reste groupé", "quoi_faire": "q", "erreur": "e", "pour": ["isolee"], "quand": [{"allies": [0, 0]}],
                  "sources": [{"titre": "V", "video": "abc-_FGHIJ1", "seconde": 12}]}
         (self.d / "macro.json").write_text(json.dumps([regle]), encoding="utf-8")
         c = compagnon.Compagnon({"heros": ["Paradox"], "ia": {}}, {}, None, self.d)

@@ -46,9 +46,6 @@ def noter(b, derniere=None, suivis=()):
     genres = [(m.get("verdict") or {}).get("genre") for m in b["morts"]]
     if n := genres.count("evitable"):
         ajouter(min(16, 3 + 4 * n), f"{n} de tes morts pouvaient s'éviter" if n > 1 else "Une de tes morts pouvait s'éviter")
-    vite = sum("enchainee" in m["erreurs"] for m in b["morts"])
-    if vite >= 2:
-        ajouter(6, f"{vite} fois, tu meurs à peine revenu en jeu")
 
     # 4. Tes choix, comparés à ceux des meilleurs (decisions.py) : ceux qui pesaient encore sur la partie.
     rates = [m for m in b.get("moments") or [] if not m["bien"]]
@@ -87,10 +84,10 @@ def mots_cles(b):
             force = (r - 1) / (haut - 1) if r >= haut else (1 - r) / (1 - bas)
             mots.append((poids * min(force, 2.5), mot, BIEN if r >= haut else MAL, texte(*mes[k])))
     r = recit.rond
-    rapport("souls9", "lane", 1.12, .9, lambda m, e: f"{r(m)} souls à 9 min, contre {r(e)} en face", 1.3)
-    rapport("souls20", "farm", 1.12, .88, lambda m, e: f"{r(m)} souls à 20 min, contre {r(e)} pour tes coéquipiers")
-    rapport("structures", "structures", 1.5, .55, lambda m, e: f"{r(m)} dégâts aux structures, contre {r(e)} pour tes coéquipiers", .9)
-    rapport("degats", "dégâts", 1.35, .7, lambda m, e: f"{r(m)} dégâts aux héros, contre {r(e)} pour tes coéquipiers", .8)
+    rapport("souls9", "lane", 1.12, .9, lambda m, e: f"{r(m)} souls à 9 min, contre {r(e)} en face, à héros égal", 1.3)
+    rapport("souls20", "farm", 1.12, .88, lambda m, e: f"{r(m)} souls à 20 min, contre {r(e)} pour tes coéquipiers, à héros égal")
+    rapport("structures", "structures", 1.5, .55, lambda m, e: f"{r(m)} dégâts aux structures, contre {r(e)} pour tes coéquipiers, à héros égal", .9)
+    rapport("degats", "dégâts", 1.35, .7, lambda m, e: f"{r(m)} dégâts aux héros, contre {r(e)} pour tes coéquipiers, à héros égal", .8)
 
     # Les combats à plusieurs : y étais-tu, et combien en avez-vous gagné ?
     grands = [f for f in c["combats"] if f["debut"] >= recit.APRES_LANE]
@@ -134,7 +131,7 @@ def mots_cles(b):
     if b["victoire"] and min(avances) <= -8000:
         mots.append((1.9, "remontée", BIEN, f"vous aviez {r(min(avances))} souls de retard"))
     if "participation" in mes and mes["participation"][0] <= .6 * mes["participation"][1]:
-        mots.append((1.5, "passif", NEUTRE, f"tu participes à {round(mes['participation'][0])} % des kills, contre {round(mes['participation'][1])} %"))
+        mots.append((1.5, "passif", NEUTRE, f"tu participes à {round(mes['participation'][0])} % des kills, contre {round(mes['participation'][1])} %, à héros égal"))
     if not any(abs(v) > max(3000, 6 * t) for t, v in b["avances"]):
         mots.append((.9, "serrée", NEUTRE, "l'écart est resté petit du début à la fin"))
     elif c["duree"] < 25 * 60:

@@ -4,6 +4,7 @@ deadlock-api.com lit le replay et ne renvoie que les lignes demandées. Le même
 Valve efface les replays au bout d'un mois environ (relevé le 29 décembre 2026) : sans eux, la partie garde les explications d'avant.
 """
 import json
+import math
 
 import analyse
 
@@ -12,11 +13,13 @@ CADENCE = 64              # tops par seconde du jeu
 ENTITE = 0x3FFF           # le numéro d'un personnage, dans les identifiants du replay
 FENETRE = 10              # secondes avant la mort où l'on compte les dégâts
 CARTE = ("m_nEntIndex", "m_bVisibleOnMap")
+LANES = (1, 4, 6)         # les numéros des lanes jaune, bleue et verte pour les sbires
+ARRIVEE, SBIRES = 30, 2   # mètres, nombre : 34 Walkers sur 39 et 15 Guardians sur 20 sont tombés avec un sbire allié aussi près (8 replays Eternus, 31 décembre 2026)
 
 
 def a_lire(bilan, maintenant):
     """Vrai si le replay peut encore apprendre quelque chose sur cette partie."""
-    return bool(bilan.get("morts")) and "replay" not in bilan and bilan.get("equipe") in (0, 1) and maintenant - bilan["date"] < GARDES
+    return bool(bilan.get("morts") or a_juger(bilan)) and "replay" not in bilan and bilan.get("equipe") in (0, 1) and maintenant - bilan["date"] < GARDES
 
 
 def horloge(bilan, s):
@@ -25,10 +28,27 @@ def horloge(bilan, s):
     return s + sum(avant), 2 + len(avant)
 
 
+def a_juger(bilan):
+    """Les moments où une structure semblait prenable : {instant: ses structures}. Reste à savoir si une wave pouvait y être."""
+    return {**{c["fin"]: c["occasions"] for c in (bilan.get("chronique") or {}).get("combats", ()) if c.get("occasions")}, **{t: l for t, l in bilan.get("occasions") or ()}}
+
+
+def scenes(bilan):
+    """Les images des scènes où montrer les sbires : {instant: [secondes]}."""
+    films = {m["t"]: m["plan"]["film"] for m in bilan.get("moments") or () if m.get("occasions")}
+    return {t: [f["t"] + 2 * i for i in range(max((len(j[2]) for j in f["joueurs"]), default=0) // 5)] for t, f in films.items()}
+
+
+def secondes_des_waves(bilan):
+    """Toutes les secondes où il faut savoir où sont les sbires."""
+    return sorted({s for l in a_juger(bilan).values() for *_, de, a in l for s in range(de, a + 1, 2)} | {s for l in scenes(bilan).values() for s in l})
+
+
 def demande(bilan):
     """Ce qu'on envoie à /matches/demo/query. Le numéro de la partie, et rien sur le joueur."""
     secondes = [(m, *horloge(bilan, m["seconde"])) for m in bilan["morts"]]
-    pres = " or ".join(f"tick between {(s - FENETRE) * CADENCE} and {(s + ecart) * CADENCE}" for _, s, ecart in secondes)
+    pres = " or ".join(f"tick between {(s - FENETRE) * CADENCE} and {(s + ecart) * CADENCE}" for _, s, ecart in secondes) or "tick<0"
+    waves = [str(horloge(bilan, s)[0] * CADENCE) for s in secondes_des_waves(bilan)]
     avant = sorted({s - analyse.RECUL + k for m, s, ecart in secondes if m.get("arrivee") for k in range(ecart)}) or [0]
     camp = f'"m_iTeamNum"={bilan["equipe"] + 2}'
     champs = ",".join(f'"m_vecFOWEntities__{c}" {c}' for c in CARTE)
@@ -36,7 +56,35 @@ def demande(bilan):
         'select distinct "m_hHeroPawn" p,"m_PlayerDataGlobal__m_nHeroID" h,"m_iTeamNum" t from CCitadelPlayerController',
         f"select tick,entindex_victim v,entindex_attacker a,killer_ability_id k from HeroKilledEvent where {pres}",
         f"select tick,entindex_victim v,entindex_attacker a,ability_id k,health_lost d,victim_health_max m from DamageEvent where victim_class=1 and health_lost>0 and ({pres})",
-        f"select tick,{champs} from CCitadelTeam where {camp} and tick in (select max(tick) from CCitadelTeam where {camp} and tick/{CADENCE} in ({','.join(map(str, avant))}) group by tick/{CADENCE})"]}
+        f"select tick,{champs} from CCitadelTeam where {camp} and tick in (select max(tick) from CCitadelTeam where {camp} and tick/{CADENCE} in ({','.join(map(str, avant))}) group by tick/{CADENCE})",
+        *([f'select tick,"m_iTeamNum" t,"m_iLane" l,"CBodyComponent__m_cellX" cx,"CBodyComponent__m_cellY" cy,"CBodyComponent__m_vecX" x,"CBodyComponent__m_vecY" y from CNPC_Trooper where "m_iHealth">0 and tick in ({",".join(waves)})'] if waves else [])]}
+
+
+def lire_waves(bilan, sbires):
+    """{"arrivees": {instant: [nom, mètres, seconde] de la première structure où une de tes waves arrive à temps, ou None}, "films": {instant: une image des sbires toutes les deux secondes}}.
+    Un instant sans aucun sbire relevé n'y est pas : on ne sait pas."""
+    par_tick = {}
+    for q in sbires:
+        if None not in (q.get(c) for c in ("t", "l", "cx", "cy", "x", "y")):
+            par_tick.setdefault(q["tick"], []).append((q["t"] - 2 == bilan["equipe"], q["l"], *analyse.sur_carte(q["cx"] * 512 + q["x"] - 32768, q["cy"] * 512 + q["y"] - 32768)))
+    a = lambda s: par_tick.get(horloge(bilan, s)[0] * CADENCE, ())
+    rayon, arrivees = ARRIVEE * analyse.UNITES_PAR_METRE / (2 * analyse.CARTE), {}
+    for t, cibles in a_juger(bilan).items():
+        vues = [(s, nom, metres) for x, y, nom, lane, metres, de, fin in cibles for s in range(de, fin + 1, 2)
+                if sum(nous and l == LANES[lane] and math.dist((x, y), (u, v)) <= rayon for nous, l, u, v in a(s)) >= SBIRES]
+        if vues or any(a(s) for *_, de, fin in cibles for s in range(de, fin + 1, 2)):
+            arrivees[str(t)] = [min(vues)[1], min(vues)[2], min(vues)[0]] if vues else None
+    chiffres = "0123456789abcdefghijklmnopqrstuvwxyz"
+    def signe(nous, x, y):
+        x, y = (min(1295, max(0, round(v * 1295))) for v in (x, y))
+        return ("n" if nous else "e") + "".join(chiffres[n] for n in (x // 36, x % 36, y // 36, y % 36))
+    return {"arrivees": arrivees, "films": {str(t): ["".join(signe(nous, x, y) for nous, _, x, y in a(s)) for s in l] for t, l in scenes(bilan).items()}}
+
+
+def completer(bilan, fichiers, noms, classes):
+    """Ce que le replay ajoute au bilan : une ligne par mort, et les waves s'il fallait les lire."""
+    return {"replay": lire(bilan, fichiers[:4], noms, classes),
+            **({"waves": lire_waves(bilan, [json.loads(l) for l in decompresser(fichiers[4]).decode().splitlines()])} if len(fichiers) > 4 else {})}
 
 
 def numero(nom):

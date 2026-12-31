@@ -9,6 +9,7 @@ from pathlib import Path
 
 import coach
 import langue
+import recit
 import traduction
 
 ICI = Path(__file__).resolve().parent
@@ -47,6 +48,23 @@ class Dictionnaire(unittest.TestCase):
             "À 3 contre 5. Vous aviez 13 % de chances de le gagner : vous étiez moins nombreux. 3 morts chez vous, 0 chez eux.":
                 "3 against 5. You had a 13% chance of winning it: you were outnumbered. 3 deaths on your side, 0 on theirs.",
             "de 25:00 à 30:00, vos 3\u202f200 souls de retard deviennent 3\u202f900 d'avance.": "from 25:00 to 30:00, your 3,200 soul deficit turns into a 3,900 soul lead."})
+
+    def test_les_reviews_n_ont_plus_de_francais(self):
+        """Les phrases composées, sur beaucoup de scènes inventées : la partie d'exemple n'en montre que quelques-unes."""
+        commun = dict(cote=30, metres=60, avec=50, prises=["Walker", "Guardian"], secondes=20, manque=2, duree=40, plus=2, vie=33)
+        raisons = [[], *([a] for a in recit.CONTRE), *([a, b] for a in recit.CONTRE for b in recit.CONTRE if a != b)]
+        choix = [{"genre": g, "bien": g in ("combat_arrache", "combat_rejoint", "combat_evite", "avance_prise"), "heure": 700, "note": 2, **commun, "nous": 2, "eux": 3, "total": t, "vies": v, "tues": m, "perdus": n,
+                  "raisons": r, "atouts": r, "suite": s, "cause": c, "scene": {"par": "Haze", "retours": [30, 42], "eux": ["Haze", "Ivy"][:1 + i % 2], "allies": [[(30, 80)[i % 2], "Seven"]], "vie": (40, 90)[i % 2], "equipe": -6000, "riche": ["Haze", 20000, 12000] if i % 2 else None, "souls": [9000, 11000], "tueur": ["Haze", 2, 2 + i % 2], "premier": True}, "plan": {"allie": ["Seven", 70], "cibles": [[.5, .5, "walker", 130]]}, **w}
+                 for g in ("mauvais_combat", "combat_gache", "combat_arrache", "combat_sans_toi", "combat_rejoint", "combat_evite", "avance_prise", "avance_perdue", "poursuite", "seul_a_moins", "carte_ouverte")
+                 for i, r in enumerate(raisons) for t, v, m, n, s, c, w in [(([2, 3], [4, 5])[i % 2], ((50, 90), (100, 60))[i % 2], i % 3 + 1, i % 2, ("base", "trajet")[i % 2], ("blesse", "seul")[i % 2], ({}, {"wave": ["guardian", 90, 965]})[i % 2])]]
+        choix = [c | recit.raconter_choix(c) for c in choix]
+        faits = {k: (n, x, y) for k in recit.SALUER for n, x, y in [(1, 900, .4)]} | {"morts": (1, 6, 2)}
+        phases = [recit.raconter_phases({"phases": [[540, 1200, {**faits, "souls": (11, 100, 900)}]] * 3}, [c], []) for c in choix]
+        phases += [recit.raconter_phases({"phases": [[540, 1200, {k: (1, 9000, 40) for k in (k, "souls")} | {"morts": (9, 0, 2)}]] * 3}, [], []) for k in recit.SALUER]
+        francais = lambda t: langue.FRANCAIS.search(re.sub(r"\bon\b", "", t))
+        reste = {t for l in phases for f in l for x in f["bien"] + f["moins"] for t in [self.d.traduire(x["texte"])] if francais(t)}
+        reste |= {t for c in choix for k in ("titre", "texte", "conseil") for t in [self.d.traduire(c[k])] if t and francais(t)}
+        self.assertEqual(reste, set())
 
     def test_ce_qui_n_est_pas_connu_reste_en_francais(self):
         self.verifier({"Un texte jamais écrit nulle part.": "Un texte jamais écrit nulle part.", "Haze": "Haze", "": "", "12:34": "12:34"})
