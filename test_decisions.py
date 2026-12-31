@@ -175,6 +175,62 @@ class Moments(unittest.TestCase):
             self.assertNotIn("vies", m.get("raisons", ()))
 
 
+class ConsigneTenue(unittest.TestCase):
+    """À la partie suivante : la consigne a-t-elle été suivie, chaque fois qu'elle pouvait l'être ?"""
+    def situations(self, sujet, trouves=(), changer=lambda f: None, **quoi):
+        f = fil(**quoi)
+        changer(f)
+        return decisions.situations(f, list(trouves))[sujet]
+
+    def test_rien_ne_s_est_presente(self):
+        self.assertEqual(decisions.situations(fil(), []), {"vies": [], "seul": [], "structure": []})
+        self.assertIsNone(decisions.situations(None, []))
+
+    def test_la_vie_basse(self):
+        ailleurs = (0, 0)
+        def bas(jusqua, combat):
+            def changer(f):
+                for t in range(700, jusqua):
+                    f.vies[0][t] = 30
+                if combat:
+                    for t in range(730, 800):
+                        f.lieux[6][t], f.activites[0][t] = ailleurs, decisions.COMBAT
+            return changer
+        lieux = {0: ailleurs}
+        self.assertEqual(self.situations("vies", changer=bas(740, False), lieux=lieux), [[700, True]])
+        self.assertEqual(self.situations("vies", changer=bas(800, True), lieux=lieux), [[700, False]])
+        self.assertEqual(self.situations("vies", changer=lambda f: (bas(800, True)(f), [f.lieux[6].__setitem__(t, ailleurs) for t in range(705, 800)], [f.activites[0].__setitem__(t, 1) for t in range(705, 800)]), lieux=lieux), [])  # rattrapé tout de suite : pas de choix
+
+    def test_seul_chez_eux(self):
+        def aller(secondes):
+            return lambda f: [f.lieux[0].__setitem__(t, (B[0] * .6, B[1] * .6)) for t in range(700, 700 + secondes)]
+        for secondes, attendu in ((3, []), (8, [[700, True]]), (15, []), (40, [[700, False]])):  # entre 10 et 20 s, on ne tranche pas
+            self.assertEqual(self.situations("seul", changer=aller(secondes)), attendu, secondes)
+
+    def test_un_choix_rate_compte_une_seule_fois(self):
+        rate = {"genre": "seul_a_moins", "bien": False, "t": 730}
+        aller = lambda f: [f.lieux[0].__setitem__(t, (B[0] * .6, B[1] * .6)) for t in range(700, 740)]
+        self.assertEqual(self.situations("seul", [rate], aller), [[730, False]])
+
+    def partie(self, n, **quoi):
+        return {"id": n, "date": n, "comptee": True, "morts": [], "tenir": {"vies": [[700, True], [900, False]], "seul": [], "structure": []}} | quoi
+
+    def test_seulement_ce_qui_se_verifie(self):
+        def avant(sujet, variante):
+            return lambda b: {"id": b["id"], "heros": "Violet", "mesures": {}, "choix": [{"genre": "poursuite", "bien": False, "note": 2, "variante": variante}],
+                              "essentiel": {"choix": 0, "consignes": [{"sujet": sujet, "de": "choix", "phrase": "…", "choix": 0}]}}
+        a, b = self.partie(1), self.partie(2)
+        t = relecture.tenue(b, [a, b], avant("vies", "traine"))
+        self.assertEqual((t["avant"]["id"], t["faits"]), (1, {"vies": [[700, True], [900, False]]}))
+        self.assertIsNone(relecture.tenue(b, [a, b], avant("vies", "allie_bas")))  # la vie d'un allié
+        self.assertIsNone(relecture.tenue(b, [a, b], avant("souls", None)))
+        self.assertIsNone(relecture.tenue(b, [a, b], avant("seul", "repars")))  # jamais seul chez eux : rien à dire
+        self.assertIsNone(relecture.tenue(a, [a, b], avant("vies", "traine")))  # la première partie
+        self.assertIsNone(relecture.tenue(b, [a | {"comptee": False}, b], avant("vies", "traine")))
+        mort = {"seconde": 1200, "verdict": {"genre": "evitable"}}
+        self.assertEqual(relecture.tenue(b | {"morts": [mort]}, [a, b], avant("seul", "repars"))["faits"], {"seul": [[1200, False]]})
+
+
 class UnSeulVerdict(unittest.TestCase):
     def accorder(self, genre, verdict, **mort):
         morts = [{"seconde": 1000, "erreurs": ["inferiorite"], "verdict": {"genre": verdict}, **mort}]

@@ -49,8 +49,10 @@ def avec_les_waves(b):
         moments.append(m)
     retires = sum(impossible(t) for t, _ in b.get("occasions") or ())
     fautes = b.get("fautes") and {s: n - retires * (s == "structure") for s, n in b["fautes"].items() if n - retires * (s == "structure") > 0}
-    c = b.get("chronique")
-    return {**{k: v for k, v in b.items() if k != "waves"}, "moments": moments, "fautes": fautes, "waves_lues": True,
+    c, tenir = b.get("chronique"), b.get("tenir")
+    if tenir:
+        tenir = {**tenir, "structure": [x for x in tenir["structure"] if x[1] or not impossible(x[0])]}
+    return {**{k: v for k, v in b.items() if k != "waves"}, "moments": moments, "fautes": fautes, "waves_lues": True, "tenir": tenir,
             "morts": [{k: rangs.get(v) if k == "choix" else v for k, v in m.items()} for m in b["morts"]],
             "chronique": c and {**c, "combats": [{**f, "occasions": []} if f.get("occasions") and impossible(f["fin"]) else f for f in c["combats"]]}}
 
@@ -178,6 +180,33 @@ def rappel(bilan, bilans=()):
     return [len(bilan["risques"]), *max(bilan["risques"], key=lambda r: r[2] - r[1])] if montre else None
 
 
+VERIFIABLES = {None: ("seul", "structure"), "toi_bas": ("vies",), "traine": ("vies",), "repars": ("seul",), "a_portee": ("structure",), "ouverte": ("structure",)}  # par variante de la consigne : la vie d'un allié ne se vérifie pas
+
+
+def tenue(bilan, bilans, revoir):
+    """La consigne de la partie d'avant, et les fois où cette partie-ci permettait de la suivre : {avant, faits: {sujet: [[instant, oui ou non]]}}, ou None.
+    None aussi quand la situation ne s'est pas présentée, ou quand les données ne peuvent pas répondre : rien n'est dit.
+    avant : de quoi choisir, comme la page l'a fait, la consigne montrée (la première que le joueur n'avait pas refusée). revoir : relire une partie."""
+    tenir = bilan.get("tenir")
+    precedentes = [b for b in bilans if b["comptee"] and b["id"] != bilan["id"] and b["date"] < bilan["date"]]
+    if not bilan.get("comptee") or not tenir or not precedentes:
+        return None
+    faits = {s: list(l) for s, l in tenir.items()}
+    for m in bilan["morts"]:  # une mort évitable est un choix raté : elle compte aussi
+        if (m.get("verdict") or {}).get("genre") == "evitable" and m.get("choix") is None and all(abs(t - m["seconde"]) > 45 for t, ok in faits["seul"] if not ok):
+            faits["seul"] = sorted([*faits["seul"], [m["seconde"], False]])
+    if not any(faits.values()):
+        return None
+    p = max(precedentes, key=lambda b: b["date"])
+    p = revoir(p)
+    l = [{"sujet": c["sujet"], "phrase": c["phrase"], "mesure": c.get("mesure"), "choix": c["choix"],
+          "verifiable": c["de"] == "choix" and c["sujet"] in VERIFIABLES.get(p["choix"][c["choix"]].get("variante"), ()) and bool(faits[c["sujet"]])} for c in p["essentiel"]["consignes"]]
+    if not any(c["verifiable"] for c in l):
+        return None
+    return {"avant": {"id": p["id"], "heros": p["heros"], "mesures": p["mesures"], "essentiel": {"choix": p["essentiel"]["choix"], "consignes": l}, "choix": [{k: c.get(k) for k in ("genre", "bien", "note")} for c in p["choix"]]},
+            "faits": {c["sujet"]: faits[c["sujet"]] for c in l if c["verifiable"]}}
+
+
 def essentiel(choix, morts, histoire, habitude=None, poche=None):
     """Ce qu'il faut voir d'abord : {choix, mort, consignes}. La scène et la mort suivent la première consigne."""
     liste = consignes(choix, morts, histoire, habitude, poche)
@@ -201,8 +230,9 @@ def sans_double(histoire, choix):
     return histoire
 
 
-def relire(bilan, regles, images, direct_vu=(), bilans=()):
-    """Tout ce que la page montre d'une partie finie. Ce qui a été vu en direct est plus précis : on s'en sert. bilans : ses autres parties, pour savoir ce qui revient."""
+def relire(bilan, regles, images, direct_vu=(), bilans=(), suite=True):
+    """Tout ce que la page montre d'une partie finie. Ce qui a été vu en direct est plus précis : on s'en sert. bilans : ses autres parties, pour savoir ce qui revient.
+    suite : dire aussi si la consigne de la partie d'avant a été tenue."""
     classes = images.get("classes", {})
     bilan = avec_la_minimap(avec_les_sorts(avec_les_waves(bilan), classes))
     noms_des_objets, pouvoirs = {replay.numero(c): v for c, v in classes.items() if c.startswith("upgrade_")}, bilan.get("pouvoirs") or []
@@ -233,8 +263,9 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
     if histoire and bilan.get("fautes") is not None and not rates:  # aucun choix raté : rien à corriger, sauf une phase vraiment en retard
         histoire["lignes"] = [l for l in histoire["lignes"] if l["nom"] != "À travailler"]
         pistes = {"lignes": [{"nom": "À travailler", **l} for f in phases for l in f["moins"] if l.get("mesure")]}
-    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "farm", "replay", "waves", "sorts", "pouvoirs", "minimap", "achats", "equipe")}, "occasions": len(bilan.get("occasions") or ()), "replay": True if "replay" in bilan else None, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
-            "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "phases": phases, "rappel": rappel(bilan, bilans) if bilan.get("comptee") else None, "essentiel": essentiel(choix, morts, pistes, habitudes(bilan, bilans), achats.consigne(bilan) if bilan.get("comptee") else None), "farm_lu": recit.raconter_farm(bilan), "achats_lus": achetes, "icones": icones}
+    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "tenir", "farm", "replay", "waves", "sorts", "pouvoirs", "minimap", "achats", "equipe")}, "occasions": len(bilan.get("occasions") or ()), "replay": True if "replay" in bilan else None, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
+            "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "phases": phases, "rappel": rappel(bilan, bilans) if bilan.get("comptee") else None, "essentiel": essentiel(choix, morts, pistes, habitudes(bilan, bilans), achats.consigne(bilan) if bilan.get("comptee") else None), "farm_lu": recit.raconter_farm(bilan), "achats_lus": achetes, "icones": icones,
+            "tenue": tenue(bilan, bilans, lambda b: relire(b, regles, images, (), bilans, False)) if suite else None}
 
 
 def resumer(bilan, suivis, derniere=None):

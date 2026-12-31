@@ -6,7 +6,7 @@ import statistics
 import achats
 from communs import Erreur, horodatage
 
-VERSION = 31              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 32              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -468,6 +468,7 @@ def juger_les_choix(info, moi, trajets, lieux, noms, combats, chutes):
     trouves, risques = decisions.trouver(fil)
     ratees = [[m["t"], m["occasions"]] for m in trouves if "occasions" in m]
     reproches = [(m["heure"] - 1, m.get("fin", m["heure"]) + 5 * ("fin" in m)) for m in trouves if not m["bien"]]
+    tenir = decisions.situations(fil, trouves)
     moments = decisions.moments(fil, trouves=trouves)
     for m in moments:
         nommer(m["plan"]["film"])
@@ -477,7 +478,7 @@ def juger_les_choix(info, moi, trajets, lieux, noms, combats, chutes):
         s |= {k: noms.get(s[k], "?") for k in ("par",) if s.get(k)} | {k: [noms.get(s[k][0], "?"), *s[k][1:]] for k in ("tueur",) if s.get(k)}
         s |= {"eux": [noms.get(h, "?") for h in s["eux"]], "allies": [[v, noms.get(h, "?")] for v, h in s["allies"]]} if "eux" in s else {}
         s |= {"venus": [noms.get(h, "?") for h in s["venus"]]} if "venus" in s else {}
-    return {"moments": moments, "reproches": reproches, "occasions": ratees, "risques": risques, "fautes": decisions.compter(trouves) if fil else None, "farm": decisions.farmer(fil)}
+    return {"moments": moments, "reproches": reproches, "occasions": ratees, "risques": risques, "tenir": tenir, "fautes": decisions.compter(trouves) if fil else None, "farm": decisions.farmer(fil)}
 
 
 def a_heros_egal(noms, moi, mesure, valeurs):
