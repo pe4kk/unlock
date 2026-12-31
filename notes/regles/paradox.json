@@ -8,6 +8,7 @@
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1030, "quoi": "les héros faits pour ça"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1110, "quoi": "seul, on te trouve"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 715, "quoi": "demander à un allié"}, {"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 557, "quoi": "rejoindre l'équipe par le téléporteur"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2185, "quoi": "pourquoi se cacher"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1385, "quoi": "faire peur sans se montrer"}],
   "groupe": "Placement",
   "niveau": "general",
+  "phase": ["mid"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes seul sur un côté : ils viennent à plusieurs.", "vue": [0.42, 0.45, 0.85], "pions": [["toi", 0.15, 0.46], ["ennemi", 0.21, 0.34], ["ennemi", 0.27, 0.4], ["ennemi", 0.26, 0.48]], "fleches": [["ennemi", 0.235, 0.4, 0.18, 0.44]]}, {"ton": "bien", "legende": "Rôde entre le centre et la lane, près d’un allié.", "vue": [0.42, 0.52, 0.85], "zones": [["toi", 0.33, 0.57, 0.09]], "pions": [["toi", 0.31, 0.56], ["allie", 0.41, 0.6], ["ennemi", 0.13, 0.5]], "fleches": [["toi", 0.275, 0.55, 0.17, 0.512]]}]},
   "quand": [{"allies": [0, 0], "lieu": ["lane"], "minute": [10, null]}],
   "anciens": ["Ne tiens pas une side lane tout seul", "Reste invisible sur la carte"],
@@ -90,6 +91,7 @@
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 40, "quoi": "la garder pour la wave"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2113, "quoi": "héros et sbires ensemble"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 924, "quoi": "se servir des murs"}],
   "groupe": "Lane",
   "niveau": "general",
+  "phase": ["lane"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu la lances sur un sbire isolé : elle est en cooldown quand la wave arrive.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 71], ["sbire_e", 47, 48], ["sbires_e", 64, 34]], "fleches": [["tir toi", 49, 64, 47.6, 54]], "zones": [["violet", 47, 48, 6]], "textes": [[34, 49, "Isolé"], [78, 35, "La wave"]]}, {"ton": "bien", "legende": "Tu touches toute la wave, et un héros avec.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 71], ["sbires_e", 56, 46], ["sbires_e", 65, 45], ["ennemi", 61, 34, "Haze"]], "fleches": [["tir toi", 52, 64, 56, 54]], "zones": [["violet", 60.5, 42, 12]]}]},
   "anciens": ["Garde ta bombe pour la wave"],
   "revu": "2026-12-22"
@@ -103,6 +105,7 @@
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 33, "quoi": "les deux ensemble"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 88, "quoi": "Carbine puis bombe"}],
   "groupe": "Lane",
   "niveau": "intermediaire",
+  "phase": ["lane"],
   "schema": {"type": "suite", "etapes": [["Haze", "Cible isolée", "En lane"], ["Kinetic Carbine", "Touche à la Carbine", "Recharge ton arme pendant ce temps", "3"], ["Pulse Grenade", "Bombe aussitôt", "Jamais la bombe seule", "1"]]},
   "anciens": ["Bombe et Carbine ensemble"],
   "revu": "2026-12-22"
@@ -116,6 +119,7 @@
   "sources": [{"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 234, "quoi": "tirer sur le Guardian à travers"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 221, "quoi": "il vient de rentrer"}],
   "groupe": "Lane",
   "niveau": "intermediaire",
+  "phase": ["lane"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu tires à découvert : on te répond.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [50, 32], "pions": [["toi", 46, 43], ["sbires", 51, 30], ["ennemi", 60, 20, "Haze"]], "fleches": [["tir toi", 47, 37, 49.5, 15], ["tir ennemi", 57.5, 24, 48.5, 37]]}, {"ton": "bien", "legende": "Derrière ton mur, leurs balles s'arrêtent et les tiennes font plus mal.", "lane": "bleue", "petit": true, "zoom": 1.35, "autour": [50, 32], "pions": [["toi", 49, 51], ["sbires", 52, 24]], "barres": [[42, 33, 57, 33]], "fleches": [["tir toi", 49.3, 42, 49.8, 15]], "textes": [[65, 34, "Ton mur"]]}]},
   "anciens": ["Guardian sans défenseur ? Tire à travers ton mur"],
   "revu": "2026-12-22"
@@ -193,6 +197,7 @@
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 2010, "quoi": "l'envoyer dans le spawn"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1990, "quoi": "attendre d'être groupés"}],
   "groupe": "Combo",
   "niveau": "avance",
+  "phase": ["late"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu sors seul l'affronter devant la base.", "vue": [0.44, 0.84, 0.4], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.45, 0.76], ["ennemi", 0.47, 0.68, "Haze"], ["ennemi", 0.41, 0.69, "Seven"]], "fleches": [["toi", 0.455, 0.735, 0.463, 0.71]]}, {"ton": "bien", "legende": "Depuis ton spawn, le Swap l'amène au milieu des tiens.", "vue": [0.44, 0.84, 0.4], "calques": ["lanes", "structures", "camps"], "pions": [["toi", 0.42, 0.94], ["allie", 0.37, 0.93, "Dynamo"], ["allie", 0.47, 0.945, "Abrams"], ["ennemi", 0.45, 0.8, "Haze"]], "fleches": [["tir toi", 0.43, 0.91, 0.445, 0.835]]}], "film": {"vue": [0.44, 0.84, 0.4], "calques": ["lanes", "structures"], "acteurs": {"toi": ["toi"], "haze": ["ennemi", "Haze"], "seven": ["ennemi", "Seven"], "dynamo": ["allie", "Dynamo"], "abrams": ["allie", "Abrams"]}, "versions": [{"ton": "mal", "depart": {"toi": [0.42, 0.925], "haze": [0.47, 0.725], "seven": [0.41, 0.725]}, "etapes": [{"dit": "Tu sors l'affronter, avant le retour de ton équipe.", "va": {"toi": [0.45, 0.8]}}, {"dit": "Tu te bats dehors, sans personne pour t'aider.", "tirs": [["haze", "toi"], ["seven", "toi"]], "vie": {"toi": 0}}]}, {"ton": "bien", "depart": {"toi": [0.42, 0.925], "haze": [0.47, 0.725]}, "etapes": [{"dit": "Haze entre dans ta base. Reste dans ton spawn.", "va": {"haze": [0.455, 0.8]}}, {"dit": "Tes alliés reviennent : lance ton Swap sur elle.", "saut": {"dynamo": [0.365, 0.91], "abrams": [0.475, 0.92], "toi": [0.455, 0.8], "haze": [0.42, 0.925]}, "tirs": [["toi", "haze", 0, 0.4]]}, {"dit": "Elle arrive au milieu d'eux, et ta base la blesse aussi.", "tirs": [["dynamo", "haze"], ["abrams", "haze"], ["toi", "haze"]], "vie": {"haze": 0}}]}]}},
   "quand": [{"lieu": ["base"], "ultime": true}],
   "anciens": ["En défense de base, ramène-le dans ton spawn"],
@@ -245,6 +250,7 @@
   "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1628, "quoi": "l'entrée du Patron fermée"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1132, "quoi": "contre Victor au Mid Boss"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1072, "quoi": "devant le Walker"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1752, "quoi": "la fosse tenue, deux kills"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1411, "quoi": "un mur avant de frapper la machine"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1585, "quoi": "le mur sur le Rejuvenator"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1618, "quoi": "la bombe dans la fosse"}],
   "groupe": "Objectifs",
   "niveau": "intermediaire",
+  "phase": ["mid", "late"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ils reviennent par la porte pendant que vous tirez.", "decor": "dessus", "murs": [[0, 20, 36, 6], [64, 20, 36, 6]], "pions": [["image", 50, 56, "patron", 1.3], ["toi", 28, 42], ["allie", 72, 44, "Vyper"], ["ennemi", 42, 8, "Holliday"], ["ennemi", 58, 8, "Victor"]], "fleches": [["ennemi", 50, 14, 50, 40]]}, {"ton": "bien", "legende": "Ton mur arrête leurs tirs et les ralentit : vous finissez.", "decor": "dessus", "murs": [[0, 20, 36, 6], [64, 20, 36, 6]], "pions": [["image", 50, 56, "patron", 1.3], ["toi", 28, 42], ["allie", 72, 44, "Vyper"], ["ennemi", 42, 8, "Holliday"], ["ennemi", 58, 8, "Victor"]], "barres": [[37, 23, 63, 23, "Ton mur"]], "fleches": [["tir toi", 34, 46, 43, 52]]}]},
   "anciens": ["Ton équipe finit l'objectif ? Ton mur à l'entrée", "Au Mid Boss : mur sur le Rejuvenator, bombe dans la fosse"],
   "revu": "2026-12-22"

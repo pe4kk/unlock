@@ -12,6 +12,11 @@
       "jour": "2026-12-31",
       "resume": "Deux parties de MikaelS sur Paradox, les patchs de décembre, et une quinzaine de conseils complétés ou corrigés. Les reviews ont été vérifiées sur 268 parties, puis corrigées.",
       "points": [
+        ["Tes achats dans la review", "l'ordre de tes objets, à côté de ce qu'achètent les Eternus avec le même héros, et tes morts avec trop de souls en poche."],
+        ["Les sorts se voient dans les scènes rejouées", "quand le replay a été lu : l'image du sort à côté du héros, et son nom sous la carte."],
+        ["Une question, si tu veux", "sur le moment clé d'une partie récente. Si tu ne pouvais pas faire autrement, ce n'est plus compté comme une erreur."],
+        ["Trouver un conseil plus vite", "deux nouveaux tris : le moment de la partie, et ce qui prouve le conseil."],
+        ["Une panne ne vide plus la page", "si le service qui donne les parties tombe, celles déjà lues restent là, et Unlock réessaie tout seul."],
         ["Les box routes ont leur page", "dans Lane : par équipe et par lane, la route filmée sur la vraie carte, ce que jouent les Eternus, et comment prendre chaque healing bat."],
         ["Un seul point, suivi sur 20 parties", "dans « Profil et objectif » : ton niveau de départ, une cible, un point par partie, et un bilan honnête à la vingtième. Tes tendances sont juste en dessous, et tu peux choisir un autre point."],
         ["Les conseils sont triés et réécrits", "158 deviennent 125, en phrases plus simples. Ceux qui disaient la même chose sont réunis."],

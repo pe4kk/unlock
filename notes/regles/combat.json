@@ -8,6 +8,7 @@
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2210, "quoi": "pas de combat équitable"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 670, "quoi": "jouer avec les autres"}],
   "groupe": "Avant de te battre",
   "niveau": "general",
+  "phase": ["mid", "late"],
   "schema": {"type": "duel", "scenes": [{"ton": "mal", "nous": [["toi", 100]], "eux": [["Haze", 100]], "legende": "Tu prends un duel à égalité : tu peux le perdre."}, {"ton": "bien", "nous": [["toi", 100], ["Dynamo", 100], ["Abrams", 100]], "eux": [["Haze", 100]], "legende": "Trois contre un : engage."}]},
   "quand": [{"allies": [1, null], "ecart": [2, null], "minute": [9, null]}, {"raison": ["nombre"], "allies": [1, null]}],
   "anciens": ["Ne cherche jamais un combat équitable"],
@@ -99,6 +100,7 @@
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 870, "quoi": "toute l'équipe en armure"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 2015, "quoi": "enlever les effets"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 890, "quoi": "ce que ça leur coûte"}],
   "groupe": "Achats",
   "niveau": "intermediaire",
+  "phase": ["mid", "late"],
   "schema": {"type": "choix", "lignes": [["Haze", "Ses balles te tuent", "Plated Armor", "Dévie une partie de ses balles"], ["Bullet Dance", "Son ult te tue", "Metal Skin", "Ses balles ne te font plus rien"], ["signe eclair", "Beaucoup d'effets sur toi", "Dispel Magic", "Enlève tout, sauf les ults"]]},
   "anciens": ["Un ennemi domine la partie ? Protégez-vous tous"],
   "revu": "2026-12-22"
@@ -112,6 +114,7 @@
   "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1507, "quoi": "rester sous l'ult de Seven"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1132, "quoi": "éviter l'ult de Victor"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 939, "quoi": "Victor à 1 point de vie : non"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 1455, "quoi": "rentrer à l'abri"}],
   "groupe": "Pendant le combat",
   "niveau": "general",
+  "phase": ["mid", "late"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes échanger des tirs sous l'ult de Seven.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "zones": [["mal", 60, 42, 19, "Son ult"]], "pions": [["toi", 54, 56, null, null, 40], ["ennemi", 62, 38, "Seven"]], "fleches": [["tir toi", 56, 51, 60, 44]]}, {"ton": "bien", "legende": "Tu sors de la zone, et tu reviens quand c'est fini.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "zones": [["mal", 60, 42, 19, "Son ult"]], "pions": [["toi", 44, 73, null, null, 85], ["ennemi", 62, 38, "Seven"]], "fleches": [["toi", 50, 62, 46, 69]]}]},
   "quand": [{"tueur": ["Ivy"], "minute": [8, null]}],
   "anciens": ["Leur gros ult est lancé ? Sors, puis reviens", "Tu entends l'ult d'Ivy : rentre dans un bâtiment"],
@@ -180,6 +183,7 @@
   "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1635, "quoi": "laisser le tank"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 450, "quoi": "Haze d'abord"}],
   "groupe": "Pendant le combat",
   "niveau": "intermediaire",
+  "phase": ["mid", "late"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu tires sur Abrams, et Haze te tue.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 70, null, null, 40], ["ennemi", 56, 50, "Abrams", null, 85], ["ennemi", 69, 38, "Haze", null, 90]], "fleches": [["tir toi", 51.5, 64, 54.5, 56], ["tir ennemi", 66, 42, 53, 66]]}, {"ton": "bien", "legende": "Haze d'abord : elle tombe en quelques balles.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 70, null, null, 75], ["ennemi", 56, 50, "Abrams", null, 90], ["ennemi", 69, 38, "Haze", null, 25]], "fleches": [["tir toi", 54, 65.5, 66, 42.5]]}]},
   "anciens": ["Vise les fragiles, pas celui qui encaisse"],
   "revu": "2026-12-22"
@@ -193,6 +197,7 @@
   "sources": [{"titre": "Why You Keep Losing Games (DuckFilms)", "video": "YUPVyxAro2Q", "seconde": 47, "quoi": "la règle des retours"}, {"titre": "Why You Keep Losing Games (DuckFilms)", "video": "YUPVyxAro2Q", "seconde": 260, "quoi": "acheter de la défense"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 415, "quoi": "presque toute l'équipe est concernée"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 597, "quoi": "protéger ta vie"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 2272, "quoi": "une poursuite seul, partie perdue"}],
   "groupe": "Avant de te battre",
   "niveau": "intermediaire",
+  "phase": ["mid", "late"],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Le plus riche entre seul dans leur jungle.", "vue": [0.72, 0.4, 0.5], "pions": [["toi", 0.7, 0.35], ["ennemi", 0.62, 0.3], ["ennemi", 0.7, 0.26], ["ennemi", 0.79, 0.31]]}, {"ton": "bien", "legende": "Tu y entres avec ton équipe.", "vue": [0.72, 0.4, 0.5], "pions": [["toi", 0.7, 0.38], ["allie", 0.64, 0.4], ["allie", 0.76, 0.4], ["ennemi", 0.62, 0.3], ["ennemi", 0.7, 0.26]]}]},
   "anciens": ["Tu es le plus riche ? Ta mort coûte plus cher"],
   "revu": "2026-12-22"

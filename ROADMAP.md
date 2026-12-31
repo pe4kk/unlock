@@ -26,7 +26,8 @@ Ils ont tout essayé le 28 décembre. Leurs bugs sont corrigés ; voici ce qu'il
 3. **Te comparer au même héros, à ton niveau**, au lieu de tes coéquipiers : un support ne frappe pas les structures comme un carry.
 4. **Une vraie page pour plus de héros** : quand se battre, premiers objets, à quoi sert chaque compétence.
 5. **Des chances plus claires** : « à 2 contre 1, 4 % de chances » ne se comprend pas sans explication.
-6. Ensuite : des images de l'avertissement de Windows et du réglage Steam, la durée de la pop-up dans les Paramètres, les achats, le partage.
+6. Ensuite : des images de l'avertissement de Windows et du réglage Steam, la durée de la pop-up dans les Paramètres, le partage.
+   Les achats sont dans la page d'une partie depuis le 31 décembre (`achats.py`).
 
 Refusé pour l'instant : demander une clé Gemini aux joueurs. En Europe, les conditions connues de Google imposent la version payante pour une application
 proposée au public, et la clé d'un joueur n'a pas à servir au projet.

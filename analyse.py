@@ -3,9 +3,10 @@ import bisect
 import math
 import statistics
 
+import achats
 from communs import Erreur, horodatage
 
-VERSION = 27              # à augmenter quand les calculs changent : les parties sont alors refaites
+VERSION = 28              # à augmenter quand les calculs changent : les parties sont alors refaites
 UNITES_PAR_METRE = 39.37  # le moteur Source compte en pouces
 CARTE = 10752             # rayon de la carte, en unités du jeu
 RAYON = 35                # mètres : 90 % des tueurs sont plus près que ça
@@ -559,6 +560,7 @@ def analyser(partie, compte, noms):
         "deplacements": deplacements(moi, trajets, duree),
         "chronique": chronique,
         "degats_subis": degats_subis(info, moi["player_slot"], noms),
+        "achats": achats.relever(moi, duree),
         "phases": phases(info, moi), "mesures": mesures, **choix,
         "morts": [{**m, "temps": horodatage(m["seconde"]),
                    "autour": [[noms.get(h, "?"), *reste] for h, *reste in m["autour"]],

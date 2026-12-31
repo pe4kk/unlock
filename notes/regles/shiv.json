@@ -9,6 +9,7 @@
   "details": "C'est le moment où Shiv est le plus fort, et ça ne dure pas : il ralentit en milieu de partie, puis revient vers 30 à 40 min grâce à son ult. À très haut rang, 95 % des Shiv montent cette compétence au maximum en premier.",
   "groupe": "Début de partie",
   "niveau": "general",
+  "phase": ["lane"],
   "schema": {"type": "suite", "etapes": [["Serrated Knives", "Tes points ici d’abord", "", "1"], ["vague", "Reste près de ta lane", "Waves, caisses et petits camps"], ["Haze", "Couteaux au maximum", "Attaque ceux qui viennent"]]},
   "revu": "2026-12-22"
  },
@@ -57,6 +58,7 @@
   "details": "Sans ton ult, Shiv sert à peu de chose au Rift, selon arkii. Il encaisse bien, mais il n'est pas fait pour rester devant.",
   "groupe": "Combat",
   "niveau": "intermediaire",
+  "phase": ["mid", "late"],
   "schema": {"type": "suite", "etapes": [["signe coeur", "Attends à l’abri", "Vie pleine, couteaux prêts"], ["Abrams", "Un allié prend le Rift", "Quelqu’un de solide"], ["Killing Blow", "Entre pour finir", "Quand ils sont blessés", "4"]]},
   "revu": "2026-12-22"
  },

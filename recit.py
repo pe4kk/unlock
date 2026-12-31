@@ -553,7 +553,8 @@ def monter(film, vue):
     rang = {k: n for n, k in enumerate(gardes)}
     def dedans(s):  # les sbires : un signe pour le camp, puis x et y
         return "".join(s[i:i + 5] for i in range(0, len(s), 5) if la(int(s[i + 1:i + 3], 36) / 1295, int(s[i + 3:i + 5], 36) / 1295))
-    return {**film, **({"sbires": [dedans(s) for s in film["sbires"]]} if film.get("sbires") else {}), "joueurs": [film["joueurs"][k] for k in gardes],
+    noms = {film["joueurs"][k][0]: rang[k] for k in gardes}
+    return {**film, **({"sorts": [[t, noms[h], n] for t, h, n in film["sorts"] if h in noms]} if film.get("sorts") else {}), **({"sbires": [dedans(s) for s in film["sbires"]]} if film.get("sbires") else {}), "joueurs": [film["joueurs"][k] for k in gardes],
             "morts": [[t, rang[k], x, y, film["joueurs"][q][0] if q is not None else None] for t, k, x, y, q in morts if k in rang],
             "prises": [[t, n, nous, ("jaune", "bleue", "verte")[l] if l is not None else None] for t, n, nous, l in film["prises"]]}
 

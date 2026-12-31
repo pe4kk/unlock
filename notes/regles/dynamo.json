@@ -44,6 +44,7 @@
   "details": "Après un combat gagné, ton équipe peut ainsi enchaîner sur le Mid Boss sans rentrer. Vérifie d'abord qu'ils ne peuvent pas revenir vite.",
   "groupe": "Objectifs",
   "niveau": "general",
+  "phase": ["mid", "late"],
   "schema": {"type": "suite", "etapes": [["Rejuvenating Aurora", "Lance le soin", "Tes alliés restent près de toi"], ["Melee Charge", "Frappe en mêlée", "Sans tirer"], ["rejuvenator", "Pas besoin de rentrer", "Vous gardez l'avantage"]]},
   "revu": "2026-12-22"
  },
@@ -56,6 +57,7 @@
   "details": "Quand il vient d'être prêt et que ta wave est poussée, Midlock va aussi l'utiliser dans une autre lane, si son allié peut tenir seul.",
   "groupe": "Attaquer",
   "niveau": "general",
+  "phase": ["mid", "late"],
   "schema": {"type": "suite", "etapes": [["Haze", "Leur carry est à portée", "Ton équipe peut tirer dessus"], ["Singularity", "Lance l'ult", "Même sur une seule cible"], ["signe croix", "Ils ne sont plus que cinq", "Allez prendre un objectif"]]},
   "revu": "2026-12-22"
  },
@@ -69,6 +71,7 @@
   "details": "Yinliner, 1er en Amérique, l'appelle la meilleure des améliorations dans son build du 21 décembre. Face aux objets du même prix achetés au même moment, en décembre 2026 : 56,5 % contre 54,1 % aux rangs Emissary et Oracle (24 811 achats), 58,1 % contre 57,4 % à très haut rang (3 034, écart trop petit pour conclure). Un indice, pas une preuve.",
   "groupe": "Objets",
   "niveau": "intermediaire",
+  "phase": ["mid"],
   "schema": {"type": "suite", "etapes": [["Duration Extender", "Duration Extender", "Vers 18 min"], ["Superior Duration", "Superior Duration", "Vers 25 min"], ["Singularity", "Un ult plus long", "Ton équipe a le temps de tirer"]]},
   "revu": "2026-12-22"
  }

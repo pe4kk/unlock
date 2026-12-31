@@ -9,7 +9,7 @@ faible, te fixe un objectif et apprend des vidéos YouTube. La suite prévue est
 
 **À voir en ligne, même sur téléphone : <https://pe4kk.github.io/unlock/>**
 Donne-y ton pseudo Steam : tes parties sont analysées dans ton navigateur, et y restent. Ton pseudo ne sert qu'à demander tes parties à deadlock-api.com. Si tu colles un lien Steam personnalisé (`/id/nom`), un service en ligne (Cloudflare) demande à Steam à quel joueur il correspond, sans rien garder à ton sujet.
-Seulement si tu actives le partage dans les Paramètres, tes avis sur les consignes et tes réglages passent par un service en ligne (Cloudflare) pour te suivre sur tes appareils.
+Seulement si tu actives le partage dans les Paramètres, tes avis sur les consignes, tes réponses aux questions et tes réglages passent par un service en ligne (Cloudflare) pour te suivre sur tes appareils.
 
 ## Installation (Windows)
 
