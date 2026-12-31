@@ -106,7 +106,7 @@ def points(faits):
             pass  # échangée, perdue à plusieurs, ou rien ne le prouve : pas une erreur de placement
         elif allies == 0 and f.get("chez_eux") and (ennemis or verdict):
             dire("isolee", f"Seul contre {ennemis} chez eux" if ennemis > 1 else "Seul en zone ennemie",
-                 "Compté 10 s avant ta mort, quand tu pouvais encore partir. Avant d'avancer, vérifie qu'un allié peut venir t'aider.")
+                 "Compté 10 s avant ta mort. Avance seulement si un allié peut te rejoindre.")
     if f.get("souls", 0) >= 1600 and f.get("part_souls", 0) >= 15:
         dire("souls20", f"{milliers(f['souls'])} souls non dépensées", "Achète avant de repartir te battre.")
     if duree > 15 and 0 < f.get("vie", 100) < 40 and f.get("verdict") != "echangee":  # rester avec peu de vie a payé cette fois

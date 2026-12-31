@@ -43,9 +43,11 @@ Good to know:
 
 - The pop-up arrives **about 35 seconds after the death**: that is the delay of the spectator broadcast.
 - It never takes the mouse or the keyboard, and goes away by itself. To turn it off or move it: the Settings.
-- Some games aren't broadcast. They are analysed afterwards, as usual.
-- It only talks about what has already happened to you, never about where enemies are now. Valve hasn't published a clear rule on
-  this kind of tool: it's up to you whether to use it in ranked games.
+- **Many games aren't broadcast**: on 31 December 2026, about one in three was, out of 27 tried. Without a broadcast there is no
+  pop-up; the game is analysed afterwards, as usual.
+- It only talks about what has already happened to you, never about where enemies are now. Valve hasn't published a rule on
+  this kind of tool for Deadlock (checked on 31 December 2026), and the Steam agreement lets it act against anything that gives an unfair
+  advantage. Nobody can promise zero risk: it's up to you, especially in ranked games.
 
 ## What it does
 

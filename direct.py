@@ -39,10 +39,10 @@ REQUETES = {
     "joueurs": 'SELECT tick, entity_index AS id, "m_steamID" AS steam, "m_iTeamNum" AS equipe, "m_hHeroPawn" AS pion, '
                + ", ".join(f"{GLOBAL.format(c)} AS {nom}" for c, nom in (
                    ("m_nHeroID", "heros"), ("m_iGoldNetWorth", "valeur"), ("m_iObjectiveDamage", "structures"),
-                   ("m_iPlayerKills", "kills"), ("m_iPlayerAssists", "assists"), ("m_bAlive", "vivant"),
+                   ("m_iHealthMax", "vie_max"), ("m_iPlayerKills", "kills"), ("m_iPlayerAssists", "assists"), ("m_bAlive", "vivant"),
                    ("m_bUltimateTrained", "ultime"), ("m_flUltimateCooldownEnd", "ultime_fin")))
                + f", {SECONDE.format(GLOBAL.format('m_iGold'))} AS souls FROM CCitadelPlayerController",
-    "pions": 'SELECT tick, entity_index AS id, "m_iMaxHealth" AS vie_max, "m_flDeathTime" AS mort, '
+    "pions": 'SELECT tick, entity_index AS id, "m_flDeathTime" AS mort, '
              + ", ".join(f'"CBodyComponent__{c}" AS {nom}' for c, nom in (
                  ("m_cellX", "cx"), ("m_cellY", "cy"), ("m_vecX", "x"), ("m_vecY", "y")))
              + f', {SECONDE.format(chr(34) + "m_iHealth" + chr(34))} AS vie FROM CCitadelPlayerPawn',
@@ -120,7 +120,7 @@ class Suivi:
         self.steam, self.debut = compte + STEAM64, 0
         self.joueurs = {}                 # numéro du joueur : sa dernière ligne
         self.passe = defaultdict(list)    # numéro du joueur : toutes ses lignes
-        self.lieux = defaultdict(list)    # numéro du pion : (tick, x, y, part de vie)
+        self.lieux = defaultdict(list)    # numéro du pion : (tick, x, y, vie)
         self.heures = {}                  # numéro du pion : heure de sa dernière mort, pour le serveur
         self.kills = {}                   # (tick, victime) : tueur
         self.vus = defaultdict(int)       # dernier tick reçu par source
@@ -144,7 +144,7 @@ class Suivi:
                 self.heures[l["id"]] = l["mort"]
             if l["vie"] is not None and l["cx"] is not None and (not passe or tick > passe[-1][0]):
                 passe.append((tick, l["cx"] * 512 + l["x"] - 32768, l["cy"] * 512 + l["y"] - 32768,
-                              l["vie"] / l["vie_max"] if l["vie_max"] else 0))
+                              l["vie"]))
                 del passe[:-120]          # deux minutes suffisent
         elif source == "joueurs":
             passe = self.passe[l["id"]]
@@ -219,7 +219,7 @@ class Suivi:
         faits = {
             "seconde": int(seconde), "allies": allies, "ennemis": ennemis, "chez_eux": avance if ici else None, "verdict": verdict,
             "duree": round(duree), "revenu": revenu is not None, "souls": fin["souls"], "valeur": fin["valeur"],
-            "vie": 100 * avant[-1][3] if avant and duree > 15 else None,
+            "vie": 100 * avant[-1][3] / fin["vie_max"] if avant and duree > 15 and fin["vie_max"] else None,
             "ultime": bool(fin["ultime"] and (fin["ultime_fin"] or 0) < heure - 15),
             "structures": gains["structures"], **self._equipe(depart, tick, duree, gains)}
         self.numero += 1

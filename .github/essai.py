@@ -107,6 +107,17 @@ def principal():
     appuyer(action="tester")
     time.sleep(1)
     ecran("popup_gauche")
+    time.sleep(10)
+    longue = {"titre": "31:47, tué par Mo & Krill", "sous_titre": "Sur la lane jaune, côté ennemi", "carte": [.5, .85], "sud": True, "duree": 8, "fond": str(CHEZ / "donnees/images/carte.png"),
+              "points": [{"titre": "Seul contre 3 chez eux", "texte": "Compté 10 s avant ta mort. Avance seulement si un allié peut te rejoindre."}, {"titre": "12\u202f345 souls non dépensées", "texte": ""}],
+              "pied": "Passer derrière ton équipe quand tes compétences sont en cooldown"}  # inventée : la plus longue, dans les deux langues
+    ouvertes = [subprocess.Popen([sys.executable, str(CHEZ / "programme" / "popup.py")], stdin=subprocess.PIPE) for _ in range(2)]
+    for p, langue, cote in zip(ouvertes, ("fr", "en"), ("gauche", "droite")):
+        p.stdin.write(json.dumps({**longue, "langue": langue, "cote": cote}).encode())
+        p.stdin.close()
+    time.sleep(3)
+    ecran("popup_longue")
+    dire("la pop-up la plus longue, en français et en anglais", [p.wait(20) for p in ouvertes] == [0, 0])
     dire("page et Paramètres sans erreur, une fois prêt", subprocess.run(["node", ".github/captures.js", str(SORTIE), "apres"]).returncode == 0)
 
     dire("mise à jour", lancer(f'"{CHEZ / "programme" / "mettre-a-jour.bat"}"', CHEZ, 400) == 0)

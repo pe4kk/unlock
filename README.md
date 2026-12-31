@@ -44,9 +44,11 @@ non dépensées, ultime gardé, farm trop lent, aucune structure frappée. Deux 
   début de partie tu auras déjà réapparu ; en fin de partie tu seras encore mort.
 - Elle ne prend jamais la souris ni le clavier, et disparaît seule. Pour la couper ou la déplacer :
   les Paramètres.
-- Une partie peut ne pas être diffusée. Elle est alors analysée après coup, comme d'habitude.
+- **Beaucoup de parties ne sont pas diffusées** : le 31 décembre 2026, une sur trois environ l'était parmi 27 essayées. Sans diffusion,
+  aucune pop-up ; la partie est analysée après coup, comme d'habitude.
 - Elle ne parle que de ce qui t'est déjà arrivé, jamais de la position actuelle des ennemis. Valve n'a pas
-  publié de règle claire sur ce genre d'outil : à toi de voir si tu l'utilises en partie classée.
+  publié de règle sur ce genre d'outil pour Deadlock (vérifié le 31 décembre 2026), et son accord Steam lui laisse le droit de sanctionner
+  ce qui donne un avantage injuste. Personne ne peut promettre un risque nul : à toi de voir, surtout en partie classée.
 
 ## Ce qu'il fait
 
