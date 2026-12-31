@@ -21,7 +21,7 @@ class Note(unittest.TestCase):
         self.assertGreater(pertinence.noter(bilan())["note"], pertinence.noter(pliee)["note"])
 
     def test_les_erreurs_comptent(self):
-        mort = {"erreurs": ["enchainee"], "verdict": {"genre": "evitable"}}
+        mort = {"erreurs": ["isolee"], "verdict": {"genre": "evitable"}}
         q = pertinence.noter(bilan(morts=[mort, mort]))
         self.assertGreater(q["note"], pertinence.noter(bilan())["note"])
         self.assertIn("2 de tes morts pouvaient s'éviter", q["raisons"])

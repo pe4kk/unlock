@@ -260,7 +260,7 @@ function explication(p, m) {
   return [premier ? el("p", "", ...riche(premier.texte)) : null, Object.assign(el("p", "constats", ...riche(m.constats ?? "")), {hidden: !m.constats, mort: m.seconde}),
     autres.length ? el("p", "note", `Aussi : ${autres.map(q => q.titre[0].toLowerCase() + q.titre.slice(1)).join(", ")}.`) : null,
     m.conseil ? el("p", "", "Le conseil : ", versConseil(m.conseil.onglet, m.conseil.titre)) : null,
-    m.choix != null && p.choix?.[m.choix]?.carte ? el("p", "", bouton("lien", () => versChoix(m.choix), "Voir ce moment dans tes choix")) : null].filter(Boolean);
+    m.choix != null && p.choix?.[m.choix]?.carte ? el("p", "", bouton("lien", () => versChoix(m.choix, false), "Voir ce moment dans tes choix")) : null].filter(Boolean);
 }
 function morts(p) {
   if (!p.morts.length) return el("p", "vide", "Aucune mort dans cette partie.");
@@ -285,31 +285,29 @@ function morts(p) {
 // Le replay dit quel coup t'a tué et ce que montrait ta minimap. Il se lit en quelques minutes, une fois par partie : la page s'affiche tout de suite, et ces phrases arrivent ensuite.
 const REPLAYS = new Map();  // ceux demandés depuis l'ouverture de la page
 function attendreLeReplay(p) {
-  if (typeof lireLeReplay !== "function" || p.replay != null || p.inventee || !p.morts.length || Date.now() / 1000 - p.date > 29 * 86400) return null;
-  const mot = el("p", "note replay", "Je lis le replay pour savoir quel coup t'a tué. Cela prend quelques minutes, tu peux continuer.");
+  if (typeof lireLeReplay !== "function" || p.replay != null || p.inventee || !p.morts.length && !p.occasions || Date.now() / 1000 - p.date > 29 * 86400) return null;
+  const mot = el("p", "note replay", p.occasions ? "Je lis le replay pour savoir quel coup t'a tué, et si tes waves pouvaient arriver aux structures. Cela prend quelques minutes, tu peux continuer." : "Je lis le replay pour savoir quel coup t'a tué. Cela prend quelques minutes, tu peux continuer.");
   mot.setAttribute("role", "status");
   if (!REPLAYS.has(p.id)) REPLAYS.set(p.id, Promise.resolve(lireLeReplay(p.id)).catch(() => null));
   REPLAYS.get(p.id).then(neuve => {
     if (!neuve) return mot.remove();
     PARTIES[p.id] = neuve;
     if (etat?.parties) etat.parties = etat.parties.map(q => q.id === p.id ? neuve : q);
-    for (const c of mot.closest("section")?.querySelectorAll(".constats") ?? []) {
+    for (const c of $("p-morts")?.querySelectorAll(".constats") ?? []) {
       const texte = neuve.morts.find(m => m.seconde === c.mort)?.constats;
       c.replaceChildren(...riche(texte ?? "")); c.hidden = !texte;
     }
-    mot.textContent = "Replay lu : le détail de chaque mort est complété.";
+    const change = JSON.stringify([neuve.choix, neuve.essentiel, neuve.recit]) !== JSON.stringify([p.choix, p.essentiel, p.recit]);
+    mot.textContent = change ? "Replay lu : le détail de chaque mort est complété, et tes choix ont été revus avec la place des waves." : "Replay lu : le détail de chaque mort est complété.";
+    if (change) mot.append(" ", bouton("lien", () => { $("partie").replaceChildren(...pageDePartie(neuve)); enHaut(0); }, "Voir la partie à jour"));
   });
   return mot;
 }
-// Le bloc « Tes morts » : le compte, ce qui revient, la mort la plus utile si « Tes choix » ne la montre pas déjà, et le reste replié.
+// La rubrique « Tes morts » : le compte, ce qui revient, puis chaque mort.
 function mortsDeLaPartie(p) {
-  const n = p.morts.length, r = p.comptee && revient(p.morts), utile = p.essentiel?.mort, m = p.morts[utile];
-  const vue = !m || m.choix != null && m.choix === p.essentiel?.choix;
-  return Object.assign(el("section", "tuile large", el("h3", "", "Tes morts"), n ? tri(p) : null,
-    r ? el("p", "revient", el("b", "", `${r.n} morts sur ${n} ${r.mot}. `), ...(vue && r.conseil ? ["Le conseil : ", versConseil(r.conseil.onglet, r.conseil.titre)] : [])) : null,
-    attendreLeReplay(p),
-    vue ? null : el("div", "mort-utile", el("p", "", el("b", "", `La plus utile à revoir : ${m.temps}, ${m.tueur}. `), constat(m)), ...explication(p, m), carteDUneMort(p, m)),
-    n ? plier("morts", n > 1 ? `Tes ${n} morts, une par une` : "Ta mort en détail", morts(p)) : morts(p)), {id: "p-morts"});
+  const n = p.morts.length, r = p.comptee && revient(p.morts);
+  return dansLaPartie("morts", "Tes morts", n, n ? tri(p) : null,
+    r ? el("p", "revient", el("b", "", `${r.n} morts sur ${n} ${r.mot}. `), ...(r.conseil ? ["Le conseil : ", versConseil(r.conseil.onglet, r.conseil.titre)] : [])) : null, morts(p));
 }
 
 // ---------------------------------------------------------------- graphiques
@@ -415,19 +413,24 @@ function global(p) {
     return el("figure", "carte", ...rejeu, el("figcaption", "", el("span", "", c.lieu === undefined ? `Les morts de ${c.temps}. En bleu les vôtres, en rouge les leurs.` : `${c.temps}${c.lieu ? `, ${c.lieu}` : ""}. Croix blanche : mort dans ce combat.${tombees.length ? " Croix grise : structure détruite." : ""}`)));
   };
   const cartes = r.lignes.filter(l => l.carte).map(l => carte(l.carte));
-  const textes = r.lignes.filter(l => !(p.phases?.length && l.nom === "Bien joué")).map(l => {  // les phases le disent mieux
-    const lien = l.mesure && p.comptee ? lienPour(l.mesure, p.heros, "Voir le conseil", etatDeLane(p)) : null;
-    return el("p", "", el("b", l.nom === "À travailler" ? "or" : l.nom === "Bien joué" ? "bien" : "", `${l.nom === "À travailler" ? "Ce qui a manqué" : l.nom} : `), ...riche(l.texte), ...(lien ? [" ", lien] : []), ...(l.choix != null ? [" ", bouton("lien", () => versChoix(l.choix), "Voir la scène")] : []));
-  });
-  return Object.assign(el("section", "tuile large global", el("h3", "", r.titre), el("div", cartes.length ? "cote-a-cote" : "", el("div", "", ...textes), cartes.length ? el("div", "cartes-du-resume", ...cartes) : null), phases(p)), {id: "p-resume"});
+  return Object.assign(el("section", "tuile large global", el("h3", "", r.titre), ...r.lignes.filter(l => l.nom !== "À travailler").map(l => ligneDuResume(p, l)),
+    cartes.length ? plier("tournant", "Revoir le tournant", el("div", "cartes-du-resume", ...cartes)) : null), {id: "p-resume"});
 }
-// Lane, mid game, late game : ce que tu as bien fait et ce qui est à revoir, avec la même exigence des deux côtés (recit.raconter_phases).
+function ligneDuResume(p, l) {
+  const lien = l.mesure && p.comptee ? lienPour(l.mesure, p.heros, "Voir le conseil", etatDeLane(p)) : null;
+  return el("p", "", el("b", l.nom === "À travailler" ? "or" : l.nom === "Bien joué" ? "bien" : "", `${l.nom === "À travailler" ? "Ce qui a manqué" : l.nom} : `), ...riche(l.texte), ...(lien ? [" ", lien] : []), ...(l.choix != null ? [" ", bouton("lien", () => versChoix(l.choix), "Voir la scène")] : []));
+}
+// Lane, mid game, late game : ce que tu as bien fait et ce qui est à revoir, avec la même exigence des deux côtés (recit.raconter_phases). Puis ce qui a manqué dans les chiffres.
 function phases(p) {
-  if (!p.phases?.length) return null;
+  const manques = (p.recit?.lignes ?? []).filter(l => l.nom === "À travailler");
+  if (!p.phases?.length && !manques.length) return null;
   const cote = (nom, mot, l) => l.length ? el("div", mot, el("b", "", nom), el("ul", "", ...l.map(f => el("li", "", f.heure != null ? el("span", "heure", horloge(f.heure)) : null, " ", ...riche(f.texte), ...(f.choix != null ? [" ", bouton("lien", () => versChoix(f.choix), "Voir la scène")] : []))))) : null;
-  return el("div", "phases", ...p.phases.map(f => el("section", "", el("h4", "", f.nom, " ", el("small", "", `de ${horloge(f.de)} à ${horloge(f.a)}`)),
-    cote("Bien joué", "bien", f.bien), cote("À revoir", "mal", f.moins), f.bien.length + f.moins.length ? null : el("p", "note", "Rien ne ressort dans cette phase, ni en bien ni en mal."))));
+  return dansLaPartie("phases", "Phase par phase", 0, p.phases?.length ? el("div", "phases", ...p.phases.map(f => el("section", "", el("h4", "", f.nom, " ", el("small", "", `de ${horloge(f.de)} à ${horloge(f.a)}`)),
+    cote("Bien joué", "bien", f.bien), cote("À revoir", "mal", f.moins), f.bien.length + f.moins.length ? null : el("p", "note", "Rien ne ressort dans cette phase, ni en bien ni en mal.")))) : null,
+    manques.length ? el("div", "global", ...manques.map(l => ligneDuResume(p, l))) : null);
 }
+// Une rubrique fermée de la page d'une partie. Son identifiant sert aux liens qui y mènent.
+const dansLaPartie = (nom, titre, nombre, ...contenu) => Object.assign(rubrique(nom, titre, nombre, ...contenu.filter(Boolean)), {id: `p-${nom}`});
 // Tes avis sur les consignes : {partie: {sujet: 1 utile, -1 pas d'accord}}. Ils restent dans ce navigateur, rien n'est envoyé,
 // sauf sur la page privée, où telephone/avis.js remplit suiteAvis.
 const AVIS = {};
@@ -448,10 +451,10 @@ function versLaScene(p, i) {
   if (!deja) { retour = null; aller(`partie-${p.id}`); enHaut(0); }
   chargerPartie(String(p.id)).then(() => setTimeout(() => versChoix(i)));
 }
-// Une seule chose à faire à la prochaine partie, ce qui la justifie, et ton avis. Le même bloc sur l'accueil et dans la partie.
-function consigne(p, dit = "") {
+// Une seule chose à faire à la prochaine partie, ce qui la justifie, et ton avis. Le même bloc sur l'accueil et dans la partie, où la scène est déjà là (avecScene).
+function consigne(p, dit = "", avecScene = false) {
   const {vide, c} = consigneDe(p), bloc = el("div", "consigne"), avis = AVIS[p.id]?.[c?.sujet], q = p.choix?.[c?.choix], m = p.morts?.[c?.mort];
-  bloc.dataset.partie = p.id; bloc.partie = p;
+  bloc.dataset.partie = p.id; bloc.partie = p; bloc.avecScene = avecScene;
   const juger = (sujet, v, texte) => {
     const a = AVIS[p.id] ??= {}, jugee = (p.essentiel?.consignes ?? [p.essentiel]).find(x => x?.sujet === sujet) ?? {sujet};
     if (v) a[sujet] = v; else delete a[sujet];
@@ -459,16 +462,18 @@ function consigne(p, dit = "") {
     if (v < 0 && consigneDe(p).c) texte += " En voici une autre.";
     if (!garderAvis() && v) texte += " Ce navigateur ne garde rien : ton avis sera oublié à la fermeture.";
     suiteAvis?.juge(p, jugee.phrase ? jugee : {...jugee, phrase: sujet === c?.sujet ? bloc.querySelector(".but").textContent : ""}, v);
-    for (const b of document.querySelectorAll(`.consigne[data-partie="${p.id}"]`)) { const ici = b === bloc, neuf = consigne(b.partie, ici ? texte : ""); b.replaceWith(neuf); if (ici) neuf.querySelector(".avis button, .annuler")?.focus({preventScroll: true}); }
+    for (const b of document.querySelectorAll(`.consigne[data-partie="${p.id}"]`)) { const ici = b === bloc, neuf = consigne(b.partie, ici ? texte : "", b.avecScene); b.replaceWith(neuf); if (ici) neuf.querySelector(".avis button, .annuler")?.focus({preventScroll: true}); }
   };
   const refuses = Object.entries(AVIS[p.id] ?? {}).filter(([, v]) => v < 0).map(([s]) => s);
   const annuler = refuses.length ? Object.assign(bouton("lien annuler", () => juger(refuses.at(-1), 0, "Ton refus est annulé."), "Annuler mon refus")) : null;
   const statut = el("p", "dit-avis", dit); statut.setAttribute("role", "status");
   bloc.append(el("p", "sur", "Ta consigne pour la prochaine partie"));
   if (!c) { bloc.append(el("p", "but", vide ? "Refais pareil" : "Pas d'autre consigne"), el("p", "", vide ? "Rien de net à corriger dans cette partie." : "Tu n'es d'accord avec aucune. Le détail de tes choix reste dans la partie."), statut, suiteAvis?.demande(p) ?? "", annuler ?? ""); return bloc; }
-  const [n, total, eux] = c.parties ?? [], scene = q?.carte ? bouton("lien", () => versLaScene(p, c.choix), "Voir la scène") : null;
+  const [n, total, eux] = c.parties ?? [], carte = !avecScene ? null : c.de === "choix" && q?.carte ? carteDuChoix(p, q) : c.de === "mort" && m ? carteDUneMort(p, m) : null,
+    scene = q?.carte && !carte ? bouton("lien", () => versLaScene(p, c.choix), "Voir la scène") : null;
   bloc.append(el("p", "but", c.phrase ?? lienPour(c.mesure, p.heros, undefined, etatDeLane(p))),
     el("p", "", ...(c.de === "choix" && q ? [`Ici, à ${horloge(q.heure)} : ${q.titre[0].toLowerCase()}${q.titre.slice(1)}. `, q.precis ? `${q.precis} ` : null, scene] : c.de === "mort" && m ? [`À ${m.temps} : ${m.points[0].titre[0].toLowerCase()}${m.points[0].titre.slice(1)}.`] : c.texte ? [`Ici, ${c.texte}`] : []).filter(Boolean)));
+  if (carte) { bloc.append(carte); if (c.choix != null) bloc.dataset.scene = c.choix; bloc.tabIndex = -1; }
   if (total >= 3) bloc.append(el("p", "", n > 1 ? `Une erreur du même genre dans ${n} de tes ${total} dernières parties.` : `Une seule fois sur tes ${total} dernières parties : pas encore une habitude.`), eux == null ? "" : el("p", "", eux ? `Chez les meilleurs, ce serait environ ${eux} sur ${total}.` : `Chez les meilleurs, c'est rare : moins d'une sur ${total}.`));
   if (c.sujet) {
     const oui = bouton("", () => avis > 0 ? juger(c.sujet, 0, "") : juger(c.sujet, 1, "C'est noté."), "Utile"), non = bouton("", () => juger(c.sujet, -1, "C'est noté."), "Pas d'accord");
@@ -479,13 +484,14 @@ function consigne(p, dit = "") {
   bloc.append(statut, suiteAvis?.demande(p) ?? "", annuler ?? "");
   return bloc;
 }
-// Ce qu'il faut garder de la partie : la consigne, puis pourquoi la revoir. Le bloc fort de la page.
-function aRetenir(p, q) {
-  const n = q?.comptee && q.pertinence;
-  if (!p.comptee || !p.essentiel && !n) return null;
-  return el("section", "retenir", consigne(p),
-    n ? el("div", "pourquoi", el("h3", "", n.niveau >= 2 ? "Pourquoi revoir cette partie" : "Pas besoin de la revoir en entier"), jauge(n), el("p", "", n.raisons.length ? n.raisons.map(x => `${x}.`).join(" ") : "Partie sans suspense ni erreur marquante."),
-      ...(q.mots_cles ?? []).map(([mot, ton, sens]) => { const b = bouton("mots-cles", () => versPreuve(p, mot, ton, b), el("span", ton, mot), el("span", "sens", `${sens[0].toUpperCase()}${sens.slice(1)}`)); return b; })) : null);
+// Ce qu'il faut garder de la partie : la consigne et sa scène. Le bloc fort de la page.
+const aRetenir = (p, q) => p.comptee && (p.essentiel || q?.pertinence) ? el("section", "retenir", consigne(p, "", true)) : null;
+// Pourquoi la revoir : la note sur 10, et les mots clés qui mènent à leurs preuves.
+function pourquoiRevoir(p, q) {
+  const n = q?.comptee && p.comptee && q.pertinence;
+  if (!n) return null;
+  return dansLaPartie("pourquoi", n.niveau >= 2 ? "Pourquoi revoir cette partie" : "Pas besoin de la revoir en entier", 0, el("div", "pourquoi", jauge(n), el("p", "", n.raisons.length ? n.raisons.map(x => `${x}.`).join(" ") : "Partie sans suspense ni erreur marquante."),
+    ...(q.mots_cles ?? []).map(([mot, ton, sens]) => { const b = bouton("mots-cles", () => versPreuve(p, mot, ton, b), el("span", ton, mot), el("span", "sens", `${sens[0].toUpperCase()}${sens.slice(1)}`)); return b; })));
 }
 // Toucher un mot clé mène à ce qui le prouve dans la page : les choix, les morts ou les chiffres concernés, tous encadrés.
 const PREUVES = {lane: "lane", structures: "structures", "dégâts": "degats", passif: "participation", "team fight": "combats", farm: "farm", jungle: "farm"};
@@ -560,7 +566,7 @@ function revue(p) {
 function bilan(p) {
   return el("div", "bilan", el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"),
     ...[["Kills, morts, assists", p.kda.join(" / ")], ["Durée", p.duree],
-      ...["structures", "degats"].filter(k => p.mesures[k]).map(k => [MESURES[k], nombre(p.mesures[k][0]), `coéquipiers : ${nombre(p.mesures[k][1])}`])].map(([n, v, ref]) => el("span", "", el("b", "", v), el("small", "", n), ref ? el("small", "", ref) : null)));
+      ...["structures", "degats"].filter(k => p.mesures[k]).map(k => [MESURES[k], nombre(p.mesures[k][0]), `à héros égal : ${nombre(p.mesures[k][1])}`])].map(([n, v, ref]) => el("span", "", el("b", "", v), el("small", "", n), ref ? el("small", "", ref) : null)));
 }
 // La mini-map d'un choix : qui était où, ton trajet, qui meurt. Préparée par recit.carte_du_choix.
 function carteDuChoix(p, c) {
@@ -582,7 +588,7 @@ function carteDuChoix(p, c) {
   const s = scene({vue: k.vue, hauteur: 360, pions, zones: k.zones.map(z => z.slice(0, 4)), textes, fleches, legende: `La mini-map à ${k.temps}. ${k.legende}`, tombees}, {...contexte(p.heros), equipe: camp(p)});
   const fond = {zones: k.zones.filter(z => z[0] !== "neutre").map(z => z.slice(0, 4)), textes: textes.filter((_, i) => k.zones[i][0] !== "neutre"), tombees};
   const rejeu = k.film ? rejouer({film: k.film, vue: k.vue, depart: k.heure ?? k.t, figee: s, fond}, {...contexte(p.heros), equipe: camp(p)}, horloge) : [s];
-  return el("figure", "carte", ...rejeu, el("figcaption", "", el("span", "", k.legende, k.lieu ? ` Tu es ${k.lieu}.` : "")));
+  return el("figure", "carte", ...rejeu, el("figcaption", "", el("span", "", k.legende, k.lieu ? ` Tu es ${k.lieu}.` : "", k.film?.sbires?.some(Boolean) ? " Rejoue la scène : les petits points sont les sbires, en bleu les vôtres, en rouge les leurs." : "")));
 }
 const CLES = [["toi", "toi"], ["allie", "alliés"], ["ennemi", "ennemis"], ["trajet", "ton trajet"], ["saut", "téléportation"], ["croix", "meurt dans ce combat"], ["detruite", "structure détruite"], ["vie", "vie"]];
 // Tes choix, jugés sur ce qui était visible avant (decisions.py). Le plus important d'abord, les autres repliés.
@@ -607,41 +613,37 @@ function choix(p) {
       Math.abs(bouge) >= 5 && bouge > 0 === c.bien ? el("small", "", `Chances de gagner la partie : ${c.avant} %, puis ${c.apres} % trois minutes après. Toute l'équipe y joue.`) : null), c.carte ? carteDuChoix(p, c) : null);
     li.dataset.choix = i; li.tabIndex = -1;
     return li;
-  }, autres = p.choix.map((_, i) => i).filter(i => i !== premier);
-  return Object.assign(el("section", "tuile large choix-de-partie", el("h3", "", "Tes choix"), el("p", "note", "Jugés sur la situation d'avant, pas sur le résultat."), faceAuxMeilleurs(p), rappel(p),
-    plier("cles", "Lire les cartes et les chances", el("p", "cles", ...CLES.map(([cle, mot]) => el("span", "", el("i", cle), mot))), el("p", "note", "Les cartes montrent même les joueurs que tu ne voyais pas. Les chances viennent de milliers de parties : elles indiquent, elles ne prouvent pas.")), el("ol", "", ligne(premier)),
-    autres.length ? plier("choix", autres.length > 1 ? `Tes ${autres.length} autres choix` : "Ton autre choix", el("ol", "", ...autres.map(ligne))) : null), {id: "p-choix"});
+  }, ordre = [premier, ...p.choix.map((_, i) => i).filter(i => i !== premier)];
+  const r = dansLaPartie("choix", "Tes choix", ordre.length, el("p", "note", "Jugés sur la situation d'avant, pas sur le résultat."), faceAuxMeilleurs(p), rappel(p),
+    plier("cles", "Lire les cartes et les chances", el("p", "cles", ...CLES.map(([cle, mot]) => el("span", "", el("i", cle), mot))), el("p", "note", "Les cartes montrent même les joueurs que tu ne voyais pas. Les chances viennent de milliers de parties : elles indiquent, elles ne prouvent pas.")), el("ol", "", ...ordre.map(ligne)));
+  r.classList.add("choix-de-partie");
+  return r;
 }
-function versChoix(i) {
-  const c = document.querySelector(`#partie [data-choix="${i}"]`);
+// La scène d'un choix : celle de la consigne, en haut, si c'est la même (dansLaConsigne) ; sinon dans la rubrique « Tes choix ».
+function versChoix(i, dansLaConsigne = true) {
+  const c = dansLaConsigne && document.querySelector(`#partie .consigne[data-scene="${i}"]`) || document.querySelector(`#partie [data-choix="${i}"]`);
   if (!c) return;
   for (let d = c; d; d = d.parentElement?.closest("details")) if (d.localName === "details") d.open = true;
   c.scrollIntoView({block: "start"}); c.focus({preventScroll: true});
 }
-const FARM = [["souls", "Souls par minute", nombre], ["jungle", "dont jungle", nombre], ["caisses", "dont caisses", nombre], ["camps", "Camps par minute", v => v.toLocaleString(LOCALE, {maximumFractionDigits: 2})], ["trou", "Entre deux farms", v => `${Math.round(v)} s`]];
+const FARM = [["souls", "Souls par minute", nombre], ["jungle", "dont jungle", nombre], ["caisses", "dont caisses", nombre], ["kills", "dont kills", nombre], ["camps", "Camps par minute", v => v.toLocaleString(LOCALE, {maximumFractionDigits: 2})], ["trou", "Entre deux farms", v => `${Math.round(v)} s`]];
+// Dans quel état tu sors de la lane, d'après les souls des deux duos à 9 min : on compare aux meilleurs dans le même état (recit.farm_selon_la_lane).
+const SORTIES = {perdue_net: "Ta lane est largement perdue.", perdue: "Ta lane est perdue.", egale: "Ta lane est à égalité.", gagnee: "Ta lane est gagnée.", gagnee_net: "Ta lane est largement gagnée."};
 function farm(p) {
   if (!p.comptee || !p.farm_lu?.lignes?.length) return null;
-  const {lignes, qui, mots} = p.farm_lu, net = (k, a, b) => b && Math.abs(a - b) / b >= .15 ? (a > b) === (k !== "trou") ? "bien" : "mal" : "";
+  const {lignes, qui, mots, lane} = p.farm_lu, net = (k, a, b) => b && Math.abs(a - b) / b >= .15 ? (a > b) === (k !== "trou") ? "bien" : "mal" : "";
   const table = el("div", "table", el("table", "farm", el("thead", "", el("tr", "", el("th"), ...lignes.map(l => el("th", "", l.quand)))),
     el("tbody", "", ...FARM.filter(([k]) => lignes.some(l => l[k])).map(([k, nom, ecrire]) => el("tr", "", el("td", "", nom), ...lignes.map(l => el("td", net(k, ...(l[k] ?? [0, 0])), l[k] ? ecrire(l[k][0]) : "–", l[k] ? el("small", "", ecrire(l[k][1])) : null)))))));
-  const t = Object.assign(el("section", "tuile large", el("h3", "", "Ton farm"), ...(mots.length ? mots : ["Rien de net à corriger dans ton farm."]).map(m => el("p", "", ...riche(m))),
-    plier("farm", "Voir les chiffres", el("p", "note", `En grand : toi. En petit : ${qui}.`), table)), {id: "p-farm"});
+  const t = dansLaPartie("farm", "Ton farm", 0, ...(mots.length ? mots : ["Rien de net à corriger dans ton farm."]).map(m => el("p", "", ...riche(m))),
+    el("p", "note", `En grand : toi. En petit : ${qui}.`), lane ? el("p", "note", SORTIES[lane[0]], ` Après 9 min, les souls, la jungle, les caisses et les kills sont comparés à ${nombre(lane[1])} joueurs Eternus sortis de lane dans le même état, avec le même héros.`) : null, table);
   t.dataset.preuve = "farm";
   return t;
 }
-// Résumé, choix, morts et farm se lisent ; les chiffres attendent, repliés.
+// La page d'une partie tient en deux temps : la consigne avec sa scène et le résumé se lisent tout de suite ; le reste attend, une rubrique fermée par sujet.
 function partie(p, q) {
-  const chiffres = Object.assign(plier("chiffres", "Tous les chiffres de la partie", preuves(p, q), courbe(p), ...details(p)), {id: "p-chiffres"});
-  chiffres.classList.add("projet");
   return [p.comptee ? null : el("p", "note", "Partie spéciale ou non comptée : elle n'entre pas dans ton profil ni dans ton objectif."),
-    global(p), choix(p), mortsDeLaPartie(p), farm(p), chiffres].filter(Boolean);
-}
-// Le sommaire, collé en haut de la page d'une partie.
-function sommaire(blocs) {
-  const noms = {"p-resume": "Résumé", "p-choix": "Choix", "p-morts": "Morts", "p-farm": "Farm", "p-chiffres": "Chiffres"};
-  const n = el("nav", "sommaire", ...blocs.filter(b => noms[b.id]).map(b => bouton("", () => { if (b.localName === "details") b.open = true; b.scrollIntoView({block: "start"}); }, noms[b.id])));
-  n.setAttribute("aria-label", "Dans cette partie");
-  return n;
+    aRetenir(p, q), global(p), attendreLeReplay(p), pourquoiRevoir(p, q), choix(p), mortsDeLaPartie(p), phases(p), farm(p),
+    dansLaPartie("chiffres", "Tous les chiffres de la partie", 0, preuves(p, q), courbe(p), ...details(p))].filter(Boolean);
 }
 // Avec un tournant à raconter, sa courbe occupe toute une colonne ; sinon les tuiles vont par deux.
 function details(p) {
@@ -669,7 +671,7 @@ function jauge(q) {
 const motsCles = mots => el("span", "mots-cles", ...(mots ?? []).map(([mot, ton, sens]) => Object.assign(el("span", ton, mot), {title: sens})));
 const travaille = h => (etat.profil_de?.length ? etat.profil_de : etat.onglets.filter(o => o.heros).map(o => o.titre)).includes(h);  // les héros que tu travailles d'abord
 function rangee(p) {
-  const b = bouton("rangee", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, portrait(p.heros, 44), el("span", "", el("b", "", p.heros), el("small", "", jour(p))),
+  const b = bouton("rangee", () => { retour = null; aller(`partie-${p.id}`); enHaut(0); }, portrait(p.heros, 44), el("span", "", el("b", "", p.heros), el("small", "", p.classee ? "Ranked, " : "", jour(p))),
     el("span", p.victoire ? "pastille v" : "pastille d", p.victoire ? "Victoire" : "Défaite"), el("span", "kda", p.kda.join(" / ")), el("span", "temps", p.duree), el("span", "mot", p.lecon ? `${p.lecon.mot[0].toUpperCase()}${p.lecon.mot.slice(1)} : ${p.lecon.texte[0].toLowerCase()}${p.lecon.texte.slice(1)}` : p.mot || "Voir les explications"));
   if (p.mots_cles?.length) b.append(motsCles(p.mots_cles));
   if (p.pertinence && p.comptee) b.append(jauge(p.pertinence));
@@ -689,18 +691,20 @@ function toutes() {
   if (TRI.heros && !noms.includes(TRI.heros)) TRI.heros = "";
   const refaire = (quoi, v) => { TRI[quoi] = v; TRI.combien = 10; try { localStorage.setItem("unlock-tri", JSON.stringify({heros: TRI.heros, resultat: TRI.resultat, ordre: TRI.ordre})); } catch { /* tant pis */ } $("avant").replaceChildren(...toutes()); $("avant").querySelector(`[data-tri="${quoi}${v}"]`)?.focus({preventScroll: true}); };
   const choix = (quoi, v, ...mots) => { const b = bouton("", () => refaire(quoi, v), ...mots); b.dataset.tri = quoi + v; b.setAttribute("aria-pressed", TRI[quoi] === v); return b; };
-  const l = triees(), gagnees = l.filter(p => p.victoire).length, plus = l.length - TRI.combien - 3;
+  const l = triees(), gagnees = l.filter(p => p.victoire).length;
   const parHeros = el("div", "tri-heros", choix("heros", "", "Tous"), ...heros.map(([h, n]) => { const b = choix("heros", h, portrait(h, 30), h, el("small", "", String(n))); b.setAttribute("aria-label", `${h}, ${pluriel(n, "partie")}`); return b; }));
   const ordre = total.some(p => p.pertinence) && el("select", "ordre", ...[["utile", "À revoir d'abord"], ["date", "Les plus récentes"]].map(([v, mot]) => Object.assign(el("option", "", mot), {value: v})));
   if (ordre) { ordre.id = "ordre"; ordre.value = TRI.ordre; ordre.setAttribute("aria-label", "Ranger tes parties"); ordre.onchange = () => { refaire("ordre", ordre.value); $("ordre").focus({preventScroll: true}); }; }
   // Trois parties, trois leçons différentes : la plus utile de chaque sujet.
-  const sujets = new Set(), trois = parUtilite() && !TRI.resultat ? l.filter(p => p.pertinence?.niveau >= 2 && p.lecon?.ton === "mal" && !sujets.has(p.lecon.mot) && sujets.add(p.lecon.mot)).slice(0, 3) : [], reste = trois.length === 3 ? l.filter(p => !trois.includes(p)) : l;
+  // Sans filtre, la dernière partie est déjà montrée au-dessus : elle n'est pas répétée ici.
+  const dessous = TRI.heros || TRI.resultat ? l : l.filter(p => p.id !== etat.parties?.[0]?.id);
+  const sujets = new Set(), trois = parUtilite() && !TRI.resultat ? dessous.filter(p => p.pertinence?.niveau >= 2 && p.lecon?.ton === "mal" && !sujets.has(p.lecon.mot) && sujets.add(p.lecon.mot)).slice(0, 3) : [], reste = trois.length === 3 ? dessous.filter(p => !trois.includes(p)) : dessous;
   return [el("div", "titre-et-tri", el("h2", "", "Tes parties"), ordre || null), parHeros,
     el("div", "ranger tri-resultat", choix("resultat", "", "Toutes"), choix("resultat", "v", "Victoires"), choix("resultat", "d", "Défaites")),
     el("p", "note", l.length ? `${TRI.heros ? `${TRI.heros} : ` : ""}${pluriel(l.length, "partie")}${TRI.resultat ? "" : `, ${pluriel(gagnees, "victoire")}`}. ${parUtilite() ? "La note sur 10 dit ce que tu peux y apprendre, pas si tu as bien joué." : "Choisis-en une pour la voir en détail."}` : "Aucune partie comme ça pour l'instant."),
     ...(trois.length === 3 ? [el("h3", "", "Trois à revoir, trois leçons différentes"), ...trois.map(p => rangee(p)), el("h3", "", "Les autres")] : []),
-    ...reste.slice(0, TRI.combien).map(p => rangee(p)),
-    plus > 0 ? bouton("second", () => { const d = TRI.combien; TRI.combien += 20; $("avant").replaceChildren(...toutes()); $("avant").querySelectorAll(".rangee")[d]?.focus({preventScroll: true}); }, `Voir ${Math.min(20, plus)} parties de plus`) : null].filter(Boolean);
+    ...reste.slice(0, reste.length - TRI.combien < 2 ? reste.length : TRI.combien).map(p => rangee(p)),
+    reste.length - TRI.combien > 1 ? bouton("second", () => { const d = TRI.combien; TRI.combien += 20; $("avant").replaceChildren(...toutes()); $("avant").querySelectorAll(".rangee")[d]?.focus({preventScroll: true}); }, `Voir ${Math.min(20, reste.length - TRI.combien)} parties de plus`) : null].filter(Boolean);
 }
 async function chargerPartie(id) {
   const deja = etat.parties?.find(p => String(p.id) === id && !p.courte);  // courte : juste de quoi classer les conseils
@@ -717,8 +721,8 @@ function pageDePartie(p) {
   const avant = i > 0 ? l[i - 1] : null;
   const pas = () => el("nav", "pas-a-pas", ...(parUtilite() ? [vers(avant, "← Plus utile"), bouton("second", versListe, "Toutes"), vers(l[i + 1], "Suivante à revoir →")]
     : [vers(l[i + 1], "← Plus ancienne"), bouton("second", versListe, "Toutes"), vers(avant, "Plus récente →")]));
-  const blocs = partie(p, l[i]), seule = l.length < 2;  // la page publique n'a qu'un exemple : pas de voisine
-  return [seule ? null : pas(), p.inventee ? el("p", "avis-exemple", "Partie inventée, pour te montrer. Les tiennes auront la même page.") : null, el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", p.heros), el("p", "note", jour(p))), bilan(p)), aRetenir(p, l[i]), sommaire(blocs), ...blocs, seule ? bouton("second", versListe, p.inventee ? "Voir mes parties" : "Toutes") : pas()].filter(Boolean);
+  const seule = l.length < 2;  // la page publique n'a qu'un exemple : pas de voisine
+  return [seule ? null : pas(), p.inventee ? el("p", "avis-exemple", "Partie inventée, pour te montrer. Les tiennes auront la même page.") : null, el("div", "tete", portrait(p.heros, 64), el("div", "", el("h2", "", p.heros), el("p", "note", p.classee ? "Ranked, " : "", jour(p))), bilan(p)), ...partie(p, l[i]), seule ? bouton("second", versListe, p.inventee ? "Voir mes parties" : "Toutes") : pas()].filter(Boolean);
 }
 function versListe() {
   const id = idPartie(ouvert);
@@ -728,7 +732,7 @@ function surLaListe(id) {
   const rang = triees().findIndex(p => String(p.id) === id);
   if (rang >= TRI.combien) TRI.combien = rang + 1;
   $("avant").replaceChildren(...toutes());
-  const b = $("avant").querySelector(`[data-partie="${id}"]`);
+  const b = $("derniere").querySelector(`.rangee[data-partie="${id}"]`) ?? $("avant").querySelector(`[data-partie="${id}"]`);
   (b ?? $("avant")).scrollIntoView({block: "center", behavior: "instant"}); b?.focus({preventScroll: true});
 }
 // Une partie déjà affichée reste en place : la mort choisie est toujours là quand on revient d'un conseil.
@@ -767,9 +771,9 @@ function profil(d) {
   return [el("h2", "", "Ton profil"), progres(d),
     tous.length > 1 ? el("div", "tri-heros", ...tous.map((g, i) => choisir("qui", i, d.images?.heros?.[g.nom] ? portrait(g.nom, 30) : null, g.nom, el("small", "", String(g.periodes[0].nombre))))) : null,
     groupe.periodes.length > 1 ? el("div", "ranger tri-resultat", ...groupe.periodes.map((q, i) => choisir("quand", i, i ? `Les ${q.nombre} dernières` : "Toutes"))) : null,
-    el("p", "note", `${groupe.nom ? `${groupe.nom}, ` : ""}${pluriel(n, "partie")}.`),
+    el("p", "note", `${groupe.nom ? `${groupe.nom}, ` : ""}${pluriel(n, "partie")}.`, d.ranked ? " Seulement tes parties ranked." : ""),
     el("div", "tuiles", tuile(bas, bas === but ? "À surveiller : ton objectif" : net(bas, "faible") ? "Ton point faible" : "Le plus à surveiller", "faible"), tuile(haut, net(haut, "fort") ? "Ton point fort" : "Ce que tu fais le mieux", "fort")),
-    plier("profil", `Voir les ${cles.length} mesures`, el("div", "table", table), el("p", "note", "Moyennes par partie. « Eux » : tes adversaires de lane pour les chiffres à 9 min, tes coéquipiers pour les autres. Le héros joué compte aussi : certains frappent naturellement plus les structures.")),
+    plier("profil", `Voir les ${cles.length} mesures`, el("div", "table", table), el("p", "note", "Moyennes par partie. « Eux » : tes adversaires de lane pour les chiffres à 9 min, tes coéquipiers pour les autres. Sauf pour les morts, leurs chiffres sont ramenés à ton héros : certains frappent naturellement plus les structures.")),
     pas.length ? plier("pas", "Bonus : tes déplacements", el("div", "tuiles paires", ...pas.map(([h, m]) => deplacements(m, h, m.parties)))) : null].filter(Boolean);
 }
 // En haut de l'onglet : ses parties d'un côté, son profil de l'autre, et l'objectif en une ligne.
@@ -1258,14 +1262,14 @@ function accueil(d) {
 
 function rubriques() {
   const faits = etat.onglets.map(o => o.titre);
-  return [{nom: "parties", titre: "Parties"}, ...etat.onglets, ...(etat.onglets.length ? etat.attendus ?? [] : []).filter(h => !faits.includes(h)).map(h => ({nom: `attendu-${h}`, titre: h, heros: true, attendu: true})), ...(etat.onglets.length ? [{nom: "carnet", titre: "Carnet"}, {nom: "recherche", titre: "Chercher"}] : [])];
+  return [{nom: "parties", titre: "Parties"}, ...etat.onglets, ...(etat.onglets.length ? [...new Set([...etat.attendus ?? [], etat.parties?.[0]?.heros])] : []).filter(h => h && !faits.includes(h)).map(h => ({nom: `attendu-${h}`, titre: h, heros: true, attendu: true})), ...(etat.onglets.length ? [{nom: "carnet", titre: "Carnet"}, {nom: "recherche", titre: "Chercher"}] : [])];
 }
 const enHaut = y => scrollTo({top: y, behavior: "instant"});  // une remontée animée s'arrête en route quand le contenu change
 const DESSIN_LOUPE = "M10.500 17a6.500 6.500 0 1 0 0-13 6.500 6.500 0 0 0 0 13zM15.500 15.500 21 21";
 const loupe = bouton("", () => { retour = null; aller("recherche"); enHaut(0); $("champ")?.focus(); }, trait("svg", {viewBox: "0 0 24 24", "aria-hidden": "true"}, trait("path", {d: DESSIN_LOUPE})));
 loupe.id = "loupe"; loupe.setAttribute("aria-label", "Chercher un conseil"); $("message").after(loupe);
-// Le dernier héros ouvert, s'il est encore dans tes choix.
-const versHeros = heros => heros.some(o => o.nom === (siFarm(dernierHeros) ?? dernierHeros)) ? dernierHeros : heros[0].nom;
+// Le dernier héros ouvert, s'il est encore dans tes choix ; sinon celui de ta dernière partie.
+const versHeros = heros => heros.some(o => o.nom === (siFarm(dernierHeros) ?? dernierHeros)) ? dernierHeros : (heros.find(o => o.titre === monHeros()) ?? heros[0]).nom;
 let dernierHeros = null, perdu = "";  // perdu : une adresse qui ne mène nulle part
 let adresseInconnue = nom => idPartie(nom) ? "Cette partie n'est pas dans ta liste." : "Cette page n'existe pas ou plus.";
 function ouvrir(nom) {
@@ -1300,12 +1304,14 @@ function ouvrir(nom) {
   if (allume === "recherche") $("conseils").setAttribute("aria-label", "Chercher"); else $("conseils").setAttribute("aria-labelledby", `onglet-${allume}`);
   const contenu = desParties ? [] : o.farm ? pageFarm(o) : o.attendu || o.heros && o.regles.length < 5 ? enPreparation(o.titre, o.regles) : conseils(etat, o);
   if (!o.farm && (o.nom === "macro" || o.heros)) contenu.splice(1, 0, versFarm(o));
-  if (ici && heros.length > 1) contenu.unshift(el("nav", "bascule", ...heros.map(h => {
+  if (ici && heros.length > 1) contenu.unshift(el("nav", "bascule", ...[...heros].sort((a, b) => (b.titre === monHeros()) - (a.titre === monHeros())).map(h => {
     const b = bouton("", () => { retour = null; aller(siFarm(ouvert) ? `${h.nom}-farm` : h.nom); enHaut(0); }, portrait(h.titre, 30), h.titre);
     if (h === ici) b.setAttribute("aria-current", "page");
     return b;
   })));
   $("conseils").replaceChildren(...contenu);
+  const choisi = $("conseils").querySelector(".bascule [aria-current]");
+  if (choisi) choisi.parentElement.scrollLeft = choisi.offsetLeft - 60;  // au téléphone, la rangée des héros défile
   oublier(); $("retour").hidden = !retour;
   if (retour) $("retour").firstElementChild.textContent = /^partie/.test(retour.ouvert) ? "← Retour à la partie" : "← Retour";
 }

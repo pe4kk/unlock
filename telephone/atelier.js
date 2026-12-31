@@ -39,7 +39,7 @@ def demander_replay(numero, maintenant):
 def lire_replay(numero, fichiers):
     """Le bilan complété, à garder."""
     b = BILANS[numero]
-    REPLAYS[numero] = {"replay": replay.lire(b, [f.to_bytes() for f in fichiers], NOMS, IMAGES["classes"])}
+    REPLAYS[numero] = replay.completer(b, [f.to_bytes() for f in fichiers], NOMS, IMAGES["classes"])
     b |= REPLAYS[numero]
     return json.dumps(b)
 `;

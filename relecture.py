@@ -24,6 +24,35 @@ def a_analyser(historique):
     return [m["match_id"] for m in sorted(bonnes, key=lambda m: m.get("start_time") or 0)][-HISTORIQUE:]
 
 
+STRUCTURE_RATEE = ("avance_perdue", "carte_ouverte")
+
+
+def avec_les_waves(b):
+    """Le bilan, une fois les waves lues dans le replay : une structure laissée n'est un reproche que si une de tes waves pouvait y être à temps. Sans replay, rien ne change."""
+    if not b.get("waves"):
+        return b
+    arrivees, films = b["waves"]["arrivees"], b["waves"]["films"]
+    impossible = lambda t: str(t) in arrivees and arrivees[str(t)] is None
+    moments, rangs = [], {}
+    for i, m in enumerate(b.get("moments") or []):
+        t = str(m["t"])
+        if m["genre"] in STRUCTURE_RATEE:
+            if impossible(t):
+                continue
+            film = m["plan"]["film"]
+            m = {**m, "wave": arrivees.get(t), "plan": {**m["plan"], "film": {**film, "sbires": films.get(t) or []}}}
+            if m["wave"] and (la := next((o for o in m["occasions"] if o[2] == m["wave"][0] and o[4] == m["wave"][1]), None)):
+                m["plan"]["cibles"] = [[la[0], la[1], la[2], la[4]]]
+        rangs[i] = len(moments)
+        moments.append(m)
+    retires = sum(impossible(t) for t, _ in b.get("occasions") or ())
+    fautes = b.get("fautes") and {s: n - retires * (s == "structure") for s, n in b["fautes"].items() if n - retires * (s == "structure") > 0}
+    c = b.get("chronique")
+    return {**{k: v for k, v in b.items() if k != "waves"}, "moments": moments, "fautes": fautes, "waves_lues": True,
+            "morts": [{k: rangs.get(v) if k == "choix" else v for k, v in m.items()} for m in b["morts"]],
+            "chronique": c and {**c, "combats": [{**f, "occasions": []} if f.get("occasions") and impossible(f["fin"]) else f for f in c["combats"]]}}
+
+
 def expliquer(faits, carte, sud, regles, deja, terrain, choix=None, perdue=False):
     """Les erreurs d'une mort, l'endroit, et le conseil vidéo qui y répond. deja : conseils déjà donnés. choix : la faute qui y mène, qui parle d'abord.
     perdue : la défaite tombe dans les secondes qui suivent. Défendre sa base jusqu'au bout n'appelle ni reproche ni conseil."""
@@ -36,7 +65,7 @@ def expliquer(faits, carte, sud, regles, deja, terrain, choix=None, perdue=False
         if "nous" in choix:  # un seul compte par mort : celui du choix
             faits |= {"allies": choix["nous"] - 1, "ennemis": choix["eux"]}
         faits["raison"] = raison or choix["genre"]
-        placement = {"isolee", "inferiorite", "enchainee"} | ({"morts"} if choix["genre"] == "poursuite" else set())  # le choix le dit déjà, avec son propre compte
+        placement = {"isolee", "inferiorite"} | ({"morts"} if choix["genre"] == "poursuite" else set())  # le choix le dit déjà, avec son propre compte
         erreurs = [{"titre": choix["titre"], "texte": choix["conseil"], "mesure": recit.SUJET.get(raison or choix["genre"], "inferiorite")}, *(e for e in erreurs if e["mesure"] not in placement)][:moteur.POINTS]
     # Une mort échangée a rapporté : aucun conseil de position, qui dirait le contraire du verdict. Reste ce qui répond à une vraie erreur (souls, ult).
     muet = choix["genre"] == "combat_gache" if choix else perdue or faits.get("verdict") == "echangee" and not erreurs
@@ -54,13 +83,16 @@ def raconter_les_choix(moments, sud=None, terrain=None):
 def habitudes(bilan, bilans=()):
     """(les sujets de tes choix ratés, et dans combien de parties ; nombre de parties regardées ; dans combien les meilleurs les auraient, à durée égale). Les dix dernières comptées à cette date, celle-ci comprise :
     la consigne d'une ancienne partie ne change donc pas quand tu en joues de nouvelles."""
-    avant = sorted((b for b in bilans if b["comptee"] and b["id"] != bilan["id"] and b["date"] <= bilan["date"]), key=lambda b: b["date"])[-(HABITUDE - 1):]
+    avant = analyse.ranked_d_abord(sorted((avec_les_waves(b) for b in bilans if b["comptee"] and b["id"] != bilan["id"] and b["date"] <= bilan["date"]), key=lambda b: b["date"]), HABITUDE - 1)[-(HABITUDE - 1):]
     vues = [*avant, bilan]
     chez_eux = collections.Counter()
     for b in vues:
         for s, n in decisions.des_meilleurs((b.get("chronique") or {}).get("duree") or 0).items():
             chez_eux[s] += 1 - math.exp(-n)  # la chance d'en voir au moins une
     return collections.Counter(s for b in vues for s in {*(b.get("fautes") or ()), *(recit.sujet_du_choix(m) for m in b.get("moments") or [])} if s), len(vues), chez_eux
+
+
+WAVE_INCONNUE = .3        # ce que pèse une structure laissée quand on ne sait pas si une wave pouvait y arriver : sur 14 reproches faits à des Eternus, 4 restent une fois la wave lue
 
 
 def consignes(choix, morts, histoire, habitude=None):
@@ -73,7 +105,7 @@ def consignes(choix, morts, histoire, habitude=None):
         if (s := recit.sujet_du_choix(c)) and c.get("conseil"):
             sujets.setdefault(s, []).append(i)
     def poids(s):
-        return sum(choix[i].get("note", 0) for i in sujets[s]) * min(3, max(.5, (fois.get(s, 1) + 1) / (chez_eux.get(s, 1) + 1)))
+        return sum(choix[i].get("note", 0) * (WAVE_INCONNUE if choix[i].get("genre") in STRUCTURE_RATEE and not choix[i].get("wave") else 1) for i in sujets[s]) * min(3, max(.5, (fois.get(s, 1) + 1) / (chez_eux.get(s, 1) + 1)))
     def en_consigne(s):
         i = max(sujets[s], key=lambda i: choix[i].get("note", 0))
         return {"sujet": s, "de": "choix", "phrase": recit.VARIANTES.get(choix[i].get("variante")) or recit.CONSIGNES[s], "choix": i, "mort": choix[i].get("mort"),
@@ -134,6 +166,7 @@ def sans_double(histoire, choix):
 
 def relire(bilan, regles, images, direct_vu=(), bilans=()):
     """Tout ce que la page montre d'une partie finie. Ce qui a été vu en direct est plus précis : on s'en sert. bilans : ses autres parties, pour savoir ce qui revient."""
+    bilan = avec_les_waves(bilan)
     deja, morts, choix = [], [], raconter_les_choix(bilan.get("moments") or [], bilan.get("sud"), images.get("terrain"))
     replay = bilan.get("replay") or []  # une ligne par mort, vide tant que le replay n'a pas été lu (replay.py)
     for rang, m in enumerate(bilan["morts"]):
@@ -151,16 +184,21 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
     if subis:
         classes = images.get("classes", {})
         subis = {**subis, "sources": [[h, *classes.get(n, [None, None]), d] for h, n, d in subis["sources"]]}
-    rates, eux = sum((bilan.get("fautes") or {}).values()), sum(decisions.des_meilleurs((bilan.get("chronique") or {}).get("duree") or 0).values())
-    histoire = sans_double(recit.raconter(bilan, images.get("terrain")), choix)
-    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "farm", "replay", "equipe")}, "replay": True if replay else None, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
-            "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "phases": recit.raconter_phases(bilan, choix, morts), "rappel": rappel(bilan, bilans) if bilan.get("comptee") else None, "essentiel": essentiel(choix, morts, histoire, habitudes(bilan, bilans)), "farm_lu": recit.raconter_farm(bilan)}
+    rates, eux = sum((bilan.get("fautes") or {}).values()), sum(n * (WAVE_INCONNUE if s == "structure" and bilan.get("waves_lues") else 1) for s, n in decisions.des_meilleurs((bilan.get("chronique") or {}).get("duree") or 0).items())  # avec leurs waves, eux aussi en rateraient moins
+    histoire, phases = sans_double(recit.raconter(bilan, images.get("terrain")), choix), recit.raconter_phases(bilan, choix, morts)
+    pistes = histoire
+    if histoire and bilan.get("fautes") is not None and not rates:  # aucun choix raté : rien à corriger, sauf une phase vraiment en retard
+        histoire["lignes"] = [l for l in histoire["lignes"] if l["nom"] != "À travailler"]
+        pistes = {"lignes": [{"nom": "À travailler", **l} for f in phases for l in f["moins"] if l.get("mesure")]}
+    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "farm", "replay", "waves", "equipe")}, "occasions": len(bilan.get("occasions") or ()), "replay": True if "replay" in bilan else None, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
+            "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "phases": phases, "rappel": rappel(bilan, bilans) if bilan.get("comptee") else None, "essentiel": essentiel(choix, morts, pistes, habitudes(bilan, bilans)), "farm_lu": recit.raconter_farm(bilan)}
 
 
 def resumer(bilan, suivis, derniere=None):
     """Une ligne de la liste des parties. Le détail se demande partie par partie, à /partie/<numéro>.json."""
+    bilan = avec_les_waves(bilan)
     court = (recit.raconter(bilan, None) or {}).get("court", "") if bilan["comptee"] else "Non comptée"
-    return {**{k: bilan[k] for k in ("id", "date", "heros", "victoire", "kda", "duree", "comptee")}, "mot": court,
+    return {**{k: bilan[k] for k in ("id", "date", "heros", "victoire", "kda", "duree", "comptee")}, "classee": bool(bilan.get("classee")), "mot": court,
             "mots_cles": (mots := pertinence.mots_cles(bilan)), "lecon": pertinence.lecon(mots), "pertinence": pertinence.noter(bilan, derniere, suivis)}
 
 
@@ -169,7 +207,7 @@ def farm(bilans=()):
     if not decisions.MEILLEURS:
         return None
     joues = [b["heros"] for b in bilans]
-    return {**decisions.MEILLEURS["farm"], "toi": {"tous": recit.farm_moyen(bilans), "nombre": len(joues),
+    return {**{k: v for k, v in decisions.MEILLEURS["farm"].items() if k != "lane"}, "toi": {"tous": recit.farm_moyen(bilans), "nombre": len(joues),
             "heros": {h: {"nombre": joues.count(h), "farm": recit.farm_moyen([b for b in bilans if b["heros"] == h])} for h in dict.fromkeys(joues) if joues.count(h) >= 3}}}
 
 
@@ -184,9 +222,10 @@ def profils(comptees, suivis):
 def parties(bilans, regles, images, suivis, objectif, dernier, vus=None):
     """La part de l'état de la page qui dépend des parties. bilans : du plus ancien au plus récent."""
     comptees = [b for b in bilans if b["comptee"]]
-    siens, heros = analyse.des_siens(comptees, suivis)
-    return {"parties": [relire(b, regles, images, (vus or {}).get(b["id"], ()), bilans) for b in bilans[::-1][:RECENTES]],
+    regardees = analyse.ranked_d_abord(comptees)  # le profil et l'objectif
+    siens, heros = analyse.des_siens(regardees, suivis)
+    return {"ranked": len(regardees) if regardees is not comptees else 0, "parties": [relire(b, regles, images, (vus or {}).get(b["id"], ()), bilans) for b in bilans[::-1][:RECENTES]],
             "toutes": [resumer(b, suivis, bilans[-1]["date"]) for b in bilans[::-1]], "nombre": len(comptees),
-            "farm": farm(comptees), "profil": analyse.profil(siens), "profil_de": heros, "profils": profils(comptees, suivis), "objectif": objectif, "dernier": dernier,
+            "farm": farm(comptees), "profil": analyse.profil(siens), "profil_de": heros, "profils": profils(regardees, suivis), "objectif": objectif, "dernier": dernier,
             "progres": analyse.progres(siens, objectif["axe"]) if objectif else [],
             "suivi": analyse.suivre(comptees, objectif) if objectif else None, "pas": analyse.moyennes_des_pas(comptees)}

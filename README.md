@@ -8,7 +8,7 @@ Un coach gratuit pour Deadlock, qui tourne à côté du jeu. Il analyse tes part
 faible, te fixe un objectif et apprend des vidéos YouTube. La suite prévue est dans [ROADMAP.md](ROADMAP.md).
 
 **À voir en ligne, même sur téléphone : <https://pe4kk.github.io/unlock/>**
-Donne-y ton pseudo Steam : tes parties sont analysées dans ton navigateur, et y restent. Ton pseudo ne sert qu'à demander tes parties à deadlock-api.com.
+Donne-y ton pseudo Steam : tes parties sont analysées dans ton navigateur, et y restent. Ton pseudo ne sert qu'à demander tes parties à deadlock-api.com. Si tu colles un lien Steam personnalisé (`/id/nom`), un service en ligne (Cloudflare) demande à Steam à quel joueur il correspond, sans rien garder à ton sujet.
 Seulement si tu actives le partage dans les Paramètres, tes avis sur les consignes et tes réglages passent par un service en ligne (Cloudflare) pour te suivre sur tes appareils.
 
 ## Installation (Windows)
@@ -87,7 +87,7 @@ Unlock ne demande aucune clé aux joueurs : ton PC télécharge seulement les co
 
 - Les données ne montrent ni la visée, ni les compétences utilisées : un Swap raté ne se voit pas.
 - Les positions sont recalées, mais restent fausses de plus de 35 m dans environ 2 à 3 % des cas (9 614 positions vérifiées).
-- Un même geste n'a pas la même valeur pour tous les héros : Unlock te compare surtout à tes coéquipiers, pas encore au même héros à ton niveau.
+- Un même geste n'a pas la même valeur pour tous les héros : Unlock te compare à tes coéquipiers en tenant compte des héros joués, pas encore au même héros à ton niveau.
 - L'IA peut se tromper sur une vidéo : ouvre le lien avant d'adopter une règle.
 
 ## Vie privée et sécurité

@@ -3,7 +3,7 @@
   "titre": "Ne cherche jamais un combat équitable",
   "quoi_faire": "Engage quand vous êtes plus nombreux, ou par surprise.",
   "erreur": "Te battre à égalité ou à moins nombreux parce que tu penses pouvoir gagner.",
-  "pour": ["inferiorite", "isolee", "enchainee"],
+  "pour": ["inferiorite", "isolee"],
   "sources": [{"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2210, "quoi": "pas de combat équitable"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 670, "quoi": "jouer avec les autres"}],
   "groupe": "Avant de te battre",
   "niveau": "general",

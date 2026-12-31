@@ -44,6 +44,8 @@ function essayerDeTraduire(s, fond = 0) {
   const garder = r => { if (r[1] || !fond) TRADUIRE.faits.set(s, r); return r; };
   if (TRADUIRE.exacts.has(s)) return garder([TRADUIRE.exacts.get(s), true]);
   let mieux = null;
+  const phrases = fond < 6 ? s.split(PHRASES) : [], une = phrases.length > 1 ? phrases.map(p => traduireLeMorceau(p, fond + 1)) : [];
+  if (une.length && une.every(x => x[1])) return garder([une.map(x => x[0]).join(" "), true]);  // phrase par phrase d'abord : plus sûr, et bien plus rapide
   if (fond < 6) {
     for (const {en, fixe, long, forme} of TRADUIRE.motifs) {
       if (!s.includes(long)) continue;
@@ -55,11 +57,7 @@ function essayerDeTraduire(s, fond = 0) {
       if (sur) return garder(r);
       if (fixe >= 12 || fixe >= 4 && !m.slice(1).some(x => FRANCAIS.test(x))) mieux ??= r;  // trop peu de mots sûrs : mieux vaut tout le français qu'un mélange
     }
-    const phrases = s.split(PHRASES);
-    if (phrases.length > 1) {
-      const l = phrases.map(p => traduireLeMorceau(p, fond + 1)), r = [l.map(x => x[0]).join(" "), l.every(x => x[1])];
-      if (r[1] || !mieux || l.filter(x => x[1]).length * 2 >= l.length) return garder(r);
-    }
+    if (une.length && (!mieux || une.filter(x => x[1]).length * 2 >= une.length)) return garder([une.map(x => x[0]).join(" "), false]);
   }
   // Un « s » de pluriel, un nom de héros, ou des mots déjà anglais.
   const compris = /^e?[sx]?$/.test(s) || !FRANCAIS.test(s) && (s.match(MINUSCULES) ?? []).every(m => TRADUIRE.mots.has(m));

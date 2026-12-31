@@ -8,7 +8,7 @@ import moteur
 DOSSIER = coach.ICI / "notes" / "regles"
 MESURES = {
     "structures": "dégâts aux structures", "degats": "dégâts aux héros", "isolee": "morts seul en zone ennemie",
-    "inferiorite": "morts seul chez eux, contre plusieurs", "enchainee": "morts à peine revenu", "morts": "morts",
+    "inferiorite": "morts seul chez eux, contre plusieurs", "morts": "morts",
     "participation": "participation aux kills", "souls20": "souls à 20 min", "souls9": "souls à 9 min",
     "sbires9": "sbires tués à 9 min", "caisses9": "souls des caisses à 9 min",
     "jungle9": "souls de jungle à 9 min", "structures9": "dégâts aux structures à 9 min", "morts9": "morts avant 9 min"}

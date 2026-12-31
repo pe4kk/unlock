@@ -125,8 +125,6 @@ Attends ton équipe et joue depuis les hauteurs. À moitié vie, va te soigner a
 
 **Erreur fréquente :** Revenir se battre seul dès que tu réapparais.
 
-**Corrige :** morts à peine revenu
-
 ▶ [You Can't Just Farm (Midknight), 33:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1985s)  
 ▶ [You Can't Just Farm (Midknight), 33:12](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1992s)  
 ▶ [How to Position (Midknight), 33:55](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2035s)  
@@ -426,7 +424,7 @@ Regarde où sont tes alliés sur la carte, et cherche les kills de ce côté-là
 
 **Erreur fréquente :** Avancer loin du côté où il n'y a personne pour t'aider.
 
-**Corrige :** morts seul en zone ennemie, morts seul chez eux, contre plusieurs, participation aux kills, morts à peine revenu
+**Corrige :** morts seul en zone ennemie, morts seul chez eux, contre plusieurs, participation aux kills
 
 ▶ [You Can't Just Farm (Midknight), 13:00](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=780s)  
 ▶ [You Can't Just Farm (Midknight), 13:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=785s)  
@@ -678,7 +676,7 @@ Peu de vie, compétences utilisées, souls en poche : rentre. Reviens avec ton o
 
 **Erreur fréquente :** Rester pour un dernier objectif et mourir avec tes souls.
 
-**Corrige :** morts, morts à peine revenu
+**Corrige :** morts
 
 ▶ [Your END Game Macro SUCKS (DuckFilms), 11:55](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=715s)  
 ▶ [How to Counter Permafighting (AVG), 54:03](https://www.youtube.com/watch?v=aH9CZWtbsQ4&t=3243s)  

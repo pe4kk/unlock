@@ -10,7 +10,7 @@ Engage quand vous êtes plus nombreux, ou par surprise.
 
 **Erreur fréquente :** Te battre à égalité ou à moins nombreux parce que tu penses pouvoir gagner.
 
-**Corrige :** morts seul chez eux, contre plusieurs, morts seul en zone ennemie, morts à peine revenu
+**Corrige :** morts seul chez eux, contre plusieurs, morts seul en zone ennemie
 
 ▶ [How to Position (Midknight), 36:50](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2210s)  
 ▶ [How to Position (Midknight), 11:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=670s)  

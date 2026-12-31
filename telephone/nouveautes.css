@@ -28,10 +28,9 @@
 .compte{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;margin-bottom:16px}.compte p{margin:0}.compte small{display:block;color:var(--doux);font-size:15px}.compte>div{display:flex;gap:8px}.compte button:disabled{opacity:.5}
 .pseudo{display:flex;gap:10px;margin-top:18px;max-width:560px}.pseudo input{flex:1;min-width:0}.joueurs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px;margin-top:12px}.joueurs .second{grid-column:1/-1;justify-self:center}.joueur{display:flex;gap:12px;align-items:center;min-height:64px;padding:8px;text-align:left;background:var(--creux);font-weight:600}.joueur img{border-radius:4px}.joueur span{overflow-wrap:anywhere}.rang-joueur{margin-left:auto;padding-right:6px;flex:none;color:var(--doux)}.rang-joueur img{display:block;width:52px;height:52px;object-fit:contain}
 .pseudo input{font:19px var(--corps);color:var(--texte);background:var(--creux);border:1px solid var(--bord);border-radius:10px;padding:13px 16px}.pseudo input::placeholder{color:var(--doux)}
-@media(max-width:900px){.telephone .sommaire{top:54px}html:has(.telephone #parties.seule:not([hidden])){scroll-padding-top:112px}}
 
 @media(max-width:360px){#bas button{font-size:12.5px;letter-spacing:-.01em}}
-.telephone #derniere:has(>.rangee){display:none}/* déjà sur l'accueil */
+.telephone #derniere:has(>.rangee)>.retenir{display:none}/* la consigne est déjà sur l'accueil */
 /* Page privée : pourquoi tu refuses une consigne (telephone/avis.js). */
 .partage{margin-top:26px;padding-top:4px;border-top:1px solid var(--bord)}.partage p{margin:10px 0}.partage form{display:flex;flex-wrap:wrap;gap:8px}.partage button{min-height:46px;margin:4px 8px 4px 0;padding:8px 16px}
 .partage form button{margin:0}#parametres .partage input{flex:1 1 200px;width:auto;min-width:0;height:46px;padding:0 12px;font:inherit;font-size:18px;color:var(--texte);background:var(--creux);border:1px solid var(--bord)}

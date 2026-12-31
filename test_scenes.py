@@ -45,10 +45,29 @@ def rattrape_en_pleine_forme_chez_soi():
     return scene({0: lambda t: f.lieux[0][t][1] / M - 60, 6: lambda t: f.lieux[6][t][1] / M - 60}, {}, {0: (1000, 30, -85, 6)}, souls={6: 25})
 
 
+def walker_sans_wave():
+    """31/12/2026 : deux ennemis morts à 15:40 et 15:43, un Walker à 130 m, et aucune wave ne pouvait y arriver avant leur retour. Le joueur : « je veux bien push, mais je ne sais pas si c'était possible »."""
+    f = scene({0: lambda t: 0, 1: lambda t: 3, 6: lambda t: 5, 7: lambda t: 5}, {}, {6: (940, 40, 5, 0), 7: (943, 45, 5, 1)})
+    x = next(m for m in decisions.trouver(f)[0] if m["genre"] == "avance_perdue")
+    m = {**x, "vu": None, "scene": {"retours": decisions.retours(f, x["t"])[:2]}, "plan": {"cibles": [o[:3] + [o[4]] for o in x["occasions"]], "film": {"t": 0, "joueurs": []}}}
+    return {"occasions": [[x["t"], x["occasions"]]], "moments": [m], "morts": [], "fautes": {"structure": 1}, "chronique": None}
+
+
 SCENES = ((poursuivi_apres_un_combat, ["Resté avec peu de vie"]), (perdu_a_deux_contre_quatre, []), (rattrape_en_pleine_forme_chez_soi, []))
 
 
 class Choix(unittest.TestCase):
+    def test_un_walker_ne_se_reproche_que_si_une_wave_pouvait_y_etre(self):
+        b = walker_sans_wave()
+        t = str(b["occasions"][0][0])
+        dit = recit.raconter_choix(b["moments"][0])  # sans replay : on ne sait pas, et on le dit
+        self.assertIn("La place de ta wave n'est pas connue.", dit["texte"])
+        self.assertTrue(dit["conseil"].startswith("Si une wave pouvait arriver"))
+        self.assertEqual(relecture.avec_les_waves({**b, "waves": {"arrivees": {t: None}, "films": {}}})["moments"], [])
+        o = b["occasions"][0][1][0]
+        venue = relecture.avec_les_waves({**b, "waves": {"arrivees": {t: [o[2], o[4], 960]}, "films": {}}})["moments"][0]
+        self.assertIn("une de vos waves y arrive à 16:00", recit.raconter_choix(venue)["texte"])
+
     def test_chaque_scene_est_bien_jugee(self):
         for faire, attendu in SCENES:
             with self.subTest(faire.__doc__):

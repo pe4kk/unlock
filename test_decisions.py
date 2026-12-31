@@ -1,6 +1,7 @@
 import json
 import re
 import unittest
+import unittest.mock
 from pathlib import Path
 
 import analyse
@@ -139,15 +140,11 @@ class Moments(unittest.TestCase):
         self.assertEqual(raisons({0: self.ici, **self.eux}), [])
         self.assertEqual(raisons({0: self.ici, 1: self.ici, 6: (200, 0), 7: (200, 0)}, vies={0: 15, 1: 15}), ["vies"])
 
-    def test_mort_au_retour(self):
-        m = decisions.moments(fil(morts={0: [(1000, 30, A, 6), (1060, 30, A, 6)]}))
-        self.assertEqual([x["secondes"] for x in m if x["genre"] == "retour_trop_vite"], [30])
-
     def test_chaque_genre_se_raconte(self):
         commun = dict(cote=30, nous=2, eux=3, vies=(50, 90), tues=1, perdus=2, raisons=["vies"], metres=60, avec=50, prises=["Walker"], suite="base",
                       secondes=20, manque=2, duree=40, plus=2)
         for g in ("mauvais_combat", "combat_gache", "combat_arrache", "combat_sans_toi", "combat_rejoint", "combat_evite", "avance_prise", "avance_perdue",
-                  "retour_trop_vite", "seul_a_moins", "carte_ouverte"):
+                  "seul_a_moins", "carte_ouverte"):
             r = recit.raconter_choix({"genre": g, **commun})
             self.assertTrue(r["titre"] and r["texte"], g)
 
@@ -159,12 +156,26 @@ class Moments(unittest.TestCase):
     def test_plus_de_morts_que_de_joueurs_au_depart(self):
         m = {"genre": "mauvais_combat", "cote": 26, "nous": 2, "eux": 1, "vies": (80, 90), "perdus": 4, "tues": 0, "raisons": ["souls", "vies"]}
         t = recit.raconter_choix(m)["texte"]
-        self.assertIn("À 2 contre 1 au début, puis d'autres sont arrivés", t)
+        self.assertIn("À 2 contre 1 au début, puis 4 contre 1.", t)
         self.assertIn("ils étaient plus riches et vos vies étaient plus basses (80 % contre 90 %)", t)
 
-    def test_mourir_vite_dans_un_echange_n_est_pas_une_faute(self):
-        f = fil(morts={0: [(1000, 30, A, 6), (1060, 30, A, 6)]})
-        self.assertNotIn("retour_trop_vite", [x["genre"] for x in decisions.moments(f, excusees=[1060])])
+    def test_ceux_qui_arrivent_ensuite_sont_comptes(self):
+        """Dix secondes avant, 1 contre 1. Deux alliés et un ennemi rejoignent le combat : le texte le dit."""
+        f = fil({0: self.ici, 6: (50, 0)}, morts={0: [(1000, 30, self.ici, 6)], 7: [(1008, 30, (100, 0), 1)]})
+        for t in range(1501):
+            f.lieux[1][t] = f.lieux[2][t] = self.ici if t >= 1004 else A
+        total = decisions.presents(f, 990, 1008, self.ici, f.chutes)
+        self.assertEqual(total, [3, 2])
+        x = {"genre": "mauvais_combat", "cote": 26, "nous": 1, "eux": 1, "total": total, "vies": (80, 90), "perdus": 1, "tues": 1, "raisons": ["souls"]}
+        self.assertIn("À 1 contre 1 au début, puis 3 contre 2.", recit.raconter_choix(x)["texte"])
+
+    def test_un_petit_ecart_de_vie_n_explique_rien(self):
+        def raisons(vie):
+            return next(m["raisons"] for m in decisions.trouver(fil({0: self.la_bas, 1: self.la_bas, **self.en_face}, {0: [(1000, 30, self.la_bas, 6)]}, vies={0: vie, 1: vie}))[0] if "raisons" in m)
+        self.assertIn("vies", raisons(30))
+        lieux = {0: self.ici, 1: self.ici, 6: (200, 0), 7: (200, 0)}
+        for m in decisions.trouver(fil(lieux, {0: [(1000, 30, self.ici, 6)]}, vies={0: 90, 1: 90}))[0]:
+            self.assertNotIn("vies", m.get("raisons", ()))
 
 
 class UnSeulVerdict(unittest.TestCase):
@@ -273,16 +284,19 @@ class Page(unittest.TestCase):
 
     def test_l_essentiel(self):
         """La consigne qui a le plus pesé, avec sa scène et sa mort."""
-        choix = [{"bien": True, "note": 9, "conseil": ""}, self.rate("carte_ouverte", 2), self.rate("retour_trop_vite", 5, mort=1)]
+        choix = [{"bien": True, "note": 9, "conseil": ""}, self.rate("carte_ouverte", 2), self.rate("seul_a_moins", 5, mort=1)]
         morts = [{"verdict": {"genre": "evitable"}, "points": []}, {"verdict": {"genre": "evitable"}, "points": []}]
         e = relecture.essentiel(choix, morts, None)
-        self.assertEqual((e["choix"], e["mort"], [c["sujet"] for c in e["consignes"]]), (2, 1, ["retour", "structure"]))
+        self.assertEqual((e["choix"], e["mort"], [c["sujet"] for c in e["consignes"]]), (2, 1, ["seul", "structure"]))
 
     def test_une_habitude_passe_devant(self):
         """À peine moins grave, mais vue dans quatre parties sur dix : c'est elle qu'il faut corriger. Un combat bien choisi vient en dernier."""
-        choix = [self.rate("combat_gache", 9), self.rate("retour_trop_vite", 3), self.rate("avance_perdue", 1), self.rate("carte_ouverte", 1)]
-        l = relecture.consignes(choix, [], None, ({"structure": 4, "retour": 1}, 10, {}))
-        self.assertEqual([(c["sujet"], c["parties"]) for c in l], [("structure", [4, 10]), ("retour", [1, 10]), ("execution", None)])
+        wave = {"wave": ["walker", 90, 1000]}
+        choix = [self.rate("combat_gache", 9), self.rate("seul_a_moins", 3), self.rate("avance_perdue", 1, **wave), self.rate("carte_ouverte", 1, **wave)]
+        l = relecture.consignes(choix, [], None, ({"structure": 4, "seul": 1}, 10, {}))
+        self.assertEqual([(c["sujet"], c["parties"]) for c in l], [("structure", [4, 10]), ("seul", [1, 10]), ("execution", None)])
+        sans = relecture.consignes([{k: v for k, v in c.items() if k != "wave"} for c in choix], [], None, ({"structure": 4, "seul": 1}, 10, {}))
+        self.assertEqual(sans[0]["sujet"], "seul")  # wave inconnue : le reproche passe derrière
 
     def test_un_sujet_refuse_ne_revient_pas_autrement(self):
         h = {"lignes": [{"nom": "À travailler", "mesure": m, "texte": "…"} for m in ("isolee", "jungle9")]}
@@ -291,9 +305,9 @@ class Page(unittest.TestCase):
 
     def test_ce_qui_te_separe_des_meilleurs_passe_devant(self):
         """Une faute que les meilleurs font aussi souvent que toi pèse moins qu'une faute qu'ils ne font presque jamais."""
-        choix = [self.rate("avance_perdue", 3), self.rate("retour_trop_vite", 2)]
-        l = relecture.consignes(choix, [], None, ({"structure": 5, "retour": 5}, 10, {"structure": 7.2, "retour": 1.4}))
-        self.assertEqual([(c["sujet"], c["parties"]) for c in l], [("retour", [5, 10, 1]), ("structure", [5, 10, 7])])
+        choix = [self.rate("combat_sans_toi", 3), self.rate("seul_a_moins", 2)]
+        l = relecture.consignes(choix, [], None, ({"rejoindre": 5, "seul": 5}, 10, {"rejoindre": 7.2, "seul": 1.4}))
+        self.assertEqual([(c["sujet"], c["parties"]) for c in l], [("seul", [5, 10, 1]), ("rejoindre", [5, 10, 7])])
 
     def test_les_meilleurs_a_duree_egale(self):
         courte, longue = (sum(decisions.des_meilleurs(60 * m).values()) for m in (20, 40))
@@ -305,7 +319,7 @@ class Page(unittest.TestCase):
         """Une partie compte une fois par sujet ; ni les suivantes, ni celles qui ne comptent pas, ni au-delà de dix."""
         def partie(n, *genres, comptee=True):
             return {"id": n, "date": n, "comptee": comptee, "moments": [{"bien": False, "genre": g} for g in genres]}
-        toutes = [partie(n, "avance_perdue", "carte_ouverte") for n in range(1, 15)] + [partie(15, "retour_trop_vite", comptee=False), partie(17, "retour_trop_vite")]
+        toutes = [partie(n, "avance_perdue", "carte_ouverte") for n in range(1, 15)] + [partie(15, "combat_sans_toi", comptee=False), partie(17, "combat_sans_toi")]
         fois, n, _ = relecture.habitudes(partie(16, "seul_a_moins"), toutes)
         self.assertEqual((dict(fois), n), ({"structure": 9, "seul": 1}, 10))
 
@@ -320,6 +334,19 @@ class Page(unittest.TestCase):
         h = {"lignes": [{"nom": "Le tournant", "carte": {"t": 1000}}, {"nom": "À travailler", "carte": {"t": 2000}}]}
         relecture.sans_double(h, [{"heure": 1012, "carte": {"t": 1002}}])
         self.assertEqual((h["lignes"][0].get("choix"), "carte" in h["lignes"][0], "carte" in h["lignes"][1]), (0, False, True))
+
+    def test_farm_selon_la_lane(self):
+        """Une lane largement gagnée se compare aux meilleurs qui l'ont gagnée autant. Trop peu de parties : l'état voisin, puis le repère général."""
+        egale, large = [90, [1000, 150, 120, 200]], [60, [1100, 200, 120, 250]]
+        farm = {**decisions.MEILLEURS["farm"], "lane": {"champs": ["souls", "jungle", "caisses", "kills"], "heros": {"Violet": {"egale": [*egale, None, None], "gagnee": [*large, None, None]}}}}
+        tranche = {**self.tranche, "souls": 1700, "jungle": 210, "caisses": 100, "kills": 800}
+        with unittest.mock.patch.dict(decisions.MEILLEURS, {"farm": farm}):
+            lu = lambda duo, heros="Violet": recit.raconter_farm({"heros": heros, "farm": [self.tranche, tranche], "duo9": duo})
+            self.assertEqual((lu([5000, 5000])["lane"], lu([5000, 5000])["lignes"][1]["souls"]), (["egale", 90], [1700, 1000]))
+            self.assertEqual((lu([7000, 5000])["lane"], lu([7000, 5000])["lignes"][1]["kills"]), (["gagnee", 60], [800, 250]))
+            self.assertIsNone(lu([3000, 5000])["lane"])
+            self.assertIsNone(lu([5000, 5000], "Haze")["lane"])
+            self.assertIn("La plus grosse part vient des kills : 550 de plus par minute.", " ".join(lu([7000, 5000])["mots"]))
 
     def test_les_memes_reperes_partout(self):
         """Le résumé et « Ton farm » citent la même source."""

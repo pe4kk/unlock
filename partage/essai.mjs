@@ -45,6 +45,18 @@ if (import.meta.main ?? process.argv[1]?.endsWith("essai.mjs")) {
     ["/avis/12-nombre", "pas du json"], ["/avis/12-nombre", "null"], ["/reglages", {pseudo: "x"}], ["/reglages", {police: {}}], ["/autre", {}]]) assert.equal((await appel("PUT", chemin, corps))[0], 400, chemin);
   assert.equal((await appel("PUT", "/avis/12-nombre", avis(1, "2026-12-28T11:00:00.000Z", {mot: "x".repeat(5000)})))[0], 413);
 
+  // Un lien Steam personnalisé : Steam est remplacé par une réponse inventée.
+  const vrai = globalThis.fetch; let demandee = "";
+  const steam = (texte, statut = 200) => { globalThis.fetch = async u => { demandee = u; return new Response(texte, {status: statut}); }; };
+  steam("<profile><steamID64>76561197960265729</steamID64></profile>");
+  assert.deepEqual((await appel("GET", "/joueur/un_nom-1", undefined, "")).slice(0, 2), [200, {compte: 1}]);
+  assert.equal(demandee, "https://steamcommunity.com/id/un_nom-1/?xml=1");
+  steam("<response><error>introuvable</error></response>"); assert.equal((await appel("GET", "/joueur/personne", undefined, ""))[0], 404);
+  steam("trop de demandes", 429); assert.equal((await appel("GET", "/joueur/personne", undefined, ""))[0], 502);
+  globalThis.fetch = async () => { throw new Error("coupé"); }; assert.equal((await appel("GET", "/joueur/personne", undefined, ""))[0], 502);
+  globalThis.fetch = vrai;
+  for (const mauvais of ["a", "x/y", "a%2Fb", "x".repeat(33)]) assert.equal((await appel("GET", `/joueur/${mauvais}`, undefined, ""))[0], 401, "un nom impossible n'est pas demandé à Steam");
+
   await appel("POST", "/", undefined, B);
   assert.deepEqual((await appel("GET", "/", undefined, B))[1], {avis: {}, reglages: null}, "un espace ne voit pas l'autre");
   assert.ok(!JSON.stringify(DB.db.prepare("SELECT * FROM espaces").all()).includes(A), "le code n'est pas gardé");
