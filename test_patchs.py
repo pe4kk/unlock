@@ -75,7 +75,8 @@ class Patchs(unittest.TestCase):
         self.assertEqual(patchs.touches(o, patchs_(("01", "- Haze: Sleep Dagger - Damage reduced from 100 to 85"), ("02", "- Haze: Sleep Dagger - Damage increased from 85 to 100"))), [])
 
     def test_ult_sans_son_nom(self):
-        o = self.onglets(conseil("Garder ton ult pour un objectif"), conseil("Se cacher de l'ult de Seven, Haze ou Lash"), heros=True)
+        o = self.onglets(conseil("Garder ton ult pour un objectif"), conseil("Se cacher de l'ult de Seven, Haze ou Lash"), conseil("Jouer contre Rat King", "Recule quand il pose son ult."), heros=True)
+        self.assertEqual(self.titres(o, "- Rat King: Rule, Ratannia! - Now also heals"), ["Jouer contre Rat King"])
         self.assertEqual(self.titres(o, "- Paradox: Paradoxical Swap - Now also heals"), ["Garder ton ult pour un objectif"])
         self.assertEqual(self.titres(o, "- Haze: Bullet Dance - Now also heals"), ["Se cacher de l'ult de Seven, Haze ou Lash"])
 

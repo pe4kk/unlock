@@ -1580,5 +1580,12 @@
 "Recommence": "Again",
 "Living Ink de nouveau, pendant qu'il est étourdi ou juste après": "Living Ink again, while they are stunned or right after",
 "Comparé à ce que l'objet fait contre les autres héros. Ce n'est pas toujours le meilleur achat.": "Compared with what the item does against other heroes. It is not always the best buy.",
-"« Mieux que d'habitude » ne veut pas dire « meilleur achat » : contre Haze, Metal Skin gagne encore moins que les autres objets du même prix.": "“Better than usual” does not mean “best buy”: against Haze, Metal Skin still wins less than other items of the same price."
+"« Mieux que d'habitude » ne veut pas dire « meilleur achat » : contre Haze, Metal Skin gagne encore moins que les autres objets du même prix.": "“Better than usual” does not mean “best buy”: against Haze, Metal Skin still wins less than other items of the same price.",
+"En pâle et en pointillé : les ennemis que ta minimap ne montrait pas à cet instant.": "Faded and dashed: the enemies your minimap was not showing at that moment.",
+"À {}, ta minimap ne montrait aucun des {} ennemis venus dans ce combat.": "At {1}, your minimap showed none of the {2} enemies who came to this fight.",
+"Leur nombre ne se voyait pas sur ta minimap. Quand des ennemis y manquent, reste assez près d'un allié pour qu'il puisse t'aider.": "Their numbers did not show on your minimap. When enemies are missing from it, stay close enough to an ally for them to help you.",
+"À {}, ta minimap montrait l'ennemi venu dans ce combat.": "At {1}, your minimap showed the enemy who came to this fight.",
+"À {}, ta minimap ne montrait pas l'ennemi venu dans ce combat.": "At {1}, your minimap did not show the enemy who came to this fight.",
+"À {}, ta minimap montrait les {} ennemis venus dans ce combat.": "At {1}, your minimap showed the {2} enemies who came to this fight.",
+"À {}, ta minimap montrait {} des {} ennemis venus dans ce combat.": "At {1}, your minimap showed {2} of the {3} enemies who came to this fight."
 }

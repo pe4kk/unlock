@@ -1,0 +1,99 @@
+[
+ {
+  "titre": "Lancer Barrage avant Flying Cloak et Enchanter's Satchel",
+  "quoi_faire": "Chaque tir de Barrage qui touche augmente tous tes dégâts sur cette cible, y compris ceux de ton arme et de tes objets. Lance-le depuis les airs, puis enchaîne Flying Cloak et Enchanter's Satchel.",
+  "erreur": "Finir par Barrage : le bonus ne sert plus à rien.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "How to stomp every lane on Pocket (Tangerine)", "video": "lDyUha-dFXE", "date": "2026-12-02", "seconde": 208, "quoi": "Barrage d'abord"}, {"titre": "Pocket early game guide (Awiimot)", "video": "lgHen5ZtxOk", "date": "2026-11-26", "seconde": 40, "quoi": "tous les dégâts augmentent"}, {"titre": "Pocket early game guide (Awiimot)", "video": "lgHen5ZtxOk", "date": "2026-11-26", "seconde": 80, "quoi": "garder son élan en l'air"}, {"titre": "How to stomp every lane on Pocket (Tangerine)", "video": "lDyUha-dFXE", "date": "2026-12-02", "seconde": 256, "quoi": "tant que l'effet dure"}],
+  "details": "24 % de dégâts en plus dès le début, 40 % au maximum. Si tu sautes juste avant, tu gardes ton élan pendant le lancer. Ne te presse pas : enchaîne tant que l'effet dure.",
+  "groupe": "Combo",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Barrage", "Depuis les airs", "Touche avec plusieurs tirs"], ["Flying Cloak", "Puis la cape", "De tout près"], ["Enchanter's Satchel", "Puis la valise", "Tu évites leur réponse"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Après la première wave, améliorer Flying Cloak et prendre Mystic Burst",
+  "quoi_faire": "Flying Cloak touche alors à 170 dégâts d'un coup. Pars d'un abri proche, lance-le de près, puis reviens te cacher avant leur réponse.",
+  "erreur": "Rester devant eux après ta cape : Pocket prend 15 % de dégâts de spirit en plus.",
+  "pour": ["morts9", "degats"],
+  "sources": [{"titre": "How to stomp every lane on Pocket (Tangerine)", "video": "lDyUha-dFXE", "date": "2026-12-02", "seconde": 82, "quoi": "170 dégâts après la première wave"}, {"titre": "How to stomp every lane on Pocket (Tangerine)", "video": "lDyUha-dFXE", "date": "2026-12-02", "seconde": 127, "quoi": "partir d'un voile, revenir à l'abri"}, {"titre": "How to carry as Pocket (Tangerine)", "video": "RV_ZqscaaDA", "date": "2026-10-26", "seconde": 48, "quoi": "Pocket craint le spirit"}],
+  "details": "Tangerine, 13e en Europe, gagne ainsi ses échanges même contre Baba et Apollo, deux lanes difficiles.",
+  "groupe": "Trades",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu restes à découvert après ta cape.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 55, 55], ["ennemi", 55, 43, "Seven"], ["ennemi", 63, 45, "Haze"], ["repere", 47, 62, "mur", 1.4]], "fleches": [["tir ennemi", 55, 46, 55, 52], ["tir ennemi", 62, 47, 56.5, 53]]}, {"ton": "bien", "legende": "Tu touches, puis tu reviens derrière le mur.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 44, 66], ["ennemi", 55, 43, "Seven", null, 60], ["ennemi", 63, 45, "Haze"], ["repere", 47, 60, "mur", 1.4]], "fleches": [["toi", 54, 53, 45.5, 64]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Lancer Flying Cloak vers ta sortie, un peu en hauteur",
+  "quoi_faire": "Avant d'attaquer, envoie la cape au-dessus d'un toit ou derrière toi. Fais tes dégâts, puis réactive-la dès qu'ils te répondent.",
+  "erreur": "L'envoyer droit sur eux quand tu en as besoin pour partir.",
+  "pour": ["morts", "morts9"],
+  "sources": [{"titre": "Pocket early game guide (Awiimot)", "video": "lgHen5ZtxOk", "date": "2026-11-26", "seconde": 209, "quoi": "viser l'endroit où tu veux aller"}, {"titre": "How to carry as Pocket (Tangerine)", "video": "RV_ZqscaaDA", "date": "2026-10-26", "seconde": 310, "quoi": "en haut du bâtiment, puis partir"}, {"titre": "How to carry as Pocket (Tangerine)", "video": "RV_ZqscaaDA", "date": "2026-10-26", "seconde": 393, "quoi": "la cape derrière avant de plonger"}],
+  "details": "Au début, elle fait aussi beaucoup de dégâts : choisis avant chaque échange si elle sert à toucher ou à partir.",
+  "groupe": "Survivre",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ta cape part vers eux : tu n'as plus de sortie.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 55, 57], ["ennemi", 51, 44, "Seven"], ["ennemi", 61, 44, "Haze"]], "fleches": [["toi", 55, 54, 56, 40]]}, {"ton": "bien", "legende": "Elle part derrière toi : tu disparais quand tu veux.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 55, 57], ["ennemi", 51, 44, "Seven"], ["ennemi", 61, 44, "Haze"]], "fleches": [["toi", 54, 60, 45, 74]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Nettoyer la wave au pistolet et garder tes compétences pour les échanges",
+  "quoi_faire": "Ton fusil fait beaucoup de dégâts en début de partie. Pousse la wave avec lui, puis utilise Barrage, Flying Cloak et Enchanter's Satchel sur les héros.",
+  "erreur": "Lancer Barrage sur la wave, puis n'avoir plus rien quand ils avancent.",
+  "pour": ["sbires9", "degats"],
+  "sources": [{"titre": "How to stomp every lane on Pocket (Tangerine)", "video": "lDyUha-dFXE", "date": "2026-12-02", "seconde": 302, "quoi": "le pistolet pour la wave"}, {"titre": "How to carry as Pocket (Tangerine)", "video": "RV_ZqscaaDA", "date": "2026-10-26", "seconde": 130, "quoi": "pousser au fusil, échanger aux compétences"}, {"titre": "Pocket early game guide (Awiimot)", "video": "lgHen5ZtxOk", "date": "2026-11-26", "seconde": 735, "quoi": "la wave et un héros ensemble"}],
+  "details": "Quand la wave est poussée, tu choisis quand attaquer. Seule exception : si Flying Cloak peut toucher la wave et un héros à la fois, fais-le.",
+  "groupe": "Farmer",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["vague", "La wave arrive", "signe balle", "Au pistolet"], ["Haze", "Un héros s'approche", "Barrage", "Avec tes compétences"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Entrer dans Enchanter's Satchel pour éviter une compétence",
+  "quoi_faire": "Dans la valise, rien ne te touche. Entre au moment où leur grosse compétence arrive, puis sors en frappant : la mêlée légère part tout de suite.",
+  "erreur": "L'utiliser seulement pour ses dégâts, juste avant que leur stun arrive.",
+  "pour": ["morts", "degats"],
+  "sources": [{"titre": "Pocket early game guide (Awiimot)", "video": "lgHen5ZtxOk", "date": "2026-11-26", "seconde": 250, "quoi": "impossible à toucher"}, {"titre": "Pocket early game guide (Awiimot)", "video": "lgHen5ZtxOk", "date": "2026-11-26", "seconde": 281, "quoi": "éviter et faire des dégâts"}, {"titre": "How to stomp every lane on Pocket (Tangerine)", "video": "lDyUha-dFXE", "date": "2026-12-02", "seconde": 127, "quoi": "sortir avec un tir ou une mêlée"}, {"titre": "How to carry as Pocket (Tangerine)", "video": "RV_ZqscaaDA", "date": "2026-10-26", "seconde": 1392, "quoi": "recharger grâce à la valise"}],
+  "details": "Tu peux sortir plus tôt en tirant, si le moment est bon. La valise recharge aussi ton arme quand le chargeur est vide.",
+  "groupe": "Survivre",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Lash", "Sa compétence arrive", "Attends le dernier moment"], ["Enchanter's Satchel", "Entre dans la valise", "Elle ne te touche pas"], ["signe balle", "Sors en frappant", "Tir ou mêlée légère"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Aller pousser une wave avec Flying Cloak, puis revenir farmer",
+  "quoi_faire": "Avec Flying Cloak au maximum, saute vers la lane, vide la wave, puis repars vers les caisses et les camps. Pendant qu'un ennemi la repousse, tu prends des souls.",
+  "erreur": "Rester debout dans la lane après avoir nettoyé la wave.",
+  "pour": ["souls20", "sbires9"],
+  "sources": [{"titre": "How to carry as Pocket (Tangerine)", "video": "RV_ZqscaaDA", "date": "2026-10-26", "seconde": 600, "quoi": "la wave, puis autre chose"}, {"titre": "How to carry as Pocket (Tangerine)", "video": "RV_ZqscaaDA", "date": "2026-10-26", "seconde": 726, "quoi": "deux waves devant leur Walker"}, {"titre": "How to carry as Pocket (Tangerine)", "video": "RV_ZqscaaDA", "date": "2026-10-26", "seconde": 264, "quoi": "ils doivent rester sur la lane"}],
+  "details": "Regarde la carte avant : si plusieurs ennemis ont disparu, garde Flying Cloak pour partir. Cette compétence n'est pas la seule possible : au maximum en premier, Barrage gagne un peu plus souvent (50,1 % contre 45,3 % à très haut rang, décembre 2026), mais les joueurs qui le choisissent ne sont pas les mêmes.",
+  "groupe": "Farmer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Flying Cloak", "Va sur la lane", "La wave est au milieu"], ["vague", "Vide-la", "Un ennemi doit venir"], ["camp", "Retourne aux camps", "Pendant qu'il repousse"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Prendre Enchanter's Emblem à chaque partie",
+  "certitude": "mesure",
+  "quoi_faire": "Vers 11 minutes, achète Enchanter's Emblem. Pocket prend 15 % de dégâts de spirit en plus ; cet objet efface cette faiblesse et rend tes compétences plus fortes.",
+  "erreur": "N'acheter que des dégâts et mourir en une compétence.",
+  "pour": ["morts", "degats"],
+  "sources": [{"titre": "How to carry as Pocket (Tangerine)", "video": "RV_ZqscaaDA", "date": "2026-10-26", "seconde": 1625, "quoi": "contre sa faiblesse au spirit"}],
+  "details": "Tangerine, 13e en Europe, l'achète à chaque partie. Face aux objets du même prix achetés au même moment, en décembre 2026 : 46,5 % contre 45,7 % aux rangs Emissary et Oracle (16 477 achats), 48,1 % contre 46,4 % à très haut rang (2 370). L'écart est petit, mais nos deux façons de compter vont dans le même sens.",
+  "groupe": "Objets",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Mystic Burst", "Tes dégâts d'abord", "En lane"], ["Enchanter's Emblem", "Vers 11 minutes", "La faiblesse disparaît"], ["Barrage", "Tes compétences montent aussi", "Avec le spirit en plus"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Finir toi-même un ennemi touché par Affliction",
+  "quoi_faire": "Affliction laisse toujours un peu de vie : elle ne tue pas. Garde un tir, une mêlée ou une autre compétence pour les dernières secondes.",
+  "erreur": "Lancer Affliction sur un ennemi presque mort et partir.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "Pocket early game guide (Awiimot)", "video": "lgHen5ZtxOk", "date": "2026-11-26", "seconde": 683, "quoi": "elle ne tue pas"}, {"titre": "Pocket early game guide (Awiimot)", "video": "lgHen5ZtxOk", "date": "2026-11-26", "seconde": 313, "quoi": "contre les soins, au maximum"}, {"titre": "How to carry as Pocket (Tangerine)", "video": "RV_ZqscaaDA", "date": "2026-10-26", "seconde": 1443, "quoi": "dire qui est touché"}],
+  "details": "Au maximum, elle empêche aussi de se soigner : monte-la tôt contre une équipe qui se soigne beaucoup, comme Abrams ou Billy. Dis à ton équipe qui est touché.",
+  "groupe": "Combat",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Affliction", "Touche plusieurs ennemis", "Leur vie descend"], ["signe balle", "Garde une attaque", "Affliction ne tue pas"], ["signe crane", "Finis-les", "Un tir suffit"]]},
+  "revu": "2026-12-22"
+ }
+]

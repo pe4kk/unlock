@@ -5,6 +5,8 @@
     python3 patchs.py --relu 2026-12-22  après avoir tout relu et corrigé : note ce jour dans le champ « revu » de chaque conseil
 
 Un conseil est touché quand un grand changement vise son sujet, ou quand une de ses phrases donne un chiffre du même genre.
+Les petits changements s'additionnent depuis la date de la vidéo du conseil : trois baisses de 10 % comptent comme une grande.
+Les lignes reliées à aucun conseil sont listées à la fin, pour les parcourir : un sujet dit avec d'autres mots peut encore échapper à l'outil.
 C'est une liste à lire, pas un verdict : un changement de chiffre n'abîme souvent rien.
 Les notes viennent de deadlock-api, qui recopie les nouvelles Steam. Rien n'en est gardé dans le dépôt.
 """
@@ -134,7 +136,7 @@ def sorts_des_heros():
     """{héros: ses quatre compétences, l'ult en dernier}, lu dans la fiche du jeu."""
     texte = (coach.ICI / "notes" / "fiche" / "heros.md").read_text("utf-8")
     lignes_ = (x.strip("| \n").split(" | ") for x in texte.splitlines() if x.startswith("| "))
-    return {x[0]: [re.sub(r" \([^()]*\)$", "", c) for c in x[7].split(", ")] for x in lignes_ if len(x) == 8 and x[7].count(", ") == 3 and "(" in x[7]}
+    return {x[0]: [re.sub(r" \([^()]*\)?$", "", c) for c in x[7].split("), ")] for x in lignes_ if len(x) == 8 and x[7].count("), ") == 3}
 
 
 SORTS = sorts_des_heros()
@@ -182,7 +184,8 @@ def sujets(ligne, r, heros=None, grand=None):
     if competence:
         ult = SORTS.get(qui, [None])[-1] == competence
         reperes[competence] = lambda p: (cite(competence, p) or competence in SURNOMS and re.search(SURNOMS[competence], p, re.I)
-                                         or ult and (re.search(rf"\bults? d(e |')[^.:;]{{0,40}}\b{re.escape(qui)}\b", p) or qui == heros and re.search(r"\b(ton |l')ult\b(?! d(e |'))", p)))
+                                         or ult and (re.search(rf"\bults? d(e |')[^.:;]{{0,40}}\b{re.escape(qui)}\b", p) or qui == heros and re.search(r"\b(ton |l')ult\b(?! d(e |'))", p)
+                                                 or cite(qui, r["titre"]) and re.search(r"\bson ult\b", p)))
     elif qui and qui != heros:  # la page d'un héros le cite partout : ses autres chiffres ne touchent que les phrases qui en parlent
         reperes[qui] = lambda p: cite(qui, p)
     if not reperes:
@@ -245,7 +248,8 @@ def orphelines(onglets, patchs, trouves, un_seul=None):
 
 def telecharger():
     with urllib.request.urlopen(urllib.request.Request(ADRESSE, headers={"User-Agent": "Unlock"}), timeout=60) as r:
-        return json.loads(r.read(20_000_000))
+        # Street Brawl est un autre mode, avec ses propres réglages.
+        return [p for p in json.loads(r.read(20_000_000)) if not (p.get("title") or "").startswith("Street Brawl")]
 
 
 def principal(args):

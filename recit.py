@@ -487,7 +487,22 @@ def preciser(m):
 def raconter_choix(m):
     """Le choix en général, puis ce que cette scène a de particulier."""
     r, plus = _raconter(m), preciser(m)
-    return {**r, **plus, "texte": " ".join(filter(None, (r["texte"], plus.get("precis"))))}
+    vus, venus = m.get("minimap") or (0, 0)
+    if vus < venus and vus <= m.get("nous", 0) == 1 and m["genre"] == "mauvais_combat" and (m["raisons"] or [None])[0] in ("nombre", "renforts"):  # leur nombre ne se voyait pas : ne pas demander de les compter
+        plus = {**plus, "conseil": "Leur nombre ne se voyait pas sur ta minimap. Quand des ennemis y manquent, reste assez près d'un allié pour qu'il puisse t'aider."}
+    return {**r, **plus, "texte": " ".join(filter(None, (r["texte"], plus.get("precis"), minimap_dite(m))))}
+
+
+def minimap_dite(m):
+    """Combien des ennemis venus dans ce combat ta minimap montrait au moment du choix. Un fait, pas un reproche : les très bons joueurs en ont autant de cachés
+    (au moins un dans 78 % de leurs combats mal engagés, 82 % chez un joueur de bas rang ; 99 parties, relevé le 31 décembre 2026)."""
+    if not m.get("minimap"):
+        return None
+    (vus, venus), heure = m["minimap"], horodatage(m["t"])
+    if venus == 1:
+        return f"À {heure}, ta minimap montrait l'ennemi venu dans ce combat." if vus else f"À {heure}, ta minimap ne montrait pas l'ennemi venu dans ce combat."
+    return (f"À {heure}, ta minimap ne montrait aucun des {venus} ennemis venus dans ce combat." if not vus else f"À {heure}, ta minimap montrait les {venus} ennemis venus dans ce combat." if vus == venus
+            else f"À {heure}, ta minimap montrait {vus} des {venus} ennemis venus dans ce combat.")
 
 
 def _raconter(m):
@@ -554,7 +569,7 @@ def monter(film, vue):
     def dedans(s):  # les sbires : un signe pour le camp, puis x et y
         return "".join(s[i:i + 5] for i in range(0, len(s), 5) if la(int(s[i + 1:i + 3], 36) / 1295, int(s[i + 3:i + 5], 36) / 1295))
     noms = {film["joueurs"][k][0]: rang[k] for k in gardes}
-    return {**film, **({"sorts": [[t, noms[h], n] for t, h, n in film["sorts"] if h in noms]} if film.get("sorts") else {}), **({"sbires": [dedans(s) for s in film["sbires"]]} if film.get("sbires") else {}), "joueurs": [film["joueurs"][k] for k in gardes],
+    return {**film, **({"caches": {noms[h]: s for h, s in film["caches"].items() if h in noms and "1" in s}} if film.get("caches") else {}), **({"sorts": [[t, noms[h], n] for t, h, n in film["sorts"] if h in noms]} if film.get("sorts") else {}), **({"sbires": [dedans(s) for s in film["sbires"]]} if film.get("sbires") else {}), "joueurs": [film["joueurs"][k] for k in gardes],
             "morts": [[t, rang[k], x, y, film["joueurs"][q][0] if q is not None else None] for t, k, x, y, q in morts if k in rang],
             "prises": [[t, n, nous, ("jaune", "bleue", "verte")[l] if l is not None else None] for t, n, nous, l in film["prises"]]}
 

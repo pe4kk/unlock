@@ -70,6 +70,24 @@ def avec_les_sorts(b, classes):
             "chronique": c and {**c, "combats": [remplir(f) for f in c["combats"]]}}
 
 
+def avec_la_minimap(b):
+    """Le bilan, avec dans chaque scène les ennemis que ta minimap ne montrait pas, et pour chaque combat combien elle en montrait au moment du choix. Sans replay, rien ne change."""
+    if not b.get("minimap"):
+        return b
+    def remplir(porteur):
+        film = porteur and porteur.get("film")
+        if not film:
+            return porteur
+        a, z = replay.etendue(film)
+        lues = [b["minimap"].get(str(s)) for s in range(a, z + 1, 2)]
+        return {**porteur, "film": {**film, "caches": {h: "".join("-" if l is None else "01"[h in l] for l in lues) for h, qui, _ in film["joueurs"] if qui == "ennemi"}}}
+    def choix(m):
+        venus, t = (m.get("scene") or {}).get("venus"), m["t"]
+        caches = next((b["minimap"][str(s)] for s in (t, t - 1, t + 1) if str(s) in b["minimap"]), None)
+        return {**m, "plan": remplir(m.get("plan")), **({"minimap": [sum(h not in caches for h in venus), len(venus)]} if venus and caches is not None else {})}
+    return {**b, "morts": [remplir(m) for m in b["morts"]], "moments": [choix(m) for m in b.get("moments") or []]}
+
+
 def expliquer(faits, carte, sud, regles, deja, terrain, choix=None, perdue=False):
     """Les erreurs d'une mort, l'endroit, et le conseil vidéo qui y répond. deja : conseils déjà donnés. choix : la faute qui y mène, qui parle d'abord.
     perdue : la défaite tombe dans les secondes qui suivent. Défendre sa base jusqu'au bout n'appelle ni reproche ni conseil."""
@@ -186,7 +204,7 @@ def sans_double(histoire, choix):
 def relire(bilan, regles, images, direct_vu=(), bilans=()):
     """Tout ce que la page montre d'une partie finie. Ce qui a été vu en direct est plus précis : on s'en sert. bilans : ses autres parties, pour savoir ce qui revient."""
     classes = images.get("classes", {})
-    bilan = avec_les_sorts(avec_les_waves(bilan), classes)
+    bilan = avec_la_minimap(avec_les_sorts(avec_les_waves(bilan), classes))
     achetes = achats.raconter(bilan, {replay.numero(c): v for c, v in classes.items() if c.startswith("upgrade_")}) if bilan.get("comptee") else None
     a_montrer = {o[0] for o in achetes["manquent"]} | {o[1] for o in achetes["liste"]} if achetes else set()
     utilises = {n for *_, n in bilan.get("sorts") or ()}
@@ -213,7 +231,7 @@ def relire(bilan, regles, images, direct_vu=(), bilans=()):
     if histoire and bilan.get("fautes") is not None and not rates:  # aucun choix raté : rien à corriger, sauf une phase vraiment en retard
         histoire["lignes"] = [l for l in histoire["lignes"] if l["nom"] != "À travailler"]
         pistes = {"lignes": [{"nom": "À travailler", **l} for f in phases for l in f["moins"] if l.get("mesure")]}
-    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "farm", "replay", "waves", "sorts", "achats", "equipe")}, "occasions": len(bilan.get("occasions") or ()), "replay": True if "replay" in bilan else None, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
+    return {**{k: v for k, v in bilan.items() if k not in ("chronique", "moments", "fautes", "risques", "farm", "replay", "waves", "sorts", "minimap", "achats", "equipe")}, "occasions": len(bilan.get("occasions") or ()), "replay": True if "replay" in bilan else None, "morts": morts, "degats_subis": subis, "revue": analyse.revue(bilan["mesures"]),
             "recit": histoire, "choix": choix, "rates": [rates, round(eux, 1)] if bilan.get("fautes") is not None and eux else None, "phases": phases, "rappel": rappel(bilan, bilans) if bilan.get("comptee") else None, "essentiel": essentiel(choix, morts, pistes, habitudes(bilan, bilans), achats.consigne(bilan) if bilan.get("comptee") else None), "farm_lu": recit.raconter_farm(bilan), "achats_lus": achetes, "icones": icones}
 
 

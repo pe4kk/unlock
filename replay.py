@@ -15,6 +15,7 @@ CADENCE = 64              # tops par seconde du jeu
 ENTITE = 0x3FFF           # le numéro d'un personnage, dans les identifiants du replay
 FENETRE = 10              # secondes avant la mort où l'on compte les dégâts
 CARTE = ("m_nEntIndex", "m_bVisibleOnMap")
+RETARD = 1                # seconde : le replay date tout une à deux secondes plus tard
 LANES = (1, 4, 6)         # les numéros des lanes jaune, bleue et verte pour les sbires
 ARRIVEE, SBIRES = 30, 2   # mètres, nombre : 34 Walkers sur 39 et 15 Guardians sur 20 sont tombés avec un sbire allié aussi près (8 replays Eternus, 31 décembre 2026)
 
@@ -57,12 +58,17 @@ def etendue(film):
     return film["t"], film["t"] + 2 * max(0, max((len(j[2]) for j in film["joueurs"]), default=0) // 5 - 1)
 
 
+def secondes_de_la_minimap(bilan):
+    """Toutes les secondes de tes morts et de tes choix, une sur deux comme leurs images : ce que ta minimap montrait alors."""
+    return sorted({s for f in (*(m.get("film") for m in bilan["morts"]), *((m.get("plan") or {}).get("film") for m in bilan.get("moments") or ())) if f for s in range(etendue(f)[0], etendue(f)[1] + 1, 2)})
+
+
 def demande(bilan):
     """Ce qu'on envoie à /matches/demo/query. Le numéro de la partie, et rien sur le joueur."""
     secondes = [(m, *horloge(bilan, m["seconde"])) for m in bilan["morts"]]
     pres = " or ".join(f"tick between {(s - FENETRE) * CADENCE} and {(s + ecart) * CADENCE}" for _, s, ecart in secondes) or "tick<0"
     waves = [str(horloge(bilan, s)[0] * CADENCE) for s in secondes_des_waves(bilan)]
-    avant = sorted({s - analyse.RECUL + k for m, s, ecart in secondes if m.get("arrivee") for k in range(ecart)}) or [0]
+    avant = sorted({s - analyse.RECUL + k for m, s, ecart in secondes if m.get("arrivee") for k in range(ecart)} | {horloge(bilan, s)[0] + RETARD for s in secondes_de_la_minimap(bilan)}) or [0]
     camp = f'"m_iTeamNum"={bilan["equipe"] + 2}'
     sorts = []  # les scènes se recouvrent souvent : une seule fenêtre
     for a, z in sorted(map(etendue, films(bilan))):
@@ -102,10 +108,28 @@ def lire_waves(bilan, sbires):
     return {"arrivees": arrivees, "films": {str(t): ["".join(signe(nous, x, y) for nous, _, x, y in a(s)) for s in l] for t, l in scenes(bilan).items()}}
 
 
+def affiches(carte, heros, camp):
+    """{ennemi: affiché ou non sur ta minimap}, d'après une ligne de CCitadelTeam."""
+    entites, montres = (next((v for k, v in carte.items() if k.lower().endswith(c)), None) or () for c in ("entindex", "visibleonmap"))
+    return {heros[e][0]: bool(v) for n, v in zip(entites, montres) if n is not None and (e := n >> 1 & ENTITE) in heros and heros[e][1] != camp}
+
+
+def lire_minimap(bilan, joueurs, cartes, noms):
+    """{seconde: les ennemis cachés}, pour chaque image de tes morts et de tes choix. Une seconde sans relevé complet n'y est pas : on ne sait pas."""
+    heros, par_seconde, sortie = les_heros(joueurs, noms), {c["tick"] // CADENCE: c for c in cartes}, {}
+    for s in secondes_de_la_minimap(bilan):
+        carte = par_seconde.get(horloge(bilan, s)[0] + RETARD)
+        eux = affiches(carte, heros, bilan["equipe"] + 2) if carte else {}
+        if len(eux) == 6:
+            sortie[str(s)] = [h for h, vu in eux.items() if not vu]
+    return sortie
+
+
 def completer(bilan, fichiers, noms, classes):
-    """Ce que le replay ajoute au bilan : une ligne par mort, les waves s'il fallait les lire, et les sorts lancés pendant les scènes."""
+    """Ce que le replay ajoute au bilan : une ligne par mort, ce que ta minimap montrait, les waves s'il fallait les lire, et les sorts lancés pendant les scènes."""
+    joueurs, cartes = ([json.loads(l) for l in decompresser(fichiers[i]).decode().splitlines()] for i in (0, 3))
     reste = [[json.loads(l) for l in decompresser(f).decode().splitlines()] for f in fichiers[4:]]
-    return {"replay": lire(bilan, fichiers[:4], noms, classes),
+    return {"replay": lire(bilan, fichiers[:4], noms, classes), "minimap": lire_minimap(bilan, joueurs, cartes, noms),
             **({"waves": lire_waves(bilan, reste.pop(0))} if reste and secondes_des_waves(bilan) else {}),
             **({"sorts": lire_sorts(bilan, reste[0], *([json.loads(l) for l in decompresser(f).decode().splitlines()] for f in fichiers[:2]), noms, classes)} if reste else {})}
 
@@ -176,8 +200,7 @@ def lire(bilan, fichiers, noms, classes):
         voulu = (t["tick"] if t else 0) - analyse.RECUL * CADENCE
         carte = min(cartes, key=lambda c: abs(c["tick"] - voulu), default=None)
         if t and carte and mort.get("arrivee") and abs(carte["tick"] - voulu) <= 1.5 * CADENCE:
-            entites, montres = ([v for k, v in carte.items() if k.lower().endswith(c)][0] for c in ("entindex", "visibleonmap"))
-            eux = {ennemi(n >> 1 & ENTITE): v for n, v in zip(entites, montres) if ennemi(n >> 1 & ENTITE)}
+            eux = affiches(carte, heros, camp)
             vus = {h for h, v in eux.items() if v}
             if len(eux) == 6:
                 l["carte"] = [len(vus), len(vus & set(mort["arrivee"][5]))]

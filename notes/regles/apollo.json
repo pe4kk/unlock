@@ -1,0 +1,102 @@
+[
+ {
+  "titre": "Reculer en diagonale avec Disengaging Sigil",
+  "quoi_faire": "Tiens la touche de gauche ou de droite en lançant Disengaging Sigil : tu recules de ce côté au lieu de reculer tout droit. Lance-le près d'un mur ou d'un voile, puis cache-toi.",
+  "erreur": "Reculer toujours en ligne droite, face à celui qui tire.",
+  "pour": ["morts9", "degats"],
+  "sources": [{"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 65, "quoi": "gauche, droite ou arrière"}, {"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 85, "quoi": "plus de distance"}, {"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 101, "quoi": "parer ou frapper pendant"}],
+  "details": "Tu peux aussi donner une mêlée légère ou parer pendant la compétence : l'ennemi qui saute sur toi pour te frapper ne s'y attend pas.",
+  "groupe": "Trades",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu recules tout droit : Haze te touche encore.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 56, 62], ["ennemi", 56, 46, "Haze"]], "fleches": [["toi", 56, 54, 56, 59], ["tir ennemi", 56, 48.5, 56, 59]]}, {"ton": "bien", "legende": "Tu recules de côté, derrière l'abri.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 47, 63], ["ennemi", 56, 46, "Haze"], ["repere", 51, 58, "mur", 1.4]], "fleches": [["toi", 56, 54, 48.5, 61]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Garder Riposte pour la compétence qui te gêne le plus",
+  "quoi_faire": "Avant la lane, choisis ce que tu veux bloquer : Sticky Bomb de Bebop, l'explosion de Pocket, un ult. Riposte bloque la compétence, puis te laisse foncer sur celui qui l'a lancée.",
+  "erreur": "Entrer exprès dans une petite compétence pour déclencher Riposte : tu arrives au milieu d'eux, sans rien.",
+  "pour": ["morts", "participation"],
+  "sources": [{"titre": "How to play Apollo early game (pot_dl)", "video": "hpkTZGcqvT8", "date": "2026-12-03", "seconde": 223, "quoi": "les balles ne comptent plus"}, {"titre": "How to play Apollo early game (pot_dl)", "video": "hpkTZGcqvT8", "date": "2026-12-03", "seconde": 261, "quoi": "contre la bombe de Bebop"}, {"titre": "How to play Apollo early game (pot_dl)", "video": "hpkTZGcqvT8", "date": "2026-12-03", "seconde": 1063, "quoi": "choisir ce qu'on bloque"}, {"titre": "How to play Apollo early game (pot_dl)", "video": "hpkTZGcqvT8", "date": "2026-12-03", "seconde": 1079, "quoi": "ne pas sauter dedans exprès"}],
+  "details": "Depuis le patch du 26 novembre, les balles ne la déclenchent plus, et tu ne peux foncer que sur celui qui t'a touché. S'ils n'ont aucune compétence dangereuse, joue-la plus librement.",
+  "groupe": "Survivre",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["Sticky Bomb", "Bebop pose sa bombe sur toi", "Riposte", "Bloque, puis attaque-le"], ["signe balle", "On te tire seulement dessus", "signe sortie", "Garde Riposte et recule"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Déclencher Riposte sur Torment Pulse ou Slowing Hex",
+  "quoi_faire": "Les objets comptent aussi. Torment Pulse touche tout seul à intervalles réguliers : approche, lance Riposte, et tu peux attaquer le porteur. Slowing Hex se bloque de la même façon.",
+  "erreur": "Attendre une grosse compétence alors qu'un ennemi avec Torment Pulse est déjà sur toi.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 435, "quoi": "Torment Pulse"}, {"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 444, "quoi": "Slowing Hex"}],
+  "details": "La vidéo date d'avant le patch du 26 novembre, mais les notes de ce patch gardent les objets : ils déclenchent toujours Riposte. Pas revérifié en partie depuis.",
+  "groupe": "Attaquer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Torment Pulse", "Regarde s'il a l'objet", "Il frappe autour de lui"], ["Riposte", "Lance Riposte tout près", "La prochaine vague la déclenche"], ["Flawless Advance", "Enchaîne", "Il est ralenti"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Espacer les trois coups de Flawless Advance",
+  "quoi_faire": "L'attente commence dès le premier coup. Donne un coup, tire, pare ou frappe, puis utilise le suivant. Relâche au bon moment, quand le son te le dit : le coup parfait fait bien plus de dégâts.",
+  "erreur": "Utiliser les trois coups d'un trait, sans les charger.",
+  "pour": ["degats"],
+  "sources": [{"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 574, "quoi": "le coup parfait"}, {"titre": "How to play Apollo early game (pot_dl)", "video": "hpkTZGcqvT8", "date": "2026-12-03", "seconde": 943, "quoi": "l'attente part au premier coup"}, {"titre": "How to play Apollo early game (pot_dl)", "video": "hpkTZGcqvT8", "date": "2026-12-03", "seconde": 957, "quoi": "tirer et parer entre deux"}],
+  "details": "À très haut rang, 99 % des Apollo la montent au maximum en premier (décembre 2026). Si tu ouvres le combat avec elle, pars de toute ta vie : Enchanter's Emblem donne plus dans ce cas.",
+  "groupe": "Combo",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Flawless Advance", "Premier coup, chargé", "L'attente commence"], ["signe balle", "Tire ou pare", "Regarde ce qu'il fait"], ["Flawless Advance", "Deuxième, puis troisième", "Le premier revient bientôt"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Attendre la fin d'un ult allié avant Itani Lo Sahn",
+  "quoi_faire": "Pendant ton ult, la cible reçoit 70 % de dégâts en moins. Si Lash ou Dynamo tient déjà des ennemis, laisse ton équipe tirer, puis lance ton ult à la fin.",
+  "erreur": "Lancer ton ult au moment où Dynamo attrape quatre ennemis.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 744, "quoi": "70 % de dégâts en moins"}, {"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 785, "quoi": "à la fin de l'ult de Dynamo"}, {"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 824, "quoi": "garder l'ult en main"}, {"titre": "How to play Apollo early game (pot_dl)", "video": "hpkTZGcqvT8", "date": "2026-12-03", "seconde": 1255, "quoi": "ne pas gâcher l'ult d'un allié"}],
+  "details": "Il fait plus de dégâts sous la moitié de vie, donc attendre t'aide deux fois. Tu peux aussi garder la touche enfoncée aussi longtemps que tu veux et relâcher au bon moment.",
+  "groupe": "Combat",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Singularity", "Dynamo tient les ennemis", "Ton équipe tire"], ["Itani Lo Sahn", "Garde la touche enfoncée", "Attends la fin"], ["Itani Lo Sahn", "Relâche", "Il a peu de vie : plus de dégâts"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Monter sur un toit avec Flawless Advance",
+  "quoi_faire": "Va contre un mur, lance un coup de Flawless Advance vers le haut, puis saute sur le mur. Recommence : deux ou trois coups suffisent pour un toit.",
+  "erreur": "Fuir au sol devant un ennemi plus rapide.",
+  "pour": ["morts"],
+  "sources": [{"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 657, "quoi": "mur, coup, mur"}, {"titre": "How to play Apollo early game (pot_dl)", "video": "hpkTZGcqvT8", "date": "2026-12-03", "seconde": 1039, "quoi": "Haze ne suit pas"}, {"titre": "Rank #1 Apollo guide, abilities (Cac)", "video": "61SXeaQy4Og", "date": "2026-11-09", "seconde": 137, "quoi": "le grand saut avec Disengaging Sigil"}],
+  "details": "Haze, par exemple, a du mal à te suivre en hauteur. Avec Disengaging Sigil, un saut contre un mur, la compétence, puis un second saut donnent aussi un très long bond.",
+  "groupe": "Survivre",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Flawless Advance", "Un coup vers le haut", "Contre le mur"], ["signe saut", "Saute sur le mur", "Puis un autre coup"], ["toit", "Tu es sur le toit", "Pars de l'autre côté"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Prendre Enchanter's Emblem vers 11 minutes",
+  "certitude": "mesure",
+  "quoi_faire": "Après tes premiers objets de dégâts, achète Enchanter's Emblem : du spirit pour tes coups et tes soins, et de la résistance contre leurs compétences.",
+  "erreur": "Prendre Healing Booster à la place.",
+  "pour": ["degats", "morts"],
+  "sources": [{"titre": "How to play Apollo early game (pot_dl)", "video": "hpkTZGcqvT8", "date": "2026-12-03", "seconde": 522, "quoi": "idéal pour son spirit"}],
+  "details": "Cac, 1er en Océanie, et ziitex, 2e en Amérique, l'ont tous deux dans leur build de fin décembre. Face aux objets du même prix achetés au même moment : 52,7 % contre 51,7 % aux rangs Emissary et Oracle (19 269 achats), 52,5 % contre 51,2 % à très haut rang (4 545). Healing Booster fait l'inverse : 49,9 % contre 51,4 % (11 313). Ces écarts sont petits.",
+  "groupe": "Objets",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Improved Spirit", "D'abord tes dégâts", "Et Mystic Burst"], ["Enchanter's Emblem", "Vers 11 minutes", "Spirit et résistance"], ["Flawless Advance", "Tes coups soignent plus", "Reste haut en vie"]]},
+  "revu": "2026-12-22",
+  "phase": ["mid"]
+ },
+ {
+  "titre": "Prendre Spirit Burn vers 28 minutes",
+  "certitude": "mesure",
+  "quoi_faire": "Quand un ennemi se soigne trop vite, touche-le avec tes compétences puis concentre-toi sur lui : Spirit Burn réduit beaucoup ses soins pendant quelques secondes. Dis à ton équipe qui est touché.",
+  "erreur": "Changer de cible juste après l'avoir déclenché.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Rank #1 Apollo guide, items (Cac)", "video": "a_HQWMu8GAY", "date": "2026-11-15", "seconde": 1036, "quoi": "avec Escalating Exposure"}, {"titre": "Rank #1 Apollo guide, items (Cac)", "video": "a_HQWMu8GAY", "date": "2026-11-15", "seconde": 914, "quoi": "ce qui gêne le plus Apollo aussi"}],
+  "details": "ziitex, 2e en Amérique, dit qu'elle permet de tuer n'importe qui pendant sept secondes. Face aux objets du même prix achetés au même moment, en décembre 2026 : 57,7 % contre 55,1 % aux rangs Emissary et Oracle (12 640 achats), 62,2 % contre 52,1 % à très haut rang (1 694). Le second écart est grand pour peu d'achats : on l'achète peut-être quand on gagne déjà. Elle marche aussi contre toi : garde Dispel Magic.",
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Disengaging Sigil", "Touche une cible", "Avec tes compétences"], ["Spirit Burn", "Elle brûle", "Elle ne se soigne presque plus"], ["Flawless Advance", "Finis-la", "Ne change pas de cible"]]},
+  "revu": "2026-12-22",
+  "phase": ["late"]
+ }
+]

@@ -38,6 +38,7 @@ const RETOUCHES = {
 const SIGNES = {
   coeur: ["#ef6f5c", "M12 21C5 15 2 12 2 8a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 4-3 7-10 13Z"], goutte: ["#ef6f5c", "M12 2c4 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-7 7-13Z"],
   dash: ["#e8b64c", "M10 5l11 7-11 7v-5H2v-4h8Z"], saut: ["#e8b64c", "M12 2l8 9h-5v6H9v-6H4ZM4 20h16v2H4Z"], slide: ["#e8b64c", "M2 6l13 9V9l7 9-10 3 2-3L2 10ZM2 21h7v2H2Z"],
+  crane: ["#ef6f5c", "M12 2a8 8 0 0 0-8 8c0 3 1 5 3 6v4h10v-4c2-1 3-3 3-6a8 8 0 0 0-8-8ZM7 9h4v4H7ZM13 9h4v4h-4Z"], rate: ["#ef6f5c", "M5 2l7 7 7-7 3 3-7 7 7 7-3 3-7-7-7 7-3-3 7-7-7-7Z"],
   croix: ["#6cc79a", "M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z"], vitesse: ["#e8b64c", "M3 5l8 7-8 7ZM12 5l9 7-9 7Z"], sortie: ["#e8b64c", "M3 3h9v4H7v10h5v4H3ZM14 7l7 5-7 5v-3h-4v-4h4Z"],
   balle: ["#c98a3a", "M8 22V10c0-4 2-7 4-8 2 1 4 4 4 8v12Z"], eclair: ["#a77bd8", "M13 2 4 14h6l-2 8 10-13h-6Z"], flamme: ["#ef8a3c", "M12 2c1 5 6 7 6 13a6 6 0 0 1-12 0c0-3 2-4 3-7 1 2 2 2 3 2 1-3 0-5 0-8Z"],
 };
@@ -327,6 +328,8 @@ function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
   // Les sorts et les objets utilisés, lus dans le replay : l'image reste trois secondes à côté de celui qui les lance.
   const sorts = (film.sorts ?? []).map(([s, k, nom]) => ({t: s - film.t, k, nom})), DUREE_SORT = 3;
   const imageDuSort = (k, nom) => ctx.sorts?.[joueurs[k].nom]?.find(([n]) => n === nom)?.[1] ?? ctx.icones?.[nom];
+  // Les ennemis que ta minimap ne montrait pas à cet instant, lus dans le replay : un signe par image, 1 pour caché.
+  const cache = (n, t) => film.caches?.[n]?.[Math.min(film.caches[n].length - 1, Math.round(t / IMAGE))] === "1";
   let vagues;
   let svg, calque, trace, pions, t = Math.min(duree, Math.max(0, depart - film.t)), marche = 0, touche = false;
   const cadre = el("div", "ecran", figee), curseur = el("input", "curseur"), temps = el("output", "", horloge(film.t + t)), jouer = bouton("lire", () => marche ? arreter() : lancer(), "▶");
@@ -338,7 +341,7 @@ function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
   // Ce qui se passe à cet instant, écrit sur la carte : pas besoin de la quitter des yeux.
   function raconter() {
     const passes = faits.filter(f => f.t <= t), f = passes.at(-1), morts = c => passes.filter(q => q.qui && (q.camp === "ennemi") === c).length;
-    dit.textContent = f && t - f.t <= 5 ? `${horloge(film.t + f.t)} : ${f.mot[0].toLowerCase() + f.mot.slice(1)}` : passes.some(q => q.qui) ? `Morts chez vous : ${morts(false)}, chez eux : ${morts(true)}` : "Personne n'est encore mort";
+    dit.textContent = f && t - f.t <= 5 ? `${horloge(film.t + f.t)} : ${LANGUE === "fr" ? f.mot[0].toLowerCase() + f.mot.slice(1) : f.mot}` : passes.some(q => q.qui) ? `Morts chez vous : ${morts(false)}, chez eux : ${morts(true)}` : "Personne n'est encore mort";
   }
   // Les sorts des cinq dernières secondes, avec leur nom : l'image seule ne suffit pas à qui ne connaît pas le héros.
   function nommer() {
@@ -372,7 +375,7 @@ function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
       const mort = chute && (!ici || depuis < 3), lieu = mort ? {x: chute[2], y: chute[3], vie: 0} : ici;
       p.g.style.display = lieu ? "" : "none";
       if (!lieu) continue;
-      p.croix.style.display = mort ? "" : "none"; p.barre.style.display = mort ? "none" : ""; p.g.style.opacity = mort ? .6 : 1;
+      p.croix.style.display = mort ? "" : "none"; p.barre.style.display = mort ? "none" : ""; p.g.style.opacity = mort ? .6 : cache(n, t) ? .45 : 1; p.g.style.strokeDasharray = !mort && cache(n, t) ? "4 3" : "";
       p.vie.setAttribute("width", 24 * lieu.vie); vus.push({p, x: X(lieu.x), y: Y(lieu.y)});
     }
     ecarter(vus, 27);
@@ -405,7 +408,7 @@ function rejouer({film, vue, depart, figee, fond}, ctx, horloge) {
   }
   curseur.addEventListener("input", () => { arreter(); touche = true; aller(Number(curseur.value)); });
   arreter(); if (sorts.length) nommer();
-  return [cadre, el("div", "commandes", jouer, el("span", "glisse", curseur, ...reperes), temps, lent), sorts.length ? lances : null, faits.length ? rangee : null].filter(Boolean);
+  return [cadre, el("div", "commandes", jouer, el("span", "glisse", curseur, ...reperes), temps, lent), sorts.length ? lances : null, Object.keys(film.caches ?? {}).length ? el("p", "pales", "En pâle et en pointillé : les ennemis que ta minimap ne montrait pas à cet instant.") : null, faits.length ? rangee : null].filter(Boolean);
 }
 
 // Un conseil raconté dans l'ordre : `film` dans son schéma, une ou deux versions (l'erreur, le bon geste). Tout est inventé pour l'exemple, et la page le dit.

@@ -203,7 +203,7 @@ def regles_valides(brut):
     return [{**r, "certitude": certitude(r)} for r in regles]
 
 
-AUTRES_HEROS = ("Haze", "Lash", "Shiv", "Drifter", "Seven", "Billy", "Silver", "Infernus", "Vindicta", "Mina", "Dynamo", "Warden", "Calico", "Venator", "Abrams")  # leurs conseils sont montrés à tous ; Gemini, lui, ne cherche que les héros de config.toml
+AUTRES_HEROS = ("Haze", "Lash", "Shiv", "Drifter", "Seven", "Billy", "Silver", "Infernus", "Vindicta", "Mina", "Dynamo", "Warden", "Calico", "Venator", "Abrams", "Bebop", "Paige", "Apollo", "Vyper", "Pocket", "Mo & Krill")  # leurs conseils sont montrés à tous ; Gemini, lui, ne cherche que les héros de config.toml
 
 
 def telecharger_regles(heros, dossier):
@@ -298,8 +298,12 @@ def illustrations():
 def cites(regle, objets):
     """Les objets et compétences nommés dans une règle, dans l'ordre du texte : six au plus."""
     texte = " ".join(regle.get(c) or "" for c in ("titre", "quoi_faire", "details", "erreur"))
-    trouves = sorted((m.start(), nom) for nom in objets  # un nom très court (« Rend ») se confond avec un mot
-                     if len(nom) > 4 and nom in texte and (m := re.search(rf"\b{re.escape(nom)}s?\b", texte)))
+    trouves = []
+    for nom in sorted(objets, key=len, reverse=True):  # le plus long d'abord : « Grapple Arm » n'est pas aussi « Grapple »
+        if len(nom) > 4 and nom in texte and (m := re.search(rf"\b{re.escape(nom)}s?\b", texte)):  # un nom très court (« Rend ») se confond avec un mot
+            trouves.append((m.start(), nom))
+            texte = re.sub(rf"\b{re.escape(nom)}s?\b", lambda x: " " * len(x[0]), texte)
+    trouves.sort()
     return [[nom, *objets[nom]] for _, nom in trouves[:6]]
 
 

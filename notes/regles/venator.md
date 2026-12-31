@@ -6,7 +6,7 @@
 
 Place-toi pour avoir l'ennemi entre toi et un mur, puis lance Gutshot. Avec deux améliorations, le stun dure assez longtemps pour une mêlée lourde.
 
-**Détails :** Prends ces deux améliorations tôt : elles rendent aussi la compétence 10 secondes plus vite. Dans une partie de Tinjus, le Guardian n'a pas compté comme un mur.
+**Détails :** Prends ces deux améliorations tôt : elles rendent aussi la compétence 10 secondes plus vite. L'ennemi glisse parfois le long du mur sans être stun, un défaut du jeu selon ftFades. Dans une partie de Tinjus, le Guardian n'a pas compté comme un mur.
 
 **Erreur fréquente :** Lancer Gutshot en plein milieu de la rue : l'ennemi recule, sans stun.
 
@@ -15,6 +15,7 @@ Place-toi pour avoir l'ennemi entre toi et un mur, puis lance Gutshot. Avec deux
 ▶ [How to Play Venator (TheBrakeTrain), 0:45](https://www.youtube.com/watch?v=CyvVE0U08pw&t=45s)  
 ▶ [Venator gameplay (Tinjus), 6:31](https://www.youtube.com/watch?v=fYAnjrHmCJk&t=391s)  
 ▶ [Venator full gameplay (BasimZB), 3:21](https://www.youtube.com/watch?v=1pnA523Or_w&t=201s)  
+▶ [Venator SUCKS: a constructive response (ftFades), 4:02](https://www.youtube.com/watch?v=qebYPKpSktI&t=242s)  
 
 ## 2. Attendre que l'ennemi ait dépensé son esquive avant Gutshot
 
@@ -38,7 +39,7 @@ Dans un duel, tire d'abord. Garde Gutshot pour le moment où l'ennemi vient d'ut
 
 Dans un combat, envoie Hex-Lined Snap Trap entre toi et eux dès le début, puis pousse quelqu'un dedans avec Gutshot. Dans la mêlée, peu de joueurs pensent à tirer dessus.
 
-**Détails :** BasimZB voit beaucoup de Venator qui ne s'en servent presque pas. Depuis le 26 novembre, le piège ne peut plus être détruit avant d'être armé.
+**Détails :** BasimZB voit beaucoup de Venator qui ne s'en servent presque pas. ftFades juge le piège faible, parce qu'un ennemi qui le voit peut tirer dessus : n'y mets pas tes premiers points. Depuis le 26 novembre, il ne peut plus être détruit avant d'être armé.
 
 **Erreur fréquente :** Chercher l'endroit parfait, ou attendre d'être poursuivi pour les lancer.
 
@@ -47,6 +48,7 @@ Dans un combat, envoie Hex-Lined Snap Trap entre toi et eux dès le début, puis
 ▶ [Venator full gameplay (BasimZB), 9:43](https://www.youtube.com/watch?v=1pnA523Or_w&t=583s)  
 ▶ [How to Play Venator (TheBrakeTrain), 1:00](https://www.youtube.com/watch?v=CyvVE0U08pw&t=60s)  
 ▶ [How to Play Venator (TheBrakeTrain), 1:09](https://www.youtube.com/watch?v=CyvVE0U08pw&t=69s)  
+▶ [Venator SUCKS: a constructive response (ftFades), 6:57](https://www.youtube.com/watch?v=qebYPKpSktI&t=417s)  
 
 ## 4. Alterner une wave et un camp
 
@@ -119,7 +121,7 @@ Berserker augmente tes dégâts quand on te tire dessus. Entre dans le combat au
 
 Quand un ennemi reste derrière un mur, fais rebondir la grenade près de lui : il brûle, se soigne moins, et doit bouger. De près, vise-le directement, elle explose tout de suite.
 
-**Détails :** Le feu touche aussi les ennemis autour de celui qui brûle. Tinjus en rate beaucoup et le dit : entraîne-toi au rebond. Depuis le 26 novembre, elle ne rebondit plus sur les trottoirs et les marches.
+**Détails :** Pour un tir plus facile, vise le sol juste devant toi. Le feu touche aussi les ennemis autour de celui qui brûle. Tinjus en rate beaucoup et le dit : entraîne-toi au rebond. Depuis le 26 novembre, elle ne rebondit plus sur les trottoirs et les marches.
 
 **Erreur fréquente :** L'envoyer au hasard de loin : le rebond est difficile à prévoir.
 
@@ -128,3 +130,35 @@ Quand un ennemi reste derrière un mur, fais rebondir la grenade près de lui : 
 ▶ [How to Play Venator (TheBrakeTrain), 0:24](https://www.youtube.com/watch?v=CyvVE0U08pw&t=24s)  
 ▶ [How to Play Venator (TheBrakeTrain), 0:36](https://www.youtube.com/watch?v=CyvVE0U08pw&t=36s)  
 ▶ [Venator gameplay (Tinjus), 5:10](https://www.youtube.com/watch?v=fYAnjrHmCJk&t=310s)  
+▶ [MoistCr1TiKaL plays my Venator build (Parzelion), 5:34](https://www.youtube.com/watch?v=ydow_9F5xsM&t=334s)  
+
+## 9. Ne pas attendre un blessé pour tirer Ira Domini au maximum
+
+*Intermédiaire · Plusieurs sources*
+
+Une fois ton ult au maximum, choisis un ennemi seul, même plein de vie. Si les trois pieux touchent, il meurt ou il lui reste presque rien : finis-le avec Gutshot ou ton arme.
+
+**Détails :** À très haut rang, 74 % des Venator montent Ira Domini au maximum en premier (décembre 2026). Contre quelqu'un qui a beaucoup d'objets verts, cela peut ne pas suffire.
+
+**Erreur fréquente :** Garder l'ult plusieurs minutes en attendant quelqu'un de très bas.
+
+**Corrige :** participation aux kills, dégâts aux héros
+
+▶ [MoistCr1TiKaL plays my Venator build (Parzelion), 28:30](https://www.youtube.com/watch?v=ydow_9F5xsM&t=1710s)  
+▶ [Venator SUCKS: a constructive response (ftFades), 12:08](https://www.youtube.com/watch?v=qebYPKpSktI&t=728s)  
+
+## 10. Pousser les lanes de côté avant de rejoindre les combats
+
+*Général · Plusieurs sources*
+
+Jusqu'à 18 min environ, prends les waves des lanes de côté et les camps proches. Rejoins un combat après avoir poussé ta wave, quand ton ult est prêt.
+
+**Détails :** ftFades prévient que Venator a du mal à revenir quand il est en retard : il est lent et doit s'approcher. Un kill partagé à trois ou quatre rapporte souvent moins qu'une grosse wave.
+
+**Erreur fréquente :** Courir à chaque combat au milieu et laisser deux ou trois waves mourir sous ton Guardian.
+
+**Corrige :** souls à 20 min, morts
+
+▶ [MoistCr1TiKaL plays my Venator build (Parzelion), 34:00](https://www.youtube.com/watch?v=ydow_9F5xsM&t=2040s)  
+▶ [MoistCr1TiKaL plays my Venator build (Parzelion), 15:00](https://www.youtube.com/watch?v=ydow_9F5xsM&t=900s)  
+▶ [Venator SUCKS: a constructive response (ftFades), 12:32](https://www.youtube.com/watch?v=qebYPKpSktI&t=752s)  

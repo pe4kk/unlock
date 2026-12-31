@@ -360,6 +360,10 @@ def detailler(f, m, chutes=()):
             k = max(set(tueurs), key=lambda k: (tueurs.count(k), -k))
             s["tueur"] = [nom(k), tueurs.count(k), len([1 for _, k, *_ in chutes if k in f.nous])]
         s["premier"] = chutes[0][1] == moi
+    if not m["bien"] and (ici := chutes[0][2] if chutes and "cote" in m else ta_mort and ta_mort[2]):  # les ennemis en vie au moment du choix, et venus ensuite
+        venus = [nom(k) for k in f.eux if f.vivant(k, t) and any(f.pres(k, ici, x, PRES) for x in range(t, min(f.duree, m.get("fin", m["heure"])) + 1, 2))]
+        if "total" not in m or len(venus) == m["total"][1]:  # sinon, d'autres étaient morts à cet instant, et revenus depuis : le compte ne dirait pas tout
+            s["venus"] = venus
     if m["genre"] in ("avance_perdue", "carte_ouverte"):
         s["retours"] = retours(f, t)[:2]
     if m["genre"] in ("seul_a_moins", "poursuite") and ta_mort:
