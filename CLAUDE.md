@@ -33,6 +33,8 @@ En français, simplement et court : il ne code pas. Dire la vraie note, ce qui r
 3. Regarder une vraie capture (Playwright), à 390 px et sur grand écran, en français et en anglais (`locale: "fr-FR"` ou `"en-GB"`).
 4. Après l'envoi, « Essai Windows » (GitHub Actions) refait toute l'installation sur un vrai Windows : `gh api repos/{owner}/{repo}/actions/runs`.
 
+Les étapes 1 et 2, l'anglais et la recherche de secrets en une commande : `python3 passage.py fin`. Pour envoyer sur `main` en plus : `python3 passage.py envoyer <fichier du message>`.
+
 ## Juger une partie
 - Une scène mal jugée, signalée par un joueur et vérifiée, entre dans `test_scenes.py`, reconstruite avec des valeurs inventées.
 - Les repères viennent de joueurs reconnus ou du plus haut niveau. Les matchs entre équipes pros ne servent qu'à la mécanique.
