@@ -288,5 +288,7 @@
 "Trouver un conseil plus vite": "Find a tip faster",
 "deux nouveaux tris : le moment de la partie, et ce qui prouve le conseil.": "two new filters: the stage of the match, and the evidence behind the tip.",
 "Une panne ne vide plus la page": "An outage no longer empties the page",
-"si le service qui donne les parties tombe, celles déjà lues restent là, et Unlock réessaie tout seul.": "if the service that provides matches goes down, the ones already read stay there, and Unlock keeps retrying on its own."
+"si le service qui donne les parties tombe, celles déjà lues restent là, et Unlock réessaie tout seul.": "if the service that provides matches goes down, the ones already read stay there, and Unlock keeps retrying on its own.",
+"Les reviews sont écrites plus simplement": "Reviews are written more simply",
+"les consignes sont des phrases ordinaires, sans question suivie de sa réponse.": "the focus of each match is now a plain sentence, no more question followed by its answer."
 }

@@ -63,9 +63,9 @@ const AXES = {  // les points suivis sur 20 parties (analyse.SUIVIES)
   jungle9: {but: (a, b) => `Passe de ${a} à ${b} souls de jungle à 9 min`,
     conseil: "Dès 2 min, quand ta wave est poussée, prends le petit camp le plus proche et reviens pour la suivante."},
   souls9: {but: (a, b) => `Passe de ${a} à ${b} souls à 9 min`,
-    conseil: "Tue d'abord ta wave et prends ses orbes. Les caisses et le petit camp, c'est entre deux waves."},
+    conseil: "Tue d'abord ta wave et prends ses orbes, puis va aux caisses ou au petit camp avant la wave suivante."},
   souls20: {but: (a, b) => `Passe de ${a} à ${b} souls à 20 min`,
-    conseil: "Entre deux combats, prends une wave, puis le camp le plus proche. Ne traverse pas la carte les mains vides."},
+    conseil: "Entre deux combats, prends une wave, puis le camp le plus proche."},
 };
 const butDe = o => AXES[o.axe].but(nombre(o.depart), nombre(o.cible));
 const MESURES = {
@@ -171,7 +171,7 @@ function progres(d) {
   for (const [l, i0, couleur] of [[avant, 0, "var(--doux)"], [apres, avant.length, "var(--or)"]]) l.forEach(([quand, v], i) => {
     const c = trait("circle", {cx: X(i0 + i), cy: Y(v), r: 4, fill: couleur, ...(i0 ? {} : {"fill-opacity": .6})}); c.append(trait("title", {}, `${jour({date: quand})} : ${nombre(v)}`)); s.append(c); });
   s.append(texteSvg(`Cible ${nombre(o.cible)}`, W - r, Y(o.cible) - 8, {"text-anchor": "end", class: "axe fort"}), texteSvg(`Avant : ${nombre(o.depart)}`, g, 14, {"text-anchor": "start", class: "axe"}), texteSvg("Tes 20 parties", W - r, H - 8, {"text-anchor": "end", class: "axe"}), texteSvg("Tes parties d'avant", g, H - 8, {"text-anchor": "start", class: "axe"}));
-  return el("section", "tuile large", el("h3", "", MESURES[o.axe]), el("p", "note", "Un point par partie. Je donne le bilan à la vingtième : avant, une ou deux bonnes parties suffiraient à te tromper."), el("div", "graphique", s));
+  return el("section", "tuile large", el("h3", "", MESURES[o.axe]), el("p", "note", "Un point par partie. Je donne le bilan à la vingtième, car quelques parties ne suffisent pas pour conclure."), el("div", "graphique", s));
 }
 // Les 20 dernières parties contre celles d'avant, pour chaque point que l'on peut suivre.
 const SENS = {"1": ["bien", "En hausse"], "0": ["", "Pas de vrai changement"], "-1": ["mal", "En baisse"]};
@@ -194,7 +194,7 @@ function tendances(d) {
   const dit = !compare ? "Il faut 30 parties pour voir une tendance." : bouge(1).length ? "Tu progresses :" : bouge(-1).length ? "Ça baisse :" : "Rien n'a vraiment bougé sur tes 20 dernières parties.";
   return el("section", "tuile large tendances", el("h3", "", "Tes tendances"), el("p", "", dit), compare && (bouge(1).length || bouge(-1).length) ? el("ul", "", ...(bouge(1).length ? bouge(1) : bouge(-1))) : null,
     d.objectif && !d.objectif.voulu ? el("p", "", "Là où tu es le plus loin des joueurs Eternus : ", el("b", "", MESURES[d.objectif.axe])) : null, el("ol", "", ...T.map(ligne)),
-    plier("tendances", "D'où viennent ces chiffres", el("p", "note", "Tes 20 dernières parties, comparées aux 40 d'avant au plus. Chaque héros farme plus ou moins vite : tout est ramené à un héros moyen."), el("p", "note", "Ces quatre chiffres sont ceux qui séparent le mieux les joueurs Eternus des autres. Le nombre de morts, lui, est à peu près le même à tous les niveaux. C'est un lien, pas une preuve : ils ont aussi plus de souls parce qu'ils jouent mieux partout."), window.suivreUnPoint ? el("p", "note", "Choisir un autre point remet le compte des 20 parties à zéro.") : null));
+    plier("tendances", "D'où viennent ces chiffres", el("p", "note", "Tes 20 dernières parties, comparées aux 40 d'avant au plus. Chaque héros farme plus ou moins vite : tout est ramené à un héros moyen."), el("p", "note", "Ces quatre chiffres sont ceux qui séparent le mieux les joueurs Eternus des autres. Le nombre de morts, lui, est à peu près le même à tous les niveaux. Cela ne prouve pas que ces chiffres font gagner : ils ont aussi plus de souls parce qu'ils jouent mieux partout."), window.suivreUnPoint ? el("p", "note", "Choisir un autre point remet le compte des 20 parties à zéro.") : null));
 }
 
 // ---------------------------------------------------------------- morts
@@ -518,9 +518,9 @@ const POURQUOI = {
 };
 const QUESTIONS = {mauvais_combat: "combat", poursuite: "combat", seul_a_moins: "combat", avance_perdue: "structure", carte_ouverte: "structure", combat_sans_toi: "absent"};
 const EFFETS = {
-  combat: {pas_vu: "Alors l'exercice est là : un coup d'œil à la minimap avant d'avancer. Compte ceux que tu ne vois pas.", tente: "Alors le jugement reste : c'était un combat à laisser.", force: "Alors ce n'est pas une erreur de choix ici. Regarde plutôt les 10 secondes d'avant : c'est là que tu pouvais encore partir.", aide: "Aider est une bonne raison d'y aller. Le combat restait dur à gagner : le mieux est souvent d'aider l'allié à sortir."},
-  structure: {pas_vu: "Alors prends l'habitude : après chaque combat gagné, cherche tout de suite la structure la plus proche.", tente: "Alors le jugement reste : une structure rapporte souvent plus.", force: "Alors ce choix ne compte plus comme une erreur."},
-  absent: {pas_vu: "Alors l'exercice est là : un coup d'œil à la minimap entre deux sbires.", tente: "Alors le jugement reste : ton équipe avait besoin de toi.", force: "Alors ce choix ne compte plus comme une erreur."},
+  combat: {pas_vu: "La prochaine fois, regarde la minimap avant d'avancer et compte les ennemis qui n'y sont pas.", tente: "Ce moment reste compté comme un mauvais choix : le risque était trop grand.", force: "Ce moment ne compte plus comme une erreur. Regarde les 10 secondes d'avant : tu pouvais peut-être encore partir.", aide: "Aider un allié est une bonne raison d'y aller. Ici, le combat était difficile à gagner : couvrir sa fuite était sans doute plus sûr."},
+  structure: {pas_vu: "La prochaine fois, cherche la structure la plus proche qu'une wave peut atteindre.", tente: "Ce moment reste compté comme un mauvais choix : une structure était sans doute prenable.", force: "Ce moment ne compte plus comme une erreur."},
+  absent: {pas_vu: "La prochaine fois, regarde la minimap plus souvent pendant que tu farmes.", tente: "Ce moment reste compté comme un mauvais choix : avec toi, ton équipe avait plus de chances de gagner ce combat.", force: "Ce moment ne compte plus comme une erreur."},
 };
 // Le moment de la question : celui de la consigne, sinon le choix raté le plus lourd.
 function choixDemande(p) {
@@ -668,7 +668,7 @@ function faceAuxMeilleurs(p) {
 function rappel(p) {
   if (!p.rappel) return null;
   const [n, t, nous, eux] = p.rappel;
-  return el("p", "note", el("b", "", "Rappel : "), `${n} combats perdus à moins nombreux, dont un à ${nous} contre ${eux}, à ${horloge(t)}. Même les meilleurs en perdent : ce n'est pas compté comme une faute. Compte avant d'y aller.`);
+  return el("p", "note", el("b", "", "Rappel : "), `${n} combats perdus à moins nombreux, dont un à ${nous} contre ${eux}, à ${horloge(t)}. Même les meilleurs en perdent : ce n'est pas compté comme une faute. Compte les joueurs avant d'y aller.`);
 }
 function choix(p) {
   if (!p.choix?.length || !p.comptee) return null;
@@ -681,7 +681,7 @@ function choix(p) {
     return li;
   }, ordre = [premier, ...p.choix.map((_, i) => i).filter(i => i !== premier)];
   const r = dansLaPartie("choix", "Tes choix", ordre.length, el("p", "note", "Jugés sur la situation d'avant, pas sur le résultat."), faceAuxMeilleurs(p), rappel(p),
-    plier("cles", "Lire les cartes et les chances", el("p", "cles", ...CLES.map(([cle, mot]) => el("span", "", el("i", cle), mot))), el("p", "note", "Les cartes montrent même les joueurs que tu ne voyais pas. Les chances viennent de milliers de parties : elles indiquent, elles ne prouvent pas.")), el("ol", "", ...ordre.map(ligne)));
+    plier("cles", "Lire les cartes et les chances", el("p", "cles", ...CLES.map(([cle, mot]) => el("span", "", el("i", cle), mot))), el("p", "note", "Les cartes montrent même les joueurs que tu ne voyais pas. Les chances sont des moyennes, tirées de milliers de parties.")), el("ol", "", ...ordre.map(ligne)));
   r.classList.add("choix-de-partie");
   return r;
 }
@@ -711,7 +711,7 @@ function achats(p) {
   if (!a || !p.comptee) return null;
   const objet = (nom, taille = 34) => image(p.icones?.[nom], taille, "objet"), minute = m => `vers ${m} min`;
   const [n, total, eux, instants] = a.riches ?? [], repere = eux < 1 ? "moins d'une" : `environ ${Math.round(eux)}`;
-  const poches = total >= 3 ? el("div", "", el("p", a.trop ? "mal" : n ? "" : "bien", !n ? `Sur tes ${total} morts après 9 min, aucune avec de quoi acheter un objet à 3 200 souls : tu dépenses à temps.`
+  const poches = total >= 3 ? el("div", "", el("p", a.trop ? "mal" : n ? "" : "bien", !n ? `Sur tes ${total} morts après 9 min, aucune avec de quoi acheter un objet à 3 200 souls.`
     : n === 1 ? `Sur tes ${total} morts après 9 min, une seule avec de quoi acheter un objet à 3 200 souls. Aux mêmes minutes, un joueur Eternus en aurait ${repere}.`
       : `Sur tes ${total} morts après 9 min, ${n} avec de quoi acheter un objet à 3 200 souls. Aux mêmes minutes, un joueur Eternus en aurait ${repere}.`),
     n ? el("p", "note", `À ${instants.map(horloge).join(", ")}. C'est une estimation : le jeu relève tes souls toutes les 3 à 5 minutes.`) : null) : null;
@@ -720,7 +720,7 @@ function achats(p) {
   const moments = [["Avant 9 min", 0, 540], ["De 9 à 20 min", 540, 1200], ["Après 20 min", 1200, Infinity]].map(([titre, de, fin]) => [titre, a.liste.filter(x => x[0] >= de && x[0] < fin)]).filter(([, l]) => l.length);
   return dansLaPartie("achats", "Tes achats", a.liste.length, poches,
     a.manquent.length ? el("div", "", el("h4", "", "Souvent achetés par les Eternus, pas par toi"), el("div", "objets", ...a.manquent.map(([nom, part, m]) => el("span", "", objet(nom, 30), el("span", "", el("b", "", nom), el("small", "", `${part} %, ${minute(m)}`)))))) : null,
-    a.parties ? el("p", "note", `À droite : combien de joueurs Eternus achètent cet objet avec ${p.heros}, et quand (${nombre(a.parties)} parties de décembre). C'est une habitude, pas une règle : un autre build ou une autre équipe en face change tout.`) : null,
+    a.parties ? el("p", "note", `À droite : combien de joueurs Eternus achètent cet objet avec ${p.heros}, et quand (${nombre(a.parties)} parties de décembre). Un autre build, ou une autre équipe en face, peut demander d'autres objets.`) : null,
     ...moments.map(([titre, l]) => el("div", "", el("h4", "", titre), el("ol", "achats", ...l.map(ligne)))));
 }
 // La page d'une partie tient en deux temps : la consigne avec sa scène et le résumé se lisent tout de suite ; le reste attend, une rubrique fermée par sujet.
@@ -894,7 +894,7 @@ function pros() {
   const table = el("table", "pros", el("thead", "", el("tr", "", ...["", ...(toi ? ["Toi"] : []), "Les meilleurs", "En face d'eux"].map(n => el("th", "", n)))),
     el("tbody", "", ...PROS.filter(([k]) => !toi || p[k]).map(([k, nom, eux, face]) => { const titre = el("th", "", nom); titre.scope = "row"; return el("tr", "", titre, toi ? el("td", "toi", dire(k, p[k]?.moi)) : null, el("td", "", dire(k, eux)), el("td", "face", dire(k, face))); })));
   return el("section", "", el("p", "", "Ils ne tuent pas plus de sbires que leurs adversaires. Ils tapent le Guardian deux fois plus, et remplissent leurs temps morts avec la jungle et les caisses."),
-    el("div", "table", table), el("p", "faire", "Ta wave est poussée ? Tire sur le Guardian, puis pars aux caisses. Reviens pour la wave suivante."),
+    el("div", "table", table), el("p", "faire", "Quand ta wave est poussée, tire sur le Guardian, puis va aux caisses et reviens pour la wave suivante."),
     el("p", "note", "Moyennes à 9 min de trois des meilleurs joueurs du monde sur Paradox, 491 parties. Ça dépend du héros : les meilleurs avec Violet font environ 900 dégâts aux structures à 9 min."));
 }
 // Les trois lanes de la carte actuelle, filmées en caméra libre. Seule l'image de York existe : les autres montrent leur plan.
@@ -1264,7 +1264,7 @@ function constats(F, heros, eux, moi) {
       mots.push(["", `Les ${heros ? `meilleurs avec ${heros}` : "meilleurs"} font ${nombre(lire(eux, i, "souls"))} souls par minute, ${qui} ${nombre(lire(ref, i, "souls"))}.${sources.length ? ` L'écart vient d'abord ${sources.map(([nom, n]) => `${nom} (${nombre(n)} de plus)`).join(" et ")}.` : ""}`]);
     } else if (i != null) mots.push(["Bonne nouvelle", `tu farmes presque autant que les ${heros ? `meilleurs avec ${heros}` : "meilleurs"} jusqu'à 25 min.`]);
     const [a, b] = [lire(eux, 1, "apres_jungle"), lire(ref, 1, "apres_jungle")];
-    if (a - b >= 5) mots.push(["Après la wave", `entre 9 et 15 min, ils vont en jungle après ${a} % de leurs waves, ${qui} après ${b} %. Wave nettoyée : regarde le camp le plus proche avant d'aller te battre.`]);
+    if (a - b >= 5) mots.push(["Après la wave", `entre 9 et 15 min, ils vont en jungle après ${a} % de leurs waves, ${qui} après ${b} %. Après une wave nettoyée, regarde le camp le plus proche avant d'aller te battre.`]);
     const [c, d] = [lire(eux, 1, "trou"), lire(ref, 1, "trou")];
     if (d - c >= 2.5) mots.push(["Entre deux farms", `ils mettent ${Math.round(c)} s, ${qui} ${Math.round(d)} s. Choisis le prochain camp ou la prochaine wave avant d'avoir fini.`]);
   }
@@ -1293,7 +1293,7 @@ function pageFarm(o) {
   const e = (nom, i, c) => F.etats[nom]?.[i]?.[F.champs.indexOf(c)], mots = constats(F, heros, eux, moi);
   const situations = rubrique("situations", "Devant, à égalité ou derrière", 0, el("p", "", "Ce que font les meilleurs entre 9 et 15 min, selon leur avance personnelle en souls."),
     el("div", "table", el("table", "", el("thead", "", el("tr", "", ...["", "Derrière", "Égalité", "Devant"].map(t => el("th", "", t)))), el("tbody", "", ...LIGNES_FARM.filter(([c]) => !["souls", "trou"].includes(c)).map(([c, nom, dire]) => el("tr", "", el("td", "", nom), ...["derriere", "egal", "devant"].map(n => el("td", "", dire(e(n, 1, c)))))))) ),
-    el("ul", "", el("li", "", el("b", "", "Derrière : "), "davantage de sbires, et presque aucun camp chez eux. Reste sur les waves et la jungle de ton côté."), el("li", "", el("b", "", "Devant : "), `${Math.round(e("devant", 1, "camps_eux") / e("derriere", 1, "camps_eux"))} fois plus de camps chez eux. Ton avance sert à prendre leur jungle.`)));
+    el("ul", "", el("li", "", el("b", "", "Derrière : "), "davantage de sbires, et presque aucun camp chez eux. Reste sur les waves et la jungle de ton côté."), el("li", "", el("b", "", "Devant : "), `${Math.round(e("devant", 1, "camps_eux") / e("derriere", 1, "camps_eux"))} fois plus de camps chez eux. Quand tu es en avance, prends leur jungle.`)));
   const siens = etat.onglets.filter(x => !x.heros || x.titre === heros).flatMap(x => x.regles.filter(r => /^Farmer/.test(r.groupe) || x.heros && r.pour?.some(k => ["sbires9", "jungle9", "caisses9", "souls20"].includes(k))).map(r => ({x, r})));
   const {poids, pourquoi} = classer(etat), liste = siens.sort((a, b) => (b.x.heros ? 9 : 0) - (a.x.heros ? 9 : 0) || poids(b.r) - poids(a.r)).slice(0, heros ? 6 : 20), grille = l => el("div", "grille", ...l.map(({r}) => pliable(r, heros ?? monHeros(), pourquoi(r))));
   return [tete, versFarm(o),

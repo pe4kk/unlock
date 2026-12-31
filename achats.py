@@ -77,5 +77,5 @@ def consigne(b):
     if not trop_riche(b):
         return None
     n, total, *_ = riches(b)
-    return {"sujet": "poche", "de": "mesure", "phrase": "Au moins 3 200 souls en poche ? Va acheter avant le prochain combat.", "mesure": None,
+    return {"sujet": "poche", "de": "mesure", "phrase": "Va acheter avant le prochain combat quand tu as 3 200 souls ou plus en poche.", "mesure": None,
             "texte": f"{n} de tes {total} morts après 9 min arrivent avec de quoi acheter un objet à 3 200 souls.", "choix": None, "mort": None, "parties": None}

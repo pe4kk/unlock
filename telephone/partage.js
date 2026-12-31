@@ -64,7 +64,7 @@ const PARTAGE = {service: "https://unlock-partage.powder-ski.workers.dev", code:
       const b = bouton("principal", () => essayer(b, async () => { const code = tirer(); await appeler("POST", "/", undefined, code); activer(code); }), "Activer le partage");
       return el("section", "partage", titre, el("p", "", "Tes avis et tes réglages te suivent sur tous tes appareils."),
         el("p", "note", "Ce qui part : tes avis, tes raisons et ta réponse à la question d'une partie, avec la consigne, le héros et les numéros des parties, et tes réglages. Jamais ton pseudo."),
-        b, el("p", "", "Déjà activé sur un autre appareil ? Entre son code ici."), f, statut);
+        b, el("p", "", "S'il est déjà activé sur un autre appareil, entre son code ici."), f, statut);
     }
     const copier = bouton("second", async () => { try { await navigator.clipboard.writeText(joli(PARTAGE.code)); statut.textContent = "Code copié."; } catch { statut.textContent = "Copie impossible : recopie le code à la main."; } }, "Copier le code");
     let sur = false;

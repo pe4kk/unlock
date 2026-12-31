@@ -22,7 +22,7 @@
   "groupe": "Lane",
   "niveau": "general",
   "phase": ["lane"],
-  "schema": {"type": "suite", "etapes": [["sbire et orbe", "Avant 3 700 souls", "Sbires, camp, caisses"], ["Lycan Curse", "Ta première transformation", "Souvent le premier vrai kill"], ["signe coeur", "Pas prête ?", "Reste en vie et farme"]]},
+  "schema": {"type": "suite", "etapes": [["sbire et orbe", "Avant 3 700 souls", "Sbires, camp, caisses"], ["Lycan Curse", "Ta première transformation", "Souvent le premier vrai kill"], ["signe coeur", "Si elle n’est pas prête", "Reste en vie et farme"]]},
   "revu": "2026-12-22"
  },
  {
