@@ -331,12 +331,12 @@ def constats(m, classes, vu=None):
 
 
 def points_forts(b):
-    mes, forts = b["mesures"], []
+    mes, forts, equipe = b["mesures"], [], " en moyenne dans l'équipe, à héros égal"
     def net(k, seuil, texte):
         if k in mes and mes[k][1] and mes[k][0] >= seuil * mes[k][1]:
             forts.append((mes[k][0] / mes[k][1], texte(*mes[k])))
     net("degats", 1.2, lambda m, e: f"{rond(m)} dégâts aux héros, contre {rond(e)} en moyenne dans l'équipe, à héros égal")
-    net("structures", 1.2, lambda m, e: f"{rond(m)} dégâts aux structures, contre {rond(e)}{'' if forts else " en moyenne dans l'équipe, à héros égal"}")
+    net("structures", 1.2, lambda m, e: f"{rond(m)} dégâts aux structures, contre {rond(e)}{'' if forts else equipe}")
     net("souls20", 1.1, lambda m, e: f"{rond(m)} souls à 20 min, contre {rond(e)}{'' if forts else ' pour tes coéquipiers, à héros égal'}")
     if not b["kda"][1]:
         forts.insert(0, (9, "aucune mort"))
