@@ -82,7 +82,8 @@
   "groupe": "Objets",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["Improved Spirit", "D'abord tes dégâts", "Et Mystic Burst"], ["Enchanter's Emblem", "Vers 11 minutes", "Spirit et résistance"], ["Flawless Advance", "Tes coups soignent plus", "Reste haut en vie"]]},
-  "revu": "2026-12-22"
+  "revu": "2026-12-22",
+  "phase": ["mid"]
  },
  {
   "titre": "Prendre Spirit Burn vers 28 minutes",
@@ -95,6 +96,7 @@
   "groupe": "Objets",
   "niveau": "intermediaire",
   "schema": {"type": "suite", "etapes": [["Disengaging Sigil", "Touche une cible", "Avec tes compétences"], ["Spirit Burn", "Elle brûle", "Elle ne se soigne presque plus"], ["Flawless Advance", "Finis-la", "Ne change pas de cible"]]},
-  "revu": "2026-12-22"
+  "revu": "2026-12-22",
+  "phase": ["late"]
  }
 ]

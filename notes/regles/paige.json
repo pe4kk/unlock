@@ -33,7 +33,8 @@
   "groupe": "Farmer",
   "niveau": "general",
   "schema": {"type": "suite", "etapes": [["vague", "Mets-toi dans l'axe", "Tes balles traversent"], ["Bookwyrm", "Ajoute le dragon", "La wave tombe vite"], ["signe sortie", "Va aux caisses", "À partir de 3 minutes"]]},
-  "revu": "2026-12-22"
+  "revu": "2026-12-22",
+  "phase": ["lane"]
  },
  {
   "titre": "Rester caché, puis sauver l'allié quand l'ennemi s'engage",

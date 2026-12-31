@@ -2,8 +2,8 @@
 // Rien n'est envoyé : les parties viennent de deadlock-api.com, et les bilans restent dans la mémoire de ce navigateur.
 const VERSION = new URL(self.location).searchParams.get("v") ?? "", RACINE = new URL("../", self.location);
 const PYODIDE = ["https://cdn.jsdelivr.net/npm/pyodide@314.0.8/", "https://unpkg.com/pyodide@314.0.8/"];
-const MODULES = ["communs.py", "analyse.py", "moteur.py", "recit.py", "pertinence.py", "decisions.py", "relecture.py", "replay.py", "notes/meilleurs.json"];
-const API = "https://api.deadlock-api.com/v1", A_LA_FOIS = 3;
+const MODULES = ["communs.py", "achats.py", "analyse.py", "moteur.py", "recit.py", "pertinence.py", "decisions.py", "relecture.py", "replay.py", "notes/meilleurs.json", "notes/achats.json"];
+const API = "https://api.deadlock-api.com/v1", A_LA_FOIS = 3, PANNES = 4, DETAILS = 30;  // PANNES : autant d'échecs de suite, et le service est en panne
 const COLLE = `
 import collections, json, sys
 sys.path.insert(0, "/unlock")
@@ -58,7 +58,9 @@ const cle = (compte, id) => `${String(compte).padStart(12, "0")}-${id}`;
 const duCompte = compte => IDBKeyRange.bound(cle(compte, ""), cle(compte, "~"));
 
 // ------------------------------------------------ Python
-const texte = async u => { const r = await fetch(u); if (!r.ok) throw Object.assign(new Error(`${r.status}`), {statut: r.status}); return r.text(); };
+const texte = async (u, signal) => { const r = await fetch(u, {signal}); if (!r.ok) throw Object.assign(new Error(`${r.status}`), {statut: r.status}); return r.text(); };
+// Ce que répond deadlock-api.com. En panne, il peut se taire au lieu de refuser : on n'attend pas plus d'une minute.
+const duService = chemin => texte(`${API}${chemin}`, AbortSignal.timeout(60e3)).catch(e => { throw Object.assign(new Error(e.message), {statut: e.statut, panne: !e.statut || e.statut === 429 || e.statut >= 500}); });
 let python = null;
 function demarrer() {
   return python ??= (async () => {
@@ -89,10 +91,10 @@ async function lire(compte) {
   const deja = await memoire("readonly", async s => promesse(s("divers").get(`etat-${compte}`)));
   if (deja) { const e = JSON.parse(deja); dire({etat: e.tendances ? e : {...e, objectif: null, dernier: null}}); }  // gardé avant les suivis sur 20 parties
   dire({travail: "Préparation de l'analyse…"});
-  const demande = texte(`${API}/players/${compte}/match-history`).then(ok => ({ok}), erreur => ({erreur})), py = await demarrer();
+  const demande = duService(`/players/${compte}/match-history`).then(ok => ({ok}), erreur => ({erreur})), py = await demarrer();
   const gardes = await memoire("readonly", async s => { const [c, v] = await Promise.all([promesse(s("bilans").getAllKeys(duCompte(compte))), promesse(s("bilans").getAll(duCompte(compte)))]); return new Map(c.map((k, i) => [k, v[i]])); });
   const bilans = new Map([...gardes].filter(([, b]) => b.version === py.version).map(([k, b]) => [k, b.bilan]));
-  let faites = 0, absentes = 0, nouvelles = [];
+  let faites = 0, absentes = 0, nouvelles = [], pannes = 0, panne = null;
   if (bilans.size) await publier(false);
   const {ok: historique, erreur} = await demande;
   if (erreur) throw erreur;
@@ -102,6 +104,7 @@ async function lire(compte) {
     const [etat, objectif] = JSON.parse(py.appeler("publier", `[${[...bilans.values()].join(",")}]`, await objectifGarde(compte)));
     if (!encore()) return;
     prevenir();
+    if (panne && deja && (JSON.parse(deja).toutes?.length ?? 0) > bilans.size) return;  // service tombé en route : ce qui était gardé en dit plus
     if (fini) await garder(compte, etat, objectif);
     dire({etat, travail: fini ? "" : nouvelles.length ? `${faites} / ${nouvelles.length}` : "Je cherche tes nouvelles parties…", fini, absentes, lues: bilans.size});
   }
@@ -109,18 +112,40 @@ async function lire(compte) {
   else dire({travail: nouvelles.length ? `0 / ${nouvelles.length}` : "", fini: !nouvelles.length, lues: 0});
   const attente = [...nouvelles];
   await Promise.all(Array.from({length: A_LA_FOIS}, async () => {
-    for (let id; encore() && (id = attente.shift());) {
+    for (let id; encore() && !panne && (id = attente.shift());) {
       try {
-        const bilan = py.appeler("lire", await texte(`${API}/matches/${id}/metadata`), compte);
+        const bilan = py.appeler("lire", await duService(`/matches/${id}/metadata`), compte);
+        pannes = 0;
         bilans.set(cle(compte, id), bilan);
         await memoire("readwrite", async s => { s("bilans").put({version: py.version, bilan}, cle(compte, id)); });
-      } catch (e) { absentes++; console.warn("partie laissée de côté", e.statut ?? e.message); }  // pas encore disponible : elle sera redemandée la prochaine fois
+      } catch (e) {
+        if (e.panne && ++pannes >= PANNES) panne = e;
+        absentes++; console.warn("partie laissée de côté", e.statut ?? e.message);  // pas encore disponible : elle sera redemandée la prochaine fois
+      }
       faites++;
       if (faites === 3 || faites % 15 === 0 && faites < nouvelles.length) await publier(false);
       else dire({travail: `${faites} / ${nouvelles.length}`});
     }
   }));
   if (encore() && nouvelles.length) await publier(true);
+  if (panne) throw panne;
+}
+
+// Le détail des parties déjà ouvertes, gardé pour les jours où l'analyse ne peut pas démarrer : trente au plus, les plus récentes.
+const cleDuDetail = (compte, id) => `detail-${cle(compte, String(id).padStart(12, "0"))}`;
+const garderLeDetail = (compte, id, d) => memoire("readwrite", async s => {
+  s("divers").put(JSON.stringify(d), cleDuDetail(compte, id));
+  const cles = await promesse(s("divers").getAllKeys(IDBKeyRange.bound("detail-", "detail-~")));
+  for (const c of cles.slice(0, -DETAILS)) s("divers").delete(c);
+}).catch(() => { /* plus de place : le détail se refait */ });
+const detailGarde = (compte, id) => memoire("readonly", async s => JSON.parse(await promesse(s("divers").get(cleDuDetail(compte, id))) ?? "null")).catch(() => null);
+async function detail(compte, id) {
+  try {
+    const py = await demarrer(); await lues;
+    const d = JSON.parse(py.appeler("detail", id));
+    if (d) { garderLeDetail(compte, id, d); return d; }
+  } catch (e) { const d = await detailGarde(compte, id); if (d) return d; throw e; }
+  return detailGarde(compte, id);
 }
 
 // Le replay d'une partie, lu par deadlock-api.com à la demande : on n'envoie que le numéro de la partie. Quelques minutes d'attente, puis le bilan complété est gardé.
@@ -146,12 +171,14 @@ async function lireReplay(compte, id) {
 self.onmessage = async ({data: {faire, compte, id, numero, axe}}) => {
   try {
     if (faire === "lire") await lire(compte);
-    if (faire === "detail") { const py = await demarrer(); await lues; postMessage({compte, numero, detail: JSON.parse(py.appeler("detail", id))}); }
+    if (faire === "detail") postMessage({compte, numero, detail: await detail(compte, id)});
     if (faire === "replay") { const py = await demarrer(), lu = await lireReplay(compte, id); postMessage({compte, numero, detail: lu ? JSON.parse(py.appeler("detail", id)) : null}); }
     if (faire === "suivre") { const py = await demarrer(); await lues; const [etat, objectif] = JSON.parse(py.appeler("suivre", await objectifGarde(compte), axe)); await garder(compte, etat, objectif); postMessage({compte, etat}); }
     if (faire === "oublier") { tour++; repartir(); await memoire("readwrite", async s => { s("bilans").clear(); s("divers").clear(); }); }
   } catch (e) {
     console.warn(e);
-    postMessage(faire === "detail" || faire === "replay" ? {compte, numero, detail: null, erreur: true} : {compte, travail: "", fini: true, erreur: !navigator.onLine ? "Pas de connexion : réessaie quand tu en as une." : e.statut ? "deadlock-api.com, d'où viennent les parties, n'a pas répondu. Réessaie dans un moment." : "L'analyse n'a pas pu démarrer. Réessaie dans un moment."});
+    if (faire === "lire") prevenir();  // une partie qui attendait les bilans n'attend plus
+    postMessage(faire === "detail" || faire === "replay" ? {compte, numero, detail: null, erreur: true} : {compte, travail: "", fini: true, retenter: true, erreur: !navigator.onLine ? "Pas de connexion. Tes nouvelles parties arriveront à son retour."
+      : e.panne ? "deadlock-api.com, d'où viennent les parties, est en panne. Unlock réessaie tout seul." : e.statut ? "deadlock-api.com, d'où viennent les parties, refuse de répondre. Réessaie plus tard." : "L'outil qui analyse les parties n'a pas pu se charger. Unlock réessaie tout seul."});
   }
 };

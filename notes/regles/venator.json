@@ -68,6 +68,7 @@
   "details": "Tinjus le fait après un Rift gagné, meurt seul contre quatre ou cinq, et chiffre l'erreur : il aurait eu 15 000 à 16 000 souls en rentrant dans sa jungle.",
   "groupe": "Objectifs",
   "niveau": "intermediaire",
+  "phase": ["lane"],
   "schema": {"type": "suite", "etapes": [["guardian", "Le Guardian tombe", "Regarde qui est revenu"], ["signe sortie", "Repars", "Avant qu'ils arrivent"], ["gros camp", "Un camp de ton côté", "Les souls sans le risque"]]},
   "revu": "2026-12-22"
  },

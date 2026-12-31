@@ -115,5 +115,14 @@ class Carnet(unittest.TestCase):
             self.assertEqual(lire(), {"deux": "DEUX"})
 
 
+class Ton(unittest.TestCase):
+    def test_pas_de_question_suivie_de_sa_reponse(self):
+        """« Combat gagné ? Prends une structure » : une phrase ordinaire se lit mieux. Les anciens titres, jamais affichés, restent."""
+        textes = {*traduction.textes_du_code()}
+        for f in (traduction.ICI / "notes/regles").glob("*.json"):
+            textes |= {x for r in json.loads(f.read_text("utf-8")) for x in traduction.textes_des_donnees({k: v for k, v in r.items() if k != "sources"})}
+        self.assertEqual([x for x in textes if re.search(r"[^»] ?\? [A-ZÀÉÊ](?!l reste \{\})", x)], [])
+
+
 if __name__ == "__main__":
     unittest.main()

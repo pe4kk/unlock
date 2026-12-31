@@ -4,6 +4,7 @@ python3 telephone/exemple.py
 Écrit exemple-resume.json (la ligne de la liste) et partie-exemple.json (la page complète). Aucune donnée d'un vrai joueur.
 """
 import json, math, random, sys
+from itertools import cycle
 from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
@@ -28,6 +29,27 @@ COMBATS = [
 ]
 # Les structures : instant, équipe qui la perd, numéro de Valve (1 à 4 Guardian, 5 à 8 Walker, 10 et 11 Shrine, 0 Patron).
 OBJECTIFS = [(520, 1, 4), (700, 0, 3), (790, 0, 4), (950, 1, 1), (1105, 0, 7), (1130, 0, 8), (1345, 1, 8), (1370, 1, 3), (1555, 1, 7), (1735, 1, 5), (1882, 1, 10), (1896, 1, 11), (DUREE, 1, 0)]
+
+
+# Ce que tu achètes : la seconde et le nom interne. Rien entre 17:50 et 25:40 : trois morts les poches pleines.
+ACHATS = [(20, "upgrade_medic_bullets"), (330, "upgrade_high_velocity_mag"), (480, "upgrade_long_range"), (790, "upgrade_magic_burst"), (1080, "upgrade_express_shot"), (1560, "upgrade_magic_tempo")]
+SORTS = {}  # {héros: ses quatre sorts, en noms internes}, rempli depuis les images du jeu
+
+
+def achats_inventes(k, souls, chutes):
+    import replay
+    return [{"game_time_s": t, "item_id": replay.numero(n), "sold_time_s": 0, "flags": 0} for t, n in ACHATS] if k == MOI else []
+
+
+def sorts_inventes():
+    """Chacun lance ses sorts pendant les scènes, à tour de rôle."""
+    l = []
+    for n, h in enumerate(HEROS):
+        siens = cycle(SORTS.get(h) or [])
+        for debut, _, gens, _ in COMBATS:
+            if n in gens and SORTS.get(h):
+                l += [[debut + d + n * .4, h, next(siens)] for d in range(-4 + n % 3, 24, 5)]
+    return sorted(l)
 
 
 def fabriquer(numeros, analyse):
@@ -93,7 +115,7 @@ def fabriquer(numeros, analyse):
                     "creep_kills": round(t / 60 * (3 if k == MOI else 2.7)), "neutral_kills": round(t / 40), "player_damage": round(fort * 9 * t + 6 * max(0, t - 900)), "boss_damage": round((3.1 if k == MOI else 1.6 + .2 * (k % 4)) * t), "denies": t // 400}
                    for t in (180, 360, 540, 720, 900, 1200, 1500, 1800, DUREE)]
         joueurs.append({"account_id": k + 1, "player_slot": k + 1, "team": int(k >= 6), "hero_id": numeros[nom], "assigned_lane": {.2: 1, .5: 4, .8: 6}[LANES[k]], "kills": len(kills), "deaths": len(morts[k]), "assists": len(aides), "net_worth": souls(DUREE),
-                        "stats": releves, "abandon_match_time_s": 0,
+                        "stats": releves, "items": achats_inventes(k, souls, [m[0] for m in morts[k]]), "abandon_match_time_s": 0,
                         "death_details": [{"game_time_s": m[0], "death_duration_s": m[1], "killer_player_slot": m[2] + 1, "time_to_kill_s": 6, "death_pos": dict(zip("xyz", (*monde(m[3]), 0))), "killer_pos": dict(zip("xyz", (*monde(m[3]), 0)))} for m in morts[k]]})
     sources = [("Bullet", 0), ("Ability", 0), ("Melee", 0)]
     degats = [{"dealer_player_slot": k + 1, "damage_sources": [{"source_details_index": i, "damage_to_players": [{"target_player_slot": 1, "damage": [n]}]} for i, n in enumerate((2100 + 300 * (k % 3), 1500 + 700 * (k == 7), 200))]} for k in range(6, 12)]
@@ -107,6 +129,9 @@ if __name__ == "__main__":
     import analyse, construire, relecture
     onglets, cfg, _, c = construire.conseils()
     bilan = analyse.analyser(fabriquer({n: i for i, n in c.noms.items()}, analyse), MOI + 1, c.noms)
+    interne = {v[0]: k for k, v in c.images["classes"].items()}
+    SORTS.update({h: [interne[n] for n, _ in c.images["competences"][h]] for h in HEROS})
+    bilan["sorts"] = sorts_inventes()
     page = relecture.relire(bilan, c.regles if hasattr(c, "regles") else {o["nom"]: o["regles"] for o in onglets}, c.images) | {"inventee": True}
     for nom, d in (("partie-exemple.json", page), ("exemple-resume.json", relecture.resumer(bilan, cfg["heros"], bilan["date"]))):
         (ICI / nom).write_text(json.dumps(d, ensure_ascii=False), "utf-8")

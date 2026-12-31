@@ -44,6 +44,7 @@
   "details": "Si tu peux toucher un héros en même temps, c'est encore mieux. Utile aussi contre la grosse wave qui suit un Rift.",
   "groupe": "Lane",
   "niveau": "general",
+  "phase": ["lane"],
   "schema": {"type": "suite", "etapes": [["vague", "Leurs sbires sont serrés", "Attends qu'ils s'arrêtent"], ["Alchemical Flask", "Une fiole au milieu", "Ils frappent moins fort"], ["caisse", "Ta wave avance", "Tu as le temps pour les caisses"]]},
   "revu": "2026-12-22"
  },
@@ -56,6 +57,7 @@
   "details": "Warden n'a aucune compétence de déplacement : c'est sa seule sortie rapide. Au maximum, elle réduit aussi la durée des contrôles.",
   "groupe": "Survivre",
   "niveau": "general",
+  "phase": ["lane"],
   "schema": {"type": "choix", "lignes": [["guardian", "Willpower est prêt", "signe balle", "Tire sur le Guardian"], ["guardian", "Willpower n'est pas prêt", "vague", "Reste sur ta wave"]]},
   "revu": "2026-12-22"
  },
@@ -65,9 +67,10 @@
   "erreur": "Ouvrir le combat avec : il met 2 secondes à partir, et les héros mobiles s'éloignent.",
   "pour": ["morts", "structures"],
   "sources": [{"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 1001, "quoi": "plutôt pour se défendre"}, {"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 1024, "quoi": "Rift et Mid Boss"}, {"titre": "Warden Compendium (fatc_dl)", "video": "vN2POqkv0fk", "date": "2026-11-19", "seconde": 1072, "quoi": "s'en sortir vivant suffit"}, {"titre": "How to Play Warden (TheBrakeTrain)", "video": "QA2wbLG9l74", "date": "2026-12-02", "seconde": 131, "quoi": "quand ils sont engagés"}],
-  "details": "Au maximum, il rend aussi impossible à contrôler pendant la charge : fatc_dl s'en sert contre l'ult de Lash ou une charge d'Abrams. Sa portée et son soin ont baissé le 29 novembre, après cette vidéo : une raison de plus de ne pas courir après quelqu'un avec.",
+  "details": "Au maximum, il rend aussi impossible à contrôler pendant la charge : fatc_dl s'en sert contre l'ult de Lash ou une charge d'Abrams. Depuis le 29 novembre, après cette vidéo, sa portée est de 11 m au lieu de 12, et il soigne moins tant qu'il n'a pas sa deuxième amélioration : une raison de plus de ne pas courir après quelqu'un avec.",
   "groupe": "Pendant le combat",
   "niveau": "intermediaire",
+  "phase": ["mid", "late"],
   "schema": {"type": "choix", "lignes": [["Mina", "Elle peut s'éloigner vite", "Binding Word", "Garde l'ult, bloque-la d'abord"], ["rejuvenator", "Ils doivent rester sur place", "Last Stand", "Lance l'ult"]]},
   "revu": "2026-12-22"
  },
@@ -80,6 +83,7 @@
   "details": "fatc_dl, 4e en Amérique, a presque arrêté de le faire et montre une fois où il meurt à deux contre un pendant un Rift. Il se regroupe vers 18 à 20 min pour le Mid Boss. BasimZB joue pareil : pas de combat à égalité, des souls d'abord.",
   "groupe": "Farmer",
   "niveau": "intermediaire",
+  "phase": ["mid", "late"],
   "schema": {"type": "suite", "etapes": [["vague", "Prends ta wave", "Sans aller jusqu'au Walker"], ["camp", "Camps et caisses", "De ton côté"], ["rejuvenator", "Rejoins l'équipe", "Pour le Mid Boss ou le Rift"]]},
   "revu": "2026-12-22"
  },
@@ -93,6 +97,7 @@
   "details": "BasimZB l'achète vers 21 min, et il est dans le cœur du build de fatc_dl du 14 décembre. Face aux objets du même prix achetés au même moment, en décembre 2026 : 58,0 % contre 56,3 % aux rangs Emissary et Oracle (26 549 achats), 59,2 % contre 57,3 % à très haut rang (5 641). Un indice, pas une preuve.",
   "groupe": "Objets",
   "niveau": "intermediaire",
+  "phase": ["mid"],
   "schema": {"type": "suite", "etapes": [["Titanic Magazine", "Tes objets d'arme", "Titanic Magazine, Fleetfoot"], ["Spiritual Overflow", "Spiritual Overflow", "Vers 25 min"]]},
   "revu": "2026-12-22"
  }

@@ -113,6 +113,10 @@ def parties_du_cache(dossier, depuis):
 NIVEAUX = ("general", "intermediaire", "avance")
 
 
+PHASES = ("lane", "mid", "late")  # avant 9 min, de 9 à 20 min, après. Un conseil sans phase vaut toute la partie
+PHASE_DU_GROUPE = {"Lane": ["lane"], "Début de partie": ["lane"], "Après la lane": ["mid"]}
+
+
 def auteur(source):
     """Qui parle : le nom entre parenthèses à la fin du titre. Les vidéos qui montrent Lomein comptent pour un seul joueur."""
     titre = source["titre"]
@@ -179,10 +183,17 @@ def regles_valides(brut):
             raise ValueError("champ anciens invalide")
         return [texte({"titre": t}, "titre", 3000) for t in r["anciens"]]
 
+    def phases(r):
+        l = r.get("phase", PHASE_DU_GROUPE.get(r.get("groupe"), []))
+        if not isinstance(l, list) or not all(p in PHASES for p in l):
+            raise ValueError("champ phase invalide")
+        return l
+
     regles = [{**{k: texte(r, k, 3000) for k in ("titre", "quoi_faire", "erreur")},
              **{k: texte(r, k, 3000) for k in ("details", "groupe") if r.get(k)}, "pour": erreurs(r),
              **({"niveau": r["niveau"]} if r.get("niveau") in NIVEAUX else {}),
              **({"lane": r["lane"]} if r.get("lane") in ("gagnee", "perdue") else {}),  # le conseil ne vaut que dans cet état de la lane
+             **({"phase": phases(r)} if phases(r) else {}),
              **({"schema": schema(r)} if r.get("schema") else {}),
              **({"quand": r["quand"]} if compris(r.get("quand")) else {}),
              **({"anciens": anciens(r)} if r.get("anciens") else {}),
@@ -325,7 +336,7 @@ def onglets(dossier, heros, objets=None):
         except (OSError, ValueError):
             continue
         trouves.append({"nom": nom, "titre": titre, "heros": titre in tous, **({"autre": True} if titre in tous and titre not in heros else {}),
-                        "regles": [{**r, "certitude": certitude(r), **({"date": d} if (d := max((s.get("date") or dates.get(s["video"], "") for s in r["sources"]), default="")) else {}), "objets": cites(r, objets or {}), "icones": icones(r.get("schema"), objets or {})}
+                        "regles": [{**r, **({"phase": ["lane"]} if nom == "lane" else {}), "certitude": certitude(r), **({"date": d} if (d := max((s.get("date") or dates.get(s["video"], "") for s in r["sources"]), default="")) else {}), "objets": cites(r, objets or {}), "icones": icones(r.get("schema"), objets or {})}
                                    for r in regles]})
     return trouves
 

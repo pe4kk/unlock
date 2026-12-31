@@ -21,7 +21,8 @@
   "details": "Tangerine achète Stalker juste après la première transformation. Sans son ult, Silver a peu de vie et aucune résistance, même plus tard.",
   "groupe": "Lane",
   "niveau": "general",
-  "schema": {"type": "suite", "etapes": [["sbire et orbe", "Avant 3 700 souls", "Sbires, camp, caisses"], ["Lycan Curse", "Ta première transformation", "Souvent le premier vrai kill"], ["signe coeur", "Pas prête ?", "Reste en vie et farme"]]},
+  "phase": ["lane"],
+  "schema": {"type": "suite", "etapes": [["sbire et orbe", "Avant 3 700 souls", "Sbires, camp, caisses"], ["Lycan Curse", "Ta première transformation", "Souvent le premier vrai kill"], ["signe coeur", "Si elle n’est pas prête", "Reste en vie et farme"]]},
   "revu": "2026-12-22"
  },
  {
@@ -33,6 +34,7 @@
   "details": "Trop loin du Rift et sans ult, Tangerine attaque de l'autre côté avec un allié et prend un Walker.",
   "groupe": "Farmer",
   "niveau": "general",
+  "phase": ["mid"],
   "schema": {"type": "suite", "etapes": [["vague", "Ta wave", "À chaque passage"], ["camp", "Les camps moyens", "Dès qu'ils sont là"], ["Lycan Curse", "Loup prêt", "Cherche un petit combat"]]},
   "revu": "2026-12-22"
  },
