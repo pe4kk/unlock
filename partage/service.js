@@ -1,5 +1,6 @@
 // Le service du partage entre appareils (Cloudflare Workers, base D1 « DB »). Il ne reçoit rien d'un joueur qui n'a pas activé le partage.
 // Le code du joueur arrive dans l'en-tête Authorization ; la base n'en garde que l'empreinte.
+//   GET /joueur/<nom>  sans code : le numéro du joueur dont le profil Steam est à l'adresse /id/<nom>. Rien n'est gardé dans la base.
 //   POST /  ouvre un espace     GET /  lit tout     PUT /avis/<partie>-<sujet> et PUT /reglages  écrivent     DELETE /  efface tout
 const SITE = "https://pe4kk.github.io", CODE = /^[0-9A-HJKMNP-TV-Z]{16}$/;
 const PAR_JOUR = 300, PAR_ESPACE = 2000, TAILLE = 4000;  // des plafonds larges pour un joueur, petits pour qui voudrait remplir la base
@@ -24,10 +25,21 @@ function fiche(chemin, f) {
   return {nom, le: f.le < maintenant ? f.le : maintenant};  // une horloge en avance ne bloque pas les avis suivants
 }
 
+// L'adresse personnalisée d'un profil Steam ne contient pas son numéro, et Steam ne le dit pas à une autre page : le service le lit pour elle.
+async function joueur(nom) {
+  let r;
+  try { r = await fetch(`https://steamcommunity.com/id/${nom}/?xml=1`, {signal: AbortSignal.timeout(8000), cf: {cacheTtlByStatus: {"200-299": 86400, "300-599": 0}, cacheEverything: true}}); } catch { return repondre(502); }
+  const texte = r.ok ? await r.text() : "", numero = /<steamID64>(7656\d{13})<\/steamID64>/.exec(texte)?.[1];
+  if (numero) return repondre(200, {compte: Number(BigInt(numero) - 76561197960265728n)});
+  return repondre(/<error>/.test(texte) ? 404 : 502);  // 404 : Steam a répondu que ce profil n'existe pas
+}
+
 export default {
   async fetch(demande, {DB}) {
     const {pathname} = new URL(demande.url), {method} = demande;
     if (method === "OPTIONS") return new Response(null, {status: 204, headers: {...entetes, "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE", "Access-Control-Allow-Headers": "Authorization, Content-Type", "Access-Control-Max-Age": "86400"}});
+    const nom = /^\/joueur\/([\w-]{2,32})$/.exec(pathname)?.[1];
+    if (method === "GET" && nom) return joueur(nom);
     const code = /^Bearer (\S+)$/.exec(demande.headers.get("Authorization") ?? "")?.[1] ?? "";
     if (!CODE.test(code)) return repondre(401);
     const cle = await empreinte(code), maintenant = new Date().toISOString();

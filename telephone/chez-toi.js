@@ -43,11 +43,20 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
     actualiser().then(() => { ouvrir("parties"); scrollTo({top: 0, behavior: "instant"}); });
   }
   const demander = async u => { const r = await vraiFetch(`${API}${u}`); if (r.status === 404) return []; if (!r.ok) throw new Error(r.status); return r.json(); };
+  // Un lien personnalisé, /id/<nom> : notre service demande à Steam quel joueur c'est (partage/service.js). Aucun joueur s'il ne sait pas : on cherche alors ce nom comme un pseudo.
+  async function parLienPersonnalise(nom) {
+    try {
+      const r = await vraiFetch(`${PARTAGE.service}/joueur/${nom}`);
+      return r.ok ? await demander(`/players/steam?account_ids=${(await r.json()).compte}`) : [];
+    } catch { return []; }
+  }
   // Un pseudo, l'adresse d'un profil Steam, ou un numéro de compte.
   async function trouver(saisie) {
     const long = /\b(7656\d{13})\b/.exec(saisie)?.[1], court = /^\d{5,10}$/.test(saisie) ? Number(saisie) : null;
     if (long || court) return demander(`/players/steam?account_ids=${court ?? Number(BigInt(long) - 76561197960265728n)}`);
-    const nom = /\/id\/([^/?#]+)/.exec(saisie)?.[1] ?? saisie, bas = nom.toLowerCase();
+    const perso = /\/id\/([\w-]{2,32})/.exec(saisie)?.[1], exact = perso ? await parLienPersonnalise(perso) : [];
+    if (exact.length) return exact;
+    const nom = perso ?? saisie, bas = nom.toLowerCase();
     const pareil = j => j.profileurl?.toLowerCase().split("/id/")[1]?.replace("/", "") === bas && nom !== saisie ? 2 : j.personaname?.toLowerCase() === bas ? 1 : 0;
     // Sans ce 0, le service cache ceux qui ont joué moins de 5 parties en 30 jours. Il renvoie 100 joueurs, les plus actifs d'abord.
     return (await demander(`/players/steam-search?min_matches_played_last_30d=0&search_query=${encodeURIComponent(nom)}`)).sort((a, b) => pareil(b) - pareil(a));
