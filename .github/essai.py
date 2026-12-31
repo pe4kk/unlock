@@ -110,8 +110,8 @@ def principal():
     time.sleep(10)
     longue = {"titre": "31:47, tué par Mo & Krill", "sous_titre": "Sur la lane jaune, côté ennemi", "carte": [.5, .85], "sud": True, "duree": 8, "fond": str(CHEZ / "donnees/images/carte.png"),
               "points": [{"titre": "Seul contre 3 chez eux", "texte": "Compté 10 s avant ta mort. Avance seulement si un allié peut te rejoindre."}, {"titre": "12\u202f345 souls non dépensées", "texte": ""}],
-              "pied": "Passer derrière ton équipe quand tes compétences sont en cooldown"}  # inventée : la plus longue, dans les deux langues
-    ouvertes = [subprocess.Popen([sys.executable, str(CHEZ / "programme" / "popup.py")], stdin=subprocess.PIPE) for _ in range(2)]
+              "pied": "Passer derrière ton équipe quand tes compétences sont en cooldown"}  # inventée : la plus longue, avec le code de cette branche
+    ouvertes = [subprocess.Popen([sys.executable, "popup.py"], stdin=subprocess.PIPE) for _ in range(2)]
     for p, langue, cote in zip(ouvertes, ("fr", "en"), ("gauche", "droite")):
         p.stdin.write(json.dumps({**longue, "langue": langue, "cote": cote}).encode())
         p.stdin.close()
