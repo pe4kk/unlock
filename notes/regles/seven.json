@@ -1,0 +1,88 @@
+[
+ {
+  "titre": "Monter Power Surge au maximum en premier",
+  "certitude": "mesure",
+  "quoi_faire": "Mets tes points dans Power Surge avant tout le reste. Au maximum, il dure 10 secondes de plus et baisse la résistance spirit de ceux que tu touches.",
+  "erreur": "Monter Storm Cloud d'abord, alors que tu ne le lances que de temps en temps.",
+  "pour": ["degats", "souls9"],
+  "sources": [{"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 67, "quoi": "la compétence la plus importante"}, {"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 98, "quoi": "ce que donnent les points"}],
+  "details": "En décembre 2026, c'est le premier sort au maximum dans 92 % des parties de Seven à très haut rang, et 86 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux. Lightning Ball vient ensuite chez Sensu, 1er en Océanie.",
+  "groupe": "Compétences",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Power Surge", "Au maximum d'abord", "Waves, camps et combats"], ["Lightning Ball", "Puis Lightning Ball", "Plus de dégâts et de zone"], ["Storm Cloud", "Storm Cloud ensuite", "Tu le lances moins souvent"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "En lane, lancer Power Surge quand la wave arrive",
+  "quoi_faire": "Attends que les sbires soient groupés, lance Power Surge et tire dans le tas : l'éclair passe de l'un à l'autre. L'effet compte une fois par rafale, donc change de cible entre deux rafales.",
+  "erreur": "Le garder pour un trade : Seven récupère peu de vie et sort perdant de ces échanges.",
+  "pour": ["sbires9", "souls9", "morts9"],
+  "sources": [{"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 178, "quoi": "la wave avant le trade"}, {"titre": "Why Seven Ball Build Has The Highest Win Rate in Eternus (Sensu)", "video": "ob6P3Dszvjw", "date": "2026-12-07", "seconde": 94, "quoi": "ne pas l'oublier"}, {"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 84, "quoi": "une fois par rafale"}],
+  "details": "Une wave tuée vite te laisse du temps pour les caisses. Dans sa partie, Sensu regrette d'avoir laissé la compétence prête sans la lancer.",
+  "groupe": "Lane",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["vague", "La wave est groupée", "Attends qu'elle soit devant toi"], ["Power Surge", "Lance Power Surge", "Une rafale par sbire"], ["caisse", "Va aux caisses", "Avant la wave suivante"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Lancer Lightning Ball contre un mur ou au sol",
+  "quoi_faire": "Pour un camp ou un ennemi caché, vise le sol ou un mur juste à côté : la boule s'arrête là et frappe jusqu'à la fin.",
+  "erreur": "La lancer tout droit : elle dépasse la cible et finit dans le vide.",
+  "pour": ["degats", "souls20"],
+  "sources": [{"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 33, "quoi": "contre le sol ou un mur"}, {"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 41, "quoi": "camps et ennemis cachés"}],
+  "details": "Dans l'ouverture d'une porte, elle force aussi l'ennemi à quitter sa cachette.",
+  "groupe": "Combo",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["camp", "Un camp, ou un ennemi caché", "Repère le mur d'à côté"], ["Lightning Ball", "Vise le mur ou le sol", "La boule s'arrête là"], ["Power Surge", "Tire en même temps", "Avec Power Surge"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Garder Static Charge quand tu farmes de leur côté",
+  "quoi_faire": "Quand leur wave les occupe, prends leurs caisses ou un camp. Si l'un d'eux arrive, mets-lui Static Charge : il doit s'écarter ou être bloqué, et tu repars.",
+  "erreur": "Lancer Static Charge pour quelques dégâts, puis aller chez eux sans rien pour te protéger.",
+  "pour": ["caisses9", "jungle9", "isolee"],
+  "sources": [{"titre": "Seven full gameplay (BasimZB)", "video": "H2NWuRNVHWQ", "date": "2026-12-13", "seconde": 357, "quoi": "prendre leurs caisses"}, {"titre": "Seven full gameplay (BasimZB)", "video": "H2NWuRNVHWQ", "date": "2026-12-13", "seconde": 372, "quoi": "le stun les fait reculer"}, {"titre": "Seven full gameplay (BasimZB)", "video": "H2NWuRNVHWQ", "date": "2026-12-13", "seconde": 937, "quoi": "wave poussée, puis leur camp"}, {"titre": "Seven full gameplay (BasimZB)", "video": "H2NWuRNVHWQ", "date": "2026-12-13", "seconde": 270, "quoi": "le stun pour repousser"}],
+  "details": "BasimZB pousse la wave avant : l'adversaire doit choisir entre elle et toi. C'est risqué, prévient la vidéo.",
+  "groupe": "Farmer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["vague", "Pousse ta wave", "Ils doivent s'en occuper"], ["caisse", "Prends leurs caisses", "Static Charge reste prêt"], ["Static Charge", "L'un d'eux arrive", "Mets-lui la charge et pars"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Garder Storm Cloud pour un objectif ou une fin de combat",
+  "quoi_faire": "Dans un combat normal, joue avec Power Surge et tes tirs. Lance Storm Cloud pour un objectif, ou quand ils ont déjà utilisé de quoi t'arrêter.",
+  "erreur": "Monter en l'air au début du combat : tu es la cible de tous, et Knockdown te fait tomber.",
+  "pour": ["morts", "participation"],
+  "sources": [{"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 211, "quoi": "pas à chaque combat"}, {"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 220, "quoi": "objectif ou fin de combat"}, {"titre": "Seven full gameplay (BasimZB)", "video": "H2NWuRNVHWQ", "date": "2026-12-13", "seconde": 1409, "quoi": "Unstoppable d'abord"}],
+  "details": "BasimZB attend même d'avoir Unstoppable avant de compter sur son ult. Reste en vue d'eux : derrière un mur, ils ne prennent aucun dégât.",
+  "groupe": "Pendant le combat",
+  "niveau": "general",
+  "schema": {"type": "choix", "lignes": [["Knockdown", "Ils peuvent te faire tomber", "Power Surge", "Tire, sans ton ult"], ["signe croix", "Le combat est presque gagné", "Storm Cloud", "Lance ton ult"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Pendant Storm Cloud, viser derrière l'ennemi pour le ramener",
+  "quoi_faire": "En l'air, tu peux envoyer un éclair qui repousse. Vise le sol derrière celui qui s'enfuit : il est projeté vers toi et reste dans l'orage.",
+  "erreur": "Viser l'ennemi lui-même : tu le pousses hors de ta zone.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "How to Play Seven (TheBrakeTrain)", "video": "8oQ68gnIrCU", "date": "2026-11-05", "seconde": 114, "quoi": "viser derrière eux"}],
+  "details": "Le conseil vient d'un guide, sans exemple montré en vraie partie.",
+  "groupe": "Combo",
+  "niveau": "avance",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "L’éclair tombe devant lui : il est poussé hors de l’orage.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 62], ["ennemi", 58, 50, "Haze"]], "fleches": [["tir toi", 51.5, 59, 55.5, 54], ["ennemi", 60, 47, 66, 38]]}, {"ton": "bien", "legende": "L’éclair tombe derrière lui : il revient vers toi.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 62], ["ennemi", 58, 48, "Haze"]], "fleches": [["tir toi", 48, 57, 54, 40, 61, 41], ["ennemi", 56, 51.5, 53, 56.5]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Prendre Indomitable quand leurs stuns t'arrêtent",
+  "certitude": "mesure",
+  "quoi_faire": "Après Escalating Exposure, achète Indomitable s'ils ont beaucoup de stuns ou de silences. Il bloque tout seul le prochain contrôle.",
+  "erreur": "N'acheter que des dégâts : un seul stun arrête Power Surge et ton ult.",
+  "pour": ["morts"],
+  "sources": [{"titre": "Why Seven Ball Build Has The Highest Win Rate in Eternus (Sensu)", "video": "ob6P3Dszvjw", "date": "2026-12-07", "seconde": 822, "quoi": "acheté après un Walker"}, {"titre": "Seven full gameplay (BasimZB)", "video": "H2NWuRNVHWQ", "date": "2026-12-13", "seconde": 1811, "quoi": "prévu juste après"}],
+  "details": "Face aux objets du même prix achetés au même moment, en décembre 2026 : 61 % contre 59 % aux rangs Emissary et Oracle (13 467 achats), 60 % contre 56 % à très haut rang (1 671). C'est un indice, pas une preuve.",
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "schema": {"type": "choix", "lignes": [["Escalating Exposure", "Ton premier objet à 6 400", "Escalating Exposure", "Escalating Exposure"], ["Lash", "Un stun t'arrête en combat", "Indomitable", "Indomitable"]]},
+  "revu": "2026-12-22"
+ }
+]

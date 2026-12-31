@@ -664,6 +664,50 @@
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +2,9 points (±1,0, 9 558 achats) aux rangs 71 à 86 ; Juggernaut +0,9 (±1,0)
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
+**Seven : Power Surge se monte au maximum en premier.** [seven-power-surge-max]
+- Sorte : mesuré, héros
+- Pourquoi : Il dure 10 s de plus et baisse la résistance spirit de la cible.
+- Quand : Dès les premiers points.
+- Limites : Un choix fréquent n'est pas une preuve qu'il est meilleur.
+- Preuve du 2026-11-05 : [TheBrakeTrain, 1:07](https://youtu.be/8oQ68gnIrCU?t=67), sa compétence la plus importante
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, premier au maximum dans 92 % des parties à très haut rang, 86 % aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Silver : Lycan Curse se monte au maximum en premier.** [silver-lycan-curse-max]
+- Sorte : mesuré, héros
+- Pourquoi : Au maximum, un kill de héros rend les compétences et toute la durée.
+- Quand : Dès que possible.
+- Limites : Un choix fréquent n'est pas une preuve qu'il est meilleur.
+- Preuve du 2026-12-16 : [Tangerine, 11:23](https://youtu.be/nU5fRnHLnKE?t=683), au maximum d'abord, pour les resets
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, premier au maximum dans 85 % des parties à très haut rang, 83 % aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Silver : Bullet Resist Shredder passe avant Slowing Hex dans la plupart des parties.** [silver-bullet-resist-shredder]
+- Sorte : avis, objets
+- Pourquoi : Il donne des dégâts et de la résistance aux balles ; Slowing Hex ne sert que contre une équipe très mobile.
+- Quand : Après les premiers objets d'arme.
+- Limites : Peu d'achats à très haut rang (827). Slowing Bullets, qui remplace aussi Slowing Hex, est contesté : +0,8 point au même prix, mais -0,8 en valeur ajoutée.
+- Preuve du 2026-12-16 : [Tangerine, 4:50](https://youtu.be/nU5fRnHLnKE?t=290), un énorme palier sur Silver
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +2,6 points (±1,5, 4 280 achats) aux rangs 71 à 86, +5,6 (±3,4) à très haut rang ; Slowing Hex -0,5 (±0,9, 10 944)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Seven : Indomitable est un bon achat à 6 400 contre les stuns.** [seven-indomitable]
+- Sorte : avis, objets
+- Pourquoi : Un contrôle arrête Power Surge et Storm Cloud.
+- Quand : Après Escalating Exposure, souvent vers 27 min.
+- Limites : Ceux qui l'achètent jouent peut-être d'autres parties.
+- Preuve du 2026-12-07 : [Sensu, 13:42](https://youtu.be/ob6P3Dszvjw?t=822), acheté après un Walker
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +2,0 points (±0,8, 13 467 achats) aux rangs 71 à 86, +3,9 (±2,3, 1 671) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Vindicta : Titanic Magazine gagne un peu plus que les objets du même prix.** [vindicta-titanic-magazine]
+- Sorte : mesuré, objets
+- Pourquoi : Elle tire longtemps en vol, sans recharger.
+- Quand : En milieu de partie, vers 23 min.
+- Limites : Aucun passage de vidéo ne le confirme : pas de conseil tiré.
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +2,1 points (±0,6, 26 511 achats) aux rangs 71 à 86, +2,2 (±1,6, 3 705) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Contesté
 
 **Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.** [haze-active-reload]
@@ -682,6 +726,52 @@
 - Limites : Les chiffres mélangent builds spirit et arme.
 - Preuve du 2026-12-12 : [AShires, 36:29](https://youtu.be/Rk6RZUyQg0Q?t=2189), inutile au spirit, bon à l'arme
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, +3,5 points (±0,8, 13 615 achats) aux rangs 71 à 86, +9,7 (±2,4) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Billy : Slowing Hex est aimé par Adam, mais ne ressort pas dans les chiffres.** [billy-slowing-hex]
+- Sorte : avis, objets
+- Pourquoi : Il ralentit une équipe mobile ; il ne rend Billy ni plus fort ni plus résistant.
+- Quand : Ne rien conseiller.
+- Limites : L'avis porte sur une partie contre des héros mobiles.
+- Preuve du 2026-12-17 : [Adam, 19:40](https://youtu.be/wiS9dcuGMsg?t=1180), bon contre plus de la moitié de leurs héros
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -0,9 point (±0,8, 14 974 achats) aux rangs 71 à 86, -0,5 (±1,9) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Cultist Sacrifice sur Seven et Billy : conseillé par les spécialistes, les chiffres se contredisent.** [cultist-sacrifice-seven-billy]
+- Sorte : avis, objets
+- Pourquoi : Il accélère le farm, mais on l'achète tôt, avant des objets plus forts en combat.
+- Quand : Ne rien conseiller tant que la mesure n'est pas propre.
+- Limites : Au même prix et à la même minute, peu d'objets servent de comparaison si tôt.
+- Preuve du 2026-12-05 : [bW Gaming, 2:08](https://youtu.be/yNPnoGQveYQ?t=128), presque toujours pris sur Billy
+- Preuve du 2026-12-13 : [BasimZB, 8:40](https://youtu.be/H2NWuRNVHWQ?t=520), le farm décolle avec
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, Seven -2,5 points (±0,4) au même prix, mais +2,7 en valeur ajoutée ; Billy -3,4 (±0,6) au même prix
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Vindicta : Rapid Recharge reste dans la plupart des builds, mais Cashcoryy l'a testé sans et les chiffres sont mauvais.** [vindicta-rapid-recharge]
+- Sorte : avis, objets
+- Pourquoi : Sans lui, le palier spirit arrive environ 2 min plus tôt ; avec lui, plus de charges d'Assassinate.
+- Quand : Ne rien conseiller.
+- Limites : Un seul joueur, un build à l'essai.
+- Preuve du 2026-12-19 : [Cashcoryy, 13:18](https://youtu.be/4KNbNxAob08?t=798), le palier spirit arrive plus tôt sans l'objet
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -2,8 points (±0,5, 44 577 achats) aux rangs 71 à 86, -7,4 (±1,1) à très haut rang ; +0,8 en valeur ajoutée aux rangs 71 à 86
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Drifter : Spirit Snatch est le palier de Tinjus, mais les chiffres sont mauvais.** [drifter-spirit-snatch]
+- Sorte : avis, objets
+- Pourquoi : Rend déclenche l'objet sur plusieurs ennemis.
+- Quand : Ne rien conseiller.
+- Limites : L'objet s'achète presque toujours : la comparaison porte sur ceux qui prennent autre chose.
+- Preuve du 2026-12-17 : [Tinjus, 13:50](https://youtu.be/We69XJXNPSs?t=830), le palier principal du milieu de partie
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, -3,5 points (±0,4, 52 350 achats) aux rangs 71 à 86, -6,2 (±0,9) à très haut rang
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Infernus : aucun ordre de compétences ne s'impose après le premier point dans Afterburn.** [infernus-ordre-competences]
+- Sorte : mesuré, héros
+- Pourquoi : Flame Dash, Afterburn et Napalm servent chacun à un plan différent.
+- Quand : Ne rien conseiller.
+- Limites : Les builds spirit et arme sont mélangés.
+- Preuve du 2026-12-12 : [CallMeKimbo, 13:00](https://youtu.be/Is9E4HgB9Ig?t=780), Afterburn, puis Napalm, Flame Dash en dernier
+- Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, premier au maximum à très haut rang : Flame Dash 44 %, Afterburn 40 %, Napalm 14 % ; aux rangs 71 à 86 : 38, 56 et 5 %
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit

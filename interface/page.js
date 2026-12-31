@@ -830,7 +830,7 @@ const vignette = video => { const i = image(`https://i.ytimg.com/vi/${encodeURIC
 function liens(regle) {
   const videos = {};
   for (const s of regle.sources) (videos[s.video] ??= []).push(s);
-  const jour = j => new Date(`${j}T12:00:00`).toLocaleDateString(LOCALE, {day: "numeric", month: "long", year: "numeric"}), revu = regle.revu && regle.revu >= (regle.date ?? "");
+  const jour = j => new Date(`${j}T12:00:00`).toLocaleDateString(LOCALE, {day: "numeric", month: "long", year: "numeric"}), revu = regle.revu;
   const dit = regle.date ? revu ? `Vidéo du ${jour(regle.date)}.` : `Vidéo du ${jour(regle.date)}. Un patch sorti depuis a pu changer les chiffres.` : revu ? "Date de la vidéo inconnue." : "Date de la vidéo inconnue : vérifie les chiffres en jeu.";
   return plier(`sources-${regle.titre}`, "D'où ça vient", el("div", "videos", el("p", "note datee", CERTITUDES[regle.certitude] ? `${CERTITUDES[regle.certitude][1]} ` : "", `${dit} `, revu ? `Relu avec les notes de patch jusqu'au ${jour(regle.revu)}.` : ""), ...Object.values(videos).map(passages => {
     const [s] = passages, v = lien(s, "vignette", vignette(s.video), el("i", "", "▶"));

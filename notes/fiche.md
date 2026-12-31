@@ -99,6 +99,9 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Haze : la plupart des très bons joueurs montent Sleep Dagger au maximum avant Fixation. (probable) [haze-dagger-max]
 - Lash se joue de deux façons à très haut rang : à l'arme ou au spirit. (probable) [lash-deux-builds]
 - Shiv : Serrated Knives se monte au maximum en premier, puis c'est son moment le plus fort. (probable) [shiv-couteaux-max]
+- Seven : Power Surge se monte au maximum en premier. (probable) [seven-power-surge-max]
+- Silver : Lycan Curse se monte au maximum en premier. (probable) [silver-lycan-curse-max]
+- Infernus : aucun ordre de compétences ne s'impose après le premier point dans Afterburn. (contesté) [infernus-ordre-competences]
 
 ### Objets
 
@@ -110,6 +113,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Haze : Bullet Resist Shredder fait un peu mieux que les autres objets à 1600 achetés au même moment. (probable) [haze-bullet-resist-shredder]
 - Shiv : Radiant Regeneration n'est plus un bon achat depuis le patch du 30 octobre 2026. (probable) [shiv-radiant-regeneration]
 - Shiv : Close Quarters puis Battle Vest est le début d'arme le plus courant chez les spécialistes. (probable) [shiv-close-quarters]
+- Vindicta : Titanic Magazine gagne un peu plus que les objets du même prix. (probable) [vindicta-titanic-magazine]
 
 ## Avis de bons joueurs et déductions
 
@@ -146,3 +150,9 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Lash en build spirit : Spirit Burn passe avant Boundless Spirit. (probable) [lash-spirit-burn]
 - Lash : Rapid Recharge est déconseillé en build spirit par AShires, mais ceux qui l'achètent gagnent plus. (contesté) [lash-rapid-recharge]
 - Shiv : Enduring Speed tôt, puis Juggernaut, pour qui se déplace surtout à pied. (probable) [shiv-enduring-speed]
+- Silver : Bullet Resist Shredder passe avant Slowing Hex dans la plupart des parties. (probable) [silver-bullet-resist-shredder]
+- Seven : Indomitable est un bon achat à 6 400 contre les stuns. (probable) [seven-indomitable]
+- Billy : Slowing Hex est aimé par Adam, mais ne ressort pas dans les chiffres. (contesté) [billy-slowing-hex]
+- Cultist Sacrifice sur Seven et Billy : conseillé par les spécialistes, les chiffres se contredisent. (contesté) [cultist-sacrifice-seven-billy]
+- Vindicta : Rapid Recharge reste dans la plupart des builds, mais Cashcoryy l'a testé sans et les chiffres sont mauvais. (contesté) [vindicta-rapid-recharge]
+- Drifter : Spirit Snatch est le palier de Tinjus, mais les chiffres sont mauvais. (contesté) [drifter-spirit-snatch]

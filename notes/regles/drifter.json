@@ -1,0 +1,74 @@
+[
+ {
+  "titre": "Approcher sans Eternal Night pour surprendre un ennemi seul",
+  "quoi_faire": "Quand un ennemi isolé ne t'a pas vu, avance sans ton ult et commence par Stalker's Mark. Eternal Night prévient tous ceux qu'il touche. Garde-le pour la poursuite ou pour ressortir.",
+  "erreur": "Lancer Eternal Night juste pour arriver : ils savent que tu es là et le deuxième s'enfuit.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 349, "quoi": "l'ult regretté"}, {"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 366, "quoi": "l'ult les a prévenus"}, {"titre": "This is why Gun Drifter is overpowered (Tinjus)", "video": "ZndOTe3LtAQ", "date": "2026-12-27", "seconde": 937, "quoi": "l'ult pour s'échapper"}, {"titre": "This is why Gun Drifter is overpowered (Tinjus)", "video": "ZndOTe3LtAQ", "date": "2026-12-27", "seconde": 1745, "quoi": "l'ult pour rentrer vite"}],
+  "details": "Tinjus le dit de sa propre partie : sans l'ult, les deux seraient peut-être morts. Dans une autre, Eternal Night sert à courir plus vite et à partir avec l'Urn.",
+  "groupe": "Attaquer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["signe sortie", "Il est seul", "Tu arrives sans ult"], ["Stalker's Mark", "Marque-le", "Puis apparais dans son dos"], ["Eternal Night", "S'il s'enfuit, ou pour partir", "Tu cours plus vite"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Le combo de Drifter : marque, téléportation, mêlée, Rend",
+  "quoi_faire": "Touche avec Stalker's Mark, réactive-le pour apparaître dans le dos de l'ennemi, donne un coup de mêlée en arrivant, puis Rend tout de suite, au plus près.",
+  "erreur": "Lancer Rend de loin : son bonus de dégâts ne compte que de près.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "This is why Gun Drifter is overpowered (Tinjus)", "video": "ZndOTe3LtAQ", "date": "2026-12-27", "seconde": 103, "quoi": "marque, mêlée, Rend"}, {"titre": "This is why Gun Drifter is overpowered (Tinjus)", "video": "ZndOTe3LtAQ", "date": "2026-12-27", "seconde": 113, "quoi": "arriver avec la mêlée"}, {"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 769, "quoi": "au tir s'il peut parer"}, {"titre": "How to Play Drifter (TheBrakeTrain)", "video": "R569PX46vyQ", "date": "2026-11-03", "seconde": 34, "quoi": "Rend au plus près"}],
+  "details": "Si l'ennemi garde sa parade, Tinjus évite la mêlée et finit au tir. Rend garde ton élan : un dash juste avant te rapproche en glissant.",
+  "groupe": "Combo",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Stalker's Mark", "Marque-le", "Puis réactive : tu es dans son dos"], ["Drifter", "Coup de mêlée", "Dès que tu arrives"], ["Rend", "Rend tout de suite", "Au plus près de lui"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Attendre le saut ou la charge de la cible avant Stalker's Mark",
+  "quoi_faire": "Contre un ennemi mobile, tire d'abord. Lance Stalker's Mark quand il vient d'utiliser son double saut, son dash ou sa compétence de déplacement.",
+  "erreur": "Lancer la marque dès que tu le vois : il saute, elle passe à côté et tu dois reculer.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 566, "quoi": "ratée sur un double saut"}, {"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 580, "quoi": "trop pressé"}, {"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 623, "quoi": "Billy a déjà chargé"}, {"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 698, "quoi": "arrêtée par un mur"}],
+  "details": "Tinjus rate Paradox sur son double saut, puis attend que Billy ait utilisé Rising Ram et le tue. Regarde aussi le décor : un rebord de toit arrête la marque.",
+  "groupe": "Attaquer",
+  "niveau": "intermediaire",
+  "schema": {"type": "choix", "lignes": [["Paradox", "Elle a encore ses sauts", "Drifter", "Tire et attends"], ["Billy", "Il vient de charger", "Stalker's Mark", "Marque-le maintenant"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Marquer un ennemi, un sbire ou un monstre pour se replacer",
+  "quoi_faire": "Stalker's Mark sert aussi à partir. Marque quelqu'un qui est loin du danger, puis réactive la compétence pour apparaître derrière lui.",
+  "erreur": "Garder la marque pour un kill alors que plusieurs ennemis arrivent sur toi.",
+  "pour": ["morts", "isolee"],
+  "sources": [{"titre": "This is why Gun Drifter is overpowered (Tinjus)", "video": "ZndOTe3LtAQ", "date": "2026-12-27", "seconde": 1829, "quoi": "éviter l'ult d'Abrams"}, {"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 971, "quoi": "sortir, puis revenir"}, {"titre": "How to Play Drifter (TheBrakeTrain)", "video": "R569PX46vyQ", "date": "2026-11-03", "seconde": 66, "quoi": "sbires et camps aussi"}],
+  "details": "Tinjus évite ainsi l'ult d'Abrams en se téléportant sur Celeste. La marque prend aussi les sbires et les camps, selon TheBrakeTrain.",
+  "groupe": "Survivre",
+  "niveau": "intermediaire",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Trois ennemis t’entourent et tu gardes ta marque.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 60, null, null, 30], ["ennemi", 43, 48, "Abrams"], ["ennemi", 58, 47, "Haze"], ["ennemi", 64, 60, "Yamato"]], "fleches": [["ennemi", 44.5, 52, 47, 55.5]]}, {"ton": "bien", "legende": "Tu marques un sbire plus loin et tu apparais derrière lui.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 50, 60, null, null, 30], ["ennemi", 43, 48, "Abrams"], ["ennemi", 58, 47, "Haze"], ["sbires_e", 70, 70]], "fleches": [["tir toi", 53, 62, 66, 68.5]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Contre des ennemis qui volent, jouer Drifter à l'arme",
+  "quoi_faire": "S'ils ont Lash, Holliday ou un autre héros souvent en l'air, prends le build d'arme : tu touches de loin. Sinon, et si ton équipe a déjà un tireur, Tinjus joue la mêlée.",
+  "erreur": "Prendre le build de mêlée contre une équipe que tu n'arrives jamais à approcher.",
+  "pour": [],
+  "sources": [{"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 75, "quoi": "arme contre ceux qui volent"}, {"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 112, "quoi": "la mêlée quand ça marche"}, {"titre": "This is why Gun Drifter is overpowered (Tinjus)", "video": "ZndOTe3LtAQ", "date": "2026-12-27", "seconde": 1891, "quoi": "tuer de loin"}],
+  "details": "C'est surtout une affaire de goût, selon Tinjus. La mêlée prend plus vite l'avantage quand ils gâchent leurs parades.",
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "schema": {"type": "choix", "lignes": [["Lash", "Ils volent ou sautent beaucoup", "Rapid Rounds", "Build d'arme"], ["Drifter", "Tu peux les approcher", "Melee Lifesteal", "Build de mêlée"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Rift mal engagé : aller au Walker de l'autre lane avec un allié",
+  "quoi_faire": "Vingt secondes avant le Rift, compte vos ults et vos vivants. S'il en manque, pars à deux vers un Walker loin du Rift : son défenseur y est souvent seul, et Drifter est fait pour ça.",
+  "erreur": "Aller au Rift par habitude, à cinq contre six et sans ults.",
+  "pour": ["structures", "participation"],
+  "sources": [{"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 1108, "quoi": "partir 20 s avant"}, {"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 1134, "quoi": "un kill et le Walker"}, {"titre": "Melee Drifter is unstoppable (Tinjus)", "video": "We69XJXNPSs", "date": "2026-12-17", "seconde": 1164, "quoi": "ils seront tous au Rift"}],
+  "details": "Chez Tinjus, le Rift est perdu, mais son équipe prend un kill et un Walker, puis gagne le combat suivant et le Mid Boss. Une partie, donc un exemple et pas une preuve.",
+  "groupe": "Objectifs",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["signe croix", "20 s avant le Rift", "Il vous manque un joueur ou des ults"], ["Drifter", "Pars à deux", "Vers un Walker loin du Rift"], ["walker", "Défenseur, puis Walker", "Repars avant leur retour"]]},
+  "revu": "2026-12-22"
+ }
+]

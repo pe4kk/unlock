@@ -1,0 +1,74 @@
+[
+ {
+  "titre": "Le combo de Billy : Rising Ram, Bashdown, Blasted, Bashdown",
+  "quoi_faire": "Charge avec Rising Ram, enchaîne Bashdown, lance Blasted, puis un deuxième Bashdown. Il faut deux améliorations de Blasted : c'est lui qui rend une charge.",
+  "erreur": "Lancer Blasted dès le début : tu perds le deuxième Bashdown.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "How to Actually WIN as Billy (bW Gaming)", "video": "yNPnoGQveYQ", "date": "2026-12-05", "seconde": 290, "quoi": "l'enchaînement complet"}, {"titre": "Everything I'm thinking as the Rank 1 Billy (Adam)", "video": "wiS9dcuGMsg", "date": "2026-12-17", "seconde": 795, "quoi": "Blasted pour relancer"}, {"titre": "How to Play Billy (TheBrakeTrain)", "video": "ZVhk9KNJEG4", "date": "2026-11-14", "seconde": 88, "quoi": "la charge rendue"}],
+  "details": "Adam fait la même chose sur deux cibles : un Bashdown sur Mina, Blasted, puis l'autre sur Calico.",
+  "groupe": "Combo",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Rising Ram", "Charge", "Il part en l'air avec toi"], ["Bashdown", "Premier Bashdown", "Il retombe"], ["Blasted", "Blasted", "Bashdown est prêt à nouveau"], ["Bashdown", "Deuxième Bashdown", "Puis tire de près"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Attendre leur parade avant de frapper fort",
+  "quoi_faire": "De près, tire et donne des mêlées légères à un rythme irrégulier. Quand l'ennemi a paré dans le vide, frappe en mêlée lourde.",
+  "erreur": "Commencer par une mêlée lourde : parée, elle t'immobilise et tu meurs.",
+  "pour": ["morts", "degats"],
+  "sources": [{"titre": "Everything I'm thinking as the Rank 1 Billy (Adam)", "video": "wiS9dcuGMsg", "date": "2026-12-17", "seconde": 226, "quoi": "ils parent, Billy tire"}, {"titre": "Everything I'm thinking as the Rank 1 Billy (Adam)", "video": "wiS9dcuGMsg", "date": "2026-12-17", "seconde": 1735, "quoi": "pas avant leur parade"}, {"titre": "Everything I'm thinking as the Rank 1 Billy (Adam)", "video": "wiS9dcuGMsg", "date": "2026-12-17", "seconde": 2329, "quoi": "parade, puis coup lourd"}, {"titre": "How to Actually WIN as Billy (bW Gaming)", "video": "yNPnoGQveYQ", "date": "2026-12-05", "seconde": 264, "quoi": "mêlées légères irrégulières"}, {"titre": "How to Actually WIN as Billy (bW Gaming)", "video": "yNPnoGQveYQ", "date": "2026-12-05", "seconde": 280, "quoi": "quand ils parent"}],
+  "details": "Ils parent surtout quand tu arrives avec Rising Ram et quand Chain Gang les attire : c'est le moment d'attendre. bW Gaming ne fait jamais de mêlée lourde ; Adam en fait une juste après la parade.",
+  "groupe": "Pendant le combat",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Billy", "Colle-toi à lui", "Tire, une mêlée légère de temps en temps"], ["signe croix", "Il pare dans le vide", "Souvent dès ton arrivée"], ["Melee Charge", "Mêlée lourde", "Il ne peut plus parer"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Chain Gang prêt : attaquer. En cooldown : protéger ton équipe",
+  "quoi_faire": "Avec ton ult, prends de la place, entre loin et ramène-les vers tes alliés. Sans lui, reste près de tes tireurs, écarte ceux qui leur sautent dessus et finis les blessés.",
+  "erreur": "Plonger au milieu d'eux de la même façon, ult ou pas.",
+  "pour": ["participation", "morts"],
+  "sources": [{"titre": "How to Actually WIN as Billy (bW Gaming)", "video": "yNPnoGQveYQ", "date": "2026-12-05", "seconde": 179, "quoi": "ult prêt : avancer"}, {"titre": "How to Actually WIN as Billy (bW Gaming)", "video": "yNPnoGQveYQ", "date": "2026-12-05", "seconde": 195, "quoi": "sans ult : protéger"}, {"titre": "How to Actually WIN as Billy (bW Gaming)", "video": "yNPnoGQveYQ", "date": "2026-12-05", "seconde": 305, "quoi": "un petit rayon au début"}],
+  "details": "Son rayon est petit au début : colle-toi à eux et reste en vue, sinon la chaîne se casse. D'après bW Gaming, ce plan commence quand Bashdown et Blasted sont au maximum, avec un point dans Chain Gang et de quoi encaisser.",
+  "groupe": "Pendant le combat",
+  "niveau": "intermediaire",
+  "schema": {"type": "choix", "lignes": [["Chain Gang", "Ton ult est prêt", "Rising Ram", "Entre et ramène-les"], ["mort Billy", "Il est en cooldown", "Bashdown", "Protège tes tireurs"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Reculer sous les tirs, revenir s'ils te suivent",
+  "quoi_faire": "Quand ton combo est parti et que tu prends des tirs, recule vers ton équipe. S'ils te poursuivent, ils se rapprochent : attaque à nouveau.",
+  "erreur": "Rester sur la cible avec tout en cooldown, loin de tes alliés.",
+  "pour": ["morts", "inferiorite"],
+  "sources": [{"titre": "Everything I'm thinking as the Rank 1 Billy (Adam)", "video": "wiS9dcuGMsg", "date": "2026-12-17", "seconde": 2335, "quoi": "reculer sous les dégâts"}, {"titre": "Everything I'm thinking as the Rank 1 Billy (Adam)", "video": "wiS9dcuGMsg", "date": "2026-12-17", "seconde": 2348, "quoi": "ils suivent : y retourner"}, {"titre": "Everything I'm thinking as the Rank 1 Billy (Adam)", "video": "wiS9dcuGMsg", "date": "2026-12-17", "seconde": 803, "quoi": "attendre avant d'y aller"}],
+  "details": "Billy doit être tout près pour faire mal. Adam laisse donc les autres faire le chemin.",
+  "groupe": "Survivre",
+  "niveau": "intermediaire",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Ton combo est parti et tu restes au milieu d’eux.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 58, 46, null, null, 35], ["ennemi", 52, 38, "Haze"], ["ennemi", 66, 37, "Infernus"], ["allie", 48, 72, "Dynamo"]], "fleches": [["tir ennemi", 54, 40.5, 56, 43], ["tir ennemi", 64, 40, 61, 43.5]]}, {"ton": "bien", "legende": "Tu recules vers ton allié ; ils te suivent et se rapprochent.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 52, 65, null, null, 55], ["ennemi", 56, 46, "Haze"], ["allie", 46, 74, "Dynamo"]], "fleches": [["ennemi", 55.5, 50, 54, 58]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Toucher avec Rising Ram pour le récupérer deux fois plus vite",
+  "quoi_faire": "Rising Ram revient deux fois plus vite s'il touche un ennemi. Approche-toi avant de charger, pour ne pas le rater. Si tu le rates, joue au tir le temps qu'il revienne.",
+  "erreur": "Le rater, puis lancer quand même le reste du combo dans le vide.",
+  "pour": ["degats", "morts"],
+  "sources": [{"titre": "Everything I'm thinking as the Rank 1 Billy (Adam)", "video": "wiS9dcuGMsg", "date": "2026-12-17", "seconde": 1477, "quoi": "la charge ratée"}, {"titre": "Everything I'm thinking as the Rank 1 Billy (Adam)", "video": "wiS9dcuGMsg", "date": "2026-12-17", "seconde": 1487, "quoi": "tout le reste rate aussi"}, {"titre": "Everything I'm thinking as the Rank 1 Billy (Adam)", "video": "wiS9dcuGMsg", "date": "2026-12-17", "seconde": 1495, "quoi": "mieux valait tirer"}, {"titre": "How to Play Billy (TheBrakeTrain)", "video": "ZVhk9KNJEG4", "date": "2026-11-14", "seconde": 41, "quoi": "cooldown réduit de moitié"}],
+  "details": "Adam explique ainsi un combat perdu : charge ratée, les deux Bashdown ratés ensuite, et plus rien de prêt. Mieux valait s'écarter et tirer.",
+  "groupe": "Compétences",
+  "niveau": "intermediaire",
+  "schema": {"type": "choix", "lignes": [["Rising Ram", "Elle a touché", "Bashdown", "Continue ton combo"], ["signe croix", "Elle a raté", "Blasted", "Écarte-toi et tire"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Tenir un coin de mur pour couper leur renfort",
+  "quoi_faire": "Quand le combat est déjà bien engagé pour ton équipe, reste au coin par où leurs alliés doivent passer. Ils n'osent pas avancer sur Billy de près, et ton équipe finit en surnombre.",
+  "erreur": "Courir après un blessé que tes alliés vont tuer de toute façon.",
+  "pour": ["participation", "inferiorite"],
+  "sources": [{"titre": "Everything I'm thinking as the Rank 1 Billy (Adam)", "video": "wiS9dcuGMsg", "date": "2026-12-17", "seconde": 904, "quoi": "garder le coin"}, {"titre": "Everything I'm thinking as the Rank 1 Billy (Adam)", "video": "wiS9dcuGMsg", "date": "2026-12-17", "seconde": 923, "quoi": "ils ne passent pas"}, {"titre": "Everything I'm thinking as the Rank 1 Billy (Adam)", "video": "wiS9dcuGMsg", "date": "2026-12-17", "seconde": 938, "quoi": "un coin à droite"}],
+  "details": "Adam bloque deux joueurs ainsi, et le combat se joue à trois contre deux. Un seul exemple.",
+  "groupe": "Placement",
+  "niveau": "avance",
+  "schema": {"type": "suite", "etapes": [["signe croix", "Le combat tourne bien", "Tes alliés finissent"], ["angle", "Va au coin", "Là où arrive leur renfort"], ["Billy", "Attends-les de près", "Bashdown s'ils passent"]]},
+  "revu": "2026-12-22"
+ }
+]

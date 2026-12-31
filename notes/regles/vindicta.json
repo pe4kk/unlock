@@ -1,0 +1,74 @@
+[
+ {
+  "titre": "Aller aux combats plutôt que vider la jungle",
+  "quoi_faire": "Après la lane, suis les combats et les objectifs. Prends les waves, les caisses et un Sinner's Sacrifice en chemin, et laisse le reste à tes alliés : tes kills avec Assassinate te font progresser.",
+  "erreur": "Rester trois minutes dans la jungle pendant que ton équipe se bat.",
+  "pour": ["participation"],
+  "sources": [{"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 915, "quoi": "les combats d'abord"}, {"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 938, "quoi": "le farm aux alliés"}, {"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 957, "quoi": "quoi prendre quand même"}, {"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 1889, "quoi": "ne pas commencer"}],
+  "details": "Chaque kill avec Assassinate augmente les dégâts de ton arme jusqu'à la fin. Cashcoryy lance rarement le combat et arrive quand il a commencé. Vidéo d'octobre, avant les patchs suivants.",
+  "groupe": "Après la lane",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["caisse", "Farme en chemin", "Waves, caisses, une machine"], ["signe sortie", "Un combat commence", "Arrive juste après"], ["Assassinate", "Finis un blessé", "Ton arme gagne des dégâts"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "De 10 à 15 minutes, chercher les kills avec Assassinate",
+  "quoi_faire": "À ce moment, peu d'ennemis ont acheté de la vie. Tire un Assassinate chargé sur ceux qui sont entamés ou qui s'enfuient d'un combat.",
+  "erreur": "Garder les charges pour plus tard : dès qu'ils ont leurs objets verts, le tir ne suffit plus.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 693, "quoi": "son meilleur moment"}, {"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 709, "quoi": "ça baisse ensuite"}, {"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 891, "quoi": "filer vers les blessés"}, {"titre": "How to Play Vindicta (TheBrakeTrain)", "video": "rJsQ8a33RvU", "date": "2026-11-12", "seconde": 200, "quoi": "repérer ceux qui fuient"}],
+  "details": "Attends une seconde dans la lunette avant de tirer, et vise ceux qui ont moins de la moitié de leur vie : le tir y fait plus mal. Vidéo d'octobre.",
+  "groupe": "Attaquer",
+  "niveau": "intermediaire",
+  "schema": {"type": "frise", "fin": 25, "bandes": [[0, 10, "Lane"], [10, 15, "Assassinate au plus fort"], [15, 25, "Ils ont acheté de la vie"]], "moments": [[10, "Assassinate", "Cherche les blessés"], [16, "Extra Health", "Finis-les seulement"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Prévoir où se cacher avant la fin de Flight",
+  "quoi_faire": "Avant de décoller, choisis un toit ou un bâtiment où te poser. Commence à y aller avant la fin du vol, et n'attaque pas un Walker sans Flight.",
+  "erreur": "Rester au-dessus du combat jusqu'à la dernière seconde et tomber au milieu d'eux.",
+  "pour": ["morts", "isolee"],
+  "sources": [{"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 870, "quoi": "mort à la fin de Flight"}, {"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 1022, "quoi": "pas de Walker sans Flight"}, {"titre": "How to Play Vindicta (TheBrakeTrain)", "video": "rJsQ8a33RvU", "date": "2026-11-12", "seconde": 59, "quoi": "se servir des toits"}],
+  "details": "Cashcoryy meurt ainsi, et renonce plus tard à un Walker parce que Flight n'est pas prêt. En l'air, reste près d'un toit : Knockdown te fait tomber.",
+  "groupe": "Survivre",
+  "niveau": "general",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Flight se termine au-dessus d’eux.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 57, 49, null, null, 40], ["ennemi", 51, 40, "Haze"], ["ennemi", 65, 41, "Infernus"]], "fleches": [["tir ennemi", 52.5, 43, 55, 46], ["tir ennemi", 63, 43.5, 60, 46.5]]}, {"ton": "bien", "legende": "Tu pars vers l’édifice avant la fin du vol.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 54, 60], ["ennemi", 51, 38, "Haze"], ["ennemi", 65, 39, "Infernus"]], "fleches": [["toi", 57, 62, 64, 68]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Retenir un ennemi avec Stake sous ton Guardian",
+  "quoi_faire": "Quand il s'avance trop près de ton Guardian, plante Stake à ses pieds. Il ne peut plus dasher ni partir : le Guardian, ton arme et Crow Familiar font le reste.",
+  "erreur": "Le garder pour une poursuite et laisser repartir l'ennemi qui s'est trop avancé.",
+  "pour": ["morts9", "participation"],
+  "sources": [{"titre": "How to Play Vindicta (TheBrakeTrain)", "video": "rJsQ8a33RvU", "date": "2026-11-12", "seconde": 36, "quoi": "sous le Guardian"}, {"titre": "How to Play Vindicta (TheBrakeTrain)", "video": "rJsQ8a33RvU", "date": "2026-11-12", "seconde": 25, "quoi": "plus de dash possible"}, {"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 898, "quoi": "un kill grâce à Stake"}],
+  "details": "Stake sert aussi à t'échapper : il retient celui qui te saute dessus. Plus tard, il immobilise un ennemi pour un Assassinate facile.",
+  "groupe": "Lane",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["sous le guardian", "Il s'avance trop", "Sous ton Guardian"], ["Stake", "Plante Stake", "À ses pieds"], ["Crow Familiar", "Crow Familiar et tirs", "Il ne peut plus partir"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Commencer par Crow Familiar avant de tirer",
+  "quoi_faire": "Touche avec Crow Familiar au début de l'échange, puis tire. La cible perd de la vie et de la résistance aux balles, et avec le premier point, elle se soigne moins.",
+  "erreur": "Le garder pour finir un ennemi : ses dégâts dépendent de la vie qu'il lui reste.",
+  "pour": ["degats", "souls9"],
+  "sources": [{"titre": "How to Play Vindicta (TheBrakeTrain)", "video": "rJsQ8a33RvU", "date": "2026-11-12", "seconde": 68, "quoi": "ce que fait le corbeau"}, {"titre": "How to Play Vindicta (TheBrakeTrain)", "video": "rJsQ8a33RvU", "date": "2026-11-12", "seconde": 92, "quoi": "avant de s'engager"}],
+  "details": "Il fait donc le plus mal sur un ennemi plein de vie et résistant. Pour finir, c'est Assassinate qui convient.",
+  "groupe": "Trades",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Crow Familiar", "Crow Familiar d'abord", "Sur un ennemi plein de vie"], ["signe balle", "Tire", "Il résiste moins aux balles"], ["Assassinate", "Puis Assassinate", "Sous la moitié de sa vie"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Tirer sur un ennemi qui monte dans un conduit d'air",
+  "quoi_faire": "Quand un ennemi prend un conduit d'air pour monter, tire dessus : il tombe et reste stun jusqu'au sol. C'est le moment d'enchaîner Crow Familiar et tes tirs.",
+  "erreur": "Attendre qu'il soit en haut : il a repris le contrôle et peut se cacher.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 637, "quoi": "Paradox tombe"}, {"titre": "Rank 1 Vindicta Explains every decision (Cashcoryy)", "video": "jtIaoljyTCk", "date": "2026-10-03", "seconde": 645, "quoi": "stun jusqu'au sol"}],
+  "details": "Le même effet qu'un tir sur quelqu'un accroché à la zipline. Cashcoryy le montre en octobre, avec environ 150 dégâts en plus : un chiffre de mémoire, pas vérifié.",
+  "groupe": "Attaquer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["signe saut", "Il monte avec l'air", "Garde ton viseur dessus"], ["signe balle", "Tire", "Il tombe, stun"], ["Crow Familiar", "Enchaîne", "Avant qu'il touche le sol"]]},
+  "revu": "2026-12-22"
+ }
+]

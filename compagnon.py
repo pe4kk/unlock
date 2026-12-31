@@ -192,7 +192,7 @@ def regles_valides(brut):
     return [{**r, "certitude": certitude(r)} for r in regles]
 
 
-AUTRES_HEROS = ("Haze", "Lash", "Shiv")  # leurs conseils sont montrés à tous ; Gemini, lui, ne cherche que les héros de config.toml
+AUTRES_HEROS = ("Haze", "Lash", "Shiv", "Drifter", "Seven", "Billy", "Silver", "Infernus", "Vindicta")  # leurs conseils sont montrés à tous ; Gemini, lui, ne cherche que les héros de config.toml
 
 
 def telecharger_regles(heros, dossier):
@@ -280,15 +280,15 @@ def illustrations():
         "portraits": {h["id"]: a for h in heros if (a := adresse(h.get("images") or {}, "icon_image_small"))},
         "objets": {o["name"]: [o["type"], a] for o in objets
                    if (o.get("type") == "upgrade" and o.get("shopable") or o.get("type") == "ability")
-                   and len(o.get("name") or "") > 4
+                   and o.get("name")
                    and (a := adresse(o, "shop_image_webp", "image_webp", "shop_image", "image"))}}
 
 
 def cites(regle, objets):
     """Les objets et compétences nommés dans une règle, dans l'ordre du texte : six au plus."""
     texte = " ".join(regle.get(c) or "" for c in ("titre", "quoi_faire", "details", "erreur"))
-    trouves = sorted((m.start(), nom) for nom in objets
-                     if nom in texte and (m := re.search(rf"\b{re.escape(nom)}s?\b", texte)))
+    trouves = sorted((m.start(), nom) for nom in objets  # un nom très court (« Rend ») se confond avec un mot
+                     if len(nom) > 4 and nom in texte and (m := re.search(rf"\b{re.escape(nom)}s?\b", texte)))
     return [[nom, *objets[nom]] for _, nom in trouves[:6]]
 
 

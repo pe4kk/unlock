@@ -1,0 +1,88 @@
+[
+ {
+  "titre": "Monter Lycan Curse au maximum en premier",
+  "certitude": "mesure",
+  "quoi_faire": "Mets tes points dans Lycan Curse dès que tu peux. Au maximum, tuer un héros en loup te rend tes compétences et toute la durée de la transformation.",
+  "erreur": "Répartir les points dans tes compétences humaines et rater cet effet en milieu de partie.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 683, "quoi": "au maximum pour les resets"}, {"titre": "How to Play Silver (TheBrakeTrain)", "video": "1xrMaAUfIVA", "date": "2026-11-09", "seconde": 129, "quoi": "l'effet du dernier point"}],
+  "details": "En décembre 2026, c'est le premier sort au maximum dans 85 % des parties de Silver à très haut rang, et 83 % aux rangs Emissary et Oracle. C'est ce que font les joueurs, pas une preuve que c'est mieux.",
+  "groupe": "Compétences",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["Boot Kick", "Un point dans chaque", "Pendant la lane"], ["Lycan Curse", "Puis tout dans Lycan Curse", "Jusqu'au maximum"], ["Slam Fire", "Le reste ensuite", "Selon la partie"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Attendre sa première transformation avant de jouer agressif",
+  "quoi_faire": "Jusqu'à 3 700 souls environ, prends les sbires, le camp et les caisses, et reste en vie. Avec Lycan Curse, joue agressif et cherche un kill.",
+  "erreur": "Tenter un dive avant : une mort retarde ton ult, et l'adversaire a le sien d'abord.",
+  "pour": ["morts9", "souls9"],
+  "sources": [{"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 95, "quoi": "rien à forcer avant"}, {"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 113, "quoi": "ult et Stalker"}, {"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 142, "quoi": "tenir jusque-là"}, {"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 213, "quoi": "fragile sans l'ult"}],
+  "details": "Tangerine achète Stalker juste après la première transformation. Sans son ult, Silver a peu de vie et aucune résistance, même plus tard.",
+  "groupe": "Lane",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["sbire et orbe", "Avant 3 700 souls", "Sbires, camp, caisses"], ["Lycan Curse", "Ta première transformation", "Souvent le premier vrai kill"], ["signe coeur", "Pas prête ?", "Reste en vie et farme"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Farmer entre deux transformations",
+  "quoi_faire": "En milieu de partie, enchaîne wave, camp moyen, wave, camp moyen. Va te battre quand ton loup est prêt et que la carte montre un combat à deux ou trois.",
+  "erreur": "Aller à chaque combat, même sans ton ult.",
+  "pour": ["souls20", "morts"],
+  "sources": [{"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 467, "quoi": "ne pas forcer"}, {"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 476, "quoi": "wave, camp, wave, camp"}, {"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 1438, "quoi": "trop loin, sans loup"}, {"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 1477, "quoi": "un Walker de l'autre côté"}],
+  "details": "Trop loin du Rift et sans ult, Tangerine attaque de l'autre côté avec un allié et prend un Walker.",
+  "groupe": "Farmer",
+  "niveau": "general",
+  "schema": {"type": "suite", "etapes": [["vague", "Ta wave", "À chaque passage"], ["camp", "Les camps moyens", "Dès qu'ils sont là"], ["Lycan Curse", "Loup prêt", "Cherche un petit combat"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Tuer un camp moyen avec Slam Fire et la mêlée lourde",
+  "quoi_faire": "Lance Slam Fire, puis frappe les monstres en mêlée lourde. Le bonus de dégâts de Slam Fire compte aussi pour la mêlée : un coup par monstre suffit.",
+  "erreur": "Vider le camp seulement au tir et y rester longtemps.",
+  "pour": ["souls20", "jungle9"],
+  "sources": [{"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 1070, "quoi": "l'astuce expliquée"}, {"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 1114, "quoi": "montré sur un camp"}, {"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 238, "quoi": "à partir de quand"}],
+  "details": "Valable une fois 4 800 souls mises dans l'arme, d'après Tangerine.",
+  "groupe": "Farmer",
+  "niveau": "intermediaire",
+  "schema": {"type": "suite", "etapes": [["Slam Fire", "Lance Slam Fire", "Tout près du camp"], ["camp", "Mêlée lourde", "Un coup par monstre"], ["vague", "Retourne à ta wave", "Ou au camp suivant"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "En loup, viser les ennemis blessés",
+  "quoi_faire": "Une fois transformée, choisis celui qui a le moins de vie, même s'il n'est pas le plus dangereux. Avec Lycan Curse au maximum, chaque kill relance la transformation.",
+  "erreur": "T'acharner sur leur tank plein de vie jusqu'à la fin du loup.",
+  "pour": ["participation", "degats"],
+  "sources": [{"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 2078, "quoi": "chercher le plus blessé"}, {"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 2280, "quoi": "même en pleine base"}, {"titre": "How to Play Silver (TheBrakeTrain)", "video": "1xrMaAUfIVA", "date": "2026-11-09", "seconde": 109, "quoi": "plus fort sur un blessé"}, {"titre": "How to Play Silver (TheBrakeTrain)", "video": "1xrMaAUfIVA", "date": "2026-11-09", "seconde": 226, "quoi": "la jauge sur ceux de devant"}],
+  "details": "Go for the Throat fait plus mal quand la cible est basse. Avant ça, remplis ta jauge sur ceux de devant, plus faciles à toucher.",
+  "groupe": "Pendant le combat",
+  "niveau": "intermediaire",
+  "schema": {"type": "choix", "lignes": [["Abrams", "Il est plein de vie", "Slam Fire", "Remplis ta jauge sur lui"], ["signe coeur", "Un ennemi est blessé", "Lycan Curse", "Loup sur lui, puis le suivant"]]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Tourner la caméra après Boot Kick pour choisir où il part",
+  "quoi_faire": "Boot Kick envoie l'ennemi dans la direction où tu regardes juste après le coup. Tourne-toi vers tes alliés ou ton Guardian pour l'y envoyer.",
+  "erreur": "Garder la caméra droite : tu l'aides à s'éloigner.",
+  "pour": ["degats", "participation"],
+  "sources": [{"titre": "How to Play Silver (TheBrakeTrain)", "video": "1xrMaAUfIVA", "date": "2026-11-09", "seconde": 56, "quoi": "tourner la caméra"}, {"titre": "How to Play Silver (TheBrakeTrain)", "video": "1xrMaAUfIVA", "date": "2026-11-09", "seconde": 48, "quoi": "puis tirer sur la marque"}, {"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 832, "quoi": "attendre d'être à portée"}],
+  "details": "Attends d'être à bonne distance avant de lancer : Tangerine explique plusieurs trades perdus par un Boot Kick raté. Tire ensuite, la cible marquée prend plus de dégâts.",
+  "groupe": "Combo",
+  "niveau": "intermediaire",
+  "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu regardes droit devant : le coup l’éloigne de toi.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 52, 60], ["ennemi", 56, 52, "Haze"], ["allie", 46, 72, "Dynamo"]], "fleches": [["ennemi", 57.5, 49, 63, 38]]}, {"ton": "bien", "legende": "Tu te tournes vers ton allié : il part de son côté.", "lane": "verte", "petit": true, "zoom": 1.35, "autour": [56, 53], "pions": [["toi", 58, 48], ["ennemi", 54, 54, "Haze"], ["allie", 44, 74, "Dynamo"]], "fleches": [["ennemi", 52.5, 57.5, 48, 67]]}]},
+  "revu": "2026-12-22"
+ },
+ {
+  "titre": "Prendre Bullet Resist Shredder plutôt que Slowing Hex",
+  "certitude": "mesure",
+  "quoi_faire": "Après tes premiers objets d'arme, achète Bullet Resist Shredder : tes tirs et tes griffes font plus mal, et tu résistes mieux aux balles. Garde Slowing Hex pour une équipe trop mobile, avec Apollo par exemple.",
+  "erreur": "Acheter Slowing Hex à chaque partie, par habitude.",
+  "pour": ["degats"],
+  "sources": [{"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 290, "quoi": "ce que l'objet lui donne"}, {"titre": "How to CARRY with the Rank 5 Silver's New Build (Tangerine)", "video": "nU5fRnHLnKE", "date": "2026-12-16", "seconde": 156, "quoi": "pas de Slowing Hex à chaque fois"}],
+  "details": "Face aux objets du même prix achetés au même moment, en décembre 2026 : Bullet Resist Shredder 52 % contre 49 % aux rangs Emissary et Oracle (4 280 achats) et 54 % contre 49 % à très haut rang (827) ; Slowing Hex 49 % contre 49 % (10 944). C'est un indice, pas une preuve.",
+  "groupe": "Objets",
+  "niveau": "intermediaire",
+  "schema": {"type": "choix", "lignes": [["signe balle", "La plupart des parties", "Bullet Resist Shredder", "Bullet Resist Shredder"], ["Apollo", "Ils t'échappent sans cesse", "Slowing Hex", "Slowing Hex"]]},
+  "revu": "2026-12-22"
+ }
+]
