@@ -10,7 +10,7 @@
 - Limites : Un petit camp rapporte environ 100 souls : il ne vaut pas la moitié de ta vie (Shotty, 6:21).
 - Preuve du 2026-10-12 : [Average, 19:38](https://youtu.be/gqufCrjMaOY?t=1178), camps à 2:00 (tableau lu à l'image)
 - Preuve du 2026-10-07 : [Shotty, 5:22](https://youtu.be/SNmByf4pHHs?t=322), les petits camps à 2 minutes
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Les caisses apparaissent à 3:00.**
 - Pourquoi : Un joueur les ramasse pendant que l'autre tient la lane : à deux, vous prenez plus de souls.
@@ -22,7 +22,7 @@
 - Preuve du 2026-12-03 : [Shotty, 6:28](https://youtu.be/TD8fyjmrcDw?t=388), attendre plutôt 6 minutes pour le grand tour
 - Preuve du 2026-11-26 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/680768104678032838), caisse de 23 + 1,8 à 18 + 2 par minute
 - Preuve du 2026-12-29 : deadlock-api, événements de 11 parties Eternus de décembre 2026, premières caisses cassées à 3:00 ; valeur de 26 souls à 3:00
-- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-12-22 : confirmé
 
 **Le bridge buff apparaît à 5:00.**
 - Pourquoi : Shotty l'estime à un objet de 1 600 souls.
@@ -30,7 +30,7 @@
 - Limites : Porteur de beaucoup de souls fraîches ? Passe d'abord au shop. Si l'ennemi l'a pris, joue en arrière le temps qu'il expire.
 - Preuve du 2026-10-12 : [Average, 19:38](https://youtu.be/gqufCrjMaOY?t=1178), buff à 5:00 (tableau lu à l'image)
 - Preuve du 2026-10-07 : [Shotty, 9:35](https://youtu.be/SNmByf4pHHs?t=575), le bridge buff à 5 minutes
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Les Sinner's Sacrifice apparaissent à 8:00.**
 - Pourquoi : Ils donnent des bonus permanents.
@@ -38,7 +38,7 @@
 - Limites : Celui collé au mid est un piège : tu y perds de la vie et on te voit.
 - Preuve du 2026-10-12 : [Average, 19:38](https://youtu.be/gqufCrjMaOY?t=1178), sinners à 8:00 (tableau lu à l'image)
 - Preuve du 2026-10-07 : [Shotty, 13:56](https://youtu.be/SNmByf4pHHs?t=836), 8 minutes, puis les sinners
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **L'urne apparaît à 10:00, puis toutes les 5 minutes.**
 - Pourquoi : Elle rapporte 250 souls, plus 70 par minute, à celui qui la dépose.
@@ -47,12 +47,12 @@
 - Preuve du 2026-10-12 : [Average, 19:38](https://youtu.be/gqufCrjMaOY?t=1178), urne à 10:00 (tableau lu à l'image)
 - Preuve du 2026-06-30 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/688635449342692003), apparition à 10, 15, 20, 25 minutes
 - Preuve du 2026-12-30 : [guide Mobalytics](https://mobalytics.gg/deadlock/guides/spirit-urn), la première côté jaune à 10:00, puis alternance avec la verte (guide d'octobre 2026, lu par une recherche web)
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Les camps de jungle moyens apparaissent à 5:00.**
 - Preuve du 2026-10-12 : [Average, 19:38](https://youtu.be/gqufCrjMaOY?t=1178), camps moyens à 5:00 (tableau lu à l'image)
 - Preuve du 2026-05-22 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/670617878982034052), apparition avancée de 6 à 5 minutes
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Un soin volant (Healing Snack) rend 14 % de la vie maximale et revient en 2 minutes.**
 - Pourquoi : Il remplace un retour à la base.
@@ -61,7 +61,15 @@
 - Preuve du 2026-10-30 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/680765564125186045), de 10 % à 14 %
 - Preuve du 2026-11-26 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/680768104678032838), retour de 180 à 120 secondes
 - Preuve du 2026-11-26 : [Mightycookie, 0:20](https://youtu.be/qdhDH57b-vw?t=20), les chiffres du patch
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : confirmé
+
+**Une orbe de souls reste 18 secondes au sol en début de partie.**
+- Pourquoi : Tu as le temps : inutile de prendre un mauvais échange pour en tirer une.
+- Quand : L'ennemi t'attend sur l'orbe : laisse-la, reviens après son tir.
+- Limites : La fiche ajoute 4 secondes par minute de jeu : pas vérifié dans une partie. Depuis le 26/11, on la ramasse de 7 % moins loin.
+- Preuve du 2026-03-03 : [Midknight, 1:01](https://youtu.be/c32x_V3a6qk?t=61), les orbes durent 18 secondes
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), durée de base de 18 s pour l'orbe au sol ; son rayon de ramassage est déjà réduit de 7 %, donc la fiche est à jour
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 **Un coup de poing sur un Sinner's Sacrifice te coûte 80 dégâts, plus 1 % de ta vie maximale.**
 - Pourquoi : Il te rend tes coups.
@@ -69,7 +77,8 @@
 - Limites : La vidéo date d'avant le patch : elle ne compte pas le 1 %.
 - Preuve du 2026-11-26 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/680768104678032838), de 80 à 80 + 1 % de la vie maximale
 - Preuve du 2026-10-07 : [Shotty, 22:55](https://youtu.be/SNmByf4pHHs?t=1375), 80 dégâts par coup, environ 320 pour une série
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : confirmé
+- Preuve du 2026-12-31 : Helium sur MikaelS (n9Cjz5WdHE4), 15:18, 420 dégâts de machine sur 3 943 reçus avant une mort
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : confirmé
 
 **Les souls des camps et des caisses tombent si tu meurs trop tôt.**
 - Pourquoi : Une mort juste après un grand trajet donne ton travail à l'ennemi.
@@ -77,7 +86,7 @@
 - Limites : Ces souls se sécurisent avec le temps, plus vite quand ton équipe est derrière (patchs du 30/10 au 29/11).
 - Preuve du 2026-06-30 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/688635449342692003), le minimum qui tombe passe à 50, plus 5 par minute
 - Preuve du 2026-10-07 : [Shotty, 10:06](https://youtu.be/SNmByf4pHHs?t=606), ces souls tombent à la mort
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Drifter a la plus forte régénération de vie de départ : 3,5.**
 - Pourquoi : À dégâts égaux, il ressort gagnant de l'échange.
@@ -85,32 +94,32 @@
 - Limites : La réponse « pas de petits coups » est déduite, aucune vidéo ne la dit.
 - Preuve du 2026-12-28 : fiches du jeu (deadlock-api), 3,5 pour Drifter, 3,25 pour Deadman Danny, 3 pour Silver
 - Preuve du 2026-10-12 : [Average, 26:03](https://youtu.be/gqufCrjMaOY?t=1563), 3,5 de régénération, la plus haute
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Melee Lifesteal est un objet courant sur Drifter (80 %), pas sur Infernus (0 %).**
 - Pourquoi : Il va avec sa régénération : il prend des coups et les rend.
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 80,5 % de 13 750 parties ; Infernus 0 % de 7 828
 - Preuve du 2026-10-12 : [Average, 26:22](https://youtu.be/gqufCrjMaOY?t=1582), son build avec Melee Lifesteal
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Kinetic Dash est un objet courant sur Nurse Harrow (85 %), rare sur Haze (5 %) et jamais acheté sur Paradox.**
 - Quand : Sur Nurse Harrow, tôt dans la partie.
 - Limites : Un achat fréquent n'est pas la preuve qu'il fait gagner.
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, Nurse Harrow 85,2 % de 5 179 parties ; Haze 5,3 % de 15 314 ; Paradox 0 % de 12 116
 - Preuve du 2026-10-21 : [Midknight, 10:55](https://youtu.be/19gKDmxn0Gc?t=655), très fort sur elle, à acheter tôt
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Armor Piercer n'est presque jamais acheté sur Paradox (0,2 %) ; il l'est parfois sur Haze (11 %).**
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, Paradox 0,2 % ; Haze 11,4 %
 - Preuve du 2026-10-21 : [Midknight, 18:27](https://youtu.be/19gKDmxn0Gc?t=1107), pas sur Paradox, oui sur Haze contre de l'armure
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Objets très achetés sur Paradox : Battle Vest, Restorative Shot, Tankbuster, High-Velocity Rounds, Sharpshooter, Long Range, Express Shot.**
 - Pourquoi : Les objets d'arme servent la Carbine, son point fort en milieu de partie.
 - Quand : Long Range et Sharpshooter d'abord : c'est là que tu commences à bouger.
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 87, 82, 78, 76, 76, 72 et 68 % de 12 116 parties
 - Preuve du 2026-12-20 : [Ando, 0:20](https://youtu.be/OBudvZQlCpc?t=20), Long Range et Sharpshooter, puis Express Shot et Tankbuster
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Après 10 minutes, un joueur plus riche que la moyenne de l'équipe ennemie met plus longtemps à revenir quand il meurt.**
 - Pourquoi : La mort du plus riche ouvre une longue fenêtre pour un objectif.
@@ -119,7 +128,7 @@
 - Preuve du 2026-11-29 : [notes de Valve](https://store.steampowered.com/feeds/news/app/1422450?l=english), de 0 à 20 % plus riche, au lieu de 15 à 30 %
 - Preuve du 2026-12-15 : [Average, 6:55](https://youtu.be/aH9CZWtbsQ4?t=415), la règle touche maintenant toute l'équipe en avance
 - Preuve du 2026-12-10 : [DuckFilms, 0:47](https://youtu.be/YUPVyxAro2Q?t=47), mêmes chiffres
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : confirmé
 
 **Plus il y a de joueurs sur un kill, moins il rapporte : 125 % de sa valeur seul, 115 % en tout à deux, 85 % à trois, 50 % à six.**
 - Pourquoi : Un joueur de plus sur un kill déjà fait laisse une wave ou un camp.
@@ -127,7 +136,7 @@
 - Limites : Un gros objectif se joue quand même à six.
 - Preuve du 2026-12-28 : fiches du jeu (deadlock-api, generic-data), parts par joueur : 1,25 ; 0,575 ; 0,283 ; 0,175 ; 0,11 ; 0,083
 - Preuve du 2026-11-01 : [Ghoul, 4:29](https://youtu.be/cf85nPXOSSQ?t=269), 125 % seul, 55 % à cinq
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : confirmé
 
 **Temps de retour après une mort : environ 8 s à 5 min, 18 s à 10, 39 s à 20 et 70 s à 30.**
 - Pourquoi : C'est la durée de la fenêtre pour prendre un objectif.
@@ -135,7 +144,7 @@
 - Limites : C'est le milieu. Un joueur plus riche que l'équipe adverse attend plus longtemps : jusqu'à 57 s à 20 min et 90 s à 30 min pour un sur dix. Une partie de Lomein, de date inconnue, montre 50 s à 32 min : pas expliqué. C'est le temps prévu au moment de la mort : il est plus court si la première barre du Patron tombe entre-temps.
 - Preuve du 2026-11-11 : [Sport Guy, 2:11](https://youtu.be/gRLlR4H4g1A?t=131), 8, 18, 38 et 70 secondes
 - Preuve du 2026-12-30 : deadlock-api, 900 parties classées du 01/12 au 30/12/2026, Ascendant et plus, 8 s à 5 min (2 154 morts), 18 à 10 (2 276), 39 à 20 (2 357), 70 à 30 (1 296), 85 à 40 (180)
-- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-12-22 : confirmé
 
 **Quand la première barre de vie du Patron tombe, ses défenseurs déjà morts reviennent 20 s plus tôt, mais jamais moins de 10 s après la fin de cette barre. Ceux qui meurent ensuite attendent le temps normal.**
 - Pourquoi : Les ennemis morts reviennent défendre plus vite que le chrono annoncé.
@@ -144,7 +153,7 @@
 - Preuve du 2026-12-30 : notes de patch du 21/11/2024, lues par une recherche web, retours en cours réduits de 20 s, jamais sous 10 s
 - Preuve du 2026-12-30 : deadlock-api, 150 parties classées de décembre 2026, Ascendant et plus, vie seconde par seconde, 163 défenseurs morts à qui il restait 30 s ou plus : retour 19 à 20 s plus tôt que prévu ; ceux à qui il restait 12 à 30 s reviennent presque tous 10 à 13 s après la fin de la première barre ; tant que la première barre tient, retour à l'heure prévue
 - Preuve du 2026-12-15 : [DuckFilms, 12:44](https://youtu.be/AOprsvGL9Ag?t=764), Mid Boss d'abord, puis le Patron
-- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-12-22 : confirmé
 
 **Une grosse caisse (Tough Crate) rapporte le double d'une petite, et revient 2 min 45 après.**
 - Pourquoi : Deux petites sur le chemin valent un détour vers une grosse.
@@ -152,7 +161,7 @@
 - Limites : La vidéo, plus ancienne que le patch du 30/10, dit 3 minutes de retour et des valeurs un peu plus hautes.
 - Preuve du 2026-12-29 : deadlock-api, événements de 11 parties Eternus de décembre 2026, 53 souls contre 26 ou 27 vers 3 à 4 min, 82 contre 40 à 10 min, 121 contre 60 à 20 min ; retours les plus courts autour de 167 s
 - Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 0:27, le double d'une caisse normale, au coup de poing chargé
-- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-12-22 : confirmé
 
 **Sous la mid lane, six grosses caisses et deux petites apparaissent à 10:00.**
 - Pourquoi : Environ 600 souls en une dizaine de secondes, pour un seul joueur.
@@ -160,7 +169,7 @@
 - Limites : Près du Mid Boss. L'heure exacte vient de la vidéo ; dans les parties, personne ne les casse avant 10:38. La note de Helium inversait les nombres (deux grosses, quatre petites).
 - Preuve du 2026-12-29 : deadlock-api, événements de 11 parties Eternus de décembre 2026, prises dans les 11 parties, la première fois entre 10:38 et 17:28, 11:50 au milieu ; places et sortes lues sur la carte du jeu
 - Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 0:49 et 9:29, pas avant 10 minutes
-- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-12-22 : confirmé
 
 **Les statues dorées donnent un petit bonus permanent, plus gros à partir de 10 puis de 30 minutes.**
 - Pourquoi : Les bonus s'additionnent toute la partie.
@@ -168,7 +177,7 @@
 - Limites : Ce qu'elles rapportent en victoires n'est pas mesuré.
 - Preuve du 2026-12-29 : fiches du jeu (deadlock-api, generic-data), bonus « permanent_pickup », puis lv2 à 10 min et lv3 à 30 min
 - Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 0:22 et 18:50, bonus permanents qui montent avec le temps
-- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-12-22 : confirmé
 
 **Fortitude rend 2,25 % de la vie maximale par seconde après 10 secondes sans dégât.**
 - Pourquoi : Il remplace un retour à la base.
@@ -177,7 +186,40 @@
 - Preuve du 2026-12-30 : fiches du jeu (deadlock-api, items), délai de 10 s, 2,25 % par seconde, 375 points de vie
 - Preuve du 2026-12-30 : deadlock-api, Ascendant et plus, du 30/09 au 30/12/2026, Paradox : 36 % des parties, 49,8 % de victoires sur 13 247 achats, comme les autres objets du même prix achetés au même moment (écart -0,1, marge 0,9)
 - Preuve du 2026-12-30 : Helium sur Lomein (DvTj_lI8sRE), 11:41, caché dans une pièce, de 1 147 à 2 327 points de vie en 15 secondes
-- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-12-22 : confirmé
+
+**Le Mid Boss mort laisse tomber trois cristaux de Rejuvenator, qui touchent le sol 6,5 secondes après. Chacun se casse d'un seul coup de mêlée chargé.**
+- Pourquoi : Trois cristaux, trois joueurs : un seul voleur ne prend pas forcément tout.
+- Quand : Boss presque mort : répartissez-vous autour de la fosse, un joueur par cristal.
+- Limites : La répartition des joueurs est déduite. Les places des cristaux changent à chaque fois.
+- Preuve du 2026-10-30 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/680765564125186045), trois cristaux autour de la fosse, un coup de mêlée chargé chacun, un Rejuvenator par cristal
+- Preuve du 2026-11-30 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/680768104678034212), chute en 6,5 s, quel que soit l'écart de souls
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), durée de chute de 6,5 s ; le bonus dure 180 s
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Paradox court 25 % plus vite pendant qu'elle charge Kinetic Carbine, et plus encore avec la deuxième amélioration et du spirit.**
+- Pourquoi : C'est son seul bonus de vitesse.
+- Quand : Fuir, ou rejoindre un combat déjà chargée.
+- Limites : Midknight disait 30 % en mars : la fiche actuelle donne 25.
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), bonus de vitesse de 25 % ; amélioration 2 : il monte avec le spirit
+- Preuve du 2026-03-03 : [Midknight, 12:35](https://youtu.be/c32x_V3a6qk?t=755), courir avec la Carbine pour se replacer (30 % à l'époque)
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Près d'un objectif qui tombe, 40 % de ses souls se partagent entre les joueurs présents, au lieu de 25 % avant le 29/11.**
+- Pourquoi : Prendre un Walker seul ou à deux rapporte plus qu'avant à ceux qui y sont.
+- Quand : Un côté est vide : y aller à un ou deux suffit, pas besoin d'y aller à six.
+- Limites : Le « quand » est déduit.
+- Preuve du 2026-11-29 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/680768104678033485), part des joueurs proches, de 25 % à 40 %
+- Preuve du 2026-12-31 : fiches du jeu (deadlock-api), part des joueurs proches : 40
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Une équipe commence avec 9 emplacements d'objets par joueur. Chaque Walker ennemi détruit en ajoute un à tous, jusqu'à 12 avec trois Walkers.**
+- Pourquoi : Un joueur aux emplacements pleins ne peut plus grandir sans vendre un objet.
+- Quand : Emplacements pleins, vers 19 minutes : un Walker passe avant le farm. Rift perdu : un Walker en échange peut valoir le coup.
+- Limites : Le « quand » est déduit : ce que l'emplacement rapporte en victoires n'est pas mesuré.
+- Preuve du 2026-12-31 : deadlock-api, 500 parties du 01/12 au 18/12/2026, Ascendant et plus, objets possédés en même temps : 9 au plus sans Walker détruit, 10 avec un, 11 avec deux, 12 avec trois (moins de 1 % au-dessus). Neuvième objet à 19 min au milieu ; Walkers à 16, 20 et 25 min ; à 25 min, 25 % des joueurs ont tout plein avec moins de trois Walkers
+- Preuve du 2026-12-31 : Helium sur MikaelS (n9Cjz5WdHE4), 18:04, bandeau « Extra Slot Unlocked », deux Walkers ennemis détruits
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Probable
 
@@ -186,28 +228,21 @@
 - Limites : L'heure exacte de 12:00 ne vient que de la vidéo.
 - Preuve du 2026-10-12 : [Average, 19:38](https://youtu.be/gqufCrjMaOY?t=1178), environ 12:00 (tableau lu à l'image)
 - Preuve du 2026-06-30 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/688635449342692003), départ variable d'une minute, annonce 25 secondes avant, puis toutes les 7 minutes environ
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Une wave part toutes les 30 secondes en début de partie.**
 - Pourquoi : Tous les trajets se calent dessus.
 - Quand : Avant de partir, compte quand la prochaine wave touche ta ligne.
 - Limites : Une seule source relue. Après 35 minutes, c'est toutes les 20 secondes (patch du 06/03).
 - Preuve du 2026-10-07 : [Shotty, 20:42](https://youtu.be/SNmByf4pHHs?t=1242), troopers toutes les 30 secondes
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
-
-**Les orbes restent 18 secondes.**
-- Pourquoi : Tu as le temps : inutile de prendre un mauvais échange pour en tirer une.
-- Quand : L'ennemi t'attend sur l'orbe : laisse-la, reviens après son tir.
-- Limites : Une seule source, une vidéo de mars : chiffre retiré des conseils tant qu'il n'est pas revu.
-- Preuve du 2026-03-03 : [Midknight, 1:01](https://youtu.be/c32x_V3a6qk?t=61), les orbes durent 18 secondes
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond.**
 - Pourquoi : Tu entres à portée de l'ennemi pour une orbe que ton arme pouvait confirmer.
 - Quand : L'ennemi est en face, armes prêtes : tire.
 - Limites : Les 100 PV viennent de ce que faisait l'adversaire dans cette partie, pas d'une règle du jeu. Sans ennemi à portée, la mêlée reste bonne.
 - Preuve du 2026-10-21 : [Midknight, 2:59](https://youtu.be/19gKDmxn0Gc?t=179), chaque mêlée t'a coûté 100 PV ou plus
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Au mid, un joueur sur le pont et un dessous pendant les deux premières minutes.**
 - Pourquoi : Celui du haut force l'ennemi à passer dessous, où l'autre l'attend.
@@ -215,7 +250,7 @@
 - Limites : Si tu rates beaucoup de tirs, le haut du pont perd son intérêt. Violet : les parties où elle tient le plus le pont sont plus souvent des lanes gagnées, mais chez un même joueur l'écart n'est plus visible. La marge est large (± 5 points) : un petit effet a pu échapper à la mesure. Pas de preuve qu'il faille l'y envoyer à tout prix, pas de preuve du contraire.
 - Preuve du 2026-10-07 : [Shotty, 17:08](https://youtu.be/SNmByf4pHHs?t=1028), un sur le pont, un dessous
 - Preuve du 2026-12-28 : deadlock-api, Phantom et plus, du 30/11 au 28/12/2026, 5 676 lanes de Violet au mid. Beaucoup de pont de 0:20 à 1:00 contre presque pas : 59,9 % de lanes gagnées contre 53,4 % ; à rangs et héros égaux +4,2 points (± 3,8) ; même joueur +0,3 (± 5,4). Position estimée, juste 9 fois sur 10
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Silver est très forte en lane.**
 - Pourquoi : Son combo enchaîne vite sur un kill.
@@ -223,7 +258,7 @@
 - Limites : La vidéo date de mars : retiré des conseils. Aujourd'hui elle gagne une partie sur deux à haut niveau, ce qui ne dit rien de sa lane seule.
 - Preuve du 2026-03-03 : [Midknight, 5:51](https://youtu.be/c32x_V3a6qk?t=351), respecte bien plus Silver en lane
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 49,9 % de victoires sur 8 632 parties
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : à revérifier
 
 **Billy est faible en début de lane quand l'ennemi le tient à distance : il peine à venir jusqu'à la wave.**
 - Pourquoi : Il tape de près : tant qu'il n'approche pas, il répond mal.
@@ -232,7 +267,7 @@
 - Preuve du 2026-10-12 : [Average, 24:28](https://youtu.be/gqufCrjMaOY?t=1468), il ne peut pas venir sur la wave, la grenade de Rat King contrôle l'espace
 - Preuve du 2026-10-12 : [Average, 26:29](https://youtu.be/gqufCrjMaOY?t=1589), faible en lane
 - Preuve du 2026-10-07 : [Shotty, 17:46](https://youtu.be/SNmByf4pHHs?t=1066), bon exemple de héros à mettre sous le pont
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **En fin de partie, Paradox peut passer aux bombes avec Escalating Exposure et Echo Shard ensemble.**
 - Pourquoi : Escalating Exposure augmente les dégâts spirit, Echo Shard relance la bombe.
@@ -241,16 +276,16 @@
 - Preuve du 2026-12-20 : [Ando, 0:53](https://youtu.be/OBudvZQlCpc?t=53), très forte en fin de partie avec ces deux objets
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, achetés dans 1,8 % et 10,7 % des parties
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 31/10 au 28/12/2026, Echo Shard acheté de 18 à 30 min : 48,7 % sur 1 192 achats, contre 60,5 % pour les autres objets du même prix achetés au même moment. Escalating Exposure de 29 à 38 min : 58,1 % sur 191, contre 53,9 % (7 points de marge). Les deux ensemble : 55,4 % sur 233. Moyenne de Paradox : 48,7 %
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Warp Stone donne à Paradox la fuite qui lui manque.**
 - Pourquoi : Aucune de ses compétences ne la sort d'un combat.
 - Quand : Face à des héros qui te rejoignent toujours.
-- Limites : Un joueur sur cinq l'achète à haut niveau.
+- Limites : Un joueur sur cinq l'achète à haut niveau. La même chose vaut en face : une cible qui a Warp Stone ressort après le Swap (MikaelS, sur Dynamo).
 - Preuve du 2026-12-20 : [Ando, 4:31](https://youtu.be/OBudvZQlCpc?t=271), un des meilleurs objets sur elle
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 20,5 % des parties, en hausse depuis le 30/09 (12,5 %) ; du 31/10 au 28/12, acheté de 15 à 25 min : 48,6 % sur 2 654 achats, contre 50,2 % pour les autres objets du même prix achetés au même moment
 - Preuve du 2026-12-30 : Helium sur Lomein (DvTj_lI8sRE), 26:34 et 29:25, Swap puis Warp Stone aussitôt, pour sortir du groupe ennemi, deux fois
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Metal Skin aide Paradox contre une équipe qui fait surtout des dégâts d'arme.**
 - Quand : Regarde les dégâts reçus : si l'arme domine, prends-le.
@@ -259,27 +294,28 @@
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 1,7 % des parties de Paradox
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 31/10 au 28/12/2026, Paradox, acheté de 20 à 32 min : 42,9 % sur 282 achats, contre 49,3 % pour les autres objets du même prix achetés au même moment
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, tous les héros contre Haze, de 20 à 32 min : 41,4 % sur 4 288 achats, contre 49,6 % pour les autres objets du même prix achetés au même moment
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : à revérifier
 
 **Sur Violet, Spirit Resilience est l'objet de défense adapté le plus acheté parmi Spirit Resilience, Counterspell, Dispel Magic et Metal Skin ; Counterspell monte contre Lash, Dispel Magic contre Infernus et Shiv.**
 - Quand : Quand les capacités te tuent le plus, vers 20 à 25 min.
 - Limites : Une habitude d'achat, pas la preuve que l'objet fait gagner. Seul Spirit Resilience gagne un peu plus que les autres objets du même prix achetés au même moment.
 - Preuve du 2026-12-28 : deadlock-api, Phantom et plus, du 30/11 au 28/12/2026, 15 454 parties de Violet : Spirit Resilience 25,2 %, Counterspell 17,5 % (25,9 % contre Lash), Dispel Magic 10,9 % (22,0 % contre Infernus, 15,5 % contre Shiv), Metal Skin 3,5 % (7,1 % contre Haze)
 - Preuve du 2026-12-28 : deadlock-api, Phantom et plus, du 30/11 au 28/12/2026, victoires, face aux autres objets du même prix achetés au même moment : Spirit Resilience 54,5 % contre 51,4 % (2 588 achats) ; Counterspell contre Lash 48,1 % contre 49,4 % (770) ; Dispel Magic contre Infernus 55,8 % contre 55,1 % (362), contre Shiv 50,9 % contre 52,4 % (383) ; Metal Skin contre Haze 36,2 % contre 50,7 % (229)
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Se battre à moins nombreux est courant, même au plus haut niveau : ce n'est pas une erreur en soi.**
 - Pourquoi : Les meilleurs le font autant, mais ils perdent moins souvent ces combats.
 - Quand : Pour juger une partie : ne le reprocher que seul chez eux, ou avec des vies trop basses.
 - Limites : Compté dix secondes avant la première mort, à moins de 40 m du combat : une approche. Les équipes et les adversaires ne sont pas les mêmes. Rien ne prouve que ces combats soient bons à prendre.
 - Preuve du 2026-12-28 : deadlock-api, parties classées depuis le 29/09/2026, Combats à moins nombreux par 10 min après la lane : 1,29 chez des pros reconnus (381 parties), 1,17 chez les autres joueurs de ces parties, 1,00 au niveau du joueur (150 parties). Gagnés : environ un sur trois chez les pros, un sur quatre au niveau du joueur, contre 69 % et 60 % quand on n'est pas moins nombreux
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
 
 **Très en retard, on peut laisser le premier Rift et prendre un Walker de l'autre côté ; le deuxième, presque jamais.**
 - Pourquoi : Le gagnant du deuxième Rift enchaîne souvent sur le Mid Boss.
 - Limites : Une seule vidéo, d'avant le patch du 30/11, qui a retiré le bonus de résistance de l'équipe en retard. Paz y va quand même si son équipe a de bien meilleurs ults.
 - Preuve du 2026-11-26 : [Paz, 19:36](https://youtu.be/2nnVJR_gCqM?t=1176), prendre un Walker de l'autre côté
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-11-29 : à revérifier
+- Preuve du 2026-12-31 : Helium sur MikaelS (n9Cjz5WdHE4), 18:04, un Rift perdu pendant que deux alliés détruisent un Walker ; l'équipe revient à égalité une minute après
+- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : à revérifier
 
 **À moins de 40 % de vie et hors de danger, mieux vaut rentrer à la base que repartir se battre.**
 - Pourquoi : Tu reviens avec toute ta vie, et tes souls deviennent un objet.
@@ -287,7 +323,7 @@
 - Limites : Mesuré sur Violet seulement. Les meilleurs le font plus : ça ne prouve pas que c'est ce qui les fait gagner. Si une structure est presque tombée et que les ennemis sont morts pour longtemps, la finir d'abord.
 - Preuve du 2026-12-15 : [DuckFilms, 11:55](https://youtu.be/AOprsvGL9Ag?t=715), combat gagné mais environ 20 % de vie et un achat possible : rentrer acheter et se soigner
 - Preuve du 2026-12-29 : deadlock-api, Violet, décembre 2026, parties de 25 à 48 min, sous 40 % de vie, 77 Eternus : base 57 % [49 ; 65], combat 14 % [9 ; 20], 174 cas. 160 Emissary et Oracle : base 44 % [39 ; 50], combat 24 % [20 ; 28], 426 cas
-- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-12-22 : inchangé
 
 **Au mid, la boucle de caisses derrière son Guardian rapporte environ 200 souls en 12 secondes avant 10 minutes.**
 - Pourquoi : Elle tient entre deux waves.
@@ -295,7 +331,7 @@
 - Limites : Trajet vu dans 8 parties sur 11, pas dans toutes. Une habitude, pas la preuve qu'elle fait gagner.
 - Preuve du 2026-12-29 : deadlock-api, événements de 11 parties Eternus de décembre 2026, 19 passages dans 8 parties, des deux équipes ; milieu : 196 souls, 12 s
 - Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 8:37, une ruelle, une grosse caisse, un bâtiment, sans soin sur le trajet
-- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-12-22 : confirmé
 
 **De 3 à 10 minutes, Hidden King prend plus de caisses chez l'ennemi qu'Archmother : 17 % de ses souls de caisses contre 11 %.**
 - Pourquoi : D'après la vidéo, le théâtre et Fairfax Plaza ont plus de sorties.
@@ -303,7 +339,7 @@
 - Limites : 11 parties seulement, et de gros écarts d'une partie à l'autre (4 à 42 % côté Hidden King, 0 à 18 % côté Archmother).
 - Preuve du 2026-12-29 : deadlock-api, événements de 11 parties Eternus de décembre 2026, 6 738 souls sur 38 982 côté Hidden King, 4 737 sur 44 825 côté Archmother
 - Preuve du 2026-12-29 : Helium sur LordNM (y3iQ9s8FkKY), 6:37 et 7:35, facile côté Hidden King, déconseillé côté Archmother sur la lane verte
-- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-12-22 : confirmé
 
 **Farmer ou pousser n'est pas un choix de style : les très bons poussent la wave, prennent un camp tout près, puis reviennent à la wave suivante.**
 - Pourquoi : Une wave poussée oblige un ennemi à venir la défendre. Pendant ce temps, tu es libre de prendre un camp, une structure ou d'aider ailleurs.
@@ -311,15 +347,15 @@
 - Limites : L'avance de l'équipe, la vie et le nombre d'ennemis en vie changent très peu la part de push. La place des waves et ce que montre la minimap ne sont pas mesurés, or Average s'en sert. Ils gagnent plus souvent, ce qui joue aussi sur leur place sur la carte.
 - Preuve du 2026-12-03 : [Average, 8:24](https://youtu.be/-lL1fJ9zhVw?t=504), wave poussée : le défenseur doit aller au Walker, sans savoir où tu es
 - Preuve du 2026-12-29 : deadlock-api, décembre 2026, 90 parties de Lomein, 1 933 choix entre wave et camp, contre 826 joueurs Emissary et Oracle sur les mêmes héros. Après une wave : camp 29 % contre 25, retour à la base 5 % contre 11. En retard de plus de 2 000 souls, leurs waves poussées sont dans la moitié ennemie 32 % du temps contre 20
-- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-12-22 : inchangé
 
 **L'équipe qui n'a pas tué le Mid Boss prend quand même 17 % des Rejuvenators, et moins souvent quand ses joueurs sont morts.**
 - Pourquoi : Le Rejuvenator descend après la mort du boss : un seul ennemi vivant peut sauter dessus.
 - Quand : Mid Boss : tuer d'abord, puis garder un stun pour l'entrée de la fosse.
-- Limites : Les équipes ne sont pas les mêmes d'un cas à l'autre : le lien avec le nombre de morts n'est pas la preuve d'une cause.
+- Limites : Les équipes ne sont pas les mêmes d'un cas à l'autre : le lien avec le nombre de morts n'est pas la preuve d'une cause. Le Mid Boss laisse trois cristaux, mais les données ne donnent qu'une équipe par boss : un vol d'un ou deux cristaux seulement n'est peut-être pas compté.
 - Preuve du 2026-12-30 : deadlock-api, 900 parties classées du 01/12 au 30/12/2026, Ascendant et plus, 1 837 Mid Boss, 314 Rejuvenators pris par l'autre équipe : 32 % quand aucun ennemi n'est mort (140 cas), 26 % avec un mort, 20 % avec deux, 12 % avec trois, 4 % avec quatre ou plus (408 cas)
 - Preuve du 2026-12-30 : Helium sur Lomein (IibNGGJN1eU), 19:26, Holliday saute pour le voler, Vyper avait gardé son ult pour elle
-- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-12-22 : confirmé
 
 **L'ult de Seven (Storm Cloud) ne blesse pas un ennemi hors de sa vue.**
 - Pourquoi : Un mur ou un toit suffit à l'annuler.
@@ -327,7 +363,7 @@
 - Limites : Il grandit avec le temps et les améliorations : sortir de la zone peut prendre trop longtemps, le mur est plus sûr.
 - Preuve du 2026-12-30 : fiches du jeu (deadlock-api, items), aucun dégât hors de la ligne de vue
 - Preuve du 2026-12-30 : Helium sur Lomein (IibNGGJN1eU), 25:07, « on ne gagne pas ce combat avec l'ult de Seven » ; Lomein reste et meurt
-- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-12-22 : confirmé
 
 **Time Wall de Paradox arrête les tirs ennemis et rend les tirs alliés plus rapides et plus forts ; les ennemis, eux, passent, ralentis.**
 - Pourquoi : Il protège une équipe qui finit un objectif, sans fermer vraiment la porte.
@@ -336,7 +372,29 @@
 - Preuve du 2026-12-30 : fiches du jeu (deadlock-api, items), arrête projectiles et balles, ralentit brièvement ceux qui le touchent ; amélioration 2 : silence de 2,3 s
 - Preuve du 2026-12-30 : Helium sur Lomein (IibNGGJN1eU), 17:52, 18:52 et 27:08, posé trois fois devant l'entrée d'un objectif
 - Preuve du 2026-12-30 : Helium sur Lomein (DvTj_lI8sRE), 3:54, tire sur le Guardian à travers son mur
-- Vérifié le 2026-12-30, jusqu'au patch du 2026-11-29 : confirmé
+- Preuve du 2026-12-31 : Helium sur MikaelS (n9Cjz5WdHE4), 15:05, 25:53 et 28:04, posé dans l'encadrement d'une porte pour fuir, ou pour enfermer un ennemi dans le shop
+- Vérifié le 2026-12-30, jusqu'au patch du 2026-12-22 : confirmé
+
+**Les sbires de mêlée cassent la peinture de Violet (Living Ink) qui leur barre la route : cinq coups, environ 6 secondes.**
+- Pourquoi : La peinture retarde une wave, elle ne l'arrête plus pour longtemps.
+- Quand : Pour garder la wave près de son Guardian : poser la peinture au dernier moment, pas en avance.
+- Limites : Le « quand » est déduit. Avant le 26/11, la peinture bloquait la wave jusqu'à ce qu'un ennemi la casse.
+- Preuve du 2026-11-26 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/680768104678032838), les sbires de mêlée, alliés et ennemis, frappent la peinture ; cinq coups, environ 5,7 s
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**À partir de 10:00, les sbires font de plus en plus de dégâts aux structures : jusqu'à 25 % de plus à 30:00, sauf sur le Patron.**
+- Pourquoi : Une wave laissée seule sous un Walker lui coûte plus cher qu'avant.
+- Quand : Milieu de partie : pousser une wave avant de partir ailleurs.
+- Limites : Une seule source. Ce que ça change dans une partie n'est pas mesuré.
+- Preuve du 2026-11-29 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/680768104678033485), +0 % à 10 min, +25 % à 30 min, pas sur le Patron
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Du 22 au 25 décembre 2026, le Broker donnait des objets gratuits en partie normale et classée, à 7, 14, 21 et 28 minutes.**
+- Pourquoi : Les parties de ces jours-là ne se comparent pas aux autres.
+- Quand : Toute statistique d'objets ou de victoires de fin décembre : écarter ces jours.
+- Limites : Valve annonce un retour possible un week-end des fêtes. Les dates de fin viennent d'articles, pas de Valve.
+- Preuve du 2026-12-22 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/675140507765047883), 67 objets gratuits, un choix parmi trois à 7, 14, 21 et 28 min, « jusqu'à Noël environ »
+- Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit
 
@@ -345,4 +403,4 @@
 - Quand : Pour juger une partie : regarder les secondes entre deux actions avant de reprocher le choix.
 - Limites : Une exception : après un camp, les Eternus enchaînent moins souvent un autre camp (12 % contre 19) et vont plus au combat (54 contre 42). Violet seulement. Les choix fins (quelle lane, quel camp) ne sont pas mesurés.
 - Preuve du 2026-12-29 : deadlock-api, Violet, décembre 2026, parties de 25 à 48 min, temps jusqu'à l'action suivante, 77 Eternus contre 160 Emissary et Oracle : après une wave 13,5 s contre 16,3 ; après un camp 16,2 contre 19,5. Vitesse à pied 9,3 m/s contre 8,7, temps en slide 16 % contre 13
-- Vérifié le 2026-12-29, jusqu'au patch du 2026-11-29 : inchangé
+- Vérifié le 2026-12-29, jusqu'au patch du 2026-12-22 : inchangé

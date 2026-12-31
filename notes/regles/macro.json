@@ -59,9 +59,9 @@
  },
  {
   "titre": "Le boss va tomber ? Garde un stun pour le voleur",
-  "quoi_faire": "Décidez qui garde un stun. Il ne sert que pour l'ennemi qui saute dans la fosse prendre le Rejuvenator.",
+  "quoi_faire": "Décidez qui garde un stun. Il ne sert que pour l'ennemi qui saute dans la fosse prendre un Rejuvenator.",
   "erreur": "Tout lancer sur le boss, puis regarder le Rejuvenator descendre sans surveiller l'entrée.",
-  "details": "Chez Lomein, Vyper garde son ult et l'annonce au micro : Holliday saute, elle est figée, puis tuée. Mesuré dans 900 parties classées de décembre 2026, rang Ascendant et plus : l'autre équipe prend 17 % des Rejuvenators. C'est 32 % quand aucun ennemi n'est mort, et 4 % quand quatre le sont ou plus. Donc tuez d'abord, puis surveillez l'entrée.",
+  "details": "Chez Lomein, Vyper garde son ult et l'annonce au micro : Holliday saute, elle est figée, puis tuée. Mesuré dans 900 parties classées de décembre 2026, rang Ascendant et plus : l'autre équipe prend 17 % des Rejuvenators. C'est 32 % quand aucun ennemi n'est mort, et 4 % quand quatre le sont ou plus. Donc tuez d'abord, puis surveillez l'entrée. Le boss laisse trois cristaux depuis fin octobre, 6,5 secondes après sa mort, à des places qui changent : répartissez-vous.",
   "pour": [],
   "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1166, "quoi": "Holliday figée en plein saut"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1132, "quoi": "un mur en travers de l'entrée"}],
   "groupe": "Objectifs",
@@ -84,11 +84,12 @@
   "quoi_faire": "Attends ton équipe et joue depuis les hauteurs. À moitié vie, va te soigner au spawn.",
   "erreur": "Revenir se battre seul dès que tu réapparais.",
   "pour": ["enchainee"],
-  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1985, "quoi": "mourir un par un"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1992, "quoi": "se soigner au spawn"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2035, "quoi": "tenir la hauteur"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1990, "quoi": "attendre ton équipe"}],
+  "sources": [{"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1985, "quoi": "mourir un par un"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1992, "quoi": "se soigner au spawn"}, {"titre": "How to Position (Midknight)", "video": "c32x_V3a6qk", "seconde": 2035, "quoi": "tenir la hauteur"}, {"titre": "You Can't Just Farm (Midknight)", "video": "19gKDmxn0Gc", "seconde": 1990, "quoi": "attendre ton équipe"}, {"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 1602, "quoi": "attendre l'ennemi au Shrine"}, {"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 1696, "quoi": "trente secondes pour contre-attaquer"}, {"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 1731, "quoi": "un Shrine pris, puis repli"}],
   "groupe": "Défendre",
   "niveau": "general",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu reviens seul, tu meurs seul. Et ainsi de suite.", "vue": [0.46, 0.8, 0.46], "pions": [["toi", 0.44, 0.8], ["ennemi", 0.38, 0.7], ["ennemi", 0.5, 0.7], ["ennemi", 0.5, 0.75]], "fleches": [["toi", 0.44, 0.77, 0.442, 0.725]]}, {"ton": "bien", "legende": "Attends ton équipe, puis défendez ensemble.", "vue": [0.46, 0.8, 0.46], "pions": [["toi", 0.44, 0.79], ["allie", 0.38, 0.81], ["allie", 0.5, 0.81], ["allie", 0.5, 0.88], ["ennemi", 0.4, 0.68], ["ennemi", 0.5, 0.68]]}]},
-  "quand": [{"lieu": ["base"], "revenu": true, "duree": [0, 90]}, {"lieu": ["base"], "allies": [0, 1], "ennemis": [2, null]}]
+  "quand": [{"lieu": ["base"], "revenu": true, "duree": [0, 90]}, {"lieu": ["base"], "allies": [0, 1], "ennemis": [2, null]}],
+  "details": "MikaelS a 20 000 souls de retard : son équipe laisse les Guardians de base et attend au Shrine, derrière un pilier. Combat gagné, elle prend un Shrine en face, puis repart ensemble avant leur retour. L'écart descend à 7 000 souls."
  },
  {
   "titre": "L'Urn : tous ensemble, puis on recule",
@@ -157,6 +158,17 @@
   "groupe": "Farmer et acheter",
   "niveau": "intermediaire",
   "schema": {"type": "choix", "lignes": [["Violet", "Tu joues seul", "machine", "Prends-le pour toi"], ["Dynamo", "Tu joues avec des amis", "Infernus", "Pour celui qui fait les dégâts"]]}
+ },
+ {
+  "titre": "Chaque Walker détruit ouvre un emplacement d'objet",
+  "quoi_faire": "Tu commences avec 9 emplacements. Chaque Walker ennemi détruit en ajoute un à toute l'équipe, jusqu'à 12. Les tiens sont pleins ? Le prochain Walker passe avant le farm.",
+  "erreur": "Farmer avec 9 objets et des souls en poche, ou vendre un bon objet, alors qu'un Walker est prenable.",
+  "details": "Vérifié dans 500 parties de décembre 2026, rang Ascendant et plus : 9 objets au plus sans Walker, 10 avec un, 11 avec deux, 12 avec trois. Le neuvième objet arrive vers 19 minutes, et les Walkers tombent vers 16, 20 et 25 minutes. À 25 minutes, un joueur sur quatre a tous ses emplacements pleins et encore un Walker à prendre. Dans la partie de MikaelS, l'équipe perd le Rift mais prend son deuxième Walker au même moment : le nouvel emplacement sert tout de suite.",
+  "pour": ["structures"],
+  "groupe": "Objectifs",
+  "niveau": "intermediaire",
+  "sources": [{"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 1084, "quoi": "Rift perdu, deuxième Walker pris"}, {"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 1088, "quoi": "un objet dans le nouvel emplacement"}],
+  "schema": {"type": "frise", "fin": 30, "bandes": [[0, 16, "9 emplacements"], [16, 20, "10"], [20, 25, "11"], [25, 30, "12"]], "moments": [[16, "walker", "1er Walker : 10 emplacements"], [20, "walker", "2e Walker : 11 emplacements"], [25, "walker", "3e Walker : 12 emplacements"]]}
  },
  {
   "titre": "Assiège le Walker petit à petit",
@@ -240,11 +252,11 @@
   "titre": "Kill réussi après 8 minutes ? Va frapper la machine à côté",
   "quoi_faire": "L'ennemi vient de mourir et tu as presque toute ta vie ? Prends la machine Sinner's Sacrifice et les caisses de la pièce, puis va acheter.",
   "erreur": "Attendre la wave suivante sans rien faire, ou frapper deux machines seul chez eux.",
-  "details": "Lomein le fait dans deux parties différentes, et encore après un Rift gagné. Une machine coûte environ 280 points de vie. Vers 16 minutes, avec 3 100 points de vie, Lomein en frappe deux, coup par coup, dans la même pièce : environ 650 souls en 14 secondes, pour 700 points de vie. Plus tôt, sans allié, côté ennemi, Holliday arrive par surprise : il reste 536 points de vie, et l'équipe doit venir aider.",
+  "details": "Lomein le fait dans deux parties différentes, et encore après un Rift gagné. Une machine coûte environ 280 points de vie. Vers 16 minutes, avec 3 100 points de vie, Lomein en frappe deux, coup par coup, dans la même pièce : environ 650 souls en 14 secondes, pour 700 points de vie. Plus tôt, sans allié, côté ennemi, Holliday arrive par surprise : il reste 536 points de vie, et l'équipe doit venir aider. Un combat se prépare ? Soigne-toi d'abord : MikaelS meurt avec 420 dégâts de machine sur 3 943 reçus.",
   "pour": ["souls20"],
   "groupe": "Farmer et acheter",
   "niveau": "intermediaire",
-  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 487, "quoi": "juste après son kill"}, {"titre": "Lomein, 15 Kills In 15 Minutes", "video": "iS4OcsMWOZ0", "seconde": 279, "quoi": "un kill, puis la machine"}, {"titre": "Lomein, 15 Kills In 15 Minutes", "video": "iS4OcsMWOZ0", "seconde": 440, "quoi": "après un Rift gagné"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 528, "quoi": "seul chez eux : surpris"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 921, "quoi": "deux machines en 14 secondes"}],
+  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 487, "quoi": "juste après son kill"}, {"titre": "Lomein, 15 Kills In 15 Minutes", "video": "iS4OcsMWOZ0", "seconde": 279, "quoi": "un kill, puis la machine"}, {"titre": "Lomein, 15 Kills In 15 Minutes", "video": "iS4OcsMWOZ0", "seconde": 440, "quoi": "après un Rift gagné"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 528, "quoi": "seul chez eux : surpris"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 921, "quoi": "deux machines en 14 secondes"}, {"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 918, "quoi": "420 dégâts de machine avant un combat perdu"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "bien", "legende": "L'ennemi est mort et tu as ta vie : tu frappes, puis tu vas acheter.", "photo": "machine"}, {"ton": "mal", "legende": "Seul chez eux, tu frappes les deux : ta vie descend et ils arrivent.", "photo": "deux machines"}]}
  },
  {
@@ -385,8 +397,8 @@
   "quoi_faire": "Demande-toi si tu arriveras à temps. Non ? Prends quelque chose de l'autre côté. S'il peut leur donner le Mid Boss, vas-y.",
   "erreur": "Traverser toute la carte et arriver quand c'est fini.",
   "pour": ["participation", "structures"],
-  "sources": [{"titre": "When to Rotate SIMPLIFIED (Ghoul)", "video": "cf85nPXOSSQ", "seconde": 220, "quoi": "arriver trop tard"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3343, "quoi": "gagner ou perdre au change"}, {"titre": "You'll Out Farm Everyone (Shotty)", "video": "NNbrCxDiS4o", "seconde": 554, "quoi": "compter les ennemis visibles"}],
-  "details": "Avant 20 minutes, surtout si tu portes l'équipe : quatre ennemis visibles loin de toi laissent souvent un Walker peu gardé. Trop risqué, ou beaucoup de souls en poche ? Pousse la wave et prends des camps. Après 20 minutes, reste assez près pour aider : un combat perdu peut donner le Mid Boss.",
+  "sources": [{"titre": "When to Rotate SIMPLIFIED (Ghoul)", "video": "cf85nPXOSSQ", "seconde": 220, "quoi": "arriver trop tard"}, {"titre": "How to Counter Permafighting (AVG)", "video": "aH9CZWtbsQ4", "seconde": 3343, "quoi": "gagner ou perdre au change"}, {"titre": "You'll Out Farm Everyone (Shotty)", "video": "NNbrCxDiS4o", "seconde": 554, "quoi": "compter les ennemis visibles"}, {"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 656, "quoi": "une lane quittée face à quatre ennemis"}],
+  "details": "Avant 20 minutes, surtout si tu portes l'équipe : quatre ennemis visibles loin de toi laissent souvent un Walker peu gardé. Trop risqué, ou beaucoup de souls en poche ? Pousse la wave et prends des camps. Après 20 minutes, reste assez près pour aider : un combat perdu peut donner le Mid Boss. Quatre ennemis poussent la lane que tu quittes ? Vérifie qu'un allié y reste : MikaelS part quand même, et le Walker tombe.",
   "groupe": "Aller aider",
   "niveau": "intermediaire",
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Tu traverses la carte pour un combat presque fini.", "vue": [0.5, 0.4, 1.05], "pions": [["toi", 0.62, 0.52], ["allie", 0.2, 0.53], ["ennemi", 0.15, 0.42], ["ennemi", 0.22, 0.45], ["ennemi", 0.29, 0.41], ["ennemi", 0.18, 0.34]], "fleches": [["toi", 0.58, 0.52, 0.32, 0.5]]}, {"ton": "bien", "legende": "Ils sont quatre là-bas : prends le Walker ici.", "vue": [0.5, 0.4, 1.05], "pions": [["toi", 0.86, 0.44], ["allie", 0.2, 0.53], ["sbires", 0.83, 0.36], ["ennemi", 0.15, 0.42], ["ennemi", 0.22, 0.45], ["ennemi", 0.29, 0.41], ["ennemi", 0.18, 0.34]], "fleches": [["toi", 0.85, 0.4, 0.815, 0.32]]}]}
@@ -410,7 +422,7 @@
   "pour": ["morts", "structures"],
   "groupe": "Attaquer",
   "niveau": "general",
-  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1358, "quoi": "dans la base sans wave"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1376, "quoi": "« on s'est emballés »"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1596, "quoi": "un kill, puis le Shrine"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 1102, "quoi": "une seule décision, à six"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1835, "quoi": "tous vivants en face : trop tard"}],
+  "sources": [{"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1358, "quoi": "dans la base sans wave"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1376, "quoi": "« on s'est emballés »"}, {"titre": "Why Lomein's Paradox is FEARED", "video": "IibNGGJN1eU", "seconde": 1596, "quoi": "un kill, puis le Shrine"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 1102, "quoi": "une seule décision, à six"}, {"titre": "C9 Lomein, Paradox (Eternus)", "video": "DvTj_lI8sRE", "seconde": 1835, "quoi": "tous vivants en face : trop tard"}, {"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 2002, "quoi": "entré avant ses sbires"}],
   "schema": {"type": "scenes", "scenes": [{"ton": "mal", "legende": "Vous entrez seuls : ils vous attendent dans leur base.", "vue": [0.56, 0.24, 0.42], "calques": ["lanes", "structures"], "tombees": [[0.56, 0.34]], "pions": [["toi", 0.54, 0.255], ["allie", 0.6, 0.265], ["ennemi", 0.5, 0.17], ["ennemi", 0.62, 0.17]], "fleches": [["toi", 0.545, 0.235, 0.555, 0.2]]}, {"ton": "bien", "legende": "Vos sbires passent devant, et vous entrez avec eux.", "vue": [0.56, 0.24, 0.42], "calques": ["lanes", "structures"], "tombees": [[0.56, 0.34]], "pions": [["sbires", 0.565, 0.245], ["toi", 0.53, 0.32], ["allie", 0.61, 0.32], ["ennemi", 0.5, 0.17], ["ennemi", 0.62, 0.17]], "fleches": [["toi", 0.54, 0.3, 0.555, 0.27]]}]}
  },
  {
@@ -429,7 +441,7 @@
   "quoi_faire": "Pour l'Urn de 10:00, achète vers 9:00 et pousse la wave du mid vers 9:30. Fais pareil avant celle de 15:00.",
   "erreur": "Arriver blessé, avec tes souls encore en poche et le mid poussé chez toi.",
   "pour": ["participation"],
-  "sources": [{"titre": "COMPLETE Macro Guide (Paz)", "video": "2nnVJR_gCqM", "seconde": 942, "quoi": "acheter, pousser, y aller"}, {"titre": "COMPLETE Macro Guide (Paz)", "video": "2nnVJR_gCqM", "seconde": 1104, "quoi": "le mid à quatre avant un Rift"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 232, "quoi": "prendre la zone avant"}],
+  "sources": [{"titre": "COMPLETE Macro Guide (Paz)", "video": "2nnVJR_gCqM", "seconde": 942, "quoi": "acheter, pousser, y aller"}, {"titre": "COMPLETE Macro Guide (Paz)", "video": "2nnVJR_gCqM", "seconde": 1104, "quoi": "le mid à quatre avant un Rift"}, {"titre": "Your END Game Macro SUCKS (DuckFilms)", "video": "AOprsvGL9Ag", "seconde": 232, "quoi": "prendre la zone avant"}, {"titre": "Screw Carbine, I'm Bombmaxxing (MikaelS)", "video": "n9Cjz5WdHE4", "seconde": 1013, "quoi": "rentrer acheter avant le Rift"}],
   "details": "Avec le mid poussé, l'ennemi doit s'en occuper et arrive en retard. Dans le plan de Paz, celui qui porte l'équipe continue de farmer et les autres préparent. Le Rift apparaît au-dessus du pont une minute avant de s'ouvrir. Il n'est pas encore sur ta minimap : lève les yeux et préviens ton équipe.",
   "groupe": "Objectifs",
   "niveau": "intermediaire",

@@ -15,6 +15,7 @@ En milieu de partie, reste près du centre ou d'un allié. Laisse les side lanes
 ▶ [How to Position (Midknight), 17:10](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1030s)  
 ▶ [How to Position (Midknight), 18:30](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1110s)  
 ▶ [You Can't Just Farm (Midknight), 11:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=715s)  
+▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 9:17](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=557s)  
 
 ## 2. Va chercher des kills dès que ton Swap est prêt
 
@@ -85,7 +86,7 @@ Annonce ta cible, fais Paradoxical Swap, puis active Warp Stone tout de suite : 
 
 Lance Pulse Grenade à tes pieds, fais Paradoxical Swap pour amener l'ennemi dedans, pose Time Wall tout de suite, puis finis avec Kinetic Carbine.
 
-**Détails :** Pose le mur pendant que l'animation du Swap commence : ça ne ralentit rien. Place-le là où l'ennemi doit passer pour revenir.
+**Détails :** Pose le mur pendant que l'animation du Swap commence : ça ne ralentit rien. Place-le là où l'ennemi doit passer pour revenir. Lomein et MikaelS font aussi l'inverse : le mur d'abord, puis le Swap à travers.
 
 **Erreur fréquente :** Attendre trop longtemps après la bombe, ou oublier le mur.
 
@@ -96,6 +97,8 @@ Lance Pulse Grenade à tes pieds, fais Paradoxical Swap pour amener l'ennemi ded
 ▶ [You Can't Just Farm (Midknight), 23:55](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1435s)  
 ▶ [You Can't Just Farm (Midknight), 24:07](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1447s)  
 ▶ [Why Lomein's Paradox is FEARED, 13:21](https://www.youtube.com/watch?v=IibNGGJN1eU&t=801s)  
+▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 10:42](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=642s)  
+▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 27:25](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=1645s)  
 
 ## 7. Garde ta bombe pour la wave
 
@@ -147,7 +150,7 @@ Wave poussée et adversaire parti : pose Time Wall juste devant toi, puis vide t
 
 *Intermédiaire*
 
-Pour fuir ou te replacer, active Kinetic Carbine et cours avec : elle donne 30 % de vitesse. Ne tire qu'au dernier moment.
+Pour fuir ou te replacer, active Kinetic Carbine et cours avec : elle donne 25 % de vitesse. Ne tire qu'au dernier moment.
 
 **Détails :** Fais un dash au moment où tu l'actives, plutôt qu'un saut : tu vas bien plus loin.
 
@@ -191,6 +194,7 @@ Commence à charger derrière un mur, puis décale-toi juste pour tirer.
 ▶ [Why Lomein's Paradox is FEARED, 2:30](https://www.youtube.com/watch?v=IibNGGJN1eU&t=150s)  
 ▶ [C9 Lomein, Paradox (Eternus), 7:14](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=434s)  
 ▶ [C9 Lomein, Paradox (Eternus), 8:58](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=538s)  
+▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 15:39](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=939s)  
 
 ## 13. Recule quand tes compétences sont en cooldown
 
@@ -222,12 +226,13 @@ Lance le Swap juste avant qu'il disparaisse derrière le mur : il est obligé d'
 
 Contre un héros comme Drifter, laisse-le dépenser sa mobilité, puis lance ton combo.
 
-**Détails :** Slowing Hex aide à le garder dans la bombe après le Swap.
+**Détails :** Slowing Hex aide à le garder dans la bombe après le Swap. Regarde aussi ses objets : une cible avec Warp Stone ressort juste après ton Swap. MikaelS renonce à viser Dynamo pour cette raison.
 
 **Erreur fréquente :** Lancer ton combo pendant qu'il peut encore s'échapper.
 
 ▶ [You Can't Just Farm (Midknight), 19:01](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1141s)  
 ▶ [10 Tips Paradox (Ando), 5:21](https://www.youtube.com/watch?v=OBudvZQlCpc&t=321s)  
+▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 21:07](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=1267s)  
 
 ## 16. Tu hésites à lancer ton Swap ? Lance-le
 
@@ -330,6 +335,8 @@ Walker, Mid Boss ou Patron presque tombé : pose Time Wall en travers du passage
 *Avancé*
 
 Pose Time Wall directement sur le Rejuvenator pour bloquer ceux qui veulent le prendre, et lance Pulse Grenade dans la fosse.
+
+**Détails :** Cette vidéo date de mars, quand un seul Rejuvenator tombait au centre. Aujourd'hui, trois cristaux tombent à des places qui changent : ton mur n'en protège qu'un.
 
 **Erreur fréquente :** Poser le mur en hauteur, ou descendre toi-même dans la fosse.
 

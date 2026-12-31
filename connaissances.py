@@ -19,7 +19,7 @@ from pathlib import Path
 ICI = Path(__file__).resolve().parent
 FICHIER = ICI / "notes" / "connaissances.json"
 CERTITUDES = ["sûr", "probable", "contesté", "déduit"]
-DERNIER_PATCH = "2026-11-29"  # dernier patch de Valve pris en compte (nouvelles Steam de Deadlock, cherchées sur nos sujets, pas lues en entier) ; le forum n'a plus rien depuis le 29/09
+DERNIER_PATCH = "2026-12-22"  # dernier patch de Valve pris en compte. Les notes officielles : https://api.deadlock-api.com/v2/patches (nouvelles Steam recopiées). Lues en entier du 30/10 au 22/12
 JOURS = 60  # au-delà, un fait n'est plus envoyé tant qu'il n'a pas été revérifié
 
 

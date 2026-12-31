@@ -162,6 +162,7 @@ Il lui reste très peu de vie ? Tire deux balles de plus.
 ▶ [The Only Lane Guide (Shotty), 18:52](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1132s)  
 ▶ [The Only Lane Guide (Shotty), 18:20](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1100s)  
 ▶ [The Only Lane Guide (Shotty), 18:40](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1120s)  
+▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 1:18](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=78s)  
 
 ## 12. Un deuxième ennemi arrive ? Pars tout de suite
 
@@ -198,7 +199,7 @@ Tu ne sais pas où il est ? Reste collé au mur, ou laisse passer un sbire ou un
 
 Monte : une corde, un rebord, un toit. Beaucoup d'ennemis te suivent mal en hauteur.
 
-**Détails :** La vidéo le montre contre Infernus. Une zipline passe à côté ? Prends-la : tu iras plus vite que ceux qui te poursuivent.
+**Détails :** La vidéo le montre contre Infernus. Une zipline passe à côté ? Prends-la : tu iras plus vite que ceux qui te poursuivent. Évite les escaliers et couloirs étroits : MikaelS y meurt deux fois dans la même partie. La troisième fois, il sort par une ouverture au plafond et survit.
 
 **Erreur fréquente :** Courir tout droit dans la rue : tu restes facile à toucher.
 
@@ -210,6 +211,9 @@ Monte : une corde, un rebord, un toit. Beaucoup d'ennemis te suivent mal en haut
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 42:30](https://www.youtube.com/watch?v=qi8css3PxxQ&t=2550s)  
 ▶ [How To Move Like A Pro In Deadlock! (AVG), 3:25](https://www.youtube.com/watch?v=qi8css3PxxQ&t=205s)  
 ▶ [Lomein, 15 Kills In 15 Minutes, 1:38](https://www.youtube.com/watch?v=iS4OcsMWOZ0&t=98s)  
+▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 12:14](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=734s)  
+▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 15:08](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=908s)  
+▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 16:02](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=962s)  
 
 ## 15. Seul contre plusieurs : pars au premier signe
 

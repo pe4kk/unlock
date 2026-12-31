@@ -9,6 +9,17 @@
   "file": 0,
   "jours": [
     {
+      "jour": "2026-12-31",
+      "resume": "Une partie de MikaelS sur Paradox, les patchs de décembre, et 500 parties pour vérifier. Un nouveau conseil, une quinzaine complétés ou corrigés.",
+      "points": [
+        ["Chaque Walker ouvre un emplacement d'objet", "9 au départ, 12 avec trois Walkers, vérifié dans 500 parties de haut niveau. À 25 minutes, un joueur sur quatre a tout plein et encore un Walker à prendre."],
+        ["Les trois patchs de décembre sont lus", "rien ne change en partie classée. Seule exception, les objets gratuits du Broker du 22 au 25 décembre : ces jours-là, les statistiques ne se comparent pas aux autres."],
+        ["Violet : la peinture n'arrête plus une wave", "depuis le patch du 26 novembre, les sbires de mêlée la cassent en 6 secondes environ. Le conseil et son film sont corrigés."],
+        ["Mid Boss : trois cristaux, pas un", "ils tombent à des places qui changent, 6,5 secondes après la mort du boss. Un mur ou un joueur n'en garde qu'un."],
+        ["Fuir par un couloir étroit", "MikaelS y meurt deux fois dans la même partie. La troisième fois, il sort par le plafond et survit."]
+      ]
+    },
+    {
       "jour": "2026-12-30",
       "resume": "Deux parties de Lomein sur Paradox, et 900 parties classées pour vérifier. Huit nouveaux conseils, et une vingtaine complétés.",
       "points": [
@@ -16,7 +27,7 @@
         ["Pas de wave, pas de Shrine", "même Lomein perd un combat en entrant dans la base ennemie sans sbires."],
         ["Bebop, Seven et Victor", "ne pas se montrer dans une porte face au hook, et passer derrière un mur quand un gros ult est lancé."],
         ["Paradox : deux usages du mur", "tirer à travers sur un Guardian sans défenseur : tes balles font plus mal. Et fermer l'entrée pendant que ton équipe finit un objectif."],
-        ["Temps de retour après une mort, vérifiés", "8 secondes à 5 minutes, 18 à 10, 39 à 20 et 70 à 30. Et la chute du Patron ne les raccourcit pas, contrairement à ce que dit une vidéo."]
+        ["Temps de retour après une mort, vérifiés", "8 secondes à 5 minutes, 18 à 10, 39 à 20 et 70 à 30. Et quand la première barre du Patron tombe, les défenseurs déjà morts reviennent 20 secondes plus tôt."]
       ]
     },
     {
@@ -137,9 +148,9 @@
     ["Un bilan de lane à 9 minutes", "souls, sbires et morts face à tes adversaires directs"]
   ],
   "nouveaux": [
-    ["Le boss va tomber ? Garde un stun pour le voleur", "Macro, mesuré dans 900 parties"],
-    ["Pas de wave avec vous ? N'entrez pas dans leur base", "Macro, avant d'attaquer les Shrines"],
-    ["Leur gros ult est lancé ? Sors, puis reviens", "Combats, contre Seven ou Victor"],
-    ["Guardian sans défenseur ? Tire à travers ton mur", "Paradox, en lane"]
+    ["Chaque Walker détruit ouvre un emplacement d'objet", "Macro, vérifié dans 500 parties"],
+    ["Retarde ta wave avec ta peinture", "Violet, corrigé après le patch de novembre"],
+    ["Pour fuir, prends de la hauteur", "Combats, complété avec trois passages"],
+    ["En défense de base, ne mourez pas un par un", "Macro, une remontée de 20 000 souls"]
   ]
 }

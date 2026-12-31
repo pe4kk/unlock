@@ -557,7 +557,7 @@ Tu reviens des caisses ou des camps ? Passe acheter avant de reprendre le combat
 
 Wave tuée ? Tu as 15 à 20 secondes pour des caisses, puis tu reviens pour la suivante.
 
-**Détails :** Ne laisse pas ton allié seul longtemps : plus le niveau monte, plus il se fait attaquer vite. Au mid, les caisses sont si proches qu'un court trajet suffit.
+**Détails :** Ne laisse pas ton allié seul longtemps : plus le niveau monte, plus il se fait attaquer vite. Au mid, les caisses sont si proches qu'un court trajet suffit. Exemple sur une side lane, à 3:00 : MikaelS vide le petit camp et deux caisses d'un côté, traverse, refait pareil de l'autre, et revient pour la wave, en 20 secondes environ.
 
 **Erreur fréquente :** Partir trop loin pour quelques caisses et rater une wave.
 
@@ -567,6 +567,7 @@ Wave tuée ? Tu as 15 à 20 secondes pour des caisses, puis tu reviens pour la s
 ▶ [The Only Lane Guide (Shotty), 20:27](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1227s)  
 ▶ [The Only Lane Guide (Shotty), 22:20](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1340s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 1:30](https://www.youtube.com/watch?v=cvj2B44dt10&t=90s)  
+▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 2:50](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=170s)  
 
 ## 37. À 5 minutes, passe par les égouts
 
@@ -700,6 +701,7 @@ Pars un peu avant, pour le vider dès qu'il apparaît. Ensuite, rentre te soigne
 ▶ [Rank #1 Player Teaches Lane (AVG), 34:45](https://www.youtube.com/watch?v=gqufCrjMaOY&t=2085s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 10:48](https://www.youtube.com/watch?v=gqufCrjMaOY&t=648s)  
 ▶ [The Only Lane Guide (Shotty), 5:35](https://www.youtube.com/watch?v=SNmByf4pHHs&t=335s)  
+▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 1:46](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=106s)  
 
 ## 45. Tu gagnes ta lane ? Tire sur le Guardian
 

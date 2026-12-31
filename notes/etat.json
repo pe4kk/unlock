@@ -19,6 +19,10 @@
   {
    "jour": "2026-12-30",
    "secondes": 3764
+  },
+  {
+   "jour": "2026-12-31",
+   "secondes": 2420
   }
  ],
  "videos": [
@@ -373,6 +377,20 @@
    "essais": 0,
    "erreur": null,
    "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "BXVRFOONIYU",
+   "titre": "Rampaging on Eternus players",
+   "chaine": "MikaelS",
+   "publiee": "2026-12-30",
+   "duree": null,
+   "vues": 26060,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
    "vu_jusqua": 0,
    "resumes": []
   },
@@ -1674,8 +1692,51 @@
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 2100,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-helium",
+     "resume": "Dans les 5 premières minutes d'une partie de haut niveau sur la lane Greenwich en duo avec Shiv face à Infernus et Rat King, MikaelS joue une Paradox très orientée rythme, couvert et économie. En tout début de lane, il abuse du kiosque bleu et de l'arche pour last-hit et contester les orbes sans s'exposer, et inspecte Tab pour surveiller la régénération ennemie. Il structure son early game autour de trois achats à 800 souls : Headshot Booster (00:50), Restorative Shot (02:45) et High-Velocity Rounds (04:21). Sa seule grosse erreur est une tentative de melee prévisible à 01:18 près des escaliers : Rat King bait le parry, et Infernus le punit avec heavy melee et Afterburn (360 dégâts) pour le First Blood. Par la suite, il joue beaucoup plus proprement en alternant prises de hauteur sur le toit du kiosque, retraits immédiats dès qu'il prend trop de poke, et poses défensives de Time Wall couplées à Kinetic Carbine. Son point fort majeur reste sa discipline de farm : dès 2:00 puis à 3:00 et 5:00, il quitte la lane dès que la wave est sécurisée pour enchaîner les petits camps de jungle et les caisses des bâtiments latéraux, sans manquer la wave qui arrive sous son Guardian."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de 5:00 à 10:00 (05:11 à 10:09 en jeu), le joueur incarne Paradox sur une partie tendue où son équipe passe de légèrement derrière (18k vs 19k) à 4k devant (45.9k vs 42k) avant de perdre un fight à la 10e minute (47.9k vs 53k). Estimant ne rien pouvoir créer en début de lane, il enchaîne un farm propre entre les waves : statues dorées, camps de jungle moyens nettoyés à la Pulse Grenade, caisses sur les trajets en zipline et deux Sinner's Sacrifice dès leur apparition à 8:00. Il ne force pas les combats seul, revient défendre sous son Guardian bleu avec Time Wall et Kinetic Carbine, et capitalise sur les erreurs ennemies (assist sur Infernus, kill sur Rat King après Paradoxical Swap). Dès qu'il survit à une embuscade avec plus d'un millier de souls non sécurisées ('1k bag'), il dépense immédiatement au shop pour enchaîner Trophy Collector (06:16 en jeu), puis Headhunter et Battle Vest (09:12-09:17). En fin d'extrait, il refuse de rester en side lane sur Paradox, utilise le teleporter sur les toits pour rejoindre son équipe, mais manque son Carbine et doit reculer face à trois ennemis après un fight perdu."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-helium",
+     "resume": "Entre 10:00 et 15:00 de vidéo (environ 10:40 à 15:40 en jeu), Paradox évolue dans une partie tendue où son équipe part avec un léger retard aux souls (47,9k contre 51k) avant de revenir à égalité puis de passer devant en fin d'extrait. Tout au long du milieu de partie, le joueur alterne des rotations rapides par les toits et le téléporteur pour créer des surnombres, avec un farm opportuniste intense sur les caisses/cadeaux et les waves isolées entre deux escarmouches. On observe plusieurs réussites de Paradox, notamment un combo Time Wall + Paradoxical Swap sur la plaza centrale et une gestion rigoureuse des achats en mouvement (Extra Stamina à 10:51 puis Alchemical Fire à 14:28 dès 3 500 souls atteints). En revanche, l'extrait met aussi en évidence des erreurs collectives et de positionnement : la perte du Greenwich Walker après une rotation mal couverte, une avancée solitaire sous un Walker ennemi alors que l'équipe reste regroupée ailleurs, et une mort évitable dans un escalier étroit lors du repli après la perte de l'Unstable Rift. La communication reste constante pour aligner les focus (Drifter, Dynamo, Rat King), appeler au repli quand un allié tombe, prévenir des ultimes clés et déléguer le farm d'une side lane à Mina avant un combat autour de l'Urn."
+    },
+    {
+     "debut": 900,
+     "fin": 1200,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de fin de partie (de 25:55 à 31:23 en jeu), on suit Paradox alors que son équipe est menée d'environ 5k souls et lutte pour défendre son mid et ses Walkers. Après être mort en tentant de fuir dans un couloir étroit face à Rat King et Drifter (où le récapitulatif montre aussi 420 dégâts auto-infligés via Sinner's Sacrifice), il reste calme et profite de sa mort pour analyser le scoreboard et observer Mina défendre la base. De retour en jeu, il enchaîne des rotations rythmées par Broadway en préchargeant systématiquement Kinetic Carbine, place des Time Wall horizontaux dans les goulots d'étranglement et s'échappe à deux reprises à très bas PV grâce à la verticalité des bâtiments (notamment après un Silence et un Sleep Dagger de Haze). Sur le plan macro et économique, il n'hésite jamais à revenir à la fontaine dès qu'il a peu de vie ou beaucoup de souls non dépensées pour acheter Sharpshooter puis Mystic Expansion après que ses alliés ont débloqué l'Extra Slot en détruisant un deuxième Walker ennemi. Entre deux combats, il rentabilise tous ses trajets (camps neutres, Sinner's Sacrifice, caisses dorées, Teleporter pour un kill gratuit près du Curiosity Shop), donnant des calls clairs sur la position ennemie et sachant arrêter la poursuite quand ses coéquipiers poussent trop loin. Cette discipline collective permet à son équipe de combler entièrement son retard et de prendre légèrement l'avantage à la fin de l'extrait."
+    },
+    {
+     "debut": 1200,
+     "fin": 1500,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait entre la 20e et la 25e minute, le joueur incarnant Paradox enchaîne plusieurs regroupements stratégiques et combats d'équipe à haut risque. Après un engagement raté autour de Catalyst où plusieurs ultimes sont consommés sans résultat, il tire une leçon importante sur les cibles d'ultime en évitant à l'avenir de swap Dynamo à cause de son objet d'évasion (Warp Stone). L'équipe sécurise ensuite une élimination sur Drifter avant de tenter de tomber le Mid Boss en urgence grâce à Alchemical Fire. Malheureusement, l'équipe adverse conteste la fosse et élimine Paradox ainsi que plusieurs de ses coéquipiers. Durant sa longue phase de mort, le joueur assure un suivi d'informations précis pour aider ses alliés. À sa réapparition, malgré la capture rapide de Venator à très peu de points de vie, l'équipe perd trop de membres et subit une poussée finale adverse décisive vers la base."
+    },
+    {
+     "debut": 1500,
+     "fin": 1800,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de fin de partie (environ 35 à 40 minutes de jeu), l'équipe de Paradox accuse un retard qui grimpe jusqu'à 20k souls après une mort initiale sur les dégâts de Haze et un kill concédé par Silver en poursuite isolée. Dès son retour en vie avec Stamina Mastery, Paradox refuse d'aller farmer et appelle à punir immédiatement les ennemis qui ont dépensé leurs ults sur la lane bleue, puis défend méthodiquement après la perte du Blue Walker. La clé du retournement repose sur sa discipline autour du Friendly Shrine : elle avertit que le black hole de Dynamo n'a pas encore été utilisé, temporalise à l'aide de Time Wall et Kinetic Carbine jusqu'au bon moment, puis renverse le combat avec un Paradoxical Swap et des calls précis pour finir Drifter, Dynamo et l'ennemi réfugié dans le shop. Elle enchaîne aussitôt avec l'achat de Crippling Headshot et un contre-push millimétré de 30 secondes pour tomber un Enemy Shrine avant de replier tout le monde de manière propre. Enfin, un dernier catch sur Haze permet de tuer deux ennemis et de ramener l'écart à seulement 5k-7k souls malgré la mort finale de Paradox sous les dégâts combinés de Rat King et d'Infernus. De son écran de mort, le joueur conclut en rappelant à ses alliés menés par Shiv de ne surtout pas se regrouper face à l'ultime de Dynamo."
+    },
+    {
+     "debut": 1800,
+     "fin": 2100,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de fin de partie (environ 31 à 36 minutes de jeu), on suit une Paradox d'abord morte après un combat perdu alors que les équipes sont à égalité (209k vs 210k souls), puis au cœur de la défense et du push final. Pendant son temps mort, elle analyse le panneau Incoming Damage (dominé par Rat King et Venator), surveille Warp Stone et alerte son équipe sur un possible push mid. Dès sa réapparition, elle utilise systématiquement Kinetic Carbine pour accélérer ses rotations, force Infernus à quitter un combat sans le sur-chasser, puis punit Venator isolé. Après ce pick, elle prend la décision disciplinée de revenir défendre plutôt que de mourir séparée près de la base ennemie, ce qui permet de tenir le Friendly Shrine et de renverser la dynamique autour du Rejuvenator. Sur la lancée, elle améliore Superior Cooldown en Transcendent Cooldown, coordonne l'équipe et pousse devant la base ennemie (243k vs 229k souls). Une erreur de tempo apparaît toutefois sur le siège : elle entre frapper l'Enemy Shrine avant l'arrivée de sa wave, encaisse beaucoup de dégâts et finit par mourir avant de revivre via le Rejuvenator. Enfin, bien qu'elle se fasse attraper par la Singularity de Dynamo en reculant, elle réagit proprement avec un Time Wall transversal qui assure l'élimination de Dynamo, avant de repartir traquer Haze dans la base ennemie."
+    }
+   ]
   },
   {
    "id": "nU5fRnHLnKE",

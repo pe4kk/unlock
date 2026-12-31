@@ -24,13 +24,13 @@ Achève les sbires avec ton arme, et garde tes tirs renforcés (« Empower ») p
 
 ▶ [Violet Guide in 3 Minutes (3 Minute Deadlock), 2:10](https://www.youtube.com/watch?v=lz40rN-cGrY&t=130s)  
 
-## 3. Arrête ta wave avec ta peinture
+## 3. Retarde ta wave avec ta peinture
 
 *Avancé*
 
-Tu as de l'avance en lane ? Peins juste devant tes sbires, près de ton Guardian : ils s'arrêtent. Place-toi devant la wave.
+Tu as de l'avance en lane ? Peins juste devant tes sbires, près de ton Guardian : ils perdent environ 6 secondes. Place-toi devant la wave.
 
-**Détails :** Ta wave reste immobile (« freeze »). Pour casser ta peinture ou prendre ses sbires, il doit venir vers toi. À l'inverse, si tu veux frapper le Guardian, pousse.
+**Détails :** Depuis le patch du 26 novembre, tes sbires de mêlée cassent la peinture en cinq coups : elle retarde la wave, elle ne la bloque plus. Pose-la au dernier moment. La vidéo date d'avant. À l'inverse, si tu veux frapper le Guardian, pousse.
 
 **Erreur fréquente :** Pousser ta wave quand tu gagnes : il farme à l'abri sous son Guardian.
 
