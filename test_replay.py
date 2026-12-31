@@ -111,6 +111,32 @@ class Replay(unittest.TestCase):
         monte = recit.monter({**une["film"], "morts": [], "prises": []}, [0, 0, 1, 1])
         self.assertEqual(monte["sorts"], [[595, 1, "Power Surge"]])
 
+    def test_minimap(self):
+        """Ce que ta minimap montrait pendant tes scènes : qui est caché, image par image, et combien de ceux qui sont venus on voyait au moment du choix."""
+        film = {"t": 590, "joueurs": [["Violet", "toi", "i0i0z" * 3], ["Seven", "ennemi", "i0i0z" * 3], ["Haze", "ennemi", "i0i0z" * 3]], "morts": [], "prises": []}
+        choix = {"t": 592, "heure": 602, "genre": "mauvais_combat", "bien": False, "cote": 20, "nous": 1, "eux": 1, "vies": [90, 90], "tues": 0, "perdus": 1, "raisons": ["nombre"],
+                 "scene": {"venus": ["Seven", "Haze"], "eux": [], "allies": [], "vie": None}, "plan": {"pions": [], "chemin": [], "film": film}}
+        bilan = {**self.bilan, "pauses": [[100, 40]], "morts": [], "moments": [choix]}
+        demande = replay.demande(bilan)["queries"]
+        for s in (590, 592, 594):
+            self.assertIn(str(s + 40 + replay.RETARD), demande[3])
+        joueurs = [{"p": 0x4000 + 70 + h, "h": h, "t": 2 if h == 1 else 3} for h in self.NOMS]
+        carte = lambda s, montres: {"tick": (s + 40 + replay.RETARD) * 64 + 60, "m_nentindex": [2 * (70 + h) for h in self.NOMS] + [None], "m_bvisibleonmap": [h in montres for h in self.NOMS] + [True]}
+        lu = replay.completer(bilan, [brut(joueurs), brut([]), brut([]), brut([carte(590, {2, 3}), carte(592, {3})]), brut([])], self.NOMS, self.CLASSES)
+        vu = relecture.avec_la_minimap({**bilan, **lu})
+        m = vu["moments"][0]
+        self.assertEqual(m["minimap"], [1, 2])
+        self.assertEqual(m["plan"]["film"]["caches"], {"Seven": "01-", "Haze": "00-"})  # la dernière image n'a pas été lue : on ne sait pas
+        self.assertEqual(recit.monter(m["plan"]["film"], [0, 0, 1, 1])["caches"], {1: "01-"})
+        dit = recit.raconter_choix(m)
+        self.assertIn("À 9:52, ta minimap montrait 1 des 2 ennemis venus dans ce combat.", dit["texte"])
+        self.assertIn("minimap", dit["conseil"])
+        for minimap, attendu in (([2, 2], "À 9:52, ta minimap montrait les 2 ennemis venus dans ce combat."), ([0, 2], "À 9:52, ta minimap ne montrait aucun des 2 ennemis venus dans ce combat."),
+                                 ([0, 1], "À 9:52, ta minimap ne montrait pas l'ennemi venu dans ce combat."), ([1, 1], "À 9:52, ta minimap montrait l'ennemi venu dans ce combat.")):
+            self.assertIn(attendu, recit.raconter_choix({**m, "minimap": minimap})["texte"])
+        self.assertNotIn("minimap", recit.raconter_choix(choix)["texte"])
+        self.assertIs(relecture.avec_la_minimap(bilan), bilan)
+
     def test_la_demande_ne_dit_rien_du_joueur(self):
         d = json.dumps(replay.demande(self.bilan))
         self.assertNotIn("987654321", d)
