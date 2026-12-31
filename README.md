@@ -67,8 +67,8 @@ non dépensées, ultime gardé, farm trop lent, aucune structure frappée. Deux 
 
 ## Les vidéos, sans le PC
 
-Une tâche planifiée réveille Claude une fois par jour. Il lance `python3 nuage.py`, lit les nouvelles
-notes, puis met à jour les règles :
+Une tâche planifiée réveille Claude une fois par jour. `python3 passage.py debut` regarde les vidéos (`nuage.py`) et prépare
+un dossier ; Claude le relit et met à jour les règles ; `python3 passage.py envoyer` vérifie tout et envoie :
 
 - `notes/videos/<id>.json` : tout ce que Gemini a noté dans une vidéo, avec le déroulé minute par minute ;
 - `notes/carnet.json` : la liste des vidéos regardées, écrite toute seule ;

@@ -373,6 +373,7 @@ class Compagnon:
         self.echecs, self.sels_envoyes, self.erreur_historique = {}, set(), False
         self.etat, self.prochaines_regles = {}, 0
         self.bilans, self.vus, self.regles = {}, {}, []
+        self.voulu = None  # la mesure que le joueur vient de choisir de suivre
         self.replays = {}  # numéro de partie : « lecture », puis vrai s'il a été lu
         self.images, self.prochaines_images = {"heros": {}, "portraits": {}, "objets": {}}, 0
         self.direct = direct.Direct(config.get("direct", {}), lambda: registre(r"Software\Valve\Steam", "SteamPath"),
@@ -463,7 +464,8 @@ class Compagnon:
         cle = f"objectif-{self.compte}"
         objectif, dernier = self.memoire.lire(cle) or (None, None)
         if not provisoire:
-            nouveau = analyse.mettre_a_jour(comptees, objectif, dernier, self.config["heros"])
+            voulu, self.voulu = self.voulu, None
+            nouveau = analyse.mettre_a_jour(comptees, objectif, dernier, voulu)
             if nouveau != (objectif, dernier):
                 objectif, dernier = nouveau
                 self.memoire.ecrire(cle, nouveau)
@@ -699,6 +701,14 @@ class Compagnon:
         except subprocess.TimeoutExpired:  # toujours à l'écran : tout va bien
             return True
 
+    def suivre(self, axe):
+        """Le point que le joueur choisit de travailler. La mémoire se lit dans un autre fil : c'est la boucle qui l'enregistre."""
+        if axe not in analyse.SUIVIES:
+            return False
+        self.voulu = axe
+        self.reveil.set()
+        return True
+
     def arreter(self):
         ARRET.parent.mkdir(parents=True, exist_ok=True)
         ARRET.write_text("")
@@ -778,6 +788,8 @@ def servir(compagnon, port=PORT):
             ok, action = True, demande.get("action")
             if action == "regler":
                 compagnon.changer(demande.get("choix"))
+            elif action == "suivre":
+                ok = compagnon.suivre(demande.get("axe"))
             elif action == "tester":
                 ok = compagnon.tester()
             elif action == "maj":

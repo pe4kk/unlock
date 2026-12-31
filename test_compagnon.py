@@ -3,6 +3,7 @@ import http.client
 import io
 import json
 import os
+import random
 import re
 import sqlite3
 import tempfile
@@ -250,17 +251,6 @@ class Analyse(unittest.TestCase):
         self.assertEqual([b["mesures"][k][0] for k in ("caisses9", "jungle9", "structures9")], [400, 350, 2000])
         self.assertEqual((b["souls"]["caisses"][0], b["souls"]["objectifs"][0]), (400, 1000))
 
-    def test_objectif_en_lane(self):
-        """Une partie trop courte, sans bilan de lane, ne compte pas dans l'objectif."""
-        parties = [bilan(i) for i in range(20)]
-        for i, p in enumerate(parties):
-            p["mesures"]["caisses9"] = [100 + i, 400]
-        o = a.nouvel_objectif(parties)
-        self.assertEqual((o["axe"], o["cible"], o["habitude"]), ("caisses9", 1, 0))
-        suite = [bilan(30), {**bilan(31), "mesures": {**bilan(31)["mesures"], "caisses9": [500, 400]}}]
-        s = a.suivre(parties + suite, o)
-        self.assertEqual((len(s["cases"]), s["total"], s["reussi"]), (1, 1, True))
-
     def test_petits_ecarts_ignores(self):
         self.assertEqual(a.revue({"caisses9": [0, 120], "structures9": [100, 2000]}), ["structures9"])
 
@@ -346,31 +336,74 @@ class Recit(unittest.TestCase):
         self.assertIsNone(self.raconter([joueur(1, 0, 300)], trajets=False))
 
 
+def farm(date, caisses, jungle=640, **k):
+    """Une partie au niveau Eternus, sauf pour les caisses."""
+    return {**bilan(date, **k), "mesures": {"caisses9": [caisses, 400], "jungle9": [jungle, 400], "souls9": [6950, 6000], "souls20": [19800, 18000]}}
+
+
 class Objectif(unittest.TestCase):
-    def test_il_faut_trois_parties(self):
-        self.assertIsNone(a.nouvel_objectif([bilan(1, 4), bilan(2, 4)]))
+    """Un seul point, suivi sur 20 parties."""
+    def setUp(self):  # un héros sans poids : ses chiffres restent tels quels
+        self.avant = [farm(i, 200 + 100 * (i % 3), heros="?") for i in range(1, 41)]
+        self.objectif, _ = a.mettre_a_jour(self.avant, None, None)
 
-    def test_peu_d_erreurs_pas_d_objectif_impossible(self):
-        """Audit : avec 0,2 mort isolée par partie, l'objectif devenait « ne jamais mourir seul »."""
-        self.assertIsNone(a.nouvel_objectif([bilan(1, 1), *[bilan(i) for i in range(2, 6)]]))
+    def suite(self, plus, combien=20):
+        return self.avant + [farm(100 + i, 200 + plus + 100 * (i % 3), heros="?") for i in range(combien)]
 
-    def test_point_faible_net_prioritaire(self):
-        parties = [bilan(i, 1 + i % 2, structures=(50 + i, 200)) for i in range(20)]
-        o = a.nouvel_objectif(parties)
-        self.assertEqual((o["axe"], o["cible"], o["habitude"]), ("structures", 1, 0))
-        self.assertEqual(a.profil(parties)["structures"]["avis"], "faible")
+    def test_il_faut_dix_parties(self):
+        self.assertIsNone(a.nouvel_objectif(self.avant[:9]))
+        self.assertIsNotNone(a.nouvel_objectif(self.avant[:10]))
 
-    def test_cinq_parties_puis_resultat(self):
-        """Audit : la 5e case ne s'affichait jamais et le résultat était perdu."""
-        parties = [bilan(i, 3) for i in range(1, 5)]
-        o, dernier = a.mettre_a_jour(parties, None, None)
-        self.assertEqual((o["axe"], o["cible"], dernier), ("isolee", 10, None))
-        parties += [bilan(i, 1) for i in range(5, 9)]
-        self.assertEqual(a.mettre_a_jour(parties, o, None), (o, None))
-        self.assertEqual(len(a.suivre(parties, o)["cases"]), 4)
-        parties.append(bilan(9, 1))
-        _, dernier = a.mettre_a_jour(parties, o, None)
-        self.assertEqual((dernier["total"], dernier["reussi"]), (5, True))
+    def test_le_point_le_plus_loin_des_eternus(self):
+        self.assertEqual((self.objectif["axe"], self.objectif["depart"], self.objectif["depuis"]), ("caisses9", 300, 40))
+        self.assertTrue(300 < self.objectif["cible"] < 400)
+
+    def test_un_tres_bon_joueur_n_a_rien_a_corriger(self):
+        self.assertIsNone(a.nouvel_objectif([farm(i, 600 + 50 * (i % 3), heros="?") for i in range(40)]))
+
+    def test_vingt_parties_puis_le_bilan(self):
+        self.assertEqual(a.mettre_a_jour(self.suite(200, 19), self.objectif, None), (self.objectif, None))
+        self.assertIsNone(a.suivre(self.suite(200, 19), self.objectif)["sens"])  # jamais de verdict avant la fin
+        nouveau, dernier = a.mettre_a_jour(self.suite(200), self.objectif, None)
+        self.assertEqual((dernier["sens"], dernier["depart"], dernier["moyenne"]), (1, 300, 495))
+
+    def test_sans_changement_il_dit_pareil(self):
+        for plus in (0, 15, -15):
+            _, dernier = a.mettre_a_jour(self.suite(plus), self.objectif, None)
+            self.assertEqual(dernier["sens"], 0)
+        self.assertEqual(a.mettre_a_jour(self.suite(-190), self.objectif, None)[1]["sens"], -1)
+
+    def test_le_hasard_ne_passe_pas_pour_un_progres(self):
+        """Des parties tirées au sort, sans aucun progrès : « mieux » doit rester rare."""
+        hasard, mieux = random.Random(4), 0
+        for _ in range(300):
+            parties = [farm(i, max(0, hasard.gauss(250, 240)), hasard.gauss(300, 280), heros="?") for i in range(60)]
+            o = a.nouvel_objectif(parties[:40])
+            mieux += bool(o) and a.suivre(parties, o)["sens"] == 1
+        self.assertLess(mieux / 300, .07)
+
+    def test_partie_trop_courte(self):
+        """Sans bilan de lane, elle ne compte pas."""
+        self.assertEqual(len(a.suivre(self.avant + [bilan(50), farm(51, 300)], self.objectif)["apres"]), 1)
+
+    def test_le_joueur_choisit(self):
+        o, _ = a.mettre_a_jour(self.suite(0, 5), self.objectif, None, "souls20")
+        self.assertEqual((o["axe"], o["depuis"]), ("souls20", 104))
+        self.assertEqual(a.mettre_a_jour(self.suite(0, 5), self.objectif, None, "morts"), (self.objectif, None))
+
+    def test_un_objectif_d_avant_est_remplace(self):
+        vieux = {"axe": "caisses9", "cible": 3, "habitude": 2, "depuis": 1, "heros": []}
+        self.assertEqual(a.mettre_a_jour(self.avant, vieux, {**vieux, "total": 1, "reussi": False}), (self.objectif, None))
+
+    def test_heros_egal(self):
+        with mock.patch.dict(decisions.MEILLEURS, {"poids_des_heros": {"Lent": {"caisses9": .5}}}):
+            self.assertEqual(a.a_poids_egal(farm(1, 200, heros="Lent"), "caisses9"), 400)
+
+    def test_tendances(self):
+        t = a.tendances(self.suite(200))
+        self.assertEqual((t["caisses9"]["sens"], t["jungle9"]["sens"], len(t["caisses9"]["points"])), (1, 0, 20))
+        self.assertIsNone(a.tendances(self.avant[:15])["caisses9"]["sens"])
+        self.assertEqual(a.tendances(self.avant[:5]), {})
 
 
 class Boucle(unittest.TestCase):
@@ -408,8 +441,18 @@ class Boucle(unittest.TestCase):
         self.assertTrue(self.comp.tour(None, 0, True))
         self.assertFalse(self.comp.tour(None, 0, True))
         self.assertEqual(self.telecharges(), [f"/matches/{i}/metadata" for i in (6, 5, 4)])  # récentes d'abord
-        self.assertEqual((self.comp.etat["nombre"], self.comp.etat["objectif"]["axe"]), (3, "isolee"))
-        self.assertEqual(self.comp.etat["suivi"]["cases"], [])
+        self.assertEqual((self.comp.etat["nombre"], self.comp.etat["objectif"], self.comp.etat["suivi"]), (3, None, None))  # il faut dix parties
+
+    def test_choisir_son_point(self):
+        for i in range(1, 13):
+            self.memoire.ajouter(101, farm(i, 200 + 100 * (i % 3)))
+        self.comp.publier()
+        self.assertEqual(self.comp.etat["objectif"]["axe"], "caisses9")
+        self.assertFalse(self.comp.suivre("morts"))
+        self.assertTrue(self.comp.suivre("souls9"))
+        for _ in range(2):  # le choix ne sert qu'une fois, puis il est gardé
+            self.comp.publier()
+            self.assertEqual((self.comp.etat["objectif"]["axe"], len(self.comp.etat["suivi"]["avant"])), ("souls9", 12))
 
     def test_pannes_sans_arret(self):
         """Audit : une réponse coupée ou étrange arrêtait tout le compagnon."""

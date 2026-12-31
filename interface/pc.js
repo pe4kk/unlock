@@ -20,6 +20,7 @@ addEventListener("DOMContentLoaded", () => {  // après apparence.js, qui crée 
     if (!r.ok) throw new Error(r.status);
     return (await r.json()).ok;
   }
+  window.suivreUnPoint = axe => envoyer({action: "suivre", axe}).then(() => setTimeout(actualiser, 800), () => { /* la page dit déjà qu'Unlock est arrêté */ });
   const dire = texte => { annonce.textContent = texte; };
   // Un seul essai à la fois, et une réponse claire dans tous les cas.
   const faire = (demande, bien, mal = "Unlock ne répond pas. Relance-le depuis le bureau.") => async e => {

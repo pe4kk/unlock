@@ -227,5 +227,5 @@ def parties(bilans, regles, images, suivis, objectif, dernier, vus=None):
     return {"ranked": len(regardees) if regardees is not comptees else 0, "parties": [relire(b, regles, images, (vus or {}).get(b["id"], ()), bilans) for b in bilans[::-1][:RECENTES]],
             "toutes": [resumer(b, suivis, bilans[-1]["date"]) for b in bilans[::-1]], "nombre": len(comptees),
             "farm": farm(comptees), "profil": analyse.profil(siens), "profil_de": heros, "profils": profils(regardees, suivis), "objectif": objectif, "dernier": dernier,
-            "progres": analyse.progres(siens, objectif["axe"]) if objectif else [],
+            "tendances": analyse.tendances(regardees),
             "suivi": analyse.suivre(comptees, objectif) if objectif else None, "pas": analyse.moyennes_des_pas(comptees)}

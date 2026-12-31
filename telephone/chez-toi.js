@@ -27,6 +27,8 @@ const chezToi = {compte: null, etat: null, travail: "", erreur: "", fini: false,
   chezToi.detail = id => new Promise((ok, non) => { attentes.set(++numero, d => d.erreur ? non(new Error("analyse")) : ok(d.detail)); parler({faire: "detail", id: Number(id), compte: chezToi.compte.id, numero}); });
   // Ce que seul le replay sait, demandé quand on ouvre la partie. null : rien de plus à dire.
   window.lireLeReplay = id => chezToi.compte ? new Promise((ok, non) => { attentes.set(++numero, d => d.erreur ? non(new Error("replay")) : ok(d.detail)); parler({faire: "replay", id: Number(id), compte: chezToi.compte.id, numero}); }) : null;
+  // Le point que le joueur choisit de suivre sur ses 20 prochaines parties.
+  window.suivreUnPoint = axe => { if (chezToi.compte) parler({faire: "suivre", compte: chezToi.compte.id, axe}); };
   // Ce qui s'ajoute à l'état public. Sans partie encore lue, la page montre une barre d'avancement.
   chezToi.completer = d => ({...d, toutes: [], attente: "Je lis tes parties. Tu peux déjà voir ces conseils.", ...(chezToi.etat ?? {}), message: chezToi.etat?.parties.length ? "" : /\//.test(chezToi.travail) ? chezToi.travail : "", direct: {message: "", partie: null, morts: []}});
 
