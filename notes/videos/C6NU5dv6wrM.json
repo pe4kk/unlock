@@ -1,0 +1,847 @@
+{
+ "video": {
+  "id": "C6NU5dv6wrM",
+  "titre": "How Did Cloud9 Win The Fastest Match In Pro Deadlock? | DLNS #69 Finals Highlights",
+  "chaine": "Deadlock Night Shift",
+  "publiee": "",
+  "duree": null,
+  "vues": null,
+  "statut": "a_voir",
+  "essais": 0,
+  "erreur": null,
+  "imposee": 1,
+  "vu_jusqua": 600,
+  "resumes": [
+   {
+    "debut": 0,
+    "fin": 300,
+    "modele": "gemini-helium",
+    "resume": "Cet extrait rassemble les meilleurs moments du match de finale européenne Night Shift #69 entre Leviathan (Paradox, Violet, Pocket, Lady Geist, Rem, Billy) et Buff Enjoyers (Grey Talon, Mo & Krill, Holliday, Mirage, Paige). En début de partie, les échanges soulignent l'importance du jeu macro face au surnombre au mid, le danger de rester immobile pendant Guided Owl et la valeur des tunnels étroits pour Mo & Krill ou des Guardians encore debout pour sauver une Paradox low HP avec Rem. Vers 12 minutes, Leviathan remporte un combat décisif sur l'Unstable Rift grâce au contre-engage de Violet (Still Life et Abstract Landscape) et au manque de dégâts adverses. Les commentateurs insistent ensuite sur un principe clé d'économie : Mirage est extrêmement mauvais pour farmer les camps de jungle lorsqu'il est derrière. Malgré un retard de 10k souls, Buff Enjoyers tente un Mid Boss opportuniste après avoir puni une Paradox trop agressive avec Guided Owl, mais Violet place un parry dans le tunnel avant que Pocket (Affliction à trois) et Billy (double Chain Gang) ne repoussent l'équipe. Leviathan convertit ensuite son avance par un Paradoxical Swap décisif sur Grey Talon autour de l'urne et pousse vers les Walkers ennemis en fin de mid game. Enfin, un deep dive risqué de Mo & Krill sous le Walker et une défense de Lady Geist sauvée in extremis par Tag Along de Rem contre les marques de Mirage concluent l'extrait.",
+    "deroule": [
+     {
+      "minute": "0:00",
+      "quoi": "Intro de l'émission Night Shift Deadlock Highlights (EU Finals Match #69) opposant Leviathan (à gauche) et Buff Enjoyers (à droite). Écran de chargement de la partie à 00:12."
+     },
+     {
+      "minute": "0:13",
+      "quoi": "En début de partie (environ 7:00), le commentateur explique que chaque fois que Leviathan amène des joueurs sur la mid lane, Buff Enjoyers doit reculer et trouver une compensation macro ailleurs. À 00:16, Grey Talon lance Guided Owl depuis le mid mais se fait gank dans le couloir principal et meurt."
+     },
+     {
+      "minute": "0:25",
+      "quoi": "Vers 6:42, Mo & Krill enchaîne Scorn et Combo dans un couloir latéral pour sécuriser un kill sur un adversaire trop engagé à droite (354 souls). À 00:31, Holliday est endormie par Naptime (Rem) sur la side lane droite puis achevée par l'Affliction de Pocket ; les commentateurs débattent de l'utilité de claquer Affliction pour empêcher Holliday de fuir."
+     },
+     {
+      "minute": "0:39",
+      "quoi": "Vers 7:24, Pocket traverse une side lane puis la caméra suit Mo & Krill (lystic) dans un combat chaotique dans un tunnel sous la mid lane. Il tombe dans la fosse/entrée inférieure, subit des dégâts lourds mais survit grâce à sa résistance et ses soins pendant que deux joueurs s'échangent des kills."
+     },
+     {
+      "minute": "1:03",
+      "quoi": "Paradox (together) bat en retraite avec très peu de vie vers le Tier 1 Guardian allié et survit grâce au bouclier et au soin de Rem (Tag Along) combinés à la protection du Guardian."
+     },
+     {
+      "minute": "1:11",
+      "quoi": "Vers 12:00, combat autour du premier Unstable Rift en caméra Violet (ABL). Buff Enjoyers tente de contester mais subit le contre-engage : Violet pose Still Life et déploie Abstract Landscape, encaisse le Combo de Mo & Krill sans mourir car l'ennemi manque de dégâts, puis recule pour poke avec Living Ink."
+     },
+     {
+      "minute": "1:40",
+      "quoi": "Vers 12:21, Grey Talon s'avance sur l'Unstable Rift pour contester mais tombe rapidement. En vue aérienne, Leviathan sécurise l'Unstable Rift (100% à 99% puis capturé) avec une série de kills de Pocket ; les renforts tardifs de Buff Enjoyers par la gauche doivent reculer."
+     },
+     {
+      "minute": "1:56",
+      "quoi": "Vers 13:22, le graphique de net worth apparaît (sommet à 17,3k souls, bas à 8,4k souls). Le commentateur souligne que Mirage (obikym) est très pauvre et explique que lorsqu'il est derrière, Mirage ne peut pas revenir par la jungle car il est très mauvais pour vider les camps. À 02:02, Lady Geist prend un kill autour de la mid lane et monte sur les toits."
+     },
+     {
+      "minute": "2:19",
+      "quoi": "Vers 14:17, Paradox (together) charge Kinetic Carbine et pousse agressivement autour de la mid lane. Les commentateurs parlent de l'importance d'Affliction sur Pocket en late game, puis Paradox se fait gank et achever instantanément par Guided Owl de Grey Talon."
+     },
+     {
+      "minute": "2:30",
+      "quoi": "À 14:30, profitant de ce kill avec long timer malgré un retard de 10k souls, Grey Talon et Buff Enjoyers tournent directement vers le Mid Boss. À 02:44 en vue aérienne du pit, une ult de zone tombe très tôt dans le pit ; le commentateur critique le fait de ne pas annuler le pull."
+     },
+     {
+      "minute": "2:55",
+      "quoi": "Vers 14:55, Violet (ABL) combat dans le tunnel adjacent au Mid Boss, réussit un parry sur Mirage (obikym) pour le punir avec l'aide de Billy. Pocket place une Affliction à trois suivie d'un double Chain Gang de Billy, forçant Buff Enjoyers à abandonner le pit et reculer."
+     },
+     {
+      "minute": "3:13",
+      "quoi": "Vers 16:40, Holliday guette dans une ruelle près de l'urne. Paradox (together) charge Kinetic Carbine, traverse l'entrée et réalise un Paradoxical Swap sur Grey Talon (cible clé) en plein dunk d'urne. À 03:37, Paradox achète Shadow Weave (3 400 souls) au magasin pendant que Pocket atteint 22k souls et 9 kills de suite."
+     },
+     {
+      "minute": "3:40",
+      "quoi": "Vers 24:29, Lady Geist pousse le Walker de Buff Enjoyers avec Life Drain tandis que Paige tente de s'échapper avec le Bounce Pad de Holliday. En face, Buff Enjoyers tue Pocket (40 s de mort) mais Mo & Krill (lystic) effectue un deep dive avec Burrow sous le Walker ennemi, se fait silence et coincer contre le mur, avant de réussir à s'enfuir."
+     },
+     {
+      "minute": "4:28",
+      "quoi": "Vers 25:15, Lady Geist (sanya_snper) contre-attaque dans les escaliers, encaisse un Curse et un focus ennemi, déclenche Life Drain et tue Mo & Krill (sans soutien). Les commentateurs notent la puissance de Lady Geist sur ses procs de Mystic Reverb, puis Mirage empile ses marques (Djinn's Mark) jusqu'à ce que Rem rejoigne Lady Geist avec Tag Along pour retourner le fight et éliminer Mirage."
+     }
+    ]
+   },
+   {
+    "debut": 300,
+    "fin": 600,
+    "modele": "gemini-helium",
+    "resume": "L'extrait couvre la fin de la première manche et le début de la deuxième manche de la finale EU Night Shift #69 entre Leviathan et Buff Enjoyers. Dans la game 1, Leviathan maintient une pression continue grâce à des combats coordonnés (Abstract Landscape de Violet dans un couloir fermé, Kinetic Carbine et Time Wall de Paradox, vagues qui écrasent la base) puis plonge directement sur l'Archmother sans attendre le Rejuvenator, profitant de la survie de Billy via Divine Barrier et le soin de Rem. Les commentateurs rappellent qu'en fin de partie il faut tuer les défenseurs avant de finir le Patron afin d'éviter un saut d'immortalité. En game 2, l'early game est beaucoup plus disputé : Violet réalise une rotation clé en mid lane avec Still Life pour stabiliser et laisser Warden farmer seul, tandis que les commentateurs insistent sur le contrôle des waves avant 5:00 pour bloquer la zipline adverse. Les escarmouches suivantes montrent l'importance du parry, de la patience derrière un mur avec Abrams contre Paradox, de la lecture du swap de Paradox, des dangers d'un dive sous Walker contre l'ult défensif de Paige, et de la communication après un sort de zone défensif comme Affliction de Pocket.",
+    "deroule": [
+     {
+      "minute": "5:00",
+      "quoi": "Fin de la game 1 devant la base de Buff Enjoyers : Silver met trois marques sur Lady Geist qui s'échappe avec de l'avance. Les commentateurs expliquent que Buff Enjoyers gagnent du temps et retardent le push pendant que Billy entre dans le fight."
+     },
+     {
+      "minute": "5:15",
+      "quoi": "Dans un bâtiment/couloir latéral, Violet pose Abstract Landscape près de Pocket et d'ennemis regroupés. Le suivi avec un contrôle endort et achève plusieurs joueurs dont Paige et Mo & Krill, laissant Leviathan dominer totalement le killfeed."
+     },
+     {
+      "minute": "5:25",
+      "quoi": "Sur la rue extérieure, Paradox charge Kinetic Carbine et pose Time Wall face aux défenseurs à bas PV. Billy se retrouve encerclé et se prend un lasso désespéré de Holliday pour couper ses dégâts ; il meurt vers 05:42 après un trade trouvé sur une marque."
+     },
+     {
+      "minute": "5:45",
+      "quoi": "Pocket pousse dans le bâtiment vers la base de Buff Enjoyers en utilisant Barrage et Flying Cloak. Les commentateurs soulignent que les énormes vagues de sbires qui s'écrasent dans la base vont détruire les side guardians si personne ne les défend."
+     },
+     {
+      "minute": "5:59",
+      "quoi": "Billy et Leviathan plongent directement dans la base de Buff Enjoyers autour de l'Archmother sans attendre le Rejuvenator. Billy place Chain Gang sur deux cibles en attrapant Mo & Krill, qui manque trop de tankiness face au retard de souls."
+     },
+     {
+      "minute": "6:12",
+      "quoi": "Billy encaisse un gros burst sur l'Archmother mais remonte instantanément grâce à Divine Barrier et au soin de Rem. Il continue de plonger profondément dans la backline adverse."
+     },
+     {
+      "minute": "6:25",
+      "quoi": "Buff Enjoyers défendent jusqu'à la dernière seconde autour de l'Archmother malgré un énorme retard en souls (170k contre 119k). Les commentateurs expliquent qu'il faut absolument prendre les kills pour empêcher les défenseurs de sauter sur le Patron et de le rendre immortel."
+     },
+     {
+      "minute": "6:40",
+      "quoi": "Violet frappe et nettoie autour de l'Archmother pendant que Leviathan termine les derniers défenseurs et détruit le Patron à 06:50. L'écran de transition à 06:56 affiche la victoire de Leviathan 1-0 contre Buff Enjoyers."
+     },
+     {
+      "minute": "7:04",
+      "quoi": "Début de la game 2 vers 1:54 de jeu : Warden évolue sur sa lane. Les commentateurs insistent sur l'importance de prendre un bon départ contre Leviathan, présentée comme la meilleure équipe d'early game en Europe. À 07:08, Infernus se fait parry près des escaliers et meurt rapidement."
+     },
+     {
+      "minute": "7:15",
+      "quoi": "Silver joue agressivement sur la mid lane vers 2:10 en utilisant l'autel à bougies et les camions comme couverts pour poke. Les commentateurs avertissent que Paige est très forte dans les premiers niveaux et qu'aller chercher ce duel est risqué."
+     },
+     {
+      "minute": "7:38",
+      "quoi": "Violet tourne sur la mid lane vers 2:31 et pose Still Life pour stabiliser la pression. Les commentateurs saluent cette rotation qui permet à Warden de rester seul tranquillement pour nettoyer ses sbires."
+     },
+     {
+      "minute": "7:50",
+      "quoi": "Vers 4:56 de jeu, juste avant l'apparition des bridge buffs à 5:00, Abrams traverse le tunnel latéral. Les commentateurs expliquent que garder les waves poussées empêche la zipline adverse d'arriver au milieu de la carte et rend toute contestation mid très difficile."
+     },
+     {
+      "minute": "7:55",
+      "quoi": "Paradox tient la mid lane à 5:00 avec Time Wall et Kinetic Carbine mais se fait gank juste après une tornade ennemie. Paradox tente un swap sous le Walker ; Silver arrive avec Lycan Curse à 08:06 mais se fait immobiliser et meurt en trade à 08:12."
+     },
+     {
+      "minute": "8:15",
+      "quoi": "Abrams combat dans le tunnel/escalier vers 5:20 et prend un kill proche sur Infernus grâce à un bon parry. Les commentateurs notent que l'équipe adverse ne respecte pas encore assez la force brute du joueur de Violet qui monte à 6 kills."
+     },
+     {
+      "minute": "8:24",
+      "quoi": "Abrams poursuit Mo & Krill près du téléporteur et du théâtre vers 5:40. Malgré un court désarmement, il utilise Seismic Impact par-dessus la structure pour stun et achever Mo & Krill à 08:33, empochant 400 souls de prime."
+     },
+     {
+      "minute": "8:40",
+      "quoi": "Devant Radio Station vers 5:55, Abrams se cache au coin du mur et attend la mêlée lourde de Paradox pour tendre une embuscade. Paradox déclenche son swap mais envoie Abrams dans la mauvaise direction et se fait tuer. Pocket envisage de téléporter puis annule pour rester macro en mid lane."
+     },
+     {
+      "minute": "8:55",
+      "quoi": "Sur la mid lane vers 6:12, Silver active Lycan Curse pour plonger sur Violet très bas en PV jusque sous le Walker ennemi. Paige lâche son ult défensif pour sauver son allié et retourner le dive, tuant Silver à 09:18."
+     },
+     {
+      "minute": "9:21",
+      "quoi": "Juste après la mort de Silver, Violet tombe à son tour à cause d'un Kinetic Carbine tiré par Paradox depuis l'autre quartier jusqu'au T1 mid."
+     },
+     {
+      "minute": "9:28",
+      "quoi": "Abrams combat dans un couloir intérieur vers 6:45 en encaissant face à Mo & Krill et Pocket."
+     },
+     {
+      "minute": "9:38",
+      "quoi": "Pocket saute dans le couloir à 7:00 avec Affliction et Enchanter's Satchel pour sauver Mo & Krill. Même si le sort rate sa cible principale, il repousse brièvement l'ennemi ; par manque de communication, Mo & Krill retourne directement au combat et se fait tuer par Abrams à 09:54."
+     },
+     {
+      "minute": "9:56",
+      "quoi": "Courtes images de fin montrant Infernus, Paige et Silver sous Lycan Curse se repositionnant autour de la mid lane vers 7:10 de jeu."
+     }
+    ]
+   }
+  ]
+ },
+ "fiches": [
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 7:00, l'équipe ennemie amène du surnombre sur la mid lane et ton équipe ne peut pas égaler la rotation.",
+   "conseil": "Recule immédiatement de la mid lane et prends un objectif, une wave ou un camp sur une side lane au lieu de contester en infériorité numérique.",
+   "erreur": "Rester défendre la mid lane à moins de joueurs et donner des kills gratuits.",
+   "passage": "Dit : « Every time Leviathan bring numbers to the mid lane, it just has to be a back off from Buff Enjoyers; they just have to accomplish something else with the macro elsewhere. »",
+   "seconde": 15,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Jeu vers 7:00 (HUD). Buff Enjoyers cède le mid quand Leviathan groupe des joueurs. À copier : oui",
+   "pourquoi": "Contester en surnombre te fait perdre le fight et du tempo sans rien gagner en échange.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 7:06, tu pilotes Guided Owl (Grey Talon) depuis un couloir exposé près de la mid lane et un ou plusieurs ennemis approchent de ta position.",
+   "conseil": "Annule ton Guided Owl immédiatement et replie-toi vers ton équipe ou ton Guardian dès qu'un gank s'engage sur toi.",
+   "erreur": "Tenter de terminer le trajet du Guided Owl alors que les ennemis te chargent déjà.",
+   "passage": "Dit : « The owl is here, but he can't afford to keep it flying, he's being ganked in the main corridor... that is just a free kill. »",
+   "seconde": 16,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Jeu 7:06 : Grey Talon (cosmetical) garde son oiseau en vol dans le couloir principal pendant que les ennemis le gank et meurt gratuitement (kill). À copier : oui",
+   "pourquoi": "Piloter l'oiseau t'immobilise et te laisse sans défense face à un gank rapproché.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Vers 6:42, un adversaire (ici Mirage) s'avance trop loin sur une side lane et passe devant une porte/un couloir où tu peux le surprendre avec Mo & Krill et un allié.",
+   "conseil": "Enchaîne Scorn puis Combo avec ton allié à l'entrée du couloir pour verrouiller et achever la cible avant qu'elle ne puisse fuir.",
+   "erreur": "Hésiter à claquer Combo tant que la cible est encore loin du couloir et la laisser s'échapper.",
+   "passage": "Vu : Mo & Krill déclenche Scorn et Combo en duo sur Mirage dans l'encadrement de porte pour obtenir le kill.",
+   "seconde": 26,
+   "vu": "L'action montre l'utilisation de Scorn puis de Combo avec l'allié à l'entrée du couloir pour verrouiller et achever la cible Mirage qui s'était avancée trop loin.",
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 6:42 : Mo & Krill (lystic) catch Mirage avec Scorn puis Combo près de la side lane droite, rapporte 354 souls. À copier : oui",
+   "pourquoi": "L'engagement excessif de l'ennemi sur le côté lui retire toute échappatoire face au Combo.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 7:24, Holliday est isolée sur la side lane droite après avoir été endormie (Naptime) et risque de s'enfuir avec sa mobilité une fois réveillée.",
+   "conseil": "Utilise ton ult (Affliction de Pocket) pour sécuriser le kill sur Holliday même si cela semble excessif.",
+   "erreur": "Économiser ton ult et laisser Holliday s'échapper vivante de justesse.",
+   "passage": "Dit : « You gotta secure that kill. Holliday is a very scary hero when she starts to slip away from you. »",
+   "seconde": 31,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 7:24 : Holliday (vralc) est endormie près d'un mur par Rem puis touchée par Affliction et achevée par Pocket (empty dreams). Un commentateur estime l'ult non nécessaire, l'autre défend que Holliday est trop dangereuse et fuyante si elle s'échappe. À copier : oui",
+   "pourquoi": "Holliday est une cible très mobile et dangereuse qui peut facilement se sauver si tu économises tes dégâts de finition.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 7:30-8:00, un fight confus éclate sous la mid lane dans un tunnel et tu joues Mo & Krill.",
+   "conseil": "Reste au cœur du tunnel étroit pour absorber les coups et utiliser tes dégâts de zone à bout portant pendant que tes alliés suivent.",
+   "erreur": "Essayer de jouer en terrain ouvert où les héros à distance peuvent t'abattre sans se mettre en danger.",
+   "passage": "Dit : « This kind of chaos though is what Mo & Krill lives for. »",
+   "seconde": 42,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 1,
+   "details": "Jeu ~7:30-8:05 : Mo & Krill (lystic) encaisse plusieurs cibles dans la fosse du tunnel mid avec ses soins/résistances malgré l'échange de deux kills dans la zone. À copier : difficile, demande une bonne gestion du timing de soin et des sorties.",
+   "pourquoi": "Les espaces confinés empêchent les ennemis de te kiter et maximisent la valeur de Mo & Krill.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Vers 8:20, tu joues Paradox et tu sors d'un couloir avec très peu de points de vie alors que ton Tier 1 Guardian est encore debout et qu'un support allié (Rem) est proche.",
+   "conseil": "Replie-toi immédiatement vers la zone de ton Tier 1 Guardian pour temporiser jusqu'à recevoir le bouclier et le soin de Rem (Tag Along).",
+   "erreur": "Fuir dans une direction isolée loin de la tour et de ton support.",
+   "passage": "Dit : « Does get the shield and the heal from Rem and this healthy tier one guardian makes all the difference in a moment like that. »",
+   "seconde": 63,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Jeu ~8:20 : Paradox (together) est très low HP en sortant du tunnel, recule vers son Tier 1 Guardian en bonne santé, et reçoit le bouclier et le soin de Rem ce qui lui permet de survivre. À copier : oui",
+   "pourquoi": "Un Tier 1 Guardian encore en bonne santé dissuade les ennemis de plonger et laisse le temps à ton support d'intervenir.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Vers 12:00, l'équipe ennemie pense avoir l'avantage numérique sur l'Unstable Rift et s'apprête à le capturer.",
+   "conseil": "Lance ton contre-engage sur la zone du Rift en posant Still Life puis déploie Abstract Landscape dès que les ennemis s'engagent.",
+   "erreur": "Entrer trop tôt seul sur le Rift avant que ton équipe ne puisse exploiter le contrôle.",
+   "passage": "Vu : Violet déploie Still Life et Abstract Landscape en contre-engage sur le Rift et survit au Combo de Mo & Krill.",
+   "seconde": 71,
+   "vu": "L'action montre le joueur lançant Still Life sur la zone du Rift puis déployant Abstract Landscape lorsque les ennemis s'engagent, confirmant le conseil donné.",
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 11:57-12:12 : Violet (ABL) saute au-dessus du Rift, place Still Life puis Abstract Landscape ; même en se prenant le Combo de Mo & Krill, elle survit au burst. À copier : difficile, demande de timer l'entrée au moment exact du contre-engage d'équipe.",
+   "pourquoi": "Abstract Landscape contrôle toute l'arène du Rift et punit le regroupement ennemi qui croit pouvoir sécuriser l'objectif facilement.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Violet",
+   "type": "principe",
+   "situation": "Vers 12:10, tu viens d'encaisser le Combo ennemi avec Violet pendant que ton Abstract Landscape est actif sur l'Unstable Rift et que ta vie est entamée.",
+   "conseil": "Recule immédiatement à mi-distance sur la périphérie du Rift et continue de harceler les ennemis avec Living Ink.",
+   "erreur": "Rester au corps à corps sans PV et offrir un kill qui annulerait la pression de ton ult.",
+   "passage": "Vu : Violet se désengage en bordure de l'arène après l'ult et continue de tirer Living Ink depuis la sécurité.",
+   "seconde": 82,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Jeu 12:10-12:20 : Après le Combo, Violet (ABL) prend de la distance vers l'arrière et maintient une pression constante à l'aide de Living Ink pendant que Leviathan garde la zone. À copier : oui",
+   "pourquoi": "Une fois ton ult lancé et les contrôles ennemis encaissés, ta survie à distance garantit des dégâts continus.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 12:21, l'équipe ennemie contrôle déjà l'Unstable Rift proche de 100 % et les renforts de ton équipe sont encore en route sur le côté.",
+   "conseil": "Ne monte pas contester le Rift seul avec un personnage fragile (comme Grey Talon) ; replie-toi avec tes alliés dès que l'objectif est déjà sécurisé.",
+   "erreur": "S'approcher pour défendre un objectif à 99% sans dégâts suffisants ni coéquipiers prêts à suivre.",
+   "passage": "Dit : « Cosmetical steps up to the play, but he surely can't play the Rift for long... Rift's gonna be secured for Leviathan... gonna have to back off. »",
+   "seconde": 100,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 3,
+   "details": "Jeu 12:21-12:36 : Grey Talon (cosmetical) s'avance seul et meurt vite ; le renfort à gauche arrive quand Leviathan sécurise l'Unstable Rift (100%) et est forcé de reculer après la mort de ses coéquipiers. À copier : oui",
+   "pourquoi": "Donner des kills un par un sur un objectif déjà perdu creuse davantage l'écart d'or et d'expérience.",
+   "phase": "milieu",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 13:22, tu joues Mirage et tu te retrouves nettement derrière au tableau de net worth (dernier autour de 8,4k souls contre 17,3k souls pour le joueur le plus riche).",
+   "conseil": "Évite de miser sur les camps de jungle pour rattraper ton retard avec Mirage ; privilégie les waves sécurisées et la présence en équipe.",
+   "erreur": "Partir farmer les camps neutres pendant plusieurs minutes avec Mirage en espérant revenir en solo.",
+   "passage": "Dit : « This is what happens to Mirage when you fall behind: you really just cannot do jungle camps on this hero. You are absolutely booty cheeks at farming the jungle. »",
+   "seconde": 116,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "Jeu 13:22 : Net worth affiché montrant Mirage (obikym) en bas à 8,4k souls. Les commentateurs expliquent clairement qu'il est incapable de clear la jungle rapidement. À copier : oui",
+   "pourquoi": "Mirage est extrêmement lent à vider les camps de jungle, ce qui te fait perdre du temps et aggrave ton retard.",
+   "phase": "milieu",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Vers 14:20, tu joues Paradox devant au score et tu t'avances agressivement autour de la mid lane alors que Grey Talon ennemi a son Guided Owl prêt.",
+   "conseil": "Ne charge pas Kinetic Carbine à découvert pour chasser sur la mid lane sans connaître la position des ennemis ni le cooldown du Guided Owl.",
+   "erreur": "Jouer seul et trop avancé sur la mid lane par excès de confiance quand l'équipe mène.",
+   "passage": "Dit : « Here's a gank for Together, he got aggressive around the mid lane, but the bird was ready and it's an instant punish. »",
+   "seconde": 139,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Jeu 14:20-14:29 : Paradox (together) avance agressivement sur la mid lane, se fait gank et achever instantanément par Guided Owl (cosmetical), offrant un long timer de mort et l'opportunité du Mid Boss aux adversaires (alors à -10k souls). À copier : oui",
+   "pourquoi": "Une seule mort de carry ou d'initiateur en milieu de partie suffit à rendre un objectif majeur comme le Mid Boss.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 14:35, ton équipe accuse un retard important (environ 10k souls) et vient de tuer un adversaire clé avec un long timer de réapparition.",
+   "conseil": "Tourne immédiatement vers le Mid Boss avec ton équipe pour tenter un call décisif et relancer la partie.",
+   "erreur": "Retourner farmer ses lanes ou back dépenser quelques souls alors que l'adversaire principal est mort.",
+   "passage": "Dit : « Relatively long timer there, 10k soul deficit against them, what do Buff Enjoyers want to do with this? They're going to the Mid Boss. »",
+   "seconde": 154,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 3,
+   "details": "Jeu 14:35-14:43 : Après avoir éliminé Paradox (together) près du mid, Buff Enjoyers (-10k souls) se regroupe directement dans le pit du Mid Boss. À copier : oui",
+   "pourquoi": "Un retard de 10k souls ne se comble rarement qu'en farmant passivement ; un Mid Boss volé sur une fenêtre d'avantage numérique inverse la dynamique.",
+   "phase": "milieu",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 14:50, ton équipe attaque le Mid Boss et un ult de zone massif adverse est déclenché très tôt dans le pit.",
+   "conseil": "Annule le Mid Boss immédiatement et quitte le pit pour gérer le fight à l'extérieur ou reculer sans encaisser l'ult.",
+   "erreur": "Forcer le Mid Boss en encaissant les ults adverses dès l'ouverture.",
+   "passage": "Dit : « Early ultimate on the pit, you gotta cancel! »",
+   "seconde": 170,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "Jeu 14:50 : Lors du pull du Mid Boss par Buff Enjoyers, un ult de zone violet/bleu tombe tôt sur le pit ; le commentateur critique la décision de rester/ne pas annuler. À copier : oui",
+   "pourquoi": "Rester dans le pit sous un gros ult de zone t'expose à te faire enfermer et décimer entre les dégâts du boss et des ennemis.",
+   "phase": "milieu",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Violet",
+   "type": "mecanique",
+   "situation": "Vers 14:58, tu défends le couloir menant au Mid Boss contre un ennemi (ici Mirage) qui s'approche au corps à corps avec tes alliés proches.",
+   "conseil": "Anticipe le coup de mêlée et déclenche ton parry pour immobiliser la cible et permettre à tes alliés (ici Billy) de l'achever.",
+   "erreur": "Paniquer au corps à corps et reculer sans punir un coup de mêlée prévisible.",
+   "passage": "Dit : « Gets the parry onto Obikym, that's gonna punish him! »",
+   "seconde": 178,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "Jeu 14:58 : Violet (ABL) place un parry propre sur Mirage (obikym) dans le couloir étroit du Mid Boss avant l'arrivée de Billy pour le mettre hors d'état de nuire. À copier : difficile, demande de lire le timing de mêlée adverse sous pression.",
+   "pourquoi": "Un parry réussi ouvre une fenêtre de stun et de dégâts gratuits énorme dans un espace étroit.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Vers 15:07, l'équipe ennemie est regroupée dans un couloir étroit autour du Mid Boss pit face à Pocket et Billy.",
+   "conseil": "Enchaîne Affliction (Pocket) sur plusieurs joueurs suivie de Chain Gang (Billy) pour repousser tout le monde et sécuriser la zone.",
+   "erreur": "Dépenser ses ults sur un seul ennemi isolé hors de la zone de contestation.",
+   "passage": "Dit : « A three-man Affliction into a double Chain Gang. Buff Enjoyers, they have to retreat away now. »",
+   "seconde": 187,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 15:07 : Leviathan place une Affliction à trois cibles suivie d'un double Chain Gang de Billy, forçant Buff Enjoyers à fuir et abandonner le Mid Boss. À copier : difficile, demande de coordonner les deux ults en même temps dans un goulet.",
+   "pourquoi": "Le cumul des dégâts sur la durée et des chaînes force un désengagement immédiat sous peine de wipe.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Vers 16:45, ton équipe conteste le dépôt de l'urne et le héros clé adverse (ici Grey Talon) défend juste derrière le point de dunk.",
+   "conseil": "Charge Kinetic Carbine pour accélérer et avance vers l'urne, touche ta cible puis lance Paradoxical Swap pour l'isoler vers tes alliés tout en ouvrant le dunk d'urne.",
+   "erreur": "Garder Paradoxical Swap pour une cible tanky en première ligne plutôt que pour le personnage clé derrière.",
+   "passage": "Dit : « What a swap! It gets you right into the urn dunk as well as initiating on arguably the key player here for Buff Enjoyers, Cosmetical. »",
+   "seconde": 198,
+   "vu": "Le joueur charge Kinetic Carbine pour se déplacer rapidement vers l'urne, tire sur sa cible (Grey Talon) et utilise immédiatement Paradoxical Swap pour l'amener vers ses alliés, validant ainsi l'action conseillée.",
+   "theme": "combat",
+   "importance": 3,
+   "details": "Jeu 16:48 : Paradox (together) court avec Kinetic Carbine chargé, franchit le couloir, place Paradoxical Swap sur Grey Talon (cosmetical) et le ramène devant son équipe au moment du dunk d'urne, permettant le kill et le dépôt. À copier : difficile, demande une visée précise et un timing agressif sur le swap.",
+   "pourquoi": "Sortir le carry ou la cible la plus gênante au moment exact du dunk détruit la défense ennemie et assure l'objectif.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Vers 17:00, tu joues Paradox alors que ton équipe domine nettement la partie et que tu disposes déjà de Slowing Hex et d'au moins 3 400 souls.",
+   "conseil": "Utilise Slowing Hex pour clouer les cibles prioritaires après ton initiation puis achète Shadow Weave (3 400 souls) au magasin pour trouver des angles de swap surprises.",
+   "erreur": "Oublier d'acheter des objets d'initiation utilitaire ou de stealth quand tu as une avance confortable.",
+   "passage": "Vu : L'interface indique l'achat de Shadow Weave pour 3 400 souls sur Paradox juste après le fight d'urne et le Slowing Hex sur Grey Talon.",
+   "seconde": 208,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "Jeu ~16:55-17:05 : Paradox (together) applique Slowing Hex sur Grey Talon au fight d'urne et achète Shadow Weave (3 400 souls) immédiatement après. À copier : oui",
+   "pourquoi": "Slowing Hex empêche les cibles agiles de fuir après le swap et Shadow Weave démultiplie ta menace d'initiation invisible quand tu mènes.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 24:29, tu pousses le Walker ennemi avec Lady Geist et les défenseurs tentent de tenir le pied de la structure.",
+   "conseil": "Applique ton harcèlement constant et Life Drain sur les défenseurs proches du Walker pour les forcer à dépenser leurs outils de mobilité (ex. Bounce Pad d'Holliday) et céder la zone.",
+   "erreur": "Plonger aveuglément derrière le Walker sans obliger d'abord les défenseurs à reculer.",
+   "passage": "Vu : Lady Geist draine les défenseurs à l'avant du Walker et les force à battre en retraite via Bounce Pad.",
+   "seconde": 221,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "Jeu 24:29 : Lady Geist (sanya_snper) garde la pression sur le Walker, utilise Life Drain et force Paige à reculer sur un Bounce Pad d'Holliday. À copier : oui",
+   "pourquoi": "Les drains constants obligent l'ennemi à choisir entre mourir sous la tour ou battre en retraite en laissant le Walker sans défense.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 24:45, le Pocket ennemi très en avance (40 s de timer de mort) fuit avec peu de vie près de son propre Walker et tu joues Mo & Krill.",
+   "conseil": "Évalue le coût du deep dive avant de t'enfermer contre le mur sous un Walker ennemi : assure-toi d'avoir une sortie avec Burrow ou le soutien de ton équipe.",
+   "erreur": "Rester tunnel vision pour gratter les derniers dégâts sous les lasers du Walker au lieu de reculer dès que le silence tombe.",
+   "passage": "Dit : « It's a deep dive for Buff Enjoyers... pelted with a pillow up against the wall, I don't know how he got away from this one with the Walker even attacking him. »",
+   "seconde": 239,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 24:45-25:10 : Mo & Krill (lystic) utilise Burrow sous le Walker pour achever Pocket (empty dreams), se fait silence et plaquer au mur sous les lasers du Walker ; le kill tombe mais le plongeon est extrêmement risqué et il s'en sort miraculeusement avec Burrow. À copier : difficile, énorme prise de risque sous Walker ennemi.",
+   "pourquoi": "Même si le kill sur un carry à 40 s de mort vaut cher, mourir immédiatement après annule souvent l'avantage gagné.",
+   "phase": "milieu",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 25:18, tu joues Lady Geist et tu encaisses un Curse ainsi qu'un focus dans un escalier face à Mo & Krill isolé sans renfort immédiat.",
+   "conseil": "Temporise en utilisant Life Drain dès la fin du contrôle pour abattre l'initiateur isolé et profite de tes procs de Mystic Reverb pour punir ceux qui te chargent.",
+   "erreur": "Essayer de fuir en tournant le dos alors que tu peux tenir grâce à Life Drain et punir la cible avancée.",
+   "passage": "Dit : « There's no backup for lystic... lystic's gonna fall. He is super strong here on the Geist if he just plays for these reverbs. »",
+   "seconde": 271,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 25:18-25:30 : Lady Geist (sanya_snper) subit le Curse et le stun, puis lance Life Drain et tue Mo & Krill (lystic) à 25:28 alors qu'aucun ennemi ne couvre l'entrée. À copier : oui",
+   "pourquoi": "Sans backup, un bruiser comme Mo & Krill finit par tomber sous le sustain et les gros procs de dégâts de Lady Geist.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 25:32, tu duels Mirage (avec Lady Geist ou un autre héros) et ses marques de Djinn's Mark commencent à s'empiler dangereusement sur toi.",
+   "conseil": "Recule immédiatement vers ton support (ici Rem avec Tag Along) ou demande un renfort avant que les procs des marques ne t'abattent.",
+   "erreur": "Ignorer le nombre de marques empilées par Mirage et continuer un duel seul à mi-vie.",
+   "passage": "Dit : « The marks are stacking up, they're starting to proc on him for some pretty huge damage, he needs some support to come in, but there it is, heal from the Rem... finally the tables turned onto Obikym. »",
+   "seconde": 285,
+   "vu": null,
+   "theme": "matchup",
+   "importance": 2,
+   "details": "Jeu 25:32-25:43 : Lady Geist (sanya_snper) tombe bas en vie sous les procs de marques de Mirage (obikym), puis Rem (saint) arrive avec le soin de Tag Along juste à temps pour retourner le duel et achever Mirage. À copier : oui",
+   "pourquoi": "En combat prolongé, l'accumulation des marques de Mirage déclenche d'énormes pics de dégâts qui peuvent retourner même un héros fed.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton équipe est derrière en souls, un allié à bas PV (comme Lady Geist) s'échappe avec plusieurs marques sur lui et le reste de ton équipe est encore en train de se replacer devant ta base.",
+   "conseil": "Montre-toi brièvement à distance sûre pour retarder l'avancée adverse et absorber de la pression sans mourir. Recule dès que les ennemis te focalisent pour gagner du temps jusqu'au retour complet de ton équipe.",
+   "erreur": "Abandonner totalement l'espace sans contester ou au contraire s'avancer jusqu'à mourir seul avant l'arrivée des alliés.",
+   "passage": "Dit : \"they're buying time, they're delaying this actual take\"",
+   "seconde": 300,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 1 vers 23:00-23:20 : Silver pose trois marques sur Lady Geist qui est trop loin devant pour être achevée, puis les coéquipiers de Buff Enjoyers se montrent légèrement pour ralentir l'engagement de Leviathan pendant que les leurs reviennent en vie. À copier : oui",
+   "pourquoi": "Cela retarde la prise de position ou d'objectif ennemie et permet à tes alliés de se regrouper.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "Violet",
+   "type": "principe",
+   "situation": "Des ennemis sont regroupés dans une pièce ou un couloir fermé près de leur base en fin de partie (ici vers 23:25 de jeu).",
+   "conseil": "Pose Abstract Landscape dans l'espace confiné pour enfermer la zone de fuite et permettre à tes alliés d'enchaîner un contrôle (comme un sleep de Rem). N'entre pas seul au corps à corps si tes contrôles alliés ne sont pas prêts.",
+   "erreur": "",
+   "passage": "Vu : Violet pose Abstract Landscape dans la salle où sont regroupés les ennemis.",
+   "seconde": 315,
+   "vu": "L'action montre le joueur utilisant la compétence dans l'espace confiné, ce qui bloque et désoriente les adversaires, permettant aux coéquipiers d'enchaîner leurs sorts de contrôle.",
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 1 à 05:15 : Violet place Abstract Landscape dans la salle où se trouve Pocket avec plusieurs ennemis, ce qui prépare le sleep de suivi et fait tomber Paige et Mo & Krill à la chaîne. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Combat d'équipe en fin de partie à moyenne portée devant la base ennemie contre des cibles affaiblies.",
+   "conseil": "Charge Kinetic Carbine pour conserver ta vitesse de déplacement et place Time Wall sur le couloir de fuite ou face aux tirs ennemis, puis relâche ton tir chargé. Décroche immédiatement si un ennemi se rapproche pour te stun.",
+   "erreur": "",
+   "passage": "Vu : Paradox charge Kinetic Carbine et pose Time Wall devant la base ennemie.",
+   "seconde": 325,
+   "vu": "Le joueur charge Kinetic Carbine tout en se déplaçant, place un mur temporel (Time Wall) pour bloquer les tirs et les ennemis, puis tire. Il bat en retraite immédiatement après avoir été étourdi par un ennemi.",
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 1 à 05:25 : Paradox avance avec Kinetic Carbine chargé devant la base ennemie, pose Time Wall pour bloquer la zone et enchaîne sur la backline adverse déjà basse en vie. À copier : difficile, demande de gérer la charge et le placement du mur en plein chaos.",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu n'as presque plus de vie devant ta base, tu es encerclé en train de perdre le combat et ton contrôle majeur (comme Spirit Lasso) est encore disponible.",
+   "conseil": "Lance ton contrôle en désespoir de cause sur l'agresseur le plus proche pour bloquer les dégâts entrants sur toi et tenter d'emporter un kill. N'attends pas de mourir sans l'avoir cliqué.",
+   "erreur": "Garder son sort majeur en recharge de panique et mourir sans le lancer.",
+   "passage": "Dit : \"the lasso now just has to be thrown out in desperation... just to stop the incoming damage against him\"",
+   "seconde": 337,
+   "vu": null,
+   "theme": "combat",
+   "importance": 1,
+   "details": "Jeu 1 à 05:37 : alors que Billy va tomber encerclé par les joueurs de Leviathan, Holliday lâche son lasso pour couper la pression entrante ; Billy finit par mourir à 05:42 après le déclenchement d'une marque ennemie. À copier : oui",
+   "pourquoi": "Cela stoppe temporairement les dégâts entrants contre toi et te laisse une dernière chance de trade.",
+   "phase": "fin",
+   "etat": "derriere"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton équipe vient de gagner un fight décisif devant la base ennemie et de grosses vagues de sbires s'écrasent contre leurs side guardians.",
+   "conseil": "Pousse immédiatement vers la base ennemie pour profiter des vagues au lieu de te disperser en jungle ou de rentrer à la fontaine. Force les derniers survivants ennemis à défendre les structures sous pression.",
+   "erreur": "Ne pas convertir une victoire de fight en poussant directement avec les vagues.",
+   "passage": "Dit : \"waves crashing on the Buff Enjoyers base, that huge wave is going to do serious damage to those side guardians\"",
+   "seconde": 345,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Jeu 1 à 05:45 : Pocket remonte le bâtiment mid pendant que des vagues énormes frappent la base de Buff Enjoyers, mettant les side guardians en danger critique. À copier : oui",
+   "pourquoi": "Les grosses vagues qui s'écrasent dans la base infligent de lourds dégâts aux side guardians si personne ne vient les nettoyer.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton équipe possède une avance massive en souls et plusieurs ennemis manquent de tankiness vers 24:20 de jeu alors que la base ennemie est ouverte.",
+   "conseil": "Ne perds pas de temps à faire le Mid Boss pour le Rejuvenator si tu peux directement forcer l'Archmother. Engage la base immédiatement et utilise un contrôle de zone (comme Chain Gang) sur le frontline adverse trop faible pour encaisser.",
+   "erreur": "Temporiser inutilement autour du Mid Boss quand la partie peut être terminée immédiatement.",
+   "passage": "Dit : \"I mean the rejuvs are going to be out, but they don't need them... Mo just does not have the tankiness in a game state as brutal as this one\"",
+   "seconde": 359,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 3,
+   "details": "Jeu 1 à 05:59 : Leviathan mène largement (166k contre 118k). Au lieu d'attendre le Rejuvenator qui va apparaître, ils entrent dans la base ; Billy attrape Mo & Krill avec Chain Gang et le burst passe instantanément grâce à l'écart d'équipement. À copier : oui",
+   "pourquoi": "Avec un tel avantage de souls, les ennemis n'ont pas la tankiness nécessaire et tu n'as pas besoin du Rejuvenator pour conclure.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton engageur frontline (comme Billy) plonge profondément dans la backline ennemie pendant un siège de base et subit tout le focus adverse.",
+   "conseil": "Investis tes boucliers et soins d'équipe (comme Divine Barrier et le soin de Rem) sur lui pour absorber le premier burst et lui permettre de continuer à perturber la backline. Arrête de le suivre s'il s'isole trop loin sans cooldowns défensifs.",
+   "erreur": "",
+   "passage": "Dit : \"putting a lot of damage back onto overseas Billy, but the divine barrier, the heal from Rem, he is right back fighting fit\"",
+   "seconde": 372,
+   "vu": "L'action montre l'équipe utilisant des compétences de bouclier et de soin sur Billy qui plonge dans la backline ennemie pour absorber les dégâts pendant le siège de base.",
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 1 à 06:12 : Billy descend fortement en PV sous le feu de Buff Enjoyers près de l'Archmother, mais Divine Barrier combiné au soin de Rem le remet immédiatement en état de combattre et d'occuper l'arrière-ligne. À copier : oui",
+   "pourquoi": "",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Ton équipe se trouve dans la base ennemie en train de frapper l'Archmother (Patron) alors que des défenseurs ennemis sont encore debout.",
+   "conseil": "Tue d'abord les défenseurs ennemis autour de la zone au lieu de taper uniquement l'Archmother. Ne reprends le focus sur la structure qu'une fois que plus aucun adversaire ne peut sauter dessus.",
+   "erreur": "Tunnel-vision la barre de vie du Patron en ignorant les défenseurs ennemis vivants.",
+   "passage": "Dit : \"you need to get the kills though in fairness, like you really can't end unless you get the kills because people will just jump in at the last second on the Patron and make it immortal\"",
+   "seconde": 402,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 3,
+   "details": "Jeu 1 à 06:42 : Leviathan sécurise les kills autour de la fosse avant de finir l'Archmother à 06:50, empêchant tout retournement par invulnérabilité temporaire du Patron. À copier : oui",
+   "pourquoi": "Sans les kills, un défenseur ennemi peut sauter à la dernière seconde sur le Patron pour le rendre immortel et retourner la partie.",
+   "phase": "fin",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "En tout début de partie (1:56 jeu), un adversaire force un duel au corps à corps dans un couloir étroit ou près d'un escalier.",
+   "conseil": "Surveille son animation de mêlée pour placer un parry et punis-le aussitôt avec ton allié tant qu'il est étourdi. Ne t'engage pas seul sans moyen de fuite si l'adversaire tient encore son parry prêt.",
+   "erreur": "Frapper en mêlée de façon prévisible en début de game et se faire parry.",
+   "passage": "Vu : vraic se fait parry et tombe rapidement vers 1:56 en jeu 2.",
+   "seconde": 428,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "Jeu 2 à 07:08 : Infernus s'avance trop près, se fait parry puis stun vers 1:56 et meurt instantanément sur le focus adverse. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "En early game (vers 2:10 jeu) sur la mid lane, tu affrontes une Paige presque pleine vie qui tient sa position.",
+   "conseil": "Ne force pas un trade profond en solo contre une Paige dans les premiers niveaux. Joue autour des couverts (autel, camions) pour poke proprement et recule dès qu'elle te renvoie la pression.",
+   "erreur": "Forcer un trade profond dans son camp en early game par excès d'agressivité.",
+   "passage": "Dit : \"Paige so strong in the early levels though, I don't know if you want that smoke\"",
+   "seconde": 440,
+   "vu": null,
+   "theme": "matchup",
+   "importance": 2,
+   "details": "Jeu 2 à 07:15-07:32 : Silver avance loin sur la mid lane à 2:10 pour tenter de punir, mais les commentateurs préviennent que Paige est très forte en early game et qu'il ne faut pas chercher ce duel de front. À copier : oui",
+   "pourquoi": "Paige est particulièrement forte dans les premiers niveaux et gagne les duels directs.",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "Violet",
+   "type": "principe",
+   "situation": "Vers 2:31 de jeu, un allié sur la mid lane (comme Warden) subit une forte pression adverse et risque de perdre sa lane.",
+   "conseil": "Fais une rotation rapide vers la mid lane et pose Still Life pour stabiliser la zone et couper l'agression ennemie. Une fois la pression calmée et la wave gérée, laisse ton allié seul pour qu'il nettoie les sbires sans partager les souls.",
+   "erreur": "Laisser son midlaner se faire écraser en early game sans intervenir.",
+   "passage": "Dit : \"that's a big rotation that stabilizes a bit of an issue for them, and honestly Warden, he's going to be pretty alright being alone here\"",
+   "seconde": 458,
+   "vu": null,
+   "theme": "lane",
+   "importance": 3,
+   "details": "Jeu 2 à 07:38 : Violet intervient sur la mid lane à 2:31 avec Still Life pour stopper l'avancée adverse ; Warden peut ensuite farmer et clear la vague seul en toute sécurité. À copier : oui",
+   "pourquoi": "Cette rotation rapide règle le problème de pression sur la lane et permet à Warden de tenir seul ensuite.",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 4:56 de jeu, juste avant l'apparition des bridge buffs de 5:00, alors que les équipes se préparent à contester autour de la mid lane.",
+   "conseil": "Pousse les waves loin devant avant de tourner sur la carte pour empêcher la zipline ennemie d'arriver jusqu'au milieu. Garde ce contrôle de vague avant de jouer les objectifs ou les ganks autour du mid.",
+   "erreur": "Tourner pour des buffs ou des combats sans pousser sa vague d'abord.",
+   "passage": "Dit : \"keeps the waves out and denies that blue zipline from really ever coming towards the mid map, it's going to make playing for anything around the mid lane a serious difficulty\"",
+   "seconde": 471,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Jeu 2 à 07:51 : les commentateurs soulignent que garder les waves poussées sur la mid lane bloque la zipline bleue hors du centre de la carte, ce qui complique gravement toutes les prises de position adverses autour du mid à 5:00. À copier : oui",
+   "pourquoi": "Si la zipline ennemie ne peut jamais atteindre le milieu de la carte, l'adversaire a beaucoup plus de mal à jouer quoi que ce soit autour de la mid lane.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu joues Paradox en mid lane vers 5:00 de jeu et tu te fais gank juste après une tornade ennemie.",
+   "conseil": "Pose immédiatement Time Wall pour bloquer la ligne des agresseurs et cherche à ramener un adversaire vers ton Walker si tu es piégée. Replie-toi vers ton camp dès que possible au lieu de rester exposée sur la glace ou au centre de la rue.",
+   "erreur": "",
+   "passage": "Vu : Paradox pose Time Wall et tente d'utiliser le Walker pour survivre au gank à 5:00.",
+   "seconde": 476,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 2 à 07:55-08:11 : Paradox place Time Wall puis tente de ramener l'ennemi sous son Walker pendant le gank à 5:00 ; elle tombe finalement isolée, même si Silver se fait également punir en trade. À copier : difficile, demande de réagir très vite au gank.",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 5:10 de jeu, un adversaire (ici le joueur de Violet) est en grosse série de kills et proche de la meilleure richesse du serveur.",
+   "conseil": "Respecte sa supériorité brute en équipement avant de plonger en solo dans son camp pour forcer un trade. N'engage qu'en supériorité numérique ou avec un suivi garanti.",
+   "erreur": "Sous-estimer les dégâts et la résistance d'un adversaire feed en début de partie.",
+   "passage": "Dit : \"doesn't respect the raw strength on Hoot who's about to be on a 6-kill streak, near the top net worth on the server\"",
+   "seconde": 486,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 2 à 08:06-08:14 : Silver s'engage vers la mid lane et finit par mourir à 08:12 sans respecter la force brute du joueur de Violet en série de 6 kills. À copier : oui",
+   "pourquoi": "L'écart d'équipement sur le joueur le plus riche de la partie rend le duel très défavorable.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Un ennemi affaibli (ici Mo & Krill) fuit vers le téléporteur et la sortie d'un bâtiment vers 5:40 de jeu après t'avoir brièvement désarmé.",
+   "conseil": "Poursuis-le en coupant l'angle par les airs puis lâche ton ult de zone (comme Seismic Impact sur Abrams) pour le stun et finir le kill avant qu'il ne s'échappe. Abandonne la chasse si des renforts ennemis arrivent sur ta position.",
+   "erreur": "",
+   "passage": "Vu : Abrams poursuit Mo & Krill jusqu'à l'extérieur du théâtre et place son ult pour stun et sécuriser le kill.",
+   "seconde": 505,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 2 à 08:24-08:36 : Abrams poursuit Mo & Krill hors du théâtre malgré le désarmement, saute et place Seismic Impact pour le stun et récupérer le kill (+400 souls). À copier : difficile, demande de bien anticiper la trajectoire de fuite.",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues un duelliste mêlée (comme Abrams) près d'un angle de bâtiment vers 5:55 de jeu et un ennemi s'approche sans t'avoir repéré.",
+   "conseil": "Attends discrètement derrière l'angle de mur et laisse la cible lancer sa mêlée lourde ou s'avancer pour placer un parry ou une embuscade gratuite. Ne tire pas de loin en avance sous peine de révéler ta présence.",
+   "erreur": "Se dévoiler trop tôt avant que la cible ne soit à portée de punition.",
+   "passage": "Dit : \"maybe doesn't realize that Abrams has snuck behind him, waits for the heavy box, great bait from Lystic\"",
+   "seconde": 520,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Jeu 2 à 08:40-08:45 : Abrams reste collé à l'angle devant Radio Station, ne se montre pas et attend le coup lourd de Paradox pour punir instantanément. À copier : oui",
+   "pourquoi": "L'effet de surprise te permet d'appâter une mêlée lourde et d'obtenir l'ouverture idéale.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu es Paradox prise au corps à corps par un bruiser comme Abrams près de Radio Station vers 6:00 de jeu.",
+   "conseil": "Vérifie dans quelle direction tu vas échanger les positions avant de lancer Paradoxical Swap. Ne swap jamais ton agresseur vers ton côté de fuite au risque de l'emmener là où il veut aller et de te retrouver piégée.",
+   "erreur": "Cliquer Paradoxical Swap dans la panique sans vérifier les directions résultantes.",
+   "passage": "Dit : \"the swap is taking him the opposite direction than he wants to go\"",
+   "seconde": 526,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 2 à 08:46-08:50 : Paradox déclenche son swap mais envoie Abrams dans la direction opposée à ce qu'elle souhaite, ce qui lui coûte le duel et le kill. À copier : oui",
+   "pourquoi": "Un swap mal orienté déplace la cible vers une position avantageuse et te laisse sans issue.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 6:00 de jeu, un coéquipier est pris en embuscade et tombe dans un 1v1 sur une lane voisine alors que tu es en mid lane.",
+   "conseil": "Annule ton téléport si le combat est déjà perdu et reste sur ta lane pour prendre le farm et maintenir la pression macro au mid. Garde tes rotations pour des combats encore gagnables.",
+   "erreur": "Se téléporter trop tard sur un combat déjà terminé et perdre du temps ainsi que la pression de sa lane.",
+   "passage": "Dit : \"teleport in from Obekim considered, just going to macro up and play the mid lane instead\"",
+   "seconde": 531,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Jeu 2 à 08:51 : Pocket envisage de téléporter pour aider après la mort de Paradox devant Radio Station, puis choisit finalement de rester macro sur la mid lane. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vers 6:15 de jeu, tu poursuis un ennemi à bas PV jusque devant son Walker avec ton ult agressif (comme Lycan Curse sur Silver) alors que son support Paige est à proximité.",
+   "conseil": "Anticipe l'ult défensif de Paige et les dégâts du Walker avant de t'enfoncer. Décroche aussitôt que Paige claque son ult défensif pour éviter de te faire retourner le dive.",
+   "erreur": "Poursuivre un dive trop profond sous structure sans compter l'ult défensif du support ennemi.",
+   "passage": "Dit : \"Paige ult has to come out, just defensive, but is he going to get him out... Silver is going to struggle to find this dive\"",
+   "seconde": 543,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 2 à 09:03-09:18 : Silver continue à forcer le dive sous Walker sur Violet sous Lycan Curse ; Paige utilise son ult défensif et le gun buff, et Silver finit par tomber sous la structure à 09:18. À copier : oui",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Un adversaire très bas en vie se croit en sécurité près de son T1 mid (vers 6:30 de jeu) alors que tu disposes d'un angle long depuis un quartier voisin.",
+   "conseil": "Charge Kinetic Carbine et vérifie la ligne de vue traversant la carte pour punir la cible qui recule en ligne droite. Relâche seulement si aucun mur ni sbire ne coupe le tir.",
+   "erreur": "",
+   "passage": "Dit : \"Kinetic Carbine from all the way downtown to the mid T1\"",
+   "seconde": 564,
+   "vu": null,
+   "theme": "combat",
+   "importance": 1,
+   "details": "Jeu 2 à 09:21-09:26 : Paradox élimine Violet juste après son duel contre Silver grâce à un tir de Kinetic Carbine envoyé depuis l'autre quartier jusqu'au T1 mid. À copier : difficile, demande une excellente visée et lecture de ligne de vue à très longue distance.",
+   "pourquoi": "",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Un allié (comme Mo & Krill) est coincé à très bas PV dans un couloir étroit face à plusieurs ennemis vers 7:00 de jeu.",
+   "conseil": "Utilise ton sort de zone (comme Affliction) pour repousser les ennemis et acheter une fenêtre de fuite à ton allié, même sans toucher parfaitement ta cible. Communique-lui aussitôt de fuir et de ne surtout pas réengager.",
+   "erreur": "Réengager immédiatement avec peu de vie juste après qu'un allié vient de claquer ses sorts pour te sauver.",
+   "passage": "Dit : \"if anything the job's still done, he kept them away, he kept Overseas alive for a second, but the communication might not have been there, Overseas goes right back in\"",
+   "seconde": 578,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Jeu 2 à 09:38-09:54 : Pocket saute dans le couloir avec Affliction puis Enchanter's Satchel pour couvrir Mo & Krill. Même si le sort manque sa cible principale, il repousse les ennemis un court instant, mais Mo & Krill retourne directement au combat par manque de communication et meurt face à Abrams. À copier : oui",
+   "pourquoi": "Même raté, un sort de zone dangereux force les ennemis à reculer et crée une seconde de survie pour l'allié.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  }
+ ]
+}

@@ -75,7 +75,7 @@ Si tu as ta vie et assez de souls pour un objet, passe au Secret Shop le plus pr
 
 Lancez-le quand au moins deux ennemis sont morts et que vos lanes avancent. Si l'ennemi arrive, arrêtez tous de frapper le boss et battez-vous.
 
-**Détails :** Dans 900 parties classées de décembre 2026, rang Ascendant et plus, au moins deux ennemis étaient morts 15 secondes avant la chute du boss dans 85 % des cas. Depuis le 26 novembre 2026, il a moins de vie mais frappe 30 % plus fort. Un tireur est parfois posté au-dessus de la fosse : tuez-le avant de descendre.
+**Détails :** Dans 900 parties classées de décembre 2026, rang Ascendant et plus, au moins deux ennemis étaient morts 15 secondes avant la chute du boss dans 85 % des cas. Depuis le 26 novembre 2026, il a moins de vie mais frappe 30 % plus fort. Un tireur est parfois posté au-dessus de la fosse : tuez-le avant de descendre. Regarde aussi quand leur joueur le plus dangereux revient : MikaelS annonce « Wraith dans 20 secondes », toute l'équipe frappe le boss, et il tombe juste avant son retour.
 
 **Erreur fréquente :** Le commencer seul, ou continuer à le frapper pendant que l'ennemi vous attaque.
 
@@ -87,6 +87,7 @@ Lancez-le quand au moins deux ennemis sont morts et que vos lanes avancent. Si l
 ▶ [C9 Lomein, Paradox (Eternus), 28:22](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1702s)  
 ▶ [C9 Lomein, Paradox (Eternus), 28:56](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1736s)  
 ▶ [Am I washed on Paradox? (MikaelS), 23:23](https://www.youtube.com/watch?v=lxMAHWoHfp0&t=1403s)  
+▶ [Carrydox vs. tilt & sanya_sniper (MikaelS), 28:31](https://www.youtube.com/watch?v=TVcozx4t8NI&t=1711s)  
 
 ## 6. Garder un stun pour protéger le Rejuvenator
 
@@ -519,11 +520,11 @@ Si tu peux arriver à temps, vas-y. Sinon, prends quelque chose de l'autre côt�
 
 ## 32. Attendre le retour de votre joueur le plus riche
 
-*Intermédiaire · Une seule source*
+*Intermédiaire · Plusieurs sources*
 
 S'il vient de mourir, recule et prends ta jungle et tes waves. Repartez tous ensemble quand il revient.
 
-**Détails :** À cinq contre six, un ult de plus en face suffit à retourner un combat, même avec de l'avance. En défense, perdre une structure coûte parfois moins cher qu'y entrer un par un.
+**Détails :** À cinq contre six, un ult de plus en face suffit à retourner un combat, même avec de l'avance. En défense, perdre une structure coûte parfois moins cher qu'y entrer un par un. Annonce le temps qui reste : MikaelS dit « Calico revient dans 10 secondes, on pourra se battre à ce moment-là ».
 
 **Erreur fréquente :** Continuer à attaquer à cinq contre six parce que vous étiez en avance.
 
@@ -531,6 +532,7 @@ S'il vient de mourir, recule et prends ta jungle et tes waves. Repartez tous ens
 
 ▶ [Your END Game Macro SUCKS (DuckFilms), 21:33](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1293s)  
 ▶ [Your END Game Macro SUCKS (DuckFilms), 23:03](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1383s)  
+▶ [Carrydox vs. tilt & sanya_sniper (MikaelS), 33:16](https://www.youtube.com/watch?v=TVcozx4t8NI&t=1996s)  
 
 ## 33. Entrer dans leur base avec une wave
 
@@ -637,7 +639,7 @@ Avec peu de vie, tes compétences en cooldown et des souls en poche, rentre. Si 
 
 Avant un Rift, compare en haut de l'écran les souls, les ults et la vie des deux équipes. Si vous êtes derrière, prends un Walker ou une wave de l'autre côté.
 
-**Détails :** Pousser l'autre côté les oblige à revenir défendre. Même s'ils gagnent le Rift, vous avez pris quelque chose en échange.
+**Détails :** Pousser l'autre côté les oblige à revenir défendre. Même s'ils gagnent le Rift, vous avez pris quelque chose en échange. Si leur jauge arrive à 100 %, pars tout de suite vers une wave : MikaelS le fait au lieu de se battre pour un Rift perdu.
 
 **Erreur fréquente :** Te battre au Rift alors qu'ils ont leurs ults et vous non.
 
@@ -646,6 +648,7 @@ Avant un Rift, compare en haut de l'écran les souls, les ults et la vie des deu
 ▶ [The Complete Violet Guide (Eskay), 18:55](https://www.youtube.com/watch?v=mOyPbucB8NI&t=1135s)  
 ▶ [The Complete Violet Guide (Eskay), 19:10](https://www.youtube.com/watch?v=mOyPbucB8NI&t=1150s)  
 ▶ [How I Think About Macro in Real Time (AndrewChicken), 14:48](https://www.youtube.com/watch?v=d1csS3QTzFU&t=888s)  
+▶ [Did the gun buffs make Paradox better or worse? (MikaelS), 11:55](https://www.youtube.com/watch?v=kjBOEnXk4fk&t=715s)  
 
 ## 40. Regarder la wave du mid avant d'entrer dans leur jungle
 

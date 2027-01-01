@@ -55,11 +55,13 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Un Rejuvenator dure 3 minutes et donne plus de vie aux sbires : 70 % avec un, 100 % avec deux, 130 % avec trois. (probable) [rejuvenator-3-min]
 - Le Patron a deux barres de 12 000 points de vie, qui grandissent avec le temps. Il se soigne de 120 par seconde après 20 secondes sans être attaqué. (probable) [patron-vie]
 - Le coup de pied du Walker revient toutes les 7 secondes et bloque environ 2 secondes ceux qui sont tout près. (probable) [walker-coup-de-pied]
+- Un défenseur qui saute près du Patron au dernier moment peut l'empêcher de mourir. (probable) [patron-defenseurs]
 
 ### Macro
 
 - Après 10 minutes, un joueur plus riche que la moyenne de l'équipe ennemie met plus longtemps à revenir quand il meurt. [retour-plus-riche]
 - Un héros repéré reste affiché 2 secondes sur la minimap ennemie après avoir disparu de la vue. (probable) [minimap-deux-secondes]
+- Une wave gardée loin empêche la zipline ennemie d'avancer vers le milieu de la carte. (probable) [wave-zipline]
 
 ### Héros
 
@@ -100,6 +102,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Paradox : au troisième point, Paradoxical Swap prend tous les ennemis proches de la cible ; un lancer alternatif n'en prend qu'un. [paradox-swap-seul]
 - Mirage : Traveler est annulé par les dégâts, un stun, une immobilisation ou Slowing Hex ; au troisième point, les dégâts ne l'annulent plus. [mirage-traveler-annule]
 - Haze : chaque point de spirit ajoute une demi-balle au chargeur. [haze-spirit-balles]
+- Depuis le 29 novembre 2026, les dégâts de tir de base ont augmenté de 4 %, sauf pour Haze, Holliday, Venator, Vindicta, Warden, Wraith, Vyper, Kelvin, Lady Geist, Abrams et Rat King. [tir-base-plus-4]
 
 ### Objets
 
@@ -165,6 +168,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Mo & Krill : ceux qui gagnent le plus meurent moins et restent dans les combats qui s'enchaînent. (probable) [mo-krill-moins-de-morts]
 - L'ordre des sorts dépend du build : toujours dire pour quel build il vaut. (probable) [ordre-sorts-build]
 - Violet : à très haut rang, 76 % débloquent Living Ink en premier, 16 % Still Life. (probable) [violet-premier-sort]
+- Paradox : à très haut rang, presque tous débloquent Pulse Grenade, puis Kinetic Carbine, puis Time Wall (97 %). [paradox-ordre-sorts]
 
 ### Objets
 
@@ -210,6 +214,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - La wave du mid décide si on peut entrer dans la jungle ennemie : poussée vers eux, on peut ; poussée vers soi, non. (probable) [macro-wave-du-mid]
 - En avance mais avec le risque de se faire voler le Rejuvenator, on peut commencer le Mid Boss pour attirer l'ennemi, puis sortir de la fosse et attaquer le premier qui arrive. (probable) [mid-boss-appat]
 - Guardian perdu : le Sinner's Sacrifice et les camps les plus proches de l'ennemi sont à prendre en premier, car ce sont ceux qu'il vient voler. (probable) [side-lane-souls-seul]
+- Paradox pousse mal une side lane seule : elle est facile à tuer et a besoin d'au moins un allié. (probable) [paradox-side-lane]
 
 ### Héros
 

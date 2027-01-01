@@ -9,6 +9,17 @@
   "file": 0,
   "jours": [
     {
+      "jour": "2027-01-01",
+      "resume": "Deux parties de MikaelS sur Paradox et le début d'une finale commentée : 296 notes. Huit conseils complétés, aucun nouveau.",
+      "points": [
+        ["Mid Boss : regarder qui revient", "avant de le lancer, regarde dans combien de temps leur joueur le plus dangereux réapparaît, et finissez avant."],
+        ["Un Rift perdu se quitte tout de suite", "dès que leur jauge arrive à 100 %, repars vers une wave au lieu de te battre pour rien."],
+        ["Attendre un allié, en annonçant le temps", "dire « dans 10 secondes » permet à toute l'équipe de se battre au même moment."],
+        ["Paradox évite de pousser seule", "MikaelS la trouve parmi les pires héros pour ça, et joue toujours avec au moins un allié."],
+        ["Garder la wave loin", "cela retient aussi leur zipline, et il leur est plus difficile de venir jouer autour du mid."]
+      ]
+    },
+    {
       "jour": "2026-12-31",
       "resume": "Deux parties de MikaelS sur Paradox, les patchs de décembre, et une quinzaine de conseils complétés ou corrigés. Les reviews ont été vérifiées sur 268 parties, puis corrigées.",
       "points": [

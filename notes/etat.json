@@ -23,6 +23,10 @@
   {
    "jour": "2026-12-31",
    "secondes": 4760
+  },
+  {
+   "jour": "2027-01-01",
+   "secondes": 5852
   }
  ],
  "videos": [
@@ -118,13 +122,13 @@
      "debut": 0,
      "fin": 300,
      "modele": "gemini-3-flash-preview",
-     "resume": "Cette session de coaching pour Paradox se concentre sur la phase de lane et la gestion des ressources. Le coach insiste sur l'importance de combiner les capacités Kinetic Carbine et Pulse Grenade pour maximiser le burst. Un point majeur concerne le matchup contre Mo & Krill, souvent perçu comme trop résistant alors qu'il est vulnérable au poke en début de partie. L'erreur principale identifiée est l'excès d'attaques de mêlée sur les troopers, causant des pertes de PV inutiles. Pour compenser, le coach montre des routes de 'heal snacks' optimisées intégrant le ramassage de caisses. Enfin, l'importance de vider les buffs neutres pour activer leurs chronomètres de réapparition est soulignée pour améliorer la macro-économie."
+     "resume": "Cette session de coaching pour Paradox se concentre sur la phase de lane et la gestion des ressources. Le coach insiste sur l'importance de combiner les capacités Kinetic Carbine et Pulse Grenade pour maximiser le burst. Un point majeur concerne le matchup contre Rat King, souvent perçu comme trop résistant alors qu'il est vulnérable au poke en début de partie. L'erreur principale identifiée est l'excès d'attaques de mêlée sur les troopers, causant des pertes de PV inutiles. Pour compenser, le coach montre des routes de 'heal snacks' optimisées intégrant le ramassage de caisses. Enfin, le coach conseille de commencer à retenir le retour des buffs."
     },
     {
      "debut": 300,
      "fin": 450,
      "modele": "gemini-3-flash-preview",
-     "resume": "Cet extrait se concentre sur l'optimisation de Paradox, tant au niveau de la connaissance de la carte que de son build. Le coach insiste sur l'apprentissage rigoureux des emplacements de 'Heal Snacks' pour maintenir une présence constante. Concernant l'équipement, le choix entre un build Spirit ou Weapon doit dépendre des besoins de l'équipe, bien que Paradox subisse un certain power creep face aux nouveaux héros dans la zone du Mid Boss. En combat, la mobilité via Kinetic Dash et le sustain via Healing Booster sont recommandés. Enfin, l'analyse des matchups montre que Paradox excelle contre des cibles comme Haze ou Solomon, mais peine contre la mobilité de Pocket (Racket) qui rend son Kinetic Carbine difficile à rentabiliser."
+     "resume": "Cet extrait se concentre sur l'optimisation de Paradox, tant au niveau de la connaissance de la carte que de son build. Le coach insiste sur l'apprentissage rigoureux des emplacements de 'Heal Snacks' pour maintenir une présence constante. Pour l'équipement, le choix entre un build Spirit ou Weapon doit dépendre des besoins de l'équipe, bien que Paradox subisse un certain power creep face aux nouveaux héros dans la zone du Mid Boss. Enfin, l'analyse des matchups montre que Paradox excelle contre des cibles comme Haze ou Solomon, mais que son Kinetic Carbine sert peu contre Rat King."
     },
     {
      "debut": 450,
@@ -154,7 +158,7 @@
      "debut": 1500,
      "fin": 1800,
      "modele": "gemini-3-flash-preview",
-     "resume": "L'extrait se concentre sur la phase de fin de partie avec Paradox. Le coach analyse l'utilisation sous-optimale du Paradoxical Swap et suggère un style de jeu plus agressif sur les side lanes, similaire à celui de Pocket. Un point crucial est abordé concernant la défense des Walkers : il vaut mieux laisser tomber la structure pour faire perdre du temps aux buffs ennemis (Rejuvenator) plutôt que de mourir inutilement. La discussion s'étend aux builds, critiquant le manque de dégâts de l'allié Viscous et soulignant l'importance de la précision avec le Kinetic Carbine. Enfin, le coach mentionne un bug persistant sur les ziplines et oriente le joueur vers des objectifs macro comme le Rift après des éliminations réussies."
+     "resume": "L'extrait se concentre sur la phase de fin de partie avec Paradox. Le coach analyse l'utilisation sous-optimale du Paradoxical Swap et conseille plutôt Pocket à ce joueur, qui aime les side lanes. Un point crucial est abordé concernant la défense des Walkers : il vaut mieux laisser tomber la structure pour faire perdre du temps aux buffs ennemis (Rejuvenator) plutôt que de mourir inutilement. La discussion s'étend aux builds, critiquant le manque de dégâts de l'alliée Violet et soulignant l'importance de la précision avec le Kinetic Carbine. Enfin, le coach mentionne un bug persistant sur les ziplines et oriente le joueur vers des objectifs macro comme le Rift après des éliminations réussies."
     },
     {
      "debut": 1800,
@@ -166,7 +170,7 @@
      "debut": 2100,
      "fin": 2400,
      "modele": "gemini-3-flash-preview",
-     "resume": "Le coach conclut la session en insistant sur la nécessité pour Paradox d'être beaucoup plus actif sur la carte. Il critique le style de jeu passif consistant à farmer de manière isolée (AFK farming), ce qui ne convient pas au rôle de ce héros. Contrairement à des personnages comme Wraith, Seven ou Infernus qui s'appuient massivement sur les dégâts d'arme (M1), Paradox doit participer davantage aux mouvements de l'équipe. Cette passivité est identifiée comme l'erreur principale ayant limité l'impact du joueur. L'activité constante est la clé pour progresser avec ce personnage. Le coach mentionne que c'est la note la plus importante de son analyse globale. Il encourage le joueur à ne pas rester inactif pour peser sur la partie. La vidéo se termine sur un message d'encouragement général pour la suite."
+     "resume": "Le coach conclut la session en insistant sur la nécessité pour Paradox d'être beaucoup plus actif sur la carte. Il critique le style de jeu passif consistant à farmer de manière isolée (AFK farming), ce qui ne convient pas au rôle de ce héros. Cette passivité est identifiée comme l'erreur principale ayant limité l'impact du joueur. L'activité constante est la clé pour progresser avec ce personnage. Le coach mentionne que c'est la note la plus importante de son analyse globale. Il encourage le joueur à ne pas rester inactif pour peser sur la partie. La vidéo se termine sur un message d'encouragement général pour la suite."
     }
    ]
   },
@@ -419,8 +423,21 @@
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 600,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-helium",
+     "resume": "Cet extrait rassemble les meilleurs moments du match de finale européenne Night Shift #69 entre Leviathan (Paradox, Violet, Pocket, Lady Geist, Rem, Billy) et Buff Enjoyers (Grey Talon, Mo & Krill, Holliday, Mirage, Paige). En début de partie, les échanges soulignent l'importance du jeu macro face au surnombre au mid, le danger de rester immobile pendant Guided Owl et la valeur des tunnels étroits pour Mo & Krill ou des Guardians encore debout pour sauver une Paradox low HP avec Rem. Vers 12 minutes, Leviathan remporte un combat décisif sur l'Unstable Rift grâce au contre-engage de Violet (Still Life et Abstract Landscape) et au manque de dégâts adverses. Les commentateurs insistent ensuite sur un principe clé d'économie : Mirage est extrêmement mauvais pour farmer les camps de jungle lorsqu'il est derrière. Malgré un retard de 10k souls, Buff Enjoyers tente un Mid Boss opportuniste après avoir puni une Paradox trop agressive avec Guided Owl, mais Violet place un parry dans le tunnel avant que Pocket (Affliction à trois) et Billy (double Chain Gang) ne repoussent l'équipe. Leviathan convertit ensuite son avance par un Paradoxical Swap décisif sur Grey Talon autour de l'urne et pousse vers les Walkers ennemis en fin de mid game. Enfin, un deep dive risqué de Mo & Krill sous le Walker et une défense de Lady Geist sauvée in extremis par Tag Along de Rem contre les marques de Mirage concluent l'extrait."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-helium",
+     "resume": "L'extrait couvre la fin de la première manche et le début de la deuxième manche de la finale EU Night Shift #69 entre Leviathan et Buff Enjoyers. Dans la game 1, Leviathan maintient une pression continue grâce à des combats coordonnés (Abstract Landscape de Violet dans un couloir fermé, Kinetic Carbine et Time Wall de Paradox, vagues qui écrasent la base) puis plonge directement sur l'Archmother sans attendre le Rejuvenator, profitant de la survie de Billy via Divine Barrier et le soin de Rem. Les commentateurs rappellent qu'en fin de partie il faut tuer les défenseurs avant de finir le Patron afin d'éviter un saut d'immortalité. En game 2, l'early game est beaucoup plus disputé : Violet réalise une rotation clé en mid lane avec Still Life pour stabiliser et laisser Warden farmer seul, tandis que les commentateurs insistent sur le contrôle des waves avant 5:00 pour bloquer la zipline adverse. Les escarmouches suivantes montrent l'importance du parry, de la patience derrière un mur avec Abrams contre Paradox, de la lecture du swap de Paradox, des dangers d'un dive sous Walker contre l'ult défensif de Paige, et de la communication après un sort de zone défensif comme Affliction de Pocket."
+    }
+   ]
   },
   {
    "id": "Cn-BejQ6nak",
@@ -663,6 +680,20 @@
    ]
   },
   {
+   "id": "JZ5paTGOqFE",
+   "titre": "Proof you can carry even when missing snipes",
+   "chaine": "MikaelS",
+   "publiee": "2026-12-31",
+   "duree": null,
+   "vues": 22058,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
    "id": "Jad3le25w-o",
    "titre": "This Paradox Build Is PURE EVIL | Deadlock",
    "chaine": "Ando's Hardstuck ",
@@ -892,7 +923,7 @@
      "debut": 900,
      "fin": 1200,
      "modele": "gemini-3-flash-preview",
-     "resume": "L'extrait analyse la transition de la phase de lane vers la macro-game, soulignant que la survie est plus importante que la défense d'un Guardian car sa perte renforce l'ennemi. L'auteur explique les spécificités de la mid lane, recommandant un partage stratégique du pont : les héros fragiles en haut pour la pression, et les tanks en bas pour punir les rotations. Des conseils tactiques sur le combat rapproché sont fournis, notamment pour éviter les parades lors des escalades ou contre des ennemis affaiblis. L'invasion de la jungle adverse et le roaming sont présentés comme essentiels pour transformer un avantage individuel en victoire collective. Enfin, l'importance de la précision au tir est rappelée pour dominer les engagements à longue distance typiques du milieu de carte."
+     "resume": "L'extrait analyse la transition de la phase de lane vers la macro-game, soulignant que la survie est plus importante que la défense d'un Guardian car mourir donne aussi à l'ennemi tes machines, tes camps et tes caisses. L'auteur explique les spécificités de la mid lane, recommandant un partage stratégique du pont : les héros fragiles en haut pour la pression, et les tanks en bas pour punir les rotations. Des conseils tactiques sur le combat rapproché sont fournis, notamment pour éviter les parades lors des escalades ou contre des ennemis affaiblis. L'invasion de la jungle adverse et le roaming sont présentés comme essentiels pour transformer un avantage individuel en victoire collective. Enfin, l'importance de la précision au tir est rappelée pour dominer les engagements à longue distance typiques du milieu de carte."
     },
     {
      "debut": 1200,
@@ -1007,12 +1038,61 @@
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 2400,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-helium",
+     "resume": "Dans ces cinq premières minutes de partie avec Paradox en mid lane, MikaelS adopte un plan de jeu discipliné face à Bebop et Paige, une duo lane jugée trop tanky pour être battue en échange direct. Il sécurise d'abord sa tenue de lane en achetant Restorative Shot dès 00:46 et joue constamment autour des couverts durs (arche, pilier droit, arbre gauche, kiosque vert NEWS) tout en traquant le cooldown du hook de Bebop. Lorsqu'il descend bas en vie autour de 02:18, il quitte temporairement la lane par le bâtiment de droite pour récupérer un soin et revient défendre son Guardian avant d'acheter Headshot Booster à 02:52, malgré une perte de vie évitable en boutique. L'extrait montre aussi ses erreurs : un double saut aérien raté à 01:12, un dash-jump trop tôt à 03:47, deux tirs de Kinetic Carbine manqués (02:07 et 03:05) qui coûtent un kill, une stamina vidée sous pression à 03:24 et 350 dégâts encaissés par les sbires ennemis à 04:48. En revanche, son sens du tempo fait la différence en fin d'extrait : après avoir puni un ennemi dans la bibliothèque grâce à Time Wall et Kinetic Carbine (04:01-04:07), il refuse de sur-chasser Bebop, vide immédiatement le petit camp de jungle voisin (3 Gutter Ghouls à 04:23) et enchaîne sur l'achat de Long Range à 04:33 pour renforcer son poke à distance. Les teams restent globalement proches en souls avant ce kill décisif autour de la quatrième minute."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de 05:00 à 10:00 (05:53 à 10:52 en jeu), le joueur sur Paradox joue une fin de phase de lane puis une transition mid game disputée et légèrement défavorable autour des 9 minutes (perte du blue puis du yellow Guardian). Sur la mid lane, il exploite méthodiquement Time Wall devant le Guardian ennemi pour sécuriser des dégâts de structure tout en se repliant dans les ruelles dès ses cooldowns épuisés. Conscient que Haze veut roam, il assume un rôle orienté farm/carry : il enchaîne rigoureusement nettoyage de waves, petits camps intérieurs (dont les trois Crabbage Pots), caisses et statues dorées entre chaque rotation. Il structure son build vers la longue portée et la survie avec Sharpshooter (05:57), Battle Vest (07:08), Headhunter (08:10), puis Extra Stamina et Mystic Burst (09:24-09:26). En défense, il analyse lucidement ses menaces (Wraith ult et Bebop hook), refuse les poursuites suicidaires comme face à Paige près du téléporteur (08:26), et retourne un fight devant le blue Walker en utilisant Time Wall, Pulse Grenade et Paradoxical Swap pour tuer Bebop (09:02) malgré le Telekinesis de Wraith. En fin d'extrait, il temporise l'arrivée sur l'escarmouche pour nettoyer sa wave et communique l'absence d'ults ennemis avant de repartir agresser."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de 10:00 à 15:00 (score qui passe d'une parfaite égalité à 51.9k-52k à un retard de ~6k-7k pour l'équipe de Paradox à 86.9k-93k), on suit la Paradox en phase de mid game. Elle commence par une erreur coûteuse à 10:03 en restant exposée dans la zone de contrôle ennemie (Paige et Pocket) en chargeant Kinetic Carbine, ce qui lui coûte la vie et déclenche une perte de tempo. Ensuite, elle adopte un jeu très discipliné : elle annonce les cooldowns clés (Affliction de Pocket, ult de Wraith), utilise systématiquement la charge de Kinetic Carbine pour accélérer ses rotations sur les toits, farm les waves entre chaque appel, sécurise l'Unstable Rift à 11:04 et annule une rotation zipline devenue inutile vers green à 11:35. Côté build, elle achète Express Shot à 12:18 (3200 souls) et met Tankbuster en file d'achat à 13:07, tout en prenant les ressources opportunistes sur son chemin (camp neutre Bitter Ghoul à 12:24, caisses et statues dorées à 13:00, Sinner's Sacrifice à 14:52). Ses duels mettent en avant le combo Time Wall plus Paradoxical Swap sur Abrams à 11:57 et sa capacité à décrocher très tôt dans les mauvais fights (tunnel du métro à 13:26 et sortie à 306 HP à 14:22)."
+    },
+    {
+     "debut": 900,
+     "fin": 1200,
+     "modele": "gemini-helium",
+     "resume": "Entre 24:00 et 32:20 en jeu, l'équipe de Paradox est nettement menée aux souls (de 86k vs 94k au début jusqu'à environ 126k vs 143k en fin d'extrait) face à une composition très punissante autour d'Abrams, Lady Geist, Bebop et Pocket. Malgré des morts frustrantes où Paradox se bloque sur le décor ou gaspille sa stamina en tentant de fuir, le joueur montre comment rester utile quand on est derrière : lire les dégâts reçus pour préparer Counterspell contre les bombes et sorts télégraphiés, tout miser sur le regroupement autour de l'Unstable Rift (sécurisé à 17:29 pour +634 souls) et enchaîner immédiatement par une chasse sur les ennemis affaiblis (Lady Geist sans ult). L'extrait met aussi en avant des choix de tempo clairs : lâcher Bebop bas en vie pour ne pas sur-chasser, briser la ligne de vue face à Pocket quand on a peu de HP, et utiliser le bonus de vitesse de Kinetic Carbine pour les fuites et rotations. En parallèle, une poursuite prolongée sur Paradox permet à l'équipe de faire tomber un Walker ennemi et de débloquer un emplacement d'objet supplémentaire. Enfin, la dernière minute illustre une récupération économique disciplinée : entre deux waves, le joueur traverse les bâtiments en cassant chaque caisse et statue pour passer de 2 336 à 3 383 souls et préparer l'achat de Counterspell."
+    },
+    {
+     "debut": 1200,
+     "fin": 1500,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de fin de partie (de 23:19 à 29:15 en jeu), Paradox et son équipe accusent un retard massif en souls qui passe de 15k (137k vs 152k) à 40k (175k vs 215k). L'extrait illustre plusieurs erreurs de décision coûteuses du joueur : un Paradoxical Swap niveau max qui n'échange qu'un seul ennemi et l'isole mortellement au milieu du groupe à 20:20, un saut trop engagé depuis la zipline sur Abrams sans air jump de sortie ni utilisation de Counterspell contre Telekinesis de Wraith à 21:03, un engagement prématuré avant le Death Slam de Lash à 21:36, et un re-peek à moins de la moitié de ses PV devant le Diner à 21:50 qui offre l'Unstable Rift aux ennemis. Côté achats, il adapte son build avec Counterspell (20:34), Superior Cooldown (21:31) et Stamina Mastery (24:37). En défense de base, il montre un réflexe utile en passant rapidement par la fontaine près du Curiosity Shop (23:12) pour récupérer sa vie avant de tenir la hauteur au-dessus du Shrine, mais il finit par descendre dans le Frozen Shelter de Kelvin et meurt sous Affliction et Enchanter's Satchel de Pocket sans activer son Counterspell. La partie se retourne pourtant à 24:17 lorsque les ennemis se regroupent dans le pit du Patron : Lash réussit un énorme Death Slam multi-cibles sur l'appel de Paradox, permettant un wipe adverse de quatre joueurs et un push immédiat sur la lane mid (« winnable »)."
+    },
+    {
+     "debut": 1500,
+     "fin": 1800,
+     "modele": "gemini-helium",
+     "resume": "Cet extrait de fin de partie (de 29:15 à 34:14 en jeu) montre un retournement complet avec Paradox. Malgré un retard initial de 46k souls (170k contre 216k), la chute de deux Walkers et l'absence de Wraith poussent le joueur à forcer immédiatement le Shrine ennemi. Paradox rate son Paradoxical Swap à 25:30 mais survit en battant en retraite, achète Spirit Resilience en profitant du nouvel emplacement d'objet, puis revient aussitôt prendre deux assists. Lors du second push sur le Shrine à 26:08, il appelle le repli et le dome de Kelvin, mais se fait attraper par le combo Phantom Strike et Seismic Impact d'Abrams (mort de 70 secondes). L'ennemi n'ose pas conclure ; au retour en jeu, Paradox refuse de montrer en mid et fait regrouper son équipe hors de vision à gauche pour tendre une embuscade depuis les toits. Un pick sur Pocket suivi d'un combat gagné dans le métro remet les équipes à égalité (236k contre 237k). Le joueur coupe alors court à une chasse trop longue contre Lady Geist pour enchaîner un Mid Boss éclair avant le retour de Wraith (en 20 secondes), sécurise Rejuvenator et Unstable Rift, puis exploite son avance de 20k pour tuer Wraith sans Indomitable et foncer vers la base ennemie."
+    },
+    {
+     "debut": 1800,
+     "fin": 2100,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de fin de partie (de 30:00 à 35:00), on suit Paradox dont l'équipe mène largement aux souls (environ 21k d'avance au début, puis 30k à 40k à la fin). Le joueur illustre d'abord comment convertir une avance en picks propres grâce à sa Paradoxical Swap sur Abrams à 30:23 et au focus collectif sur Lady Geist à 31:01. Pour préparer le push décisif sous Rejuvenator, il optimise son économie en nettoyant trois Gutter Ghouls tout près du shop afin de compléter son Cursed Relic (6400 souls) avant de détruire un Enemy Shrine et les Base Guardians. Une tentative trop optimiste sur le Hidden King échoue vers 31:51 après une Swap ratée et la mort de deux alliés, mais le joueur réagit vite en ordonnant de ne pas feed et de revenir défendre sa base, où il achète Duration Extender puis Superior Duration. Après une courte phase de temporisation pour laisser Calico revenir et éviter les morts inutiles pour un buff, l'équipe remporte un combat décisif sous le pont mid malgré un hook de Bebop encaissé par Paradox (sauvée par Divine Barrier) et grâce à un gros Frozen Shelter. L'enchaînement propre sur Lady Geist sans swap, la consigne de ne pas feed Wraith en un contre un et l'appel immédiat à finir (« go end ») quand quatre ennemis sont morts permettent à l'équipe de détruire le Hidden King et de gagner la partie à 34:58."
+    },
+    {
+     "debut": 2100,
+     "fin": 2400,
+     "modele": "gemini-helium",
+     "resume": "L'extrait démarre à 35:00 directement à la fin de la partie, sur le menu LEAVE MATCH et la liste des joueurs de The Archmother contre The Hidden King. À 35:04, l'écran de fin de match met en avant Shiv côté allié ainsi que Wraith et Abrams côté ennemi, avec leurs statistiques principales. À 35:05, on voit brièvement le classement de MikaelS dans la Beta Season 2 (rang Eternus V, 16 070 points, +350 pts), avant l'affichage du tableau des scores final confirmant la victoire de son équipe menée notamment avec Paradox et Shiv. Entre 35:10 et 35:18, le joueur résume rapidement l'issue du match : selon lui, les ennemis n'arrêtaient pas de feed et un seul play décisif — attraper Wraith dans la left jungle — a suffi à remporter la partie. Aucun passage de gameplay ni détail de build n'est montré ou commenté dans cet extrait. Dès 35:21 et jusqu'à 40:00, la vidéo bascule sur un écran noir anti-spoiler accompagné de musique, afin de masquer le résultat via la durée totale de la vidéo."
+    }
+   ]
   },
   {
    "id": "UoQebnQBRCA",
@@ -1188,7 +1268,7 @@
      "debut": 900,
      "fin": 1200,
      "modele": "gemini-3-flash-preview",
-     "resume": "L'extrait se concentre sur le positionnement stratégique de Paradox en milieu de partie. Le coach insiste sur le fait que Paradox doit rester au centre de la carte pour chercher des éliminations (\"picks\") plutôt que de s'isoler sur les lignes latérales. Il souligne l'importance de l'agressivité dès qu'un avantage est obtenu et encourage l'utilisation fréquente de l'Ultimate grâce à son court temps de recharge. L'analyse montre également les dangers de l'isolement, illustrés par une mort suite à un regroupement ennemi. Enfin, le coach rappelle que la défense des objectifs (Walkers) prime sur la simple recherche de kills, surtout si l'échange est défavorable en termes de structures perdues."
+     "resume": "L'extrait se concentre sur le positionnement stratégique de Paradox en milieu de partie. Le coach préfère voir Paradox près d'une side lane tenue par un allié, prête à arriver à plusieurs, plutôt que seule sur un côté. Il souligne l'importance de l'agressivité dès qu'un avantage est obtenu et encourage l'utilisation fréquente de l'Ultimate. L'analyse montre également les dangers de l'isolement, illustrés par une mort suite à un regroupement ennemi. Enfin, le coach rappelle que la défense des objectifs (Walkers) prime sur la simple recherche de kills, surtout si l'échange est défavorable en termes de structures perdues."
     },
     {
      "debut": 1200,
@@ -1206,13 +1286,13 @@
      "debut": 1800,
      "fin": 2100,
      "modele": "gemini-3-flash-preview",
-     "resume": "Cet extrait se concentre sur les erreurs de positionnement de Paradox en fin de partie, soulignant qu'elle joue trop souvent au corps à corps au lieu d'utiliser sa portée. Le coach critique l'agressivité excessive, notamment après avoir sécurisé l'Urne ou lorsque l'ennemi possède le Rejuvenator. Des conseils sur le build sont donnés, suggérant Metal Skin pour contrer les dégâts d'armes importants et Curse pour neutraliser des cibles comme Mo & Krill. Enfin, l'importance de la verticalité pour la fuite et de la hauteur pour la défense est rappelée, tout comme une meilleure gestion de la stamina et de la priorité des vagues en lane avec Monster Rounds."
+     "resume": "Cet extrait se concentre sur les erreurs de positionnement de Paradox en fin de partie, soulignant qu'elle joue trop souvent au corps à corps au lieu d'utiliser sa portée. Le coach critique l'agressivité excessive, notamment après avoir sécurisé l'Urne ou lorsque l'ennemi possède le Rejuvenator. Des conseils sur le build sont donnés, suggérant Metal Skin pour contrer les dégâts d'armes importants et Curse pour neutraliser des cibles comme Mina. Enfin, l'importance de la verticalité pour la fuite et de la hauteur pour la défense est rappelée, tout comme une meilleure gestion de la stamina et de la priorité des vagues en lane avec Monster Rounds."
     },
     {
      "debut": 2100,
      "fin": 2400,
      "modele": "gemini-3-flash-preview",
-     "resume": "Le coach analyse le gameplay de Paradox, mettant l'accent sur l'optimisation des capacités et la macro-gestion. Il recommande d'utiliser la Pulse Grenade pour toucher simultanément les héros et les sbires en lane, et d'intégrer systématiquement le Time Wall après un Paradoxical Swap pour un combo dévastateur. Un point crucial est abordé sur la visibilité : en tant que héros de pick, Paradox doit rester caché pour maintenir une pression constante sur la carte. Le coach déconseille les duels 1v1 isolés, préférant un jeu coordonné avec l'équipe. Enfin, l'importance de la hauteur et l'achat de Metal Skin contre les gros DPS physiques comme Shiv sont soulignés pour améliorer la survie."
+     "resume": "Le coach analyse le gameplay de Paradox, mettant l'accent sur l'optimisation des capacités et la macro-gestion. Il recommande d'utiliser la Pulse Grenade pour toucher simultanément les héros et les sbires en lane, et d'intégrer systématiquement le Time Wall après un Paradoxical Swap pour un combo dévastateur. Un point crucial est abordé sur la visibilité : en tant que héros de pick, Paradox doit rester caché pour maintenir une pression constante sur la carte. Le coach déconseille les duels 1v1 isolés, préférant un jeu coordonné avec l'équipe. Enfin, l'importance de la hauteur et l'achat de Metal Skin contre les gros DPS physiques comme Drifter ou Silver sont soulignés pour améliorer la survie."
     }
    ]
   },
@@ -1576,12 +1656,55 @@
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 2100,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-helium",
+     "resume": "Cet extrait couvre les cinq premières minutes d'une partie de haut niveau jouée par MikaelS sur Paradox, en duo lane mid avec Nurse Harrow face notamment à Paige, Graves et Grey Talon (avec Yamato absente à plusieurs reprises). Dès le début, le joueur explique que le récent hotfix a augmenté les dégâts d'arme globaux (environ +4 % soit +2 DPS pour Paradox), rendant la pression sur les Guardians encore plus rentable très tôt. Il débloque Pulse Grenade, Kinetic Carbine puis Time Wall dans cet ordre, achète Restorative Shot puis High-Velocity Rounds à 800 souls et vise Opening Rounds (3 200 souls) comme suite de build. Sa tenue de lane repose sur le jeu à couvert derrière le pilier de l'arche, des retours constants sur le Guardian dès que ses sbires avancent, et l'exploitation systématique des spawns temporels : il va casser des caisses et une statue dès 3:00 puis identifie et pousse la « buff wave » avant 5:00 pour sécuriser le Bridge Buff spirit/cooldown (+24 % CDR, +15 Spirit Power) et des caisses supplémentaires. L'extrait montre aussi trois erreurs ou risques concrets : une mort à 02:07 due à un mauvais placement sans stamina alors qu'il aurait dû laisser Nurse Harrow absorber la pression, un poke brutal subi en sortant du shop à 03:16 puis face au burst de Paige à 03:40, et une immobilisation dans la salle des Gutter Ghouls de Graves à 04:04 qu'il compense par un Time Wall défensif et les soins de son alliée."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-helium",
+     "resume": "Entre 05:00 et 10:00 de vidéo (environ 06:09 à 11:09 en jeu), le joueur incarne Paradox dans une partie très serrée (souls oscillant entre 22k vs 24k et 45k vs 46k). Après des échanges corrects autour de l'arche de Greenwich/Downtown grâce à Time Wall et au jeu de hauteur, il subit deux morts évitables : une première à court de stamina sur Broadway face à Drifter, puis une seconde sur la lane bleue en plongeant depuis la zipline devant Warden et Yamato sans follow-up allié. Comprenant qu'il manque de portée et de dégâts contre le Guardian bleu, il met Long Range (1 600 souls) en achat rapide, l'achète devant The Curiosity Shop et rentabilise chaque temps mort par des camps neutres (Specimen 1) et des caisses. En milieu de partie, il identifie le principal problème macro de son équipe : trop de roamers (Vindicta, Nurse Harrow, Deadman Danny, Paradox) et personne de solide pour tenir une side lane face à Warden ou aux ganks de Drifter, Yamato et Calico. Il échappe de justesse à la mort à 20 HP en hésitant autour d'un sac d'orbe, puis meurt à nouveau à 09:06 après avoir perdu 368 HP sur un Sinner's Sacrifice isolé juste avant une embuscade de Calico. Il conclut que Paradox ne doit pas solo push sans +1 et montre la bonne discipline consistant à quitter immédiatement la lane après avoir nettoyé sa wave pour farmer les bonus de Sinner's Sacrifice et de statues dorées à l'abri."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-helium",
+     "resume": "L'extrait suit Paradox entre 10:54 et 15:53 de jeu dans une partie très serrée où les deux équipes restent constamment à égalité de souls (de 52,9k contre 54k vers 10:54 jusqu'à 87,9k contre 87k vers 15:53). Le joueur alterne entre défense de structures, escarmouches autour des objectifs et séquences de farm opportunistes pour faire progresser son build. Au début, il survit de justesse à un push de Warden et d'un ennemi qui dive grâce aux soins de Nurse Harrow et à une bonne utilisation de Time Wall et Kinetic Carbine. Après un achat groupé (Sharpshooter, Extra Stamina, Mystic Burst), il tente de poke autour de l'Unstable Rift mais choisit vite d'abandonner la contestation dès que l'ennemi approche des 100 %. Il encaisse ensuite un flank de Drifter qu'il survit autour des piliers avec l'aide alliée, mais le Green Walker finit par tomber pendant l'escarmouche. De retour en base, il améliore Mystic Burst en Tankbuster, puis se fait endormir dans une pièce fermée face à Yamato avant de décider de jouer la sécurité et le farm (Sinner's Sacrifice, caisses et statues dorées). Constatant que presque toute la composition ennemie (Drifter, Yamato, Calico, Silver, sauf Warden) peut la dive facilement et qu'elle joue souvent seule, elle renonce à Warp Stone au profit de Stamina Mastery avant de repartir en side lane."
+    },
+    {
+     "debut": 900,
+     "fin": 1200,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait allant de 15:00 à 20:00, le joueur incarnant Paradox illustre une excellente macro-gestion du milieu de partie. Après avoir récupéré les ressources d'un Walker tombé, il rejoint immédiatement son équipe pour exécuter le Mid-Boss en quelques secondes et obtenir le Rejuvenator. Grâce à ce buff stratégique, l'équipe lance un push agressif sur la base ennemie, où Paradox utilise son mur temporel (Time Wall) pour bloquer les tirs de riposte et Kinetic Carbine pour réduire au silence des cibles prioritaires comme Calico. Après un rapide passage au shop pour acheter Express Shot et Compress Cooldown, le joueur orchestre plusieurs éliminations ciblées sur des adversaires isolés (notamment Drifter et Yamato) et sécurise la destruction d'un Walker supplémentaire sur la lane verte."
+    },
+    {
+     "debut": 1200,
+     "fin": 1500,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait d'une partie équilibrée en milieu de jeu, le joueur incarnant Paradox alterne entre escarmouches en rue et micro-gestion d'achats. Après un affrontement initial autour du Curiosity Shop, il profite d'une pause du jeu pour analyser la situation globale au score. Il adapte son itemisation en achetant Counterspell spécifiquement pour contrer les sorts lourds de Paige, tout en nettoyant des camps secondaires (Sinner's Sacrifice et statues dorées) pour maintenir son revenu. Lors d'un regroupement en milieu de carte, il repère l'absence d'ultime chez Yamato et communique activement la cible à son équipe. Cependant, une mauvaise gestion de sa stamina l'empêche de s'échapper rapidement sur la zipline, le contraignant à un rappel forcé en base. Après avoir investi dans Superior Cooldown pour réduire ses délais de récupération, il retourne immédiatement au combat pour couvrir son allié Mina, mais commet une erreur de placement dans une ruelle étroite et se fait éliminer par la pression ennemie."
+    },
+    {
+     "debut": 1500,
+     "fin": 1800,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait à 25 minutes de jeu, Paradox et son équipe font face à un déficit économique important de près de 20 000 souls tout en subissant un push agressif dans leur base. En exploitant la hauteur et les passages étroits menant à leur Shrine, ils parviennent à stopper l'avancée ennemie et à éliminer plusieurs héros clés trop avancés. Profitant immédiatement de ce retournement de situation, l'équipe lance une contre-attaque fulgurante au mid, détruit un Shrine ennemi et inflige d'importants dégâts au Patron ennemi (Hidden King). Paradox utilise avec précision Time Wall pour protéger son équipe lors du siège. Dès la fin du timer de mort des ennemis, l'équipe effectue un repli ordonné en récoltant au passage les souls des caisses et des sbires neutres."
+    },
+    {
+     "debut": 1800,
+     "fin": 2100,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cette fin de partie à partir de 30:00, le joueur MikaelS (jouant Paradox) mène son équipe à la victoire ultime. Après un premier assaut dans la base ennemie tempéré par le manque de vagues alliées, la partie bascule au Mid Boss à 31:30. MikaelS repère la tentative ennemie, le signale vocalement et engage le combat d'équipe dans la fosse. Son équipe obtient le Rejuvenator et élimine plusieurs ennemis. Malgré une mort à la fin de la fosse, MikaelS réapparaît rapidement, réalise que la partie est gagnée et mène la poussée finale vers le Patron ennemi. L'écran de fin confirme une victoire décisive en rang Eternus VI où Paradox termine MVP de la partie avec plus de 44 000 dégâts infligés, dont la majeure partie proviennent de Kinetic Carbine."
+    }
+   ]
   },
   {
    "id": "kntQWV24SHw",
@@ -1949,7 +2072,7 @@
      "debut": 2700,
      "fin": 3000,
      "modele": "gemini-3-flash-preview",
-     "resume": "Cet extrait conclut un guide avancé sur le mouvement dans Deadlock en insistant sur la discipline de l'entraînement. L'auteur présente une liste de huit techniques essentielles, dont le Wallbounce, l'Edgeboost et le Short hop, tout en prévenant que leur maîtrise est frustrante et chronophage. Il recommande de consacrer 15 à 30 minutes quotidiennes au mode Sandbox, suggérant même de sacrifier une partie de matchmaking pour s'exercer. À travers l'exemple de Paradox, la vidéo montre comment ces mécaniques permettent des rotations ultra-rapides et une verticalité accrue. Le message clé est que la fluidité du mouvement ne s'acquiert pas par hasard, mais par une répétition méthodique des timings et des angles de rebond sur le décor."
+     "resume": "Cet extrait conclut un guide avancé sur le mouvement dans Deadlock en insistant sur la discipline de l'entraînement. L'auteur présente une liste de huit techniques essentielles, dont le Wallbounce, l'Edgeboost et le Short hop, tout en prévenant que leur maîtrise est frustrante et chronophage. Il recommande de consacrer 15 à 30 minutes quotidiennes au mode Sandbox, suggérant même de sacrifier une partie de matchmaking pour s'exercer. Le message clé est que la fluidité du mouvement ne s'acquiert pas par hasard, mais par une répétition méthodique des timings et des angles de rebond sur le décor."
     }
    ]
   },

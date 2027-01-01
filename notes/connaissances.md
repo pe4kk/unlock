@@ -480,6 +480,7 @@
 - Quand : Choisir comment lancer l'ult au maximum.
 - Preuve du 2026-12-04 : [LukieVibin, 1:57](https://youtu.be/cf78CW3WbpI?t=117), le lancer alternatif échange une seule personne
 - Preuve du 2026-12-31 : fiches du jeu (deadlock-api), tous les ennemis à moins de 7 m au troisième point
+- Preuve du 2027-01-01 : Helium sur MikaelS (TVcozx4t8NI), 20:20, ult au maximum, un seul ennemi échangé : il se demande pourquoi, puis meurt entouré
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
 
 **Mirage : Traveler est annulé par les dégâts, un stun, une immobilisation ou Slowing Hex ; au troisième point, les dégâts ne l'annulent plus.** [mirage-traveler-annule]
@@ -498,6 +499,24 @@
 - Preuve du 2026-12-31 : fiches du jeu (deadlock-api), taille du chargeur : 0,5 par point de spirit
 - Preuve du 2026-12-01 : [Tinjus, 1:35](https://youtu.be/JRGoAIpMGVs?t=95), plus de spirit, plus de balles
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Paradox : à très haut rang, presque tous débloquent Pulse Grenade, puis Kinetic Carbine, puis Time Wall (97 %).** [paradox-ordre-sorts]
+- Sorte : mesuré, héros
+- Pourquoi : La bombe pousse la wave dès le premier niveau.
+- Quand : Les trois premiers points de la lane.
+- Limites : Dit quel ordre est joué, pas qu'il fait gagner : l'autre ordre est trop rare pour comparer.
+- Preuve du 2027-01-01 : deadlock-api, Ascendant et plus, depuis le 22/12/2026, 3 032 parties : 96,6 % dans cet ordre (49,2 % de victoires), 3,4 % avec la Carbine d'abord
+- Preuve du 2027-01-01 : Helium sur MikaelS (kjBOEnXk4fk), 0:48, Pulse Grenade en premier, Carbine ensuite (1:52), Time Wall en troisième (3:50)
+- Vérifié le 2027-01-01, jusqu'au patch du 2026-12-22 : confirmé
+
+**Depuis le 29 novembre 2026, les dégâts de tir de base ont augmenté de 4 %, sauf pour Haze, Holliday, Venator, Vindicta, Warden, Wraith, Vyper, Kelvin, Lady Geist, Abrams et Rat King.** [tir-base-plus-4]
+- Sorte : règle, héros
+- Pourquoi : Tirer tôt sur un Guardian rapporte un peu plus qu'avant.
+- Quand : Lire une vidéo d'avant ou d'après cette date.
+- Limites : Le « pourquoi » est l'avis de MikaelS.
+- Preuve du 2026-11-30 : [notes de Valve](https://api.deadlock-api.com/v2/patches), Base gun damage increased by 4% (except for Haze, Holliday, …)
+- Preuve du 2027-01-01 : Helium sur MikaelS (kjBOEnXk4fk), 0:52, pousser les tours tôt est plus efficace maintenant
+- Vérifié le 2027-01-01, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Probable
 
@@ -551,11 +570,13 @@
 - Sorte : avis, objets
 - Pourquoi : Aucune de ses compétences ne la sort d'un combat.
 - Quand : Face à des héros qui te rejoignent toujours.
-- Limites : Un joueur sur cinq l'achète à haut niveau. La même chose vaut en face : une cible qui a Warp Stone ressort après le Swap (MikaelS, sur Dynamo).
+- Limites : Environ un joueur sur huit l'achète à haut niveau depuis le 22 décembre ; Stamina Mastery, au même prix, est presque trois fois plus prise, et aucun des deux ne gagne nettement plus. La même chose vaut en face : une cible qui a Warp Stone ressort après le Swap (MikaelS, sur Dynamo).
 - Preuve du 2026-12-20 : [Ando, 4:31](https://youtu.be/OBudvZQlCpc?t=271), un des meilleurs objets sur elle
 - Preuve du 2026-12-28 : deadlock-api, Ascendant et plus, du 30/11 au 28/12/2026, 20,5 % des parties, en hausse depuis le 30/09 (12,5 %) ; du 31/10 au 28/12, acheté de 15 à 25 min : 48,6 % sur 2 654 achats, contre 50,2 % pour les autres objets du même prix achetés au même moment
 - Preuve du 2026-12-30 : Helium sur Lomein (DvTj_lI8sRE), 26:34 et 29:25, Swap puis Warp Stone aussitôt, pour sortir du groupe ennemi, deux fois
-- Vérifié le 2026-12-28, jusqu'au patch du 2026-12-22 : inchangé
+- Preuve du 2027-01-01 : deadlock-api, Ascendant et plus, depuis le 22/12/2026, Warp Stone dans 13 % des parties, Stamina Mastery dans 36 % ; face aux objets du même prix achetés au même moment, aucun écart net (+1,1 ± 3,2 et -0,3 ± 2,7 points ; 959 et 1 335 achats)
+- Preuve du 2027-01-01 : Helium sur MikaelS (kjBOEnXk4fk), 14:33, hésite, puis prend Stamina Mastery plutôt que Warp Stone parce qu'il joue souvent seul
+- Vérifié le 2027-01-01, jusqu'au patch du 2026-12-22 : inchangé
 
 **Metal Skin aide Paradox contre une équipe qui fait surtout des dégâts d'arme.** [metal-skin]
 - Sorte : avis, objets
@@ -1379,6 +1400,31 @@
 - Limites : Un seul joueur, au rang modeste. Pas vérifié dans les données du jeu.
 - Preuve du 2026-12-12 : [Ecoest, 4:30](https://youtu.be/Y6CbRmE2liI?t=270), détecté pendant 2 secondes
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Une wave gardée loin empêche la zipline ennemie d'avancer vers le milieu de la carte.** [wave-zipline]
+- Sorte : règle, macro
+- Pourquoi : L'équipe d'en face a plus de mal à venir jouer autour du mid.
+- Quand : Avant un objectif au mid, comme les bridge buffs de 5:00.
+- Limites : Dit par un commentateur de tournoi, pas mesuré dans les données.
+- Preuve du 2027-01-01 : Helium sur les commentateurs de Night Shift #69 (C6NU5dv6wrM), 7:51, keeps the waves out and denies that blue zipline from really ever coming towards the mid map
+- Vérifié le 2027-01-01, jusqu'au patch du 2026-12-22 : confirmé
+
+**Un défenseur qui saute près du Patron au dernier moment peut l'empêcher de mourir.** [patron-defenseurs]
+- Sorte : règle, objectifs
+- Pourquoi : Il faut donc tuer les défenseurs avant de finir le Patron.
+- Quand : Dernière attaque, avec des ennemis encore en vie.
+- Limites : Dit par un commentateur de tournoi. Ce qui rend le Patron intouchable n'est pas expliqué, et rien de tel n'a été trouvé dans les notes de patch lues : à vérifier avant d'en faire un conseil.
+- Preuve du 2027-01-01 : Helium sur les commentateurs de Night Shift #69 (C6NU5dv6wrM), 6:42, you really can't end unless you get the kills because people will just jump in at the last second on the Patron and make it immortal
+- Vérifié le 2027-01-01, jusqu'au patch du 2026-12-22 : confirmé
+
+**Paradox pousse mal une side lane seule : elle est facile à tuer et a besoin d'au moins un allié.** [paradox-side-lane]
+- Sorte : avis, macro
+- Pourquoi : Aucune compétence ne la sort d'un combat.
+- Quand : Après la lane, au moment de répartir les side lanes.
+- Limites : L'avis de deux joueurs, pas une mesure.
+- Preuve du 2026-03-03 : [Midknight, 18:30](https://youtu.be/c32x_V3a6qk?t=1110), seul, on te trouve
+- Preuve du 2027-01-01 : Helium sur MikaelS (kjBOEnXk4fk), 9:19, one of the worst heroes for solo pushing… I need always at least +1 to be effective
+- Vérifié le 2027-01-01, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Contesté
 

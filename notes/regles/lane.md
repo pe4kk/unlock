@@ -245,11 +245,11 @@ Frappe la grosse d'un coup de poing chargé, et tire sur la petite d'à côté p
 
 ## 15. Pousser ta wave avant d'aller aider
 
-*Général · Une seule source*
+*Général · Plusieurs sources*
 
 Avant de partir vers une autre lane, tue leur wave pour que la tienne avance vers leur Guardian.
 
-**Détails :** Midknight conseille de tourner surtout avant 5 minutes. À 10 minutes, si les deux Guardians de ta lane tiennent encore, partir sans rien prendre en échange ne rapporte pas assez.
+**Détails :** Midknight conseille de tourner surtout avant 5 minutes. À 10 minutes, si les deux Guardians de ta lane tiennent encore, partir sans rien prendre en échange ne rapporte pas assez. Une wave gardée loin retient aussi leur zipline : il leur est plus difficile de venir jouer autour du mid.
 
 **Erreur fréquente :** Partir en laissant leur wave arriver : tu perds ses souls et ton Guardian prend des dégâts.
 
@@ -258,6 +258,7 @@ Avant de partir vers une autre lane, tue leur wave pour que la tienne avance ver
 ▶ [How to Position (Midknight), 10:17](https://www.youtube.com/watch?v=c32x_V3a6qk&t=617s)  
 ▶ [You Can't Just Farm (Midknight), 11:45](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=705s)  
 ▶ [How to Position (Midknight), 9:48](https://www.youtube.com/watch?v=c32x_V3a6qk&t=588s)  
+▶ [DLNS #69 Finals Highlights (Deadlock Night Shift), 7:51](https://www.youtube.com/watch?v=C6NU5dv6wrM&t=471s)  
 
 ## 16. Attaquer quand ses compétences ou son ult sont en cooldown
 
@@ -388,6 +389,7 @@ Dépense tes souls, tue la wave vers 4:50, et sois au pont à 5:00. Une fois le 
 ▶ [Why Lomein's Paradox is FEARED, 4:24](https://www.youtube.com/watch?v=IibNGGJN1eU&t=264s)  
 ▶ [C9 Lomein, Paradox (Eternus), 4:08](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=248s)  
 ▶ [C9 Lomein, Paradox (Eternus), 4:45](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=285s)  
+▶ [Did the gun buffs make Paradox better or worse? (MikaelS), 4:42](https://www.youtube.com/watch?v=kjBOEnXk4fk&t=282s)  
 
 ## 23. Acheter avant de reprendre le combat
 
@@ -459,6 +461,7 @@ Au mid, évite la petite pièce à côté de la lane. À partir de 8 minutes, pr
 ▶ [The Only Lane Guide (Shotty), 22:58](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1378s)  
 ▶ [The Only Lane Guide (Shotty), 23:28](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1408s)  
 ▶ [Why Lomein's Paradox is FEARED, 8:48](https://www.youtube.com/watch?v=IibNGGJN1eU&t=528s)  
+▶ [Did the gun buffs make Paradox better or worse? (MikaelS), 8:52](https://www.youtube.com/watch?v=kjBOEnXk4fk&t=532s)  
 
 ## 27. Tuer leur wave avant de se battre ou de prendre les orbes
 

@@ -6,7 +6,7 @@
 
 En milieu de partie, joue entre le centre et une lane, près d'un allié, sans te montrer. Demande à un héros qui sait tenir une side lane de la prendre.
 
-**Détails :** Paradox n'a aucune compétence pour fuir. Tant que les ennemis ne te voient pas, ils doivent faire attention sur toutes les lanes, et tu peux punir celui qui avance trop.
+**Détails :** Paradox n'a aucune compétence pour fuir. Tant que les ennemis ne te voient pas, ils doivent faire attention sur toutes les lanes, et tu peux punir celui qui avance trop. MikaelS la trouve parmi les pires héros pour pousser seul, et joue toujours avec au moins un allié.
 
 **Erreur fréquente :** Farmer seul et visible sur un côté : ils viennent à plusieurs.
 
@@ -18,6 +18,7 @@ En milieu de partie, joue entre le centre et une lane, près d'un allié, sans t
 ▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 9:17](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=557s)  
 ▶ [How to Position (Midknight), 36:25](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2185s)  
 ▶ [You Can't Just Farm (Midknight), 23:05](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1385s)  
+▶ [Did the gun buffs make Paradox better or worse? (MikaelS), 9:19](https://www.youtube.com/watch?v=kjBOEnXk4fk&t=559s)  
 
 ## 2. Chercher un kill dès que ton Swap est prêt
 
@@ -164,6 +165,7 @@ Active Kinetic Carbine et cours avec : elle donne 25 % de vitesse. Ne tire qu'à
 ▶ [How to Position (Midknight), 12:35](https://www.youtube.com/watch?v=c32x_V3a6qk&t=755s)  
 ▶ [You Can't Just Farm (Midknight), 19:50](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=1190s)  
 ▶ [C9 Lomein, Paradox (Eternus), 2:33](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=153s)  
+▶ [Carrydox vs. tilt & sanya_sniper (MikaelS), 16:39](https://www.youtube.com/watch?v=TVcozx4t8NI&t=999s)  
 
 ## 11. Charger ta Carbine à couvert
 
