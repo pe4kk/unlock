@@ -540,7 +540,7 @@ S'il vient de mourir, recule et prends ta jungle et tes waves. Repartez tous ens
 
 Après un Walker, attendez que vos sbires passent devant et entrez avec eux. S'il n'y a pas de wave, ou si leurs six joueurs sont vivants, reculez et prenez autre chose.
 
-**Détails :** Lomein entre une fois sans sbires, et l'attaque échoue. Plus tard, la même équipe tue Holliday à l'entrée, prend un Shrine et gagne. Dans une autre partie, une équipe reste après un Shrine face à six ennemis, et son avance passe de 23 000 à 3 000 souls.
+**Détails :** Lomein entre une fois sans sbires, et l'attaque échoue. Plus tard, la même équipe tue Holliday à l'entrée, prend un Shrine et gagne. Dans une autre partie, une équipe reste après un Shrine face à six ennemis, et son avance passe de 23 000 à 3 000 souls. Sur sa deuxième barre, le Patron prend moitié moins de dégâts avec un défenseur dans sa fosse, et aucun avec deux : tuez-les ou sortez-les avant de le finir.
 
 **Erreur fréquente :** Entrer sans sbires parce que vous venez de gagner un combat.
 
@@ -552,6 +552,7 @@ Après un Walker, attendez que vos sbires passent devant et entrez avec eux. S'i
 ▶ [Your END Game Macro SUCKS (DuckFilms), 18:22](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1102s)  
 ▶ [C9 Lomein, Paradox (Eternus), 30:35](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1835s)  
 ▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 33:22](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=2002s)  
+▶ [DLNS #69 Finals Highlights (Deadlock Night Shift), 6:42](https://www.youtube.com/watch?v=C6NU5dv6wrM&t=402s)  
 
 ## 34. Avec le Rejuvenator, pousser ensemble
 

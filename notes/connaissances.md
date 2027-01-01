@@ -1409,11 +1409,13 @@
 - Preuve du 2027-01-01 : Helium sur les commentateurs de Night Shift #69 (C6NU5dv6wrM), 7:51, keeps the waves out and denies that blue zipline from really ever coming towards the mid map
 - Vérifié le 2027-01-01, jusqu'au patch du 2026-12-22 : confirmé
 
-**Un défenseur qui saute près du Patron au dernier moment peut l'empêcher de mourir.** [patron-defenseurs]
+**Sur sa deuxième barre de vie, le Patron prend 50 % de dégâts en moins si un défenseur est dans la fosse, et aucun dégât s'ils sont deux ou plus.** [patron-defenseurs]
 - Sorte : règle, objectifs
-- Pourquoi : Il faut donc tuer les défenseurs avant de finir le Patron.
-- Quand : Dernière attaque, avec des ennemis encore en vie.
-- Limites : Dit par un commentateur de tournoi. Ce qui rend le Patron intouchable n'est pas expliqué, et rien de tel n'a été trouvé dans les notes de patch lues : à vérifier avant d'en faire un conseil.
+- Pourquoi : Il faut donc tuer les défenseurs, ou les sortir de la fosse, avant de finir le Patron.
+- Quand : Dernière attaque, avec des ennemis en vie ou sur le point de revenir. En défense : entrer à deux dans la fosse.
+- Limites : En place depuis le 17 décembre 2025. Le délai de 2 secondes dans la fosse ne vient que du wiki. Aucun changement dans les notes lues en entier, du 30/10 au 22/12/2026 ; celles de janvier à octobre 2026 n'ont été vues qu'en résumé. Ni la note de Valve ni la page du wiki n'ont pu être ouvertes : lues par une recherche web. Les fiches du jeu ne montrent pas cette règle.
+- Preuve du 2025-12-17 : [Deadlock Hub, sur le correctif de Valve](https://x.com/deadlock/status/2001394525059641390), Weakened Patrons are now impossible to damage if at least 2 defenders are in the pit. Otherwise with 1 defender it gains 50% damage reduction
+- Preuve du 2027-01-01 : [wiki de Deadlock, historique du Patron](https://deadlock.wiki/Patron/Update_history), defenders must be in pit for at least 2s for reduction to kick in
 - Preuve du 2027-01-01 : Helium sur les commentateurs de Night Shift #69 (C6NU5dv6wrM), 6:42, you really can't end unless you get the kills because people will just jump in at the last second on the Patron and make it immortal
 - Vérifié le 2027-01-01, jusqu'au patch du 2026-12-22 : confirmé
 

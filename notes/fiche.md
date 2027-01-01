@@ -55,7 +55,7 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Un Rejuvenator dure 3 minutes et donne plus de vie aux sbires : 70 % avec un, 100 % avec deux, 130 % avec trois. (probable) [rejuvenator-3-min]
 - Le Patron a deux barres de 12 000 points de vie, qui grandissent avec le temps. Il se soigne de 120 par seconde après 20 secondes sans être attaqué. (probable) [patron-vie]
 - Le coup de pied du Walker revient toutes les 7 secondes et bloque environ 2 secondes ceux qui sont tout près. (probable) [walker-coup-de-pied]
-- Un défenseur qui saute près du Patron au dernier moment peut l'empêcher de mourir. (probable) [patron-defenseurs]
+- Sur sa deuxième barre de vie, le Patron prend 50 % de dégâts en moins si un défenseur est dans la fosse, et aucun dégât s'ils sont deux ou plus. (probable) [patron-defenseurs]
 
 ### Macro
 

@@ -1247,7 +1247,6 @@
 "S'il vient de mourir, recule et prends ta jungle et tes waves. Repartez tous ensemble quand il revient.": "If they just died, back off and take your jungle and your waves. Go again all together when they are back.",
 "Entrer dans leur base avec une wave": "Enter their base with a wave",
 "Après un Walker, attendez que vos sbires passent devant et entrez avec eux. S'il n'y a pas de wave, ou si leurs six joueurs sont vivants, reculez et prenez autre chose.": "After a Walker, wait for your troopers to go in front and enter with them. If there is no wave, or if all six of them are alive, back off and take something else.",
-"Lomein entre une fois sans sbires, et l'attaque échoue. Plus tard, la même équipe tue Holliday à l'entrée, prend un Shrine et gagne. Dans une autre partie, une équipe reste après un Shrine face à six ennemis, et son avance passe de 23 000 à 3 000 souls.": "Lomein goes in once without troopers, and the attack fails. Later, the same team kills Holliday at the entrance, takes a Shrine and wins. In another match, a team stays after a Shrine against six enemies, and its lead goes from 23,000 to 3,000 souls.",
 "Entrer sans sbires parce que vous venez de gagner un combat.": "Going in without troopers because you just won a fight.",
 "Avec le Rejuvenator, pousser ensemble": "With the Rejuvenator, push together",
 "Choisissez une lane où la wave est déjà loin et attaquez-la à six. Si aucune lane n'est prête, poussez d'abord les waves.": "Pick a lane where the wave is already far up and attack it with all six. If no lane is ready, push the waves first.",
@@ -5737,5 +5736,7 @@
 "attendre Calico, 10 secondes": "wait 10 seconds for Calico",
 "Rift perdu, retour sur une lane": "Rift lost, back to a lane",
 "toujours au moins un allié": "always at least one ally",
-"sans stamina, fuir en chargeant": "no stamina, escape while charging"
+"sans stamina, fuir en chargeant": "no stamina, escape while charging",
+"Lomein entre une fois sans sbires, et l'attaque échoue. Plus tard, la même équipe tue Holliday à l'entrée, prend un Shrine et gagne. Dans une autre partie, une équipe reste après un Shrine face à six ennemis, et son avance passe de 23 000 à 3 000 souls. Sur sa deuxième barre, le Patron prend moitié moins de dégâts avec un défenseur dans sa fosse, et aucun avec deux : tuez-les ou sortez-les avant de le finir.": "Lomein goes in once without troopers, and the attack fails. Later, the same team kills Holliday at the entrance, takes a Shrine and wins. In another match, a team stays after a Shrine against six enemies, and its lead goes from 23,000 to 3,000 souls. On its second health bar, the Patron takes half damage with one defender in its pit, and none with two: kill them or get them out before finishing it.",
+"tuer les défenseurs avant le Patron": "kill the defenders before the Patron"
 }
