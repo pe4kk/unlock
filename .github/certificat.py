@@ -30,22 +30,32 @@ def chaine(hote):
             ps("$c=New-Object Security.Cryptography.X509Certificates.X509Certificate2 (Resolve-Path c.der).Path; $c.Subject+' <- '+$c.Issuer+' '+$c.NotAfter")
 
 
+import os
 SITES = ["https://github.com/pe4kk/unlock/archive/refs/heads/main.zip", "https://raw.githubusercontent.com/pe4kk/unlock/main/README.md", "https://api.deadlock-api.com/v1/assets/heroes", "https://letsencrypt.org/"]
-print(sys.version)
-for h in ("github.com", "codeload.github.com", "raw.githubusercontent.com", "api.deadlock-api.com", "assets-bucket.deadlock-api.com"):
-    print("==", h)
-    chaine(h)
+print(sys.version, ssl.get_default_verify_paths())
+os.environ["SSL_CERT_FILE"] = os.environ["SSL_CERT_DIR"] = r"C:\absent"  # Git en installe, un PC de joueur n'en a pas
+VIEUX = ["isrg-root-x1-cross-signed", "isrg-root-x2-cross-signed", "lets-encrypt-r3"]
+for v in VIEUX:
+    for base in ("https://raw.githubusercontent.com/letsencrypt/website/main/static/certs/", "https://letsencrypt.org/certs/"):
+        r = subprocess.run(["curl.exe", "-sSfL", base + v + ".pem"], capture_output=True)
+        if r.returncode == 0:
+            open(v + ".pem", "wb").write(r.stdout)
+            break
+    else:
+        print("introuvable", v, r.stderr)
+ps("reg query HKLM\\SOFTWARE\\Policies\\Microsoft\\SystemCertificates\\AuthRoot; reg query HKLM\\SOFTWARE\\Microsoft\\SystemCertificates\\AuthRoot\\AutoUpdate")
+LISTE = "Get-ChildItem Cert:\\LocalMachine\\Root,Cert:\\LocalMachine\\AuthRoot,Cert:\\LocalMachine\\CA | ? {($_.Subject+$_.Issuer) -match 'ISRG|Let.s Encrypt|DST'}"
+VOIR = " | % {$_.PSParentPath.Split(':')[-1]+' '+$_.Subject+' <- '+$_.Issuer+' '+$_.NotAfter}"
+ps("reg delete HKLM\\SOFTWARE\\Policies\\Microsoft\\SystemCertificates\\AuthRoot /v DisableRootAutoUpdate /f")
 print("avant", [essai(u) for u in SITES])
-LISTE = "Get-ChildItem Cert:\\LocalMachine\\Root,Cert:\\LocalMachine\\AuthRoot,Cert:\\LocalMachine\\CA,Cert:\\CurrentUser\\Root,Cert:\\CurrentUser\\CA | ? {($_.Subject+$_.Issuer) -match 'ISRG|Encrypt|DST'}"
-ps(LISTE + " | % {$_.PSParentPath.Split(':')[-1]+' '+$_.Subject+' <- '+$_.Issuer+' '+$_.NotAfter}")
-ps(LISTE + " | Remove-Item -Force")
-print("sans racine", [essai(u) for u in SITES])
-open("vieux.pem", "wb").write(subprocess.run(["curl.exe", "-sSf", "https://raw.githubusercontent.com/letsencrypt/website/main/static/certs/isrg-root-x1-cross-signed.pem"], capture_output=True).stdout)
-ps(LISTE + " | % {'apres curl raw: '+$_.PSParentPath.Split(':')[-1]+' '+$_.Subject+' <- '+$_.Issuer}")
-ps(LISTE + " | Remove-Item -Force")
-ps("Import-Certificate -FilePath vieux.pem -CertStoreLocation Cert:\\LocalMachine\\CA")
-print("sans racine, avec le vieux", [essai(u) for u in SITES])
-for u in SITES:
-    r = subprocess.run(["curl.exe", "-sS", "--ssl-revoke-best-effort", "-o", "NUL", "-w", "%{http_code}", u], capture_output=True, text=True)
-    print("curl", u, r.stdout, r.stderr, "puis python :", essai(u))
-ps(LISTE + " | % {$_.PSParentPath.Split(':')[-1]+' '+$_.Subject+' <- '+$_.Issuer+' '+$_.NotAfter}")
+for v in [None, *VIEUX]:
+    print("=======", v)
+    ps(LISTE + " | Remove-Item -Force")
+    if v:
+        ps(f"certutil -addstore CA {v}.pem")
+    ps(LISTE + VOIR)
+    print("python", [essai(u) for u in SITES])
+    for u in SITES[:2]:
+        r = subprocess.run(["curl.exe", "-sS", "--ssl-revoke-best-effort", "-o", "NUL", "-w", "%{http_code}", u], capture_output=True, text=True)
+        print("curl", u, r.stdout, r.stderr[:150], "puis python :", essai(u))
+    ps(LISTE + VOIR)
