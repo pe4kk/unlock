@@ -39,7 +39,8 @@ for v in VIEUX:
 ps("reg delete HKLM\\SOFTWARE\\Policies\\Microsoft\\SystemCertificates\\AuthRoot /v DisableRootAutoUpdate /f")
 for v in VIEUX:
     print("---", v)
-    ps(RACINES + " | Remove-Item -Force")
+    for _ in range(2):  # une racine rangée à deux endroits résiste au premier passage
+        ps(RACINES + " | Remove-Item -Force -ErrorAction SilentlyContinue")
     ps(f"certutil -addstore CA '{ici / v}.pem'")
     ps(RACINES + " | % {$_.Subject+' <- '+$_.Issuer+' '+$_.NotAfter}")
     r = python()

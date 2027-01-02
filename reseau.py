@@ -1,10 +1,10 @@
 """Les certificats des sites, sur Windows.
 
-Python ne lit que les certificats racines déjà rangés dans Windows. Or Windows ne range une racine que le jour où l'un de
-ses propres outils en a besoin. Quand un site change d'autorité (GitHub, fin décembre 2026), Python peut donc le refuser,
-avec « certificate has expired » s'il reste une vieille racine, alors que tout va bien.
-Remède : une visite avec le curl de Windows. Il vérifie le certificat lui-même et range la racine qui manque ; Python
-réessaie ensuite une fois. La vérification n'est jamais coupée : si Windows refuse aussi, la demande échoue.
+Python lit les certificats rangés dans Windows, avec deux défauts : il s'arrête sur un vieux certificat périmé même si un
+autre chemin est bon, et il ne fait pas venir une racine absente, que Windows ne range qu'au premier besoin. Quand un site
+change d'autorité (GitHub, fin décembre 2026), il peut donc le refuser à tort : « certificate has expired ».
+Remède, après un refus seulement : une visite avec le curl de Windows, qui fait venir la racine, puis un second essai sans
+les certificats périmés. La vérification n'est jamais coupée : un mauvais certificat reste refusé.
 """
 import os
 import ssl
@@ -17,24 +17,40 @@ import urllib.request
 from pathlib import Path
 
 CURL = Path(os.environ.get("SystemRoot", r"C:\Windows")) / "System32" / "curl.exe"
-ATTENTE = 600  # secondes avant de refaire la visite d'un site que Windows refuse aussi
+ATTENTE = 600  # secondes avant de refaire la visite du même site
 verrou, visites = threading.Lock(), {}
 
 
 def visiter(site):
-    """Vrai si Windows accepte le certificat de ce site. Seul le nom du site est envoyé, pas l'adresse demandée."""
+    """Seul le nom du site est envoyé, pas l'adresse demandée."""
     with verrou:
-        quand, bon = visites.get(site, (None, False))
-        if quand is None or time.monotonic() - quand > ATTENTE:
-            try:
-                # best-effort : comme un navigateur, accepte que la liste des certificats révoqués soit injoignable
-                bon = subprocess.run([str(CURL), "-sS", "--ssl-revoke-best-effort", "--max-time", "20", "-o", "NUL", f"https://{site}/"],
-                                     stdin=subprocess.DEVNULL, capture_output=True, timeout=30,
-                                     creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0)).returncode == 0
-            except (OSError, subprocess.SubprocessError):
-                bon = False
-            visites[site] = time.monotonic(), bon
-        return bon
+        if time.monotonic() - visites.get(site, -ATTENTE) < ATTENTE:
+            return
+        visites[site] = time.monotonic()
+        try:
+            # best-effort : comme un navigateur, accepte que la liste des certificats révoqués soit injoignable
+            subprocess.run([str(CURL), "-sS", "--ssl-revoke-best-effort", "--max-time", "20", "-o", "NUL", f"https://{site}/"],
+                           stdin=subprocess.DEVNULL, capture_output=True, timeout=30,
+                           creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+        except (OSError, subprocess.SubprocessError):
+            pass  # le second essai dira si ça suffit
+
+
+def valable(der):
+    """Vrai pour le certificat d'une autorité, à une date où il vaut."""
+    seul = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    try:
+        seul.load_verify_locations(cadata=der)
+        return any(ssl.cert_time_to_seconds(c["notBefore"]) <= time.time() <= ssl.cert_time_to_seconds(c["notAfter"]) for c in seul.get_ca_certs())
+    except (ssl.SSLError, ValueError):
+        return False
+
+
+def contexte():
+    """Le contexte habituel de Python (certificat et nom du site vérifiés), sans les certificats périmés de Windows."""
+    bons = {der for magasin in ("CA", "ROOT") for der, sorte, usages in ssl.enum_certificates(magasin)
+            if sorte == "x509_asn" and (usages is True or ssl.Purpose.SERVER_AUTH.oid in usages) and valable(der)}
+    return ssl.create_default_context(cadata=b"".join(bons)) if bons else ssl.create_default_context()
 
 
 class Https(urllib.request.HTTPSHandler):
@@ -46,9 +62,10 @@ class Https(urllib.request.HTTPSHandler):
         try:
             return self.actuel.https_open(demande)
         except urllib.error.URLError as e:
-            if not isinstance(e.reason, ssl.SSLCertVerificationError) or not visiter(urllib.parse.urlsplit(demande.full_url).netloc):
+            if not isinstance(e.reason, ssl.SSLCertVerificationError):
                 raise
-        self.actuel = urllib.request.HTTPSHandler()  # relit les certificats de Windows
+        visiter(urllib.parse.urlsplit(demande.full_url).netloc)
+        self.actuel = urllib.request.HTTPSHandler(context=contexte())
         return self.actuel.https_open(demande)
 
 
