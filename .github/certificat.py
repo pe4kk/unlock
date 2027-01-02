@@ -20,9 +20,9 @@ def ps(script):
     print(subprocess.run(["pwsh", "-NoProfile", "-Command", script], capture_output=True, text=True, errors="replace").stdout.strip()[:3000], flush=True)
 
 
-def python(avant=""):
+def python(avant="", site=SITE):
     """Dans un nouveau Python à chaque fois : il ne relit pas les certificats en cours de route."""
-    r = subprocess.run([sys.executable, "-c", f"import urllib.request as u\n{avant}\nprint(u.urlopen('{SITE}', timeout=30).status)"],
+    r = subprocess.run([sys.executable, "-c", f"import urllib.request as u\n{avant}\nprint(u.urlopen('{site}', timeout=30).status)"],
                        env=SANS_GIT, capture_output=True, text=True, errors="replace")
     return (r.stdout or r.stderr).strip().split("\n")[-1]
 
@@ -48,6 +48,9 @@ for v in VIEUX:
     r = python("import reseau; reseau.preparer()")
     dire("avec reseau.py, ça passe", r == "200", r)
     ps(RACINES + " | % {$_.Subject+' <- '+$_.Issuer+' '+$_.NotAfter}")
+for mauvais in ("expired", "self-signed", "wrong.host"):
+    r = python("import reseau; reseau.preparer()", f"https://{mauvais}.badssl.com/")
+    dire(f"un vrai mauvais certificat reste refusé ({mauvais})", r != "200", r)
 seul = ici / "seul"
 seul.mkdir()
 (seul / "installer.bat").write_bytes(Path("installer.bat").read_bytes())
