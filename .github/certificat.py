@@ -9,7 +9,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 
 def ps(script):
-    r = subprocess.run(["powershell", "-NoProfile", "-Command", script], capture_output=True, text=True, errors="replace")
+    r = subprocess.run(["pwsh", "-NoProfile", "-Command", script], capture_output=True, text=True, errors="replace")
     print(r.stdout, r.stderr, flush=True)
 
 
