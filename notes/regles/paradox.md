@@ -55,11 +55,11 @@ Lance deux Pulse Grenades sur le Walker ou le Shrine, puis continue de loin avec
 
 ## 4. Lancer ton Swap de loin, avec ton équipe derrière toi
 
-*Intermédiaire · Une seule source*
+*Intermédiaire · Plusieurs sources*
 
 Reste près de tes alliés et prends l'ennemi à longue portée : vous échangez vos places, et il arrive au milieu de ton équipe.
 
-**Détails :** Près de la fosse du Mid Boss, reste sur le bord ou à l'extérieur, bien en retrait.
+**Détails :** Près de la fosse du Mid Boss, reste sur le bord ou à l'extérieur, bien en retrait. De loin, le Swap met du temps à arriver : Tangerine attend d'avoir touché avec la Carbine, ou qu'un allié ait étourdi la cible. Midknight, lui, le lance même dans le doute.
 
 **Erreur fréquente :** Sauter sur l'ennemi pour lancer ton Swap de près : tu te retrouves au milieu de son équipe.
 
@@ -68,6 +68,7 @@ Reste près de tes alliés et prends l'ennemi à longue portée : vous échangez
 ▶ [How to Position (Midknight), 28:40](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1720s)  
 ▶ [How to Position (Midknight), 30:00](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1800s)  
 ▶ [How to Position (Midknight), 37:35](https://www.youtube.com/watch?v=c32x_V3a6qk&t=2255s)  
+▶ [How to Consistently WIN as PARADOX (Tangerine), 2:34](https://www.youtube.com/watch?v=8NgjimzR8HY&t=154s)  
 
 ## 5. Swap puis Warp Stone
 
@@ -122,11 +123,11 @@ Garde Pulse Grenade pour nettoyer la wave d'un coup, et vise pour toucher un hé
 
 ## 8. Carbine puis bombe sur une cible isolée en lane
 
-*Intermédiaire · Une seule source*
+*Intermédiaire · Plusieurs sources*
 
 Touche avec Kinetic Carbine, puis lance aussitôt Pulse Grenade.
 
-**Détails :** Recharge ton arme pendant que tu actives la Carbine : tu ne perds pas de temps.
+**Détails :** Recharge ton arme pendant que tu actives la Carbine : tu ne perds pas de temps. Tangerine fait l'inverse avec une Carbine déjà chargée : la bombe, puis le tir aussitôt. L'ennemi figé reste dans la bombe et prend au moins deux coups.
 
 **Erreur fréquente :** Lancer la bombe seule sur un héros.
 
@@ -134,6 +135,7 @@ Touche avec Kinetic Carbine, puis lance aussitôt Pulse Grenade.
 
 ▶ [You Can't Just Farm (Midknight), 0:33](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=33s)  
 ▶ [You Can't Just Farm (Midknight), 1:28](https://www.youtube.com/watch?v=19gKDmxn0Gc&t=88s)  
+▶ [How to Consistently WIN as PARADOX (Tangerine), 1:38](https://www.youtube.com/watch?v=8NgjimzR8HY&t=98s)  
 
 ## 9. Tirer sur le Guardian à travers ton mur
 

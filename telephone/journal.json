@@ -9,6 +9,17 @@
   "file": 0,
   "jours": [
     {
+      "jour": "2027-01-02",
+      "resume": "Deux parties de Paz sur Violet, un début de guide Paradox et la fin d'une finale commentée : 325 notes. Seize conseils complétés, sept faits ajoutés.",
+      "points": [
+        ["Une seule cible pour toute la partie", "en Violet, Paz chasse Victor du début à la fin, le héros ennemi qui devient fort tard : 13 morts pour lui, et la partie gagnée."],
+        ["La wave du mid avant chaque bonus du pont", "une dizaine de secondes avant, tue la wave du mid, puis va au bonus."],
+        ["Après un Rift gagné", "ne pousse pas jusqu'au premier Walker avec cette wave, sauf si quatre ennemis sont visibles de l'autre côté."],
+        ["En avance, le Rift n'est plus un piège", "l'équipe en retard n'y a plus de résistance depuis le 30 novembre : des vidéos plus vieilles disent encore le contraire."],
+        ["Nurse Harrow ne récupère rien au début", "c'est la seule : vise-la en premier pendant les premières waves."]
+      ]
+    },
+    {
       "jour": "2027-01-01",
       "resume": "Deux parties de MikaelS sur Paradox et le début d'une finale commentée : 296 notes. Neuf conseils complétés, aucun nouveau.",
       "points": [

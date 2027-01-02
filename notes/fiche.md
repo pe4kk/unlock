@@ -56,6 +56,9 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Le Patron a deux barres de 12 000 points de vie, qui grandissent avec le temps. Il se soigne de 120 par seconde après 20 secondes sans être attaqué. (probable) [patron-vie]
 - Le coup de pied du Walker revient toutes les 7 secondes et bloque environ 2 secondes ceux qui sont tout près. (probable) [walker-coup-de-pied]
 - Sur sa deuxième barre de vie, le Patron prend 50 % de dégâts en moins si un défenseur est dans la fosse, et aucun dégât s'ils sont deux ou plus. (probable) [patron-defenseurs]
+- Depuis le 30 novembre 2026, l'équipe en retard n'a plus de résistance en plus au Rift. [rift-sans-resistance]
+- En portant l'Urn, on ne peut pas parer. (probable) [urn-pas-de-parade]
+- Le Rift s'ouvre sur la lane jaune ou la verte : si l'heure est passée et qu'il n'est pas sur l'une, il est sur l'autre. (probable) [rift-jaune-ou-verte]
 
 ### Macro
 
@@ -103,6 +106,9 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Mirage : Traveler est annulé par les dégâts, un stun, une immobilisation ou Slowing Hex ; au troisième point, les dégâts ne l'annulent plus. [mirage-traveler-annule]
 - Haze : chaque point de spirit ajoute une demi-balle au chargeur. [haze-spirit-balles]
 - Depuis le 29 novembre 2026, les dégâts de tir de base ont augmenté de 4 %, sauf pour Haze, Holliday, Venator, Vindicta, Warden, Wraith, Vyper, Kelvin, Lady Geist, Abrams et Rat King. [tir-base-plus-4]
+- Nurse Harrow commence la partie sans aucune récupération de vie, la seule dans ce cas ; les autres ont au moins 1. [nurse-harrow-sans-recuperation]
+- Violet : Abstract Landscape s'arrête si elle meurt, même avec le Rejuvenator. [violet-ult-mort]
+- Violet : on ne peut pas utiliser ses objets actifs pendant Still Life. (probable) [violet-still-life-objets]
 
 ### Objets
 
@@ -286,3 +292,4 @@ Un fait sans mention est sûr. Un avis ne prouve rien à lui seul, et une habitu
 - Mirage : Mystic Regeneration, Ricochet et Enchanter's Emblem sont conseillés, sans que les chiffres le montrent. (contesté) [mirage-objets-contestes]
 - Haze : Capacitor est très conseillé après Sleep Dagger, mais ceux qui l'achètent gagnent moins. (contesté) [haze-capacitor]
 - En avance, acheter plutôt de la défense ; en retard, plutôt des dégâts. (probable) [defense-quand-devant]
+- Violet : Arctic Blast est très aimé de Paz, mais ceux qui l'achètent gagnent moins. (contesté) [violet-arctic-blast]

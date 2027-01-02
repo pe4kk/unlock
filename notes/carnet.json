@@ -32,20 +32,52 @@
   "empreinte": "fb4db78a2276"
  },
  {
+  "id": "64gI8rQOyKc",
+  "titre": "Analyzing my EVERY thought on Violet | Eternus (S1) Commentary",
+  "chaine": "Paz",
+  "publiee": "2026-11-20",
+  "duree": null,
+  "vu": 4800,
+  "statut": "vue",
+  "notes": 200,
+  "themes": [
+   "macro",
+   "combat",
+   "objectifs"
+  ],
+  "empreinte": "5d1d376c2d9d"
+ },
+ {
+  "id": "8NgjimzR8HY",
+  "titre": "How to Consistently WIN your Games as PARADOX | Full Commentary Guide",
+  "chaine": "Tangerine",
+  "publiee": "2026-11-10",
+  "duree": null,
+  "vu": 900,
+  "statut": "a_voir",
+  "notes": 43,
+  "themes": [
+   "combat",
+   "economie",
+   "macro"
+  ],
+  "empreinte": "8b0960c85ddd"
+ },
+ {
   "id": "C6NU5dv6wrM",
   "titre": "How Did Cloud9 Win The Fastest Match In Pro Deadlock? | DLNS #69 Finals Highlights",
   "chaine": "Deadlock Night Shift",
   "publiee": "",
   "duree": null,
-  "vu": 600,
-  "statut": "a_voir",
-  "notes": 42,
+  "vu": 2100,
+  "statut": "vue",
+  "notes": 124,
   "themes": [
    "combat",
    "objectifs",
    "positionnement"
   ],
-  "empreinte": "d0c61abf0a07"
+  "empreinte": "cfdd82b8f299"
  },
  {
   "id": "DvTj_lI8sRE",

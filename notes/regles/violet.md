@@ -47,13 +47,15 @@ Peins juste devant tes sbires, près de ton Guardian, au dernier moment : ils pe
 
 Pousse ta wave, puis va te battre avec tes alliés. Après un combat gagné, prenez une structure.
 
-**Détails :** Dans 164 parties de 23 des meilleures Violet, toutes avec une lane gagnée, elles sont de 9 à 20 minutes dans 53 % des kills de leur équipe, contre 48 % pour les autres héros dans le même cas. Celles qui restent le plus souvent seules gagnent 50 % de leurs parties, les autres 69 %. C'est un lien, pas une preuve.
+**Détails :** Dans 164 parties de 23 des meilleures Violet, toutes avec une lane gagnée, elles sont de 9 à 20 minutes dans 53 % des kills de leur équipe, contre 48 % pour les autres héros dans le même cas. Celles qui restent le plus souvent seules gagnent 50 % de leurs parties, les autres 69 %. C'est un lien, pas une preuve. Paz choisit une cible pour toute la partie : le héros ennemi qui devient fort tard. Dans sa partie, Victor meurt 13 fois, et il avait encore 28 000 souls après 11 morts.
 
 **Erreur fréquente :** Rester seul à farmer la jungle quand tu es en avance.
 
 **Corrige :** participation aux kills, dégâts aux structures
 
 ▶ [The Only Lane Guide (Shotty), 15:51](https://www.youtube.com/watch?v=SNmByf4pHHs&t=951s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 11:16](https://www.youtube.com/watch?v=64gI8rQOyKc&t=676s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 35:11](https://www.youtube.com/watch?v=64gI8rQOyKc&t=2111s)  
 
 ## 5. Bloquer l'ult de Haze, Bebop ou Lash avec ta peinture
 
@@ -182,7 +184,7 @@ Place le bord d'Abstract Landscape au milieu de leur équipe, pour enfermer un s
 
 Au Rift ou autour d'un objectif, lance Abstract Landscape au début du combat, plutôt du côté par où les ennemis arrivent.
 
-**Détails :** Il sert surtout à tenir les autres ennemis dehors pendant que vous finissez celui qui est dedans. Il cache aussi la vue et donne du spirit à tes alliés.
+**Détails :** Il sert surtout à tenir les autres ennemis dehors pendant que vous finissez celui qui est dedans. Il cache aussi la vue et donne du spirit à tes alliés. Il s'arrête si tu meurs, même avec le Rejuvenator. Paz l'a gardé trop longtemps contre Victor, seul au Rift : mort et 75 secondes d'attente.
 
 **Erreur fréquente :** Le garder pour la fin, quand vos cibles sont déjà mortes ou parties.
 
@@ -191,6 +193,8 @@ Au Rift ou autour d'un objectif, lance Abstract Landscape au début du combat, p
 ▶ [Can I turn Eskay into a Violet DEMON? (Eido), 10:40](https://www.youtube.com/watch?v=SNENlgAYNYY&t=640s)  
 ▶ [Can I turn Eskay into a Violet DEMON? (Eido), 10:50](https://www.youtube.com/watch?v=SNENlgAYNYY&t=650s)  
 ▶ [Why ABL is better than you at VIOLET (Paz), 13:21](https://www.youtube.com/watch?v=BxEpS4HVEj0&t=801s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 27:00](https://www.youtube.com/watch?v=64gI8rQOyKc&t=1620s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 1:05:24](https://www.youtube.com/watch?v=64gI8rQOyKc&t=3924s)  
 
 ## 14. Dessiner Still Life depuis les airs
 
@@ -210,11 +214,11 @@ Approche-toi avec toute ta stamina, lance Still Life, puis saute au-dessus de l'
 
 ## 15. Étourdir l'ennemi pendant son ult avec Still Life
 
-*Avancé · Une seule source*
+*Avancé · Plusieurs sources*
 
 Au Mid Boss, si Dynamo arrive avec son ult, commence Still Life sur lui avant qu'il la lance.
 
-**Détails :** Le stun arrive après 2,6 secondes de dessin et arrête un ult en cours. Dynamo peut s'en sortir avec sa deuxième compétence. Autre choix : bloquer l'entrée avec ta peinture.
+**Détails :** Le stun arrive après 2,6 secondes de dessin et arrête un ult en cours. Dynamo peut s'en sortir avec sa deuxième compétence. Autre choix : bloquer l'entrée avec ta peinture. En lane contre Vindicta, Paz garde aussi Still Life pour le moment où elle s'envole.
 
 **Erreur fréquente :** Attendre qu'il lance son ult pour commencer à dessiner : le stun arrive trop tard.
 
@@ -222,6 +226,8 @@ Au Mid Boss, si Dynamo arrive avec son ult, commence Still Life sur lui avant qu
 
 ▶ [The Complete Violet Guide (Eskay), 22:05](https://www.youtube.com/watch?v=mOyPbucB8NI&t=1325s)  
 ▶ [The Complete Violet Guide (Eskay), 22:14](https://www.youtube.com/watch?v=mOyPbucB8NI&t=1334s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 4:50](https://www.youtube.com/watch?v=64gI8rQOyKc&t=290s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 6:45](https://www.youtube.com/watch?v=64gI8rQOyKc&t=405s)  
 
 ## 16. Arriver en combat avec Flow State au maximum
 

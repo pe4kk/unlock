@@ -24,7 +24,7 @@ Pousse la wave, puis frappe la structure la plus proche au lieu de poursuivre un
 
 Avant d'avancer sur une lane, regarde combien d'ennemis tu vois sur la carte. S'il en manque plusieurs, reste en arrière.
 
-**Détails :** Un ennemi visible n'est pas forcément seul : Lomein annonce « il est seul ici », et ils étaient quatre derrière l'angle.
+**Détails :** Un ennemi visible n'est pas forcément seul : Lomein annonce « il est seul ici », et ils étaient quatre derrière l'angle. Règle de Paz : ne continue pas jusqu'au premier Walker avec la wave du Rift, sauf si environ quatre ennemis sont visibles de l'autre côté de la carte et que vous échangez des Walkers.
 
 **Erreur fréquente :** Pousser loin sans voir personne sur la carte.
 
@@ -33,6 +33,7 @@ Avant d'avancer sur une lane, regarde combien d'ennemis tu vois sur la carte. S'
 ▶ [How to Position (Midknight), 21:15](https://www.youtube.com/watch?v=c32x_V3a6qk&t=1275s)  
 ▶ [How To Siege Walkers (AVG), 14:35](https://www.youtube.com/watch?v=-lL1fJ9zhVw&t=875s)  
 ▶ [C9 Lomein, Paradox (Eternus), 12:26](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=746s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 49:24](https://www.youtube.com/watch?v=64gI8rQOyKc&t=2964s)  
 
 ## 3. Prendre quelque chose du côté où ils ne sont pas
 
@@ -88,6 +89,7 @@ Lancez-le quand au moins deux ennemis sont morts et que vos lanes avancent. Si l
 ▶ [C9 Lomein, Paradox (Eternus), 28:56](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1736s)  
 ▶ [Am I washed on Paradox? (MikaelS), 23:23](https://www.youtube.com/watch?v=lxMAHWoHfp0&t=1403s)  
 ▶ [Carrydox vs. tilt & sanya_sniper (MikaelS), 28:31](https://www.youtube.com/watch?v=TVcozx4t8NI&t=1711s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 25:35](https://www.youtube.com/watch?v=64gI8rQOyKc&t=1535s)  
 
 ## 6. Garder un stun pour protéger le Rejuvenator
 
@@ -137,7 +139,7 @@ Attends ton équipe avant de te battre, et joue depuis les hauteurs. À la moiti
 
 Attends ton équipe avant de la contester, avec un héros qui fait de gros dégâts. Frappez les orbes en mêlée, puis repartez.
 
-**Détails :** Si tu portes l'Urn et qu'un combat commence derrière toi, finis d'abord le combat : Lomein est parti la livrer et l'a regretté. Si c'est un ennemi qui la porte, coupe-lui la route : il ne peut pas prendre la zipline.
+**Détails :** Si tu portes l'Urn et qu'un combat commence derrière toi, finis d'abord le combat : Lomein est parti la livrer et l'a regretté. Si c'est un ennemi qui la porte, coupe-lui la route : il ne peut pas prendre la zipline. Avec l'Urn en main, tu ne peux pas parer non plus.
 
 **Erreur fréquente :** Y aller à deux, ou rester se battre après l'avoir déposée.
 
@@ -147,6 +149,7 @@ Attends ton équipe avant de la contester, avec un héros qui fait de gros dég�
 ▶ [Why Lomein's Paradox is FEARED, 10:03](https://www.youtube.com/watch?v=IibNGGJN1eU&t=603s)  
 ▶ [C9 Lomein, Paradox (Eternus), 27:00](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1620s)  
 ▶ [C9 Lomein, Paradox (Eternus), 20:42](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1242s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 10:39](https://www.youtube.com/watch?v=64gI8rQOyKc&t=639s)  
 
 ## 10. Farmer pendant tes déplacements
 
@@ -268,7 +271,7 @@ S'il pousse loin de son équipe, appelle un allié et arrivez ensemble par le c�
 
 Préviens ton équipe et placez-vous avant qu'il s'ouvre. Si tu es trop loin, attaque plutôt un Walker mal gardé.
 
-**Détails :** En retard au score, reste au bord de la zone et tirez tous sur la même cible : Lomein gagne ainsi un Rift à 100 contre 99, puis un combat 4 à 0 avec 22 000 souls de retard. Depuis le patch du 30 novembre, l'équipe en retard a un bonus de moins : ce retour est peut-être plus dur aujourd'hui.
+**Détails :** En retard au score, reste au bord de la zone et tirez tous sur la même cible : Lomein gagne ainsi un Rift à 100 contre 99, puis un combat 4 à 0 avec 22 000 souls de retard. Depuis le patch du 30 novembre, l'équipe en retard n'a plus de résistance en plus : ce retour est peut-être plus dur aujourd'hui.
 
 **Erreur fréquente :** Y aller seul, ou arriver quand le combat a commencé.
 
@@ -569,6 +572,8 @@ Choisissez une lane où la wave est déjà loin et attaquez-la à six. Si aucune
 ▶ [Your END Game Macro SUCKS (DuckFilms), 18:22](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=1102s)  
 ▶ [COMPLETE Macro Guide (Paz), 26:54](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=1614s)  
 ▶ [C9 Lomein, Paradox (Eternus), 21:44](https://www.youtube.com/watch?v=DvTj_lI8sRE&t=1304s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 31:45](https://www.youtube.com/watch?v=64gI8rQOyKc&t=1905s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 1:04:37](https://www.youtube.com/watch?v=64gI8rQOyKc&t=3877s)  
 
 ## 35. Préparer un objectif une minute avant
 
@@ -576,7 +581,7 @@ Choisissez une lane où la wave est déjà loin et attaquez-la à six. Si aucune
 
 Pour l'Urn de 10:00, achète vers 9:00 et pousse la wave du mid vers 9:30. Fais pareil avant celle de 15:00.
 
-**Détails :** Avec le mid poussé, l'ennemi doit s'en occuper et arrive en retard. Dans le plan de Paz, celui qui porte l'équipe continue de farmer et les autres préparent. Le Rift est visible au-dessus du pont une minute avant de s'ouvrir, mais pas encore sur la minimap.
+**Détails :** Avec le mid poussé, l'ennemi doit s'en occuper et arrive en retard. Dans le plan de Paz, celui qui porte l'équipe continue de farmer et les autres préparent. Le Rift est visible au-dessus du pont une minute avant de s'ouvrir, mais pas encore sur la minimap. Pour chaque bonus du pont, Paz tue la wave du mid une dizaine de secondes avant, puis marche jusqu'au bonus. Quand un Rift se prépare sur la lane verte, Paz cherche aussi une action au mid et dans la jungle ennemie, avant qu'il s'ouvre.
 
 **Erreur fréquente :** Arriver blessé, avec tes souls en poche et leur wave qui avance au mid.
 
@@ -586,6 +591,8 @@ Pour l'Urn de 10:00, achète vers 9:00 et pousse la wave du mid vers 9:30. Fais 
 ▶ [COMPLETE Macro Guide (Paz), 18:24](https://www.youtube.com/watch?v=2nnVJR_gCqM&t=1104s)  
 ▶ [Your END Game Macro SUCKS (DuckFilms), 3:52](https://www.youtube.com/watch?v=AOprsvGL9Ag&t=232s)  
 ▶ [Screw Carbine, I'm Bombmaxxing (MikaelS), 16:53](https://www.youtube.com/watch?v=n9Cjz5WdHE4&t=1013s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 15:11](https://www.youtube.com/watch?v=64gI8rQOyKc&t=911s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 19:19](https://www.youtube.com/watch?v=64gI8rQOyKc&t=1159s)  
 
 ## 36. À deux ou trois pour un kill, les autres aux waves
 
@@ -640,7 +647,7 @@ Avec peu de vie, tes compétences en cooldown et des souls en poche, rentre. Si 
 
 Avant un Rift, compare en haut de l'écran les souls, les ults et la vie des deux équipes. Si vous êtes derrière, prends un Walker ou une wave de l'autre côté.
 
-**Détails :** Pousser l'autre côté les oblige à revenir défendre. Même s'ils gagnent le Rift, vous avez pris quelque chose en échange. Si leur jauge arrive à 100 %, pars tout de suite vers une wave : MikaelS le fait au lieu de se battre pour un Rift perdu.
+**Détails :** Pousser l'autre côté les oblige à revenir défendre. Même s'ils gagnent le Rift, vous avez pris quelque chose en échange. Si leur jauge arrive à 100 %, pars tout de suite vers une wave : MikaelS le fait au lieu de se battre pour un Rift perdu. Des vidéos plus vieilles disent d'éviter le Rift quand vous êtes très en avance, à cause de la résistance donnée à l'équipe en retard. Cette résistance n'existe plus depuis le 30 novembre 2026.
 
 **Erreur fréquente :** Te battre au Rift alors qu'ils ont leurs ults et vous non.
 
@@ -650,6 +657,7 @@ Avant un Rift, compare en haut de l'écran les souls, les ults et la vie des deu
 ▶ [The Complete Violet Guide (Eskay), 19:10](https://www.youtube.com/watch?v=mOyPbucB8NI&t=1150s)  
 ▶ [How I Think About Macro in Real Time (AndrewChicken), 14:48](https://www.youtube.com/watch?v=d1csS3QTzFU&t=888s)  
 ▶ [Did the gun buffs make Paradox better or worse? (MikaelS), 11:55](https://www.youtube.com/watch?v=kjBOEnXk4fk&t=715s)  
+▶ [How to Consistently WIN as PARADOX (Tangerine), 14:10](https://www.youtube.com/watch?v=8NgjimzR8HY&t=850s)  
 
 ## 40. Regarder la wave du mid avant d'entrer dans leur jungle
 

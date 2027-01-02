@@ -1,0 +1,931 @@
+{
+ "video": {
+  "id": "8NgjimzR8HY",
+  "titre": "How to Consistently WIN your Games as PARADOX | Full Commentary Guide",
+  "chaine": "Tangerine",
+  "publiee": "2026-11-10",
+  "duree": null,
+  "vues": 30622,
+  "statut": "a_voir",
+  "essais": 0,
+  "erreur": null,
+  "imposee": 1,
+  "vu_jusqua": 900,
+  "resumes": [
+   {
+    "debut": 0,
+    "fin": 300,
+    "modele": "gemini-3.8-flash",
+    "resume": "Dans cette vidéo, le joueur présente un guide complet sur Paradox, renforcée par un récent buff réduisant le temps de recharge de Paradoxical Swap. Dans un premier temps en mode entraînement, il détaille les mécaniques clés : le combo de lane avec Kinetic Carbine chargée à fond suivi d'un headshot pour rentabiliser Headshot Booster, l'enchaînement avec Pulse Grenade pour forcer deux tiques de dégâts ou déloger une cible à couvert, ainsi que le combo avancé à longue portée (Carbine puis Swap suivi instantanément d'un Time Wall pour silence et garantir l'échange). En partie réelle sur une duo lane avec Lady Geist contre Mo & Krill et Pocket, il montre comment concrétiser son avantage. Face à deux adversaires à courte portée, il garde ses distances, punit Mo & Krill dès que celui-ci gâche son sort principal sur les sbires, et convertit un double kill précoce en allant voler le camp neutre ennemi avant de revenir sur la vague suivante. Enfin, il insiste sur la gestion de sa jauge de vie et la surveillance constante de la minimap pour reculer dès que son alliée s'absente de la lane.",
+    "deroule": [
+     {
+      "minute": "0:00",
+      "quoi": "Introduction de la vidéo par Tangerine : gameplay commenté complet sur Paradox après le buff de cooldown sur Paradoxical Swap."
+     },
+     {
+      "minute": "0:20",
+      "quoi": "Discussion sur son retour en streaming Twitch et les héros qu'il joue beaucoup (Shiv, Paradox, Silver, Pocket)."
+     },
+     {
+      "minute": "0:40",
+      "quoi": "Annonce de futurs guides et sessions de coaching de viewers sur YouTube, puis ouverture rapide du shop montrant son build de Paradox inchangé."
+     },
+     {
+      "minute": "1:00",
+      "quoi": "Transition vers une démonstration de combos indispensables sur Paradox dans la zone d'entraînement (sandbox)."
+     },
+     {
+      "minute": "1:18",
+      "quoi": "Démonstration du combo de base en lane : charger Kinetic Carbine au maximum pour le time stop, toucher l'ennemi puis tirer directement dans la tête pour activer Headshot Booster."
+     },
+     {
+      "minute": "1:38",
+      "quoi": "Variante du combo : lancer Pulse Grenade puis Kinetic Carbine immédiatement afin que la cible subisse au moins deux tiques de la grenade pendant l'immobilisation."
+     },
+     {
+      "minute": "1:48",
+      "quoi": "Utilisation de Pulse Grenade pour déloger un ennemi caché derrière un couvert (camion, mur) afin de l'aligner avec Kinetic Carbine."
+     },
+     {
+      "minute": "2:05",
+      "quoi": "Explication du combo mid/late game à longue distance permis par le niveau 2 de Paradoxical Swap (portée accrue)."
+     },
+     {
+      "minute": "2:18",
+      "quoi": "Exécution du combo longue distance : charger la Carbine (3), lancer le Swap (4) et immédiatement poser le Time Wall (2) pendant le projectile pour silence l'ennemi et sécuriser le Swap."
+     },
+     {
+      "minute": "2:35",
+      "quoi": "Règle de sécurité : ne jamais tenter de swap un ennemi sans l'avoir préalablement touché avec la Carbine ou s'il n'est pas déjà contrôlé par un allié."
+     },
+     {
+      "minute": "2:45",
+      "quoi": "Lancement de la partie en match réel : Paradox en duo avec Lady Geist sur une side lane, objectifs de la vidéo axés sur la conversion d'une avance en victoire sans se faire comeback."
+     },
+     {
+      "minute": "3:02",
+      "quoi": "Observation des barres de vie en lane : Mo & Krill a subi de lourds dégâts, Tangerine décide de jouer très agressif pour forcer l'affrontement."
+     },
+     {
+      "minute": "3:12",
+      "quoi": "Mo & Krill tombe sous les tirs ; Pocket est isolé et vulnérable, Paradox lui inflige plusieurs attaques de mêlée légère pour l'achever et sécuriser le double kill."
+     },
+     {
+      "minute": "3:25",
+      "quoi": "Prise de décision macro après le double kill : les deux adversaires sont morts et retournent à leur base, Paradox en profite pour envahir et voler le camp de monstres neutres ennemi."
+     },
+     {
+      "minute": "3:38",
+      "quoi": "Nettoyage rapide du camp ennemi puis retour immédiat sur la lane au moment où la vague de sbires suivante se croise."
+     },
+     {
+      "minute": "3:45",
+      "quoi": "Analyse du matchup contre Mo & Krill et Pocket : deux héros à courte portée. Paradox doit impérativement maintenir la distance et poke de loin sans aller au contact direct."
+     },
+     {
+      "minute": "4:05",
+      "quoi": "Pendant le duel, Mo & Krill utilise sa compétence 1 (Scorn) sur la vague de sbires. Paradox avance pour le punir aussitôt car son principal sort de dégâts est en cooldown."
+     },
+     {
+      "minute": "4:18",
+      "quoi": "Conseil sur la gestion des points de vie : la vie est la ressource centrale de la lane. Joue très agressif quand tu es full vie, et joue safe dès que tes PV tombent bas."
+     },
+     {
+      "minute": "4:35",
+      "quoi": "Importance de ne pas mourir en early game avec Paradox pour rentabiliser son impact en début de partie et poser une pression constante en tant que support/harceleur."
+     },
+     {
+      "minute": "4:50",
+      "quoi": "Lecture de la carte : Lady Geist quitte la lane. Paradox se retrouve en 1v2 face à Mo & Krill et Pocket, et adapte immédiatement son positionnement en reculant sous couverture."
+     }
+    ]
+   },
+   {
+    "debut": 300,
+    "fin": 600,
+    "modele": "gemini-3.6-flash",
+    "resume": "Dans cet extrait entre 5:00 et 10:00, le joueur de Paradox explique les piliers de la réussite en phase de lane et en transition macro. Il insiste d'abord sur l'importance de toujours combattre avec l'avantage numérique (2v1 ou 3v2) et d'adapter sa distance selon les héros adverses (rester loin de Pocket/Mo & Krill, utiliser le décor contre Grey Talon). Il montre comment combiner Kinetic Carbine et Pulse Grenade pour déloger un ennemi sans s'exposer. Côté macro, l'objectif est d'abattre rapidement le Guardian ennemi pour permettre à Paradox de roam avec son Swap. Il souligne l'importance d'alimenter en farm ses gros carries de late game (Lady Geist, Wraith) et de communiquer vocalement chaque action. Enfin, il illustre la gestion du tempo en utilisant la Zipline rapide pour un retour en base après un push, l'exploitation des Sinner's Sacrifice à partir de 8 minutes et la dépense immédiate des souls au shop.",
+    "deroule": [
+     {
+      "minute": "5:00",
+      "quoi": "Paradox analyse la situation de lane où Mo & Krill se retrouve isolé et cherche immédiatement à engager en supériorité numérique."
+     },
+     {
+      "minute": "5:20",
+      "quoi": "Explication sur la nécessité de toujours se battre en supériorité numérique et d'éviter les duels en 1v2 ou 1v3 dès l'early game."
+     },
+     {
+      "minute": "5:40",
+      "quoi": "Conseil d'associer Kinetic Carbine avec Pulse Grenade pour toucher les ennemis cachés sans s'exposer inutilement au corps à corps."
+     },
+     {
+      "minute": "6:00",
+      "quoi": "Paradox rappelle Lady Geist sur la lane pour la wave buffée après lui avoir laissé du solo farm pendant qu'elle faisait des caisses."
+     },
+     {
+      "minute": "6:20",
+      "quoi": "Exemple de prise de dégâts évitable en s'approchant trop près de Pocket et Mo & Krill, puis comparaison avec la posture à tenir contre Grey Talon."
+     },
+     {
+      "minute": "6:40",
+      "quoi": "Repli tactique temporaire faute de Kinetic Carbine disponible, suivi du nettoyage rapide d'un camp neutre pendant que l'ennemi pousse."
+     },
+     {
+      "minute": "7:00",
+      "quoi": "Objectif de lane : tomber le Guardian ennemi pour libérer Paradox afin d'effectuer des roams avec son Swap et nourrir les hyper-carries (Geist, Wraith)."
+     },
+     {
+      "minute": "7:25",
+      "quoi": "Communication vocale avec Lady Geist pour annoncer un Swap sur Pocket, permettant de sécuriser le kill."
+     },
+     {
+      "minute": "7:45",
+      "quoi": "Poursuite de l'engagement sur Mo & Krill en supériorité numérique (2v1) et élimination collective grâce à une coordination claire."
+     },
+     {
+      "minute": "8:05",
+      "quoi": "Constat d'une erreur de positionnement après le kill face au retour rapide ennemi via la Zipline, puis décision d'effectuer un back en base."
+     },
+     {
+      "minute": "8:30",
+      "quoi": "Gestion du tempo : utiliser le temps gagné en repoussant la wave pour revenir full vie sans concéder d'avantage aux adversaires."
+     },
+     {
+      "minute": "8:50",
+      "quoi": "Retour sur la ligne et choix de cibler prioritairement Pocket, beaucoup moins tanky et dépourvu de régénération naturelle comparé à Mo & Krill."
+     },
+     {
+      "minute": "9:10",
+      "quoi": "Tentative de Swap manquée pour secourir Lady Geist et choix de ne pas s'engager dans une poursuite risquée."
+     },
+     {
+      "minute": "9:30",
+      "quoi": "Reconcentration sur le push de la vague et les dégâts portés au Guardian ennemi au lieu de chasser un kill incertain."
+     },
+     {
+      "minute": "9:50",
+      "quoi": "Récupération d'un Sinner's Sacrifice dès son apparition à 8 minutes et passage immédiat au shop pour investir les souls accumulées."
+     }
+    ]
+   },
+   {
+    "debut": 600,
+    "fin": 900,
+    "modele": "gemini-3.6-flash",
+    "resume": "Dans cet extrait de milieu de partie, le joueur explique les clés du jeu d'équipe et de la macro-stratégie sur Deadlock avec Paradox. Il insiste d'abord sur la lecture constante de la minimap pour repérer les opportunités et éviter d'être attrapé hors position. Il montre ensuite comment réagir face à certaines compétences ennemies, notamment en ciblant Mo & Krill pendant son ultime. Côté prise de décision, il illustre l'importance d'optimiser le temps après des éliminations : détruire les Sinner's Sacrifice, sécuriser l'urne de souls et laisser le farm solo aux alliés à fort besoin d'équipement. Enfin, il aborde la gestion des objectifs majeurs en expliquant pourquoi abandonner un Unstable Rift désavantageux (dû au bonus de résistance de l'équipe en retard) pour prendre un Walker sur l'autre côté de la carte s'avère bien plus rentable.",
+    "deroule": [
+     {
+      "minute": "10:00",
+      "quoi": "Explication sur l'importance de la communication et du coup d'œil constant sur la minimap en mid game."
+     },
+     {
+      "minute": "10:20",
+      "quoi": "Démonstration des risques d'avancer trop profondément sans information visuelle sur les ennemis."
+     },
+     {
+      "minute": "10:40",
+      "quoi": "Combat en 3v1 engagé avec l'équipe, manqué du Swap de Paradox puis replacement."
+     },
+     {
+      "minute": "11:00",
+      "quoi": "Conseil de cibler Mo & Krill en priorité lorsqu'il ultime un allié pour le punir pendant son étourdissement."
+     },
+     {
+      "minute": "11:20",
+      "quoi": "Récupération d'un Sinner's Sacrifice pour sécuriser des souls après deux éliminations ennemies."
+     },
+     {
+      "minute": "11:40",
+      "quoi": "Explication sur l'analyse du comportement des alliés avant de lancer une initiative de kill."
+     },
+     {
+      "minute": "12:00",
+      "quoi": "Récupération de l'urne de souls pour l'équipe pendant qu'un allié farm en solo sur sa lane."
+     },
+     {
+      "minute": "12:20",
+      "quoi": "Présentation du build (Headhunter, Trophy Collector) pour capitaliser sur la puissance mid game de Paradox."
+     },
+     {
+      "minute": "12:40",
+      "quoi": "Embuscade préparée contre Infernus en attendant le soutien de Wraith au lieu de tenter un 1v1."
+     },
+     {
+      "minute": "13:00",
+      "quoi": "Conseils d'utilisation de Kinetic Carbine et gestion de la charge avant le tir."
+     },
+     {
+      "minute": "13:20",
+      "quoi": "Aide apportée à Paige grâce au Time Stop pour lui permettre d'échapper à l'équipe adverse."
+     },
+     {
+      "minute": "13:40",
+      "quoi": "Analyse de la différence de souls : l'équipe ayant plus de 10 % d'avance, l'ennemi reçoit des résistances sur l'Unstable Rift."
+     },
+     {
+      "minute": "14:00",
+      "quoi": "Décision de contourner l'Unstable Rift pour pousser et détruire le Walker ennemi de la lane opposée."
+     },
+     {
+      "minute": "14:20",
+      "quoi": "Prise du Walker avec l'équipe pendant que Haze ennemie ne peut pas défendre seule."
+     },
+     {
+      "minute": "14:40",
+      "quoi": "Conclusion sur la faculté d'adaptation : savoir renoncer à un move solo si l'équipe ne suit pas."
+     }
+    ]
+   }
+  ]
+ },
+ "fiches": [
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "En phase de lane, un ennemi est visible à moyenne portée hors de son couvert.",
+   "conseil": "Active Kinetic Carbine et attends qu'elle charge au maximum pour appliquer le time stop. Tire sur la cible puis enchaîne immédiatement avec des tirs d'arme à la tête.",
+   "erreur": "Tirer avec Kinetic Carbine sans attendre la pleine charge ou tirer dans le corps au lieu de viser la tête.",
+   "passage": "let it charge to the max for the time stop, then you hit them, and then instantly go for an auto attack in the head",
+   "seconde": 83,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "L'immobilisation du time stop garantit un headshot facile dès la sortie de l'effet. Cela permet de déclencher à coup sûr les effets de Headshot Booster et plus tard de Headhunter.",
+   "pourquoi": "Le gel temporel bloque la cible sur place, rendant le headshot automatique pour maximiser le burst.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu veux infliger un burst maximal à un ennemi immobile ou prévisible en lane.",
+   "conseil": "Lance ta Pulse Grenade (1) sur l'ennemi et tire immédiatement avec ta Kinetic Carbine (3) déjà chargée. Laisse le time stop figer l'adversaire au centre de la zone de la grenade.",
+   "erreur": "Tirer la Carbine d'abord puis lancer la grenade quand l'ennemi a déjà retrouvé sa mobilité.",
+   "passage": "throw your bomb and then instantly carbine, so they get hit by two hits from your bomb at least",
+   "seconde": 98,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Grâce au time stop appliqué pendant que la bombe est au sol, l'ennemi ne peut pas sortir de l'aire d'effet et subit au minimum deux pulsations de dégâts de la bombe.",
+   "pourquoi": "Le contrôle de foule empêche l'adversaire d'esquiver la zone à retardement de Pulse Grenade.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "L'adversaire se cache derrière un obstacle (camion, angle de bâtiment) pour éviter tes tirs de Kinetic Carbine.",
+   "conseil": "Envoie ta Pulse Grenade derrière son obstacle pour le forcer à sortir de sa cachette. Prépare ta Kinetic Carbine pour lui tirer dessus dès qu'il recule à découvert.",
+   "erreur": "Gaspiller son tir de Carbine dans le décor ou attendre passivement que l'ennemi se montre.",
+   "passage": "use your bomb to get them off cover and then it's going to be easier to hit your carbine",
+   "seconde": 106,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Les ennemis réagissent au son de la charge de Kinetic Carbine en se mettant à couvert. Utiliser la zone de la bombe les force à choisir entre subir les dégâts de zone ou s'exposer.",
+   "pourquoi": "La menace des dégâts de Pulse Grenade oblige l'adversaire à quitter sa position protégée.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu as au moins 2 points dans Paradoxical Swap pour la portée et tu engages un ennemi à longue distance.",
+   "conseil": "Charge ta Kinetic Carbine (3), touche la cible pour la figer, puis lance Paradoxical Swap (4) et pose immédiatement Time Wall (2) droit devant toi pendant que ton projectile voyage.",
+   "erreur": "Lancer le swap sans time stop préalable ou poser le mur trop tard après l'arrivée de l'ennemi.",
+   "passage": "the combo is press 4 and then 2 while your 4 is traveling... they get silenced by your wall and you can't miss your swap",
+   "seconde": 138,
+   "vu": "Le joueur charge et tire avec sa Kinetic Carbine pour figer sa cible, puis utilise Paradoxical Swap et enchaîne directement avec Time Wall, confirmant l'ordre du combo et le positionnement recommandés.",
+   "theme": "combat",
+   "importance": 3,
+   "details": "Séquence d'activation : 3 (chargé) -> tir -> 4 -> 2. Le mur doit être placé dans la trajectoire pendant le vol du swap. L'ennemi atterrit à travers le Time Wall, subit un silence et des dégâts, sans pouvoir riposter.",
+   "pourquoi": "Le time stop garantit que le projectile de Swap touchera sans pouvoir être esquivé, et le Time Wall neutralise instantanément la cible dès son arrivée.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu repères un ennemi à portée mais il est pleinement mobile et aucun allié ne lui applique de contrôle.",
+   "conseil": "Ne lance pas Paradoxical Swap à l'aveugle. Attends d'avoir touché ton tir de Kinetic Carbine ou qu'un coéquipier ait étourdi la cible avant d'activer ton ultime.",
+   "erreur": "Lancer Paradoxical Swap au hasard à longue portée sur une cible qui strafe.",
+   "passage": "you never want to go for swaps if you haven't hit a carbine or if someone is not stunned by your team",
+   "seconde": 154,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Le projectile de Paradoxical Swap a un temps de voyage significatif à longue distance. Contre une cible qui bouge librement, le risque d'échec est trop élevé et gaspille un temps de recharge majeur.",
+   "pourquoi": "Un swap raté met ton ultime en cooldown et peut te laisser exposé sans aucun avantage pris.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "En lane, tu as infligé d'importants dégâts à l'un des deux adversaires et sa vie est tombée très bas.",
+   "conseil": "Passe immédiatement à une posture ultra-agressive. Avance avec ton coéquipier pour engager le combat et forcer l'élimination avant que l'ennemi ne puisse se régénérer.",
+   "erreur": "Continuer à farmer passivement au lieu de capitaliser sur l'avantage de points de vie créé.",
+   "passage": "we dealt a lot of damage on the Mo so I'm going to be trying to play super aggressive",
+   "seconde": 184,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "Dans la vidéo, Mo & Krill a pris un burst important. Tangerine avance immédiatement sur la passerelle pour placer son combo complet et forcer l'échange létal.",
+   "pourquoi": "Un adversaire low HP ne peut pas contester le trade et doit soit reculer en concédant les sbires, soit mourir.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Un adversaire isolé n'a plus d'échappatoire ou a gaspillé sa compétence d'évasion au corps-à-corps.",
+   "conseil": "Enchaîne des attaques de mêlée légères (light melee) entre tes tirs pour l'achever rapidement sans consommer toutes tes munitions.",
+   "erreur": "Recharger ou rater des tirs de pistolet à bout portant alors qu'un coup de poing assure le kill.",
+   "passage": "now I see that the Pocket just used this... so I'm going to be throwing a lot of light melees on him",
+   "seconde": 194,
+   "vu": null,
+   "theme": "combat",
+   "importance": 1,
+   "details": "Pocket se retrouve coincé dans le couloir après la mort de Mo & Krill. Paradox lui applique plusieurs coups de poing rapides au corps-à-corps pour finir sa barre de vie.",
+   "pourquoi": "La mêlée légère permet d'infliger des dégâts instantanés et garantis à bout portant sans risque de rater ses balles.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu viens de réaliser un double kill sur ta lane et les deux adversaires attendent leur temps de réapparition.",
+   "conseil": "Ne reste pas inactif sous la tour adverse : va immédiatement voler le camp de jungle neutre situé dans le bâtiment de leur côté de la lane.",
+   "erreur": "Attendre sous la tour sans rien faire ou se contenter de frapper le Guardian sans prendre les camps neutres.",
+   "passage": "the most dangerous thing I can do right now is take their camp because I know that they're base",
+   "seconde": 205,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "Les ennemis étant morts, personne ne peut contester ou voler le camp. C'est l'action la plus rentable et risquée de la lane, rendue totalement sûre par l'absence des deux opposants.",
+   "pourquoi": "Voler les monstres ennemis prive l'adversaire de ressources futures tout en augmentant ton avance nette en souls.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en train de faire un camp neutre pendant que tes adversaires reviennent de leur base.",
+   "conseil": "Tue les créatures du camp le plus vite possible pour ressortir exactement au moment où la nouvelle vague de sbires arrive au milieu de la lane.",
+   "erreur": "Traîner trop longtemps dans la jungle et perdre l'expérience et les souls de la wave ennemie.",
+   "passage": "I want to take the wave at the same time as these guys so I'm just going to go for the camp instantly",
+   "seconde": 216,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "Le timing est serré : il faut récupérer les souls du camp neutre sans perdre les souls des sbires de la lane qui s'entre-tuent. Tangerine finit le camp et retourne sur les rails au moment précis où les waves se rencontrent.",
+   "pourquoi": "Manquer des sbires sur la lane pour faire un camp annulerait le bénéfice économique du vol de jungle.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu joues Paradox en lane contre des héros orientés combat rapproché comme Mo & Krill et Pocket.",
+   "conseil": "Reste toujours à distance et harcèle-les de loin avec tes tirs et compétences. Ne t'approche au corps-à-corps que pour porter le coup fatal sur une cible quasiment morte.",
+   "erreur": "S'approcher inutilement de Mo & Krill ou Pocket pour échanger des tirs à bout portant.",
+   "passage": "they are both close-range characters so I will never, unless we're trying to go for a kill, want to be in their face. I'm always going to want to poke from afar",
+   "seconde": 225,
+   "vu": null,
+   "theme": "matchup",
+   "importance": 2,
+   "details": "Pocket et Mo & Krill excellent à courte portée grâce à leurs sorts de zone et leur burst au contact. Paradox possède une arme précise et de longues portées pour les punir sans s'exposer.",
+   "pourquoi": "Aller au contact contre un duo à courte portée inverse le matchup à leur avantage et expose Paradox à un trade défavorable.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Un adversaire utilise son sort principal de dégâts (comme le 1 de Mo & Krill) pour nettoyer les sbires de la wave.",
+   "conseil": "Avance immédiatement vers lui pour le punir avec des tirs et des sorts tant que sa compétence est en cooldown.",
+   "erreur": "Rester passif quand l'adversaire vient de gâcher sa compétence la plus menaçante sur des sbires.",
+   "passage": "Mo used his first ability that deals the most damage in the early game so I felt safe for it and he got punished for using his one on the wave",
+   "seconde": 246,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Mo & Krill utilise Scorn pour clear les creeps. Voyant qu'il n'a plus son principal outil de burst et de soin, Tangerine s'avance sur la passerelle pour lui infliger une lourde punition.",
+   "pourquoi": "Sans sa compétence maîtresse, l'adversaire n'a aucun moyen de riposter efficacement à ton agression.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu évalues si tu dois engager un trade ou reculer pendant la phase de lane.",
+   "conseil": "Calcule ton agressivité en fonction exacte de tes points de vie : joue très agressif quand ta barre est pleine, et joue ultra-défensif dès que tes PV descendent.",
+   "erreur": "Tenter des actions offensives risquées avec une barre de vie basse.",
+   "passage": "the HP is going to be the main resource you have in lane, so that's why I recommend always staying safe when you're low and playing aggressive when you have high HP",
+   "seconde": 260,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "La vie est la ressource centrale qui dicte le contrôle de la lane. Être full HP permet d'absorber une riposte ennemie pour forcer un kill, tandis qu'être entamé rend toute agression suicidaire.",
+   "pourquoi": "Mourir en early game coûte un temps précieux et concède un avantage de souls difficile à combler.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu as pris l'avantage en début de partie sur Paradox et tu domines ta lane.",
+   "conseil": "Ne donne aucune mort gratuite. Reste rigoureux et ne meurs que si l'action t'assure au minimum un double kill en contrepartie.",
+   "erreur": "Greed et mourir sous une tour pour un kill incertain en début de partie.",
+   "passage": "you never really want to be dying on this character in the early game unless it's for example a double kill or something like that",
+   "seconde": 272,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 2,
+   "details": "Paradox est un héros très fort en début de partie grâce à son kit d'utilité et de contrôle. Perdre son tempo par des morts inutiles annule tout le potentiel de snowball du personnage.",
+   "pourquoi": "Les morts bêtes en lane permettent à l'équipe ennemie de combler son retard et d'opérer un comeback.",
+   "phase": "lane",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu joues un héros à fort potentiel d'early game / support en phase de lane.",
+   "conseil": "Maintiens une pression constante sur les adversaires par du harcèlement régulier pour maximiser ton impact avant les phases de regroupement.",
+   "erreur": "Jouer trop passif et laisser les carries ennemis farmer leurs premiers objets tranquillement.",
+   "passage": "you want to benefit from the early game as much as you can cause you're an early game character... you want to be applying pressure, you want to be harassing opponents",
+   "seconde": 281,
+   "vu": null,
+   "theme": "lane",
+   "importance": 2,
+   "details": "Le rôle d'un héros utilitaire en early est de pourrir la lane ennemie en empêchant l'adversaire de farmer sereinement grâce à des pokes incessants.",
+   "pourquoi": "Si tu ne profites pas du pic de puissance de ton héros en début de partie, tu perds une grande partie de sa valeur stratégique.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "En duo lane, ton coéquipier quitte la ligne pour gank ou acheter, te laissant temporairement seul face aux deux ennemis.",
+   "conseil": "Regarde immédiatement ta minimap, refuse tout trade et recule te positionner en sécurité près de tes couvertures ou de ton Guardian.",
+   "erreur": "Continuer à jouer agressif ou rester au milieu de la lane sans s'apercevoir du départ de son allié.",
+   "passage": "always pay attention even in the laning phase to what's happening on the map. Here this is a 2v1, if I were to play super aggressive... of course the Pocket",
+   "seconde": 292,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 3,
+   "details": "Tangerine remarque que Lady Geist n'est plus sur sa lane. Il identifie la situation en 2v1 et cesse toute tentative d'agression pour ne pas se faire punir par Mo & Krill et Pocket.",
+   "pourquoi": "Engager ou rester trop avancé en 1v2 contre deux adversaires en vie mène presque systématiquement à une mort évitable.",
+   "phase": "lane",
+   "etat": "a_egalite"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu aperçois sur la minimap ou sur ta lane un ennemi isolé alors que ton coéquipier est présent.",
+   "conseil": "Profite immédiatement de l'avantage numérique pour initier un trade ou un kill. Ne te bats presque jamais à égalité ou en infériorité numérique (1v2, 1v3) en early game.",
+   "erreur": "Rester passif ou s'engager dans des duels défavorables en 1v2.",
+   "passage": "always play with numbers as much as you can",
+   "seconde": 305,
+   "vu": null,
+   "theme": "combat",
+   "importance": 3,
+   "details": "Paradox remarque que Mo & Krill est seul sur la lane pendant que Pocket s'est éloigné. Elle engage aussitôt le combat à 2 contre 1.",
+   "pourquoi": "Le nombre de joueurs engagés est le facteur déterminant majeur pour remporter des affrontements en début de partie.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "En duo lane, ton coéquipier s'absente temporairement pour casser des caisses ou vider un camp neutre.",
+   "conseil": "Rappelle ton coéquipier sur la lane dès que la vague de creeps suivante s'annonce buffée ou importante. Ne reste pas indéfiniment seul si l'ennemi risque de vous dépush.",
+   "erreur": "Laisser son allié s'attarder en jungle pendant qu'une grosse wave s'écrase sous la tour.",
+   "passage": "calling her to come back because the next wave is going to be buffed",
+   "seconde": 360,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Lady Geist est partie faire des caisses pour optimiser l'économie. Paradox la rappelle juste avant l'arrivée de la vague renforcée afin de sécuriser les orbes à deux.",
+   "pourquoi": "Maximiser les souls solo est bien pendant les vagues normales, mais rater les vagues importantes à deux fait perdre un bonus économique global.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu affrontes un duo d'ennemis spécialisés dans les combats à courte portée (ex: Pocket et Mo & Krill).",
+   "conseil": "Garde scrupuleusement tes distances et ne t'avance jamais à portée de leurs sorts de zone. Adapte constamment ta distance d'engagement au kit des héros adverses.",
+   "erreur": "Jouer à la même distance contre tous les types de héros adverses.",
+   "passage": "always pay attention to what the characters you're facing want to do",
+   "seconde": 375,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 3,
+   "details": "Paradox s'est approchée un peu trop près du duo Pocket / Mo & Krill et s'est faite burst à la moitié de sa barre de vie en deux secondes.",
+   "pourquoi": "Chaque héros ennemi a une portée idéale : s'approcher d'un héros de CAC/burst fait subir de lourds dégâts gratuits.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en lane contre un héros à très longue portée comme Grey Talon.",
+   "conseil": "Reste à couvert derrière les obstacles du décor pour éviter ses tirs chargés. Ne te découvre que pour achever les creeps ou valider les orbes.",
+   "erreur": "Rester au milieu de la lane sans couverture face à des tirs de précision longue distance.",
+   "passage": "if I'm facing a Grey Talon I'm gonna be most likely hiding behind cover",
+   "seconde": 380,
+   "vu": null,
+   "theme": "matchup",
+   "importance": 2,
+   "details": "Le joueur explique que face à un Grey Talon, la priorité absolue est de casser la ligne de vue derrière les caisses ou les murs pour ne pas prendre de Charged Shot.",
+   "pourquoi": "Un héros longue portée gagne le poke à découvert s'il garde la ligne de vue.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tes compétences principales sont en recharge et l'ennemi tente d'avancer vers toi.",
+   "conseil": "Recule immédiatement et refuse l'engagement tant que tes sorts clés (comme Kinetic Carbine sur Paradox) ne sont pas disponibles.",
+   "erreur": "Maintien de la position ou trade uniquement au tir quand les sorts d'action sont en recharge.",
+   "passage": "instantly backing off especially since I don't have my carbine",
+   "seconde": 390,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Voyant Mo & Krill s'avancer, Paradox recule aussitôt dans la ruelle car son Kinetic Carbine est en cooldown.",
+   "pourquoi": "Engager sans tes sorts défensifs ou de burst t'expose à subir un trade à sens unique.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'ennemi repousse la wave sous ta tour ou prend le contrôle temporaire de la ligne.",
+   "conseil": "Profite de ce temps mort pour nettoyer rapidement un petit ou moyen camp de jungle adjacent. Ne reste pas immobile à attendre que la wave revienne.",
+   "erreur": "Attendre passivement sous la tour sans exploiter les ressources de la jungle proche.",
+   "passage": "we're gonna take this camp real fast cause we don't want to be doing nothing",
+   "seconde": 395,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Pendant que Pocket et Mo & Krill poussent la ligne, Paradox et Lady Geist éliminent le camp de créatures neutres situé juste dans le bâtiment à côté.",
+   "pourquoi": "Optimiser les moments d'inactivité sur la lane garantit une avance économique constante.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu joues Paradox et la phase de lane touche à sa fin ou le Guardian ennemi est entamé.",
+   "conseil": "Focalise tes efforts sur la destruction du Guardian ennemi pour libérer ta lane. Une fois la tour tombée, commence à décaper et roam sur les autres lanes pour initier des kills avec ton Swap.",
+   "erreur": "Rester bloqué sur sa lane d'origine après la destruction de la tour sans impacter les autres lignes.",
+   "passage": "we're just looking to get the enemy tower because we're gonna want to roam as Paradox",
+   "seconde": 415,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Le joueur explique que l'objectif principal de Paradox est de faire tomber le Guardian pour pouvoir se déplacer sur la carte et offrir des kills à sa team.",
+   "pourquoi": "Le Swap de Paradox est un outil d'escarmouche très puissant pour lancer des ganks et accélérer la prise d'objectifs.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "principe",
+   "situation": "Tu joues un personnage de soutien/enabler (comme Paradox) aux côtés de gros carries de late game (ex: Lady Geist, Wraith).",
+   "conseil": "Laisse le farm prioritaire à tes hyper-carries et cherche à leur offrir des kills faciles. Ton rôle est d'accélérer leur montée en puissance pour qu'ils dominent le late game.",
+   "erreur": "Surcharger son propre farm au détriment des héros à fort potentiel de dégâts tardif.",
+   "passage": "these two characters are going to be the ones that I want fed in the late game to carry me",
+   "seconde": 430,
+   "vu": null,
+   "theme": "macro",
+   "importance": 2,
+   "details": "Paradox cède sciemment les dps et le solo farm à Lady Geist et Wraith, identifiées comme les sources majeures de dégâts de l'équipe pour la fin de partie.",
+   "pourquoi": "Certains héros ont un scaling de dégâts bien supérieur en fin de partie et tirent meilleur parti des souls accumulées.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu t'apprêtes à tenter un kill ou à effectuer une rotation avec ton coéquipier.",
+   "conseil": "Annonce systématiquement ton intention en vocal ou avec des pings précis avant de lancer ton sort d'engagement. Indique clairement ta cible ainsi que tes décisions de retraite.",
+   "erreur": "Lancer une compétence d'engagement surprise sans prévenir son coéquipier, entraînant un manque de suivi.",
+   "passage": "always communicate with your team, if you want to kill someone tell them",
+   "seconde": 450,
+   "vu": null,
+   "theme": "combat",
+   "importance": 3,
+   "details": "Paradox prévient Lady Geist en vocal qu'elle va lancer Paradoxical Swap sur Pocket. Geist prépare son burst et sécurise le kill instantanément.",
+   "pourquoi": "La coordination permet d'aligner les temps de recharge et d'enchaîner les contrôles sans gâcher de compétence.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Vous venez de sécuriser un kill sur la lane mais l'ennemi éliminé possède la compétence de Zipline rapide (fast zip).",
+   "conseil": "Ne reste pas trop longtemps exposé avec peu de vie après un kill. Attends-toi à ce que l'adversaire réapparaisse et réinvestisse la lane très rapidement.",
+   "erreur": "Greed des plaques de tour ou du farm après un kill en étant très bas en vie.",
+   "passage": "staying even though Pocket has the fast zip... I was 100% dead if he went for me",
+   "seconde": 480,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Après avoir tué Pocket, Paradox réalise qu'elle est restée trop longtemps vulnérable alors que Pocket pouvait revenir instantanément en fast zip.",
+   "pourquoi": "En early game, le délai de réapparition est très court et la Zipline rapide permet un retour éclair pour sanctionner les joueurs low HP.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es bas en points de vie après une action et tu n'as pas de compétence ni d'objet de soin direct.",
+   "conseil": "Pousse rapidement la vague de creeps puis utilise ta Zipline rapide pour faire un aller-retour en base (back). Reviens full vie sur la lane sans manquer la vague suivante.",
+   "erreur": "Rester sur la lane avec 200 HP en espérant se régénérer lentement tout en subissant la pression.",
+   "passage": "I'm gonna use my fast zip to go back to base... use the time we got from pushing our wave",
+   "seconde": 495,
+   "vu": null,
+   "theme": "mouvement",
+   "importance": 2,
+   "details": "Sans moyen efficace de se régénérer, Paradox push la wave puis prend la Zipline rapide vers le spawn pour se soigner à 100 % et réapparaître juste quand la wave ennemie arrive.",
+   "pourquoi": "Un retour en base bien chronométré après avoir repoussé la vague évite de donner un kill gratuit à l'adversaire et ne coûte aucun creep.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu affrontes une duolane composée d’un tank à forte régénération (ex: Mo & Krill) et d’un héros plus fragile sans soin fiable (ex: Pocket).",
+   "conseil": "Focalise en priorité tous tes tirs et sorts de harrass sur le héros le plus squishy. Ignore le tank jusqu'à ce que sa cible de soutien soit hors d'état de nuire.",
+   "erreur": "Gâcher son burst et ses munitions sur le tank de la lane.",
+   "passage": "focusing a lot Pocket cause he's way less tanky than the Mo and has less reliable heal",
+   "seconde": 530,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "Paradox concentre tous ses Kinetic Carbines et bombes sur Pocket plutôt que sur Mo & Krill, car Pocket n'a pas de regen naturelle et possède moins de points de vie.",
+   "pourquoi": "Infliger des dégâts à un tank avec beaucoup de régénération est inutile, alors que déloger le héros squishy crée des opportunités de kill.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Une opportunité de poursuite se présente mais une grosse vague de creeps s'écrase sous le Guardian ennemi.",
+   "conseil": "Abandonne la chasse d'un ennemi en fuite si cela risque de te faire rater le farm ou la prise d'objectif. Concentre-toi sur le push de la vague et les dégâts à la tour.",
+   "erreur": "Poursuivre un ennemi low HP dans son territoire au risque de perdre du temps et d'offrir un contre-gank.",
+   "passage": "I don't want to be wasting time just chasing a kill... focus on taking the tower",
+   "seconde": 565,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Paradox manque son tir et son Swap sur Pocket mais refuse de le chasser plus loin, préférant frapper la tour et nettoyer les deux vagues de creeps qui arrivent.",
+   "pourquoi": "La destruction du Guardian et les souls garanties des waves apportent une valeur économique et stratégique bien supérieure à un kill incertain.",
+   "phase": "lane",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "La minute 8:00 de la partie vient de passer et les machines Sinner's Sacrifice sont actives.",
+   "conseil": "Incorpore systématiquement la prise des Sinner's Sacrifice dans ta routine de jungle dès leur apparition à 8 minutes. Détruis-les dès que possible pour faire tourner leur chrono de réapparition.",
+   "erreur": "Ignorer les Sinner's Sacrifice sur la carte pendant la phase de lane.",
+   "passage": "Sinner's spawned so I want to take the Sinner's, super important",
+   "seconde": 580,
+   "vu": null,
+   "theme": "economie",
+   "importance": 3,
+   "details": "Dès qu'elle a un moment libre à 8-9 minutes, Paradox entre dans le bâtiment pour frapper la machine Sinner's Sacrifice et encaisser les souls.",
+   "pourquoi": "Les Sinner's Sacrifice apportent un boost de souls significatif et leur cooldown de repop s'active seulement une fois détruits.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as accumulé un montant important de souls en portefeuille (ex: plus de 1 000 - 1 500 souls).",
+   "conseil": "Rends-toi immédiatement au Curiosity Shop le plus proche pour acheter des objets. Ne garde jamais des milliers de souls inutilisées sur toi.",
+   "erreur": "Conserver un gros pactole de souls sans repasser par l'échoppe pendant plusieurs minutes.",
+   "passage": "lots of souls, you always want to be buying, don't want to be sitting with that many souls",
+   "seconde": 590,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Avec plus de 1 300 souls en stock, Paradox s'arrête au shop de lane pour acheter Mystic Burst et Sprint Boots afin de convertir immédiatement son or en puissance.",
+   "pourquoi": "Des souls non dépensées sont de la puissance passive gaspillée qui ne t'aide ni à combattre ni à farmer.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu es en milieu de partie et tu te déplaces sur la carte.",
+   "conseil": "Regarde la minimap en permanence et communique vocalement avec tes coéquipiers.",
+   "erreur": "Garder les yeux fixés uniquement sur son héros sans vérifier la minimap.",
+   "passage": "In the mid game, you will need to look at your map a lot... map is everything in this game.",
+   "seconde": 600,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "La minimap donne l'emplacement des alliés, des ennemis et des objectifs. Elle doit guider chacune de tes décisions de déplacement.",
+   "pourquoi": "Savoir où sont tes alliés et tes ennemis permet de savoir quel combat tu peux prendre ou éviter.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Aucun ennemi n'est visible sur la minimap et tu t'avances loin sur la carte adverse.",
+   "conseil": "Recule immédiatement et ne t'enfonce pas seul en territoire ennemi.",
+   "erreur": "Continuer de pousser une lane solo sans information sur la position adverse.",
+   "passage": "If you don't see any enemies on the map, it might be because they're trying to jump someone.",
+   "seconde": 620,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Quand tous les ennemis disparaissent de la minimap, c'est généralement qu'ils se regroupent pour tendre une embuscade.",
+   "pourquoi": "S'avancer sans vision t'expose à un gank immédiat par plusieurs adversaires.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "mecanique",
+   "situation": "Un Mo & Krill ennemi déclenche son ultime (Combo) sur l'un de tes coéquipiers.",
+   "conseil": "Attaque et élimine Mo & Krill immédiatement pendant qu'il canalise son ultime.",
+   "erreur": "Ignorer l'ultime de Mo & Krill et laisser son coéquipier subir tous les dégâts.",
+   "passage": "Always be focusing the Mo when he's ulting a teammate cause he's stunned as well.",
+   "seconde": 655,
+   "vu": "L'image montre le joueur et ses coéquipiers attaquant et éliminant Mo & Krill pendant que ce dernier canalise son ultime sur un allié.",
+   "theme": "combat",
+   "importance": 3,
+   "details": "Mo & Krill est lui-même immobilisé pendant toute la durée de son ultime, ce qui en fait une cible très facile à punir.",
+   "pourquoi": "En plus de sauver ton allié, tu profites de l'immobilité de l'adversaire pour faire un kill gratuit.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Votre équipe vient d'éliminer deux ennemis et les environs sont sécurisés.",
+   "conseil": "Va immédiatement détruire la Sinner's Sacrifice la plus proche.",
+   "erreur": "Repasser par la base ou tourner sans objectif après un teamfight gagné.",
+   "passage": "I'm going to be taking this Sinner's Sacrifice of course, cause we just killed two so we have time.",
+   "seconde": 670,
+   "vu": null,
+   "theme": "economie",
+   "importance": 2,
+   "details": "Le temps de réapparition des ennemis vaincus te donne la fenêtre nécessaire pour détruire la machine sans risquer de contestation.",
+   "pourquoi": "Cela augmente la différence de souls tout en privant les ennemis de farm à leur retour.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu prépares une action d'engagement ou d'attaque ciblée avec un coéquipier.",
+   "conseil": "Vérifie que ton allié marche activement avec toi avant de te lancer dans l'action.",
+   "erreur": "Engager un combat en supposant que l'allié suit sans vérifier son placement réel.",
+   "passage": "Always pay attention to is your teammate actually listening to you, is he walking up to you...",
+   "seconde": 700,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "Ne compte pas seulement sur tes pings : observe le comportement physique de ton coéquipier sur le terrain.",
+   "pourquoi": "Si ton allié ne s'engage pas, tu vas te retrouver seul en combat et mourir.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'urne de souls apparaît sur la carte et un allié dépendant du farm est sur sa wave.",
+   "conseil": "Laisse la wave de creeps en solo à ton allié et va sécuriser l'urne.",
+   "erreur": "Rester farmer à deux sur la même wave et abandonner l'urne.",
+   "passage": "I'm going to be giving her a free solo farm on the yellow wave and I'm going to try and get that urn.",
+   "seconde": 715,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 2,
+   "details": "Le joueur laisse la wave jaune à son coéquipier pour maximiser son gain de souls et se charge personnellement de l'urne.",
+   "pourquoi": "Répartir les tâches entre farm solo d'un carry et prise d'objectif optimise l'économie globale.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "build",
+   "situation": "Tu joues Paradox et tu possèdes une avance de souls en milieu de partie.",
+   "conseil": "Achète Headhunter et Trophy Collector pour amplifier tes dégâts et accumuler des bonus sur chaque kill.",
+   "erreur": "Acheter des objets purement défensifs quand on a l'avantage avec un perso d'agression.",
+   "passage": "That's why I've been going Headhunter, that's why I'm going Trophy Collector.",
+   "seconde": 735,
+   "vu": null,
+   "theme": "build",
+   "importance": 2,
+   "details": "Ce choix d'objets permet à Paradox de devenir très agressive et de snowball grâce à ses picks-off.",
+   "pourquoi": "Profiter du pic de puissance de Paradox en mid game permet d'accroître l'avantage d'équipe.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu repères un ennemi isolé mais tu n'as pas encore de renfort à proximité immédiate.",
+   "conseil": "Cache-toi derrière un abri sans te révéler et attends l'arrivée de ton coéquipier.",
+   "erreur": "Se précipiter immédiatement en duel 1v1 au lieu d'attendre un allié qui arrive.",
+   "passage": "I'm just waiting here, not going alone, I don't want to be like 1v1ing this guy.",
+   "seconde": 750,
+   "vu": null,
+   "theme": "positionnement",
+   "importance": 2,
+   "details": "Le joueur attend que Wraith arrive à portée de tir avant de sortir de sa cachette pour attaquer Infernus à deux.",
+   "pourquoi": "Lancer un 1v1 comporte des risques, alors qu'attendre 3 secondes garantit un kill facile en 2v1.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Tu prépares un tir avec Kinetic Carbine en jouant Paradox.",
+   "conseil": "Charge ton tir au moins à la moitié de sa barre avant de relâcher.",
+   "erreur": "Déclencher Kinetic Carbine en tir instantané sans prendre le temps de charger.",
+   "passage": "Always at least charge to at least half of it, ideally you want to get it charged max...",
+   "seconde": 783,
+   "vu": null,
+   "theme": "mecanique",
+   "importance": 2,
+   "details": "La charge maximale offre toute la puissance du time stop et des dégâts, mais une demi-charge suffit si l'action nécessite de tirer vite.",
+   "pourquoi": "Tirer sans charger réduit drastiquement la durée du contrôle et les dégâts de l'aptitude.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "Paradox",
+   "type": "mecanique",
+   "situation": "Un allié (ex: Paige) s'enfuit avec peu de vie et est poursuivi par un ennemi.",
+   "conseil": "Applique le time stop de Kinetic Carbine à distance sur le poursuivant pour sauver ton coéquipier.",
+   "erreur": "Ignorer la fuite de l'allié ou plonger au corps à corps sans compétence de contrôle.",
+   "passage": "I know I can help my Paige get away just by using a time stop and getting him to low HP.",
+   "seconde": 805,
+   "vu": null,
+   "theme": "combat",
+   "importance": 2,
+   "details": "La portée et le contrôle de Kinetic Carbine permettent de ralentir/stopper l'ennemi sans t'exposer au corps à corps.",
+   "pourquoi": "Le contrôle à distance permet à ton allié de se mettre à l'abri ou de contre-attaquer.",
+   "phase": "milieu",
+   "etat": "peu_importe"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Votre équipe a plus de 10 % d'avance en souls et un Unstable Rift s'ouvre.",
+   "conseil": "Ne vas pas contester le Rift et demande à ton équipe de jouer l'opposé de la carte.",
+   "erreur": "Forcer le combat sur le Rift alors que l'équipe adverse y gagne des résistances gratuites.",
+   "passage": "They have more than 10% difference in souls... so they will get resistances on rift so I don't want to fight it.",
+   "seconde": 828,
+   "vu": null,
+   "theme": "macro",
+   "importance": 3,
+   "details": "L'équipe en retard économique bénéficie de bonus de résistance importants sur la zone de l'Unstable Rift. Ce n'est plus vrai depuis le patch du 30 novembre 2026 : l'équipe en retard n'a plus cette résistance.",
+   "pourquoi": "Combattre sur le Rift donne un avantage défensif net à l'équipe en retard et peut lui donner un comeback.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "L'équipe ennemie se regroupe pour prendre l'Unstable Rift.",
+   "conseil": "Pousse la lane opposée avec ton équipe pour détruire un Walker ennemi.",
+   "erreur": "Rester passif ou hésiter pendant que les ennemis sécurisent le Rift.",
+   "passage": "I want to do something with my time that's worthwhile like pushing a Walker... we get that Walker.",
+   "seconde": 850,
+   "vu": null,
+   "theme": "objectifs",
+   "importance": 3,
+   "details": "Pendant que 3 ou 4 adversaires perdent du temps au Rift, utilisez votre nombre pour tomber une structure clé sur l'autre side lane.",
+   "pourquoi": "Échanger un Rift secondaire contre un Walker détruit est un gain net de carte et d'emplacements d'objets.",
+   "phase": "milieu",
+   "etat": "devant"
+  },
+  {
+   "heros": "general",
+   "type": "principe",
+   "situation": "Tu as préparé un play mais tu constates que tes coéquipiers ne te suivent pas.",
+   "conseil": "Annule immédiatement ton attaque et adapte ton placement.",
+   "erreur": "S'entêter à foncer seul en espérant réussir le play sans l'aide de ses alliés.",
+   "passage": "If they don't commit for it, don't go for it yourself, you're not going to achieve anything alone in this game.",
+   "seconde": 880,
+   "vu": null,
+   "theme": "etat_d_esprit",
+   "importance": 3,
+   "details": "Même la meilleure idée de jeu devient une erreur fatale si tu l'exécutes seul sans l'appui de ton équipe.",
+   "pourquoi": "Dans Deadlock, aucun joueur ne peut gagner des teamfights ou des objectifs majeurs complètement seul en mid/late game.",
+   "phase": "toute_la_partie",
+   "etat": "peu_importe"
+  }
+ ]
+}

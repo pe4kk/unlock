@@ -27,6 +27,10 @@
   {
    "jour": "2027-01-01",
    "secondes": 5852
+  },
+  {
+   "jour": "2027-01-02",
+   "secondes": 7568
   }
  ],
  "videos": [
@@ -293,12 +297,61 @@
    "publiee": "2026-11-20",
    "duree": null,
    "vues": 14208,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 4800,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 600,
+     "modele": "gemini-helium",
+     "resume": "Le joueur présente une partie d'apprentissage sur Violet (un héros très fort selon lui malgré un faible winrate global) en duo sur la blue lane avec Silver contre Vindicta et Victor. Dès les premières secondes, il explique sa stratégie de matchup : acheter Rusted Barrel immédiatement à 800 souls pour contrer les dégâts de gun ennemis, tenir le pont et conserver Still Life pour interrompre le vol de Vindicta. Grâce à de bons trades et à la discipline d'achat, le duo prend vite l'avantage, sécurise le camp de jungle ennemi (avec Violet qui surveille l'entrée pour piéger Victor) puis enchaîne avec son propre camp et l'achat de Restorative Shot. À 3:00, après un double kill sur le pont, Violet bascule immédiatement dans le vol des caisses ennemies pour priver les adversaires de scaling, puis achète un objet spirit supplémentaire. Elle insiste ensuite sur le respect des timings macro : refuser un duel à 5:00 pour prendre le bridge buff Movement, forcer l'agression quand l'équipe débloque ses ults avant l'ennemi, reset dès que les PV deviennent inférieurs pour garder le contrôle de la tour, et ne pas forcer une tour face à un snipe de Vindicta. Après avoir forcé l'ult de Victor puis fait tomber la tour blue autour de 8:35, elle va voler les Sinner's Sacrifice ennemis pour enfoncer Victor, tout en reconnaissant que prendre cette machine sans wave poussée ni vision sur Vindicta était une erreur. Enfin, en repérant Vindicta sur la yellow lane sur la minimap, elle pousse en sécurité, achète ses barrières (Weapon Shielding et Spirit Shielding) et file soutenir un combat décisif sur la yellow lane."
+    },
+    {
+     "debut": 600,
+     "fin": 1200,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de 10:00 à 20:00 sur Violet, le joueur adopte un rôle de support agressif et de playmaker en milieu de partie alors que son équipe dispose d'une légère avance. Son fil conducteur stratégique consiste à exploiter ses power spikes précoces et sa mobilité (Flow State) pour priver Victor, le principal hypercarry late game ennemi, d'économie et de tranquillité, afin de laisser le temps à des alliés comme Silver ou Paradox de revenir et scaler. Il illustre concrètement le rythme des objectifs intermédiaires : prise de Guardian, gestion et livraison de l'Urn (notamment en évitant de parry en la portant et en déviant vers un kill gratuit près du Blue Walker), contrôle des bridge buffs à la hauteur après avoir push la wave, et déduction de la position des Unstable Rifts. Plusieurs erreurs mécaniques ou macro sont analysées à chaud : un partage excessif de kill sur Abrams, un gros délai avant de dépenser ses souls au shop, une mort face au tir d'Assassinate de Vindicta faute d'avoir coupé la ligne de vue, un ult gaspillé sur une poursuite infructueuse sans vérifier la minimap avant un Rift, et un manque de défense des waves jaunes par son équipe. Enfin, le joueur adapte son build en cours de partie en identifiant Decay comme objet prioritaire face au regen et aux menaces adverses."
+    },
+    {
+     "debut": 1200,
+     "fin": 1800,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de 20:00 a 30:00, le joueur incarne Violet dans une partie largement menee aux kills mais sous la menace constante du scaling ennemi, notamment celui de Victor. En milieu de partie, il privilegie le macro intelligent en laissant ses allies prendre le Walker jaune pendant qu'il stabilise la lane bleue avec Abstract Landscape et utilise Decay pour achever Victor apres son ult. Il critique la meta orientee late game ou les heros comme Victor cumulent vite 20 000 puis 28 000 souls malgre 8 a 11 morts, tout en insistant sur le fait qu'il reste indispensable de continuer a les abattre. Il enchaine ensuite des prises d'espace calculees, sachant decrocher face aux soins de Nurse Harrow et transformer un combat gagne sur Abrams en tentative de Mid Boss, meme si des combats inutiles de ses allies et l'irruption de Celeste rendent l'objectif trop dangereux. Le tournant survient vers 27:00 lorsque le joueur tente un 1v1 d'ego contre Victor a l'Unstable Rift sans lancer son ult immediatement : il meurt pour 75 secondes, perd son avance et laisse une grosse ouverture sur le Mid Boss. Apres sa reapparition, il s'adapte en refarmant des camps grace a sa mobilite et cherche des solutions d'objets comme Curse pour contrer Victor en fin de partie, tout en appelant a cross-map cote vert des que quatre ennemis se montrent sur la lane jaune."
+    },
+    {
+     "debut": 1800,
+     "fin": 2400,
+     "modele": "gemini-helium",
+     "resume": "Dans la fin de la partie 1 avec Violet (30:00 à 35:16), le joueur montre comment transformer une avance en victoire grâce à la macro et au choix des cibles. Après avoir puni Grey Talon qui venait récupérer une wave, il refuse d'enchaîner directement sous le Walker bleu et préfère isoler et éliminer Victor avec son ult, qu'il considère comme la véritable menace ennemie. Il rappelle ensuite que confirmer le Mid Boss est la priorité absolue après ce pick (plutôt que l'Urne ou un Walker), afin d'empêcher Abrams de voler les trois Rejuvenators. Une fois le buff sécurisé, il insiste sur le fait de réparer les waves avant de chasser des kills, puis continue à traquer Victor (tué 13 fois au total) pour garder l'équipe ennemie inoffensive. En punissant un duel contre Apollo grâce à la prédiction de Riposte et en splittant la pression quand trois ennemis vont sur vert, l'équipe détruit le dernier Walker, fait tomber les deux Shrines puis termine le Hidden King. Dans la partie 2 (35:17 à 40:00), Violet joue en duo contre Nurse Harrow et Infernus et privilégie de mettre la pression sur Nurse Harrow dès les premières waves car elle manque de régénération naturelle, tout en reculant vers le Guardian quand un leech passe. Il teste Restorative Shot avant d'acheter Rusted Barrel contre Infernus, réussit un parry parfait en lisant un quick melee répété, puis profite de l'avantage psychologique de la lane pour voler toutes les caisses et statues ennemies sur les toits."
+    },
+    {
+     "debut": 2400,
+     "fin": 3000,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de 40:00 à 50:00, le streamer joue Violet dans une partie rythmée où il enchaîne les combats en side lane, la défense d'objectifs et les rotations macro. En début de segment, il privilégie un retournement contre Nurse Harrow et Infernus plutôt que Pocket, et utilise habilement le combo Abstract Landscape et Still Life pour sécuriser des éliminations. Il s'appuie sur le tableau des scores et l'analyse du matchup pour noter qu'Infernus manque encore de vitesse et pour envisager Slowing Hex face aux ennemis mobiles. Plusieurs décisions critiques sont commentées avec autocritique : ne pas dive quand Nurse Harrow a son ult, ne pas tenter les Sinner's Sacrifice sans assez de PV au lieu de reset sur une wave, et regretter son box run très précoce même s'il a gêné la lane jaune ennemie. Après la perte de sa lane bleue, il vend Improved Spirit et rejoint la lane jaune pour jouer derrière le Time Wall de sa Paradox alliée, où il sécurise d'autres kills. Il tente ensuite une livraison risquée de l'urne qui le met en danger face à Haze, avant de réagir vite à l'ouverture de l'Unstable Rift en achetant Spirit Shielding et en prenant le téléporteur. Une fois le rift gagné, il reconnaît avoir commis l'erreur de quitter la map par peur du debuff Afflicted au lieu de prendre le farm proche. L'extrait se conclut par une leçon macro sur la retenue à avoir avant de pousser le premier Walker après une wave de rift, et une fuite de justesse face à une embuscade de Mo & Krill."
+    },
+    {
+     "debut": 3000,
+     "fin": 3600,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de fin de milieu de partie (~19 à 28 min en jeu), le joueur incarne Violet et son équipe est nettement devant aux souls (~77k contre 72k au départ, jusqu'à plus de 25k d'avance). Il commence par analyser une erreur de coordination ennemie (Haze isolée sur yellow au lieu d'accompagner Mo & Krill avec son ult), puis montre comment aborder les bridge buffs en split 4-2 et en bloquant les accès avec Living Ink. Après avoir ramassé l'urne, il aide son équipe à gagner un combat grâce à un bon call sur Mo & Krill, rappelle qu'on ne peut pas utiliser d'actifs pendant Still Life, détruit un Walker gratuit après deux kills ennemis et rappelle qu'on ne peut pas prendre la zipline avec l'urne. Plus loin, l'équipe enchaîne Mid Boss (malgré un ult de Rat King en face) en sécurisant deux cristaux de Rejuvenator avant d'abattre l'ennemi qui conteste le troisième, ce qui leur permet de forcer un Unstable Rift incontrable et d'attaquer un Walker. Le joueur souligne l'intérêt de synchroniser un split push avec l'Unstable Rift, de considérer Debuff Remover contre Pocket (Affliction) et le désarmement contre Haze et Rat King. Lorsque Wraith meurt, il appelle immédiatement à temporiser pendant son temps de retour plutôt que de forcer le fight. Enfin, il insiste sur la prudence quand aucun ennemi n'est visible sur la minimap, sur la recherche de picks isolés plutôt que de dive le Walker en 5-1, et échappe de peu à une mort sous le Walker de Greenwich en fin de séquence."
+    },
+    {
+     "debut": 3600,
+     "fin": 4200,
+     "modele": "gemini-helium",
+     "resume": "Dans cet extrait de fin de partie (à partir de 169K contre 141K souls), le joueur incarne Violet et démontre surtout l'importance de la discipline macro, du timing d'achat et de la gestion du Rejuvenator. Après avoir prévenu son équipe qu'elle s'avance trop profondément dans le camp ennemi, il retourne un combat autour de l'Oracle en punissant un Infernus isolé avec Still Life et Abstract Landscape, puis choisit systématiquement de farmer entre deux escarmouches (camps neutres, Sinner's Sacrifice via les teleporters) pour atteindre son pic de puissance autour d'Arctic Blast. Dès qu'une bagarre est gagnée vers 1:03:45, il appelle instantanément le Mid Boss, puis utilise le Rejuvenator pour pousser la side lane verte avant de rejoindre les combats par la zipline. Pendant le push final, il illustre aussi la limite mécanique de son ult (Abstract Landscape disparaît à la mort même avec Rejuvenator), rappelle à ses alliés de ne plus int une fois les Rejuvenators épuisés, se replie à 42 HP sous Affliction pour régénérer à la base et adapte son build en vendant Slowing Hex après avoir vérifié la présence de Dispel Magic chez l'ennemi. De retour au combat, l'équipe élimine Nurse Harrow et Pocket, gère l'ult de Rat King avec Still Life et finit par détruire le Hidden King pour une victoire nette en 11/0/21."
+    },
+    {
+     "debut": 4200,
+     "fin": 4800,
+     "modele": "gemini-helium",
+     "resume": "Cet extrait ne contient que les quatre dernières secondes de la vidéo, de 1:10:00 à 1:10:04. Il s'ouvre directement sur l'écran de score d'après-match de Deadlock (Standard Match, avec l'équipe Archmother affichée en bas et la mention Replay not yet ready). Le centre du tableau est masqué par un bandeau d'abonnement YouTube animé sur lequel un curseur clique successivement pour s'abonner et activer la cloche. Pendant ce temps, le créateur prend congé de son audience en expliquant qu'il va aller se reposer avant de conclure sur un au revoir. La résolution de l'image ne permet pas d'identifier de manière fiable les portraits de héros, les objets achetés ni les statistiques chiffrées exactes des joueurs. La vidéo s'interrompt ensuite en fondu au noir à 1:10:04, sans aucun conseil de jeu, de lane, de farm ou de macro exploitable."
+    }
+   ]
   },
   {
    "id": "6D0Oj0B19ls",
@@ -339,8 +392,27 @@
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 0,
-   "resumes": []
+   "vu_jusqua": 900,
+   "resumes": [
+    {
+     "debut": 0,
+     "fin": 300,
+     "modele": "gemini-3.8-flash",
+     "resume": "Dans cette vidéo, le joueur présente un guide complet sur Paradox, renforcée par un récent buff réduisant le temps de recharge de Paradoxical Swap. Dans un premier temps en mode entraînement, il détaille les mécaniques clés : le combo de lane avec Kinetic Carbine chargée à fond suivi d'un headshot pour rentabiliser Headshot Booster, l'enchaînement avec Pulse Grenade pour forcer deux tiques de dégâts ou déloger une cible à couvert, ainsi que le combo avancé à longue portée (Carbine puis Swap suivi instantanément d'un Time Wall pour silence et garantir l'échange). En partie réelle sur une duo lane avec Lady Geist contre Mo & Krill et Pocket, il montre comment concrétiser son avantage. Face à deux adversaires à courte portée, il garde ses distances, punit Mo & Krill dès que celui-ci gâche son sort principal sur les sbires, et convertit un double kill précoce en allant voler le camp neutre ennemi avant de revenir sur la vague suivante. Enfin, il insiste sur la gestion de sa jauge de vie et la surveillance constante de la minimap pour reculer dès que son alliée s'absente de la lane."
+    },
+    {
+     "debut": 300,
+     "fin": 600,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait entre 5:00 et 10:00, le joueur de Paradox explique les piliers de la réussite en phase de lane et en transition macro. Il insiste d'abord sur l'importance de toujours combattre avec l'avantage numérique (2v1 ou 3v2) et d'adapter sa distance selon les héros adverses (rester loin de Pocket/Mo & Krill, utiliser le décor contre Grey Talon). Il montre comment combiner Kinetic Carbine et Pulse Grenade pour déloger un ennemi sans s'exposer. Côté macro, l'objectif est d'abattre rapidement le Guardian ennemi pour permettre à Paradox de roam avec son Swap. Il souligne l'importance d'alimenter en farm ses gros carries de late game (Lady Geist, Wraith) et de communiquer vocalement chaque action. Enfin, il illustre la gestion du tempo en utilisant la Zipline rapide pour un retour en base après un push, l'exploitation des Sinner's Sacrifice à partir de 8 minutes et la dépense immédiate des souls au shop."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-3.6-flash",
+     "resume": "Dans cet extrait de milieu de partie, le joueur explique les clés du jeu d'équipe et de la macro-stratégie sur Deadlock avec Paradox. Il insiste d'abord sur la lecture constante de la minimap pour repérer les opportunités et éviter d'être attrapé hors position. Il montre ensuite comment réagir face à certaines compétences ennemies, notamment en ciblant Mo & Krill pendant son ultime. Côté prise de décision, il illustre l'importance d'optimiser le temps après des éliminations : détruire les Sinner's Sacrifice, sécuriser l'urne de souls et laisser le farm solo aux alliés à fort besoin d'équipement. Enfin, il aborde la gestion des objectifs majeurs en expliquant pourquoi abandonner un Unstable Rift désavantageux (dû au bonus de résistance de l'équipe en retard) pour prendre un Walker sur l'autre côté de la carte s'avère bien plus rentable."
+    }
+   ]
   },
   {
    "id": "8XLFl4vcks0",
@@ -419,11 +491,11 @@
    "publiee": "",
    "duree": null,
    "vues": null,
-   "statut": "a_voir",
+   "statut": "vue",
    "essais": 0,
    "erreur": null,
    "imposee": 1,
-   "vu_jusqua": 600,
+   "vu_jusqua": 2100,
    "resumes": [
     {
      "debut": 0,
@@ -436,6 +508,36 @@
      "fin": 600,
      "modele": "gemini-helium",
      "resume": "L'extrait couvre la fin de la première manche et le début de la deuxième manche de la finale EU Night Shift #69 entre Leviathan et Buff Enjoyers. Dans la game 1, Leviathan maintient une pression continue grâce à des combats coordonnés (Abstract Landscape de Violet dans un couloir fermé, Kinetic Carbine et Time Wall de Paradox, vagues qui écrasent la base) puis plonge directement sur l'Archmother sans attendre le Rejuvenator, profitant de la survie de Billy via Divine Barrier et le soin de Rem. Les commentateurs rappellent qu'en fin de partie il faut tuer les défenseurs avant de finir le Patron afin d'éviter un saut d'immortalité. En game 2, l'early game est beaucoup plus disputé : Violet réalise une rotation clé en mid lane avec Still Life pour stabiliser et laisser Warden farmer seul, tandis que les commentateurs insistent sur le contrôle des waves avant 5:00 pour bloquer la zipline adverse. Les escarmouches suivantes montrent l'importance du parry, de la patience derrière un mur avec Abrams contre Paradox, de la lecture du swap de Paradox, des dangers d'un dive sous Walker contre l'ult défensif de Paige, et de la communication après un sort de zone défensif comme Affliction de Pocket."
+    },
+    {
+     "debut": 600,
+     "fin": 900,
+     "modele": "gemini-helium",
+     "resume": "Cet extrait de 10:00 à 15:00 couvre le mid game (16:07 à 21:07 en jeu) d'un match compétitif entre Leviathan (à gauche) et Buff Enjoyers (à droite). Malgré un retard important aux kills (9 contre 17 vers 10:25), Leviathan gardent constamment l'avantage aux souls grâce à une meilleure macro et au contrôle des Walkers qui prive Buff Enjoyers de flex slots. Plusieurs combats éclatent simultanément sur la carte : Mina tombe sous Affliction après sa fuite, Holliday est stoppée par un parry et Pocket vient sauver Silver, Mirage punit les backlines avec ses marks empilés et Dust Devil, tandis que Warden domine Silver en duel grâce à Last Stand. Vers 12:40, une sur-poursuite de Lady Geist sans Soul Exchange disponible lui coûte la vie et le sac d'urne, mais Buff Enjoyers subissent juste après un lourd Affliction de Pocket faute de Divine Barrier. En fin d'extrait, Buff Enjoyers tentent un Mid Boss risqué que Silver conteste seul en mourant et que la pression autour des conduits finit par annuler. Leviathan capitalisent ensuite sur leur avance de Walkers et leurs ultimates de zone (Abstract Landscape de Violet et Affliction de Pocket) pour tuer le Mid Boss et sécuriser deux cristaux de Rejuvenator contre un seul volé par Warden."
+    },
+    {
+     "debut": 900,
+     "fin": 1200,
+     "modele": "gemini-helium",
+     "resume": "L'extrait est un condensé commenté d'une partie de tournoi entre LEVIATHAN et BUFF ENJOYERS, entre les minutes 21 et 32 du match. On y voit d'abord comment punir un overextend sur un objectif (Warden qui va trop loin pour un cristal de Rejuvenator) et comment enchaîner les kills grâce à un bon timing de Slowing Hex (Silver sur Mina) et des échanges défensifs intelligents (Soul Exchange de Lady Geist, tempo d'Holliday autour de ses rebonds). En late game, autour de l'Unstable Rift, LEVIATHAN perd l'objectif mais retourne immédiatement le combat en punissant BUFF ENJOYERS grâce à la patience en Burrow de Mo & Krill, l'Abstract Landscape de Violet dans un espace confiné et un Disarming Hex sur Warden. La séquence suivante illustre le siège d'une base avec Rejuvenator : Paradox force une ouverture via Shadow Weave, Time Wall et Paradoxical Swap, Violet réduit au silence trois défenseurs devant la Shrine, et Silver convertit ses kills en pression directe sur les structures avec Lycan Curse (jusqu'à la chute des Shrines puis de la première phase du Patron). Enfin, on observe l'importance d'adapter ses objets en fin de partie (vente de Slowing Hex pour Cursed Relic) et d'alterner engage agressif (Combo immédiat sur Abrams) et temporisation (Burrow) pour clore un combat de base."
+    },
+    {
+     "debut": 1200,
+     "fin": 1500,
+     "modele": "gemini-helium",
+     "resume": "Cet extrait de la diffusion Night Shift #69 s'ouvre sur la toute fin de la finale EU entre Leviathan et Buff Enjoyers, où Silver sous LYCAN CURSE écrase à elle seule les derniers défenseurs (dont Holliday et Paige) pour offrir le 2-0 et une victoire à 28:22. On passe ensuite aux highlights de la finale NA opposant YFP à Cloud9, qui illustrent un effet boule de neige spectaculaire. Après un bon début d'accrochage de Venator et un kill d'opportunité sur Apollo, Cloud9 prend complètement le contrôle grâce au duo Shiv et Nurse Harrow (« the Shiv engine ») : les aiguilles de soin de Nurse Harrow rendent Shiv pratiquement impossible à tuer même sous les stuns d'Abrams. Deux erreurs majeures de YFP aggravent l'écart : Paradox se fait attraper seule trop loin sans Guardian ni Paradoxical Swap disponible, puis Rem offre un sac de 900 souls non sécurisées directement dans la poche de Shiv. Malgré un bon swap de Paradox dans Time Wall qui permet de tomber Apollo en 1v2, Cloud9 roule sur le combat d'Unstable Rift vers 12:42 (Shiv montant à 13 kills), sécurise un Mid Boss précoce à 14:15 avec l'appui du Storm Cloud de Seven, et fait déjà tomber la première barre du Hidden King vers 16:00 avec un écart de 37k souls."
+    },
+    {
+     "debut": 1500,
+     "fin": 1800,
+     "modele": "gemini-helium",
+     "resume": "L'extrait présente la fin puis le résumé commenté d'un match de tournoi Night Shift Deadlock opposant YFP à Cloud9, conclu en un peu plus de 17 minutes sur une victoire écrasante de Cloud9. Dès l'early game, la pression du duo Seven et Nurse Harrow permet à Cloud9 de faire tomber le Guardian de la lane verte, même si Venator répond au mid en éliminant Seven et Nurse Harrow grâce à Ira Domini, Gutshot et un Naptime de Rem. Par la suite, Cloud9 creuse l'écart via l'agressivité d'Apollo avec Flawless Advance et Itani Lo Sahn, les contrôles de Mo & Krill et Holliday, et le soutien constant de Nurse Harrow. YFP réussit tout de même un pick-off exemplaire vers 9:30 en regroupant l'équipe sur Apollo isolé dans le Curiosity Shop. Plusieurs erreurs macro et de décision coûtent cependant cher à YFP comme à Cloud9 : Holliday qui continue de nettoyer une wave pendant qu'Apollo se fait engager près d'un Walker, Venator qui tente de trade un Walker seul alors que C9 prend le Mid Boss et les trois cristaux de Rejuvenator, Paradox qui conteste la fosse seul, et Apollo qui meurt en chassant Yamato hors de portée de Nurse Harrow. En fin de partie, le combo Lurking Terrors et Storm Cloud, soutenu par les soins constants de Nurse Harrow depuis l'arrière, permet à Cloud9 de détruire facilement les Amber Shrines puis le Patron."
+    },
+    {
+     "debut": 1800,
+     "fin": 2100,
+     "modele": "gemini-helium",
+     "resume": "Cet extrait de fin de vidéo (30:00 à 30:24) montre les 24 dernières secondes de la deuxième manche entre YFP et Cloud9 lors du tournoi DUMB - NA - SHIFT #19, avant un écran noir final. Cloud9 domine largement avec environ 40k souls d'avance (environ 103k-104k contre 143k-148k) alors que la partie approche des 20 minutes. Dans un premier temps (30:00-30:08), la caméra suit Nurse Harrow (C9 Salah) qui progresse librement le long d'une passerelle puis d'un couloir latéral dans la base de YFP, conservant ses 2185 HP complets tout en infligeant des dégâts continus avec son arme à aiguilles. Les commentateurs soulignent l'absence totale de réaction défensive de YFP, qui la laisse tirer comme si elle était invisible. À 30:09, la caméra bascule en Fly Cam dans la fosse du Hidden King : Cloud9 entoure la structure depuis plusieurs angles en cumulant tirs et sorts de zone pour la détruire vers 19:50-19:54 de jeu. L'écran Victory tombe à 30:17, scellant un 2-0 rapide (17 minutes puis 20 minutes)."
     }
    ]
   },
@@ -746,6 +848,20 @@
    "essais": 0,
    "erreur": null,
    "imposee": 1,
+   "vu_jusqua": 0,
+   "resumes": []
+  },
+  {
+   "id": "NeDBuVfAFfQ",
+   "titre": "2027 begins with the yappiest team in EU",
+   "chaine": "MikaelS",
+   "publiee": "2027-01-01",
+   "duree": null,
+   "vues": 27459,
+   "statut": "a_voir",
+   "essais": 0,
+   "erreur": null,
+   "imposee": 0,
    "vu_jusqua": 0,
    "resumes": []
   },

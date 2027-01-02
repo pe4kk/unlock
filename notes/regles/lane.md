@@ -107,7 +107,7 @@ Au chargement, regarde les héros de ta lane et décide si tu gagnes de près ou
 
 Si vous perdez 100 PV chacun, celui qui récupère le plus vite y gagne. Répète ces trades si c'est toi, évite-les si c'est lui.
 
-**Détails :** Sans objet, Drifter récupère 3,5 PV par seconde, Violet 2 et Paradox 1 (fiches du jeu, décembre 2026).
+**Détails :** Sans objet, Drifter récupère 3,5 PV par seconde, Violet 2 et Paradox 1 (fiches du jeu, décembre 2026). Nurse Harrow est la seule à commencer sans aucune récupération : Paz la vise en premier pendant les premières waves.
 
 **Erreur fréquente :** Croire que le trade est égal parce que les deux barres ont baissé pareil.
 
@@ -115,6 +115,7 @@ Si vous perdez 100 PV chacun, celui qui récupère le plus vite y gagne. Répèt
 
 ▶ [Rank #1 Player Teaches Lane (AVG), 26:03](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1563s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 33:05](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1985s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 35:23](https://www.youtube.com/watch?v=64gI8rQOyKc&t=2123s)  
 
 ## 8. Jouer contre Rat King, Billy ou Shiv en lane
 
@@ -279,6 +280,7 @@ Quand l'ennemi vient d'utiliser ses compétences sur les sbires, trade, surtout 
 ▶ [How to Win Your Lane (Metro Deadlock), 13:08](https://www.youtube.com/watch?v=cvj2B44dt10&t=788s)  
 ▶ [How to Win Your Lane (Metro Deadlock), 13:48](https://www.youtube.com/watch?v=cvj2B44dt10&t=828s)  
 ▶ [Rank #1 Player Teaches Lane (AVG), 18:35](https://www.youtube.com/watch?v=gqufCrjMaOY&t=1115s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 5:25](https://www.youtube.com/watch?v=64gI8rQOyKc&t=325s)  
 
 ## 17. Blessé en lane : aller te soigner et laisser la wave
 
@@ -462,6 +464,7 @@ Au mid, évite la petite pièce à côté de la lane. À partir de 8 minutes, pr
 ▶ [The Only Lane Guide (Shotty), 23:28](https://www.youtube.com/watch?v=SNmByf4pHHs&t=1408s)  
 ▶ [Why Lomein's Paradox is FEARED, 8:48](https://www.youtube.com/watch?v=IibNGGJN1eU&t=528s)  
 ▶ [Did the gun buffs make Paradox better or worse? (MikaelS), 8:52](https://www.youtube.com/watch?v=kjBOEnXk4fk&t=532s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 43:15](https://www.youtube.com/watch?v=64gI8rQOyKc&t=2595s)  
 
 ## 27. Tuer leur wave avant de se battre ou de prendre les orbes
 
@@ -691,7 +694,7 @@ Quand ta wave est poussée, passe derrière un mur. S'il tue un sbire sans surve
 
 Pousse ta wave pour les occuper, prends leurs caisses les plus proches, puis ressors.
 
-**Détails :** LordNM le conseille surtout côté Hidden King : le théâtre de la lane verte et la salle Fairfax Plaza de la jaune ont beaucoup de sorties. Côté Archmother, sur la verte, il préfère garder ses propres caisses. Dans 11 parties Eternus, de 3 à 10 minutes, les caisses prises chez l'ennemi font 17 % du total côté Hidden King et 11 % côté Archmother.
+**Détails :** LordNM le conseille surtout côté Hidden King : le théâtre de la lane verte et la salle Fairfax Plaza de la jaune ont beaucoup de sorties. Côté Archmother, sur la verte, il préfère garder ses propres caisses. Dans 11 parties Eternus, de 3 à 10 minutes, les caisses prises chez l'ennemi font 17 % du total côté Hidden King et 11 % côté Archmother. Paz le fait aussi quand son duo tue bien mais nettoie moins vite les waves : les adversaires ont peur de sortir, et leurs caisses sont libres.
 
 **Erreur fréquente :** Aller loin chez eux sans savoir par où ressortir.
 
@@ -701,6 +704,8 @@ Pousse ta wave pour les occuper, prends leurs caisses les plus proches, puis res
 ▶ [How Pros Run Boxes (LordNM), 6:55](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=415s)  
 ▶ [How Pros Run Boxes (LordNM), 7:35](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=455s)  
 ▶ [How Pros Run Boxes (LordNM), 15:47](https://www.youtube.com/watch?v=y3iQ9s8FkKY&t=947s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 37:55](https://www.youtube.com/watch?v=64gI8rQOyKc&t=2275s)  
+▶ [Analyzing my EVERY thought on Violet (Paz), 3:31](https://www.youtube.com/watch?v=64gI8rQOyKc&t=211s)  
 
 ## 40. Premier objet à 800 souls, selon ton plan
 

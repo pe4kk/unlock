@@ -518,6 +518,31 @@
 - Preuve du 2027-01-01 : Helium sur MikaelS (kjBOEnXk4fk), 0:52, pousser les tours tôt est plus efficace maintenant
 - Vérifié le 2027-01-01, jusqu'au patch du 2026-12-22 : confirmé
 
+**Nurse Harrow commence la partie sans aucune récupération de vie, la seule dans ce cas ; les autres ont au moins 1.** [nurse-harrow-sans-recuperation]
+- Sorte : règle, héros
+- Pourquoi : Chaque dégât des premières waves lui reste, tant qu'elle n'a pas acheté de soin.
+- Quand : Contre elle, la viser en premier pendant les premières waves.
+- Limites : Elle se soigne quand même avec ses compétences et ses objets.
+- Preuve du 2027-01-02 : fiches du jeu (deadlock-api), base_health_regen : 0 pour Nurse Harrow, 1 ou plus pour les 43 autres
+- Preuve du 2026-11-20 : [Paz, 35:23](https://youtu.be/64gI8rQOyKc?t=2123), zéro récupération au début, donc la viser dans les premières waves
+- Vérifié le 2027-01-02, jusqu'au patch du 2026-12-22 : confirmé
+
+**Depuis le 30 novembre 2026, l'équipe en retard n'a plus de résistance en plus au Rift.** [rift-sans-resistance]
+- Sorte : règle, objectifs
+- Quand : En avance, ce n'est plus une raison d'éviter le Rift.
+- Limites : Les vidéos d'avant cette date (Tangerine, Paz) disent encore le contraire : ne pas reprendre leur conseil là-dessus.
+- Preuve du 2026-11-30 : [notes de Valve](https://store.steampowered.com/news/app/1422450/view/680768104678034212), Unstable Rift: The trailing team no longer gains resists
+- Preuve du 2026-11-10 : [Tangerine, 13:48](https://youtu.be/8NgjimzR8HY?t=828), avant ce patch : plus de 10 % d'avance, donc éviter le Rift
+- Vérifié le 2027-01-02, jusqu'au patch du 2026-12-22 : confirmé
+
+**Violet : Abstract Landscape s'arrête si elle meurt, même avec le Rejuvenator.** [violet-ult-mort]
+- Sorte : règle, héros
+- Quand : Ne pas compter sur lui après une mort.
+- Limites : Le cas du Rejuvenator vient de la vidéo seule.
+- Preuve du 2026-10-30 : notes de Valve, Abstract Landscape : Now ends early if Violet dies
+- Preuve du 2026-11-20 : [Paz, 65:24](https://youtu.be/64gI8rQOyKc?t=3924), l'ult est parti à sa mort, malgré le Rejuvenator
+- Vérifié le 2027-01-02, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Probable
 
 **Frapper les sbires à la mêlée coûte souvent de la vie : on s'approche et l'ennemi répond.** [melee-sbires]
@@ -1428,6 +1453,27 @@
 - Preuve du 2027-01-01 : Helium sur MikaelS (kjBOEnXk4fk), 9:19, one of the worst heroes for solo pushing… I need always at least +1 to be effective
 - Vérifié le 2027-01-01, jusqu'au patch du 2026-12-22 : confirmé
 
+**En portant l'Urn, on ne peut pas parer.** [urn-pas-de-parade]
+- Sorte : règle, objectifs
+- Quand : Avant de la ramasser près d'un ennemi qui frappe en mêlée.
+- Limites : Vu une seule fois, lu par deux modèles de Gemini.
+- Preuve du 2026-11-20 : [Paz, 10:39](https://youtu.be/64gI8rQOyKc?t=639), parade impossible, message à l'écran : désactivé avec l'Urn
+- Vérifié le 2027-01-02, jusqu'au patch du 2026-12-22 : confirmé
+
+**Violet : on ne peut pas utiliser ses objets actifs pendant Still Life.** [violet-still-life-objets]
+- Sorte : règle, héros
+- Quand : Lancer l'objet avant ou après.
+- Limites : Une seule vidéo, pas réécoutée.
+- Preuve du 2026-11-20 : [Paz, 51:15](https://youtu.be/64gI8rQOyKc?t=3075), pas d'objets actifs pendant Still Life
+- Vérifié le 2027-01-02, jusqu'au patch du 2026-12-22 : confirmé
+
+**Le Rift s'ouvre sur la lane jaune ou la verte : si l'heure est passée et qu'il n'est pas sur l'une, il est sur l'autre.** [rift-jaune-ou-verte]
+- Sorte : règle, objectifs
+- Quand : Regarder une side lane suffit pour savoir où aller.
+- Limites : Déduit par Paz dans une seule partie.
+- Preuve du 2026-11-20 : [Paz, 19:02](https://youtu.be/64gI8rQOyKc?t=1142), 18 minutes passées, rien sur la jaune : il est sur la verte
+- Vérifié le 2027-01-02, jusqu'au patch du 2026-12-22 : confirmé
+
 ## Contesté
 
 **Haze : Active Reload est conseillé par Parzelion, mais ceux qui l'achètent gagnent un peu moins.** [haze-active-reload]
@@ -1843,6 +1889,15 @@
 - Preuve du 2026-12-21 : [MikeSwift, 4:50](https://youtu.be/J1exPLMQXWM?t=290), Capacitor sur une cible isolée
 - Preuve du 2026-12-31 : deadlock-api, décembre 2026 sans les 22 au 25, 56,2 % contre 60,7 % aux rangs 71 à 86 (39 842 achats) ; 54,3 % contre 62,0 % à très haut rang (6 669)
 - Vérifié le 2026-12-31, jusqu'au patch du 2026-12-22 : confirmé
+
+**Violet : Arctic Blast est très aimé de Paz, mais ceux qui l'achètent gagnent moins.** [violet-arctic-blast]
+- Sorte : avis, objets
+- Pourquoi : Paz : un gros coup de dégâts pour finir un duel.
+- Quand : Ne rien conseiller.
+- Limites : Une statistique, pas une preuve. À moments d'achat égaux, l'écart est sans doute exagéré.
+- Preuve du 2026-11-20 : [Paz, 23:19](https://youtu.be/64gI8rQOyKc?t=1399), très bon sur elle, acheté trop peu au début
+- Preuve du 2027-01-02 : deadlock-api, depuis le 30/09/2026, rang Ascendant et plus, acheté dans 9 % des parties ; 52 % de victoires, 4,3 points de moins que les autres objets à 6 400 aux mêmes souls (±2,2, 1 981 achats), 11 de moins au même moment
+- Vérifié le 2027-01-02, jusqu'au patch du 2026-12-22 : confirmé
 
 ## Déduit
 
