@@ -29,11 +29,16 @@ echo Telechargement d'Unlock...
 echo Downloading Unlock...
 set "DOSSIER=%TEMP%\unlock-installation"
 if exist "%DOSSIER%" rmdir /s /q "%DOSSIER%"
-%PY% -c "import io,sys,urllib.request as u,zipfile as z;z.ZipFile(io.BytesIO(u.urlopen('https://github.com/pe4kk/unlock/archive/refs/heads/main.zip',timeout=120).read())).extractall(sys.argv[1])" "%DOSSIER%"
+mkdir "%DOSSIER%"
+set "ZIP=https://github.com/pe4kk/unlock/archive/refs/heads/main.zip"
+rem curl est fourni avec Windows et verifie les certificats avec lui. Python seul peut refuser GitHub a tort. Il reste le secours.
+"%SystemRoot%\System32\curl.exe" -fsSL --ssl-revoke-best-effort --retry 2 --max-time 300 -o "%DOSSIER%\unlock.zip" "%ZIP%"
+if errorlevel 1 %PY% -c "import sys,urllib.request as u;d=u.urlopen(sys.argv[1],timeout=120).read();open(sys.argv[2],'wb').write(d)" "%ZIP%" "%DOSSIER%\unlock.zip"
+if not errorlevel 1 %PY% -c "import sys,zipfile as z;z.ZipFile(sys.argv[1]).extractall(sys.argv[2])" "%DOSSIER%\unlock.zip" "%DOSSIER%"
 if errorlevel 1 (
   echo.
-  echo Le telechargement a rate. Verifie ta connexion, puis relance ce fichier.
-  echo The download failed. Check your connection, then run this file again.
+  echo Le telechargement a rate. Verifie ta connexion et la date du PC, puis relance ce fichier.
+  echo The download failed. Check your connection and the date of this PC, then run this file again.
   pause
   exit /b 1
 )

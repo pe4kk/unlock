@@ -1,61 +1,51 @@
-"""Un PC à qui il manque le certificat racine d'un site, et qui en garde un vieux, périmé. Lancé par windows.yml, jamais sur ton PC."""
-import socket
-import ssl
+"""Un PC à qui il manque la racine du certificat de GitHub et qui en garde une périmée. Lancé par windows.yml, jamais sur ton PC."""
+import os
 import subprocess
 import sys
-import urllib.request
+import tempfile
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
+SITE = "https://letsencrypt.org/"  # même autorité que GitHub depuis le 28/12/2026, et elle n'en changera pas
+VIEUX = ("isrg-root-x1-cross-signed", "isrg-root-x2-cross-signed")
+RACINES = ("Get-ChildItem Cert:\\LocalMachine\\Root,Cert:\\LocalMachine\\AuthRoot,Cert:\\LocalMachine\\CA"
+           " | ? {($_.Subject+$_.Issuer) -match 'ISRG|DST Root'}")
+ici = Path(tempfile.mkdtemp())
+# Git range ses propres certificats là où Python regarde aussi : un PC de joueur n'en a pas.
+SANS_GIT = {**os.environ, "SSL_CERT_FILE": str(ici / "absent"), "SSL_CERT_DIR": str(ici / "absent")}
+rates = []
 
 
 def ps(script):
-    r = subprocess.run(["pwsh", "-NoProfile", "-Command", script], capture_output=True, text=True, errors="replace")
-    print(r.stdout, r.stderr, flush=True)
+    print(subprocess.run(["pwsh", "-NoProfile", "-Command", script], capture_output=True, text=True, errors="replace").stdout.strip()[:3000], flush=True)
 
 
-def essai(url):
-    try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Unlock"}), timeout=30) as r:
-            return f"ok {r.status}"
-    except OSError as e:
-        return str(e)
+def python(avant=""):
+    """Dans un nouveau Python à chaque fois : il ne relit pas les certificats en cours de route."""
+    r = subprocess.run([sys.executable, "-c", f"import urllib.request as u\n{avant}\nprint(u.urlopen('{SITE}', timeout=30).status)"],
+                       env=SANS_GIT, capture_output=True, text=True, errors="replace")
+    return (r.stdout or r.stderr).strip().split("\n")[-1]
 
 
-def chaine(hote):
-    c = ssl.create_default_context()
-    with c.wrap_socket(socket.create_connection((hote, 443), 20), server_hostname=hote) as s:
-        for d in s.get_unverified_chain():
-            x = ssl._ssl  # affichage seulement
-            open("c.der", "wb").write(d)
-            ps("$c=New-Object Security.Cryptography.X509Certificates.X509Certificate2 (Resolve-Path c.der).Path; $c.Subject+' <- '+$c.Issuer+' '+$c.NotAfter")
+def dire(nom, ok, detail):
+    print(("OK    " if ok else "RATE  ") + nom, detail, flush=True)
+    if not ok:
+        rates.append(nom)
 
 
-import os
-SITES = ["https://github.com/pe4kk/unlock/archive/refs/heads/main.zip", "https://raw.githubusercontent.com/pe4kk/unlock/main/README.md", "https://api.deadlock-api.com/v1/assets/heroes", "https://letsencrypt.org/"]
-print(sys.version, ssl.get_default_verify_paths())
-os.environ["SSL_CERT_FILE"] = os.environ["SSL_CERT_DIR"] = r"C:\absent"  # Git en installe, un PC de joueur n'en a pas
-VIEUX = ["isrg-root-x1-cross-signed", "isrg-root-x2-cross-signed", "lets-encrypt-r3"]
 for v in VIEUX:
-    for base in ("https://raw.githubusercontent.com/letsencrypt/website/main/static/certs/", "https://letsencrypt.org/certs/"):
-        r = subprocess.run(["curl.exe", "-sSfL", base + v + ".pem"], capture_output=True)
-        if r.returncode == 0:
-            open(v + ".pem", "wb").write(r.stdout)
-            break
-    else:
-        print("introuvable", v, r.stderr)
-ps("reg query HKLM\\SOFTWARE\\Policies\\Microsoft\\SystemCertificates\\AuthRoot; reg query HKLM\\SOFTWARE\\Microsoft\\SystemCertificates\\AuthRoot\\AutoUpdate")
-LISTE = "Get-ChildItem Cert:\\LocalMachine\\Root,Cert:\\LocalMachine\\AuthRoot,Cert:\\LocalMachine\\CA | ? {($_.Subject+$_.Issuer) -match 'ISRG|Let.s Encrypt|DST'}"
-VOIR = " | % {$_.PSParentPath.Split(':')[-1]+' '+$_.Subject+' <- '+$_.Issuer+' '+$_.NotAfter}"
+    subprocess.run(["curl.exe", "-sSfL", "-o", str(ici / f"{v}.pem"), f"https://letsencrypt.org/certs/{v}.pem"], check=True)
+# Le PC d'essai refuse de ranger les racines tout seul ; celui d'un joueur le fait.
 ps("reg delete HKLM\\SOFTWARE\\Policies\\Microsoft\\SystemCertificates\\AuthRoot /v DisableRootAutoUpdate /f")
-print("avant", [essai(u) for u in SITES])
-for v in [None, *VIEUX]:
-    print("=======", v)
-    ps(LISTE + " | Remove-Item -Force")
-    if v:
-        ps(f"certutil -addstore CA {v}.pem")
-    ps(LISTE + VOIR)
-    print("python", [essai(u) for u in SITES])
-    for u in SITES[:2]:
-        r = subprocess.run(["curl.exe", "-sS", "--ssl-revoke-best-effort", "-o", "NUL", "-w", "%{http_code}", u], capture_output=True, text=True)
-        print("curl", u, r.stdout, r.stderr[:150], "puis python :", essai(u))
-    ps(LISTE + VOIR)
+for v in VIEUX:
+    print("---", v)
+    ps(RACINES + " | Remove-Item -Force")
+    ps(f"certutil -addstore CA '{ici / v}.pem'")
+    ps(RACINES + " | % {$_.Subject+' <- '+$_.Issuer+' '+$_.NotAfter}")
+    r = python()
+    dire("sans reseau.py, Python refuse", "certificate has expired" in r, r)
+    r = python("import reseau; reseau.preparer()")
+    dire("avec reseau.py, ça passe", r == "200", r)
+    ps(RACINES + " | % {$_.Subject+' <- '+$_.Issuer+' '+$_.NotAfter}")
+print("RATÉS :", rates or "aucun")
+sys.exit(bool(rates))
