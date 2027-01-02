@@ -21,6 +21,7 @@ import coach
 import compagnon
 import langue
 import reglages
+import reseau
 
 NOM, ANCIEN_NOM = "Unlock", "Coach Deadlock"
 RACINE = coach.DONNEES.parent  # garde son nom d'origine : la clé et l'historique y sont déjà
@@ -195,6 +196,7 @@ def desinstaller():
 
 if __name__ == "__main__":
     coach.sorties_utf8()
+    reseau.preparer()
     if os.name != "nt":
         sys.exit("L'installation automatique est prévue pour Windows. Ailleurs : python compagnon.py")
     args = [a for a in sys.argv[1:] if a != "--pause"]

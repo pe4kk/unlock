@@ -34,6 +34,7 @@ import moteur
 import reglages
 import relecture
 import replay
+import reseau
 from communs import Erreur
 from relecture import a_analyser
 
@@ -874,4 +875,5 @@ def principal(args):
 
 
 if __name__ == "__main__":
+    reseau.preparer()
     sys.exit(principal(sys.argv[1:]))

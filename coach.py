@@ -27,6 +27,7 @@ from http.client import HTTPException
 from pathlib import Path
 
 import connaissances
+import reseau
 from communs import Erreur, horodatage
 
 ICI = Path(__file__).resolve().parent
@@ -1170,5 +1171,6 @@ def principal(args):
 
 
 if __name__ == "__main__":
+    reseau.preparer()
     sorties_utf8()
     sys.exit(principal(sys.argv[1:]))
