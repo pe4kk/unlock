@@ -48,5 +48,13 @@ for v in VIEUX:
     r = python("import reseau; reseau.preparer()")
     dire("avec reseau.py, ça passe", r == "200", r)
     ps(RACINES + " | % {$_.Subject+' <- '+$_.Issuer+' '+$_.NotAfter}")
+seul = ici / "seul"
+seul.mkdir()
+(seul / "installer.bat").write_bytes(Path("installer.bat").read_bytes())
+r = subprocess.run("installer.bat", cwd=seul, env=SANS_GIT, input="\r\n" * 5, shell=True, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=240)
+print(r.stdout[-1500:], r.stderr[-1500:])
+dire("installer.bat sur ce PC", r.returncode == 0 and "Traceback" not in r.stderr, r.returncode)
+journal = Path.home() / "DeadlockCoach/donnees/journal.txt"
+print("--- journal.txt\n" + (journal.read_text("utf-8")[-1500:] if journal.exists() else "absent"))
 print("RATÉS :", rates or "aucun")
 sys.exit(bool(rates))
