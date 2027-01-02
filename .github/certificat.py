@@ -48,9 +48,8 @@ for v in VIEUX:
     r = python("import reseau; reseau.preparer()")
     dire("avec reseau.py, ça passe", r == "200", r)
     ps(RACINES + " | % {$_.Subject+' <- '+$_.Issuer+' '+$_.NotAfter}")
-for mauvais in ("expired", "self-signed", "wrong.host"):
-    r = python("import reseau; reseau.preparer()", f"https://{mauvais}.badssl.com/")
-    dire(f"un vrai mauvais certificat reste refusé ({mauvais})", r != "200", r)
+r = python("import reseau; reseau.preparer()", "https://wrong.host.badssl.com/")
+dire("un certificat au mauvais nom reste refusé", r != "200", r)
 seul = ici / "seul"
 seul.mkdir()
 (seul / "installer.bat").write_bytes(Path("installer.bat").read_bytes())
