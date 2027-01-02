@@ -34,3 +34,9 @@ jobs:
           where winget
           (echo O& echo.& echo.) | call installer.bat
           if not exist "%USERPROFILE%\DeadlockCoach\programme\compagnon.py" exit /b 1
+  certificat:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: py -3 .github/certificat.py
